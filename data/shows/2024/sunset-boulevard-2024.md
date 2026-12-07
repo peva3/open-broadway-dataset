@@ -31,304 +31,248 @@ venues:
 people:
   cast:
     - character: "Norma Desmond"
-      performer: "Glenn Close"
-      person_id: "40958"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Elaine Paige"
-      person_id: "28914"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Betty Buckley"
-      person_id: "10514"
+      performer: "Nicole Scherzinger"
+      person_id: "pbp-nicolescherzinger"
       billing: null
       start: null
       end: null
       note: null
     - character: "Joe Gillis"
-      performer: "Alan Campbell"
-      person_id: "1779"
+      performer: "Tom Francis"
+      person_id: "pbp-tomfrancis"
       billing: null
       start: null
       end: null
       note: null
     - character: "Unnamed role"
-      performer: "John Barrowman"
-      person_id: "56851"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Max von Mayerling"
-      performer: "George Hearn"
-      person_id: "38879"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Steven Stein Grainger"
-      person_id: "101714"
+      performer: "Pierre Marais"
+      person_id: "pbp-pierremarais"
       billing: null
       start: null
       end: null
       note: null
     - character: "Betty Schaefer"
-      performer: "Alice Ripley"
-      person_id: "3444"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Cecil B. DeMille"
-      performer: "Alan Oppenheimer"
-      person_id: "1901"
+      performer: "Grace Hodgett Young"
+      person_id: "pbp-gracehodgettyoung"
       billing: null
       start: null
       end: null
       note: null
     - character: "Unnamed role"
-      performer: "Rod Loomis"
-      person_id: "95262"
+      performer: "Sydney Jones"
+      person_id: "pbp-sydneyjones"
       billing: null
       start: null
       end: null
       note: null
-    - character: "Artie Green"
-      performer: "Vincent Tumeo"
-      person_id: "107480"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Jordan Leeds"
-      person_id: "59259"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Sheldrake; Police Chief"
-      performer: "Sal Mistretta"
-      person_id: "97834"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Manfred; Myron"
-      performer: "Rick Podell"
-      person_id: "93349"
+    - character: "Max Von Mayerling"
+      performer: "David Thaxton"
+      person_id: "pbp-davidthaxton"
       billing: null
       start: null
       end: null
       note: null
     - character: "Unnamed role"
-      performer: "Dale Hensley"
-      person_id: "20521"
+      performer: "Jordan Donica"
+      person_id: "59252"
       billing: null
       start: null
       end: null
       note: null
-    - character: "1st Harem Girl; Beautician"
-      performer: "Sandra Allen"
-      person_id: "98460"
+    - character: "Nancy; Ensemble"
+      performer: "Olivia Lacie Andrews"
+      person_id: "pbp-olivialacieandrews"
       billing: null
       start: null
       end: null
       note: null
-    - character: "DeMille's Assistant; Salesman; Young Writer"
-      performer: "Bryan Batt"
-      person_id: "13289"
+    - character: "John; Ensemble"
+      performer: "Brandon Mel Borkowsky"
+      person_id: "pbp-brandonmelborkowsky"
       billing: null
       start: null
       end: null
       note: null
-    - character: "2nd Harem Girl; Beautician"
-      performer: "Lada Boder"
-      person_id: "64488"
+    - character: "DeMille; Stan; Finance Man; Camera Operator; Ensemble"
+      performer: "Shavey Brown"
+      person_id: "pbp-shaveybrown"
       billing: null
       start: null
       end: null
       note: null
-    - character: "2nd Masseuse; Heather"
-      performer: "Susan Dawn Carson"
-      person_id: "102064"
+    - character: "Young Norma; Patsy; Ensemble"
+      performer: "Hannah Yun Chamberlain"
+      person_id: "pbp-hannahyunchamberlain"
       billing: null
       start: null
       end: null
       note: null
-    - character: "Cliff; Salesman; Young Guard"
-      performer: "Matthew Dickens"
-      person_id: "76681"
+    - character: "Joanna; Guard; Ensemble"
+      performer: "Cydney Clark"
+      person_id: "pbp-cydneyclark"
       billing: null
       start: null
       end: null
       note: null
-    - character: "3rd Harem Girl (Jean); Beautician; Hedy Lamarr"
-      performer: "Colleen Dunn"
-      person_id: "19354"
+    - character: "Finance Man; Frank; Ensemble"
+      performer: "Raúl Contreras"
+      person_id: "pbp-raulcontreras"
       billing: null
       start: null
       end: null
       note: null
-    - character: "Jonesy; Salesman; Sammy"
-      performer: "David Eric"
-      person_id: "21710"
+    - character: "Sheldrake; Ensemble"
+      performer: "Tyler Davis"
+      person_id: "pbp-tylerdavis"
       billing: null
       start: null
       end: null
       note: null
-    - character: "1st Financeman; Film Actor; Salesman"
-      performer: "Rich Hebert"
-      person_id: "92438"
+    - character: "Lisa; Ensemble"
+      performer: "E.J. Hamilton"
+      person_id: "pbp-ejhamilton"
       billing: null
       start: null
       end: null
       note: null
-    - character: "Doctor; Lisa"
-      performer: "Kim Huber"
-      person_id: "63799"
+    - character: "Dorothy; Ensemble"
+      performer: "Sydney Jones"
+      person_id: "pbp-sydneyjones"
       billing: null
       start: null
       end: null
       note: null
-    - character: "Katherine; Psychiatrist"
-      performer: "Alicia Irving"
-      person_id: "3530"
+    - character: "Mary; Heather; Ensemble"
+      performer: "Emma Lloyd"
+      person_id: "pbp-emmalloyd"
       billing: null
       start: null
       end: null
       note: null
-    - character: "1st Masseuse; Mary"
-      performer: "Lauren Kennedy Brady"
-      person_id: "pbp-laurenkennedybrady"
+    - character: "Sammy; Ensemble"
+      performer: "Pierre Marais"
+      person_id: "pbp-pierremarais"
       billing: null
       start: null
       end: null
       note: null
-    - character: "John; Salesman; Victor Mature"
-      performer: "Mark Morales"
-      person_id: "74736"
+    - character: "Camera Operator; Katherine; Ensemble"
+      performer: "Shayna McPherson"
+      person_id: "pbp-shaynamcpherson"
       billing: null
       start: null
       end: null
       note: null
-    - character: "2nd Financeman; Party Guest; Salesman"
-      performer: "Tom Alan Robbins"
-      person_id: "105274"
+    - character: "Morino; Hog Eye; Ensemble"
+      performer: "Jimin Moon"
+      person_id: "pbp-jiminmoon"
       billing: null
       start: null
       end: null
       note: null
-    - character: "Choreographer; Salesman"
-      performer: "Rick Sparks"
-      person_id: "93361"
+    - character: "Jean; Ensemble"
+      performer: "Justice Moore"
+      person_id: "pbp-justicemoore"
       billing: null
       start: null
       end: null
       note: null
-    - character: "Hog Eye; Morino; Salesman"
-      performer: "Steven Stein Grainger"
-      person_id: "101714"
+    - character: "Myron; Jones; Camera Operator; Ensemble"
+      performer: "Drew Redington"
+      person_id: "25832"
       billing: null
       start: null
       end: null
       note: null
-    - character: "Astrologer; Joanna"
-      performer: "Wendy Walter"
-      person_id: "109715"
+    - character: "Artie; Ensemble"
+      performer: "Diego Rodriguez"
+      person_id: "pbp-diegorodriguez"
       billing: null
       start: null
       end: null
       note: null
   understudies:
     - character: "Norma Desmond"
-      performer: "Karen Mason"
-      person_id: "61814"
+      performer: "Caroline Bowman"
+      person_id: "14896"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Giuseppe Bausilio"
+      person_id: "40692"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Kristina Garvida Doucette"
+      person_id: "pbp-kristinagarvidadoucette"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Brandon LaVar"
+      person_id: "pbp-brandonlavar"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Maggie Likcani"
+      person_id: "pbp-maggielikcani"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Abby Matsusaka"
+      person_id: "pbp-abbymatsusaka"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Rixey Terry"
+      person_id: "pbp-rixeyterry"
+      covers: null
+      start: null
+      end: null
+    - character: "Betty Schaefer"
+      performer: "Olivia Lacie Andrews"
+      person_id: "pbp-olivialacieandrews"
+      covers: null
+      start: null
+      end: null
+    - character: "Max Von Mayerling"
+      performer: "Shavey Brown"
+      person_id: "pbp-shaveybrown"
+      covers: null
+      start: null
+      end: null
+    - character: "Betty Schaefer"
+      performer: "Sydney Jones"
+      person_id: "pbp-sydneyjones"
       covers: null
       start: null
       end: null
     - character: "Norma Desmond"
-      performer: "Maureen Moore"
-      person_id: "77080"
+      performer: "Emma Lloyd"
+      person_id: "pbp-emmalloyd"
       covers: null
       start: null
       end: null
-    - character: "1st Financeman; 2nd Financeman; Artie Green; Choreographer; Cliff; DeMille's Assistant; Film Actor; Hog Eye; John; Jonesy; Morino; Police Chief; Salesman; Sammy; Young Writer"
-      performer: "Darrin Baker"
-      person_id: "21337"
+    - character: "Max Von Mayerling"
+      performer: "Pierre Marais"
+      person_id: "pbp-pierremarais"
       covers: null
       start: null
       end: null
     - character: "Joe Gillis"
-      performer: "Bryan Batt"
-      person_id: "13289"
+      performer: "Jimin Moon"
+      person_id: "pbp-jiminmoon"
       covers: null
       start: null
       end: null
-    - character: "Norma Desmond"
-      performer: "Susan Dawn Carson"
-      person_id: "102064"
-      covers: null
-      start: null
-      end: null
-    - character: "Artie Green; Joe Gillis"
-      performer: "Matthew Dickens"
-      person_id: "76681"
-      covers: null
-      start: null
-      end: null
-    - character: "Cecil B. DeMille; Manfred; Sheldrake"
-      performer: "David Eric"
-      person_id: "21710"
-      covers: null
-      start: null
-      end: null
-    - character: "1st Financeman; 2nd Financeman; Choreographer; Cliff; DeMille's Assistant; Film Actor; Hog Eye; John; Jonesy; Morino; Police Chief; Salesman; Sammy; Sheldrake; Young Writer"
-      performer: "Harvey Evans"
-      person_id: "44563"
-      covers: null
-      start: null
-      end: null
-    - character: "Max von Mayerling"
-      performer: "Rich Hebert"
-      person_id: "92438"
-      covers: null
-      start: null
-      end: null
-    - character: "Betty Schaefer"
-      performer: "Kim Huber"
-      person_id: "63799"
-      covers: null
-      start: null
-      end: null
-    - character: "Betty Schaefer"
-      performer: "Lauren Kennedy Brady"
-      person_id: "pbp-laurenkennedybrady"
-      covers: null
-      start: null
-      end: null
-    - character: "1st Harem Girl; 1st Masseuse; 2nd Harem Girl; 2nd Masseuse; 3rd Harem Girl (Jean); Astrologer; Beautician; Doctor; Heather; Hedy Lamarr; Joanna; Katherine; Lisa; Mary; Psychiatrist"
-      performer: "Rosemary Loar"
-      person_id: "96291"
-      covers: null
-      start: null
-      end: null
-    - character: "Cecil B. DeMille; Manfred; Max von Mayerling"
-      performer: "Steven Stein Grainger"
-      person_id: "101714"
-      covers: null
-      start: null
-      end: null
-    - character: "1st Harem Girl; 1st Masseuse; 2nd Harem Girl; 2nd Masseuse; 3rd Harem Girl (Jean); Astrologer; Beautician; Doctor; Heather; Hedy Lamarr; Joanna; Katherine; Lisa; Mary; Psychiatrist"
-      performer: "Darlene Wilson"
-      person_id: "21300"
+    - character: "Joe Gillis"
+      performer: "Diego Rodriguez"
+      person_id: "pbp-diegorodriguez"
       covers: null
       start: null
       end: null
@@ -336,431 +280,569 @@ people:
   standbys: []
   creative:
     - department: "music"
-      role: "Musical Director"
-      name: "David Caddick"
-      person_id: "21587"
-    - department: "music"
-      role: "Musical Director"
-      name: "Paul Bogaev"
-      person_id: "87468"
-    - department: "music"
       role: "Conductor"
-      name: "Paul Bogaev"
-      person_id: "87468"
+      name: "Alan Williams"
+      person_id: "1963"
     - department: "music"
       role: "Associate Conductor"
-      name: "James May"
-      person_id: "51880"
+      name: "Fred Lassen"
+      person_id: "36510"
+    - department: "music"
+      role: "Assistant Conductor"
+      name: "Steven Malone"
+      person_id: "101684"
     - department: "music"
       role: "Conductor"
-      name: "Kevin Stites"
-      person_id: "63724"
-    - department: "music"
-      role: "Conductor"
-      name: "Gregory J Dlugos"
-      person_id: "41981"
+      name: "Fred Lassen"
+      person_id: "36510"
     - department: "music"
       role: "Associate Conductor"
-      name: "Bob Gustafson"
-      person_id: "pbp-bobgustafson"
+      name: "Adam Rothenberg"
+      person_id: "pbp-adamrothenberg"
     - department: "music"
-      role: "Music Orchestrator"
+      role: "Assistant Conductor"
+      name: "Adam Rothenberg"
+      person_id: "pbp-adamrothenberg"
+    - department: "music"
+      role: "Assistant Conductor"
+      name: "Jordan Jones-Reese"
+      person_id: "pbp-jordanjonesreese"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Steven Malone"
+      person_id: "101684"
+    - department: "music"
+      role: "Orchestrations"
       name: "Andrew Lloyd+Webber"
       person_id: "4750"
     - department: "music"
-      role: "Music Orchestrator"
+      role: "Music Supervisor"
+      name: "Alan Williams"
+      person_id: "1963"
+    - department: "music"
+      role: "Music Director"
+      name: "Alan Williams"
+      person_id: "1963"
+    - department: "music"
+      role: "Orchestrations"
       name: "David Cullen"
       person_id: "21650"
     - department: "music"
-      role: "Musical Supervisor"
-      name: "David Caddick"
-      person_id: "21587"
+      role: "Associate Music Director"
+      name: "Fred Lassen"
+      person_id: "36510"
     - department: "music"
-      role: "Associate Musical Supervisor"
-      name: "Kristen Allen Blodgette"
-      person_id: "pbp-kristenallenblodgette"
+      role: "Assistant Music Director"
+      name: "Steven Malone"
+      person_id: "101684"
+    - department: "music"
+      role: "Music Director"
+      name: "Fred Lassen"
+      person_id: "36510"
     - department: "direction"
       role: "Director"
-      name: "Trevor Nunn"
-      person_id: "106147"
+      name: "Jamie Lloyd"
+      person_id: "52353"
     - department: "direction"
-      role: "Musical Staging"
-      name: "Bob Avian"
-      person_id: "11920"
+      role: "Choreography"
+      name: "Fabian Aloise"
+      person_id: "pbp-fabianaloise"
     - department: "direction"
-      role: "Associate Choreographer"
-      name: "Jodi Moccia"
-      person_id: "56192"
+      role: "U.S. Casting Director"
+      name: "Jim Carnahan"
+      person_id: "55454"
+    - department: "direction"
+      role: "U.S. Casting Director"
+      name: "Jason Thinger"
+      person_id: "pbp-jasonthinger"
+    - department: "direction"
+      role: "U.K. Casting Director"
+      name: "Stuart Burt"
+      person_id: "pbp-stuartburt"
+    - department: "direction"
+      role: "U.K. Associate Director"
+      name: "Rupert Hands"
+      person_id: "pbp-ruperthands"
+    - department: "direction"
+      role: "U.S. Associate Director"
+      name: "Benita de Wit"
+      person_id: "pbp-benitadewit"
+    - department: "direction"
+      role: "U.K. Associate Choreographer"
+      name: "Paris Green"
+      person_id: "pbp-parisgreen"
+    - department: "direction"
+      role: "U.S. Associate Choreographer"
+      name: "Ashley Andrews"
+      person_id: "7465"
+    - department: "direction"
+      role: "Marketing Director"
+      name: "Anna Pitera DeVito"
+      person_id: "pbp-annapiteradevito"
     - department: "design"
-      role: "Costume Design"
-      name: "Anthony Powell"
-      person_id: "6241"
+      role: "Set & Costume Design"
+      name: "Soutra Gilmour"
+      person_id: "100654"
     - department: "design"
       role: "Lighting Design"
-      name: "Andrew Bridge"
-      person_id: "4655"
+      name: "Jack Knowles"
+      person_id: "50389"
     - department: "design"
       role: "Sound Design"
-      name: "Martin Levan"
-      person_id: "75302"
+      name: "Adam Fisher"
+      person_id: "pbp-adamfisher"
     - department: "design"
-      role: "Make-Up Design"
-      name: "Randy Houston Mercer"
-      person_id: "91372"
+      role: "Hair & Makeup Design"
+      name: "Cheryl V. Thomas"
+      person_id: "pbp-cherylvthomas"
     - department: "design"
-      role: "Ms. Close's Make-up Design"
-      name: "Jean-Luc Russier"
-      person_id: "pbp-jeanlucrussier"
+      role: "U.K. Associate Set Designer"
+      name: "Nick Murray"
+      person_id: "pbp-nickmurray"
     - department: "design"
-      role: "Associate Lighting Design"
-      name: "Vivien Leone"
-      person_id: "108228"
+      role: "U.S. Associate Set Designer"
+      name: "Wilson Chin"
+      person_id: "111878"
     - department: "design"
-      role: "Associate Vari*Lite Designer"
-      name: "Richard Knight"
-      person_id: "pbp-richardknight"
+      role: "U.S. Assistant Set Designer"
+      name: "Jimmy Stubbs"
+      person_id: "pbp-jimmystubbs"
     - department: "design"
-      role: "Assistant to the Scenic Designer"
-      name: "Sarah Lambert"
-      person_id: "pbp-sarahlambert"
+      role: "U.K. Associate Costume Designer"
+      name: "Rachel Woodhouse"
+      person_id: "pbp-rachelwoodhouse"
     - department: "design"
-      role: "Assistant to the Scenic Designer"
-      name: "Randall K Richards"
-      person_id: "91296"
+      role: "U.S. Associate Costume Designer"
+      name: "Ricky Lurie"
+      person_id: "pbp-rickylurie"
     - department: "design"
-      role: "Assistant to the Scenic Designer"
-      name: "Keith Gonzales"
-      person_id: "62978"
+      role: "U.S. Assistant Costume Designer"
+      name: "Jess Gersz"
+      person_id: "pbp-jessgersz"
     - department: "design"
-      role: "Assistant to the Scenic Designer"
-      name: "Dana Kenn"
-      person_id: "20795"
+      role: "U.S. Assistant Costume Designer"
+      name: "Natalie Loveland"
+      person_id: "pbp-natalieloveland"
     - department: "design"
-      role: "Assistant to the Scenic Designer"
-      name: "Dennis Moyes"
-      person_id: "23057"
+      role: "Associate Lighting Designer"
+      name: "Mitchell Fenton"
+      person_id: "pbp-mitchellfenton"
     - department: "design"
-      role: "Assistant Costume Design"
-      name: "Scott Traugott"
-      person_id: "99074"
+      role: "Assistant Lighting Designer"
+      name: "Kirk Fitzgerald"
+      person_id: "pbp-kirkfitzgerald"
     - department: "design"
-      role: "Assistant to the Costume Designer"
-      name: "Mitchell Bloom"
-      person_id: "81186"
+      role: "Assistant Lighting Designer"
+      name: "Autum Casey"
+      person_id: "pbp-autumcasey"
     - department: "design"
-      role: "Assistant to the Lighting Designer"
-      name: "Paul Palazzo"
-      person_id: "87894"
+      role: "U.K. Associate Video Designer"
+      name: "Owen Visser"
+      person_id: "pbp-owenvisser"
     - department: "design"
-      role: "Assistant to the Lighting Designer"
-      name: "Doreen Tighe"
-      person_id: "24587"
+      role: "Associate Sound Designer"
+      name: "Josh Hummel"
+      person_id: "pbp-joshhummel"
     - department: "design"
-      role: "Assistant Sound Design"
-      name: "Richard Ryan"
-      person_id: "93106"
-    - department: "design"
-      role: "Ms. Buckley's Makeup Design"
-      name: "Justin Henry Forrester"
-      person_id: "pbp-justinhenryforrester"
+      role: "U.S. Associate Set Designer"
+      name: "Jimmy Stubbs"
+      person_id: "pbp-jimmystubbs"
   producers:
     - role: "Producer"
-      name: "LW Entertainment"
-      person_id: "pbp-lwentertainment"
+      name: "The Jamie Lloyd Company"
+      person_id: "pbp-thejamielloydcompany"
+    - role: "Executive Producer"
+      name: "The Jamie Lloyd Company"
+      person_id: "pbp-thejamielloydcompany"
+    - role: "Producer"
+      name: "ATG Entertainment"
+      person_id: "pbp-atgentertainment"
+    - role: "Producer"
+      name: "Michael Harrison"
+      person_id: "78751"
+    - role: "Producer"
+      name: "Lloyd Webber Harrison Musicals"
+      person_id: "pbp-lloydwebberharrisonmusicals"
+    - role: "Producer"
+      name: "Gavin Kalin Productions"
+      person_id: "pbp-gavinkalinproductions"
+    - role: "Co-Producer"
+      name: "Wessex Grove"
+      person_id: "pbp-wessexgrove"
+    - role: "Co-Producer"
+      name: "Christopher Ketner"
+      person_id: "pbp-christopherketner"
+    - role: "Co-Producer"
+      name: "Aleri Entertainment"
+      person_id: "pbp-alerientertainment"
+    - role: "Co-Producer"
+      name: "Sonia Friedman"
+      person_id: "pbp-soniafriedman"
+    - role: "Co-Producer"
+      name: "Roth-Manella Productions"
+      person_id: "pbp-rothmanellaproductions"
+    - role: "Co-Producer"
+      name: "Winkler &amp; Smalberg"
+      person_id: "pbp-winklerampsmalberg"
+    - role: "Co-Producer"
+      name: "Caitlin Clements"
+      person_id: "pbp-caitlinclements"
+    - role: "Co-Producer"
+      name: "42nd.Club"
+      person_id: "pbp-42ndclub"
+    - role: "Co-Producer"
+      name: "Abrams Johnson"
+      person_id: "pbp-abramsjohnson"
+    - role: "Co-Producer"
+      name: "Aron on Broadway"
+      person_id: "pbp-arononbroadway"
+    - role: "Co-Producer"
+      name: "The Array V"
+      person_id: "pbp-thearrayv"
+    - role: "Co-Producer"
+      name: "At Rise Creative"
+      person_id: "pbp-atrisecreative"
+    - role: "Co-Producer"
+      name: "Bad Robot Live"
+      person_id: "pbp-badrobotlive"
+    - role: "Co-Producer"
+      name: "Craig Balsam"
+      person_id: "pbp-craigbalsam"
+    - role: "Co-Producer"
+      name: "Greg Berlanti"
+      person_id: "pbp-gregberlanti"
+    - role: "Co-Producer"
+      name: "Boardman Cannova Productions"
+      person_id: "pbp-boardmancannovaproductions"
+    - role: "Co-Producer"
+      name: "Bob Boyett"
+      person_id: "11941"
+    - role: "Co-Producer"
+      name: "Burnt Umber Productions"
+      person_id: "13526"
+    - role: "Co-Producer"
+      name: "Patrick Catullo"
+      person_id: "pbp-patrickcatullo"
+    - role: "Co-Producer"
+      name: "Crane McGill Trunfio"
+      person_id: "pbp-cranemcgilltrunfio"
+    - role: "Co-Producer"
+      name: "Core Four Productions"
+      person_id: "pbp-corefourproductions"
+    - role: "Co-Producer"
+      name: "Nicole Eisenberg"
+      person_id: "pbp-nicoleeisenberg"
+    - role: "Co-Producer"
+      name: "Mallory Factor &amp; Rupert Gavin"
+      person_id: "pbp-malloryfactoramprupertgavin"
+    - role: "Co-Producer"
+      name: "FJK Productions"
+      person_id: "pbp-fjkproductions"
+    - role: "Co-Producer"
+      name: "Forshaw Turchin"
+      person_id: "pbp-forshawturchin"
+    - role: "Co-Producer"
+      name: "John Gore"
+      person_id: "pbp-johngore"
+    - role: "Co-Producer"
+      name: "Jake Hine"
+      person_id: "pbp-jakehine"
+    - role: "Co-Producer"
+      name: "LAMF Secret Hideout"
+      person_id: "pbp-lamfsecrethideout"
+    - role: "Co-Producer"
+      name: "Jack Lane"
+      person_id: "pbp-jacklane"
+    - role: "Co-Producer"
+      name: "Lang Entertainment Group"
+      person_id: "pbp-langentertainmentgroup"
+    - role: "Co-Producer"
+      name: "Lelli Armstrong"
+      person_id: "pbp-lelliarmstrong"
+    - role: "Co-Producer"
+      name: "Alex Levy"
+      person_id: "pbp-alexlevy"
+    - role: "Co-Producer"
+      name: "Luftig Co. Reade St. Kawana"
+      person_id: "pbp-luftigcoreadestkawana"
+    - role: "Co-Producer"
+      name: "Mary Maggio"
+      person_id: "pbp-marymaggio"
+    - role: "Co-Producer"
+      name: "Jay Marcus"
+      person_id: "pbp-jaymarcus"
+    - role: "Co-Producer"
+      name: "Stephanie P McClelland"
+      person_id: "101159"
+    - role: "Co-Producer"
+      name: "James L Nederlander"
+      person_id: "51770"
+    - role: "Co-Producer"
+      name: "No Guarantees Productions"
+      person_id: "pbp-noguaranteesproductions"
+    - role: "Co-Producer"
+      name: "P3 Productions"
+      person_id: "pbp-p3productions"
+    - role: "Co-Producer"
+      name: "Thomas S. Perakos"
+      person_id: "pbp-thomassperakos"
+    - role: "Co-Producer"
+      name: "Pamela Hurst-Della Pietra &amp; Stephen Della Pietra"
+      person_id: "pbp-pamelahurstdellapietraampstephendellapietra"
+    - role: "Co-Producer"
+      name: "Shari Redstone"
+      person_id: "pbp-shariredstone"
+    - role: "Co-Producer"
+      name: "Regian Davison Buckman"
+      person_id: "pbp-regiandavisonbuckman"
+    - role: "Co-Producer"
+      name: "Sand &amp; Snow Entertainment"
+      person_id: "pbp-sandampsnowentertainment"
+    - role: "Co-Producer"
+      name: "SBK Productions"
+      person_id: "pbp-sbkproductions"
+    - role: "Co-Producer"
+      name: "The Shubert Organization"
+      person_id: "103908"
+    - role: "Co-Producer"
+      name: "Smedes Stern Productions"
+      person_id: "pbp-smedessternproductions"
+    - role: "Co-Producer"
+      name: "Tilted"
+      person_id: "pbp-tilted"
+    - role: "Co-Producer"
+      name: "Willowrow Entertainment"
+      person_id: "pbp-willowrowentertainment"
+    - role: "Co-Producer"
+      name: "Willette &amp; Manny Klausner"
+      person_id: "pbp-willetteampmannyklausner"
+    - role: "\"Sunset Boulevard\" Film Producer"
+      name: "Paramount Pictures Corporation"
+      person_id: "86722"
   crew:
-    - role: "Music Preparation"
-      name: "JoAnn Kane Music Service"
-      person_id: "pbp-joannkanemusicservice"
-    - role: "Music Preparation (NY)"
-      name: "Chelsea Music Services, Inc."
-      person_id: "pbp-chelseamusicservicesinc"
-    - role: "Production Supervisor"
-      name: "Peter Lawrence"
-      person_id: "89290"
-    - role: "Production Stage Manager"
-      name: "Peter Lawrence"
-      person_id: "89290"
-    - role: "Stage Manager"
-      name: "John Brigleb"
-      person_id: "56967"
-    - role: "Stage Manager"
-      name: "Jim Woolley"
-      person_id: "55595"
-    - role: "Stage Manager"
-      name: "Lynda J. Fox"
-      person_id: "pbp-lyndajfox"
-    - role: "Technical Supervisor"
-      name: "Pete Feller"
-      person_id: "88970"
-    - role: "Technical Supervisor"
-      name: "Arthur P Siccardi"
-      person_id: "7224"
-    - role: "Casting"
-      name: "Johnson Liff Associates"
-      person_id: "58990"
+    - role: "Music Copyist"
+      name: "James Turner"
+      person_id: "52235"
     - role: "Dance Captain"
-      name: "Darlene Wilson"
-      person_id: "21300"
+      name: "Giuseppe Bausilio"
+      person_id: "40692"
+    - role: "Assistant Dance Captain"
+      name: "Kristina Garvida Doucette"
+      person_id: "pbp-kristinagarvidadoucette"
+    - role: "Production Stage Manager"
+      name: "Johnny Milani"
+      person_id: "58959"
+    - role: "Stage Manager"
+      name: "Veronica Lee"
+      person_id: "pbp-veronicalee"
+    - role: "Assistant Stage Manager"
+      name: "Brandon Allmon-Jackson"
+      person_id: "pbp-brandonallmonjackson"
+    - role: "Production Props"
+      name: "Matthew Frew"
+      person_id: "pbp-matthewfrew"
+    - role: "Vocal Coach"
+      name: "Mike Ruckles"
+      person_id: "79637"
     - role: "General Manager"
-      name: "Nina Lannan Associates"
-      person_id: "pbp-ninalannanassociates"
+      name: "101 Productions, Ltd."
+      person_id: "pbp-101productionsltd"
+    - role: "General Manager"
+      name: "Jeff Klein"
+      person_id: "54190"
     - role: "Company Manager"
-      name: "Abbie M Strassler"
-      person_id: "521"
-    - role: "Assistant Company Manager"
-      name: "Sean Free"
-      person_id: "99131"
-    - role: "Assistant Company Manager"
-      name: "Robert Marlin"
-      person_id: "94499"
+      name: "Joy Sims"
+      person_id: "pbp-joysims"
+    - role: "Associate Company Manager"
+      name: "Westin Hicks"
+      person_id: "pbp-westinhicks"
     - role: "General Press Representative"
-      name: "Aperture Public Relations"
-      person_id: "pbp-aperturepublicrelations"
-    - role: "Advertising"
-      name: "Serino Coyne"
-      person_id: "pbp-serinocoyne"
-    - role: "Press Associate"
-      name: "John Barlow"
-      person_id: "56842"
+      name: "DKC/O&amp;M"
+      person_id: "pbp-dkcoampm"
+    - role: "Press Representative"
+      name: "Rick Miramontez"
+      person_id: "93343"
+    - role: "Press Representative"
+      name: "Aaron Meier"
+      person_id: "491"
+    - role: "Press Representative"
+      name: "Briana Sanchez"
+      person_id: "pbp-brianasanchez"
+    - role: "Press Representative"
+      name: "Morgan Zysman"
+      person_id: "pbp-morganzysman"
+    - role: "Advertising/Marketing/Digital"
+      name: "AKA"
+      person_id: "pbp-aka"
+    - role: "Production Photographer"
+      name: "Marc Brenner"
+      person_id: "pbp-marcbrenner"
+    - role: "Assistant Dance Captain"
+      name: "Emma Lloyd"
+      person_id: "pbp-emmalloyd"
+    - role: "Camera Captain"
+      name: "Shayna McPherson"
+      person_id: "pbp-shaynamcpherson"
+    - role: "Production Supervisor"
+      name: "Johnny Milani"
+      person_id: "58959"
     - role: "Production Stage Manager"
-      name: "John Brigleb"
-      person_id: "56967"
+      name: "Veronica Lee"
+      person_id: "pbp-veronicalee"
     - role: "Stage Manager"
-      name: "Pamela Singer"
-      person_id: "86685"
-    - role: "Stage Manager"
-      name: "Scott Klier"
-      person_id: "pbp-scottklier"
-    - role: "Stage Manager"
-      name: "Tracy Crum"
-      person_id: "106066"
-    - role: "Dance Captain"
-      name: "Peter Kapetan"
-      person_id: "89261"
+      name: "Matthew Lacey"
+      person_id: "76722"
     - role: "Company Manager"
-      name: "Devin Keudell"
-      person_id: "23202"
-    - role: "Assistant Company Manager"
-      name: "Kristen Coury"
-      person_id: "pbp-kristencoury"
+      name: "Westin Hicks"
+      person_id: "pbp-westinhicks"
+    - role: "Associate Company Manager"
+      name: "Joy Sims"
+      person_id: "pbp-joysims"
+    - role: "Press Representative"
+      name: "Evie Freeman"
+      person_id: "pbp-eviefreeman"
   orchestra:
-    - instrument: "Keyboards (3)"
-      performer: "James May"
-      person_id: "51880"
+    - instrument: "Keyboard"
+      performer: "Fred Lassen"
+      person_id: "36510"
       chair: null
-    - instrument: "Concert Master"
-      performer: "Sanford Allen"
-      person_id: "98568"
+    - instrument: "Keyboard"
+      performer: "Steven Malone"
+      person_id: "101684"
       chair: null
-    - instrument: "Alto Sax, Clarinet, Bass Clarinet"
-      performer: "Andrew Sterman"
-      person_id: "4804"
+    - instrument: "Flute/Clarinet/Alto Sax"
+      performer: "Steven Kenyon"
+      person_id: "101668"
       chair: null
-    - instrument: "Bass Trombone"
-      performer: "Jeffrey Nelson"
-      person_id: "54332"
+    - instrument: "Flute/Clarinet/Bass Clarinet/Alto & Tenor Sax"
+      performer: "Emma Reinhart"
+      person_id: "pbp-emmareinhart"
       chair: null
-    - instrument: "Bass, Electric Bass"
-      performer: "Douglas Romoff"
-      person_id: "25739"
+    - instrument: "Trumpet/Piccolo Trumpet"
+      performer: "Alex Bender"
+      person_id: "2456"
       chair: null
-    - instrument: "Cello (1)"
-      performer: "Francesca Vanasco"
-      person_id: "34920"
+    - instrument: "Trombone/Bass Trombone"
+      performer: "Burt Mason"
+      person_id: "pbp-burtmason"
       chair: null
-    - instrument: "Drums, Percussion"
-      performer: "James Saporito"
-      person_id: "52129"
+    - instrument: "French Horn"
+      performer: "Alana Vegter Gartrell"
+      person_id: "pbp-alanavegtergartrell"
       chair: null
-    - instrument: "Flute, Piccolo, Alto Flute"
-      performer: "M Bernard Phillips"
-      person_id: "70576"
+    - instrument: "French Horn"
+      performer: "Daniel Salera"
+      person_id: "pbp-danielsalera"
       chair: null
-    - instrument: "French Horn (2)"
-      performer: "Steve Zimmerman"
-      person_id: "101612"
+    - instrument: "Drums/Percussion"
+      performer: "Joe Nero"
+      person_id: "56446"
       chair: null
-    - instrument: "French Horn (2)"
-      performer: "Theresa MacDonnell"
-      person_id: "104246"
+    - instrument: "Keyboard"
+      performer: "Adam Rothenberg"
+      person_id: "pbp-adamrothenberg"
       chair: null
-    - instrument: "Guitar"
-      performer: "David Boguslaw"
-      person_id: "21555"
+    - instrument: "Guitars"
+      performer: "Justin Rothberg"
+      person_id: "pbp-justinrothberg"
       chair: null
-    - instrument: "Keyboards (3)"
-      performer: "Robert Gustafson"
-      person_id: "pbp-robertgustafson"
+    - instrument: "Bass"
+      performer: "Peter Donovan"
+      person_id: "89116"
       chair: null
-    - instrument: "Keyboards (3)"
-      performer: "Maggie Torre"
-      person_id: "71657"
+    - instrument: "Violin (Concertmaster)"
+      performer: "Annaliesa Place"
+      person_id: "pbp-annaliesaplace"
       chair: null
-    - instrument: "Tenor Sax, Flute, Clarinet"
-      performer: "Edward Salkin"
-      person_id: "28268"
+    - instrument: "Violin"
+      performer: "Yuko Naito-Gotay"
+      person_id: "pbp-yukonaitogotay"
       chair: null
-    - instrument: "Trumpet, Piccolo Trumpet"
-      performer: "Christian Jaudes"
-      person_id: "17826"
+    - instrument: "Violin"
+      performer: "Sarah Zun"
+      person_id: "pbp-sarahzun"
       chair: null
-    - instrument: "Viola (2)"
-      performer: "Richard Brice"
-      person_id: "92553"
+    - instrument: "Violin/Viola"
+      performer: "Philip Payton"
+      person_id: "pbp-philippayton"
       chair: null
-    - instrument: "Viola (2)"
-      performer: "Henry Kao"
-      person_id: "46212"
+    - instrument: "Viola"
+      performer: "Jocelin Pan"
+      person_id: "pbp-jocelinpan"
       chair: null
-    - instrument: "Violin (7)"
-      performer: "Myra Segal"
-      person_id: "pbp-myrasegal"
+    - instrument: "Cello"
+      performer: "Sarah Hewitt Roth"
+      person_id: "98734"
       chair: null
-    - instrument: "Violin (7)"
-      performer: "Kurt Coble"
-      person_id: "pbp-kurtcoble"
+    - instrument: "Keyboard Programmer"
+      performer: "Stuart Andrews"
+      person_id: "101804"
       chair: null
-    - instrument: "Violin (7)"
-      performer: "Avril Brown"
-      person_id: "pbp-avrilbrown"
+    - instrument: "Keyboard"
+      performer: "Jordan Jones-Reese"
+      person_id: "pbp-jordanjonesreese"
       chair: null
-    - instrument: "Violin (7)"
-      performer: "Kurt Briggs"
-      person_id: "pbp-kurtbriggs"
+    - instrument: "Keyboard"
+      performer: "Kelly Thomas"
+      person_id: "pbp-kellythomas"
       chair: null
-    - instrument: "Violin (7)"
-      performer: "Sylvia D'Avanzo"
-      person_id: "102628"
+    - instrument: "Violin/Viola"
+      performer: "Elizabeth Nielsen"
+      person_id: "pbp-elizabethnielsen"
       chair: null
-    - instrument: "Violin (7)"
-      performer: "Paul Woodiel"
-      person_id: "88100"
-      chair: null
-    - instrument: "Keyboards (3)"
-      performer: "Gregory J Dlugos"
-      person_id: "41981"
-      chair: null
-    - instrument: "Viola (2)"
-      performer: "John Dexter"
-      person_id: "57270"
-      chair: null
-    - instrument: "Violin (7)"
-      performer: "Aaron Stolow"
-      person_id: "pbp-aaronstolow"
-      chair: null
-    - instrument: "Violin (7)"
-      performer: "Sanford Allen"
-      person_id: "98568"
+    - instrument: "Viola"
+      performer: "Todd Low"
+      person_id: "pbp-toddlow"
       chair: null
   replacements:
     - role: "Replacement Performer"
-      name: "Peter Kapetan"
-      person_id: "89261"
-      character: "1st Financeman; 2nd Financeman; Choreographer; Cliff; DeMille's Assistant; Film Actor; Hog Eye; John; Jonesy; Manfred; Morino; Police Chief; Salesman; Sammy; Sheldrake; Young Writer"
+      name: "Giuseppe Bausilio"
+      person_id: "40692"
+      character: "Artie"
     - role: "Replacement Performer"
-      name: "Timothy Shew"
-      person_id: "105103"
-      character: "1st Financeman; Film Actor; Salesman"
+      name: "Rixey Terry"
+      person_id: "pbp-rixeyterry"
+      character: "Artie"
     - role: "Replacement Performer"
-      name: "Jennifer Stetor"
-      person_id: "54609"
-      character: "1st Harem Girl; 1st Masseuse; 2nd Harem Girl; 2nd Masseuse; 3rd Harem Girl (Jean); Astrologer; Beautician; Doctor; Heather; Hedy Lamarr; Joanna; Katherine; Lisa; Mary; Psychiatrist"
+      name: "Brandon LaVar"
+      person_id: "pbp-brandonlavar"
+      character: "Artie; Artie"
     - role: "Replacement Performer"
-      name: "Colleen Sudduth"
-      person_id: "pbp-colleensudduth"
-      character: "1st Harem Girl; 1st Masseuse; 2nd Harem Girl; 2nd Masseuse; 3rd Harem Girl (Jean); Astrologer; Beautician; Doctor; Heather; Hedy Lamarr; Joanna; Katherine; Lisa; Mary; Psychiatrist"
+      name: "Emma Lloyd"
+      person_id: "pbp-emmalloyd"
+      character: "Betty Schaefer"
     - role: "Replacement Performer"
-      name: "Gayle Samuels"
-      person_id: "37851"
-      character: "1st Harem Girl; Beautician"
-    - role: "Replacement Performer"
-      name: "Amy Spanger"
-      person_id: "4439"
-      character: "1st Masseuse; Mary"
-    - role: "Replacement Performer"
-      name: "Jennifer West"
-      person_id: "pbp-jenniferwest"
-      character: "1st Masseuse; Mary; Betty Schaefer"
-    - role: "Replacement Performer"
-      name: "Stephen Breithaupt"
-      person_id: "pbp-stephenbreithaupt"
-      character: "2nd Financeman; Party Guest; Salesman"
-    - role: "Replacement Performer"
-      name: "Angie Schworer"
-      person_id: "5039"
-      character: "3rd Harem Girl (Jean); Beautician; Hedy Lamarr"
-    - role: "Replacement Performer"
-      name: "Jillana Urbina"
-      person_id: "55420"
-      character: "3rd Harem Girl (Jean); Beautician; Hedy Lamarr"
-    - role: "Replacement Performer"
-      name: "Rich Hebert"
-      person_id: "92438"
-      character: "Cecil B. DeMille"
-    - role: "Replacement Performer"
-      name: "Dan O'Grady"
-      person_id: "20717"
-      character: "Choreographer; Salesman"
-    - role: "Replacement Performer"
-      name: "Jim Newman"
-      person_id: "55527"
-      character: "Cliff; Salesman; Young Guard; Artie Green; Cliff; Joe Gillis; Salesman; Young Guard"
-    - role: "Replacement Performer"
-      name: "John Scherer"
-      person_id: "58512"
-      character: "DeMille's Assistant; Salesman; Young Writer; Joe Gillis"
-    - role: "Replacement Performer"
-      name: "Bruce Alan Johnson"
-      person_id: "pbp-brucealanjohnson"
-      character: "DeMille's Assistant; Salesman; Young Writer; Joe Gillis"
-    - role: "Replacement Performer"
-      name: "Jane Bodle"
-      person_id: "52485"
-      character: "Doctor; Lisa; Betty Schaefer"
-    - role: "Replacement Performer"
-      name: "Kristen Behrendt"
-      person_id: "64127"
-      character: "Doctor; Lisa; Betty Schaefer"
-    - role: "Replacement Performer"
-      name: "Larry Small"
-      person_id: "64799"
-      character: "Ensemble; Max von Mayerling"
-    - role: "Replacement Performer"
-      name: "George Kmeck"
-      person_id: "38973"
-      character: "Hog Eye; Max von Mayerling"
-    - role: "Replacement Performer"
-      name: "Jordan Leeds"
-      person_id: "59259"
+      name: "Pierre Marais"
+      person_id: "pbp-pierremarais"
       character: "Joe Gillis"
     - role: "Replacement Performer"
-      name: "Andrew Giordano"
-      person_id: "pbp-andrewgiordano"
-      character: "John; Salesman; Victor Mature"
-    - role: "Replacement Performer"
-      name: "Harvey Evans"
-      person_id: "44563"
-      character: "Jonesy; Salesman; Sammy"
-    - role: "Replacement Performer"
-      name: "James Dybas"
-      person_id: "51437"
-      character: "Jonesy; Salesman; Sammy; Cecil B. DeMille; Manfred; Sheldrake"
-    - role: "Replacement Performer"
-      name: "Danielle Lee Greaves"
-      person_id: "21126"
-      character: "Katherine; Psychiatrist"
-    - role: "Replacement Performer"
-      name: "Dale Hensley"
-      person_id: "20521"
-      character: "Myron"
-    - role: "Replacement Performer"
-      name: "Alicia Irving"
-      person_id: "3530"
+      name: "Rashidra Scott"
+      person_id: "91437"
       character: "Norma Desmond"
     - role: "Replacement Performer"
-      name: "John Hoshko"
-      person_id: "57751"
-      character: "Young Writer; Swing; 1st Financeman; 2nd Financeman; Choreographer; Cliff; DeMille's Assistant; Film Actor; Hog Eye; John; Jonesy; Morino; Police Chief; Salesman; Sammy; Young Writer"
+      name: "Georgia Monroe"
+      person_id: "pbp-georgiamonroe"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "Sebastian Martinez"
+      person_id: "pbp-sebastianmartinez"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "Abby Matsusaka"
+      person_id: "pbp-abbymatsusaka"
+      character: "Young Norma"
+    - role: "Replacement Performer"
+      name: "Justice Moore"
+      person_id: "pbp-justicemoore"
+      character: "Young Norma"
+    - role: "Replacement Performer"
+      name: "Kristina Garvida Doucette"
+      person_id: "pbp-kristinagarvidadoucette"
+      character: "Young Norma"
+    - role: "Replacement Performer"
+      name: "Sydney Jones"
+      person_id: "pbp-sydneyjones"
+      character: "Young Norma"
   guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
@@ -1011,7 +1093,7 @@ awards:
     result: "won"
     recipient: "Jack Knowles"
     recipient_type: "person"
-    person_id: null
+    person_id: "50389"
     productions:
       - "Sunset Boulevard"
     production_ids:
@@ -1026,7 +1108,7 @@ awards:
     result: "nominated"
     recipient: "Nathan Amzi"
     recipient_type: "person"
-    person_id: null
+    person_id: "pbp-nathanamzi"
     productions:
       - "Sunset Boulevard"
     production_ids:
@@ -1041,7 +1123,7 @@ awards:
     result: "nominated"
     recipient: "Joe Ransom"
     recipient_type: "person"
-    person_id: null
+    person_id: "pbp-joeransom"
     productions:
       - "Sunset Boulevard"
     production_ids:
@@ -1056,7 +1138,7 @@ awards:
     result: "nominated"
     recipient: "Adam Fisher"
     recipient_type: "person"
-    person_id: null
+    person_id: "pbp-adamfisher"
     productions:
       - "Sunset Boulevard"
     production_ids:
@@ -1071,7 +1153,7 @@ awards:
     result: "nominated"
     recipient: "Jamie Lloyd"
     recipient_type: "person"
-    person_id: null
+    person_id: "52353"
     productions:
       - "Sunset Boulevard"
     production_ids:
@@ -1086,7 +1168,7 @@ awards:
     result: "nominated"
     recipient: "Nicole Scherzinger"
     recipient_type: "person"
-    person_id: null
+    person_id: "pbp-nicolescherzinger"
     productions:
       - "Sunset Boulevard"
     production_ids:
@@ -1101,7 +1183,7 @@ awards:
     result: "nominated"
     recipient: "Tom Francis"
     recipient_type: "person"
-    person_id: null
+    person_id: "pbp-tomfrancis"
     productions:
       - "Sunset Boulevard"
     production_ids:
@@ -1146,7 +1228,7 @@ awards:
     result: "won"
     recipient: "Nicole Scherzinger"
     recipient_type: "person"
-    person_id: null
+    person_id: "pbp-nicolescherzinger"
     productions:
       - "Sunset Boulevard"
     production_ids:
@@ -1161,7 +1243,7 @@ awards:
     result: "nominated"
     recipient: "Tom Francis"
     recipient_type: "person"
-    person_id: null
+    person_id: "pbp-tomfrancis"
     productions:
       - "Sunset Boulevard"
     production_ids:
@@ -1176,7 +1258,7 @@ awards:
     result: "nominated"
     recipient: "Jamie Lloyd"
     recipient_type: "person"
-    person_id: null
+    person_id: "52353"
     productions:
       - "Sunset Boulevard"
     production_ids:
@@ -1191,7 +1273,7 @@ awards:
     result: "nominated"
     recipient: "Nathan Amzi"
     recipient_type: "person"
-    person_id: null
+    person_id: "pbp-nathanamzi"
     productions:
       - "Sunset Boulevard"
     production_ids:
@@ -1206,7 +1288,7 @@ awards:
     result: "nominated"
     recipient: "Joe Ransom"
     recipient_type: "person"
-    person_id: null
+    person_id: "pbp-joeransom"
     productions:
       - "Sunset Boulevard"
     production_ids:
@@ -1221,7 +1303,7 @@ awards:
     result: "nominated"
     recipient: "Adam Fisher"
     recipient_type: "person"
-    person_id: null
+    person_id: "pbp-adamfisher"
     productions:
       - "Sunset Boulevard"
     production_ids:
@@ -1236,7 +1318,7 @@ awards:
     result: "nominated"
     recipient: "Nicole Scherzinger"
     recipient_type: "person"
-    person_id: null
+    person_id: "pbp-nicolescherzinger"
     productions:
       - "Sunset Boulevard"
     production_ids:
@@ -1266,7 +1348,7 @@ awards:
     result: "won"
     recipient: "Nicole Scherzinger"
     recipient_type: "person"
-    person_id: null
+    person_id: "pbp-nicolescherzinger"
     productions:
       - "Sunset Boulevard"
     production_ids:
@@ -1281,7 +1363,7 @@ awards:
     result: "won"
     recipient: "Tom Francis"
     recipient_type: "person"
-    person_id: null
+    person_id: "pbp-tomfrancis"
     productions:
       - "Sunset Boulevard"
     production_ids:
@@ -1352,37 +1434,29 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| 1st Financeman; Film Actor; Salesman | Rich Hebert |
-| 1st Harem Girl; Beautician | Sandra Allen |
-| 1st Masseuse; Mary | Lauren Kennedy Brady |
-| 2nd Financeman; Party Guest; Salesman | Tom Alan Robbins |
-| 2nd Harem Girl; Beautician | Lada Boder |
-| 2nd Masseuse; Heather | Susan Dawn Carson |
-| 3rd Harem Girl (Jean); Beautician; Hedy Lamarr | Colleen Dunn |
-| Artie Green | Vincent Tumeo |
-| Astrologer; Joanna | Wendy Walter |
-| Betty Schaefer | Alice Ripley |
-| Cecil B. DeMille | Alan Oppenheimer |
-| Choreographer; Salesman | Rick Sparks |
-| Cliff; Salesman; Young Guard | Matthew Dickens |
-| DeMille's Assistant; Salesman; Young Writer | Bryan Batt |
-| Doctor; Lisa | Kim Huber |
-| Hog Eye; Morino; Salesman | Steven Stein Grainger |
-| Joe Gillis | Alan Campbell |
-| John; Salesman; Victor Mature | Mark Morales |
-| Jonesy; Salesman; Sammy | David Eric |
-| Katherine; Psychiatrist | Alicia Irving |
-| Manfred; Myron | Rick Podell |
-| Max von Mayerling | George Hearn |
-| Norma Desmond | Glenn Close |
-| Sheldrake; Police Chief | Sal Mistretta |
-| Unnamed role | Steven Stein Grainger |
-| Unnamed role | Betty Buckley |
-| Unnamed role | Dale Hensley |
-| Unnamed role | Elaine Paige |
-| Unnamed role | John Barrowman |
-| Unnamed role | Jordan Leeds |
-| Unnamed role | Rod Loomis |
+| Artie; Ensemble | Diego Rodriguez |
+| Betty Schaefer | Grace Hodgett Young |
+| Camera Operator; Katherine; Ensemble | Shayna McPherson |
+| DeMille; Stan; Finance Man; Camera Operator; Ensemble | Shavey Brown |
+| Dorothy; Ensemble | Sydney Jones |
+| Finance Man; Frank; Ensemble | Raúl Contreras |
+| Jean; Ensemble | Justice Moore |
+| Joanna; Guard; Ensemble | Cydney Clark |
+| Joe Gillis | Tom Francis |
+| John; Ensemble | Brandon Mel Borkowsky |
+| Lisa; Ensemble | E.J. Hamilton |
+| Mary; Heather; Ensemble | Emma Lloyd |
+| Max Von Mayerling | David Thaxton |
+| Morino; Hog Eye; Ensemble | Jimin Moon |
+| Myron; Jones; Camera Operator; Ensemble | Drew Redington |
+| Nancy; Ensemble | Olivia Lacie Andrews |
+| Norma Desmond | Nicole Scherzinger |
+| Sammy; Ensemble | Pierre Marais |
+| Sheldrake; Ensemble | Tyler Davis |
+| Unnamed role | Jordan Donica |
+| Unnamed role | Pierre Marais |
+| Unnamed role | Sydney Jones |
+| Young Norma; Patsy; Ensemble | Hannah Yun Chamberlain |
 
 Roles are alphabetical; the source does not preserve billing order.
 
@@ -1390,52 +1464,37 @@ Roles are alphabetical; the source does not preserve billing order.
 
 | Character | Performer | Credit |
 | --- | --- | --- |
-| 1st Financeman; 2nd Financeman; Artie Green; Choreographer; Cliff; DeMille's Assistant; Film Actor; Hog Eye; John; Jonesy; Morino; Police Chief; Salesman; Sammy; Young Writer | Darrin Baker | Understudy/Swing |
-| 1st Financeman; 2nd Financeman; Choreographer; Cliff; DeMille's Assistant; Film Actor; Hog Eye; John; Jonesy; Morino; Police Chief; Salesman; Sammy; Sheldrake; Young Writer | Harvey Evans | Understudy/Swing |
-| 1st Harem Girl; 1st Masseuse; 2nd Harem Girl; 2nd Masseuse; 3rd Harem Girl (Jean); Astrologer; Beautician; Doctor; Heather; Hedy Lamarr; Joanna; Katherine; Lisa; Mary; Psychiatrist | Darlene Wilson | Understudy/Swing |
-| 1st Harem Girl; 1st Masseuse; 2nd Harem Girl; 2nd Masseuse; 3rd Harem Girl (Jean); Astrologer; Beautician; Doctor; Heather; Hedy Lamarr; Joanna; Katherine; Lisa; Mary; Psychiatrist | Rosemary Loar | Understudy/Swing |
-| Artie Green; Joe Gillis | Matthew Dickens | Understudy/Swing |
-| Betty Schaefer | Kim Huber | Understudy/Swing |
-| Betty Schaefer | Lauren Kennedy Brady | Understudy/Swing |
-| Cecil B. DeMille; Manfred; Max von Mayerling | Steven Stein Grainger | Understudy/Swing |
-| Cecil B. DeMille; Manfred; Sheldrake | David Eric | Understudy/Swing |
-| Joe Gillis | Bryan Batt | Understudy/Swing |
-| Max von Mayerling | Rich Hebert | Understudy/Swing |
-| Norma Desmond | Susan Dawn Carson | Understudy/Swing |
-| Norma Desmond | Karen Mason | Understudy/Swing |
-| Norma Desmond | Maureen Moore | Understudy/Swing |
+| Betty Schaefer | Olivia Lacie Andrews | Understudy/Swing |
+| Betty Schaefer | Sydney Jones | Understudy/Swing |
+| Joe Gillis | Diego Rodriguez | Understudy/Swing |
+| Joe Gillis | Jimin Moon | Understudy/Swing |
+| Max Von Mayerling | Pierre Marais | Understudy/Swing |
+| Max Von Mayerling | Shavey Brown | Understudy/Swing |
+| Norma Desmond | Caroline Bowman | Understudy/Swing |
+| Norma Desmond | Emma Lloyd | Understudy/Swing |
+| Swing | Giuseppe Bausilio | Understudy/Swing |
+| Swing | Abby Matsusaka | Understudy/Swing |
+| Swing | Brandon LaVar | Understudy/Swing |
+| Swing | Kristina Garvida Doucette | Understudy/Swing |
+| Swing | Maggie Likcani | Understudy/Swing |
+| Swing | Rixey Terry | Understudy/Swing |
 
 ## Cast Replacements
 
 | Character | Performer | Credit |
 | --- | --- | --- |
-| 1st Financeman; 2nd Financeman; Choreographer; Cliff; DeMille's Assistant; Film Actor; Hog Eye; John; Jonesy; Manfred; Morino; Police Chief; Salesman; Sammy; Sheldrake; Young Writer | Peter Kapetan | Replacement Performer |
-| 1st Financeman; Film Actor; Salesman | Timothy Shew | Replacement Performer |
-| 1st Harem Girl; 1st Masseuse; 2nd Harem Girl; 2nd Masseuse; 3rd Harem Girl (Jean); Astrologer; Beautician; Doctor; Heather; Hedy Lamarr; Joanna; Katherine; Lisa; Mary; Psychiatrist | Jennifer Stetor | Replacement Performer |
-| 1st Harem Girl; 1st Masseuse; 2nd Harem Girl; 2nd Masseuse; 3rd Harem Girl (Jean); Astrologer; Beautician; Doctor; Heather; Hedy Lamarr; Joanna; Katherine; Lisa; Mary; Psychiatrist | Colleen Sudduth | Replacement Performer |
-| 1st Harem Girl; Beautician | Gayle Samuels | Replacement Performer |
-| 1st Masseuse; Mary | Amy Spanger | Replacement Performer |
-| 1st Masseuse; Mary; Betty Schaefer | Jennifer West | Replacement Performer |
-| 2nd Financeman; Party Guest; Salesman | Stephen Breithaupt | Replacement Performer |
-| 3rd Harem Girl (Jean); Beautician; Hedy Lamarr | Angie Schworer | Replacement Performer |
-| 3rd Harem Girl (Jean); Beautician; Hedy Lamarr | Jillana Urbina | Replacement Performer |
-| Cecil B. DeMille | Rich Hebert | Replacement Performer |
-| Choreographer; Salesman | Dan O'Grady | Replacement Performer |
-| Cliff; Salesman; Young Guard; Artie Green; Cliff; Joe Gillis; Salesman; Young Guard | Jim Newman | Replacement Performer |
-| DeMille's Assistant; Salesman; Young Writer; Joe Gillis | John Scherer | Replacement Performer |
-| DeMille's Assistant; Salesman; Young Writer; Joe Gillis | Bruce Alan Johnson | Replacement Performer |
-| Doctor; Lisa; Betty Schaefer | Jane Bodle | Replacement Performer |
-| Doctor; Lisa; Betty Schaefer | Kristen Behrendt | Replacement Performer |
-| Ensemble; Max von Mayerling | Larry Small | Replacement Performer |
-| Hog Eye; Max von Mayerling | George Kmeck | Replacement Performer |
-| Joe Gillis | Jordan Leeds | Replacement Performer |
-| John; Salesman; Victor Mature | Andrew Giordano | Replacement Performer |
-| Jonesy; Salesman; Sammy | Harvey Evans | Replacement Performer |
-| Jonesy; Salesman; Sammy; Cecil B. DeMille; Manfred; Sheldrake | James Dybas | Replacement Performer |
-| Katherine; Psychiatrist | Danielle Lee Greaves | Replacement Performer |
-| Myron | Dale Hensley | Replacement Performer |
-| Norma Desmond | Alicia Irving | Replacement Performer |
-| Young Writer; Swing; 1st Financeman; 2nd Financeman; Choreographer; Cliff; DeMille's Assistant; Film Actor; Hog Eye; John; Jonesy; Morino; Police Chief; Salesman; Sammy; Young Writer | John Hoshko | Replacement Performer |
+| Artie | Giuseppe Bausilio | Replacement Performer |
+| Artie | Rixey Terry | Replacement Performer |
+| Artie; Artie | Brandon LaVar | Replacement Performer |
+| Betty Schaefer | Emma Lloyd | Replacement Performer |
+| Joe Gillis | Pierre Marais | Replacement Performer |
+| Norma Desmond | Rashidra Scott | Replacement Performer |
+| Swing | Georgia Monroe | Replacement Performer |
+| Swing | Sebastian Martinez | Replacement Performer |
+| Young Norma | Abby Matsusaka | Replacement Performer |
+| Young Norma | Justice Moore | Replacement Performer |
+| Young Norma | Kristina Garvida Doucette | Replacement Performer |
+| Young Norma | Sydney Jones | Replacement Performer |
 
 ## Guest Appearances
 
@@ -1445,94 +1504,114 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Conductor | Bob Gustafson, James May |
-| Associate Musical Supervisor | Kristen Allen Blodgette |
-| Conductor | Gregory J Dlugos, Kevin Stites, Paul Bogaev |
-| Music Orchestrator | Andrew Lloyd+Webber, David Cullen |
-| Musical Director | David Caddick, Paul Bogaev |
-| Musical Supervisor | David Caddick |
+| Assistant Conductor | Adam Rothenberg, Jordan Jones-Reese, Steven Malone |
+| Assistant Music Director | Steven Malone |
+| Associate Conductor | Adam Rothenberg, Fred Lassen, Steven Malone |
+| Associate Music Director | Fred Lassen |
+| Conductor | Alan Williams, Fred Lassen |
+| Music Director | Alan Williams, Fred Lassen |
+| Music Supervisor | Alan Williams |
+| Orchestrations | Andrew Lloyd+Webber, David Cullen |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
-| Associate Choreographer | Jodi Moccia |
-| Director | Trevor Nunn |
-| Musical Staging | Bob Avian |
+| Choreography | Fabian Aloise |
+| Director | Jamie Lloyd |
+| Marketing Director | Anna Pitera DeVito |
+| U.K. Associate Choreographer | Paris Green |
+| U.K. Associate Director | Rupert Hands |
+| U.K. Casting Director | Stuart Burt |
+| U.S. Associate Choreographer | Ashley Andrews |
+| U.S. Associate Director | Benita de Wit |
+| U.S. Casting Director | Jason Thinger, Jim Carnahan |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
-| Assistant Costume Design | Scott Traugott |
-| Assistant Sound Design | Richard Ryan |
-| Assistant to the Costume Designer | Mitchell Bloom |
-| Assistant to the Lighting Designer | Doreen Tighe, Paul Palazzo |
-| Assistant to the Scenic Designer | Dana Kenn, Dennis Moyes, Keith Gonzales, Randall K Richards, Sarah Lambert |
-| Associate Lighting Design | Vivien Leone |
-| Associate Vari*Lite Designer | Richard Knight |
-| Costume Design | Anthony Powell |
-| Lighting Design | Andrew Bridge |
-| Make-Up Design | Randy Houston Mercer |
-| Ms. Buckley's Makeup Design | Justin Henry Forrester |
-| Ms. Close's Make-up Design | Jean-Luc Russier |
-| Sound Design | Martin Levan |
+| Assistant Lighting Designer | Autum Casey, Kirk Fitzgerald |
+| Associate Lighting Designer | Mitchell Fenton |
+| Associate Sound Designer | Josh Hummel |
+| Hair & Makeup Design | Cheryl V. Thomas |
+| Lighting Design | Jack Knowles |
+| Set & Costume Design | Soutra Gilmour |
+| Sound Design | Adam Fisher |
+| U.K. Associate Costume Designer | Rachel Woodhouse |
+| U.K. Associate Set Designer | Nick Murray |
+| U.K. Associate Video Designer | Owen Visser |
+| U.S. Assistant Costume Designer | Jess Gersz, Natalie Loveland |
+| U.S. Assistant Set Designer | Jimmy Stubbs |
+| U.S. Associate Costume Designer | Ricky Lurie |
+| U.S. Associate Set Designer | Jimmy Stubbs, Wilson Chin |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
-| Producer | LW Entertainment |
+| "Sunset Boulevard" Film Producer | Paramount Pictures Corporation |
+| Co-Producer | 42nd.Club, Abrams Johnson, Aleri Entertainment, Alex Levy, Aron on Broadway, At Rise Creative, Bad Robot Live, Boardman Cannova Productions, Bob Boyett, Burnt Umber Productions, Caitlin Clements, Christopher Ketner, Core Four Productions, Craig Balsam, Crane McGill Trunfio, FJK Productions, Forshaw Turchin, Greg Berlanti, Jack Lane, Jake Hine, James L Nederlander, Jay Marcus, John Gore, LAMF Secret Hideout, Lang Entertainment Group, Lelli Armstrong, Luftig Co. Reade St. Kawana, Mallory Factor &amp; Rupert Gavin, Mary Maggio, Nicole Eisenberg, No Guarantees Productions, P3 Productions, Pamela Hurst-Della Pietra &amp; Stephen Della Pietra, Patrick Catullo, Regian Davison Buckman, Roth-Manella Productions, SBK Productions, Sand &amp; Snow Entertainment, Shari Redstone, Smedes Stern Productions, Sonia Friedman, Stephanie P McClelland, The Array V, The Shubert Organization, Thomas S. Perakos, Tilted, Wessex Grove, Willette &amp; Manny Klausner, Willowrow Entertainment, Winkler &amp; Smalberg |
+| Executive Producer | The Jamie Lloyd Company |
+| Producer | ATG Entertainment, Gavin Kalin Productions, Lloyd Webber Harrison Musicals, Michael Harrison, The Jamie Lloyd Company |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
-| Assistant Company Manager | Kristen Coury, Robert Marlin, Sean Free |
-| Casting | Johnson Liff Associates |
-| Company Manager | Abbie M Strassler, Devin Keudell |
-| Dance Captain | Darlene Wilson, Peter Kapetan |
-| General Manager | Nina Lannan Associates |
-| General Press Representative | Aperture Public Relations |
-| Music Preparation | JoAnn Kane Music Service |
-| Music Preparation (NY) | Chelsea Music Services, Inc. |
-| Press Associate | John Barlow |
-| Production Stage Manager | John Brigleb, Peter Lawrence |
-| Production Supervisor | Peter Lawrence |
-| Stage Manager | Jim Woolley, John Brigleb, Lynda J. Fox, Pamela Singer, Scott Klier, Tracy Crum |
-| Technical Supervisor | Arthur P Siccardi, Pete Feller |
+| Advertising/Marketing/Digital | AKA |
+| Assistant Dance Captain | Emma Lloyd, Kristina Garvida Doucette |
+| Assistant Stage Manager | Brandon Allmon-Jackson |
+| Associate Company Manager | Joy Sims, Westin Hicks |
+| Camera Captain | Shayna McPherson |
+| Company Manager | Joy Sims, Westin Hicks |
+| Dance Captain | Giuseppe Bausilio |
+| General Manager | 101 Productions, Ltd., Jeff Klein |
+| General Press Representative | DKC/O&amp;M |
+| Music Copyist | James Turner |
+| Press Representative | Aaron Meier, Briana Sanchez, Evie Freeman, Morgan Zysman, Rick Miramontez |
+| Production Photographer | Marc Brenner |
+| Production Props | Matthew Frew |
+| Production Stage Manager | Johnny Milani, Veronica Lee |
+| Production Supervisor | Johnny Milani |
+| Stage Manager | Matthew Lacey, Veronica Lee |
+| Vocal Coach | Mike Ruckles |
 
 ## Orchestra
 
 | Role | Person |
 | --- | --- |
-| Alto Sax, Clarinet, Bass Clarinet | Andrew Sterman |
-| Bass Trombone | Jeffrey Nelson |
-| Bass, Electric Bass | Douglas Romoff |
-| Cello (1) | Francesca Vanasco |
-| Concert Master | Sanford Allen |
-| Drums, Percussion | James Saporito |
-| Flute, Piccolo, Alto Flute | M Bernard Phillips |
-| French Horn (2) | Steve Zimmerman, Theresa MacDonnell |
-| Guitar | David Boguslaw |
-| Keyboards (3) | Gregory J Dlugos, James May, Maggie Torre, Robert Gustafson |
-| Tenor Sax, Flute, Clarinet | Edward Salkin |
-| Trumpet, Piccolo Trumpet | Christian Jaudes |
-| Viola (2) | Henry Kao, John Dexter, Richard Brice |
-| Violin (7) | Aaron Stolow, Avril Brown, Kurt Briggs, Kurt Coble, Myra Segal, Paul Woodiel, Sanford Allen, Sylvia D'Avanzo |
+| Bass | Peter Donovan |
+| Cello | Sarah Hewitt Roth |
+| Drums/Percussion | Joe Nero |
+| Flute/Clarinet/Alto Sax | Steven Kenyon |
+| Flute/Clarinet/Bass Clarinet/Alto & Tenor Sax | Emma Reinhart |
+| French Horn | Alana Vegter Gartrell, Daniel Salera |
+| Guitars | Justin Rothberg |
+| Keyboard | Adam Rothenberg, Fred Lassen, Jordan Jones-Reese, Kelly Thomas, Steven Malone |
+| Keyboard Programmer | Stuart Andrews |
+| Trombone/Bass Trombone | Burt Mason |
+| Trumpet/Piccolo Trumpet | Alex Bender |
+| Viola | Jocelin Pan, Todd Low |
+| Violin | Sarah Zun, Yuko Naito-Gotay |
+| Violin (Concertmaster) | Annaliesa Place |
+| Violin/Viola | Elizabeth Nielsen, Philip Payton |
 
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
-| Associate Production Design | Peter David Gould |
-| Based on the film | Billy Wilder |
-| Book | Christopher Hampton, Don Black |
-| Lyrics | Christopher Hampton, Don Black |
+| Associate Music Coordinator | Anja Wood |
+| Based on the Paramount Pictures film directed by | Billy Wilder |
+| Book & Lyrics | Christopher Hampton, Don Black |
+| Intimacy Coordinator | Ann James |
 | Music | Andrew Lloyd+Webber |
-| Production Design | John Napier |
-| Rehearsal Pianist | Beth Williams |
+| Music Coordinator | Michael Aarons |
+| Produced by arrangement with | LW Entertainment |
+| Production Management | Sam Ellis |
+| Technical Supervision | Hudson Theatrical Associates |
+| Video Design & Cinematography | Joe Ransom, Nathan Amzi |
+| Violence Consultant | David Anzuelo |
 
 ## Box Office
 

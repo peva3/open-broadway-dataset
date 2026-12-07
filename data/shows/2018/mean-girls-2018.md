@@ -885,7 +885,7 @@ people:
       person_id: "101874"
     - role: "Producer"
       name: "Sonia Friedman"
-      person_id: "ibdbp-soniafriedman"
+      person_id: "pbp-soniafriedman"
     - role: "Producer"
       name: "Marisa Sechrest"
       person_id: "74265"

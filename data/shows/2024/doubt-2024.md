@@ -30,69 +30,61 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Sister Aloysius"
-      performer: "Cherry Jones"
-      person_id: "17485"
+    - character: "Sister Aloysius Beauvier"
+      performer: "Amy Ryan"
+      person_id: "4427"
       billing: null
       start: null
       end: null
       note: null
     - character: "Unnamed role"
-      performer: "Eileen Atkins"
-      person_id: "28717"
+      performer: "Isabel Keating"
+      person_id: "48910"
       billing: null
       start: null
       end: null
       note: null
-    - character: "Father Flynn"
-      performer: "Brian F O'Byrne"
-      person_id: "12850"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Ron Eldard"
-      person_id: "95618"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Sister James"
-      performer: "Heather Goldenhersh"
-      person_id: "44857"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Jena Malone"
-      person_id: "pbp-jenamalone"
+    - character: "Father Brendan Flynn"
+      performer: "Liev Schreiber"
+      person_id: "67180"
       billing: null
       start: null
       end: null
       note: null
     - character: "Mrs. Muller"
-      performer: "Adriane Lenox"
-      person_id: "1188"
+      performer: "Quincy Tyler Bernstine"
+      person_id: "90601"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sister James"
+      performer: "Zoe Kazan"
+      person_id: "112619"
       billing: null
       start: null
       end: null
       note: null
   understudies:
-    - character: "Sister James"
-      performer: "Nadia Bowers"
-      person_id: "83291"
-      covers: null
-      start: null
-      end: null
     - character: "Mrs. Muller"
-      performer: "Caroline Stefanie Clay"
-      person_id: "14966"
+      performer: "Christiana Clark"
+      person_id: "pbp-christianaclark"
       covers: null
       start: null
       end: null
-    - character: "Father Flynn"
+    - character: "Sister James"
+      performer: "Olivia Cygan"
+      person_id: "pbp-oliviacygan"
+      covers: null
+      start: null
+      end: null
+    - character: "Sister Aloysius Beauvier"
+      performer: "Isabel Keating"
+      person_id: "48910"
+      covers: null
+      start: null
+      end: null
+    - character: "Father Brendan Flynn"
       performer: "Chris McGarry"
       person_id: "17736"
       covers: null
@@ -107,118 +99,141 @@ people:
       person_id: "58311"
     - department: "direction"
       role: "Director"
-      name: "Doug Hughes"
-      person_id: "25587"
+      name: "Scott Ellis"
+      person_id: "98960"
     - department: "direction"
-      role: "Assistant Director"
-      name: "Mark Schneider"
-      person_id: "74792"
+      role: "Interim Artistic Director, Roundabout Theatre Company"
+      name: "Scott Ellis"
+      person_id: "98960"
     - department: "direction"
-      role: "Director of Marketing"
-      name: "Debra Waxman Pilla"
-      person_id: "22749"
+      role: "Associate Director"
+      name: "Adam Coy"
+      person_id: "pbp-adamcoy"
     - department: "direction"
-      role: "Director of Development"
-      name: "Jennifer Zaslow"
-      person_id: "54634"
+      role: "Director of Marketing, Roundabout Theatre Company"
+      name: "Elizabeth Kandel"
+      person_id: "pbp-elizabethkandel"
     - department: "direction"
-      role: "Director of Artistic Development"
-      name: "Paige Evans"
-      person_id: "86564"
+      role: "Director of Development, Roundabout Theatre Company"
+      name: "Lane Hosmer"
+      person_id: "pbp-lanehosmer"
     - department: "direction"
-      role: "Artistic Director"
-      name: "Lynne Meadow"
-      person_id: "70508"
+      role: "Director of Development, Roundabout Theatre Company"
+      name: "Kristen Robinson"
+      person_id: "pbp-kristenrobinson"
     - department: "direction"
-      role: "Director of Artistic Operations"
-      name: "Mandy Greenfield"
-      person_id: "71853"
+      role: "Director of Development, Roundabout Theatre Company"
+      name: "Erin Mooney"
+      person_id: "pbp-erinmooney"
     - department: "direction"
-      role: "Director of Artistic Production"
-      name: "Michael Bush"
-      person_id: "78508"
-    - department: "design"
-      role: "Sound Design"
-      name: "David Van+Tieghem"
-      person_id: "22374"
+      role: "Founding Director, Roundabout Theatre Company"
+      name: "Gene Feist"
+      person_id: "37932"
     - department: "design"
       role: "Costume Design"
-      name: "Catherine Zuber"
-      person_id: "15490"
+      name: "Linda Cho"
+      person_id: "67727"
     - department: "design"
       role: "Lighting Design"
-      name: "Pat Collins"
-      person_id: "86779"
+      name: "Kenneth Posner"
+      person_id: "63422"
     - department: "design"
-      role: "Associate Lighting Design"
-      name: "D M Wood"
-      person_id: "20355"
+      role: "Sound Design"
+      name: "Mikaal Sulaiman"
+      person_id: "pbp-mikaalsulaiman"
     - department: "design"
-      role: "Assistant Sound Design"
-      name: "Walter Trarbach"
-      person_id: "109339"
+      role: "Hair & Wig Design"
+      name: "Charles G LaPointe"
+      person_id: "16325"
+    - department: "design"
+      role: "Makeup Consultant"
+      name: "Kali Taylor"
+      person_id: "pbp-kalitaylor"
+    - department: "design"
+      role: "Associate Set Designer"
+      name: "TJ Greenway"
+      person_id: "pbp-tjgreenway"
+    - department: "design"
+      role: "Associate Set Designer"
+      name: "Richard Jaris"
+      person_id: "92854"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Patrick Bevilacqua"
+      person_id: "87147"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Kirk Fitzgerald"
+      person_id: "pbp-kirkfitzgerald"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Kellen Voss"
+      person_id: "pbp-kellenvoss"
   producers:
-    - role: "Executive Producer"
-      name: "Barry Grove"
-      person_id: "8536"
     - role: "Producer"
-      name: "Carole Shorenstein Hays"
-      person_id: "14881"
-    - role: "Producer"
-      name: "Manhattan+Theatre+Club"
-      person_id: "71863"
-    - role: "Original Producer"
-      name: "Manhattan+Theatre+Club"
-      person_id: "71863"
-    - role: "Producer"
-      name: "Roger Berlind"
-      person_id: "95353"
-    - role: "Producer"
-      name: "Scott Rudin"
-      person_id: "99051"
-    - role: "Executive Producer"
-      name: "Greg Holland"
-      person_id: "41886"
+      name: "Roundabout Theatre Company"
+      person_id: "96436"
+    - role: "Executive Producer, Roundabout Theatre Company"
+      name: "Sydney Beers"
+      person_id: "102516"
   crew:
+    - role: "Casting"
+      name: "Jim Carnahan"
+      person_id: "55454"
+    - role: "Casting"
+      name: "Carrie Gardner"
+      person_id: "15107"
     - role: "Production Manager"
       name: "Aurora Productions"
       person_id: "7773"
     - role: "Production Stage Manager"
       name: "Charles Means"
       person_id: "16737"
-    - role: "Stage Manager"
-      name: "Elizabeth Moloney"
-      person_id: "29683"
-    - role: "Casting"
-      name: "Nancy Piccione"
-      person_id: "83565"
-    - role: "Casting"
-      name: "David Caparelliotis"
-      person_id: "21599"
-    - role: "Dialect Coach"
-      name: "Stephen Gabis"
-      person_id: "101270"
+    - role: "Assistant Stage Manager"
+      name: "Ana M Garcia"
+      person_id: "4466"
+    - role: "Production Properties Supervisor"
+      name: "Andrew Diaz"
+      person_id: "pbp-andrewdiaz"
+    - role: "Vocal Coach"
+      name: "Kate Wilson"
+      person_id: "62142"
     - role: "General Manager"
-      name: "Stuart Thompson Productions"
-      person_id: "101875"
-    - role: "General Manager"
-      name: "James Triner"
-      person_id: "52228"
+      name: "Denise Cooper"
+      person_id: "22954"
     - role: "Company Manager"
-      name: "Bobby Driggers"
-      person_id: "12271"
+      name: "Michael Sheehan"
+      person_id: "79169"
     - role: "General Press Representative"
-      name: "Aperture Public Relations"
-      person_id: "pbp-aperturepublicrelations"
+      name: "Polk &amp; Co."
+      person_id: "pbp-polkampco"
     - role: "Press Representative"
-      name: "Jim Byk"
-      person_id: "55452"
-    - role: "Marketing"
-      name: "TMG - The Marketing Group"
-      person_id: "pbp-tmgthemarketinggroup"
+      name: "Matt Polk"
+      person_id: "76618"
+    - role: "Press Representative"
+      name: "Jessica Johnson"
+      person_id: "pbp-jessicajohnson"
+    - role: "Press Representative"
+      name: "Jeffrey Fauver"
+      person_id: "pbp-jeffreyfauver"
+    - role: "Press Representative"
+      name: "Alana Karpoff"
+      person_id: "1973"
+    - role: "Press Representative"
+      name: "Chaliece Dillon"
+      person_id: "pbp-chaliecedillon"
     - role: "Advertising"
       name: "SpotCo"
       person_id: "pbp-spotco"
+    - role: "Digital Marketing"
+      name: "Situation Interactive"
+      person_id: "100362"
+    - role: "Production Photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
+    - role: "Assistant Stage Manager"
+      name: "Daryl A. Laurenza"
+      person_id: "pbp-darylalaurenza"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -418,13 +433,11 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| Father Flynn | Brian F O'Byrne |
-| Mrs. Muller | Adriane Lenox |
-| Sister Aloysius | Cherry Jones |
-| Sister James | Heather Goldenhersh |
-| Unnamed role | Eileen Atkins |
-| Unnamed role | Ron Eldard |
-| Unnamed role | Jena Malone |
+| Father Brendan Flynn | Liev Schreiber |
+| Mrs. Muller | Quincy Tyler Bernstine |
+| Sister Aloysius Beauvier | Amy Ryan |
+| Sister James | Zoe Kazan |
+| Unnamed role | Isabel Keating |
 
 Roles are alphabetical; the source does not preserve billing order.
 
@@ -432,9 +445,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 | Character | Performer | Credit |
 | --- | --- | --- |
-| Father Flynn | Chris McGarry | Understudy/Swing |
-| Mrs. Muller | Caroline Stefanie Clay | Understudy/Swing |
-| Sister James | Nadia Bowers | Understudy/Swing |
+| Father Brendan Flynn | Chris McGarry | Understudy/Swing |
+| Mrs. Muller | Christiana Clark | Understudy/Swing |
+| Sister Aloysius Beauvier | Isabel Keating | Understudy/Swing |
+| Sister James | Olivia Cygan | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -452,48 +466,51 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Artistic Director | Lynne Meadow |
-| Assistant Director | Mark Schneider |
-| Director | Doug Hughes |
-| Director of Artistic Development | Paige Evans |
-| Director of Artistic Operations | Mandy Greenfield |
-| Director of Artistic Production | Michael Bush |
-| Director of Development | Jennifer Zaslow |
-| Director of Marketing | Debra Waxman Pilla |
+| Associate Director | Adam Coy |
+| Director | Scott Ellis |
+| Director of Development, Roundabout Theatre Company | Erin Mooney, Kristen Robinson, Lane Hosmer |
+| Director of Marketing, Roundabout Theatre Company | Elizabeth Kandel |
+| Founding Director, Roundabout Theatre Company | Gene Feist |
+| Interim Artistic Director, Roundabout Theatre Company | Scott Ellis |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
-| Assistant Sound Design | Walter Trarbach |
-| Associate Lighting Design | D M Wood |
-| Costume Design | Catherine Zuber |
-| Lighting Design | Pat Collins |
-| Sound Design | David Van+Tieghem |
+| Associate Costume Designer | Patrick Bevilacqua |
+| Associate Lighting Designer | Kirk Fitzgerald |
+| Associate Set Designer | Richard Jaris, TJ Greenway |
+| Associate Sound Designer | Kellen Voss |
+| Costume Design | Linda Cho |
+| Hair & Wig Design | Charles G LaPointe |
+| Lighting Design | Kenneth Posner |
+| Makeup Consultant | Kali Taylor |
+| Sound Design | Mikaal Sulaiman |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
-| Executive Producer | Barry Grove, Greg Holland |
-| Original Producer | Manhattan+Theatre+Club |
-| Producer | Carole Shorenstein Hays, Manhattan+Theatre+Club, Roger Berlind, Scott Rudin |
+| Executive Producer, Roundabout Theatre Company | Sydney Beers |
+| Producer | Roundabout Theatre Company |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
 | Advertising | SpotCo |
-| Casting | David Caparelliotis, Nancy Piccione |
-| Company Manager | Bobby Driggers |
-| Dialect Coach | Stephen Gabis |
-| General Manager | James Triner, Stuart Thompson Productions |
-| General Press Representative | Aperture Public Relations |
-| Marketing | TMG - The Marketing Group |
-| Press Representative | Jim Byk |
+| Assistant Stage Manager | Ana M Garcia, Daryl A. Laurenza |
+| Casting | Carrie Gardner, Jim Carnahan |
+| Company Manager | Michael Sheehan |
+| Digital Marketing | Situation Interactive |
+| General Manager | Denise Cooper |
+| General Press Representative | Polk &amp; Co. |
+| Press Representative | Alana Karpoff, Chaliece Dillon, Jeffrey Fauver, Jessica Johnson, Matt Polk |
 | Production Manager | Aurora Productions |
+| Production Photographer | Joan Marcus |
+| Production Properties Supervisor | Andrew Diaz |
 | Production Stage Manager | Charles Means |
-| Stage Manager | Elizabeth Moloney |
+| Vocal Coach | Kate Wilson |
 
 ## Orchestra
 
@@ -503,11 +520,12 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Set Design | Yoshinori Tanakura |
-| Associate Set Design | Eric Renschler |
-| Original Music | David Van+Tieghem |
-| Photographer | Joan Marcus |
-| Set Design | John Lee Beatty |
+| Chief Administrative Officer, Roundabout Theatre Company | Steven Showalter |
+| Chief Advancement Officer, Roundabout Theatre Company | Christopher Nave |
+| Equity, Diversity, Inclusion, and Anti-Racism Consultant | D.A.S.H. Consulting, Elizabeth Williams-Riley, Tammy Bormann, The TLB Collective |
+| President/CEO, Roundabout Theatre Company, In Memoriam | Todd Haimes |
+| Production Videographer | DominiRican Productions, Super Awesome Friends |
+| Set Design | David Rockwell |
 
 ## Box Office
 

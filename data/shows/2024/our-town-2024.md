@@ -30,268 +30,514 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Professor Willard"
-      performer: "Bill Alton"
-      person_id: "11024"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Mr. Greenbough"
-      performer: "Michael Barrett"
-      person_id: "78447"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Constable Warren"
-      performer: "Tom Brennan"
-      person_id: "105308"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Mrs. Gibbs"
-      performer: "Frances Conroy"
-      person_id: "34578"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Wally Webb"
-      performer: "Shane Culkin"
-      person_id: "99473"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Si Crowell"
-      performer: "Christopher Cunningham Jr."
-      person_id: "18049"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Stage Manager"
-      performer: "Spalding Gray"
-      person_id: "100658"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Don Ameche"
-      person_id: "23899"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Mr. Carter"
-      performer: "John Griesemer"
-      person_id: "57590"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Rebecca Gibbs"
-      performer: "Lydia Kelly"
-      person_id: "70296"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Howie Newsome"
-      performer: "William H. Macy"
-      person_id: "pbp-williamhmacy"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Mr. Webb"
-      performer: "Peter Maloney"
-      person_id: "89312"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Mrs. Webb"
-      performer: "Roberta Maxwell"
-      person_id: "95070"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Mrs. Soames"
-      performer: "Mary McCann"
-      person_id: "76078"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Sam Craig"
-      performer: "Rod McLachlan"
-      person_id: "95265"
+      performer: "Jim Parsons"
+      person_id: "55535"
       billing: null
       start: null
       end: null
       note: null
     - character: "Emily Webb"
-      performer: "Penelope Ann Miller"
-      person_id: "88746"
+      performer: "Zoey Deutch"
+      person_id: "pbp-zoeydeutch"
       billing: null
       start: null
       end: null
       note: null
-    - character: "Unnamed role"
-      performer: "Helen Hunt"
-      person_id: "45299"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Joe Stoddard"
-      performer: "William Preston"
-      person_id: "111333"
+    - character: "Mrs. Webb"
+      performer: "Katie Holmes"
+      person_id: "62760"
       billing: null
       start: null
       end: null
       note: null
     - character: "Dr. Gibbs"
-      performer: "James Rebhorn"
-      person_id: "52076"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Mrs. Soames"
-      performer: "Marcell Rosenblatt"
-      person_id: "72107"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Joe Crowell"
-      performer: "Joey Shea"
-      person_id: "56669"
+      performer: "Billy Eugene Jones"
+      person_id: "11507"
       billing: null
       start: null
       end: null
       note: null
     - character: "George Gibbs"
-      performer: "Eric Stoltz"
-      person_id: "31259"
+      performer: "Ephraim Sykes"
+      person_id: "31084"
       billing: null
       start: null
       end: null
       note: null
-    - character: "Unnamed role"
-      performer: "Jason Gedrick"
-      person_id: "pbp-jasongedrick"
+    - character: "Mr. Webb"
+      performer: "Richard Thomas"
+      person_id: "93194"
       billing: null
       start: null
       end: null
       note: null
-    - character: "Farmer McCarty"
-      performer: "Patrick Tovatt"
-      person_id: "87263"
+    - character: "Mrs. Gibbs"
+      performer: "Michelle Wilson"
+      person_id: "79456"
       billing: null
       start: null
       end: null
       note: null
-    - character: "Simon Stimson"
-      performer: "Jeff Weiss"
-      person_id: "54240"
+    - character: "Mrs. Soames"
+      performer: "Julie Halston"
+      person_id: "61182"
       billing: null
       start: null
       end: null
       note: null
-    - character: "Baseball Player; Man in The Auditorium"
-      performer: "Steven E Goldstein"
-      person_id: "101640"
+    - character: "Simon Stimpson"
+      performer: "Donald Webber Jr."
+      person_id: "24399"
       billing: null
       start: null
       end: null
       note: null
-    - character: "Woman in the Balcony"
-      performer: "Marilyn Hamlin"
-      person_id: "73838"
+    - character: "Woman in the Balcony; Townsperson"
+      performer: "Heather Ayers"
+      person_id: "44846"
       billing: null
       start: null
       end: null
       note: null
-    - character: "Lady in the Box"
-      performer: "Katharine Houghton"
-      person_id: "62165"
+    - character: "Lady in the Box; Townsperson"
+      performer: "Willa Bost"
+      person_id: "pbp-willabost"
       billing: null
       start: null
       end: null
       note: null
-    - character: "Baseball Player"
-      performer: "Jordan Lage"
-      person_id: "59258"
+    - character: "Mr. Carter; Man Among The Dead; Townsperson"
+      performer: "Bobby Daye"
+      person_id: "12268"
       billing: null
       start: null
       end: null
       note: null
-    - character: "Baseball Player"
-      performer: "Todd Weeks"
-      person_id: "105259"
+    - character: "Rebecca Gibbs"
+      performer: "Safiya Kaijya Harris"
+      person_id: "pbp-safiyakaijyaharris"
       billing: null
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Sam Craig"
+      performer: "Doron JéPaul"
+      person_id: "pbp-doronjepaul"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Professor Willard"
+      performer: "Shyla Lefner"
+      person_id: "pbp-shylalefner"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Joe Stoddard"
+      performer: "Anthony Michael Lopez"
+      person_id: "pbp-anthonymichaellopez"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Belligerent Person in the Auditorium; Townsperson"
+      performer: "Bryonha Marie"
+      person_id: "pbp-bryonhamarie"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Howie Newsome"
+      performer: "John McGinty"
+      person_id: "58116"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Man Among The Dead; Townsperson"
+      performer: "Kevyn Morrow"
+      person_id: "63734"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Wally Webb"
+      performer: "Hagan Oliveras"
+      person_id: "pbp-haganoliveras"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Townsperson"
+      performer: "Noah Pyzik"
+      person_id: "pbp-noahpyzik"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Woman Among the Dead; Townsperson"
+      performer: "Ephie Aardema Sarnak"
+      person_id: "pbp-ephieaardemasarnak"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Joe Crowell; Si Crowell"
+      performer: "Sky Smith"
+      person_id: "pbp-skysmith"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Constable Warren"
+      performer: "Bill Timoney"
+      person_id: "11306"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Townsperson"
+      performer: "Ricardo Vázquez"
+      person_id: "pbp-ricardovazquez"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Townsperson"
+      performer: "Greg Wood"
+      person_id: "pbp-gregwood"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Onstage Cover; Wally Webb; Joe Crowell/Si Crowell"
+      performer: "Noah Pyzik"
+      person_id: "pbp-noahpyzik"
+      covers: null
+      start: null
+      end: null
+    - character: "Onstage Cover; Howie Newsome; Joe Stoddard; Man Among the Dead"
+      performer: "Ricardo Vázquez"
+      person_id: "pbp-ricardovazquez"
+      covers: null
+      start: null
+      end: null
+    - character: "Offstage Cover; Sam Craig; George Gibbs; Simon Stimson; Mr. Carter/Man Among the Dead; Belligerent Person in the Auditorium"
+      performer: "Matthew Elijah Webb"
+      person_id: "pbp-matthewelijahwebb"
+      covers: null
+      start: null
+      end: null
+    - character: "Offstage Cover; Mr. Webb; Constable Warren; Mr. Carter/Man Among the Dead"
+      performer: "Greg Wood"
+      person_id: "pbp-gregwood"
+      covers: null
+      start: null
+      end: null
+    - character: "Offstage Cover; Rebecca Gibbs; Emily Webb; Lady in the Box; Woman Among the Dead; Woman in the Balcony"
+      performer: "Nimene Sierra Wureh"
+      person_id: "pbp-nimenesierrawureh"
+      covers: null
+      start: null
+      end: null
+    - character: "Mrs. Webb; Mrs. Soames"
+      performer: "Heather Ayers"
+      person_id: "44846"
+      covers: null
+      start: null
+      end: null
+    - character: "Mrs. Gibbs; Professor Willard"
+      performer: "Willa Bost"
+      person_id: "pbp-willabost"
+      covers: null
+      start: null
+      end: null
+    - character: "Simon Stimson; Dr. Gibbs"
+      performer: "Bobby Daye"
+      person_id: "12268"
+      covers: null
+      start: null
+      end: null
+    - character: "George Gibbs"
+      performer: "Doron JéPaul"
+      person_id: "pbp-doronjepaul"
+      covers: null
+      start: null
+      end: null
+    - character: "Stage Manager"
+      performer: "Anthony Michael Lopez"
+      person_id: "pbp-anthonymichaellopez"
+      covers: null
+      start: null
+      end: null
+    - character: "Mrs. Gibbs; Mrs. Webb"
+      performer: "Bryonha Marie"
+      person_id: "pbp-bryonhamarie"
+      covers: null
+      start: null
+      end: null
+    - character: "Stage Manager"
+      performer: "Kevyn Morrow"
+      person_id: "63734"
+      covers: null
+      start: null
+      end: null
+    - character: "Emily Webb"
+      performer: "Ephie Aardema Sarnak"
+      person_id: "pbp-ephieaardemasarnak"
+      covers: null
+      start: null
+      end: null
+    - character: "Mr. Webb"
+      performer: "Bill Timoney"
+      person_id: "11306"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
-    - department: "music"
-      role: "Musical Director"
-      name: "Michael Barrett"
-      person_id: "78447"
     - department: "writing"
-      role: "Writer"
+      role: "Playwright"
       name: "Thornton Wilder"
       person_id: "104851"
     - department: "direction"
       role: "Director"
-      name: "Gregory Mosher"
-      person_id: "41996"
+      name: "Kenny Leon"
+      person_id: "63500"
     - department: "direction"
-      role: "LCT Artistic Director"
-      name: "Gregory Mosher"
-      person_id: "41996"
+      role: "Associate Director"
+      name: "Stephanie Rolland"
+      person_id: "pbp-stephanierolland"
     - department: "design"
       role: "Scenic Design"
-      name: "Douglas Stein"
-      person_id: "25750"
+      name: "Beowulf Boritt"
+      person_id: "9520"
     - department: "design"
       role: "Costume Design"
-      name: "Jane Greenwood"
-      person_id: "52592"
+      name: "Dede Ayite"
+      person_id: "22756"
     - department: "design"
       role: "Lighting Design"
-      name: "Kevin Rigdon"
-      person_id: "63705"
+      name: "Allen Lee Hughes"
+      person_id: "3786"
+    - department: "design"
+      role: "Sound Design"
+      name: "Justin Ellington"
+      person_id: "61568"
+    - department: "design"
+      role: "Hair, Wig and Makeup Design"
+      name: "J Jared Janas"
+      person_id: "49556"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "Alexis Distler"
+      person_id: "2804"
+    - department: "design"
+      role: "Assistant Scenic Designer"
+      name: "Jessica Alexandra Cancino"
+      person_id: "pbp-jessicaalexandracancino"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Raphael Regan"
+      person_id: "pbp-raphaelregan"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Audrey Petersen"
+      person_id: "pbp-audreypetersen"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Joshua Benghiat"
+      person_id: "pbp-joshuabenghiat"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Emmanuel Delgado"
+      person_id: "pbp-emmanueldelgado"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Beth Lake"
+      person_id: "pbp-bethlake"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Alex Brock"
+      person_id: "pbp-alexbrock"
+    - department: "design"
+      role: "Assistant Hair, Makeup & Wig Designer"
+      name: "Cassie Williams"
+      person_id: "pbp-cassiewilliams"
   producers:
     - role: "Producer"
-      name: "Lincoln Center Theater"
-      person_id: "pbp-lincolncentertheater"
-    - role: "LCT Executive Producer"
-      name: "Bernard Gersten"
-      person_id: "9601"
+      name: "Kenny Leon"
+      person_id: "63500"
+    - role: "Producer"
+      name: "Jeffrey Richards"
+      person_id: "54338"
+    - role: "Producer"
+      name: "Sams Entertainment"
+      person_id: "pbp-samsentertainment"
+    - role: "Producer"
+      name: "Louise L. Gund"
+      person_id: "pbp-louiselgund"
+    - role: "Producer"
+      name: "Eric Falkenstein"
+      person_id: "pbp-ericfalkenstein"
+    - role: "Producer"
+      name: "Suzanne Grant"
+      person_id: "pbp-suzannegrant"
+    - role: "Producer"
+      name: "Patty Baker"
+      person_id: "pbp-pattybaker"
+    - role: "Producer"
+      name: "Daryl Roth/Tom Tuft"
+      person_id: "pbp-darylrothtomtuft"
+    - role: "Producer"
+      name: "Ronald Frankel"
+      person_id: "pbp-ronaldfrankel"
+    - role: "Producer"
+      name: "Rebecca Gold"
+      person_id: "91869"
+    - role: "Producer"
+      name: "Gabrielle Palitz"
+      person_id: "pbp-gabriellepalitz"
+    - role: "Producer"
+      name: "Brunish-Rooney-Hui/Laura Little"
+      person_id: "pbp-brunishrooneyhuilauralittle"
+    - role: "Producer"
+      name: "John Gore Organization"
+      person_id: "pbp-johngoreorganization"
+    - role: "Producer"
+      name: "Thom and Karen Lauzon"
+      person_id: "pbp-thomandkarenlauzon"
+    - role: "Producer"
+      name: "Pamela Hurst-Della Pietra &amp; Stephen Della Pietra"
+      person_id: "pbp-pamelahurstdellapietraampstephendellapietra"
+    - role: "Producer"
+      name: "Score 3 Partners"
+      person_id: "pbp-score3partners"
+    - role: "Producer"
+      name: "Secret Hideout"
+      person_id: "pbp-secrethideout"
+    - role: "Producer"
+      name: "David S. Stone"
+      person_id: "pbp-davidsstone"
+    - role: "Producer"
+      name: "Craig Balsam"
+      person_id: "pbp-craigbalsam"
+    - role: "Producer"
+      name: "Caiola Productions"
+      person_id: "pbp-caiolaproductions"
+    - role: "Producer"
+      name: "Concord Theatricals"
+      person_id: "pbp-concordtheatricals"
+    - role: "Producer"
+      name: "Melissa &amp; Bradford Coolidge"
+      person_id: "pbp-melissaampbradfordcoolidge"
+    - role: "Producer"
+      name: "Irene Gandy"
+      person_id: "48451"
+    - role: "Producer"
+      name: "Willette &amp; Manny Klausner"
+      person_id: "pbp-willetteampmannyklausner"
+    - role: "Producer"
+      name: "Andrew Marderian-Davis"
+      person_id: "pbp-andrewmarderiandavis"
+    - role: "Producer"
+      name: "Ellen Susman"
+      person_id: "pbp-ellensusman"
+    - role: "Producer"
+      name: "Leslie Rainbolt"
+      person_id: "pbp-leslierainbolt"
+    - role: "Producer"
+      name: "Steven Toll &amp; Randy Jones Toll"
+      person_id: "pbp-steventollamprandyjonestoll"
+    - role: "Producer"
+      name: "James S. Levine"
+      person_id: "pbp-jamesslevine"
+    - role: "Producer"
+      name: "Hank &amp; Kara Steinberg"
+      person_id: "pbp-hankampkarasteinberg"
+    - role: "Producer"
+      name: "Alexander \"Sandy\" Marshall"
+      person_id: "pbp-alexandersandymarshall"
+    - role: "Producer"
+      name: "Ken &amp; Rande Greiner/David Schwartz &amp; Trudy Zohn"
+      person_id: "pbp-kenamprandegreinerdavidschwartzamptrudyzohn"
+    - role: "Producer"
+      name: "Patrick W. Jones"
+      person_id: "pbp-patrickwjones"
+    - role: "Producer"
+      name: "Maia Kayla Glasman"
+      person_id: "pbp-maiakaylaglasman"
+    - role: "Producer"
+      name: "Brandon J. Schwartz"
+      person_id: "pbp-brandonjschwartz"
+    - role: "Producer"
+      name: "The Shubert Organization"
+      person_id: "103908"
   crew:
+    - role: "Casting"
+      name: "Jim Carnahan"
+      person_id: "55454"
+    - role: "Casting"
+      name: "Liz Fraser"
+      person_id: "pbp-lizfraser"
     - role: "Production Stage Manager"
-      name: "Michael Ritchie"
-      person_id: "79112"
+      name: "Kamra A. Jacobs"
+      person_id: "pbp-kamraajacobs"
     - role: "Stage Manager"
-      name: "Gary Natoli"
-      person_id: "37752"
+      name: "Benjamin E.C. Pfister"
+      person_id: "pbp-benjaminecpfister"
+    - role: "Production Props"
+      name: "Lauren Page Russell"
+      person_id: "pbp-laurenpagerussell"
+    - role: "Vocal Coach"
+      name: "Kate Wilson"
+      person_id: "62142"
+    - role: "General Manager"
+      name: "RCI Theatricals"
+      person_id: "90812"
+    - role: "General Manager"
+      name: "Kevin Greene"
+      person_id: "63641"
+    - role: "Assistant General Manager"
+      name: "Christian Palomares"
+      person_id: "pbp-christianpalomares"
+    - role: "Company Manager"
+      name: "Mike McLinden"
+      person_id: "pbp-mikemclinden"
+    - role: "Assistant Company Manager"
+      name: "Nolan Boggess"
+      person_id: "pbp-nolanboggess"
+    - role: "General Press Representative"
+      name: "Polk &amp; Co."
+      person_id: "pbp-polkampco"
     - role: "Press Representative"
-      name: "Merle Debuskey"
-      person_id: "78261"
+      name: "Matt Polk"
+      person_id: "76618"
     - role: "Press Representative"
-      name: "William Schelble"
-      person_id: "111459"
+      name: "Alana Karpoff"
+      person_id: "1973"
+    - role: "Press Representative"
+      name: "Lilly Claar"
+      person_id: "pbp-lillyclaar"
+    - role: "Press Representative"
+      name: "Nina Chae-Gordon"
+      person_id: "pbp-ninachaegordon"
+    - role: "Advertising"
+      name: "AKA"
+      person_id: "pbp-aka"
+    - role: "Digital Marketing"
+      name: "Situation Interactive"
+      person_id: "100362"
+    - role: "Production Photographer"
+      name: "Daniel Rader"
+      person_id: "pbp-danielrader"
+    - role: "Company Manager"
+      name: "Bruce Klinger"
+      person_id: "13200"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -434,7 +680,7 @@ awards:
     result: "won"
     recipient: "Dede Ayite"
     recipient_type: "person"
-    person_id: null
+    person_id: "22756"
     productions:
       - "Our Town"
     production_ids:
@@ -449,7 +695,7 @@ awards:
     result: "nominated"
     recipient: "Ephraim Sykes"
     recipient_type: "person"
-    person_id: null
+    person_id: "31084"
     productions:
       - "Our Town"
     production_ids:
@@ -463,12 +709,10 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-wikipedia-match"
   - "discovered-from-box-office"
 gaps:
   - "Preview start is known but the number of previews is not recorded."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -526,42 +770,53 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| Baseball Player | Todd Weeks |
-| Baseball Player | Jordan Lage |
-| Baseball Player; Man in The Auditorium | Steven E Goldstein |
-| Constable Warren | Tom Brennan |
-| Dr. Gibbs | James Rebhorn |
-| Emily Webb | Penelope Ann Miller |
-| Farmer McCarty | Patrick Tovatt |
-| George Gibbs | Eric Stoltz |
-| Howie Newsome | William H. Macy |
-| Joe Crowell | Joey Shea |
-| Joe Stoddard | William Preston |
-| Lady in the Box | Katharine Houghton |
-| Mr. Carter | John Griesemer |
-| Mr. Greenbough | Michael Barrett |
-| Mr. Webb | Peter Maloney |
-| Mrs. Gibbs | Frances Conroy |
-| Mrs. Soames | Marcell Rosenblatt |
-| Mrs. Soames | Mary McCann |
-| Mrs. Webb | Roberta Maxwell |
-| Professor Willard | Bill Alton |
-| Rebecca Gibbs | Lydia Kelly |
-| Sam Craig | Rod McLachlan |
-| Si Crowell | Christopher Cunningham Jr. |
-| Simon Stimson | Jeff Weiss |
-| Stage Manager | Spalding Gray |
-| Unnamed role | Don Ameche |
-| Unnamed role | Helen Hunt |
-| Unnamed role | Jason Gedrick |
-| Wally Webb | Shane Culkin |
-| Woman in the Balcony | Marilyn Hamlin |
+| Belligerent Person in the Auditorium; Townsperson | Bryonha Marie |
+| Constable Warren | Bill Timoney |
+| Dr. Gibbs | Billy Eugene Jones |
+| Emily Webb | Zoey Deutch |
+| George Gibbs | Ephraim Sykes |
+| Howie Newsome | John McGinty |
+| Joe Crowell; Si Crowell | Sky Smith |
+| Joe Stoddard | Anthony Michael Lopez |
+| Lady in the Box; Townsperson | Willa Bost |
+| Man Among The Dead; Townsperson | Kevyn Morrow |
+| Mr. Carter; Man Among The Dead; Townsperson | Bobby Daye |
+| Mr. Webb | Richard Thomas |
+| Mrs. Gibbs | Michelle Wilson |
+| Mrs. Soames | Julie Halston |
+| Mrs. Webb | Katie Holmes |
+| Professor Willard | Shyla Lefner |
+| Rebecca Gibbs | Safiya Kaijya Harris |
+| Sam Craig | Doron JéPaul |
+| Simon Stimpson | Donald Webber Jr. |
+| Stage Manager | Jim Parsons |
+| Townsperson | Greg Wood |
+| Townsperson | Noah Pyzik |
+| Townsperson | Ricardo Vázquez |
+| Wally Webb | Hagan Oliveras |
+| Woman Among the Dead; Townsperson | Ephie Aardema Sarnak |
+| Woman in the Balcony; Townsperson | Heather Ayers |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Emily Webb | Ephie Aardema Sarnak | Understudy/Swing |
+| George Gibbs | Doron JéPaul | Understudy/Swing |
+| Mr. Webb | Bill Timoney | Understudy/Swing |
+| Mrs. Gibbs; Mrs. Webb | Bryonha Marie | Understudy/Swing |
+| Mrs. Gibbs; Professor Willard | Willa Bost | Understudy/Swing |
+| Mrs. Webb; Mrs. Soames | Heather Ayers | Understudy/Swing |
+| Offstage Cover; Mr. Webb; Constable Warren; Mr. Carter/Man Among the Dead | Greg Wood | Understudy/Swing |
+| Offstage Cover; Rebecca Gibbs; Emily Webb; Lady in the Box; Woman Among the Dead; Woman in the Balcony | Nimene Sierra Wureh | Understudy/Swing |
+| Offstage Cover; Sam Craig; George Gibbs; Simon Stimson; Mr. Carter/Man Among the Dead; Belligerent Person in the Auditorium | Matthew Elijah Webb | Understudy/Swing |
+| Onstage Cover; Howie Newsome; Joe Stoddard; Man Among the Dead | Ricardo Vázquez | Understudy/Swing |
+| Onstage Cover; Wally Webb; Joe Crowell/Si Crowell | Noah Pyzik | Understudy/Swing |
+| Simon Stimson; Dr. Gibbs | Bobby Daye | Understudy/Swing |
+| Stage Manager | Kevyn Morrow | Understudy/Swing |
+| Stage Manager | Anthony Michael Lopez | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -573,39 +828,57 @@ No guest appearances recorded.
 
 ## Music
 
-| Role | Person |
-| --- | --- |
-| Musical Director | Michael Barrett |
+No music credits recorded.
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
-| Director | Gregory Mosher |
-| LCT Artistic Director | Gregory Mosher |
+| Associate Director | Stephanie Rolland |
+| Director | Kenny Leon |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
-| Costume Design | Jane Greenwood |
-| Lighting Design | Kevin Rigdon |
-| Scenic Design | Douglas Stein |
+| Assistant Costume Designer | Audrey Petersen |
+| Assistant Hair, Makeup & Wig Designer | Cassie Williams |
+| Assistant Lighting Designer | Emmanuel Delgado |
+| Assistant Scenic Designer | Jessica Alexandra Cancino |
+| Associate Costume Designer | Raphael Regan |
+| Associate Lighting Designer | Joshua Benghiat |
+| Associate Scenic Designer | Alexis Distler |
+| Associate Sound Designer | Alex Brock, Beth Lake |
+| Costume Design | Dede Ayite |
+| Hair, Wig and Makeup Design | J Jared Janas |
+| Lighting Design | Allen Lee Hughes |
+| Scenic Design | Beowulf Boritt |
+| Sound Design | Justin Ellington |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
-| LCT Executive Producer | Bernard Gersten |
-| Producer | Lincoln Center Theater |
+| Producer | Alexander "Sandy" Marshall, Andrew Marderian-Davis, Brandon J. Schwartz, Brunish-Rooney-Hui/Laura Little, Caiola Productions, Concord Theatricals, Craig Balsam, Daryl Roth/Tom Tuft, David S. Stone, Ellen Susman, Eric Falkenstein, Gabrielle Palitz, Hank &amp; Kara Steinberg, Irene Gandy, James S. Levine, Jeffrey Richards, John Gore Organization, Ken &amp; Rande Greiner/David Schwartz &amp; Trudy Zohn, Kenny Leon, Leslie Rainbolt, Louise L. Gund, Maia Kayla Glasman, Melissa &amp; Bradford Coolidge, Pamela Hurst-Della Pietra &amp; Stephen Della Pietra, Patrick W. Jones, Patty Baker, Rebecca Gold, Ronald Frankel, Sams Entertainment, Score 3 Partners, Secret Hideout, Steven Toll &amp; Randy Jones Toll, Suzanne Grant, The Shubert Organization, Thom and Karen Lauzon, Willette &amp; Manny Klausner |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
-| Press Representative | Merle Debuskey, William Schelble |
-| Production Stage Manager | Michael Ritchie |
-| Stage Manager | Gary Natoli |
+| Advertising | AKA |
+| Assistant Company Manager | Nolan Boggess |
+| Assistant General Manager | Christian Palomares |
+| Casting | Jim Carnahan, Liz Fraser |
+| Company Manager | Bruce Klinger, Mike McLinden |
+| Digital Marketing | Situation Interactive |
+| General Manager | Kevin Greene, RCI Theatricals |
+| General Press Representative | Polk &amp; Co. |
+| Press Representative | Alana Karpoff, Lilly Claar, Matt Polk, Nina Chae-Gordon |
+| Production Photographer | Daniel Rader |
+| Production Props | Lauren Page Russell |
+| Production Stage Manager | Kamra A. Jacobs |
+| Stage Manager | Benjamin E.C. Pfister |
+| Vocal Coach | Kate Wilson |
 
 ## Orchestra
 
@@ -613,7 +886,10 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-No other credits credits recorded.
+| Role | Person |
+| --- | --- |
+| Content and Community | Super Awesome Friends |
+| Technical Supervision | Hudson Theatrical Associates |
 
 ## Box Office
 
@@ -657,14 +933,13 @@ May 7, 1901. Life has begun in Grover’s Corners, New Hampshire. Milk is being 
 ## Data Gaps
 
 - Preview start is known but the number of previews is not recorded.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - This run was discovered from weekly box-office reports, not the seed dataset; credits, awards and opening-night details still need verification.
 - The closing date is the last week with a box-office report, not a verified closing date.
 
-Flags: `no-understudies`, `no-wikipedia-match`, `discovered-from-box-office`
+Flags: `no-wikipedia-match`, `discovered-from-box-office`
 
 ## Sources
 

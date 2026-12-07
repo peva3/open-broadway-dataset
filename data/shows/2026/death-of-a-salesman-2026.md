@@ -31,360 +31,371 @@ venues:
 people:
   cast:
     - character: "Willy Loman"
-      performer: "Brian Dennehy"
-      person_id: "12837"
+      performer: "Nathan Lane"
+      person_id: "83930"
       billing: null
       start: null
       end: null
       note: null
     - character: "Linda"
-      performer: "Elizabeth Franz"
-      person_id: "29570"
+      performer: "Laurie Metcalf"
+      person_id: "65196"
       billing: null
       start: null
       end: null
       note: null
     - character: "Biff"
-      performer: "Kevin Anderson"
-      person_id: "63581"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Ron Eldard"
-      person_id: "95618"
+      performer: "Christopher Abbott"
+      person_id: "17999"
       billing: null
       start: null
       end: null
       note: null
     - character: "Happy"
-      performer: "Ted Koch"
-      person_id: "103232"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Charley"
-      performer: "Howard Witt"
-      person_id: "47571"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Philip LeStrange"
-      person_id: "89768"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Letta"
-      performer: "Chelsea Altman"
-      person_id: "17457"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Laura Moss"
-      person_id: "pbp-lauramoss"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "The Woman"
-      performer: "Kate Buddeke"
-      person_id: "62000"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Jenny"
-      performer: "Barbara Eda Young"
-      person_id: "8204"
+      performer: "Ben Ahlers"
+      person_id: "pbp-benahlers"
       billing: null
       start: null
       end: null
       note: null
     - character: "Uncle Ben"
-      performer: "Allen Hamilton"
-      person_id: "3772"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Robert Breuler"
-      person_id: "93796"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Stanley"
-      performer: "Kent Klineman"
-      person_id: "63523"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Miss Forsythe"
-      performer: "Stephanie March"
-      person_id: "101154"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Kathryn Layng"
-      person_id: "62649"
+      performer: "Jonathan Cake"
+      person_id: "59110"
       billing: null
       start: null
       end: null
       note: null
     - character: "Howard Wagner"
-      performer: "Steve Pickering"
-      person_id: "101568"
+      performer: "John Drea"
+      person_id: "pbp-johndrea"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Charley"
+      performer: "K Todd Freeman"
+      person_id: "61666"
       billing: null
       start: null
       end: null
       note: null
     - character: "Bernard"
-      performer: "Richard Thompson"
-      person_id: "93195"
+      performer: "Michael Benjamin Washington"
+      person_id: "78459"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Young Biff"
+      performer: "Joaquin Consuelos"
+      person_id: "pbp-joaquinconsuelos"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Young Bernard"
+      performer: "Karl Green"
+      person_id: "pbp-karlgreen"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Woman"
+      performer: "Tasha Lawrence"
+      person_id: "103105"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Letta"
+      performer: "Mary Neely"
+      person_id: "pbp-maryneely"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Miss Forsythe"
+      performer: "Katherine Romans"
+      person_id: "pbp-katherineromans"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Young Happy"
+      performer: "Jake Termine"
+      person_id: "pbp-jaketermine"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Stanley"
+      performer: "Jake Silbermann"
+      person_id: "51104"
       billing: null
       start: null
       end: null
       note: null
   understudies:
-    - character: "Linda"
-      performer: "Barbara Eda Young"
-      person_id: "8204"
-      covers: null
-      start: null
-      end: null
-    - character: "Bernard; Happy; Stanley"
-      performer: "Steve Cell"
-      person_id: "101495"
-      covers: null
-      start: null
-      end: null
-    - character: "Jenny; Letta; Miss Forsythe; The Woman"
-      performer: "Nina Landey"
-      person_id: "84946"
-      covers: null
-      start: null
-      end: null
-    - character: "Charley; Uncle Ben"
-      performer: "Philip LeStrange"
-      person_id: "89768"
-      covers: null
-      start: null
-      end: null
     - character: "Biff; Happy"
-      performer: "David Mogentale"
-      person_id: "22073"
+      performer: "Jack Falahee"
+      person_id: "pbp-jackfalahee"
       covers: null
       start: null
       end: null
-    - character: "Howard Wagner"
-      performer: "Kent Klineman"
-      person_id: "63523"
+    - character: "Letta; The Woman"
+      performer: "Alexis Bronkovic"
+      person_id: "pbp-alexisbronkovic"
+      covers: null
+      start: null
+      end: null
+    - character: "Willy Loman"
+      performer: "Jonathan Cake"
+      person_id: "59110"
+      covers: null
+      start: null
+      end: null
+    - character: "Young Bernard; Bernard"
+      performer: "Aidan Cazeau"
+      person_id: "pbp-aidancazeau"
+      covers: null
+      start: null
+      end: null
+    - character: "Uncle Ben; Stanley"
+      performer: "Brendan Donaldson"
+      person_id: "pbp-brendandonaldson"
+      covers: null
+      start: null
+      end: null
+    - character: "Charley"
+      performer: "Erik Kilpatrick"
+      person_id: "pbp-erikkilpatrick"
+      covers: null
+      start: null
+      end: null
+    - character: "Miss Forsythe"
+      performer: "Mary Neely"
+      person_id: "pbp-maryneely"
+      covers: null
+      start: null
+      end: null
+    - character: "Young Biff; Young Happy"
+      performer: "Charlie Niccolini"
+      person_id: "pbp-charlieniccolini"
+      covers: null
+      start: null
+      end: null
+    - character: "Biff; Happy; Howard Wagner"
+      performer: "Jake Silbermann"
+      person_id: "51104"
       covers: null
       start: null
       end: null
   swings: []
   standbys: []
   creative:
-    - department: "music"
-      role: "Composer"
-      name: "Richard Woodbury"
-      person_id: "93270"
     - department: "writing"
       role: "Playwright"
       name: "Arthur Miller"
       person_id: "7189"
-    - department: "writing"
-      role: "Dramaturg"
-      name: "Tom Creamer"
-      person_id: "105341"
     - department: "direction"
       role: "Director"
-      name: "Robert Falls"
-      person_id: "94085"
+      name: "Joe Mantello"
+      person_id: "56401"
     - department: "direction"
-      role: "Goodman Theatre Artistic Director"
-      name: "Robert Falls"
-      person_id: "94085"
+      role: "Associate Director"
+      name: "Lily Dyble"
+      person_id: "pbp-lilydyble"
     - department: "direction"
-      role: "Jujamcyn Theaters Producing Director"
-      name: "Paul Libin"
-      person_id: "87782"
+      role: "Movement Director"
+      name: "Sasha Milavic Davies"
+      person_id: "pbp-sashamilavicdavies"
     - department: "direction"
-      role: "Jujamcyn Theaters Artistic Director"
-      name: "Jack Viertel"
-      person_id: "50719"
+      role: "Fight Director"
+      name: "Unkledave's Fight House"
+      person_id: "106441"
     - department: "direction"
-      role: "Goodman Theatre Executive Director"
-      name: "Roche E. Schulfer"
-      person_id: "pbp-rocheeschulfer"
-    - department: "direction"
-      role: "Roundabout Artistic Director"
-      name: "Todd Haimes"
-      person_id: "105230"
-    - department: "direction"
-      role: "Roundabout Managing Director"
-      name: "Ellen Richard"
-      person_id: "29995"
-    - department: "direction"
-      role: "Roundabout Executive Director of External Affairs"
-      name: "Julia C Levy"
-      person_id: "60922"
-    - department: "direction"
-      role: "Roundabout Founding Director"
-      name: "Gene Feist"
-      person_id: "37932"
-    - department: "design"
-      role: "Sound Design"
-      name: "Richard Woodbury"
-      person_id: "93270"
+      role: "Marketing Director"
+      name: "Anna Pitera DeVito"
+      person_id: "pbp-annapiteradevito"
     - department: "design"
       role: "Scenic Design"
-      name: "Mark Wendland"
-      person_id: "74837"
+      name: "Chloe Lamford"
+      person_id: "17648"
     - department: "design"
       role: "Costume Design"
-      name: "Birgit Rattenborg Wise"
-      person_id: "11659"
+      name: "Rudy Mance"
+      person_id: "pbp-rudymance"
     - department: "design"
       role: "Lighting Design"
-      name: "Michael S Philippi"
-      person_id: "79138"
+      name: "Jack Knowles"
+      person_id: "50389"
     - department: "design"
-      role: "Assistant Scenic Design"
-      name: "Jane Mancini"
-      person_id: "52672"
+      role: "Sound Design"
+      name: "Mikaal Sulaiman"
+      person_id: "pbp-mikaalsulaiman"
     - department: "design"
-      role: "Assistant Scenic Design"
-      name: "Paula Sjoblom"
-      person_id: "pbp-paulasjoblom"
+      role: "Hair & Wig Design"
+      name: "Robert Pickens"
+      person_id: "pbp-robertpickens"
     - department: "design"
-      role: "Assistant Costume Design"
-      name: "Elea Crowther"
-      person_id: "pbp-eleacrowther"
+      role: "Associate Scenic Designer"
+      name: "Edward Pierce"
+      person_id: "28208"
     - department: "design"
-      role: "Assistant Lighting Design"
-      name: "Peter West"
-      person_id: "89473"
+      role: "Assistant Scenic Designer"
+      name: "Kelly Pooler"
+      person_id: "pbp-kellypooler"
     - department: "design"
-      role: "Jujamcyn Theaters Chairman"
-      name: "James H. Binger"
-      person_id: "pbp-jameshbinger"
+      role: "Associate Costume Designer"
+      name: "Justin Hall"
+      person_id: "61571"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Alexae Visel"
+      person_id: "pbp-alexaevisel"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Jessica Creager"
+      person_id: "pbp-jessicacreager"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Will Pickens"
+      person_id: "110030"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "DJ Potts"
+      person_id: "pbp-djpotts"
   producers:
     - role: "Producer"
-      name: "David Richenthal"
-      person_id: "22200"
+      name: "Scott Rudin"
+      person_id: "99051"
     - role: "Producer"
-      name: "Jujamcyn Theaters"
-      person_id: "pbp-jujamcyntheaters"
+      name: "Barry Diller"
+      person_id: "pbp-barrydiller"
     - role: "Producer"
-      name: "Allan S. Gordon"
-      person_id: "pbp-allansgordon"
-    - role: "Producer"
-      name: "Fox Theatricals"
-      person_id: "34476"
+      name: "Roy Furman"
+      person_id: "96532"
+    - role: "Co-Producer"
+      name: "Composite Capital Partners"
+      person_id: "pbp-compositecapitalpartners"
+    - role: "Co-Producer"
+      name: "Cue to Cue Productions"
+      person_id: "pbp-cuetocueproductions"
+    - role: "Co-Producer"
+      name: "Tom Tuft"
+      person_id: "pbp-tomtuft"
+    - role: "Co-Producer"
+      name: "John Gore Organization"
+      person_id: "pbp-johngoreorganization"
+    - role: "Co-Producer"
+      name: "Peter May"
+      person_id: "pbp-petermay"
+    - role: "Co-Producer"
+      name: "The Shubert Organization"
+      person_id: "103908"
+    - role: "Co-Producer"
+      name: "Jane Bergère"
+      person_id: "pbp-janebergere"
+    - role: "Co-Producer"
+      name: "Corey Brunish &amp; Spencer Dress"
+      person_id: "pbp-coreybrunishampspencerdress"
+    - role: "Co-Producer"
+      name: "Lynne &amp; Marvin Garelick"
+      person_id: "pbp-lynneampmarvingarelick"
+    - role: "Co-Producer"
+      name: "Bruce Robert Harris &amp; Sean Nyberg"
+      person_id: "pbp-brucerobertharrisampseannyberg"
+    - role: "Co-Producer"
+      name: "Alex Levy &amp; Shari Redstone"
+      person_id: "pbp-alexlevyampshariredstone"
+    - role: "Co-Producer"
+      name: "Lloyd Tichio Productions"
+      person_id: "pbp-lloydtichioproductions"
+    - role: "Co-Producer"
+      name: "Bill and Sally Martin"
+      person_id: "pbp-billandsallymartin"
+    - role: "Co-Producer"
+      name: "Scott H. Mauro"
+      person_id: "pbp-scotthmauro"
+    - role: "Co-Producer"
+      name: "Jeffrey Schoenberg"
+      person_id: "pbp-jeffreyschoenberg"
+    - role: "Co-Producer"
+      name: "Emerald Drive"
+      person_id: "pbp-emeralddrive"
+    - role: "Co-Producer"
+      name: "Al Nocciolino"
+      person_id: "1648"
     - role: "Associate Producer"
-      name: "Jerry Frankel"
-      person_id: "54925"
-    - role: "Associate Producer"
-      name: "The Goodman Theatre"
-      person_id: "pbp-thegoodmantheatre"
-    - role: "Associate Producer"
-      name: "Roundabout Theatre Company"
-      person_id: "96436"
-    - role: "Associate Producer"
-      name: "PACE Theatrical Group, Inc."
-      person_id: "pbp-pacetheatricalgroupinc"
+      name: "Anna Ryan"
+      person_id: "pbp-annaryan"
   crew:
-    - role: "Production Supervisor"
-      name: "Martin Gold"
-      person_id: "75259"
-    - role: "Production Stage Manager"
-      name: "Joseph Drummond"
-      person_id: "59553"
-    - role: "Stage Manager"
-      name: "Robert Kellogg"
-      person_id: "94342"
-    - role: "Technical Supervisor"
-      name: "Neil A Mazzella"
-      person_id: "84093"
-    - role: "Technical Supervisor"
-      name: "Gene O'Donovan"
-      person_id: "38003"
     - role: "Casting"
-      name: "Bernard Telsey"
-      person_id: "9697"
-    - role: "Chicago Casting"
-      name: "Tara Lonzo"
-      person_id: "103085"
+      name: "Taylor Williams"
+      person_id: "103146"
+    - role: "Production Stage Manager"
+      name: "Charles Means"
+      person_id: "16737"
+    - role: "Stage Manager"
+      name: "Thomas Dieter"
+      person_id: "pbp-thomasdieter"
+    - role: "Fight Captain"
+      name: "Thomas Dieter"
+      person_id: "pbp-thomasdieter"
+    - role: "Production Props"
+      name: "Ray Wetmore"
+      person_id: "pbp-raywetmore"
+    - role: "Production Props"
+      name: "JR Goodman"
+      person_id: "pbp-jrgoodman"
     - role: "General Manager"
-      name: "Robert Cole"
-      person_id: "pbp-robertcole"
+      name: "RCI Theatricals"
+      person_id: "90812"
     - role: "General Manager"
-      name: "Steven Chaikelson"
-      person_id: "101637"
+      name: "Joe Christopher"
+      person_id: "56272"
+    - role: "General Manager"
+      name: "Danielle Karliner Naish"
+      person_id: "pbp-daniellekarlinernaish"
+    - role: "Associate General Manager"
+      name: "Justin Black"
+      person_id: "pbp-justinblack"
     - role: "Company Manager"
-      name: "Lisa M Poyer"
-      person_id: "68022"
+      name: "Mike McLinden"
+      person_id: "pbp-mikemclinden"
+    - role: "Assistant Company Manager"
+      name: "McKenna Vargas"
+      person_id: "pbp-mckennavargas"
     - role: "General Press Representative"
-      name: "Richard Kornberg &amp; Associates"
-      person_id: "pbp-richardkornbergampassociates"
-    - role: "Press Representative"
-      name: "Richard Kornberg"
-      person_id: "92887"
-    - role: "Press Representative"
-      name: "Don Summa"
-      person_id: "24116"
+      name: "DKC/O&amp;M"
+      person_id: "pbp-dkcoampm"
     - role: "Press Representative"
       name: "Rick Miramontez"
       person_id: "93343"
     - role: "Press Representative"
-      name: "Jim Byk"
-      person_id: "55452"
-    - role: "Marketing"
-      name: "Scott Walton Communications"
-      person_id: "99079"
-    - role: "Advertising"
-      name: "Serino Coyne"
-      person_id: "pbp-serinocoyne"
-    - role: "Production Stage Manager"
-      name: "Jane Grey-Jones"
-      person_id: "pbp-janegreyjones"
-    - role: "Stage Manager"
-      name: "Philip Cusack"
-      person_id: "89695"
+      name: "Michael Jorgensen"
+      person_id: "pbp-michaeljorgensen"
+    - role: "Press Representative"
+      name: "Abby Kelley"
+      person_id: "pbp-abbykelley"
+    - role: "Press Representative"
+      name: "Sam Corbett"
+      person_id: "pbp-samcorbett"
+    - role: "Press Consultant"
+      name: "Lee Abrahamian"
+      person_id: "pbp-leeabrahamian"
+    - role: "Advertising & Marketing"
+      name: "ARTHOUSE"
+      person_id: "pbp-arthouse"
+    - role: "Production Photographer"
+      name: "Brigitte Lacombe"
+      person_id: "13003"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
-      name: "Patrick Boll"
-      person_id: "87149"
-      character: "Bernard; Happy; Stanley"
-    - role: "Replacement Performer"
-      name: "Steve Cell"
-      person_id: "101495"
-      character: "Biff"
-    - role: "Replacement Performer"
-      name: "Edwin C Owens"
-      person_id: "28450"
-      character: "Charley; Uncle Ben"
-    - role: "Replacement Performer"
-      name: "Kathryn Layng"
-      person_id: "62649"
-      character: "Jenny; Letta; The Woman"
-    - role: "Replacement Performer"
-      name: "Philip LeStrange"
-      person_id: "89768"
-      character: "Willy Loman"
+      name: "Charlie Niccolini"
+      person_id: "pbp-charlieniccolini"
+      character: "Stanley"
   guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
@@ -565,7 +576,7 @@ awards:
     result: "nominated"
     recipient: "Nathan Lane"
     recipient_type: "person"
-    person_id: null
+    person_id: "83930"
     productions:
       - "Arthur Miller's Death of a Salesman"
     production_ids:
@@ -580,7 +591,7 @@ awards:
     result: "nominated"
     recipient: "Christopher Abbott"
     recipient_type: "person"
-    person_id: null
+    person_id: "17999"
     productions:
       - "Arthur Miller's Death of a Salesman"
     production_ids:
@@ -595,7 +606,7 @@ awards:
     result: "won"
     recipient: "Laurie Metcalf"
     recipient_type: "person"
-    person_id: null
+    person_id: "65196"
     productions:
       - "Arthur Miller's Death of a Salesman"
     production_ids:
@@ -610,7 +621,7 @@ awards:
     result: "won"
     recipient: "Chloe Lamford"
     recipient_type: "person"
-    person_id: null
+    person_id: "17648"
     productions:
       - "Arthur Miller's Death of a Salesman"
     production_ids:
@@ -625,7 +636,7 @@ awards:
     result: "won"
     recipient: "Jack Knowles"
     recipient_type: "person"
-    person_id: null
+    person_id: "50389"
     productions:
       - "Arthur Miller's Death of a Salesman"
     production_ids:
@@ -640,7 +651,7 @@ awards:
     result: "won"
     recipient: "Mikaal Sulaiman"
     recipient_type: "person"
-    person_id: null
+    person_id: "pbp-mikaalsulaiman"
     productions:
       - "Arthur Miller's Death of a Salesman"
     production_ids:
@@ -655,7 +666,7 @@ awards:
     result: "won"
     recipient: "Joe Mantello"
     recipient_type: "person"
-    person_id: null
+    person_id: "56401"
     productions:
       - "Arthur Miller's Death of a Salesman"
     production_ids:
@@ -670,7 +681,7 @@ awards:
     result: "won"
     recipient: "Joe Mantello"
     recipient_type: "person"
-    person_id: null
+    person_id: "56401"
     productions:
       - "Death of a Salesman"
     production_ids:
@@ -685,7 +696,7 @@ awards:
     result: "won"
     recipient: "Jack Knowles"
     recipient_type: "person"
-    person_id: null
+    person_id: "50389"
     productions:
       - "Death of a Salesman"
     production_ids:
@@ -700,7 +711,7 @@ awards:
     result: "won"
     recipient: "Chloe Lamford"
     recipient_type: "person"
-    person_id: null
+    person_id: "17648"
     productions:
       - "Death of a Salesman"
     production_ids:
@@ -715,7 +726,7 @@ awards:
     result: "nominated"
     recipient: "Laurie Metcalf"
     recipient_type: "person"
-    person_id: null
+    person_id: "65196"
     productions:
       - "Death of a Salesman"
     production_ids:
@@ -730,7 +741,7 @@ awards:
     result: "nominated"
     recipient: "Nathan Lane"
     recipient_type: "person"
-    person_id: null
+    person_id: "83930"
     productions:
       - "Death of a Salesman"
     production_ids:
@@ -775,7 +786,7 @@ awards:
     result: "nominated"
     recipient: "Laurie Metcalf"
     recipient_type: "person"
-    person_id: null
+    person_id: "65196"
     productions:
       - "Death of a Salesman"
     production_ids:
@@ -790,7 +801,7 @@ awards:
     result: "nominated"
     recipient: "Christopher Abbott"
     recipient_type: "person"
-    person_id: null
+    person_id: "17999"
     productions:
       - "Death of a Salesman"
     production_ids:
@@ -805,7 +816,7 @@ awards:
     result: "won"
     recipient: "Joe Mantello"
     recipient_type: "person"
-    person_id: null
+    person_id: "56401"
     productions:
       - "Death of a Salesman"
     production_ids:
@@ -835,7 +846,7 @@ awards:
     result: "nominated"
     recipient: "Jack Knowles"
     recipient_type: "person"
-    person_id: null
+    person_id: "50389"
     productions:
       - "Death of a Salesman"
     production_ids:
@@ -850,7 +861,7 @@ awards:
     result: "won"
     recipient: "Laurie Metcalf"
     recipient_type: "person"
-    person_id: null
+    person_id: "65196"
     productions:
       - "Death of a Salesman"
     production_ids:
@@ -865,7 +876,7 @@ awards:
     result: "nominated"
     recipient: "Christopher Abbott"
     recipient_type: "person"
-    person_id: null
+    person_id: "17999"
     productions:
       - "Death of a Salesman"
     production_ids:
@@ -880,7 +891,7 @@ awards:
     result: "won"
     recipient: "Nathan Lane"
     recipient_type: "person"
-    person_id: null
+    person_id: "83930"
     productions:
       - "Death of a Salesman"
     production_ids:
@@ -895,7 +906,7 @@ awards:
     result: "won"
     recipient: "Joe Mantello"
     recipient_type: "person"
-    person_id: null
+    person_id: "56401"
     productions:
       - "Death of a Salesman"
     production_ids:
@@ -925,7 +936,7 @@ awards:
     result: "won"
     recipient: "Ben Ahlers"
     recipient_type: "person"
-    person_id: null
+    person_id: "pbp-benahlers"
     productions:
       - "Death of a Salesman"
     production_ids:
@@ -1000,24 +1011,21 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| Bernard | Richard Thompson |
-| Biff | Kevin Anderson |
-| Charley | Howard Witt |
-| Happy | Ted Koch |
-| Howard Wagner | Steve Pickering |
-| Jenny | Barbara Eda Young |
-| Letta | Chelsea Altman |
-| Linda | Elizabeth Franz |
-| Miss Forsythe | Stephanie March |
-| Stanley | Kent Klineman |
-| The Woman | Kate Buddeke |
-| Uncle Ben | Allen Hamilton |
-| Unnamed role | Kathryn Layng |
-| Unnamed role | Philip LeStrange |
-| Unnamed role | Robert Breuler |
-| Unnamed role | Ron Eldard |
-| Unnamed role | Laura Moss |
-| Willy Loman | Brian Dennehy |
+| Bernard | Michael Benjamin Washington |
+| Biff | Christopher Abbott |
+| Charley | K Todd Freeman |
+| Happy | Ben Ahlers |
+| Howard Wagner | John Drea |
+| Letta | Mary Neely |
+| Linda | Laurie Metcalf |
+| Miss Forsythe | Katherine Romans |
+| Stanley | Jake Silbermann |
+| The Woman | Tasha Lawrence |
+| Uncle Ben | Jonathan Cake |
+| Willy Loman | Nathan Lane |
+| Young Bernard | Karl Green |
+| Young Biff | Joaquin Consuelos |
+| Young Happy | Jake Termine |
 
 Roles are alphabetical; the source does not preserve billing order.
 
@@ -1025,22 +1033,21 @@ Roles are alphabetical; the source does not preserve billing order.
 
 | Character | Performer | Credit |
 | --- | --- | --- |
-| Bernard; Happy; Stanley | Steve Cell | Understudy/Swing |
-| Biff; Happy | David Mogentale | Understudy/Swing |
-| Charley; Uncle Ben | Philip LeStrange | Understudy/Swing |
-| Howard Wagner | Kent Klineman | Understudy/Swing |
-| Jenny; Letta; Miss Forsythe; The Woman | Nina Landey | Understudy/Swing |
-| Linda | Barbara Eda Young | Understudy/Swing |
+| Biff; Happy | Jack Falahee | Understudy/Swing |
+| Biff; Happy; Howard Wagner | Jake Silbermann | Understudy/Swing |
+| Charley | Erik Kilpatrick | Understudy/Swing |
+| Letta; The Woman | Alexis Bronkovic | Understudy/Swing |
+| Miss Forsythe | Mary Neely | Understudy/Swing |
+| Uncle Ben; Stanley | Brendan Donaldson | Understudy/Swing |
+| Willy Loman | Jonathan Cake | Understudy/Swing |
+| Young Bernard; Bernard | Aidan Cazeau | Understudy/Swing |
+| Young Biff; Young Happy | Charlie Niccolini | Understudy/Swing |
 
 ## Cast Replacements
 
 | Character | Performer | Credit |
 | --- | --- | --- |
-| Bernard; Happy; Stanley | Patrick Boll | Replacement Performer |
-| Biff | Steve Cell | Replacement Performer |
-| Charley; Uncle Ben | Edwin C Owens | Replacement Performer |
-| Jenny; Letta; The Woman | Kathryn Layng | Replacement Performer |
-| Willy Loman | Philip LeStrange | Replacement Performer |
+| Stanley | Charlie Niccolini | Replacement Performer |
 
 ## Guest Appearances
 
@@ -1048,60 +1055,60 @@ No guest appearances recorded.
 
 ## Music
 
-| Role | Person |
-| --- | --- |
-| Composer | Richard Woodbury |
+No music credits recorded.
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
-| Director | Robert Falls |
-| Goodman Theatre Artistic Director | Robert Falls |
-| Goodman Theatre Executive Director | Roche E. Schulfer |
-| Jujamcyn Theaters Artistic Director | Jack Viertel |
-| Jujamcyn Theaters Producing Director | Paul Libin |
-| Roundabout Artistic Director | Todd Haimes |
-| Roundabout Executive Director of External Affairs | Julia C Levy |
-| Roundabout Founding Director | Gene Feist |
-| Roundabout Managing Director | Ellen Richard |
+| Associate Director | Lily Dyble |
+| Director | Joe Mantello |
+| Fight Director | Unkledave's Fight House |
+| Marketing Director | Anna Pitera DeVito |
+| Movement Director | Sasha Milavic Davies |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
-| Assistant Costume Design | Elea Crowther |
-| Assistant Lighting Design | Peter West |
-| Assistant Scenic Design | Jane Mancini, Paula Sjoblom |
-| Costume Design | Birgit Rattenborg Wise |
-| Jujamcyn Theaters Chairman | James H. Binger |
-| Lighting Design | Michael S Philippi |
-| Scenic Design | Mark Wendland |
-| Sound Design | Richard Woodbury |
+| Assistant Costume Designer | Alexae Visel |
+| Assistant Scenic Designer | Kelly Pooler |
+| Associate Costume Designer | Justin Hall |
+| Associate Lighting Designer | Jessica Creager |
+| Associate Scenic Designer | Edward Pierce |
+| Associate Sound Designer | DJ Potts, Will Pickens |
+| Costume Design | Rudy Mance |
+| Hair & Wig Design | Robert Pickens |
+| Lighting Design | Jack Knowles |
+| Scenic Design | Chloe Lamford |
+| Sound Design | Mikaal Sulaiman |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
-| Associate Producer | Jerry Frankel, PACE Theatrical Group, Inc., Roundabout Theatre Company, The Goodman Theatre |
-| Producer | Allan S. Gordon, David Richenthal, Fox Theatricals, Jujamcyn Theaters |
+| Associate Producer | Anna Ryan |
+| Co-Producer | Al Nocciolino, Alex Levy &amp; Shari Redstone, Bill and Sally Martin, Bruce Robert Harris &amp; Sean Nyberg, Composite Capital Partners, Corey Brunish &amp; Spencer Dress, Cue to Cue Productions, Emerald Drive, Jane Bergère, Jeffrey Schoenberg, John Gore Organization, Lloyd Tichio Productions, Lynne &amp; Marvin Garelick, Peter May, Scott H. Mauro, The Shubert Organization, Tom Tuft |
+| Producer | Barry Diller, Roy Furman, Scott Rudin |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
-| Casting | Bernard Telsey |
-| Chicago Casting | Tara Lonzo |
-| Company Manager | Lisa M Poyer |
-| General Manager | Robert Cole, Steven Chaikelson |
-| General Press Representative | Richard Kornberg &amp; Associates |
-| Marketing | Scott Walton Communications |
-| Press Representative | Don Summa, Jim Byk, Richard Kornberg, Rick Miramontez |
-| Production Stage Manager | Jane Grey-Jones, Joseph Drummond |
-| Production Supervisor | Martin Gold |
-| Stage Manager | Philip Cusack, Robert Kellogg |
-| Technical Supervisor | Gene O'Donovan, Neil A Mazzella |
+| Advertising & Marketing | ARTHOUSE |
+| Assistant Company Manager | McKenna Vargas |
+| Associate General Manager | Justin Black |
+| Casting | Taylor Williams |
+| Company Manager | Mike McLinden |
+| Fight Captain | Thomas Dieter |
+| General Manager | Danielle Karliner Naish, Joe Christopher, RCI Theatricals |
+| General Press Representative | DKC/O&amp;M |
+| Press Consultant | Lee Abrahamian |
+| Press Representative | Abby Kelley, Michael Jorgensen, Rick Miramontez, Sam Corbett |
+| Production Photographer | Brigitte Lacombe |
+| Production Props | JR Goodman, Ray Wetmore |
+| Production Stage Manager | Charles Means |
+| Stage Manager | Thomas Dieter |
 
 ## Orchestra
 
@@ -1111,9 +1118,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Jujamcyn Theaters President | Rocco Landesman |
-| Original Production | The Goodman Theatre |
-| Photographer | Eric Y. Exit |
+| Music | Caroline Shaw |
+| Production Management | Sightline Productions |
 
 ## Box Office
 

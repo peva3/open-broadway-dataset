@@ -30,71 +30,77 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Shelly Levene"
-      performer: "Alan Alda"
-      person_id: "1743"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Richard Roma"
-      performer: "Liev Schreiber"
-      person_id: "67180"
+      performer: "Kieran Culkin"
+      person_id: "63759"
       billing: null
       start: null
       end: null
       note: null
-    - character: "George Aaronow"
-      performer: "Jeffrey Tambor"
-      person_id: "54361"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "John Williamson"
-      performer: "Frederick Weller"
-      person_id: "37094"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "James Lingk"
-      performer: "Tom Wopat"
-      person_id: "105682"
+    - character: "Shelley Levene"
+      performer: "Bob Odenkirk"
+      person_id: "pbp-bobodenkirk"
       billing: null
       start: null
       end: null
       note: null
     - character: "Dave Moss"
-      performer: "Gordon Clapp"
-      person_id: "41255"
+      performer: "Bill Burr"
+      person_id: "pbp-billburr"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "George Aaronow"
+      performer: "Michael McKean"
+      person_id: "78974"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "John Williamson"
+      performer: "Donald Webber Jr."
+      person_id: "24399"
       billing: null
       start: null
       end: null
       note: null
     - character: "Baylen"
-      performer: "Jordan Lage"
-      person_id: "59258"
+      performer: "Howard W Overshown"
+      person_id: "47558"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "James Lingk"
+      performer: "John Pirruccello"
+      person_id: "pbp-johnpirruccello"
       billing: null
       start: null
       end: null
       note: null
   understudies:
-    - character: "Richard Roma; John Williamson"
+    - character: "Dave Moss; Baylen"
+      performer: "Peter Bradbury"
+      person_id: "89043"
+      covers: null
+      start: null
+      end: null
+    - character: "George Aaronow; Shelley Levene"
       performer: "Jordan Lage"
       person_id: "59258"
       covers: null
       start: null
       end: null
-    - character: "Shelly Levene; George Aaronow"
-      performer: "Jack Davidson"
-      person_id: "50181"
+    - character: "John Williamson; James Lingk"
+      performer: "Howard W Overshown"
+      person_id: "47558"
       covers: null
       start: null
       end: null
-    - character: "James Lingk; Dave Moss; Baylen"
-      performer: "Jay Patterson"
-      person_id: "53333"
+    - character: "Richard Roma; Baylen"
+      performer: "Alex Purcell"
+      person_id: "pbp-alexpurcell"
       covers: null
       start: null
       end: null
@@ -107,118 +113,217 @@ people:
       person_id: "22027"
     - department: "direction"
       role: "Director"
-      name: "Joe Mantello"
-      person_id: "56401"
+      name: "Patrick Marber"
+      person_id: "87223"
     - department: "direction"
-      role: "Assistant Director"
-      name: "Paul Dobie"
-      person_id: "87560"
-    - department: "direction"
-      role: "Roundabout Artistic Director"
-      name: "Todd Haimes"
-      person_id: "105230"
-    - department: "direction"
-      role: "Roundabout Managing Director"
-      name: "Ellen Richard"
-      person_id: "29995"
-    - department: "direction"
-      role: "Roundabout Executive Director of External Affairs"
-      name: "Julia C Levy"
-      person_id: "60922"
+      role: "Associate Director"
+      name: "Rory McGregor"
+      person_id: "pbp-rorymcgregor"
     - department: "design"
-      role: "Costume Design"
-      name: "Laura Bauer"
-      person_id: "64853"
+      role: "Scenic & Costume Design"
+      name: "Scott Pask"
+      person_id: "99036"
     - department: "design"
       role: "Lighting Design"
-      name: "Kenneth Posner"
-      person_id: "63422"
+      name: "Jen Schriever"
+      person_id: "54397"
     - department: "design"
-      role: "Associate Set Designer"
-      name: "Antje Ellermann"
-      person_id: "6288"
+      role: "Associate Scenic Designer"
+      name: "Frank McCullough"
+      person_id: "35747"
+    - department: "design"
+      role: "Assistant Scenic Designer"
+      name: "Orit Jacoby Carroll"
+      person_id: "86143"
+    - department: "design"
+      role: "Assistant Scenic Designer"
+      name: "Mary Hamrick"
+      person_id: "75835"
+    - department: "design"
+      role: "Assistant Scenic Designer"
+      name: "Seungkyu Shin"
+      person_id: "pbp-seungkyushin"
     - department: "design"
       role: "Associate Costume Designer"
-      name: "Bobby Tilley"
-      person_id: "12345"
+      name: "Rachel Attridge"
+      person_id: "90824"
     - department: "design"
-      role: "Assistant Lighting Designer"
-      name: "Aaron Spivey"
-      person_id: "504"
+      role: "Associate Lighting Designer"
+      name: "Aaron Tacy"
+      person_id: "pbp-aarontacy"
   producers:
     - role: "Producer"
       name: "Jeffrey Richards"
       person_id: "54338"
     - role: "Producer"
-      name: "Jerry Frankel"
-      person_id: "54925"
+      name: "Rebecca Gold"
+      person_id: "91869"
     - role: "Producer"
-      name: "JAM Theatricals"
-      person_id: "50021"
+      name: "Caiola Productions"
+      person_id: "pbp-caiolaproductions"
     - role: "Producer"
-      name: "Bob Boyett"
-      person_id: "11941"
+      name: "Roy Furman"
+      person_id: "96532"
     - role: "Producer"
-      name: "Ostar Productions"
-      person_id: "86294"
+      name: "Patrick Myles"
+      person_id: "pbp-patrickmyles"
     - role: "Producer"
-      name: "Ronald Frankel"
-      person_id: "pbp-ronaldfrankel"
-    - role: "Producer"
-      name: "Philip Lacerte"
-      person_id: "pbp-philiplacerte"
+      name: "Jonathan Reinis"
+      person_id: "59181"
     - role: "Producer"
       name: "Stephanie P McClelland"
       person_id: "101159"
     - role: "Producer"
-      name: "Jane Bergère"
-      person_id: "pbp-janebergere"
+      name: "Stewart F. Lane/Bonnie Comley/Leah Lane"
+      person_id: "pbp-stewartflanebonniecomleyleahlane"
+    - role: "Producer"
+      name: "Oliver King"
+      person_id: "pbp-oliverking"
+    - role: "Producer"
+      name: "42nd.Club"
+      person_id: "pbp-42ndclub"
+    - role: "Producer"
+      name: "Richard D. Batchelder, Jr."
+      person_id: "pbp-richarddbatchelderjr"
+    - role: "Producer"
+      name: "Gary &amp; Marlene Cohen"
+      person_id: "pbp-garyampmarlenecohen"
+    - role: "Producer"
+      name: "Cue to Cue Productions"
+      person_id: "pbp-cuetocueproductions"
+    - role: "Producer"
+      name: "Roger &amp; Carin Ehrenberg"
+      person_id: "pbp-rogerampcarinehrenberg"
+    - role: "Producer"
+      name: "GFOUR Productions"
+      person_id: "37418"
     - role: "Producer"
       name: "Jay and Cindy Gutterman"
       person_id: "pbp-jayandcindygutterman"
     - role: "Producer"
-      name: "Morton Swinsky"
-      person_id: "81952"
+      name: "John Gore Organization"
+      person_id: "pbp-johngoreorganization"
     - role: "Producer"
-      name: "Barry Weisbord"
-      person_id: "8607"
+      name: "Willette &amp; Manny Klausner"
+      person_id: "pbp-willetteampmannyklausner"
     - role: "Producer"
-      name: "ZenDog Productions"
-      person_id: "pbp-zendogproductions"
+      name: "James L Nederlander"
+      person_id: "51770"
+    - role: "Producer"
+      name: "No Guarantees Productions"
+      person_id: "pbp-noguaranteesproductions"
+    - role: "Producer"
+      name: "Secret Hideout"
+      person_id: "pbp-secrethideout"
+    - role: "Producer"
+      name: "Steven Toll &amp; Randy Jones Toll"
+      person_id: "pbp-steventollamprandyjonestoll"
+    - role: "Producer"
+      name: "Craig Balsam/Ken Levitan"
+      person_id: "pbp-craigbalsamkenlevitan"
+    - role: "Producer"
+      name: "Bunny Rabbit Esposito"
+      person_id: "pbp-bunnyrabbitesposito"
+    - role: "Producer"
+      name: "Lynne &amp; Marvin Garelick/Howard Hoffen"
+      person_id: "pbp-lynneampmarvingarelickhowardhoffen"
+    - role: "Producer"
+      name: "Ken &amp; Rande Greiner/Ruth &amp; Steve Hendel"
+      person_id: "pbp-kenamprandegreinerruthampstevehendel"
+    - role: "Producer"
+      name: "Levine Padgett Productions/Alan Shorr"
+      person_id: "pbp-levinepadgettproductionsalanshorr"
+    - role: "Producer"
+      name: "Ted &amp; Richard Liebowitz/Alexander “Sandy” Marshall"
+      person_id: "pbp-tedamprichardliebowitzalexandersandymarshall"
+    - role: "Producer"
+      name: "Irene Gandy"
+      person_id: "48451"
+    - role: "Producer"
+      name: "Lloyd Tichio Productions/Michael T. Cohen &amp; Robin Reinach"
+      person_id: "pbp-lloydtichioproductionsmichaeltcohenamprobinreinach"
+    - role: "Producer"
+      name: "Eric Passmore/Brad Blume &amp; Adam Zell"
+      person_id: "pbp-ericpassmorebradblumeampadamzell"
+    - role: "Producer"
+      name: "Susan Rose/Frederick Zollo"
+      person_id: "pbp-susanrosefrederickzollo"
+    - role: "Producer"
+      name: "Patrick W. Jones"
+      person_id: "pbp-patrickwjones"
+    - role: "Producer"
+      name: "Maia Kayla Glasman"
+      person_id: "pbp-maiakaylaglasman"
+    - role: "Producer"
+      name: "Brandon J. Schwartz"
+      person_id: "pbp-brandonjschwartz"
+    - role: "Producer"
+      name: "The Shubert Organization"
+      person_id: "103908"
   crew:
-    - role: "Production Stage Manager"
-      name: "William Joseph Barnes"
-      person_id: "110967"
-    - role: "Stage Manager"
-      name: "Jill Cordle"
-      person_id: "55376"
-    - role: "Technical Supervisor"
-      name: "Neil A Mazzella"
-      person_id: "84093"
     - role: "Casting"
-      name: "Bernard Telsey"
-      person_id: "9697"
-    - role: "Dialect Coach"
-      name: "Sam Chwat"
-      person_id: "98056"
+      name: "The Telsey Office"
+      person_id: "pbp-thetelseyoffice"
+    - role: "Casting"
+      name: "William Cantler"
+      person_id: "110356"
+    - role: "Casting"
+      name: "Destiny Lilly"
+      person_id: "pbp-destinylilly"
+    - role: "Technical Supervisor"
+      name: "Hudson Theatrical Associates"
+      person_id: "47629"
+    - role: "Production Stage Manager"
+      name: "Barclay Stiff"
+      person_id: "8440"
+    - role: "Stage Manager"
+      name: "Kelly Levy"
+      person_id: "pbp-kellylevy"
+    - role: "Production Props"
+      name: "Matthew Frew"
+      person_id: "pbp-matthewfrew"
+    - role: "Vocal Coach"
+      name: "Kate Wilson"
+      person_id: "62142"
     - role: "General Manager"
-      name: "Albert Poland"
-      person_id: "2197"
+      name: "Kevin Greene"
+      person_id: "63641"
+    - role: "Associate General Manager"
+      name: "Kyle Christopher"
+      person_id: "pbp-kylechristopher"
+    - role: "Assistant General Manager"
+      name: "Christian Palomares"
+      person_id: "pbp-christianpalomares"
     - role: "Company Manager"
       name: "Bruce Klinger"
       person_id: "13200"
+    - role: "Assistant Company Manager"
+      name: "Nolan Boggess"
+      person_id: "pbp-nolanboggess"
+    - role: "General Press Representative"
+      name: "Polk &amp; Co."
+      person_id: "pbp-polkampco"
     - role: "Press Representative"
-      name: "Jeffrey Richards Associates"
-      person_id: "54339"
+      name: "Matt Polk"
+      person_id: "76618"
     - role: "Press Representative"
-      name: "Irene Gandy"
-      person_id: "48451"
-    - role: "Advertising"
-      name: "SpotCo"
-      person_id: "pbp-spotco"
+      name: "Alana Karpoff"
+      person_id: "1973"
+    - role: "Press Representative"
+      name: "Chaliece Dillon"
+      person_id: "pbp-chaliecedillon"
+    - role: "Press Representative"
+      name: "Ashlyn Fitch"
+      person_id: "pbp-ashlynfitch"
+    - role: "Advertising & Marketing"
+      name: "AKA"
+      person_id: "pbp-aka"
+    - role: "Digital Marketing"
+      name: "Situation Interactive"
+      person_id: "100362"
     - role: "Production Photographer"
-      name: "Scott Landis"
-      person_id: "99011"
+      name: "Emilio Madrid"
+      person_id: "pbp-emiliomadrid"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -336,7 +441,7 @@ awards:
     result: "nominated"
     recipient: "Bob Odenkirk"
     recipient_type: "person"
-    person_id: null
+    person_id: "pbp-bobodenkirk"
     productions:
       - "Glengarry Glen Ross"
     production_ids:
@@ -366,7 +471,7 @@ awards:
     result: "nominated"
     recipient: "Kieran Culkin"
     recipient_type: "person"
-    person_id: null
+    person_id: "63759"
     productions:
       - "Glengarry Glen Ross"
     production_ids:
@@ -396,7 +501,7 @@ awards:
     result: "nominated"
     recipient: "Kieran Culkin"
     recipient_type: "person"
-    person_id: null
+    person_id: "63759"
     productions:
       - "Glengarry Glen Ross"
     production_ids:
@@ -472,13 +577,13 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| Baylen | Jordan Lage |
-| Dave Moss | Gordon Clapp |
-| George Aaronow | Jeffrey Tambor |
-| James Lingk | Tom Wopat |
-| John Williamson | Frederick Weller |
-| Richard Roma | Liev Schreiber |
-| Shelly Levene | Alan Alda |
+| Baylen | Howard W Overshown |
+| Dave Moss | Bill Burr |
+| George Aaronow | Michael McKean |
+| James Lingk | John Pirruccello |
+| John Williamson | Donald Webber Jr. |
+| Richard Roma | Kieran Culkin |
+| Shelley Levene | Bob Odenkirk |
 
 Roles are alphabetical; the source does not preserve billing order.
 
@@ -486,9 +591,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 | Character | Performer | Credit |
 | --- | --- | --- |
-| James Lingk; Dave Moss; Baylen | Jay Patterson | Understudy/Swing |
-| Richard Roma; John Williamson | Jordan Lage | Understudy/Swing |
-| Shelly Levene; George Aaronow | Jack Davidson | Understudy/Swing |
+| Dave Moss; Baylen | Peter Bradbury | Understudy/Swing |
+| George Aaronow; Shelley Levene | Jordan Lage | Understudy/Swing |
+| John Williamson; James Lingk | Howard W Overshown | Understudy/Swing |
+| Richard Roma; Baylen | Alex Purcell | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -506,42 +612,46 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Director | Paul Dobie |
-| Director | Joe Mantello |
-| Roundabout Artistic Director | Todd Haimes |
-| Roundabout Executive Director of External Affairs | Julia C Levy |
-| Roundabout Managing Director | Ellen Richard |
+| Associate Director | Rory McGregor |
+| Director | Patrick Marber |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
-| Assistant Lighting Designer | Aaron Spivey |
-| Associate Costume Designer | Bobby Tilley |
-| Associate Set Designer | Antje Ellermann |
-| Costume Design | Laura Bauer |
-| Lighting Design | Kenneth Posner |
+| Assistant Scenic Designer | Mary Hamrick, Orit Jacoby Carroll, Seungkyu Shin |
+| Associate Costume Designer | Rachel Attridge |
+| Associate Lighting Designer | Aaron Tacy |
+| Associate Scenic Designer | Frank McCullough |
+| Lighting Design | Jen Schriever |
+| Scenic & Costume Design | Scott Pask |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
-| Producer | Barry Weisbord, Bob Boyett, JAM Theatricals, Jane Bergère, Jay and Cindy Gutterman, Jeffrey Richards, Jerry Frankel, Morton Swinsky, Ostar Productions, Philip Lacerte, Ronald Frankel, Stephanie P McClelland, ZenDog Productions |
+| Producer | 42nd.Club, Brandon J. Schwartz, Bunny Rabbit Esposito, Caiola Productions, Craig Balsam/Ken Levitan, Cue to Cue Productions, Eric Passmore/Brad Blume &amp; Adam Zell, GFOUR Productions, Gary &amp; Marlene Cohen, Irene Gandy, James L Nederlander, Jay and Cindy Gutterman, Jeffrey Richards, John Gore Organization, Jonathan Reinis, Ken &amp; Rande Greiner/Ruth &amp; Steve Hendel, Levine Padgett Productions/Alan Shorr, Lloyd Tichio Productions/Michael T. Cohen &amp; Robin Reinach, Lynne &amp; Marvin Garelick/Howard Hoffen, Maia Kayla Glasman, No Guarantees Productions, Oliver King, Patrick Myles, Patrick W. Jones, Rebecca Gold, Richard D. Batchelder, Jr., Roger &amp; Carin Ehrenberg, Roy Furman, Secret Hideout, Stephanie P McClelland, Steven Toll &amp; Randy Jones Toll, Stewart F. Lane/Bonnie Comley/Leah Lane, Susan Rose/Frederick Zollo, Ted &amp; Richard Liebowitz/Alexander “Sandy” Marshall, The Shubert Organization, Willette &amp; Manny Klausner |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
-| Casting | Bernard Telsey |
+| Advertising & Marketing | AKA |
+| Assistant Company Manager | Nolan Boggess |
+| Assistant General Manager | Christian Palomares |
+| Associate General Manager | Kyle Christopher |
+| Casting | Destiny Lilly, The Telsey Office, William Cantler |
 | Company Manager | Bruce Klinger |
-| Dialect Coach | Sam Chwat |
-| General Manager | Albert Poland |
-| Press Representative | Irene Gandy, Jeffrey Richards Associates |
-| Production Photographer | Scott Landis |
-| Production Stage Manager | William Joseph Barnes |
-| Stage Manager | Jill Cordle |
-| Technical Supervisor | Neil A Mazzella |
+| Digital Marketing | Situation Interactive |
+| General Manager | Kevin Greene |
+| General Press Representative | Polk &amp; Co. |
+| Press Representative | Alana Karpoff, Ashlyn Fitch, Chaliece Dillon, Matt Polk |
+| Production Photographer | Emilio Madrid |
+| Production Props | Matthew Frew |
+| Production Stage Manager | Barclay Stiff |
+| Stage Manager | Kelly Levy |
+| Technical Supervisor | Hudson Theatrical Associates |
+| Vocal Coach | Kate Wilson |
 
 ## Orchestra
 
@@ -551,9 +661,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Produced by Special Arrangement with | Roundabout Theatre Company |
-| Produced in Association with | Herbert Goldsmith |
-| Set Design | Santo Loquasto |
+| Content & Community | Super Awesome Friends |
+| General Management | RCI Theatricals |
 
 ## Box Office
 

@@ -740,7 +740,7 @@ people:
       person_id: "90886"
     - role: "Assistant Stage Manager"
       name: "Chad Lewis"
-      person_id: "pbp-chadlewis"
+      person_id: "ibdbp-chadlewis"
     - role: "Assistant Stage Manager"
       name: "Stacey Zaloga"
       person_id: "100752"

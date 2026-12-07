@@ -30,346 +30,442 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Lt. j.g. Daniel A. Kaffee"
-      performer: "Tom Hulce"
-      person_id: "105451"
+    - character: "LTJG Daniel Kaffee"
+      performer: "Tom Blyth"
+      person_id: "pbp-tomblyth"
       billing: null
       start: null
       end: null
       note: null
-    - character: "Unnamed role"
+    - character: "LCDR Joanne Galloway"
+      performer: "Krysta Rodriguez"
+      person_id: "64196"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "LtCol Nathan R. Jessep"
       performer: "Bradley Whitford"
       person_id: "12623"
       billing: null
       start: null
       end: null
       note: null
-    - character: "Unnamed role"
-      performer: "Timothy Busfield"
-      person_id: "105038"
+    - character: "Marine/Military Personnel"
+      performer: "Brendan Behm"
+      person_id: "pbp-brendanbehm"
       billing: null
       start: null
       end: null
       note: null
-    - character: "Lt. Cmdr. Joanne Galloway"
-      performer: "Megan Gallagher"
-      person_id: "77959"
+    - character: "CAPT J. A. Randolph"
+      performer: "Stephanie Berry"
+      person_id: "101120"
       billing: null
       start: null
       end: null
       note: null
-    - character: "Unnamed role"
-      performer: "Pamela Blair"
-      person_id: "86612"
+    - character: "LTJG Sam Weinberg"
+      performer: "Nick Blaemire"
+      person_id: "84645"
       billing: null
       start: null
       end: null
       note: null
-    - character: "Lt. Jack Ross"
-      performer: "Clark Gregg"
-      person_id: "18711"
+    - character: "Cpl Jeffrey Howard"
+      performer: "Michael Braugher"
+      person_id: "pbp-michaelbraugher"
       billing: null
       start: null
       end: null
       note: null
-    - character: "Lt. Col. Nathan Jessep"
-      performer: "Stephen Lang"
-      person_id: "101319"
+    - character: "Marine/Military Personnel"
+      performer: "Alex Ekker"
+      person_id: "pbp-alexekker"
       billing: null
       start: null
       end: null
       note: null
-    - character: "Unnamed role"
-      performer: "Ron Perlman"
-      person_id: "95672"
+    - character: "Marine/Military Personnel"
+      performer: "Drew Elhamalawy"
+      person_id: "pbp-drewelhamalawy"
       billing: null
       start: null
       end: null
       note: null
-    - character: "Unnamed role"
-      performer: "Perry King"
-      person_id: "88942"
+    - character: "Marine/Military Personnel"
+      performer: "Miles Fowler"
+      person_id: "pbp-milesfowler"
       billing: null
       start: null
       end: null
       note: null
-    - character: "Unnamed role"
-      performer: "Michael O'Hare"
-      person_id: "79023"
+    - character: "CDR Walter Stone"
+      performer: "Christopher Gurr"
+      person_id: "18086"
       billing: null
       start: null
       end: null
       note: null
-    - character: "Lt. j.g. Sam Weinberg"
-      performer: "Mark Nelson"
-      person_id: "74748"
+    - character: "CAPT Isaac Whitaker"
+      performer: "Billy Eugene Jones"
+      person_id: "11507"
       billing: null
       start: null
       end: null
       note: null
-    - character: "Unnamed role"
-      performer: "Michael Countryman"
-      person_id: "78549"
+    - character: "PFC Louden Downey"
+      performer: "Collin Kelly Sordelet"
+      person_id: "19375"
       billing: null
       start: null
       end: null
       note: null
-    - character: "Ensemble"
-      performer: "Stephen Bradbury"
-      person_id: "101210"
+    - character: "Orderly"
+      performer: "Shunté Lofton"
+      person_id: "pbp-shuntelofton"
       billing: null
       start: null
       end: null
       note: null
-    - character: "Capt. Julius Alexander Randolph"
-      performer: "Paul Butler"
-      person_id: "87489"
+    - character: "Marine/Military Personnel"
+      performer: "Quentin Nguyen-duy"
+      person_id: "pbp-quentinnguyenduy"
       billing: null
       start: null
       end: null
       note: null
-    - character: "Pfc. Louden Downey"
-      performer: "Michael Dolan"
-      person_id: "78606"
+    - character: "Capt Jack Ross"
+      performer: "Michael Oberholtzer"
+      person_id: "79030"
       billing: null
       start: null
       end: null
       note: null
-    - character: "Ensemble"
-      performer: "Jeffrey Dreisbach"
-      person_id: "54289"
+    - character: "LCpl Harold W. Dawson"
+      performer: "Lavel Schley"
+      person_id: "pbp-lavelschley"
       billing: null
       start: null
       end: null
       note: null
-    - character: "Capt. Isaac Whitaker"
-      performer: "Edmond Genest"
-      person_id: "27253"
+    - character: "Maj Matthew Markinson"
+      performer: "Thom Sesma"
+      person_id: "104314"
       billing: null
       start: null
       end: null
       note: null
-    - character: "Ensemble"
-      performer: "Michael Genet"
-      person_id: "78690"
+    - character: "Marine/Military Personnel"
+      performer: "Stephen Michael Spencer"
+      person_id: "pbp-stephenmichaelspencer"
       billing: null
       start: null
       end: null
       note: null
-    - character: "Ensemble"
-      performer: "George Gerdes"
-      person_id: "38777"
+    - character: "PFC William T. Santiago"
+      performer: "Daniel Velez"
+      person_id: "pbp-danielvelez"
       billing: null
       start: null
       end: null
       note: null
-    - character: "Capt. Matthew A. Markinson"
-      performer: "Robert Hogan"
-      person_id: "94253"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Lance Cpl. Harold W. Dawson"
-      performer: "Victor Love"
-      person_id: "107200"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Joshua Malina"
-      person_id: "60364"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Lt. Jonathan James Kendrick"
-      performer: "Ted Marcoux"
-      person_id: "103245"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Pfc. William T. Santiago"
-      performer: "Arnold Molina"
-      person_id: "6725"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Cpl. Jeffrey Owen Howard"
-      performer: "Geoffrey Nauffts"
-      person_id: "38213"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Kurt Deutsch"
-      person_id: "pbp-kurtdeutsch"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Sentry"
-      performer: "Ron Ostrow"
-      person_id: "95668"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Cmdr. Walter Stone"
-      performer: "Fritz Sperberg"
-      person_id: "37212"
+    - character: "1stLt Jonathan Kendrick"
+      performer: "John Zdrojeski"
+      person_id: "pbp-johnzdrojeski"
       billing: null
       start: null
       end: null
       note: null
   understudies:
-    - character: "Lt. Cmdr. Joanne Galloway"
-      performer: "Annette Helde"
-      person_id: "5975"
+    - character: "Cpl. Jeffrey Howard; PFC Louden Downey"
+      performer: "Brendan Behm"
+      person_id: "pbp-brendanbehm"
       covers: null
       start: null
       end: null
-    - character: "Capt. Isaac Whitaker; Capt. Julius Alexander Randolph; Capt. Matthew A. Markinson"
-      performer: "Stephen Bradbury"
-      person_id: "101210"
+    - character: "LtCol Nathan R. Jessep; CAPT J. A. Randolph; CDR Walter Stone; CAPT Isaac Whitaker; Maj Matthew Markinson"
+      performer: "Peter Bradbury"
+      person_id: "89043"
       covers: null
       start: null
       end: null
-    - character: "Cmdr. Walter Stone; Lt. Jonathan James Kendrick"
-      performer: "Jeffrey Dreisbach"
-      person_id: "54289"
+    - character: "Capt Jack Ross"
+      performer: "Michael Braugher"
+      person_id: "pbp-michaelbraugher"
       covers: null
       start: null
       end: null
-    - character: "Lance Cpl. Harold W. Dawson; Pfc. William T. Santiago"
-      performer: "Michael Genet"
-      person_id: "78690"
+    - character: "LTJG Sam Weinberg; 1stLt Jonathan Kendrick"
+      performer: "Tim Creavin"
+      person_id: "pbp-timcreavin"
       covers: null
       start: null
       end: null
-    - character: "Lt. Col. Nathan Jessep; Lt. Jack Ross"
-      performer: "George Gerdes"
-      person_id: "38777"
+    - character: "Cpl Jeffrey Howard; LCpl Harold W. Dawson"
+      performer: "Alex Ekker"
+      person_id: "pbp-alexekker"
       covers: null
       start: null
       end: null
-    - character: "Lt. j.g. Daniel A. Kaffee"
-      performer: "Clark Gregg"
-      person_id: "18711"
+    - character: "PFC Louden Downey; PFC William T. Santiago"
+      performer: "Drew Elhamalawy"
+      person_id: "pbp-drewelhamalawy"
       covers: null
       start: null
       end: null
-    - character: "Cpl. Jeffrey Owen Howard; Lt. j.g. Sam Weinberg; Pfc. Louden Downey"
-      performer: "Joshua Malina"
-      person_id: "60364"
+    - character: "Capt Jack Ross; LCpl Howard W. Dawson"
+      performer: "Miles Fowler"
+      person_id: "pbp-milesfowler"
       covers: null
       start: null
       end: null
-    - character: "Ensemble"
-      performer: "Ron Ostrow"
-      person_id: "95668"
+    - character: "LtCol Nathan R. Jessep; Maj Matthew Markinson"
+      performer: "Christopher Gurr"
+      person_id: "18086"
+      covers: null
+      start: null
+      end: null
+    - character: "LCDR Joanne Galloway; CAPT J. A. Randolph; CDR Walter Stone; CAPT Isaac Whitaker; Orderly"
+      performer: "Mahira Kakkar"
+      person_id: "pbp-mahirakakkar"
+      covers: null
+      start: null
+      end: null
+    - character: "LCDR Joanne Galloway"
+      performer: "Shunté Lofton"
+      person_id: "pbp-shuntelofton"
+      covers: null
+      start: null
+      end: null
+    - character: "LTJG Daniel Kaffee; PFC William T. Santiago"
+      performer: "Quentin Nguyen-duy"
+      person_id: "pbp-quentinnguyenduy"
+      covers: null
+      start: null
+      end: null
+    - character: "Marine/Military Personnel"
+      performer: "Austin Phillips"
+      person_id: "pbp-austinphillips"
+      covers: null
+      start: null
+      end: null
+    - character: "LTJG Daniel Kaffee; LTJG Sam Weinberg; 1stLt Jonathan Kendrick"
+      performer: "Stephen Michael Spencer"
+      person_id: "pbp-stephenmichaelspencer"
       covers: null
       start: null
       end: null
   swings: []
   standbys: []
   creative:
-    - department: "music"
-      role: "Incidental Music"
-      name: "John Gromada"
-      person_id: "57599"
     - department: "writing"
-      role: "Writer"
+      role: "Playwright"
       name: "Aaron Sorkin"
       person_id: "503"
+    - department: "writing"
+      role: "Dramaturg"
+      name: "Karina Patel"
+      person_id: "pbp-karinapatel"
     - department: "direction"
       role: "Director"
-      name: "Don Scardino"
-      person_id: "24099"
+      name: "Michael Arden"
+      person_id: "78420"
+    - department: "direction"
+      role: "Associate Director"
+      name: "Henry Gottfried"
+      person_id: "pbp-henrygottfried"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Madison Cole"
+      person_id: "pbp-madisoncole"
+    - department: "direction"
+      role: "Movement Director"
+      name: "Ricky Ubeda"
+      person_id: "93388"
+    - department: "direction"
+      role: "Fight Director"
+      name: "Rick Sordelet"
+      person_id: "93359"
+    - department: "direction"
+      role: "Fight Director"
+      name: "Christian Kelly Sordelet"
+      person_id: "17828"
+    - department: "direction"
+      role: "LCT Kewsong Lee Artistic Director"
+      name: "Lear deBessonet"
+      person_id: "pbp-leardebessonet"
+    - department: "direction"
+      role: "LCT Managing Director"
+      name: "Mike Schleifer"
+      person_id: "pbp-mikeschleifer"
     - department: "design"
       role: "Scenic Design"
-      name: "Ben Edwards"
-      person_id: "9169"
+      name: "Dane Laffrey"
+      person_id: "20838"
     - department: "design"
       role: "Costume Design"
-      name: "David C Woolard"
-      person_id: "21586"
+      name: "Alejo Vietti"
+      person_id: "2417"
     - department: "design"
       role: "Lighting Design"
-      name: "Thomas R Skelton"
-      person_id: "104719"
+      name: "Japhy Weideman"
+      person_id: "53051"
     - department: "design"
       role: "Sound Design"
-      name: "John Gromada"
-      person_id: "57599"
+      name: "Joshua Reid"
+      person_id: "60369"
     - department: "design"
-      role: "Hair Design"
-      name: "Robert Cybula"
-      person_id: "93948"
+      role: "Hair & Wig Design"
+      name: "Cookie Jordan"
+      person_id: "19665"
+    - department: "design"
+      role: "Makeup Design"
+      name: "Kirk Cambridge-Del Pesche"
+      person_id: "pbp-kirkcambridgedelpesche"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "Henry Blazer"
+      person_id: "pbp-henryblazer"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Elivia Bovenzi Blitz"
+      person_id: "pbp-eliviabovenziblitz"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Andrew Burns"
+      person_id: "pbp-andrewburns"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Ken Wills"
+      person_id: "pbp-kenwills"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Sasha Finley"
+      person_id: "pbp-sashafinley"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Owen Meadows"
+      person_id: "pbp-owenmeadows"
+    - department: "design"
+      role: "Associate Hair and Wig Designer"
+      name: "Briana Capo"
+      person_id: "pbp-brianacapo"
   producers:
     - role: "Producer"
-      name: "David Brown"
-      person_id: "21566"
+      name: "Lincoln Center Theater"
+      person_id: "pbp-lincolncentertheater"
+    - role: "LCT Executive Producer"
+      name: "Bartlett Sher"
+      person_id: "8630"
+    - role: "Stacey and Eric Mindich Producer"
+      name: "Nicole Kastrinos"
+      person_id: "84782"
     - role: "Producer"
-      name: "Lewis Allen"
-      person_id: "66985"
+      name: "No Guarantees Productions"
+      person_id: "pbp-noguaranteesproductions"
     - role: "Producer"
-      name: "Robert Whitehead"
-      person_id: "94992"
+      name: "Tom Kirdahy"
+      person_id: "pbp-tomkirdahy"
     - role: "Producer"
-      name: "Roger L Stevens"
-      person_id: "95407"
+      name: "Kevin Ryan"
+      person_id: "63710"
     - role: "Producer"
-      name: "Kathy Levin"
-      person_id: "pbp-kathylevin"
+      name: "Lamar Richardson"
+      person_id: "pbp-lamarrichardson"
     - role: "Producer"
-      name: "Suntory International Corporation"
-      person_id: "102013"
-    - role: "Producer"
-      name: "The Shubert Organization"
-      person_id: "103908"
+      name: "Mary Sullivan"
+      person_id: "76282"
+    - role: "Co-Producer"
+      name: "Oddly Specific Productions"
+      person_id: "pbp-oddlyspecificproductions"
+    - role: "Co-Producer"
+      name: "Michael Page"
+      person_id: "79043"
+    - role: "Co-Producer"
+      name: "Chris Coluzzi/An 11:11 Experience"
+      person_id: "pbp-chriscoluzzian1111experience"
+    - role: "Co-Producer"
+      name: "Haviland and Neff/Chiodo and Kaufer"
+      person_id: "pbp-havilandandneffchiodoandkaufer"
+    - role: "Co-Producer"
+      name: "MTLD Productions"
+      person_id: "pbp-mtldproductions"
+    - role: "Co-Producer"
+      name: "Marguerite Steed Hoffman"
+      person_id: "pbp-margueritesteedhoffman"
+    - role: "Associate Producer"
+      name: "Doug Middlebrook"
+      person_id: "pbp-dougmiddlebrook"
+    - role: "Associate Producer"
+      name: "Kalina Ko"
+      person_id: "pbp-kalinako"
   crew:
-    - role: "Production Stage Manager"
-      name: "Dianne Trulock"
-      person_id: "23429"
-    - role: "Stage Manager"
-      name: "John Handy"
-      person_id: "57653"
-    - role: "Technical Supervisor"
-      name: "Neil A Mazzella"
-      person_id: "84093"
-    - role: "Technical Supervisor"
-      name: "Gene O'Donovan"
-      person_id: "38003"
     - role: "Casting"
-      name: "Pat McCorkle"
-      person_id: "86830"
-    - role: "General Manager"
-      name: "Stuart Thompson"
-      person_id: "101874"
+      name: "The Telsey Office"
+      person_id: "pbp-thetelseyoffice"
+    - role: "Casting"
+      name: "Bernard Telsey"
+      person_id: "9697"
+    - role: "Casting"
+      name: "Karyn Casl"
+      person_id: "pbp-karyncasl"
+    - role: "Dance Captain"
+      name: "Austin Phillips"
+      person_id: "pbp-austinphillips"
+    - role: "Production Stage Manager"
+      name: "Charles Means"
+      person_id: "16737"
+    - role: "1st Assistant Stage Manager"
+      name: "Thomas Dieter"
+      person_id: "pbp-thomasdieter"
+    - role: "2nd Assistant Stage Manager"
+      name: "Dana Williams"
+      person_id: "20823"
+    - role: "Production Properties"
+      name: "Kyle Barrineau"
+      person_id: "pbp-kylebarrineau"
+    - role: "Fight Captain"
+      name: "Alex Ekker"
+      person_id: "pbp-alexekker"
+    - role: "Vocal Coach"
+      name: "Kate Wilson"
+      person_id: "62142"
+    - role: "Associate General Manager"
+      name: "James R. Geoghegan"
+      person_id: "pbp-jamesrgeoghegan"
+    - role: "Associate General Manager"
+      name: "Jessica Morrow"
+      person_id: "pbp-jessicamorrow"
     - role: "Company Manager"
-      name: "Bruce Klinger"
-      person_id: "13200"
-    - role: "General Press Representative"
-      name: "David Powers"
-      person_id: "22154"
-    - role: "Stage Manager"
-      name: "David Hyslop"
-      person_id: "21874"
+      name: "Matthew Markoff"
+      person_id: "76734"
+    - role: "Associate Company Manager"
+      name: "Clarissa Po"
+      person_id: "pbp-clarissapo"
+    - role: "Press Representative"
+      name: "Rick Miramontez"
+      person_id: "93343"
+    - role: "Press Representative"
+      name: "Marie Bshara"
+      person_id: "pbp-mariebshara"
+    - role: "Press Representative"
+      name: "Michael Jorgensen"
+      person_id: "pbp-michaeljorgensen"
+    - role: "Press Representative"
+      name: "Morgan Zysman"
+      person_id: "pbp-morganzysman"
+    - role: "Press Representative"
+      name: "Bailey Everett"
+      person_id: "pbp-baileyeverett"
+    - role: "Advertising"
+      name: "AKA"
+      person_id: "pbp-aka"
+    - role: "Chief Marketing Officer"
+      name: "Robert Jones"
+      person_id: "94315"
   orchestra: []
-  replacements:
-    - role: "Replacement Performer"
-      name: "Mike Hodge"
-      person_id: "79600"
-      character: "Capt. Julius Alexander Randolph"
-    - role: "Replacement Performer"
-      name: "Betsy Joslyn"
-      person_id: "10395"
-      character: "Lt. Cmdr. Joanne Galloway"
+  replacements: []
   guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
@@ -499,34 +595,27 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| Capt. Isaac Whitaker | Edmond Genest |
-| Capt. Julius Alexander Randolph | Paul Butler |
-| Capt. Matthew A. Markinson | Robert Hogan |
-| Cmdr. Walter Stone | Fritz Sperberg |
-| Cpl. Jeffrey Owen Howard | Geoffrey Nauffts |
-| Ensemble | Stephen Bradbury |
-| Ensemble | George Gerdes |
-| Ensemble | Jeffrey Dreisbach |
-| Ensemble | Joshua Malina |
-| Ensemble | Michael Genet |
-| Lance Cpl. Harold W. Dawson | Victor Love |
-| Lt. Cmdr. Joanne Galloway | Megan Gallagher |
-| Lt. Col. Nathan Jessep | Stephen Lang |
-| Lt. j.g. Daniel A. Kaffee | Tom Hulce |
-| Lt. j.g. Sam Weinberg | Mark Nelson |
-| Lt. Jack Ross | Clark Gregg |
-| Lt. Jonathan James Kendrick | Ted Marcoux |
-| Pfc. Louden Downey | Michael Dolan |
-| Pfc. William T. Santiago | Arnold Molina |
-| Sentry | Ron Ostrow |
-| Unnamed role | Timothy Busfield |
-| Unnamed role | Bradley Whitford |
-| Unnamed role | Michael Countryman |
-| Unnamed role | Michael O'Hare |
-| Unnamed role | Pamela Blair |
-| Unnamed role | Perry King |
-| Unnamed role | Ron Perlman |
-| Unnamed role | Kurt Deutsch |
+| 1stLt Jonathan Kendrick | John Zdrojeski |
+| CAPT Isaac Whitaker | Billy Eugene Jones |
+| CAPT J. A. Randolph | Stephanie Berry |
+| Capt Jack Ross | Michael Oberholtzer |
+| CDR Walter Stone | Christopher Gurr |
+| Cpl Jeffrey Howard | Michael Braugher |
+| LCDR Joanne Galloway | Krysta Rodriguez |
+| LCpl Harold W. Dawson | Lavel Schley |
+| LtCol Nathan R. Jessep | Bradley Whitford |
+| LTJG Daniel Kaffee | Tom Blyth |
+| LTJG Sam Weinberg | Nick Blaemire |
+| Maj Matthew Markinson | Thom Sesma |
+| Marine/Military Personnel | Alex Ekker |
+| Marine/Military Personnel | Brendan Behm |
+| Marine/Military Personnel | Drew Elhamalawy |
+| Marine/Military Personnel | Miles Fowler |
+| Marine/Military Personnel | Quentin Nguyen-duy |
+| Marine/Military Personnel | Stephen Michael Spencer |
+| Orderly | Shunté Lofton |
+| PFC Louden Downey | Collin Kelly Sordelet |
+| PFC William T. Santiago | Daniel Velez |
 
 Roles are alphabetical; the source does not preserve billing order.
 
@@ -534,21 +623,23 @@ Roles are alphabetical; the source does not preserve billing order.
 
 | Character | Performer | Credit |
 | --- | --- | --- |
-| Capt. Isaac Whitaker; Capt. Julius Alexander Randolph; Capt. Matthew A. Markinson | Stephen Bradbury | Understudy/Swing |
-| Cmdr. Walter Stone; Lt. Jonathan James Kendrick | Jeffrey Dreisbach | Understudy/Swing |
-| Cpl. Jeffrey Owen Howard; Lt. j.g. Sam Weinberg; Pfc. Louden Downey | Joshua Malina | Understudy/Swing |
-| Ensemble | Ron Ostrow | Understudy/Swing |
-| Lance Cpl. Harold W. Dawson; Pfc. William T. Santiago | Michael Genet | Understudy/Swing |
-| Lt. Cmdr. Joanne Galloway | Annette Helde | Understudy/Swing |
-| Lt. Col. Nathan Jessep; Lt. Jack Ross | George Gerdes | Understudy/Swing |
-| Lt. j.g. Daniel A. Kaffee | Clark Gregg | Understudy/Swing |
+| Capt Jack Ross | Michael Braugher | Understudy/Swing |
+| Capt Jack Ross; LCpl Howard W. Dawson | Miles Fowler | Understudy/Swing |
+| Cpl Jeffrey Howard; LCpl Harold W. Dawson | Alex Ekker | Understudy/Swing |
+| Cpl. Jeffrey Howard; PFC Louden Downey | Brendan Behm | Understudy/Swing |
+| LCDR Joanne Galloway | Shunté Lofton | Understudy/Swing |
+| LCDR Joanne Galloway; CAPT J. A. Randolph; CDR Walter Stone; CAPT Isaac Whitaker; Orderly | Mahira Kakkar | Understudy/Swing |
+| LTJG Daniel Kaffee; LTJG Sam Weinberg; 1stLt Jonathan Kendrick | Stephen Michael Spencer | Understudy/Swing |
+| LTJG Daniel Kaffee; PFC William T. Santiago | Quentin Nguyen-duy | Understudy/Swing |
+| LTJG Sam Weinberg; 1stLt Jonathan Kendrick | Tim Creavin | Understudy/Swing |
+| LtCol Nathan R. Jessep; CAPT J. A. Randolph; CDR Walter Stone; CAPT Isaac Whitaker; Maj Matthew Markinson | Peter Bradbury | Understudy/Swing |
+| LtCol Nathan R. Jessep; Maj Matthew Markinson | Christopher Gurr | Understudy/Swing |
+| Marine/Military Personnel | Austin Phillips | Understudy/Swing |
+| PFC Louden Downey; PFC William T. Santiago | Drew Elhamalawy | Understudy/Swing |
 
 ## Cast Replacements
 
-| Character | Performer | Credit |
-| --- | --- | --- |
-| Capt. Julius Alexander Randolph | Mike Hodge | Replacement Performer |
-| Lt. Cmdr. Joanne Galloway | Betsy Joslyn | Replacement Performer |
+No cast replacements recorded.
 
 ## Guest Appearances
 
@@ -556,43 +647,66 @@ No guest appearances recorded.
 
 ## Music
 
-| Role | Person |
-| --- | --- |
-| Incidental Music | John Gromada |
+No music credits recorded.
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
-| Director | Don Scardino |
+| Assistant Director | Madison Cole |
+| Associate Director | Henry Gottfried |
+| Director | Michael Arden |
+| Fight Director | Christian Kelly Sordelet, Rick Sordelet |
+| LCT Kewsong Lee Artistic Director | Lear deBessonet |
+| LCT Managing Director | Mike Schleifer |
+| Movement Director | Ricky Ubeda |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
-| Costume Design | David C Woolard |
-| Hair Design | Robert Cybula |
-| Lighting Design | Thomas R Skelton |
-| Scenic Design | Ben Edwards |
-| Sound Design | John Gromada |
+| Assistant Costume Designer | Andrew Burns |
+| Assistant Lighting Designer | Sasha Finley |
+| Associate Costume Designer | Elivia Bovenzi Blitz |
+| Associate Hair and Wig Designer | Briana Capo |
+| Associate Lighting Designer | Ken Wills |
+| Associate Scenic Designer | Henry Blazer |
+| Associate Sound Designer | Owen Meadows |
+| Costume Design | Alejo Vietti |
+| Hair & Wig Design | Cookie Jordan |
+| Lighting Design | Japhy Weideman |
+| Makeup Design | Kirk Cambridge-Del Pesche |
+| Scenic Design | Dane Laffrey |
+| Sound Design | Joshua Reid |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
-| Producer | David Brown, Kathy Levin, Lewis Allen, Robert Whitehead, Roger L Stevens, Suntory International Corporation, The Shubert Organization |
+| Associate Producer | Doug Middlebrook, Kalina Ko |
+| Co-Producer | Chris Coluzzi/An 11:11 Experience, Haviland and Neff/Chiodo and Kaufer, MTLD Productions, Marguerite Steed Hoffman, Michael Page, Oddly Specific Productions |
+| LCT Executive Producer | Bartlett Sher |
+| Producer | Kevin Ryan, Lamar Richardson, Lincoln Center Theater, Mary Sullivan, No Guarantees Productions, Tom Kirdahy |
+| Stacey and Eric Mindich Producer | Nicole Kastrinos |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
-| Casting | Pat McCorkle |
-| Company Manager | Bruce Klinger |
-| General Manager | Stuart Thompson |
-| General Press Representative | David Powers |
-| Production Stage Manager | Dianne Trulock |
-| Stage Manager | David Hyslop, John Handy |
-| Technical Supervisor | Gene O'Donovan, Neil A Mazzella |
+| 1st Assistant Stage Manager | Thomas Dieter |
+| 2nd Assistant Stage Manager | Dana Williams |
+| Advertising | AKA |
+| Associate Company Manager | Clarissa Po |
+| Associate General Manager | James R. Geoghegan, Jessica Morrow |
+| Casting | Bernard Telsey, Karyn Casl, The Telsey Office |
+| Chief Marketing Officer | Robert Jones |
+| Company Manager | Matthew Markoff |
+| Dance Captain | Austin Phillips |
+| Fight Captain | Alex Ekker |
+| Press Representative | Bailey Everett, Marie Bshara, Michael Jorgensen, Morgan Zysman, Rick Miramontez |
+| Production Properties | Kyle Barrineau |
+| Production Stage Manager | Charles Means |
+| Vocal Coach | Kate Wilson |
 
 ## Orchestra
 
@@ -602,8 +716,11 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| In Association with | The John F. Kennedy Center for the Performing Arts |
-| Originally Presented | Heritage Repertory Theatre of The University of Virginia, Dept. of Drama |
+| General Management | ShowTown Theatricals |
+| Original Music | Gabriel Mann |
+| Production Management | Kevin Orzechowski, Paul Smithyman |
+| Public Relations | DKC/O&amp;M |
+| Social Media Manager | Martín Acuña |
 
 ## Box Office
 

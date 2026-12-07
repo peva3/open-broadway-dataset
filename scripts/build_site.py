@@ -403,7 +403,14 @@ def venue_history() -> dict[str, Any]:
 
 
 def canonical_venue(name: str) -> str:
-    return venue_history()["aliases"].get(fold(name), name)
+    aliases = venue_history()["aliases"]
+    key = fold(name)
+    if key in aliases:
+        return aliases[key]
+    base = re.sub(r"\s*\((?:broadway|new york)\)$", "", name, flags=re.I).strip()
+    if base != name:
+        return aliases.get(fold(base), base)
+    return name
 
 
 def venue_gaps(shows: list[dict[str, Any]], name: str) -> list[dict[str, Any]]:
@@ -606,6 +613,17 @@ def summarize_show(show: dict[str, Any]) -> dict[str, Any]:
             "archived": as_text(official_row.get("archived_url")),
         }
     opening_year = show_year(show)
+    opening_text = as_text(dates.get("opening"))
+    closing_text = as_text(dates.get("closing"))
+    status = as_text(show.get("status"))
+    if status == "closed" and closing_text and closing_text[:10] >= dt.date.today().isoformat():
+        status = "open-ended"
+    season = None
+    if opening_year:
+        try:
+            season = opening_year + 1 if int(opening_text[5:7]) >= 5 else opening_year
+        except ValueError:
+            season = opening_year
 
     search_names: list[str] = []
     for row in credits["cast"][:12]:
@@ -631,9 +649,10 @@ def summarize_show(show: dict[str, Any]) -> dict[str, Any]:
         "title": as_text(show.get("title")) or show["_path"].stem,
         "year": opening_year,
         "decade": (opening_year // 10 * 10) if opening_year else None,
-        "opening": as_text(dates.get("opening")),
-        "closing": as_text(dates.get("closing")),
-        "status": as_text(show.get("status")),
+        "opening": opening_text,
+        "closing": closing_text,
+        "status": status,
+        "season": season,
         "type": as_text(show.get("show_type")),
         "production_type": as_text(show.get("production_type")),
         "is_revival": bool(show.get("is_revival")),
@@ -899,8 +918,8 @@ def render_show_page(show: dict[str, Any], summary: dict[str, Any]) -> str:
     official = summary.get("official")
     show_type = as_text(show.get("show_type"))
     production_type = as_text(show.get("production_type"))
-    status = as_text(show.get("status"))
-    venue_names = [as_text(v.get("name")) for v in broadway if as_text(v.get("name"))]
+    status = as_text(summary.get("status"))
+    venue_names = list(summary.get("venue_names") or [])
     venue_text = " / ".join(venue_names) or "Venue not recorded"
     venue_html = " / ".join(
         f'<a href="{root}venues/{slugify(name)}.html">{esc(name)}</a>' for name in venue_names
@@ -1321,6 +1340,7 @@ def index_page(stats: dict[str, Any], year_entries: list[dict[str, Any]]) -> str
       </div>
       <div class="filters">
         <span class="filter-label">Filter</span>
+        <select class="chip" id="season-filter" aria-label="Filter by award season"><option value="">All award seasons</option><option value="2027">2026–27</option><option value="2026">2025–26</option><option value="2025">2024–25</option><option value="2024">2023–24</option><option value="2023">2022–23</option><option value="2022">2021–22</option><option value="2021">2020–21</option><option value="2020">2019–20</option><option value="2019">2018–19</option><option value="2018">2017–18</option><option value="2017">2016–17</option><option value="2016">2015–16</option><option value="2015">2014–15</option><option value="2014">2013–14</option><option value="2013">2012–13</option><option value="2012">2011–12</option><option value="2011">2010–11</option><option value="2010">2009–10</option><option value="2009">2008–09</option><option value="2008">2007–08</option><option value="2007">2006–07</option><option value="2006">2005–06</option><option value="2005">2004–05</option><option value="2004">2003–04</option><option value="2003">2002–03</option><option value="2002">2001–02</option><option value="2001">2000–01</option><option value="2000">1999–00</option><option value="1999">1998–99</option><option value="1998">1997–98</option><option value="1997">1996–97</option><option value="1996">1995–96</option><option value="1995">1994–95</option><option value="1994">1993–94</option><option value="1993">1992–93</option><option value="1992">1991–92</option><option value="1991">1990–91</option><option value="1990">1989–90</option><option value="1989">1988–89</option><option value="1988">1987–88</option><option value="1987">1986–87</option><option value="1986">1985–86</option><option value="1985">1984–85</option><option value="1984">1983–84</option><option value="1983">1982–83</option><option value="1982">1981–82</option><option value="1981">1980–81</option><option value="1980">1979–80</option><option value="1979">1978–79</option><option value="1978">1977–78</option><option value="1977">1976–77</option><option value="1976">1975–76</option><option value="1975">1974–75</option><option value="1974">1973–74</option><option value="1973">1972–73</option><option value="1972">1971–72</option><option value="1971">1970–71</option><option value="1970">1969–70</option><option value="1969">1968–69</option><option value="1968">1967–68</option><option value="1967">1966–67</option><option value="1966">1965–66</option><option value="1965">1964–65</option><option value="1964">1963–64</option><option value="1963">1962–63</option><option value="1962">1961–62</option><option value="1961">1960–61</option><option value="1960">1959–60</option><option value="1959">1958–59</option><option value="1958">1957–58</option><option value="1957">1956–57</option><option value="1956">1955–56</option><option value="1955">1954–55</option><option value="1954">1953–54</option><option value="1953">1952–53</option><option value="1952">1951–52</option><option value="1951">1950–51</option><option value="1950">1949–50</option><option value="1949">1948–49</option><option value="1948">1947–48</option><option value="1947">1946–47</option><option value="1946">1945–46</option><option value="1945">1944–45</option><option value="1944">1943–44</option><option value="1943">1942–43</option><option value="1942">1941–42</option><option value="1941">1940–41</option><option value="1940">1939–40</option><option value="1939">1938–39</option><option value="1938">1937–38</option><option value="1937">1936–37</option><option value="1936">1935–36</option><option value="1935">1934–35</option><option value="1934">1933–34</option><option value="1933">1932–33</option><option value="1932">1931–32</option><option value="1931">1930–31</option><option value="1930">1929–30</option><option value="1929">1928–29</option><option value="1928">1927–28</option><option value="1927">1926–27</option></select>
         <label class="chip"><input type="checkbox" id="has-awards"> Has awards</label>
         <label class="chip"><input type="checkbox" id="has-grosses"> Has box office</label>
         <select class="chip" id="decade-filter" aria-label="Filter by decade">
@@ -1341,6 +1361,8 @@ def index_page(stats: dict[str, Any], year_entries: list[dict[str, Any]]) -> str
           <option value="relevance">Best match</option>
           <option value="year-desc">Newest first</option>
           <option value="year-asc">Oldest first</option>
+          <option value="season-desc">Award season, newest</option>
+          <option value="season-asc">Award season, oldest</option>
           <option value="title">Title A–Z</option>
           <option value="performances">Longest run</option>
           <option value="awards">Most awards</option>

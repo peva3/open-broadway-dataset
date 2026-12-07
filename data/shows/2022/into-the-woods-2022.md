@@ -30,361 +30,275 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Mysterious Man; Narrator"
-      performer: "Tom Aldredge"
-      person_id: "105275"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Edmund Lyndeck"
-      person_id: "27326"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Dick Cavett"
-      person_id: "23448"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Baker's Wife"
-      performer: "Joanna Gleason"
-      person_id: "56082"
+      performer: "Sara Bareilles"
+      person_id: "98603"
       billing: null
       start: null
       end: null
       note: null
     - character: "Unnamed role"
-      performer: "Cynthia Sikes"
-      person_id: "pbp-cynthiasikes"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Mary Gordon Murray"
-      person_id: "75813"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Kay McClelland"
-      person_id: "62860"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Lauren Mitchell"
-      person_id: "65083"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Witch"
-      performer: "Bernadette Peters"
-      person_id: "9560"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Nancy Dussault"
-      person_id: "83467"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Betsy Joslyn"
-      person_id: "10395"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Phylicia Rashad"
-      person_id: "89991"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Ellen Foley"
-      person_id: "29927"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Cinderella's Prince; Wolf"
-      performer: "Robert Westenberg"
-      person_id: "94987"
+      performer: "Stephanie J Block"
+      person_id: "101142"
       billing: null
       start: null
       end: null
       note: null
     - character: "Baker"
-      performer: "Chip Zien"
-      person_id: "17640"
+      performer: "Brian d'Arcy James"
+      person_id: "12974"
       billing: null
       start: null
       end: null
       note: null
-    - character: "Jack's Mother"
-      performer: "Barbara Bryne"
-      person_id: "8158"
+    - character: "Unnamed role"
+      performer: "Sebastian Arcelus"
+      person_id: "99182"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Witch"
+      performer: "Patina Miller"
+      person_id: "86897"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Joaquina Kalukango"
+      person_id: "56153"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Montego Glover"
+      person_id: "81746"
       billing: null
       start: null
       end: null
       note: null
     - character: "Cinderella"
-      performer: "Kim Crosby"
-      person_id: "63787"
+      performer: "Phillipa Soo"
+      person_id: "89944"
       billing: null
       start: null
       end: null
       note: null
     - character: "Unnamed role"
-      performer: "Patricia Ben Peterson"
-      person_id: "86922"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Sleeping Beauty"
-      performer: "Maureen Davis"
-      person_id: "77063"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Little Red Riding Hood"
-      performer: "Danielle Ferland"
-      person_id: "21117"
+      performer: "Denee Benton"
+      person_id: "22924"
       billing: null
       start: null
       end: null
       note: null
     - character: "Unnamed role"
-      performer: "LuAnne Ponce"
-      person_id: "pbp-luanneponce"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Cinderella's Stepmother"
-      performer: "Joy Franz"
-      person_id: "60441"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Steward"
-      performer: "Philip Hoffman"
-      person_id: "89746"
+      performer: "Krysta Rodriguez"
+      person_id: "64196"
       billing: null
       start: null
       end: null
       note: null
     - character: "Unnamed role"
-      performer: "Adam Grupper"
-      person_id: "783"
+      performer: "Diane Phelan"
+      person_id: "23405"
       billing: null
       start: null
       end: null
       note: null
-    - character: "Snow White"
-      performer: "Jean Kelly"
-      person_id: "53610"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Cindy Robinson"
-      person_id: "18268"
+    - character: "Cinderella's Prince; Wolf"
+      performer: "Gavin Creel"
+      person_id: "37808"
       billing: null
       start: null
       end: null
       note: null
     - character: "Unnamed role"
-      performer: "Heather Shulman"
-      person_id: "pbp-heathershulman"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Cinderella's Mother; Giant; Grandmother"
-      performer: "Merle Louise"
-      person_id: "78268"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Cinderella's Father"
-      performer: "Edmund Lyndeck"
-      person_id: "27326"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Florinda"
-      performer: "Kay McClelland"
-      person_id: "62860"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Lucinda"
-      performer: "Lauren Mitchell"
-      person_id: "65083"
+      performer: "Andy Karl"
+      person_id: "4877"
       billing: null
       start: null
       end: null
       note: null
     - character: "Unnamed role"
-      performer: "Teresa Burrell"
-      person_id: "103435"
+      performer: "Cheyenne Jackson"
+      person_id: "17582"
       billing: null
       start: null
       end: null
       note: null
     - character: "Rapunzel's Prince"
-      performer: "Chuck Wagner"
-      person_id: "18234"
+      performer: "Joshua Henry"
+      person_id: "60359"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Little Red Ridinghood"
+      performer: "Julia Lester"
+      person_id: "pbp-julialester"
       billing: null
       start: null
       end: null
       note: null
     - character: "Unnamed role"
-      performer: "Don Goodspeed"
-      person_id: "23975"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Dean Butler"
-      person_id: "pbp-deanbutler"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Rapunzel"
-      performer: "Pamela Winslow"
-      person_id: "pbp-pamelawinslow"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Marin Mazzie"
-      person_id: "73897"
+      performer: "Katy Geraghty"
+      person_id: "62793"
       billing: null
       start: null
       end: null
       note: null
     - character: "Jack"
-      performer: "Ben Wright"
-      person_id: "9341"
+      performer: "Cole Thompson"
+      person_id: "pbp-colethompson"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Narrator; Mysterious Man"
+      performer: "David Patrick Kelly"
+      person_id: "22122"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cinderella's Mother; Granny; Giant's Wife"
+      performer: "Annie Golden"
+      person_id: "6040"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cinderella's Stepmother"
+      performer: "Nancy Opel"
+      person_id: "83558"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jack's Mother"
+      performer: "Aymee Garcia"
+      person_id: "7876"
       billing: null
       start: null
       end: null
       note: null
     - character: "Unnamed role"
-      performer: "Jeff Blumenkrantz"
-      person_id: "54143"
+      performer: "Ann Harada"
+      person_id: "5286"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lucinda"
+      performer: "Ta'Nika Gibson"
+      person_id: "pbp-tanikagibson"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cinderella's Father"
+      performer: "Albert Guerzon"
+      person_id: "2094"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Florinda"
+      performer: "Brooke Ishibashi"
+      person_id: "pbp-brookeishibashi"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Felicia Curry"
+      person_id: "pbp-feliciacurry"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Milky White"
+      performer: "Kennedy Kanagawa"
+      person_id: "pbp-kennedykanagawa"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Steward"
+      performer: "David Turner"
+      person_id: "22366"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jim Stanek"
+      person_id: "55562"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rapunzel"
+      performer: "Alysia Velez"
+      person_id: "pbp-alysiavelez"
       billing: null
       start: null
       end: null
       note: null
   understudies:
-    - character: "Mysterious Man; Narrator"
-      performer: "Edmund Lyndeck"
-      person_id: "27326"
+    - character: "Little Red Ridinghood; Lucinda; Florinda; Rapunzel"
+      performer: "Delphi Borich"
+      person_id: "pbp-delphiborich"
       covers: null
       start: null
       end: null
-    - character: "Jack; Rapunzel's Prince; Steward"
-      performer: "Jeff Blumenkrantz"
-      person_id: "54143"
+    - character: "Baker's Wife; Witch; Jack's Mother; Cinderella’s Mother/Granny/Giant"
+      performer: "Felicia Curry"
+      person_id: "pbp-feliciacurry"
       covers: null
       start: null
       end: null
-    - character: "Little Red Riding Hood; Rapunzel; Snow White"
-      performer: "Maureen Davis"
-      person_id: "77063"
+    - character: "Baker; Cinderella's Prince/Wolf; Rapunzel's Prince; Narrator/Mysterious Man"
+      performer: "Jason Forbach"
+      person_id: "53120"
       covers: null
       start: null
       end: null
-    - character: "Cinderella; Sleeping Beauty; Witch"
-      performer: "Suzzanne Douglas"
-      person_id: "102418"
+    - character: "Jack; Rapunzel's Prince; Milky White; Cinderella's Father"
+      performer: "Alex Joseph Grayson"
+      person_id: "pbp-alexjosephgrayson"
       covers: null
       start: null
       end: null
-    - character: "Witch"
-      performer: "Joy Franz"
-      person_id: "60441"
+    - character: "Baker; Cinderella's Prince/Wolf; Jack; Milky White; Steward"
+      performer: "Cameron Johnson"
+      person_id: "pbp-cameronjohnson"
       covers: null
       start: null
       end: null
-    - character: "Baker; Cinderella's Father"
-      performer: "Philip Hoffman"
-      person_id: "89746"
+    - character: "Narrator/Mysterious Man; Steward; Cinderella's Father"
+      performer: "Paul Kreppel"
+      person_id: "87763"
       covers: null
       start: null
       end: null
-    - character: "Little Red Riding Hood; Rapunzel"
-      performer: "Jean Kelly"
-      person_id: "53610"
+    - character: "Baker's Wife; Cinderella; Little Red Ridinghood; Florinda"
+      performer: "Mary Kate Moore"
+      person_id: "pbp-marykatemoore"
       covers: null
       start: null
       end: null
-    - character: "Cinderella's Mother; Cinderella's Stepmother; Giant; Grandmother; Jack's Mother"
-      performer: "Carolyn Marlow"
-      person_id: "15040"
+    - character: "Cinderella; Lucinda; Cinderella's Stepmother; Rapunzel"
+      performer: "Diane Phelan"
+      person_id: "23405"
       covers: null
       start: null
       end: null
-    - character: "Baker's Wife"
-      performer: "Kay McClelland"
-      person_id: "62860"
-      covers: null
-      start: null
-      end: null
-    - character: "Baker's Wife"
-      performer: "Lauren Mitchell"
-      person_id: "65083"
-      covers: null
-      start: null
-      end: null
-    - character: "Cinderella's Prince; Jack; Rapunzel's Prince; Wolf"
-      performer: "Michael Piontek"
-      person_id: "79068"
-      covers: null
-      start: null
-      end: null
-    - character: "Cinderella's Prince; Wolf"
-      performer: "Chuck Wagner"
-      person_id: "18234"
-      covers: null
-      start: null
-      end: null
-    - character: "Cinderella; Florinda; Lucinda"
-      performer: "Pamela Winslow"
-      person_id: "pbp-pamelawinslow"
-      covers: null
-      start: null
-      end: null
-    - character: "Baker's Wife; Florinda; Lucinda"
-      performer: "Colleen Fitzpatrick"
-      person_id: "19355"
+    - character: "Witch; Jack's Mother; Cinderella’s Mother/Granny/Giant; Cinderella's Stepmother"
+      performer: "Lucia Spina"
+      person_id: "69771"
       covers: null
       start: null
       end: null
@@ -392,261 +306,331 @@ people:
   standbys: []
   creative:
     - department: "music"
-      role: "Musical Director"
-      name: "Paul Gemignani"
-      person_id: "87628"
+      role: "Conductor"
+      name: "Robert Berman"
+      person_id: "pbp-robertberman"
     - department: "music"
-      role: "Assistant Conductor"
-      name: "Scott Frankel"
-      person_id: "98975"
+      role: "Associate Conductor"
+      name: "Joshua Rosenblum"
+      person_id: "60370"
     - department: "music"
-      role: "Assistant Conductor"
-      name: "Jeffrey Saver"
-      person_id: "54344"
+      role: "Music Director"
+      name: "Robert Berman"
+      person_id: "pbp-robertberman"
     - department: "music"
-      role: "Music Orchestrations"
+      role: "Orchestrations"
       name: "Jonathan Tunick"
       person_id: "59210"
+    - department: "music"
+      role: "Associate Music Director"
+      name: "John Bell"
+      person_id: "pbp-johnbell"
     - department: "direction"
       role: "Director"
-      name: "James Lapine"
-      person_id: "51785"
+      name: "Lear deBessonet"
+      person_id: "pbp-leardebessonet"
     - department: "direction"
-      role: "Musical Staging"
-      name: "Lar Lubovitch"
-      person_id: "64610"
+      role: "Choreographer"
+      name: "Lorin Latarro"
+      person_id: "68668"
+    - department: "direction"
+      role: "Director of Equity Diversity and Inclusion"
+      name: "Nicole Johnson"
+      person_id: "pbp-nicolejohnson"
+    - department: "direction"
+      role: "Associate Director"
+      name: "Victoria Davidjohn"
+      person_id: "pbp-victoriadavidjohn"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Martavius Parrish"
+      person_id: "pbp-martaviusparrish"
+    - department: "direction"
+      role: "Associate Choreographer"
+      name: "Matthew Steffens"
+      person_id: "76779"
+    - department: "direction"
+      role: "Associate Choreographer"
+      name: "Sierra Lai Barnett"
+      person_id: "pbp-sierralaibarnett"
     - department: "design"
       role: "Scenic Design"
-      name: "Tony Straiges"
-      person_id: "105972"
+      name: "David Rockwell"
+      person_id: "22204"
     - department: "design"
       role: "Costume Design"
-      name: "Ann Hould Ward"
-      person_id: "5304"
+      name: "Andrea Hood"
+      person_id: "pbp-andreahood"
     - department: "design"
       role: "Lighting Design"
-      name: "Richard Nelson"
-      person_id: "93005"
+      name: "Tyler Micoleau"
+      person_id: "106350"
     - department: "design"
-      role: "Sound Design"
-      name: "Alan Stieb"
-      person_id: "1939"
+      role: "Co-Sound Design"
+      name: "Scott Lehrer"
+      person_id: "99012"
     - department: "design"
-      role: "Sound Design"
-      name: "James Brousseau"
-      person_id: "pbp-jamesbrousseau"
+      role: "Co-Sound Design"
+      name: "Alex Neumann"
+      person_id: "2527"
     - department: "design"
-      role: "Hair Design"
-      name: "Phyllis Della"
-      person_id: "90032"
+      role: "Hair, Wigs & Makeup Design"
+      name: "Cookie Jordan"
+      person_id: "19665"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "Richard Jaris"
+      person_id: "92854"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "Lorraine Glover"
+      person_id: "pbp-lorraineglover"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "TJ Greenway"
+      person_id: "pbp-tjgreenway"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Matthew Pachtman"
+      person_id: "76749"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Lindsey Kuhn"
+      person_id: "pbp-lindseykuhn"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Jessica Creager"
+      person_id: "pbp-jessicacreager"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Kirk Fitzgerald"
+      person_id: "pbp-kirkfitzgerald"
+    - department: "design"
+      role: "Assistant Sound Designer"
+      name: "Germán Martinez"
+      person_id: "pbp-germanmartinez"
+    - department: "design"
+      role: "Associate Hair/Wig Designer"
+      name: "Harley Habberman"
+      person_id: "pbp-harleyhabberman"
+    - department: "design"
+      role: "Associate Makeup Designer"
+      name: "Joya Giambrone"
+      person_id: "pbp-joyagiambrone"
+    - department: "design"
+      role: "Assistant Puppet Designer"
+      name: "Camille Labarre"
+      person_id: "pbp-camillelabarre"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Sarafina Bush"
+      person_id: "pbp-sarafinabush"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Chris Hynds"
+      person_id: "pbp-chrishynds"
   producers:
-    - role: "Producer"
-      name: "Heidi Ettinger"
-      person_id: "44926"
-    - role: "Producer"
-      name: "Rocco Landesman"
-      person_id: "95226"
-    - role: "Producer"
-      name: "Rick Steiner"
-      person_id: "93364"
-    - role: "Producer"
-      name: "M. Anthony Fisher"
-      person_id: "pbp-manthonyfisher"
-    - role: "Producer"
-      name: "Frederic H Mayerson"
-      person_id: "36804"
     - role: "Producer"
       name: "Jujamcyn Theaters"
       person_id: "pbp-jujamcyntheaters"
-    - role: "Associate Producer"
-      name: "Greg C. Mosher"
-      person_id: "pbp-gregcmosher"
-    - role: "Associate Producer"
-      name: "Paula Fisher"
-      person_id: "pbp-paulafisher"
-    - role: "Associate Producer"
-      name: "David B. Brode"
-      person_id: "pbp-davidbbrode"
-    - role: "Associate Producer"
-      name: "The Mutual Benefit Companies"
-      person_id: "pbp-themutualbenefitcompanies"
-    - role: "Associate Producer"
-      name: "Fifth Avenue Productions"
-      person_id: "33756"
+    - role: "Producer"
+      name: "Jordan Roth"
+      person_id: "59264"
+    - role: "Producer"
+      name: "New York City Center"
+      person_id: "pbp-newyorkcitycenter"
+    - role: "Producer"
+      name: "Daryl Roth"
+      person_id: "21367"
+    - role: "Producer"
+      name: "Hunter Arnold"
+      person_id: "pbp-hunterarnold"
+    - role: "Producer"
+      name: "Concord Theatricals"
+      person_id: "pbp-concordtheatricals"
+    - role: "Producer"
+      name: "Nicole Eisenberg"
+      person_id: "pbp-nicoleeisenberg"
+    - role: "Producer"
+      name: "Jessica R Jenen"
+      person_id: "55198"
+    - role: "Producer"
+      name: "Michael Cassel Group"
+      person_id: "pbp-michaelcasselgroup"
+    - role: "Producer"
+      name: "Kevin Ryan"
+      person_id: "63710"
+    - role: "Producer"
+      name: "ShowTown Productions"
+      person_id: "pbp-showtownproductions"
+    - role: "Producer"
+      name: "Armstrong, Gold &amp; Ross"
+      person_id: "pbp-armstronggoldampross"
     - role: "Executive Producer"
-      name: "Michael David"
-      person_id: "78587"
-    - role: "Original Producer"
-      name: "The Old Globe Theatre"
-      person_id: "pbp-theoldglobetheatre"
+      name: "Nicole Kastrinos"
+      person_id: "84782"
   crew:
-    - role: "Music Contractor"
-      name: "Ronald Sell"
-      person_id: "95810"
-    - role: "Music Preparation Supervisor"
-      name: "Mathilde Pincus"
-      person_id: "76532"
-    - role: "Music Preparation Supervisor"
-      name: "Evan Morris"
-      person_id: "pbp-evanmorris"
-    - role: "Music Preparation Supervisor"
-      name: "Chelsea Music Services, Inc."
-      person_id: "pbp-chelseamusicservicesinc"
-    - role: "Production Supervisor"
-      name: "Pete Feller"
-      person_id: "88970"
-    - role: "Production Stage Manager"
-      name: "Frank Hartenstein"
-      person_id: "35543"
-    - role: "Stage Manager"
-      name: "Johnna Murray"
-      person_id: "58890"
-    - role: "Assistant Stage Manager"
-      name: "Marianne Cane"
-      person_id: "73274"
-    - role: "Assistant Stage Manager"
-      name: "James Dawson"
-      person_id: "51399"
-    - role: "Vocal Coach"
-      name: "Kristin Linklater"
-      person_id: "64157"
+    - role: "Associate Programmer"
+      name: "Sam Starobin"
+      person_id: "pbp-samstarobin"
+    - role: "Associate Programmer"
+      name: "Tim Crook"
+      person_id: "pbp-timcrook"
+    - role: "Associate Programmer"
+      name: "Nick Schenkel"
+      person_id: "pbp-nickschenkel"
+    - role: "Music Preparation"
+      name: "Joshua Clayton"
+      person_id: "60346"
     - role: "Casting"
-      name: "Joanna Merlin"
-      person_id: "56093"
-    - role: "General Manager"
-      name: "David, Strong, Warner, Inc."
-      person_id: "pbp-davidstrongwarnerinc"
-    - role: "Company Manager"
-      name: "Sandra Carlson"
-      person_id: "98469"
-    - role: "General Press Representative"
-      name: "The Joshua Ellis Office"
-      person_id: "pbp-thejoshuaellisoffice"
-    - role: "Advertising"
-      name: "Serino, Coyne &amp; Nappi"
-      person_id: "pbp-serinocoyneampnappi"
+      name: "The Telsey Office"
+      person_id: "pbp-thetelseyoffice"
+    - role: "Casting"
+      name: "Craig Burns"
+      person_id: "pbp-craigburns"
+    - role: "Dance Captain"
+      name: "Albert Guerzon"
+      person_id: "2094"
+    - role: "Production Stage Manager"
+      name: "Justin Scribner"
+      person_id: "61599"
     - role: "Stage Manager"
-      name: "Marianne Cane"
-      person_id: "73274"
+      name: "Jason Pacella"
+      person_id: "pbp-jasonpacella"
     - role: "Assistant Stage Manager"
-      name: "Donna A Drake"
-      person_id: "24428"
-    - role: "Assistant Stage Manager"
-      name: "Karen Armstrong"
-      person_id: "61756"
-    - role: "Casting Consultant"
-      name: "John Lyons"
-      person_id: "58013"
-    - role: "Casting Consultant"
-      name: "Ira Weitzman"
-      person_id: "48377"
-    - role: "Advertising"
-      name: "Fisher / LeDonne / Wilner"
-      person_id: "pbp-fisherledonnewilner"
-    - role: "Advertising"
-      name: "Jon Wilner"
-      person_id: "59077"
-    - role: "Advertising"
-      name: "Peter LeDonne"
-      person_id: "pbp-peterledonne"
+      name: "Plato Seto"
+      person_id: "pbp-platoseto"
+    - role: "Company Manager"
+      name: "Lizbeth Cone"
+      person_id: "68165"
+    - role: "Assistant Company Manager"
+      name: "Rachel Roberson"
+      person_id: "pbp-rachelroberson"
+    - role: "General Press Representative"
+      name: "DKC/O&amp;M"
+      person_id: "pbp-dkcoampm"
+    - role: "Press Representative"
+      name: "Rick Miramontez"
+      person_id: "93343"
+    - role: "Press Representative"
+      name: "Marie Bshara"
+      person_id: "pbp-mariebshara"
+    - role: "Press Representative"
+      name: "Kendall Edwards"
+      person_id: "pbp-kendalledwards"
+    - role: "Press Representative"
+      name: "Bailey Everett"
+      person_id: "pbp-baileyeverett"
+    - role: "Advertising & Marketing"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
+    - role: "Production Photographer"
+      name: "Matthew Murphy"
+      person_id: "pbp-matthewmurphy"
+    - role: "Production Photographer"
+      name: "Evan Zimmerman"
+      person_id: "pbp-evanzimmerman"
+    - role: "Production Stage Manager"
+      name: "Cody Renard Richard"
+      person_id: "19253"
   orchestra:
-    - instrument: "Violin 1"
-      performer: "Marilyn Reynolds"
-      person_id: "73871"
-      chair: null
-    - instrument: "Bassoon"
-      performer: "John Campo"
-      person_id: "57068"
-      chair: null
-    - instrument: "Cello"
-      performer: "Eileen Folson"
-      person_id: "28750"
-      chair: null
-    - instrument: "Clarinet"
-      performer: "John J Moses"
-      person_id: "57814"
+    - instrument: "Piano"
+      performer: "Joshua Rosenblum"
+      person_id: "60370"
       chair: null
     - instrument: "Flute"
-      performer: "Les Scott"
-      person_id: "66611"
+      performer: "Jeremy Clayton"
+      person_id: "pbp-jeremyclayton"
       chair: null
-    - instrument: "Horn I"
-      performer: "Ronald Sell"
-      person_id: "95810"
+    - instrument: "Clarinet"
+      performer: "Nuno Antunes"
+      person_id: "pbp-nunoantunes"
       chair: null
-    - instrument: "Horn II"
-      performer: "Richard Hagen"
-      person_id: "92787"
-      chair: null
-    - instrument: "Percussion"
-      performer: "Robert Ayers"
-      person_id: "93710"
-      chair: null
-    - instrument: "Piano"
-      performer: "Paul Ford"
-      person_id: "87607"
-      chair: null
-    - instrument: "Stand Up Bass"
-      performer: "Joseph Bonjiorno"
-      person_id: "pbp-josephbonjiorno"
+    - instrument: "Bassoon"
+      performer: "John Winder"
+      person_id: "58848"
       chair: null
     - instrument: "Trumpet"
-      performer: "Wilmer Wise"
-      person_id: "111866"
+      performer: "Timothy Schadt"
+      person_id: "105097"
       chair: null
-    - instrument: "Viola I"
-      performer: "Karl Bargen"
-      person_id: "61877"
+    - instrument: "Horns"
+      performer: "William De Vos"
+      person_id: "110484"
       chair: null
-    - instrument: "Viola II"
-      performer: "Maxine Roach"
-      person_id: "77505"
+    - instrument: "Horns"
+      performer: "Rheagan Osteen"
+      person_id: "pbp-rheaganosteen"
       chair: null
-    - instrument: "Violin II"
-      performer: "Laura Corcos"
-      person_id: "64881"
+    - instrument: "Percussion"
+      performer: "Erik Charlston"
+      person_id: "31335"
+      chair: null
+    - instrument: "Keyboard"
+      performer: "David Gursky"
+      person_id: "21803"
+      chair: null
+    - instrument: "Concertmaster"
+      performer: "Suzanne Ornstein"
+      person_id: "102367"
+      chair: null
+    - instrument: "Violin"
+      performer: "Monica K. Davis"
+      person_id: "pbp-monicakdavis"
+      chair: null
+    - instrument: "Viola"
+      performer: "David Blinn"
+      person_id: "21553"
+      chair: null
+    - instrument: "Viola"
+      performer: "Richard Brice"
+      person_id: "92553"
+      chair: null
+    - instrument: "Cello"
+      performer: "Deborah Assael Migliore"
+      person_id: "22663"
+      chair: null
+    - instrument: "Bass"
+      performer: "Lisa Stokes Chin"
+      person_id: "68059"
+      chair: null
+    - instrument: "Keyboard Programming"
+      performer: "Randy Cohen"
+      person_id: "91355"
+      chair: null
+    - instrument: "Keyboard Programming"
+      performer: "Randy Cohen Keyboards"
+      person_id: "pbp-randycohenkeyboards"
+      chair: null
+    - instrument: "Violin"
+      performer: "Kristina Musser Gitterman"
+      person_id: "pbp-kristinamussergitterman"
       chair: null
   replacements:
     - role: "Replacement Performer"
-      name: "Jennifer Chatfield"
-      person_id: "pbp-jenniferchatfield"
-      character: "Baker's Wife; Florinda; Lucinda"
+      name: "Diane Phelan"
+      person_id: "23405"
+      character: "Baker's Wife; Florinda; Little Red Ridinghood"
     - role: "Replacement Performer"
-      name: "Adam Grupper"
-      person_id: "783"
-      character: "Baker; Cinderella's Father"
+      name: "Jim Stanek"
+      person_id: "55562"
+      character: "Baker; Cinderella's Prince/Wolf"
     - role: "Replacement Performer"
-      name: "Gregory North"
-      person_id: "41997"
-      character: "Baker; Cinderella's Father; Cinderella's Prince; Mysterious Man; Narrator; Steward; Wolf"
+      name: "Sam Simahk"
+      person_id: "pbp-samsimahk"
+      character: "Baker; Cinderella's Prince/Wolf; Jack; Cinderella's Father; Milky White; Steward"
     - role: "Replacement Performer"
-      name: "James Judy"
-      person_id: "51725"
-      character: "Baker; Cinderella's Father; Mysterious Man; Narrator; Steward; Wolf"
+      name: "Cameron Johnson"
+      person_id: "pbp-cameronjohnson"
+      character: "Cinderella's Father"
     - role: "Replacement Performer"
-      name: "Judith Moore"
-      person_id: "60721"
-      character: "Cinderella's Mother; Cinderella's Stepmother; Giant; Grandmother; Jack's Mother"
+      name: "Delphi Borich"
+      person_id: "pbp-delphiborich"
+      character: "Cinderella; Jack; Milky White"
     - role: "Replacement Performer"
-      name: "Dean Butler"
-      person_id: "pbp-deanbutler"
-      character: "Cinderella's Prince; Wolf"
-    - role: "Replacement Performer"
-      name: "Marin Mazzie"
-      person_id: "73897"
-      character: "Cinderella; Florinda; Lucinda; Witch"
-    - role: "Replacement Performer"
-      name: "Cindy Robinson"
-      person_id: "18268"
-      character: "Cinderella; Little Red Riding Hood; Rapunzel"
-    - role: "Replacement Performer"
-      name: "Jonathan Dokuchitz"
-      person_id: "59120"
-      character: "Jack; Rapunzel's Prince; Wolf"
-    - role: "Replacement Performer"
-      name: "Lauren Velez"
-      person_id: "pbp-laurenvelez"
-      character: "Witch"
+      name: "Felicia Curry"
+      person_id: "pbp-feliciacurry"
+      character: "Lucinda; Rapunzel"
   guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
@@ -837,7 +821,7 @@ awards:
     result: "nominated"
     recipient: "Brian d'Arcy James"
     recipient_type: "person"
-    person_id: null
+    person_id: "12974"
     productions:
       - "Into the Woods"
     production_ids:
@@ -852,7 +836,7 @@ awards:
     result: "nominated"
     recipient: "Sara Bareilles"
     recipient_type: "person"
-    person_id: null
+    person_id: "98603"
     productions:
       - "Into the Woods"
     production_ids:
@@ -867,7 +851,7 @@ awards:
     result: "nominated"
     recipient: "Julia Lester"
     recipient_type: "person"
-    person_id: null
+    person_id: "pbp-julialester"
     productions:
       - "Into the Woods"
     production_ids:
@@ -897,7 +881,7 @@ awards:
     result: "nominated"
     recipient: "Lear deBessonet"
     recipient_type: "person"
-    person_id: null
+    person_id: "pbp-leardebessonet"
     productions:
       - "Into the Woods"
     production_ids:
@@ -927,7 +911,7 @@ awards:
     result: "nominated"
     recipient: "Sara Bareilles"
     recipient_type: "person"
-    person_id: null
+    person_id: "98603"
     productions:
       - "Into the Woods"
     production_ids:
@@ -942,7 +926,7 @@ awards:
     result: "nominated"
     recipient: "Phillipa Soo"
     recipient_type: "person"
-    person_id: null
+    person_id: "89944"
     productions:
       - "Into the Woods"
     production_ids:
@@ -957,7 +941,7 @@ awards:
     result: "nominated"
     recipient: "Julia Lester"
     recipient_type: "person"
-    person_id: null
+    person_id: "pbp-julialester"
     productions:
       - "Into the Woods"
     production_ids:
@@ -972,7 +956,7 @@ awards:
     result: "won"
     recipient: "Scott Lehrer"
     recipient_type: "person"
-    person_id: null
+    person_id: "99012"
     productions:
       - "Into the Woods"
     production_ids:
@@ -987,7 +971,7 @@ awards:
     result: "won"
     recipient: "Alex Neumann"
     recipient_type: "person"
-    person_id: null
+    person_id: "2527"
     productions:
       - "Into the Woods"
     production_ids:
@@ -1002,7 +986,7 @@ awards:
     result: "nominated"
     recipient: "James Ortiz"
     recipient_type: "person"
-    person_id: null
+    person_id: "pbp-jamesortiz"
     productions:
       - "Into the Woods"
     production_ids:
@@ -1017,7 +1001,7 @@ awards:
     result: "nominated"
     recipient: "Kennedy Kanagawa"
     recipient_type: "person"
-    person_id: null
+    person_id: "pbp-kennedykanagawa"
     productions:
       - "Into the Woods"
     production_ids:
@@ -1047,7 +1031,7 @@ awards:
     result: "nominated"
     recipient: "Patina Miller"
     recipient_type: "person"
-    person_id: null
+    person_id: "86897"
     productions:
       - "Into the Woods"
     production_ids:
@@ -1062,7 +1046,7 @@ awards:
     result: "nominated"
     recipient: "Sara Bareilles"
     recipient_type: "person"
-    person_id: null
+    person_id: "98603"
     productions:
       - "Into the Woods"
     production_ids:
@@ -1077,7 +1061,7 @@ awards:
     result: "won"
     recipient: "Lear deBessonet"
     recipient_type: "person"
-    person_id: null
+    person_id: "pbp-leardebessonet"
     productions:
       - "Into the Woods"
     production_ids:
@@ -1092,7 +1076,7 @@ awards:
     result: "nominated"
     recipient: "Julia Lester"
     recipient_type: "person"
-    person_id: null
+    person_id: "pbp-julialester"
     productions:
       - "Into the Woods"
     production_ids:
@@ -1181,45 +1165,37 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| Baker | Chip Zien |
-| Baker's Wife | Joanna Gleason |
-| Cinderella | Kim Crosby |
-| Cinderella's Father | Edmund Lyndeck |
-| Cinderella's Mother; Giant; Grandmother | Merle Louise |
-| Cinderella's Prince; Wolf | Robert Westenberg |
-| Cinderella's Stepmother | Joy Franz |
-| Florinda | Kay McClelland |
-| Jack | Ben Wright |
-| Jack's Mother | Barbara Bryne |
-| Little Red Riding Hood | Danielle Ferland |
-| Lucinda | Lauren Mitchell |
-| Mysterious Man; Narrator | Tom Aldredge |
-| Rapunzel | Pamela Winslow |
-| Rapunzel's Prince | Chuck Wagner |
-| Sleeping Beauty | Maureen Davis |
-| Snow White | Jean Kelly |
-| Steward | Philip Hoffman |
-| Unnamed role | Teresa Burrell |
-| Unnamed role | Betsy Joslyn |
-| Unnamed role | Cindy Robinson |
-| Unnamed role | Dick Cavett |
-| Unnamed role | Don Goodspeed |
-| Unnamed role | Edmund Lyndeck |
-| Unnamed role | Ellen Foley |
-| Unnamed role | Jeff Blumenkrantz |
-| Unnamed role | Kay McClelland |
-| Unnamed role | Lauren Mitchell |
-| Unnamed role | Marin Mazzie |
-| Unnamed role | Mary Gordon Murray |
-| Unnamed role | Adam Grupper |
-| Unnamed role | Nancy Dussault |
-| Unnamed role | Patricia Ben Peterson |
-| Unnamed role | Phylicia Rashad |
-| Unnamed role | Cynthia Sikes |
-| Unnamed role | Dean Butler |
-| Unnamed role | Heather Shulman |
-| Unnamed role | LuAnne Ponce |
-| Witch | Bernadette Peters |
+| Baker | Brian d'Arcy James |
+| Baker's Wife | Sara Bareilles |
+| Cinderella | Phillipa Soo |
+| Cinderella's Father | Albert Guerzon |
+| Cinderella's Mother; Granny; Giant's Wife | Annie Golden |
+| Cinderella's Prince; Wolf | Gavin Creel |
+| Cinderella's Stepmother | Nancy Opel |
+| Florinda | Brooke Ishibashi |
+| Jack | Cole Thompson |
+| Jack's Mother | Aymee Garcia |
+| Little Red Ridinghood | Julia Lester |
+| Lucinda | Ta'Nika Gibson |
+| Milky White | Kennedy Kanagawa |
+| Narrator; Mysterious Man | David Patrick Kelly |
+| Rapunzel | Alysia Velez |
+| Rapunzel's Prince | Joshua Henry |
+| Steward | David Turner |
+| Unnamed role | Stephanie J Block |
+| Unnamed role | Cheyenne Jackson |
+| Unnamed role | Denee Benton |
+| Unnamed role | Diane Phelan |
+| Unnamed role | Andy Karl |
+| Unnamed role | Ann Harada |
+| Unnamed role | Jim Stanek |
+| Unnamed role | Joaquina Kalukango |
+| Unnamed role | Katy Geraghty |
+| Unnamed role | Krysta Rodriguez |
+| Unnamed role | Montego Glover |
+| Unnamed role | Sebastian Arcelus |
+| Unnamed role | Felicia Curry |
+| Witch | Patina Miller |
 
 Roles are alphabetical; the source does not preserve billing order.
 
@@ -1227,35 +1203,26 @@ Roles are alphabetical; the source does not preserve billing order.
 
 | Character | Performer | Credit |
 | --- | --- | --- |
-| Baker's Wife | Kay McClelland | Understudy/Swing |
-| Baker's Wife | Lauren Mitchell | Understudy/Swing |
-| Baker's Wife; Florinda; Lucinda | Colleen Fitzpatrick | Understudy/Swing |
-| Baker; Cinderella's Father | Philip Hoffman | Understudy/Swing |
-| Cinderella's Mother; Cinderella's Stepmother; Giant; Grandmother; Jack's Mother | Carolyn Marlow | Understudy/Swing |
-| Cinderella's Prince; Jack; Rapunzel's Prince; Wolf | Michael Piontek | Understudy/Swing |
-| Cinderella's Prince; Wolf | Chuck Wagner | Understudy/Swing |
-| Cinderella; Florinda; Lucinda | Pamela Winslow | Understudy/Swing |
-| Cinderella; Sleeping Beauty; Witch | Suzzanne Douglas | Understudy/Swing |
-| Jack; Rapunzel's Prince; Steward | Jeff Blumenkrantz | Understudy/Swing |
-| Little Red Riding Hood; Rapunzel | Jean Kelly | Understudy/Swing |
-| Little Red Riding Hood; Rapunzel; Snow White | Maureen Davis | Understudy/Swing |
-| Mysterious Man; Narrator | Edmund Lyndeck | Understudy/Swing |
-| Witch | Joy Franz | Understudy/Swing |
+| Baker's Wife; Cinderella; Little Red Ridinghood; Florinda | Mary Kate Moore | Understudy/Swing |
+| Baker's Wife; Witch; Jack's Mother; Cinderella’s Mother/Granny/Giant | Felicia Curry | Understudy/Swing |
+| Baker; Cinderella's Prince/Wolf; Jack; Milky White; Steward | Cameron Johnson | Understudy/Swing |
+| Baker; Cinderella's Prince/Wolf; Rapunzel's Prince; Narrator/Mysterious Man | Jason Forbach | Understudy/Swing |
+| Cinderella; Lucinda; Cinderella's Stepmother; Rapunzel | Diane Phelan | Understudy/Swing |
+| Jack; Rapunzel's Prince; Milky White; Cinderella's Father | Alex Joseph Grayson | Understudy/Swing |
+| Little Red Ridinghood; Lucinda; Florinda; Rapunzel | Delphi Borich | Understudy/Swing |
+| Narrator/Mysterious Man; Steward; Cinderella's Father | Paul Kreppel | Understudy/Swing |
+| Witch; Jack's Mother; Cinderella’s Mother/Granny/Giant; Cinderella's Stepmother | Lucia Spina | Understudy/Swing |
 
 ## Cast Replacements
 
 | Character | Performer | Credit |
 | --- | --- | --- |
-| Baker's Wife; Florinda; Lucinda | Jennifer Chatfield | Replacement Performer |
-| Baker; Cinderella's Father | Adam Grupper | Replacement Performer |
-| Baker; Cinderella's Father; Cinderella's Prince; Mysterious Man; Narrator; Steward; Wolf | Gregory North | Replacement Performer |
-| Baker; Cinderella's Father; Mysterious Man; Narrator; Steward; Wolf | James Judy | Replacement Performer |
-| Cinderella's Mother; Cinderella's Stepmother; Giant; Grandmother; Jack's Mother | Judith Moore | Replacement Performer |
-| Cinderella's Prince; Wolf | Dean Butler | Replacement Performer |
-| Cinderella; Florinda; Lucinda; Witch | Marin Mazzie | Replacement Performer |
-| Cinderella; Little Red Riding Hood; Rapunzel | Cindy Robinson | Replacement Performer |
-| Jack; Rapunzel's Prince; Wolf | Jonathan Dokuchitz | Replacement Performer |
-| Witch | Lauren Velez | Replacement Performer |
+| Baker's Wife; Florinda; Little Red Ridinghood | Diane Phelan | Replacement Performer |
+| Baker; Cinderella's Prince/Wolf | Jim Stanek | Replacement Performer |
+| Baker; Cinderella's Prince/Wolf; Jack; Cinderella's Father; Milky White; Steward | Sam Simahk | Replacement Performer |
+| Cinderella's Father | Cameron Johnson | Replacement Performer |
+| Cinderella; Jack; Milky White | Delphi Borich | Replacement Performer |
+| Lucinda; Rapunzel | Felicia Curry | Replacement Performer |
 
 ## Guest Appearances
 
@@ -1265,85 +1232,99 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Conductor | Jeffrey Saver, Scott Frankel |
-| Music Orchestrations | Jonathan Tunick |
-| Musical Director | Paul Gemignani |
+| Associate Conductor | Joshua Rosenblum |
+| Associate Music Director | John Bell |
+| Conductor | Robert Berman |
+| Music Director | Robert Berman |
+| Orchestrations | Jonathan Tunick |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
-| Director | James Lapine |
-| Musical Staging | Lar Lubovitch |
+| Assistant Director | Martavius Parrish |
+| Associate Choreographer | Matthew Steffens, Sierra Lai Barnett |
+| Associate Director | Victoria Davidjohn |
+| Choreographer | Lorin Latarro |
+| Director | Lear deBessonet |
+| Director of Equity Diversity and Inclusion | Nicole Johnson |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
-| Costume Design | Ann Hould Ward |
-| Hair Design | Phyllis Della |
-| Lighting Design | Richard Nelson |
-| Scenic Design | Tony Straiges |
-| Sound Design | Alan Stieb, James Brousseau |
+| Assistant Costume Designer | Chris Hynds, Lindsey Kuhn, Sarafina Bush |
+| Assistant Puppet Designer | Camille Labarre |
+| Assistant Sound Designer | Germán Martinez |
+| Associate Costume Designer | Matthew Pachtman |
+| Associate Hair/Wig Designer | Harley Habberman |
+| Associate Lighting Designer | Jessica Creager, Kirk Fitzgerald |
+| Associate Makeup Designer | Joya Giambrone |
+| Associate Scenic Designer | Lorraine Glover, Richard Jaris, TJ Greenway |
+| Co-Sound Design | Alex Neumann, Scott Lehrer |
+| Costume Design | Andrea Hood |
+| Hair, Wigs & Makeup Design | Cookie Jordan |
+| Lighting Design | Tyler Micoleau |
+| Scenic Design | David Rockwell |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
-| Associate Producer | David B. Brode, Fifth Avenue Productions, Greg C. Mosher, Paula Fisher, The Mutual Benefit Companies |
-| Executive Producer | Michael David |
-| Original Producer | The Old Globe Theatre |
-| Producer | Frederic H Mayerson, Heidi Ettinger, Jujamcyn Theaters, M. Anthony Fisher, Rick Steiner, Rocco Landesman |
+| Executive Producer | Nicole Kastrinos |
+| Producer | Armstrong, Gold &amp; Ross, Concord Theatricals, Daryl Roth, Hunter Arnold, Jessica R Jenen, Jordan Roth, Jujamcyn Theaters, Kevin Ryan, Michael Cassel Group, New York City Center, Nicole Eisenberg, ShowTown Productions |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
-| Advertising | Fisher / LeDonne / Wilner, Jon Wilner, Peter LeDonne, Serino, Coyne &amp; Nappi |
-| Assistant Stage Manager | Donna A Drake, James Dawson, Karen Armstrong, Marianne Cane |
-| Casting | Joanna Merlin |
-| Casting Consultant | Ira Weitzman, John Lyons |
-| Company Manager | Sandra Carlson |
-| General Manager | David, Strong, Warner, Inc. |
-| General Press Representative | The Joshua Ellis Office |
-| Music Contractor | Ronald Sell |
-| Music Preparation Supervisor | Chelsea Music Services, Inc., Evan Morris, Mathilde Pincus |
-| Production Stage Manager | Frank Hartenstein |
-| Production Supervisor | Pete Feller |
-| Stage Manager | Johnna Murray, Marianne Cane |
-| Vocal Coach | Kristin Linklater |
+| Advertising & Marketing | Serino Coyne |
+| Assistant Company Manager | Rachel Roberson |
+| Assistant Stage Manager | Plato Seto |
+| Associate Programmer | Nick Schenkel, Sam Starobin, Tim Crook |
+| Casting | Craig Burns, The Telsey Office |
+| Company Manager | Lizbeth Cone |
+| Dance Captain | Albert Guerzon |
+| General Press Representative | DKC/O&amp;M |
+| Music Preparation | Joshua Clayton |
+| Press Representative | Bailey Everett, Kendall Edwards, Marie Bshara, Rick Miramontez |
+| Production Photographer | Evan Zimmerman, Matthew Murphy |
+| Production Stage Manager | Cody Renard Richard, Justin Scribner |
+| Stage Manager | Jason Pacella |
 
 ## Orchestra
 
 | Role | Person |
 | --- | --- |
-| Bassoon | John Campo |
-| Cello | Eileen Folson |
-| Clarinet | John J Moses |
-| Flute | Les Scott |
-| Horn I | Ronald Sell |
-| Horn II | Richard Hagen |
-| Percussion | Robert Ayers |
-| Piano | Paul Ford |
-| Stand Up Bass | Joseph Bonjiorno |
-| Trumpet | Wilmer Wise |
-| Viola I | Karl Bargen |
-| Viola II | Maxine Roach |
-| Violin 1 | Marilyn Reynolds |
-| Violin II | Laura Corcos |
+| Bass | Lisa Stokes Chin |
+| Bassoon | John Winder |
+| Cello | Deborah Assael Migliore |
+| Clarinet | Nuno Antunes |
+| Concertmaster | Suzanne Ornstein |
+| Flute | Jeremy Clayton |
+| Horns | Rheagan Osteen, William De Vos |
+| Keyboard | David Gursky |
+| Keyboard Programming | Randy Cohen, Randy Cohen Keyboards |
+| Percussion | Erik Charlston |
+| Piano | Joshua Rosenblum |
+| Trumpet | Timothy Schadt |
+| Viola | David Blinn, Richard Brice |
+| Violin | Kristina Musser Gitterman, Monica K. Davis |
 
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | Book | James Lapine |
-| Concertmistress | Marilyn Reynolds |
-| Costumes based on original concepts by | Patricia Zipprodt |
+| General Management | Nathan Gehan, Samuel Dallas, ShowTown Theatricals |
 | Lyrics | Stephen Sondheim |
-| Magic Consultant | Charles Reynolds |
+| Mask Design | Kyle Krueger |
 | Music | Stephen Sondheim |
-| Photographer | Martha Swope |
-| Synthesizers | Jeffrey Saver |
+| Music Coordinator | Kimberlee Wertz, Seymour Red Press |
+| Production Management | Aurora Productions |
+| Production Supervision | Cody Renard Richard |
+| Puppet Design | James Ortiz |
+| Social Media | Marathon Digital |
 
 ## Box Office
 

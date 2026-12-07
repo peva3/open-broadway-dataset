@@ -401,7 +401,7 @@ people:
       person_id: "ibdbp-spotcoinc"
     - role: "U.S. Casting"
       name: "Jim Carnahan Casting"
-      person_id: "ibdbp-jimcarnahancasting"
+      person_id: "pbp-jimcarnahancasting"
     - role: "U.K. Casting"
       name: "Joyce Nettles"
       person_id: "pbp-joycenettles"

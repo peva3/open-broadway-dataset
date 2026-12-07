@@ -31,179 +31,287 @@ venues:
 people:
   cast:
     - character: "Nora Helmer"
-      performer: "Janet McTeer"
-      person_id: "52913"
+      performer: "Jessica Chastain"
+      person_id: "55153"
       billing: null
       start: null
       end: null
       note: null
     - character: "Torvald Helmer"
-      performer: "Owen Teale"
-      person_id: "86433"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dr. Rank"
-      performer: "John Carlisle"
-      person_id: "57079"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Kristine Linde"
-      performer: "Jan Maxwell"
-      person_id: "52411"
+      performer: "Arian Moayed"
+      person_id: "6520"
       billing: null
       start: null
       end: null
       note: null
     - character: "Nils Krogstad"
-      performer: "Peter Gowen"
-      person_id: "89183"
+      performer: "Okieriete Onaodowan"
+      person_id: "85691"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Kristine Linde"
+      performer: "Jesmille Darbouze"
+      person_id: "55066"
       billing: null
       start: null
       end: null
       note: null
     - character: "Anne-Marie"
-      performer: "Robin Howard"
-      person_id: "95140"
+      performer: "Tasha Lawrence"
+      person_id: "103105"
       billing: null
       start: null
       end: null
       note: null
-    - character: "The Messenger"
-      performer: "John Ottavino"
-      person_id: "58274"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Helene"
-      performer: "Rose Stockton"
-      person_id: "96228"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Bobby"
-      performer: "Liam Aiken"
-      person_id: "67102"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ivan"
-      performer: "Paul Tiesler"
-      person_id: "88045"
+    - character: "Dr. Rank"
+      performer: "Michael Patrick Thornton"
+      person_id: "pbp-michaelpatrickthornton"
       billing: null
       start: null
       end: null
       note: null
   understudies:
-    - character: "Nils Krogstad; Torvald Helmer"
-      performer: "John Ottavino"
-      person_id: "58274"
+    - character: "Krogstad; Dr. Rank; Torvald"
+      performer: "Franklin Bongjio"
+      person_id: "36158"
       covers: null
       start: null
       end: null
-    - character: "Kristine Linde; Nora Helmer"
-      performer: "Rose Stockton"
-      person_id: "96228"
+    - character: "Kristine; Nora; Anne-Marie"
+      performer: "Carey Rebecca Brown"
+      person_id: "pbp-careyrebeccabrown"
       covers: null
       start: null
       end: null
-    - character: "Dr. Rank; The Messenger"
-      performer: "Kent Broadhurst"
-      person_id: "63519"
+    - character: "Nora; Anne-Marie; Kristine"
+      performer: "Melisa Soledad Pereyra"
+      person_id: "pbp-melisasoledadpereyra"
+      covers: null
+      start: null
+      end: null
+    - character: "Torvald; Dr. Rank; Krogstad"
+      performer: "José Joaquín Pérez"
+      person_id: "pbp-josejoaquinperez"
       covers: null
       start: null
       end: null
   swings: []
   standbys: []
   creative:
-    - department: "music"
-      role: "Composer"
-      name: "Jason Carr"
-      person_id: "53111"
     - department: "writing"
       role: "Playwright"
       name: "Henrik Ibsen"
       person_id: "45979"
+    - department: "writing"
+      role: "Adaptation"
+      name: "Amy Herzog"
+      person_id: "pbp-amyherzog"
     - department: "direction"
       role: "Director"
-      name: "Anthony Page"
-      person_id: "6228"
+      name: "Jamie Lloyd"
+      person_id: "52353"
+    - department: "direction"
+      role: "Dance Choreography"
+      name: "Jennifer Rias"
+      person_id: "54590"
+    - department: "direction"
+      role: "Associate Director"
+      name: "Jonathan Glew"
+      person_id: "pbp-jonathanglew"
+    - department: "direction"
+      role: "Marketing Director"
+      name: "Anna Pitera DeVito"
+      person_id: "pbp-annapiteradevito"
     - department: "design"
-      role: "Scenic Design"
-      name: "Deirdre Clancy"
-      person_id: "22799"
+      role: "Scenic Designer"
+      name: "Soutra Gilmour"
+      person_id: "100654"
     - department: "design"
-      role: "Costume Design"
-      name: "Deirdre Clancy"
-      person_id: "22799"
+      role: "Co-Costume Designer"
+      name: "Soutra Gilmour"
+      person_id: "100654"
     - department: "design"
-      role: "Lighting Design"
-      name: "Peter Mumford"
-      person_id: "89348"
+      role: "Co-Costume Designer"
+      name: "Enver Chakartash"
+      person_id: "pbp-enverchakartash"
     - department: "design"
-      role: "Sound Design"
-      name: "Scott Myers"
-      person_id: "99030"
+      role: "Lighting Designer"
+      name: "Jon Clark"
+      person_id: "59016"
     - department: "design"
-      role: "Sound Design"
-      name: "John Owens"
-      person_id: "58275"
+      role: "Sound Designer"
+      name: "Ben Ringham"
+      person_id: "9278"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Max Ringham"
+      person_id: "77391"
     - department: "design"
       role: "Associate Scenic Designer"
-      name: "Henry Dunn"
-      person_id: "46101"
+      name: "Michael Carnahan"
+      person_id: "78522"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "Wilson Chin"
+      person_id: "111878"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "Jimmy Stubbs"
+      person_id: "pbp-jimmystubbs"
     - department: "design"
       role: "Associate Costume Designer"
-      name: "Mitchell Bloom"
-      person_id: "81186"
+      name: "Ricky Lurie"
+      person_id: "pbp-rickylurie"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Jess Gersz"
+      person_id: "pbp-jessgersz"
     - department: "design"
       role: "Associate Lighting Designer"
-      name: "David Lander"
-      person_id: "21954"
+      name: "Domino Mannheim"
+      person_id: "pbp-dominomannheim"
   producers:
     - role: "Producer"
-      name: "Bill Kenwright"
-      person_id: "11177"
-    - role: "London Producer"
-      name: "Thelma Holt"
-      person_id: "104036"
+      name: "The Jamie Lloyd Company"
+      person_id: "pbp-thejamielloydcompany"
+    - role: "Producer"
+      name: "ATG Entertainment"
+      person_id: "pbp-atgentertainment"
+    - role: "Producer"
+      name: "Gavin Kalin Productions"
+      person_id: "pbp-gavinkalinproductions"
+    - role: "Producer"
+      name: "Wessex Grove"
+      person_id: "pbp-wessexgrove"
+    - role: "Co-Producer"
+      name: "Julie Boardman"
+      person_id: "pbp-julieboardman"
+    - role: "Co-Producer"
+      name: "Kate Cannova"
+      person_id: "pbp-katecannova"
+    - role: "Co-Producer"
+      name: "Bob Boyett"
+      person_id: "11941"
+    - role: "Co-Producer"
+      name: "Hunter Arnold"
+      person_id: "pbp-hunterarnold"
+    - role: "Co-Producer"
+      name: "Caiola Productions"
+      person_id: "pbp-caiolaproductions"
+    - role: "Co-Producer"
+      name: "Creative Partners Productions"
+      person_id: "pbp-creativepartnersproductions"
+    - role: "Co-Producer"
+      name: "Eilene Davidson Productions"
+      person_id: "pbp-eilenedavidsonproductions"
+    - role: "Co-Producer"
+      name: "GGRS"
+      person_id: "pbp-ggrs"
+    - role: "Co-Producer"
+      name: "Kater Gordon"
+      person_id: "pbp-katergordon"
+    - role: "Co-Producer"
+      name: "Louise L. Gund"
+      person_id: "pbp-louiselgund"
+    - role: "Co-Producer"
+      name: "Los Angeles Media Fund"
+      person_id: "pbp-losangelesmediafund"
+    - role: "Co-Producer"
+      name: "Stephanie P McClelland"
+      person_id: "101159"
+    - role: "Co-Producer"
+      name: "Tilted"
+      person_id: "pbp-tilted"
+    - role: "Co-Producer"
+      name: "Francesca Moody Productions/Popcorn Group"
+      person_id: "pbp-francescamoodyproductionspopcorngroup"
+    - role: "Co-Producer"
+      name: "Caitlin Clements/Amanda Lee"
+      person_id: "pbp-caitlinclementsamandalee"
+    - role: "Co-Producer"
+      name: "Ted &amp; Richard Liebowitz/Joeyen-Waldorf Squeri"
+      person_id: "pbp-tedamprichardliebowitzjoeyenwaldorfsqueri"
+    - role: "Co-Producer"
+      name: "Richard &amp; Cecilia Attias/Thomas S. Barnes"
+      person_id: "pbp-richardampceciliaattiasthomassbarnes"
+    - role: "Co-Producer"
+      name: "OHenry Theatre Nerd Productions/Runyonland MMP"
+      person_id: "pbp-ohenrytheatrenerdproductionsrunyonlandmmp"
+    - role: "Executive Producer"
+      name: "Ambassador Theatre Group Productions U.K."
+      person_id: "pbp-ambassadortheatregroupproductionsuk"
+    - role: "Co-Producer"
+      name: "Jessica Chastain"
+      person_id: "55153"
+    - role: "Co-Producer"
+      name: "Caitlin Clements/Francesca Moody Productions"
+      person_id: "pbp-caitlinclementsfrancescamoodyproductions"
+    - role: "Co-Producer"
+      name: "Caiola Productions/Amanda Lee"
+      person_id: "pbp-caiolaproductionsamandalee"
+    - role: "Co-Producer"
+      name: "Ted &amp; Richard Liebowitz/Caitlin Clements"
+      person_id: "pbp-tedamprichardliebowitzcaitlinclements"
   crew:
-    - role: "Production Stage Manager"
-      name: "Sally Jacobs"
-      person_id: "97939"
-    - role: "Stage Manager"
-      name: "Tom Santopietro"
-      person_id: "105598"
-    - role: "U. S. Casting"
-      name: "Pat McCorkle"
-      person_id: "86830"
     - role: "Casting"
-      name: "Tim Sutton"
-      person_id: "105003"
-    - role: "Dialect Coach"
-      name: "Stephen Gabis"
-      person_id: "101270"
-    - role: "Dialect Coach"
-      name: "Elizabeth Smith"
-      person_id: "29754"
+      name: "Jim Carnahan"
+      person_id: "55454"
+    - role: "Casting"
+      name: "Alexandre Bleau"
+      person_id: "pbp-alexandrebleau"
+    - role: "Technical Supervisor"
+      name: "Hudson Theatrical Associates"
+      person_id: "47629"
+    - role: "Production Stage Manager"
+      name: "Frank Lombardi"
+      person_id: "35687"
+    - role: "Stage Manager"
+      name: "Brandon Allmon-Jackson"
+      person_id: "pbp-brandonallmonjackson"
+    - role: "Production Props"
+      name: "Matthew Frew"
+      person_id: "pbp-matthewfrew"
     - role: "General Manager"
-      name: "Stuart Thompson Productions"
-      person_id: "101875"
-    - role: "Associate Company Manager"
-      name: "Eric Muratalla"
-      person_id: "31212"
+      name: "Chris Morey"
+      person_id: "17745"
+    - role: "Associate General Manager"
+      name: "Christopher Taggart"
+      person_id: "18160"
+    - role: "Company Manager"
+      name: "Michael Leibring"
+      person_id: "pbp-michaelleibring"
+    - role: "Assistant Company Manager"
+      name: "Mikayla Bump"
+      person_id: "pbp-mikaylabump"
     - role: "General Press Representative"
-      name: "Philip+Rinaldi+Publicity"
-      person_id: "89827"
+      name: "DKC/O&amp;M"
+      person_id: "pbp-dkcoampm"
+    - role: "Press Representative"
+      name: "Rick Miramontez"
+      person_id: "93343"
+    - role: "Press Representative"
+      name: "Aaron Meier"
+      person_id: "491"
+    - role: "Press Representative"
+      name: "Briana Sanchez"
+      person_id: "pbp-brianasanchez"
+    - role: "Press Representative"
+      name: "Timmy Boyko"
+      person_id: "pbp-timmyboyko"
     - role: "Advertising"
-      name: "Grey Entertainment, Inc."
-      person_id: "pbp-greyentertainmentinc"
+      name: "AKA"
+      person_id: "pbp-aka"
+    - role: "Production Photographer"
+      name: "Emilio Madrid"
+      person_id: "pbp-emiliomadrid"
+    - role: "Stage Manager"
+      name: "Haley Wilson"
+      person_id: "pbp-haleywilson"
+    - role: "Press Representative"
+      name: "Morgan Zysman"
+      person_id: "pbp-morganzysman"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -341,7 +449,7 @@ awards:
     result: "nominated"
     recipient: "Jessica Chastain"
     recipient_type: "person"
-    person_id: null
+    person_id: "55153"
     productions:
       - "A Doll's House"
     production_ids:
@@ -356,7 +464,7 @@ awards:
     result: "nominated"
     recipient: "Arian Moayed"
     recipient_type: "person"
-    person_id: null
+    person_id: "6520"
     productions:
       - "A Doll's House"
     production_ids:
@@ -371,7 +479,7 @@ awards:
     result: "nominated"
     recipient: "Jon Clark"
     recipient_type: "person"
-    person_id: null
+    person_id: "59016"
     productions:
       - "A Doll's House"
     production_ids:
@@ -401,7 +509,7 @@ awards:
     result: "nominated"
     recipient: "Jamie Lloyd"
     recipient_type: "person"
-    person_id: null
+    person_id: "52353"
     productions:
       - "A Doll's House"
     production_ids:
@@ -416,7 +524,7 @@ awards:
     result: "won"
     recipient: "Amy Herzog"
     recipient_type: "person"
-    person_id: null
+    person_id: "pbp-amyherzog"
     productions:
       - "A Doll's House"
     production_ids:
@@ -431,7 +539,7 @@ awards:
     result: "won"
     recipient: "Ben Ringham"
     recipient_type: "person"
-    person_id: null
+    person_id: "9278"
     productions:
       - "A Doll's House"
     production_ids:
@@ -446,7 +554,7 @@ awards:
     result: "won"
     recipient: "Max Ringham"
     recipient_type: "person"
-    person_id: null
+    person_id: "77391"
     productions:
       - "A Doll's House"
     production_ids:
@@ -461,7 +569,7 @@ awards:
     result: "nominated"
     recipient: "Arian Moayed"
     recipient_type: "person"
-    person_id: null
+    person_id: "6520"
     productions:
       - "A Doll's House"
     production_ids:
@@ -476,7 +584,7 @@ awards:
     result: "won"
     recipient: "Jessica Chastain"
     recipient_type: "person"
-    person_id: null
+    person_id: "55153"
     productions:
       - "A Doll's House"
     production_ids:
@@ -506,7 +614,7 @@ awards:
     result: "nominated"
     recipient: "Jamie Lloyd"
     recipient_type: "person"
-    person_id: null
+    person_id: "52353"
     productions:
       - "A Doll's House"
     production_ids:
@@ -521,7 +629,7 @@ awards:
     result: "nominated"
     recipient: "Jessica Chastain"
     recipient_type: "person"
-    person_id: null
+    person_id: "55153"
     productions:
       - "A Doll's House"
     production_ids:
@@ -536,7 +644,7 @@ awards:
     result: "nominated"
     recipient: "Arian Moayed"
     recipient_type: "person"
-    person_id: null
+    person_id: "6520"
     productions:
       - "A Doll's House"
     production_ids:
@@ -551,7 +659,7 @@ awards:
     result: "nominated"
     recipient: "Jessica Chastain"
     recipient_type: "person"
-    person_id: null
+    person_id: "55153"
     productions:
       - "A Doll's House"
     production_ids:
@@ -625,16 +733,12 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| Anne-Marie | Robin Howard |
-| Bobby | Liam Aiken |
-| Dr. Rank | John Carlisle |
-| Helene | Rose Stockton |
-| Ivan | Paul Tiesler |
-| Kristine Linde | Jan Maxwell |
-| Nils Krogstad | Peter Gowen |
-| Nora Helmer | Janet McTeer |
-| The Messenger | John Ottavino |
-| Torvald Helmer | Owen Teale |
+| Anne-Marie | Tasha Lawrence |
+| Dr. Rank | Michael Patrick Thornton |
+| Kristine Linde | Jesmille Darbouze |
+| Nils Krogstad | Okieriete Onaodowan |
+| Nora Helmer | Jessica Chastain |
+| Torvald Helmer | Arian Moayed |
 
 Roles are alphabetical; the source does not preserve billing order.
 
@@ -642,9 +746,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 | Character | Performer | Credit |
 | --- | --- | --- |
-| Dr. Rank; The Messenger | Kent Broadhurst | Understudy/Swing |
-| Kristine Linde; Nora Helmer | Rose Stockton | Understudy/Swing |
-| Nils Krogstad; Torvald Helmer | John Ottavino | Understudy/Swing |
+| Kristine; Nora; Anne-Marie | Carey Rebecca Brown | Understudy/Swing |
+| Krogstad; Dr. Rank; Torvald | Franklin Bongjio | Understudy/Swing |
+| Nora; Anne-Marie; Kristine | Melisa Soledad Pereyra | Understudy/Swing |
+| Torvald; Dr. Rank; Krogstad | José Joaquín Pérez | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -656,48 +761,55 @@ No guest appearances recorded.
 
 ## Music
 
-| Role | Person |
-| --- | --- |
-| Composer | Jason Carr |
+No music credits recorded.
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
-| Director | Anthony Page |
+| Associate Director | Jonathan Glew |
+| Dance Choreography | Jennifer Rias |
+| Director | Jamie Lloyd |
+| Marketing Director | Anna Pitera DeVito |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
-| Associate Costume Designer | Mitchell Bloom |
-| Associate Lighting Designer | David Lander |
-| Associate Scenic Designer | Henry Dunn |
-| Costume Design | Deirdre Clancy |
-| Lighting Design | Peter Mumford |
-| Scenic Design | Deirdre Clancy |
-| Sound Design | John Owens, Scott Myers |
+| Assistant Costume Designer | Jess Gersz |
+| Associate Costume Designer | Ricky Lurie |
+| Associate Lighting Designer | Domino Mannheim |
+| Associate Scenic Designer | Jimmy Stubbs, Michael Carnahan, Wilson Chin |
+| Co-Costume Designer | Enver Chakartash, Soutra Gilmour |
+| Lighting Designer | Jon Clark |
+| Scenic Designer | Soutra Gilmour |
+| Sound Designer | Ben Ringham, Max Ringham |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
-| London Producer | Thelma Holt |
-| Producer | Bill Kenwright |
+| Co-Producer | Bob Boyett, Caiola Productions, Caiola Productions/Amanda Lee, Caitlin Clements/Amanda Lee, Caitlin Clements/Francesca Moody Productions, Creative Partners Productions, Eilene Davidson Productions, Francesca Moody Productions/Popcorn Group, GGRS, Hunter Arnold, Jessica Chastain, Julie Boardman, Kate Cannova, Kater Gordon, Los Angeles Media Fund, Louise L. Gund, OHenry Theatre Nerd Productions/Runyonland MMP, Richard &amp; Cecilia Attias/Thomas S. Barnes, Stephanie P McClelland, Ted &amp; Richard Liebowitz/Caitlin Clements, Ted &amp; Richard Liebowitz/Joeyen-Waldorf Squeri, Tilted |
+| Executive Producer | Ambassador Theatre Group Productions U.K. |
+| Producer | ATG Entertainment, Gavin Kalin Productions, The Jamie Lloyd Company, Wessex Grove |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
-| Advertising | Grey Entertainment, Inc. |
-| Associate Company Manager | Eric Muratalla |
-| Casting | Tim Sutton |
-| Dialect Coach | Elizabeth Smith, Stephen Gabis |
-| General Manager | Stuart Thompson Productions |
-| General Press Representative | Philip+Rinaldi+Publicity |
-| Production Stage Manager | Sally Jacobs |
-| Stage Manager | Tom Santopietro |
-| U. S. Casting | Pat McCorkle |
+| Advertising | AKA |
+| Assistant Company Manager | Mikayla Bump |
+| Associate General Manager | Christopher Taggart |
+| Casting | Alexandre Bleau, Jim Carnahan |
+| Company Manager | Michael Leibring |
+| General Manager | Chris Morey |
+| General Press Representative | DKC/O&amp;M |
+| Press Representative | Aaron Meier, Briana Sanchez, Morgan Zysman, Rick Miramontez, Timmy Boyko |
+| Production Photographer | Emilio Madrid |
+| Production Props | Matthew Frew |
+| Production Stage Manager | Frank Lombardi |
+| Stage Manager | Brandon Allmon-Jackson, Haley Wilson |
+| Technical Supervisor | Hudson Theatrical Associates |
 
 ## Orchestra
 
@@ -707,11 +819,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| From a Literal Translation | Charlotte Barslund |
-| New Version | Frank McGuinness |
-| Photographer | Joan Marcus |
-| Photographer (London) | Alistair Muir |
-| Technical Supervision | Aurora Productions, Gene O'Donovan |
+| General Management | 101 Productions, Ltd. |
+| Music | Alva Noto, Ryuichi Sakamoto |
 
 ## Box Office
 

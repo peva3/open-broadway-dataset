@@ -31,90 +31,62 @@ venues:
 people:
   cast:
     - character: "Polly Wyeth"
-      performer: "Stockard Channing"
-      person_id: "101777"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Lauren Klein"
-      person_id: "65077"
+      performer: "Julia Louis-Dreyfus"
+      person_id: "pbp-julialouisdreyfus"
       billing: null
       start: null
       end: null
       note: null
     - character: "Lyman Wyeth"
-      performer: "Stacy Keach"
-      person_id: "100766"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Brooke Wyeth"
-      performer: "Rachel Griffiths"
-      person_id: "90840"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Elizabeth Marvel"
-      person_id: "29670"
+      performer: "Ed Harris"
+      person_id: "26573"
       billing: null
       start: null
       end: null
       note: null
     - character: "Silda Grauman"
-      performer: "Judith Light"
-      person_id: "60713"
+      performer: "Allison Janney"
+      person_id: "3868"
       billing: null
       start: null
       end: null
       note: null
     - character: "Trip Wyeth"
-      performer: "Thomas Sadoski"
-      person_id: "104737"
+      performer: "Joe Keery"
+      person_id: "pbp-joekeery"
       billing: null
       start: null
       end: null
       note: null
-    - character: "Unnamed role"
-      performer: "Justin Kirk"
-      person_id: "61576"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Matthew Risch\\"
-      person_id: "76761"
+    - character: "Brooke Wyeth"
+      performer: "Lily Rabe"
+      person_id: "67666"
       billing: null
       start: null
       end: null
       note: null
   understudies:
-    - character: "Polly Wyeth; Silda Grauman"
-      performer: "Lauren Klein"
-      person_id: "65077"
+    - character: "Trip Wyeth"
+      performer: "Japhet Balaban"
+      person_id: "pbp-japhetbalaban"
       covers: null
       start: null
       end: null
     - character: "Lyman Wyeth"
-      performer: "Jack Davidson"
-      person_id: "50181"
+      performer: "Tony Carlin"
+      person_id: "105855"
       covers: null
       start: null
       end: null
     - character: "Brooke Wyeth"
-      performer: "Liz Wisan"
-      person_id: "68147"
+      performer: "Amanda Drinkall"
+      person_id: "pbp-amandadrinkall"
       covers: null
       start: null
       end: null
-    - character: "Trip Wyeth"
-      performer: "Matthew Risch\\"
-      person_id: "76761"
+    - character: "Polly Wyeth; Silda Grauman"
+      performer: "Kathryn Meisle"
+      person_id: "62662"
       covers: null
       start: null
       end: null
@@ -127,123 +99,231 @@ people:
       person_id: "59060"
     - department: "direction"
       role: "Director"
-      name: "Joe Mantello"
-      person_id: "56401"
+      name: "John Benjamin Hickey"
+      person_id: "56887"
     - department: "direction"
-      role: "LCT Casting Director"
-      name: "Daniel Swee"
-      person_id: "21074"
-    - department: "direction"
-      role: "LCT Managing Director"
-      name: "Adam Siegel"
-      person_id: "824"
-    - department: "direction"
-      role: "LCT Director of Marketing"
-      name: "Linda Mason Ross"
-      person_id: "67793"
-    - department: "direction"
-      role: "LCT Executive Director of Development & Planning"
-      name: "Hattie K Jutagir"
-      person_id: "44641"
-    - department: "direction"
-      role: "LCT Artistic Director"
-      name: "Andre Bishop"
-      person_id: "4519"
+      role: "Associate Director"
+      name: "Laura Dupper"
+      person_id: "pbp-lauradupper"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Scott Pask"
+      person_id: "99036"
     - department: "design"
       role: "Costume Design"
-      name: "David Zinn"
-      person_id: "22451"
+      name: "Tom Broecker"
+      person_id: "105310"
     - department: "design"
       role: "Lighting Design"
-      name: "Kenneth Posner"
-      person_id: "63422"
+      name: "Natasha Katz"
+      person_id: "83878"
     - department: "design"
-      role: "Sound Design"
-      name: "Jill Bc Du Boff"
-      person_id: "55367"
+      role: "Sound Design and Original Music"
+      name: "Mikaal Sulaiman"
+      person_id: "pbp-mikaalsulaiman"
     - department: "design"
       role: "Hair and Wig Design"
-      name: "Paul Huntley"
-      person_id: "87708"
+      name: "Robert Pickens"
+      person_id: "pbp-robertpickens"
     - department: "design"
-      role: "Make-Up Design"
-      name: "Angelina Avallone"
-      person_id: "5008"
+      role: "Makeup"
+      name: "Studio Pickens"
+      person_id: "pbp-studiopickens"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "Orit Jacoby Carroll"
+      person_id: "86143"
+    - department: "design"
+      role: "Assistant Scenic Designer"
+      name: "Anton Volovsek"
+      person_id: "pbp-antonvolovsek"
+    - department: "design"
+      role: "Assistant Scenic Designer"
+      name: "Kyu Shin"
+      person_id: "pbp-kyushin"
     - department: "design"
       role: "Associate Costume Designer"
-      name: "Jacob A Climer"
-      person_id: "50861"
+      name: "Justin Hall"
+      person_id: "61571"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Isabel Martin"
+      person_id: "pbp-isabelmartin"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "David Hyman"
+      person_id: "21873"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Kirk Fitzgerald"
+      person_id: "pbp-kirkfitzgerald"
     - department: "design"
       role: "Associate Sound Designer"
-      name: "David Sanderson"
-      person_id: "22248"
-    - department: "design"
-      role: "Assistant Set Designer"
-      name: "Kacie Hultgren"
-      person_id: "61681"
-    - department: "design"
-      role: "Assistant Lighting Designer"
-      name: "Anthony Pearson"
-      person_id: "6235"
+      name: "Sam Schloegel-Peck"
+      person_id: "pbp-samschloegelpeck"
   producers:
     - role: "Producer"
-      name: "Lincoln Center Theater"
-      person_id: "pbp-lincolncentertheater"
-    - role: "LCT Executive Producer"
-      name: "Bernard Gersten"
-      person_id: "9601"
+      name: "ATG Entertainment"
+      person_id: "pbp-atgentertainment"
+    - role: "Producer"
+      name: "Bad Robot Live"
+      person_id: "pbp-badrobotlive"
+    - role: "Producer"
+      name: "Gavin Kalin Productions"
+      person_id: "pbp-gavinkalinproductions"
+    - role: "Producer"
+      name: "Kristin Caskey"
+      person_id: "64151"
+    - role: "Producer"
+      name: "Bee Carrozzini"
+      person_id: "pbp-beecarrozzini"
+    - role: "Producer"
+      name: "Mike Isaacson"
+      person_id: "79602"
+    - role: "Co-Producer"
+      name: "Elizabeth Armstrong"
+      person_id: "pbp-elizabetharmstrong"
+    - role: "Co-Producer"
+      name: "Caiola Productions"
+      person_id: "pbp-caiolaproductions"
+    - role: "Co-Producer"
+      name: "Barbara Chiodo"
+      person_id: "pbp-barbarachiodo"
+    - role: "Co-Producer"
+      name: "Creative Partners Productions"
+      person_id: "pbp-creativepartnersproductions"
+    - role: "Co-Producer"
+      name: "Nicole Eisenberg"
+      person_id: "pbp-nicoleeisenberg"
+    - role: "Co-Producer"
+      name: "Grace Street Creative Group"
+      person_id: "pbp-gracestreetcreativegroup"
+    - role: "Co-Producer"
+      name: "Harbor Entertainment"
+      person_id: "pbp-harborentertainment"
+    - role: "Co-Producer"
+      name: "John Gore Organization"
+      person_id: "pbp-johngoreorganization"
+    - role: "Co-Producer"
+      name: "Lloyd Tichio Productions"
+      person_id: "pbp-lloydtichioproductions"
+    - role: "Co-Producer"
+      name: "No Guarantees Productions"
+      person_id: "pbp-noguaranteesproductions"
+    - role: "Co-Producer"
+      name: "Roth Neale"
+      person_id: "pbp-rothneale"
+    - role: "Co-Producer"
+      name: "Sand &amp; Snow Entertainment"
+      person_id: "pbp-sandampsnowentertainment"
+    - role: "Co-Producer"
+      name: "Erica Lynn Schwartz"
+      person_id: "31302"
+    - role: "Co-Producer"
+      name: "Alan Shorr"
+      person_id: "pbp-alanshorr"
+    - role: "Co-Producer"
+      name: "Smedes Stern Productions"
+      person_id: "pbp-smedessternproductions"
+    - role: "Co-Producer"
+      name: "Cynthia Stroum"
+      person_id: "pbp-cynthiastroum"
+    - role: "Co-Producer"
+      name: "Steve Traxler"
+      person_id: "101604"
+    - role: "Co-Producer"
+      name: "Charles D. Urstadt"
+      person_id: "pbp-charlesdurstadt"
+    - role: "Co-Producer"
+      name: "Nathan Vernon"
+      person_id: "pbp-nathanvernon"
+    - role: "Co-Producer"
+      name: "Balsam/The Council"
+      person_id: "pbp-balsamthecouncil"
+    - role: "Co-Producer"
+      name: "Bunny Rabbit Esposito"
+      person_id: "pbp-bunnyrabbitesposito"
+    - role: "Co-Producer"
+      name: "deRoy/Trezza"
+      person_id: "pbp-deroytrezza"
+    - role: "Co-Producer"
+      name: "Federman/Simpson"
+      person_id: "pbp-federmansimpson"
+    - role: "Co-Producer"
+      name: "Jenen/Rubin"
+      person_id: "pbp-jenenrubin"
+    - role: "Co-Producer"
+      name: "Klausner/Hoffman"
+      person_id: "pbp-klausnerhoffman"
+    - role: "Co-Producer"
+      name: "Al Nocciolino"
+      person_id: "1648"
   crew:
-    - role: "LCT Production Manager"
-      name: "Jeff Hamlin"
-      person_id: "54180"
-    - role: "LCT Associate Production Manager"
-      name: "Paul Smithyman"
-      person_id: "87999"
+    - role: "Casting"
+      name: "Jim Carnahan Casting"
+      person_id: "pbp-jimcarnahancasting"
+    - role: "Casting"
+      name: "Jim Carnahan"
+      person_id: "55454"
+    - role: "Casting"
+      name: "Alexandre Bleau"
+      person_id: "pbp-alexandrebleau"
     - role: "Production Stage Manager"
-      name: "James FitzSimmons"
-      person_id: "51515"
-    - role: "Assistant Stage Manager"
-      name: "Jenn McNeil"
-      person_id: "54413"
-    - role: "LCT General Manager"
-      name: "Jessica Niebanck"
-      person_id: "55188"
-    - role: "LCT Associate General Manager"
-      name: "Meghan Lantzy"
-      person_id: "77983"
+      name: "Richard A. Hodge"
+      person_id: "pbp-richardahodge"
+    - role: "Stage Manager"
+      name: "Vanessa M. Coakley"
+      person_id: "pbp-vanessamcoakley"
+    - role: "Props Supervisor"
+      name: "Ray Wetmore"
+      person_id: "pbp-raywetmore"
+    - role: "Props Supervisor"
+      name: "JR Goodman"
+      person_id: "pbp-jrgoodman"
+    - role: "Vocal Coach"
+      name: "Kate Wilson"
+      person_id: "62142"
+    - role: "General Manager"
+      name: "Envoy Theatricals"
+      person_id: "pbp-envoytheatricals"
+    - role: "General Manager"
+      name: "Samuel Dallas"
+      person_id: "pbp-samueldallas"
+    - role: "General Manager"
+      name: "Marty McGuire"
+      person_id: "pbp-martymcguire"
+    - role: "Assistant General Manager"
+      name: "Anna Rhoads"
+      person_id: "pbp-annarhoads"
     - role: "Company Manager"
-      name: "Matthew Markoff"
-      person_id: "76734"
-    - role: "LCT General Press Agent"
-      name: "Philip Rinaldi"
-      person_id: "89826"
-    - role: "LCT Press Associate"
-      name: "Barbara Carroll"
-      person_id: "8167"
-    - role: "LCT Press Associate"
-      name: "Amanda Kaus"
-      person_id: "pbp-amandakaus"
-    - role: "Advertising"
-      name: "Serino Coyne"
-      person_id: "pbp-serinocoyne"
+      name: "Joy Sims"
+      person_id: "pbp-joysims"
+    - role: "Associate Company Manager"
+      name: "Westin Hicks"
+      person_id: "pbp-westinhicks"
+    - role: "General Press Representative"
+      name: "DKC/O&amp;M"
+      person_id: "pbp-dkcoampm"
+    - role: "Press Representative"
+      name: "Rick Miramontez"
+      person_id: "93343"
+    - role: "Press Representative"
+      name: "Aaron Meier"
+      person_id: "491"
+    - role: "Press Representative"
+      name: "Imani Punch"
+      person_id: "pbp-imanipunch"
+    - role: "Press Representative"
+      name: "David Estabrooks"
+      person_id: "pbp-davidestabrooks"
+    - role: "Advertising/Marketing/Social Media"
+      name: "AKA"
+      person_id: "pbp-aka"
+    - role: "Production Photographer"
+      name: "Emilio Madrid"
+      person_id: "pbp-emiliomadrid"
   orchestra: []
-  replacements:
-    - role: "Replacement Performer"
-      name: "Karen Walsh"
-      person_id: "61852"
-      character: "Brooke Wyeth"
-    - role: "Replacement Performer"
-      name: "Jennifer Harmon"
-      person_id: "54538"
-      character: "Polly Wyeth; Silda Grauman"
-    - role: "Replacement Performer"
-      name: "Jed Orlemann"
-      person_id: "54130"
-      character: "Trip Wyeth"
-    - role: "Replacement Performer"
-      name: "Robbie Collier Sublett"
-      person_id: "pbp-robbiecolliersublett"
-      character: "Trip Wyeth"
+  replacements: []
   guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
@@ -378,15 +458,11 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| Brooke Wyeth | Rachel Griffiths |
-| Lyman Wyeth | Stacy Keach |
-| Polly Wyeth | Stockard Channing |
-| Silda Grauman | Judith Light |
-| Trip Wyeth | Thomas Sadoski |
-| Unnamed role | Elizabeth Marvel |
-| Unnamed role | Justin Kirk |
-| Unnamed role | Lauren Klein |
-| Unnamed role | Matthew Risch\ |
+| Brooke Wyeth | Lily Rabe |
+| Lyman Wyeth | Ed Harris |
+| Polly Wyeth | Julia Louis-Dreyfus |
+| Silda Grauman | Allison Janney |
+| Trip Wyeth | Joe Keery |
 
 Roles are alphabetical; the source does not preserve billing order.
 
@@ -394,19 +470,14 @@ Roles are alphabetical; the source does not preserve billing order.
 
 | Character | Performer | Credit |
 | --- | --- | --- |
-| Brooke Wyeth | Liz Wisan | Understudy/Swing |
-| Lyman Wyeth | Jack Davidson | Understudy/Swing |
-| Polly Wyeth; Silda Grauman | Lauren Klein | Understudy/Swing |
-| Trip Wyeth | Matthew Risch\ | Understudy/Swing |
+| Brooke Wyeth | Amanda Drinkall | Understudy/Swing |
+| Lyman Wyeth | Tony Carlin | Understudy/Swing |
+| Polly Wyeth; Silda Grauman | Kathryn Meisle | Understudy/Swing |
+| Trip Wyeth | Japhet Balaban | Understudy/Swing |
 
 ## Cast Replacements
 
-| Character | Performer | Credit |
-| --- | --- | --- |
-| Brooke Wyeth | Karen Walsh | Replacement Performer |
-| Polly Wyeth; Silda Grauman | Jennifer Harmon | Replacement Performer |
-| Trip Wyeth | Jed Orlemann | Replacement Performer |
-| Trip Wyeth | Robbie Collier Sublett | Replacement Performer |
+No cast replacements recorded.
 
 ## Guest Appearances
 
@@ -420,48 +491,50 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Director | Joe Mantello |
-| LCT Artistic Director | Andre Bishop |
-| LCT Casting Director | Daniel Swee |
-| LCT Director of Marketing | Linda Mason Ross |
-| LCT Executive Director of Development & Planning | Hattie K Jutagir |
-| LCT Managing Director | Adam Siegel |
+| Associate Director | Laura Dupper |
+| Director | John Benjamin Hickey |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
-| Assistant Lighting Designer | Anthony Pearson |
-| Assistant Set Designer | Kacie Hultgren |
-| Associate Costume Designer | Jacob A Climer |
-| Associate Sound Designer | David Sanderson |
-| Costume Design | David Zinn |
-| Hair and Wig Design | Paul Huntley |
-| Lighting Design | Kenneth Posner |
-| Make-Up Design | Angelina Avallone |
-| Sound Design | Jill Bc Du Boff |
+| Assistant Costume Designer | David Hyman, Isabel Martin |
+| Assistant Scenic Designer | Anton Volovsek, Kyu Shin |
+| Associate Costume Designer | Justin Hall |
+| Associate Lighting Designer | Kirk Fitzgerald |
+| Associate Scenic Designer | Orit Jacoby Carroll |
+| Associate Sound Designer | Sam Schloegel-Peck |
+| Costume Design | Tom Broecker |
+| Hair and Wig Design | Robert Pickens |
+| Lighting Design | Natasha Katz |
+| Makeup | Studio Pickens |
+| Scenic Design | Scott Pask |
+| Sound Design and Original Music | Mikaal Sulaiman |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
-| LCT Executive Producer | Bernard Gersten |
-| Producer | Lincoln Center Theater |
+| Co-Producer | Al Nocciolino, Alan Shorr, Balsam/The Council, Barbara Chiodo, Bunny Rabbit Esposito, Caiola Productions, Charles D. Urstadt, Creative Partners Productions, Cynthia Stroum, Elizabeth Armstrong, Erica Lynn Schwartz, Federman/Simpson, Grace Street Creative Group, Harbor Entertainment, Jenen/Rubin, John Gore Organization, Klausner/Hoffman, Lloyd Tichio Productions, Nathan Vernon, Nicole Eisenberg, No Guarantees Productions, Roth Neale, Sand &amp; Snow Entertainment, Smedes Stern Productions, Steve Traxler, deRoy/Trezza |
+| Producer | ATG Entertainment, Bad Robot Live, Bee Carrozzini, Gavin Kalin Productions, Kristin Caskey, Mike Isaacson |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
-| Assistant Stage Manager | Jenn McNeil |
-| Company Manager | Matthew Markoff |
-| LCT Associate General Manager | Meghan Lantzy |
-| LCT Associate Production Manager | Paul Smithyman |
-| LCT General Manager | Jessica Niebanck |
-| LCT General Press Agent | Philip Rinaldi |
-| LCT Press Associate | Amanda Kaus, Barbara Carroll |
-| LCT Production Manager | Jeff Hamlin |
-| Production Stage Manager | James FitzSimmons |
+| Advertising/Marketing/Social Media | AKA |
+| Assistant General Manager | Anna Rhoads |
+| Associate Company Manager | Westin Hicks |
+| Casting | Alexandre Bleau, Jim Carnahan, Jim Carnahan Casting |
+| Company Manager | Joy Sims |
+| General Manager | Envoy Theatricals, Marty McGuire, Samuel Dallas |
+| General Press Representative | DKC/O&amp;M |
+| Press Representative | Aaron Meier, David Estabrooks, Imani Punch, Rick Miramontez |
+| Production Photographer | Emilio Madrid |
+| Production Stage Manager | Richard A. Hodge |
+| Props Supervisor | JR Goodman, Ray Wetmore |
+| Stage Manager | Vanessa M. Coakley |
+| Vocal Coach | Kate Wilson |
 
 ## Orchestra
 
@@ -471,12 +544,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Original Music | Justin Ellington |
-| Photographer | Joan Marcus |
-| Produced in Association with | Bob Boyett |
-| Rachel Griffiths is appearing with the permission of | Actors' Equity Association |
-| Set Design | John Lee Beatty |
-| Technical Supervision | Patrick Merryman, William Nagle |
+| Production Management | Juniper Street Productions |
 
 ## Box Office
 

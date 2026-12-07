@@ -31,337 +31,299 @@ venues:
 people:
   cast:
     - character: "Rose"
-      performer: "Patti LuPone"
-      person_id: "87355"
+      performer: "Audra McDonald"
+      person_id: "7581"
       billing: null
       start: null
       end: null
       note: null
     - character: "Herbie"
-      performer: "Boyd Gaines"
-      person_id: "12539"
+      performer: "Danny Burstein"
+      person_id: "21151"
       billing: null
       start: null
       end: null
       note: null
     - character: "Louise"
-      performer: "Laura Benanti"
-      person_id: "64856"
+      performer: "Joy Woods"
+      person_id: "pbp-joywoods"
       billing: null
       start: null
       end: null
       note: null
-    - character: "Dainty June"
-      performer: "Leigh Ann Larkin"
-      person_id: "65799"
+    - character: "June"
+      performer: "Jordan Tyson"
+      person_id: "pbp-jordantyson"
       billing: null
       start: null
       end: null
       note: null
     - character: "Tulsa"
-      performer: "Tony Yazbeck"
-      person_id: "105993"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Electra"
-      performer: "Marilyn Caskey"
-      person_id: "73815"
+      performer: "Kevin Csolak"
+      person_id: "63623"
       billing: null
       start: null
       end: null
       note: null
     - character: "Tessie Tura"
-      performer: "Alison Fraser"
-      person_id: "3592"
+      performer: "Lesli Margherita"
+      person_id: "66633"
       billing: null
       start: null
       end: null
       note: null
-    - character: "Mazeppa; Miss Cratchitt"
-      performer: "Lenora Nemetz"
-      person_id: "65993"
+    - character: "Mazeppa"
+      performer: "Lili Thomas"
+      person_id: "pbp-lilithomas"
       billing: null
       start: null
       end: null
       note: null
-    - character: "Bougeron-Cochon; Georgie; Mr. Goldstone"
-      performer: "Bill Bateman"
-      person_id: "11036"
+    - character: "Electra; Miss Cratchitt"
+      performer: "Mylinda Hull"
+      person_id: "83108"
       billing: null
       start: null
       end: null
       note: null
-    - character: "Pastey; Uncle Jocko"
-      performer: "Jim Bracchitta"
-      person_id: "55445"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Baby June; Balloon Girl; Ensemble"
-      performer: "Katie Micha"
-      person_id: "62770"
+    - character: "Baby June; Uncle Jocko's Kiddies"
+      performer: "Marley Lianne Gomes"
+      person_id: "pbp-marleyliannegomes"
       billing: null
       start: null
       end: null
       note: null
     - character: "Unnamed role"
-      performer: "Sami Gayle"
-      person_id: "98262"
+      performer: "Mila Jaymes"
+      person_id: "pbp-milajaymes"
       billing: null
       start: null
       end: null
       note: null
-    - character: "Cigar; Pop"
-      performer: "Bill Raymond"
-      person_id: "11247"
+    - character: "Uncle Jocko; Kringelein"
+      performer: "Jacob Ming Trent"
+      person_id: "50890"
       billing: null
       start: null
       end: null
       note: null
-    - character: "Unnamed role"
-      performer: "Bill Bateman"
-      person_id: "11036"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Phil; Weber"
-      performer: "Brian Reddy"
-      person_id: "12936"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "John James Scacchetti"
-      person_id: "57831"
+    - character: "Baby June; Uncle Jocko's Kiddies"
+      performer: "Jade Smith"
+      person_id: "pbp-jadesmith"
       billing: null
       start: null
       end: null
       note: null
     - character: "Baby Louise"
-      performer: "Emma Rowley"
-      person_id: "30897"
+      performer: "Kyleigh Vickers"
+      person_id: "pbp-kyleighvickers"
       billing: null
       start: null
       end: null
       note: null
     - character: "Unnamed role"
-      performer: "Katie Micha"
-      person_id: "62770"
+      performer: "Summer Rae Daney"
+      person_id: "pbp-summerraedaney"
       billing: null
       start: null
       end: null
       note: null
-    - character: "Betsy Ann; Ensemble"
-      performer: "Beckley Andrews"
-      person_id: "8970"
+    - character: "Carmichael; Newsboy"
+      performer: "Jace Bently"
+      person_id: "pbp-jacebently"
       billing: null
       start: null
       end: null
       note: null
-    - character: "Edna Mae; Ensemble"
-      performer: "Nancy Renee Braun"
-      person_id: "83577"
+    - character: "Georgie"
+      performer: "Brandon Burks"
+      person_id: "pbp-brandonburks"
       billing: null
       start: null
       end: null
       note: null
-    - character: "Geraldine"
-      performer: "Mindy Dougherty"
-      person_id: "80228"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble; Rich Boy; Vladimir"
-      performer: "Kyrian Friedenberg"
-      person_id: "64294"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Carol Ann; Ensemble"
-      performer: "Sarah Marie Hicks"
-      person_id: "98767"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble; L.A."
-      performer: "Steve Konopelski"
-      person_id: "101536"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Charlie; Ensemble; Tap Dancer"
-      performer: "Matthew Lobenhofer"
-      person_id: "76728"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Agnes; Ensemble"
-      performer: "Nicole Mangi"
-      person_id: "84788"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "East St. Louis"
-      performer: "Matty Price"
-      person_id: "76836"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Boy Scout; Ensemble"
-      performer: "Andy Richardson"
-      person_id: "4897"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Renée; Waitress"
-      performer: "Jessica Rush"
-      person_id: "55201"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble; Marjorie May"
-      performer: "Alicia Sable"
-      person_id: "3540"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble; Kansas"
-      performer: "John James Scacchetti"
-      person_id: "57831"
+    - character: "Uncle Jocko’s Kiddies"
+      performer: "Hunter Capellán"
+      person_id: "pbp-huntercapellan"
       billing: null
       start: null
       end: null
       note: null
     - character: "Little Rock"
-      performer: "Geo Seery"
-      person_id: "38164"
+      performer: "Tony d’Alelio"
+      person_id: "pbp-tonydalelio"
       billing: null
       start: null
       end: null
       note: null
-    - character: "Ensemble; Hopalong; Military Boy"
-      performer: "Rider Quentin Stanton"
-      person_id: "93394"
+    - character: "Balloon Girl"
+      performer: "Summer Rae Daney"
+      person_id: "pbp-summerraedaney"
       billing: null
       start: null
       end: null
       note: null
-    - character: "Driver; Ensemble; Yonkers"
-      performer: "Pearce Wegener"
-      person_id: "88347"
+    - character: "Edna; Vaudeville Specialty Act"
+      performer: "Kellie Jean Hoagland"
+      person_id: "pbp-kelliejeanhoagland"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Geraldine"
+      performer: "Aliah James"
+      person_id: "pbp-aliahjames"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Agnes"
+      performer: "Brittney Johnson"
+      person_id: "13033"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Angie"
+      performer: "Zachary Daniel Jones"
+      person_id: "pbp-zacharydanieljones"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Uncle Jocko's Kiddies; Newsboy"
+      performer: "Ethan Joseph"
+      person_id: "pbp-ethanjoseph"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Goldstone; Cigar; Bourgeron-Cochon"
+      performer: "Andrew Kober"
+      person_id: "4740"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Thelma"
+      performer: "Krystal Mackie"
+      person_id: "pbp-krystalmackie"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Weber; Pastey; Announcer; Phil"
+      performer: "James McMenamin"
+      person_id: "51904"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dolores"
+      performer: "Majo Rivero"
+      person_id: "pbp-majorivero"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Marjorie May; Waitress; Renée"
+      performer: "Sally Shaw"
+      person_id: "pbp-sallyshaw"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Yonkers; Vaudeville Specialty Act"
+      performer: "Brendan Sheehan"
+      person_id: "pbp-brendansheehan"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pop"
+      performer: "Thomas Silcott"
+      person_id: "pbp-thomassilcott"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Uncle Jocko's Kiddies; Newsboy"
+      performer: "Jayden Theophile"
+      person_id: "53373"
       billing: null
       start: null
       end: null
       note: null
   understudies:
+    - character: "Tessie Tura; Mazeppa; Electra/Miss Cratchitt"
+      performer: "Natalie Wachen"
+      person_id: "pbp-nataliewachen"
+      covers: null
+      start: null
+      end: null
     - character: "Rose"
-      performer: "Lenora Nemetz"
-      person_id: "65993"
+      performer: "Tryphena Wade"
+      person_id: "pbp-tryphenawade"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Louise"
+      performer: "Shanel Bailey"
+      person_id: "pbp-shanelbailey"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; June"
+      performer: "Sasha Hutchings"
+      person_id: "98853"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Tulsa; Yonkers; Little Rock; Angie"
+      performer: "Cole Newburg"
+      person_id: "pbp-colenewburg"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Herbie; Weber/Pastey/Announcer/Phil; Mr. Goldstone/Cigar/Bougeron-Cochon"
+      performer: "Joe Osheroff"
+      person_id: "pbp-joeosheroff"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Uncle Jocko/Kringelein; Georgie; Pop"
+      performer: "Ken Robinson"
+      person_id: "63224"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Jordan Wynn"
+      person_id: "pbp-jordanwynn"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Yonkers; Little Rock; Angie"
+      performer: "Iain Young"
+      person_id: "47890"
+      covers: null
+      start: null
+      end: null
+    - character: "Carmichael; Newsboys"
+      performer: "Hunter Capellán"
+      person_id: "pbp-huntercapellan"
+      covers: null
+      start: null
+      end: null
+    - character: "Baby Louise"
+      performer: "Summer Rae Daney"
+      person_id: "pbp-summerraedaney"
       covers: null
       start: null
       end: null
     - character: "Herbie"
-      performer: "Jim Bracchitta"
-      person_id: "55445"
-      covers: null
-      start: null
-      end: null
-    - character: "Louise; Miss Cratchitt"
-      performer: "Jessica Rush"
-      person_id: "55201"
-      covers: null
-      start: null
-      end: null
-    - character: "Dainty June"
-      performer: "Mindy Dougherty"
-      person_id: "80228"
-      covers: null
-      start: null
-      end: null
-    - character: "Pastey; Tulsa"
-      performer: "Pearce Wegener"
-      person_id: "88347"
-      covers: null
-      start: null
-      end: null
-    - character: "Electra; Mazeppa; Miss Cratchitt; Tessie Tura"
-      performer: "Dorothy Stanley"
-      person_id: "25408"
-      covers: null
-      start: null
-      end: null
-    - character: "Georgie; Kansas; L.A.; Pastey; Yonkers; Swing"
-      performer: "Matt Gibson"
-      person_id: "76583"
-      covers: null
-      start: null
-      end: null
-    - character: "Bougeron-Cochon"
-      performer: "John James Scacchetti"
-      person_id: "57831"
-      covers: null
-      start: null
-      end: null
-    - character: "Cigar; Phil; Pop; Uncle Jocko; Weber"
-      performer: "Andrew Boyer"
-      person_id: "4652"
-      covers: null
-      start: null
-      end: null
-    - character: "Baby June; Baby Louise"
-      performer: "Katie Micha"
-      person_id: "62770"
-      covers: null
-      start: null
-      end: null
-    - character: "Cigar"
-      performer: "Bill Bateman"
-      person_id: "11036"
-      covers: null
-      start: null
-      end: null
-    - character: "Agnes; Balloon Girl"
-      performer: "Alicia Sable"
-      person_id: "3540"
-      covers: null
-      start: null
-      end: null
-    - character: "Military Boys"
-      performer: "Kyrian Friedenberg"
-      person_id: "64294"
-      covers: null
-      start: null
-      end: null
-    - character: "Newsboys"
-      performer: "Rider Quentin Stanton"
-      person_id: "93394"
-      covers: null
-      start: null
-      end: null
-    - character: "Kansas; L.A.; Yonkers"
-      performer: "Matty Price"
-      person_id: "76836"
-      covers: null
-      start: null
-      end: null
-    - character: "Renée; Waitress; Swing"
-      performer: "Lisa Rohinsky"
-      person_id: "68051"
+      performer: "Andrew Kober"
+      person_id: "4740"
       covers: null
       start: null
       end: null
@@ -369,21 +331,17 @@ people:
   standbys: []
   creative:
     - department: "music"
-      role: "Musical Director"
-      name: "Patrick Vaccariello"
-      person_id: "87266"
-    - department: "music"
       role: "Conductor"
-      name: "Patrick Vaccariello"
-      person_id: "87266"
-    - department: "music"
-      role: "Associate Musical Director"
-      name: "Jeffrey Harris"
-      person_id: "54299"
+      name: "Andy Einhorn"
+      person_id: "4862"
     - department: "music"
       role: "Associate Conductor"
-      name: "Jeffrey Harris"
-      person_id: "54299"
+      name: "Adam Cole Klepper"
+      person_id: "pbp-adamcoleklepper"
+    - department: "music"
+      role: "Music Supervision, Music Direction, Additional Orchestrations, and Additional Arrangements"
+      name: "Andy Einhorn"
+      person_id: "4862"
     - department: "music"
       role: "Orchestrations"
       name: "Sid Ramin"
@@ -393,344 +351,621 @@ people:
       name: "Robert Ginzler"
       person_id: "94155"
     - department: "music"
-      role: "Music Arrangements"
-      name: "Patrick Vaccariello"
-      person_id: "87266"
+      role: "Dance Music Arrangements"
+      name: "John Kander"
+      person_id: "57857"
+    - department: "music"
+      role: "Additional Orchestrations & Arrangements"
+      name: "Daryl Waters"
+      person_id: "21371"
+    - department: "music"
+      role: "Associate Music Director"
+      name: "Adam Cole Klepper"
+      person_id: "pbp-adamcoleklepper"
     - department: "direction"
       role: "Director"
-      name: "Arthur Laurents"
-      person_id: "7134"
+      name: "George C Wolfe"
+      person_id: "38480"
     - department: "direction"
-      role: "Original Direction and Choreography"
-      name: "Jerome Robbins"
-      person_id: "54836"
+      role: "Choreography"
+      name: "Camille A Brown"
+      person_id: "14073"
     - department: "direction"
-      role: "Reproduction Choreographer"
-      name: "Bonnie Walker"
-      person_id: "12453"
+      role: "Associate Director"
+      name: "Carson Crow"
+      person_id: "pbp-carsoncrow"
     - department: "direction"
-      role: "Assistant Director"
-      name: "Isaac Klein"
-      person_id: "48857"
+      role: "Associate Choreographer"
+      name: "Chloe Davis"
+      person_id: "pbp-chloedavis"
     - department: "direction"
-      role: "Assistant Choreographer"
-      name: "Roger Preston Smith"
-      person_id: "95447"
+      role: "Associate Choreographer"
+      name: "Amanda Castro"
+      person_id: "pbp-amandacastro"
     - department: "design"
       role: "Scenic Design"
-      name: "James Youmans"
-      person_id: "52319"
+      name: "Santo Loquasto"
+      person_id: "98591"
     - department: "design"
       role: "Costume Design"
-      name: "Martin Pakledinaz"
-      person_id: "75332"
+      name: "Toni Leslie James"
+      person_id: "105802"
     - department: "design"
       role: "Lighting Design"
-      name: "Howell Binkley"
-      person_id: "47577"
+      name: "Jules Fisher"
+      person_id: "60857"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Peggy Eisenhauer"
+      person_id: "88542"
     - department: "design"
       role: "Sound Design"
-      name: "Dan Moses Schreier"
-      person_id: "20711"
+      name: "Scott Lehrer"
+      person_id: "99012"
     - department: "design"
-      role: "Wig & Hair Design"
-      name: "Paul Huntley"
-      person_id: "87708"
+      role: "Hair and Wig Design"
+      name: "Mia Neal"
+      person_id: "pbp-mianeal"
     - department: "design"
-      role: "Make-Up Design"
-      name: "Angelina Avallone"
-      person_id: "5008"
+      role: "Makeup Design"
+      name: "Michael Clifton"
+      person_id: "pbp-michaelclifton"
     - department: "design"
       role: "Associate Scenic Designer"
-      name: "Jerome Martin"
-      person_id: "54823"
-    - department: "design"
-      role: "Associate Costume Designer"
-      name: "Martha Bromelmeier"
-      person_id: "75048"
-    - department: "design"
-      role: "Associate Lighting Designer"
-      name: "Ryan O'Gara"
-      person_id: "97551"
-    - department: "design"
-      role: "Associate Sound Designer"
-      name: "David Bullard"
-      person_id: "21571"
-    - department: "design"
-      role: "Associate Wig Designer"
-      name: "Giovanna Calabretta"
-      person_id: "40659"
+      name: "Evan Adamson"
+      person_id: "pbp-evanadamson"
     - department: "design"
       role: "Assistant Scenic Designer"
-      name: "Adrienne Kapalko"
-      person_id: "1228"
+      name: "Emma Antenen"
+      person_id: "pbp-emmaantenen"
+    - department: "design"
+      role: "Assistant Scenic Designer"
+      name: "Anthony Freitas"
+      person_id: "pbp-anthonyfreitas"
+    - department: "design"
+      role: "Assistant Scenic Designer"
+      name: "Mike Kaukl"
+      person_id: "pbp-mikekaukl"
+    - department: "design"
+      role: "Assistant Scenic Designer"
+      name: "Samuel Vawter"
+      person_id: "pbp-samuelvawter"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Joshua Quinn"
+      person_id: "pbp-joshuaquinn"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Devario D. Simmons"
+      person_id: "pbp-devariodsimmons"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Kitty Cassetti"
+      person_id: "pbp-kittycassetti"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Mitchell Fenton"
+      person_id: "pbp-mitchellfenton"
     - department: "design"
       role: "Assistant Lighting Designer"
-      name: "Amanda Zieve"
-      person_id: "4210"
+      name: "Nicholas Pollock"
+      person_id: "pbp-nicholaspollock"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Jacob Zedek"
+      person_id: "pbp-jacobzedek"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Will Pickens"
+      person_id: "110030"
     - department: "design"
       role: "Assistant Sound Designer"
-      name: "David Stollings"
-      person_id: "22320"
+      name: "Malachy Kronberg"
+      person_id: "pbp-malachykronberg"
+    - department: "design"
+      role: "Associate Hair and Wig Designer"
+      name: "Sun Ju Kim"
+      person_id: "pbp-sunjukim"
+    - department: "design"
+      role: "Assistant Hair and Wig Designer"
+      name: "Jennifer Marie Frazier"
+      person_id: "pbp-jennifermariefrazier"
+    - department: "design"
+      role: "Associate Makeup Designer"
+      name: "Suki Tsujimoto"
+      person_id: "pbp-sukitsujimoto"
   producers:
+    - role: "Lead Producer"
+      name: "Tom Kirdahy"
+      person_id: "pbp-tomkirdahy"
+    - role: "Lead Producer"
+      name: "Mara Isaacs"
+      person_id: "71952"
     - role: "Producer"
-      name: "Roger Berlind"
-      person_id: "95353"
+      name: "Kevin Ryan"
+      person_id: "63710"
     - role: "Producer"
-      name: "The RFBV Group"
-      person_id: "103889"
-    - role: "Producer"
+      name: "Diane Scott Carter"
+      person_id: "pbp-dianescottcarter"
+    - role: "Co-Producer"
+      name: "Wendy Federman &amp; Heni Koenigsberg"
+      person_id: "pbp-wendyfedermanamphenikoenigsberg"
+    - role: "Co-Producer"
       name: "Roy Furman"
       person_id: "96532"
-    - role: "Producer"
-      name: "Debra Black"
-      person_id: "22723"
-    - role: "Producer"
-      name: "Ted Hartley"
-      person_id: "pbp-tedhartley"
-    - role: "Producer"
-      name: "Roger Horchow Productions"
-      person_id: "pbp-rogerhorchowproductions"
-    - role: "Producer"
-      name: "David Ian"
-      person_id: "pbp-davidian"
-    - role: "Producer"
-      name: "Scott Rudin"
-      person_id: "99051"
-    - role: "Producer"
-      name: "Jack Viertel"
-      person_id: "50719"
+    - role: "Co-Producer"
+      name: "Viajes Miranda"
+      person_id: "pbp-viajesmiranda"
+    - role: "Co-Producer"
+      name: "Kerry Washington"
+      person_id: "63568"
+    - role: "Co-Producer"
+      name: "Peter May"
+      person_id: "pbp-petermay"
+    - role: "Co-Producer"
+      name: "Thomas M. Neff"
+      person_id: "pbp-thomasmneff"
+    - role: "Co-Producer"
+      name: "Cynthia J. Tong"
+      person_id: "pbp-cynthiajtong"
+    - role: "Co-Producer"
+      name: "Adam Hyndman"
+      person_id: "pbp-adamhyndman"
+    - role: "Co-Producer"
+      name: "A Perfect Team Productions"
+      person_id: "pbp-aperfectteamproductions"
+    - role: "Co-Producer"
+      name: "Archer Entertainment"
+      person_id: "pbp-archerentertainment"
+    - role: "Co-Producer"
+      name: "Cue to Cue Productions"
+      person_id: "pbp-cuetocueproductions"
+    - role: "Co-Producer"
+      name: "Da Silva Stone"
+      person_id: "pbp-dasilvastone"
+    - role: "Co-Producer"
+      name: "DMQR Productions"
+      person_id: "pbp-dmqrproductions"
+    - role: "Co-Producer"
+      name: "Grant Spark Productions"
+      person_id: "pbp-grantsparkproductions"
+    - role: "Co-Producer"
+      name: "Marguerite Steed Hoffman"
+      person_id: "pbp-margueritesteedhoffman"
+    - role: "Co-Producer"
+      name: "KarmaHendelMcCabe"
+      person_id: "pbp-karmahendelmccabe"
+    - role: "Co-Producer"
+      name: "James L Nederlander"
+      person_id: "51770"
+    - role: "Co-Producer"
+      name: "Janet and Marvin Rosen"
+      person_id: "pbp-janetandmarvinrosen"
+    - role: "Co-Producer"
+      name: "42nd.Club"
+      person_id: "pbp-42ndclub"
+    - role: "Co-Producer"
+      name: "Rob Acton"
+      person_id: "pbp-robacton"
+    - role: "Co-Producer"
+      name: "All That JJAS"
+      person_id: "pbp-allthatjjas"
+    - role: "Co-Producer"
+      name: "Mike Audet"
+      person_id: "pbp-mikeaudet"
+    - role: "Co-Producer"
+      name: "Patty Baker"
+      person_id: "pbp-pattybaker"
+    - role: "Co-Producer"
+      name: "Jamila Ponton Bragg"
+      person_id: "pbp-jamilapontonbragg"
+    - role: "Co-Producer"
+      name: "Cohen Soto"
+      person_id: "pbp-cohensoto"
+    - role: "Co-Producer"
+      name: "Concord Theatricals"
+      person_id: "pbp-concordtheatricals"
+    - role: "Co-Producer"
+      name: "Creative Partners Productions"
+      person_id: "pbp-creativepartnersproductions"
+    - role: "Co-Producer"
+      name: "Crumhale Taylor Productions"
+      person_id: "pbp-crumhaletaylorproductions"
+    - role: "Co-Producer"
+      name: "Ken Davenport"
+      person_id: "63151"
+    - role: "Co-Producer"
+      name: "DJD Productions"
+      person_id: "pbp-djdproductions"
+    - role: "Co-Producer"
+      name: "Flipswitch Entertainment"
+      person_id: "pbp-flipswitchentertainment"
+    - role: "Co-Producer"
+      name: "Frankly Spoken Productions"
+      person_id: "pbp-franklyspokenproductions"
+    - role: "Co-Producer"
+      name: "Dale Franzen"
+      person_id: "pbp-dalefranzen"
+    - role: "Co-Producer"
+      name: "Roy Gabay"
+      person_id: "96533"
+    - role: "Co-Producer"
+      name: "Happy Recap Productions"
+      person_id: "pbp-happyrecapproductions"
+    - role: "Co-Producer"
+      name: "Sandra and Howard Hoffen"
+      person_id: "pbp-sandraandhowardhoffen"
+    - role: "Co-Producer"
+      name: "John Gore Organization"
+      person_id: "pbp-johngoreorganization"
+    - role: "Co-Producer"
+      name: "Johnson Maggio Productions"
+      person_id: "pbp-johnsonmaggioproductions"
+    - role: "Co-Producer"
+      name: "Willette &amp; Manny Klausner"
+      person_id: "pbp-willetteampmannyklausner"
+    - role: "Co-Producer"
+      name: "Kors Le Pere Theatricals LLC"
+      person_id: "pbp-korsleperetheatricalsllc"
+    - role: "Co-Producer"
+      name: "LaCroix Eisenberg"
+      person_id: "pbp-lacroixeisenberg"
+    - role: "Co-Producer"
+      name: "David Lai"
+      person_id: "21949"
+    - role: "Co-Producer"
+      name: "Little Lamb Productions"
+      person_id: "pbp-littlelambproductions"
+    - role: "Co-Producer"
+      name: "Bill and Sally Martin"
+      person_id: "pbp-billandsallymartin"
+    - role: "Co-Producer"
+      name: "Mohari Media"
+      person_id: "pbp-moharimedia"
+    - role: "Co-Producer"
+      name: "No Guarantees Productions"
+      person_id: "pbp-noguaranteesproductions"
+    - role: "Co-Producer"
+      name: "Pamela Hurst-Della Pietra &amp; Stephen Della Pietra"
+      person_id: "pbp-pamelahurstdellapietraampstephendellapietra"
+    - role: "Co-Producer"
+      name: "Regian Davison"
+      person_id: "pbp-regiandavison"
+    - role: "Co-Producer"
+      name: "Lamar Richardson"
+      person_id: "pbp-lamarrichardson"
+    - role: "Co-Producer"
+      name: "Patti Sanford Roberts &amp; Michael Roberts"
+      person_id: "pbp-pattisanfordrobertsampmichaelroberts"
+    - role: "Co-Producer"
+      name: "RTK Rose"
+      person_id: "pbp-rtkrose"
+    - role: "Co-Producer"
+      name: "Score 3 Partners"
+      person_id: "pbp-score3partners"
+    - role: "Co-Producer"
+      name: "Silva Theatrical Group"
+      person_id: "pbp-silvatheatricalgroup"
+    - role: "Co-Producer"
+      name: "Some People"
+      person_id: "pbp-somepeople"
+    - role: "Co-Producer"
+      name: "Stone Arch Theatricals"
+      person_id: "pbp-stonearchtheatricals"
+    - role: "Co-Producer"
+      name: "Storyboard Entertainment"
+      person_id: "pbp-storyboardentertainment"
+    - role: "Co-Producer"
+      name: "Jay &amp; Mary Sullivan"
+      person_id: "pbp-jayampmarysullivan"
+    - role: "Co-Producer"
+      name: "The Adams Hendel Group"
+      person_id: "pbp-theadamshendelgroup"
+    - role: "Co-Producer"
+      name: "The Array VI"
+      person_id: "pbp-thearrayvi"
+    - role: "Co-Producer"
+      name: "The Broadway Investor's Club"
+      person_id: "pbp-thebroadwayinvestorsclub"
+    - role: "Co-Producer"
+      name: "Theatre Producers of Color"
+      person_id: "pbp-theatreproducersofcolor"
+    - role: "Co-Producer"
+      name: "Tom Tuft"
+      person_id: "pbp-tomtuft"
+    - role: "Co-Producer"
+      name: "Treamici Gooding"
+      person_id: "pbp-treamicigooding"
+    - role: "Co-Producer"
+      name: "Waiting in the Wings Productions"
+      person_id: "pbp-waitinginthewingsproductions"
+    - role: "Co-Producer"
+      name: "Whitney Williams"
+      person_id: "pbp-whitneywilliams"
+    - role: "Co-Producer"
+      name: "Sara Beth Zivitz"
+      person_id: "98604"
+    - role: "Co-Producer"
+      name: "The Industry Standard Group"
+      person_id: "pbp-theindustrystandardgroup"
   crew:
-    - role: "Musical Coordinator"
-      name: "Seymour Red Press"
-      person_id: "99389"
-    - role: "Synthesizer Programmer"
-      name: "Randy Cohen"
-      person_id: "91355"
-    - role: "Music Preparation/Music Copying"
-      name: "Anixter Rice Music Services"
-      person_id: "pbp-anixterricemusicservices"
-    - role: "Assistant to Martin Pakledinaz"
-      name: "Sarah Cubbage"
-      person_id: "98709"
-    - role: "Assistant to Martin Pakledinaz"
-      name: "Tescia Seufferlein"
-      person_id: "pbp-tesciaseufferlein"
-    - role: "Production Manager"
-      name: "Juniper Street Productions"
-      person_id: "61541"
-    - role: "Technical Supervisor"
-      name: "Juniper Street Productions"
-      person_id: "61541"
-    - role: "Production Stage Manager"
-      name: "Craig Jacobs"
-      person_id: "19971"
-    - role: "Stage Manager"
-      name: "Gary Mickelson"
-      person_id: "37743"
-    - role: "Assistant Stage Manager"
-      name: "Tom Capps"
-      person_id: "105321"
-    - role: "Assistant Stage Manager"
-      name: "Nancy Elizabeth Vest"
-      person_id: "83471"
+    - role: "Music Copyist"
+      name: "Josephine Bearden"
+      person_id: "pbp-josephinebearden"
+    - role: "Music Copyist"
+      name: "7th Avenue Music Service"
+      person_id: "pbp-7thavenuemusicservice"
     - role: "Casting"
-      name: "Jay Binder"
-      person_id: "53242"
+      name: "Jordan Thaler"
+      person_id: "59268"
+    - role: "Casting"
+      name: "Heidi Griffiths"
+      person_id: "pbp-heidigriffiths"
     - role: "Dance Captain"
-      name: "Bill Bateman"
-      person_id: "11036"
+      name: "Kellie Jean Hoagland"
+      person_id: "pbp-kelliejeanhoagland"
+    - role: "Assistant Dance Captain"
+      name: "Krystal Mackie"
+      person_id: "pbp-krystalmackie"
+    - role: "Production Stage Manager"
+      name: "Rick Steiger"
+      person_id: "93363"
+    - role: "Stage Manager"
+      name: "Amy Marsico"
+      person_id: "4401"
+    - role: "Assistant Stage Manager"
+      name: "Edmond O'Neal"
+      person_id: "pbp-edmondoneal"
+    - role: "Props Supervisor"
+      name: "Ray Wetmore"
+      person_id: "pbp-raywetmore"
+    - role: "Props Supervisor"
+      name: "JR Goodman"
+      person_id: "pbp-jrgoodman"
+    - role: "Dialect & Voice Coach"
+      name: "Kate Wilson"
+      person_id: "62142"
     - role: "General Manager"
-      name: "Richard Frankel Productions"
-      person_id: "92732"
+      name: "RCI Theatricals"
+      person_id: "90812"
     - role: "General Manager"
-      name: "Laura Green"
-      person_id: "64914"
+      name: "Joe Christopher"
+      person_id: "56272"
+    - role: "General Manager"
+      name: "Danielle Karliner Naish"
+      person_id: "pbp-daniellekarlinernaish"
+    - role: "Associate General Manager"
+      name: "Kyle Christopher"
+      person_id: "pbp-kylechristopher"
     - role: "Company Manager"
-      name: "Sammy Ledbetter"
-      person_id: "98281"
-    - role: "Associate Company Manager"
-      name: "Townsend Teague"
-      person_id: "106038"
+      name: "Claire Trempe"
+      person_id: "18418"
+    - role: "Assistant Company Manager"
+      name: "Luca Fontes"
+      person_id: "pbp-lucafontes"
     - role: "General Press Representative"
-      name: "Barlow Hartman"
-      person_id: "pbp-barlowhartman"
+      name: "Polk &amp; Co."
+      person_id: "pbp-polkampco"
     - role: "Press Representative"
-      name: "John Barlow"
-      person_id: "56842"
+      name: "Matt Polk"
+      person_id: "76618"
     - role: "Press Representative"
-      name: "Michael Hartman"
-      person_id: "78752"
+      name: "Wayne Wolfe"
+      person_id: "109632"
     - role: "Press Representative"
-      name: "Ryan Ratelle"
-      person_id: "pbp-ryanratelle"
+      name: "Lilly Claar"
+      person_id: "pbp-lillyclaar"
     - role: "Press Representative"
-      name: "Melissa Bixler"
-      person_id: "pbp-melissabixler"
-    - role: "Promotions/Marketing"
-      name: "Broadway Print And+Mail"
-      person_id: "13042"
-    - role: "Advertising"
-      name: "Serino Coyne"
-      person_id: "pbp-serinocoyne"
+      name: "Nina Chae-Gordon"
+      person_id: "pbp-ninachaegordon"
+    - role: "Advertising & Marketing"
+      name: "AKA"
+      person_id: "pbp-aka"
+    - role: "Production Photographer"
+      name: "Julieta Cervantes"
+      person_id: "pbp-julietacervantes"
+    - role: "Assistant Stage Manager"
+      name: "Danielle Ranno"
+      person_id: "pbp-danielleranno"
+    - role: "Assistant Stage Manager"
+      name: "Chelsea Olivia Friday"
+      person_id: "pbp-chelseaoliviafriday"
+    - role: "Press Representative"
+      name: "Meredith Foster"
+      person_id: "pbp-meredithfoster"
+    - role: "Press Representative"
+      name: "Alex Hudome"
+      person_id: "pbp-alexhudome"
   orchestra:
-    - instrument: "Keyboards"
-      performer: "Jeffrey Harris"
-      person_id: "54299"
+    - instrument: "Piano"
+      performer: "Adam Cole Klepper"
+      person_id: "pbp-adamcoleklepper"
       chair: null
-    - instrument: "Bass"
-      performer: "Brian Cassier"
-      person_id: "12813"
+    - instrument: "Trumpet"
+      performer: "Chloe Rowlands"
+      person_id: "pbp-chloerowlands"
       chair: null
-    - instrument: "Cello"
-      performer: "Vivian Israel"
-      person_id: "108165"
+    - instrument: "Trumpet"
+      performer: "Ravi Best"
+      person_id: "91454"
       chair: null
-    - instrument: "Cello"
-      performer: "Peter Prosser"
-      person_id: "89385"
+    - instrument: "Trumpet"
+      performer: "Sophie Manoloff"
+      person_id: "pbp-sophiemanoloff"
       chair: null
-    - instrument: "Drums"
-      performer: "Paul Pizzuti"
-      person_id: "87914"
+    - instrument: "Trombone"
+      performer: "Nick Grinder"
+      person_id: "pbp-nickgrinder"
+      chair: null
+    - instrument: "Trombone"
+      performer: "Hitomi Yakata-Garcia"
+      person_id: "pbp-hitomiyakatagarcia"
+      chair: null
+    - instrument: "Trombone"
+      performer: "Ron Wilkins"
+      person_id: "pbp-ronwilkins"
       chair: null
     - instrument: "French Horn"
-      performer: "Nancy Billmann"
-      person_id: "83428"
+      performer: "Eric C. Davis"
+      person_id: "pbp-ericcdavis"
       chair: null
-    - instrument: "Harp"
-      performer: "Susan Jolles"
-      person_id: "102115"
+    - instrument: "Drums/Percussion"
+      performer: "Alvester Garnett"
+      person_id: "4080"
       chair: null
     - instrument: "Percussion"
-      performer: "Thad Wheeler"
-      person_id: "103634"
+      performer: "Brandon Ilaw"
+      person_id: "pbp-brandonilaw"
       chair: null
-    - instrument: "Trombone"
-      performer: "Wayne Goodman"
-      person_id: "109599"
-      chair: null
-    - instrument: "Trombone"
-      performer: "Robert Fournier"
-      person_id: "pbp-robertfournier"
-      chair: null
-    - instrument: "Trombone"
-      performer: "Bruce Eidem"
-      person_id: "13161"
-      chair: null
-    - instrument: "Trumpet"
-      performer: "Tony Kadleck"
-      person_id: "105910"
-      chair: null
-    - instrument: "Trumpet"
-      performer: "James de+la+Garza"
-      person_id: "52324"
-      chair: null
-    - instrument: "Trumpet"
-      performer: "Kamau Adilifu"
-      person_id: "pbp-kamauadilifu"
-      chair: null
-    - instrument: "Viola"
-      performer: "Crystal Garner"
-      person_id: "20077"
-      chair: null
-    - instrument: "Viola"
-      performer: "Sally Shumway"
-      person_id: "97985"
+    - instrument: "Violin/Concertmaster"
+      performer: "Tomoko Akaboshi"
+      person_id: "pbp-tomokoakaboshi"
       chair: null
     - instrument: "Violin"
-      performer: "Fritz Krakowski"
-      person_id: "pbp-fritzkrakowski"
+      performer: "Ben Russell"
+      person_id: "pbp-benrussell"
       chair: null
     - instrument: "Violin"
-      performer: "Dana Ianculovici"
-      person_id: "20790"
+      performer: "Sita Chay"
+      person_id: "pbp-sitachay"
       chair: null
     - instrument: "Violin"
-      performer: "Eric DeGioia"
-      person_id: "31140"
+      performer: "Hajnal Pivnick"
+      person_id: "pbp-hajnalpivnick"
       chair: null
     - instrument: "Violin"
-      performer: "Marilyn Reynolds"
-      person_id: "73871"
+      performer: "Kayla Williams"
+      person_id: "pbp-kaylawilliams"
       chair: null
-    - instrument: "Woodwinds"
-      performer: "Ralph Olsen"
-      person_id: "91147"
+    - instrument: "Cello"
+      performer: "Meaghan Burke"
+      person_id: "pbp-meaghanburke"
       chair: null
-    - instrument: "Woodwinds"
-      performer: "Adam Kolker"
-      person_id: "799"
+    - instrument: "Cello"
+      performer: "Alon Bisk"
+      person_id: "pbp-alonbisk"
       chair: null
-    - instrument: "Woodwinds"
-      performer: "John Winder"
-      person_id: "58848"
+    - instrument: "Cello"
+      performer: "Nelly Rocha"
+      person_id: "pbp-nellyrocha"
       chair: null
-    - instrument: "Woodwinds"
-      performer: "Dennis Anderson"
-      person_id: "22995"
+    - instrument: "Bass"
+      performer: "Greg Chudzik"
+      person_id: "pbp-gregchudzik"
       chair: null
-    - instrument: "Woodwinds"
-      performer: "Edward Salkin"
-      person_id: "28268"
-      chair: null
-    - instrument: "Alto sax/Clarinet/Piccolo/Flute"
-      performer: "Tom Murray"
-      person_id: "105529"
-      chair: null
-    - instrument: "Trumpet"
-      performer: "John Chudoba"
-      person_id: "57121"
-      chair: null
-    - instrument: "Special Keyboard Arrangements"
-      performer: "Danny Troob"
-      person_id: "21214"
-      chair: null
-    - instrument: "Special Keyboard Arrangements"
-      performer: "Nathan Kelly"
-      person_id: "pbp-nathankelly"
+    - instrument: "Harp"
+      performer: "Tomina Parvanova Lyden"
+      person_id: "pbp-tominaparvanovalyden"
       chair: null
   replacements:
     - role: "Replacement Performer"
-      name: "Lisa Rohinsky"
-      person_id: "68051"
-      character: "Agnes; Balloon Girl; Louise"
+      name: "Dori Waymer"
+      person_id: "pbp-doriwaymer"
+      character: "Agnes"
     - role: "Replacement Performer"
-      name: "Jaclyn Taylor Ruggiero"
-      person_id: "pbp-jaclyntaylorruggiero"
-      character: "Balloon Girl; Baby Louise"
+      name: "Jordan Wynn"
+      person_id: "pbp-jordanwynn"
+      character: "Agnes; Marjorie May/Waitress; Dolores"
     - role: "Replacement Performer"
-      name: "Jacob Clemente"
-      person_id: "pbp-jacobclemente"
-      character: "Boy Scout"
+      name: "Shanel Bailey"
+      person_id: "pbp-shanelbailey"
+      character: "Agnes; Marjorie May/Waitress; Dolores"
     - role: "Replacement Performer"
-      name: "Nicole Mangi"
-      person_id: "84788"
-      character: "Dainty June"
+      name: "Sasha Hutchings"
+      person_id: "98853"
+      character: "Agnes; Marjorie May/Waitress; Dolores; Vaudeville Specialty Act"
     - role: "Replacement Performer"
-      name: "Andrew Boyer"
-      person_id: "4652"
-      character: "Herbie"
+      name: "Jade Smith"
+      person_id: "pbp-jadesmith"
+      character: "Balloon Girl"
     - role: "Replacement Performer"
-      name: "Nancy Renee Braun"
-      person_id: "83577"
-      character: "Rene; Waitress"
+      name: "Kyleigh Vickers"
+      person_id: "pbp-kyleighvickers"
+      character: "Balloon Girl"
     - role: "Replacement Performer"
-      name: "Linda Balgord"
-      person_id: "67716"
+      name: "Marley Lianne Gomes"
+      person_id: "pbp-marleyliannegomes"
+      character: "Balloon Girl"
+    - role: "Replacement Performer"
+      name: "Zachary Daniel Jones"
+      person_id: "pbp-zacharydanieljones"
+      character: "Bourgeron-Cochon"
+    - role: "Replacement Performer"
+      name: "Ken Robinson"
+      person_id: "63224"
+      character: "Cigar"
+    - role: "Replacement Performer"
+      name: "Aliah James"
+      person_id: "pbp-aliahjames"
+      character: "Georgie; Louise"
+    - role: "Replacement Performer"
+      name: "Harry Bouvy"
+      person_id: "43782"
+      character: "Herbie; Weber/Pastey/Announcer/Phil; Mr. Goldstone/Cigar/Bourgeron-Cochon"
+    - role: "Replacement Performer"
+      name: "Krystal Mackie"
+      person_id: "pbp-krystalmackie"
+      character: "June"
+    - role: "Replacement Performer"
+      name: "James McMenamin"
+      person_id: "51904"
+      character: "Mr. Goldstone"
+    - role: "Replacement Performer"
+      name: "Hunter Capellán"
+      person_id: "pbp-huntercapellan"
+      character: "Newsboy"
+    - role: "Replacement Performer"
+      name: "Brendan Sheehan"
+      person_id: "pbp-brendansheehan"
+      character: "Pastey/Phil/Announcer"
+    - role: "Replacement Performer"
+      name: "Kellie Jean Hoagland"
+      person_id: "pbp-kelliejeanhoagland"
+      character: "Renee; Mazeppa"
+    - role: "Replacement Performer"
+      name: "Montego Glover"
+      person_id: "81746"
       character: "Rose"
     - role: "Replacement Performer"
-      name: "Meg Guzulescu"
-      person_id: "77943"
-      character: "Swing"
+      name: "Sam Faulkner"
+      person_id: "pbp-samfaulkner"
+      character: "Swing; Yonkers; Little Rock; Angie"
     - role: "Replacement Performer"
-      name: "Jessica Rush"
-      person_id: "55201"
-      character: "Tessie Tura"
+      name: "Tony d’Alelio"
+      person_id: "pbp-tonydalelio"
+      character: "Tulsa"
     - role: "Replacement Performer"
-      name: "Matty Price"
-      person_id: "76836"
-      character: "Tulsa; Uncle Jocko"
+      name: "Iain Young"
+      person_id: "47890"
+      character: "Tulsa; Vaudeville Specialty Act"
+    - role: "Replacement Performer"
+      name: "Mila Jaymes"
+      person_id: "pbp-milajaymes"
+      character: "Uncle Jocko's Kiddies; Balloon Girl"
+    - role: "Replacement Performer"
+      name: "Eric Williams"
+      person_id: "pbp-ericwilliams"
+      character: "Uncle Jocko's Kiddies; Newsboys"
+    - role: "Replacement Performer"
+      name: "Juson Williams"
+      person_id: "pbp-jusonwilliams"
+      character: "Uncle Jocko/Kringelein; Georgie; Pop"
+    - role: "Replacement Performer"
+      name: "Cole Newburg"
+      person_id: "pbp-colenewburg"
+      character: "Vaudeville Specialty Act"
+    - role: "Replacement Performer"
+      name: "Majo Rivero"
+      person_id: "pbp-majorivero"
+      character: "Vaudeville Specialty Act; Renee"
+    - role: "Replacement Performer"
+      name: "Sally Shaw"
+      person_id: "pbp-sallyshaw"
+      character: "Vaudeville Specialty Act; Tessie Tura; Electra/Miss Cratchitt"
+    - role: "Replacement Performer"
+      name: "Andrew Kober"
+      person_id: "4740"
+      character: "Weber"
   guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
@@ -976,7 +1211,7 @@ awards:
     result: "nominated"
     recipient: "Audra McDonald"
     recipient_type: "person"
-    person_id: null
+    person_id: "7581"
     productions:
       - "Gypsy"
     production_ids:
@@ -991,7 +1226,7 @@ awards:
     result: "nominated"
     recipient: "Danny Burstein"
     recipient_type: "person"
-    person_id: null
+    person_id: "21151"
     productions:
       - "Gypsy"
     production_ids:
@@ -1006,7 +1241,7 @@ awards:
     result: "nominated"
     recipient: "Joy Woods"
     recipient_type: "person"
-    person_id: null
+    person_id: "pbp-joywoods"
     productions:
       - "Gypsy"
     production_ids:
@@ -1021,7 +1256,7 @@ awards:
     result: "nominated"
     recipient: "Camille A. Brown"
     recipient_type: "person"
-    person_id: null
+    person_id: "14073"
     productions:
       - "Gypsy"
     production_ids:
@@ -1036,7 +1271,7 @@ awards:
     result: "won"
     recipient: "Kevin Csolak"
     recipient_type: "person"
-    person_id: null
+    person_id: "63623"
     productions:
       - "Gypsy"
     production_ids:
@@ -1051,7 +1286,7 @@ awards:
     result: "nominated"
     recipient: "Lesli Margherita"
     recipient_type: "person"
-    person_id: null
+    person_id: "66633"
     productions:
       - "Gypsy"
     production_ids:
@@ -1066,7 +1301,7 @@ awards:
     result: "nominated"
     recipient: "Scott Lehrer"
     recipient_type: "person"
-    person_id: null
+    person_id: "99012"
     productions:
       - "Gypsy"
     production_ids:
@@ -1126,7 +1361,7 @@ awards:
     result: "won"
     recipient: "Audra McDonald"
     recipient_type: "person"
-    person_id: null
+    person_id: "7581"
     productions:
       - "Gypsy"
     production_ids:
@@ -1171,7 +1406,7 @@ awards:
     result: "nominated"
     recipient: "Joy Woods"
     recipient_type: "person"
-    person_id: null
+    person_id: "pbp-joywoods"
     productions:
       - "Gypsy"
     production_ids:
@@ -1201,7 +1436,7 @@ awards:
     result: "nominated"
     recipient: "Danny Burstein"
     recipient_type: "person"
-    person_id: null
+    person_id: "21151"
     productions:
       - "Gypsy"
     production_ids:
@@ -1216,7 +1451,7 @@ awards:
     result: "nominated"
     recipient: "Audra McDonald"
     recipient_type: "person"
-    person_id: null
+    person_id: "7581"
     productions:
       - "Gypsy"
     production_ids:
@@ -1305,40 +1540,38 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| Agnes; Ensemble | Nicole Mangi |
-| Baby June; Balloon Girl; Ensemble | Katie Micha |
-| Baby Louise | Emma Rowley |
-| Betsy Ann; Ensemble | Beckley Andrews |
-| Bougeron-Cochon; Georgie; Mr. Goldstone | Bill Bateman |
-| Boy Scout; Ensemble | Andy Richardson |
-| Carol Ann; Ensemble | Sarah Marie Hicks |
-| Charlie; Ensemble; Tap Dancer | Matthew Lobenhofer |
-| Cigar; Pop | Bill Raymond |
-| Dainty June | Leigh Ann Larkin |
-| Driver; Ensemble; Yonkers | Pearce Wegener |
-| East St. Louis | Matty Price |
-| Edna Mae; Ensemble | Nancy Renee Braun |
-| Electra | Marilyn Caskey |
-| Ensemble; Hopalong; Military Boy | Rider Quentin Stanton |
-| Ensemble; Kansas | John James Scacchetti |
-| Ensemble; L.A. | Steve Konopelski |
-| Ensemble; Marjorie May | Alicia Sable |
-| Ensemble; Rich Boy; Vladimir | Kyrian Friedenberg |
-| Geraldine | Mindy Dougherty |
-| Herbie | Boyd Gaines |
-| Little Rock | Geo Seery |
-| Louise | Laura Benanti |
-| Mazeppa; Miss Cratchitt | Lenora Nemetz |
-| Pastey; Uncle Jocko | Jim Bracchitta |
-| Phil; Weber | Brian Reddy |
-| Renée; Waitress | Jessica Rush |
-| Rose | Patti LuPone |
-| Tessie Tura | Alison Fraser |
-| Tulsa | Tony Yazbeck |
-| Unnamed role | Bill Bateman |
-| Unnamed role | John James Scacchetti |
-| Unnamed role | Katie Micha |
-| Unnamed role | Sami Gayle |
+| Agnes | Brittney Johnson |
+| Angie | Zachary Daniel Jones |
+| Baby June; Uncle Jocko's Kiddies | Jade Smith |
+| Baby June; Uncle Jocko's Kiddies | Marley Lianne Gomes |
+| Baby Louise | Kyleigh Vickers |
+| Balloon Girl | Summer Rae Daney |
+| Carmichael; Newsboy | Jace Bently |
+| Dolores | Majo Rivero |
+| Edna; Vaudeville Specialty Act | Kellie Jean Hoagland |
+| Electra; Miss Cratchitt | Mylinda Hull |
+| Georgie | Brandon Burks |
+| Geraldine | Aliah James |
+| Herbie | Danny Burstein |
+| June | Jordan Tyson |
+| Little Rock | Tony d’Alelio |
+| Louise | Joy Woods |
+| Marjorie May; Waitress; Renée | Sally Shaw |
+| Mazeppa | Lili Thomas |
+| Mr. Goldstone; Cigar; Bourgeron-Cochon | Andrew Kober |
+| Pop | Thomas Silcott |
+| Rose | Audra McDonald |
+| Tessie Tura | Lesli Margherita |
+| Thelma | Krystal Mackie |
+| Tulsa | Kevin Csolak |
+| Uncle Jocko's Kiddies; Newsboy | Jayden Theophile |
+| Uncle Jocko's Kiddies; Newsboy | Ethan Joseph |
+| Uncle Jocko; Kringelein | Jacob Ming Trent |
+| Uncle Jocko’s Kiddies | Hunter Capellán |
+| Unnamed role | Mila Jaymes |
+| Unnamed role | Summer Rae Daney |
+| Weber; Pastey; Announcer; Phil | James McMenamin |
+| Yonkers; Vaudeville Specialty Act | Brendan Sheehan |
 
 Roles are alphabetical; the source does not preserve billing order.
 
@@ -1346,37 +1579,50 @@ Roles are alphabetical; the source does not preserve billing order.
 
 | Character | Performer | Credit |
 | --- | --- | --- |
-| Agnes; Balloon Girl | Alicia Sable | Understudy/Swing |
-| Baby June; Baby Louise | Katie Micha | Understudy/Swing |
-| Bougeron-Cochon | John James Scacchetti | Understudy/Swing |
-| Cigar | Bill Bateman | Understudy/Swing |
-| Cigar; Phil; Pop; Uncle Jocko; Weber | Andrew Boyer | Understudy/Swing |
-| Dainty June | Mindy Dougherty | Understudy/Swing |
-| Electra; Mazeppa; Miss Cratchitt; Tessie Tura | Dorothy Stanley | Understudy/Swing |
-| Georgie; Kansas; L.A.; Pastey; Yonkers; Swing | Matt Gibson | Understudy/Swing |
-| Herbie | Jim Bracchitta | Understudy/Swing |
-| Kansas; L.A.; Yonkers | Matty Price | Understudy/Swing |
-| Louise; Miss Cratchitt | Jessica Rush | Understudy/Swing |
-| Military Boys | Kyrian Friedenberg | Understudy/Swing |
-| Newsboys | Rider Quentin Stanton | Understudy/Swing |
-| Pastey; Tulsa | Pearce Wegener | Understudy/Swing |
-| Renée; Waitress; Swing | Lisa Rohinsky | Understudy/Swing |
-| Rose | Lenora Nemetz | Understudy/Swing |
+| Baby Louise | Summer Rae Daney | Understudy/Swing |
+| Carmichael; Newsboys | Hunter Capellán | Understudy/Swing |
+| Herbie | Andrew Kober | Understudy/Swing |
+| Rose | Tryphena Wade | Understudy/Swing |
+| Swing | Jordan Wynn | Understudy/Swing |
+| Swing; Herbie; Weber/Pastey/Announcer/Phil; Mr. Goldstone/Cigar/Bougeron-Cochon | Joe Osheroff | Understudy/Swing |
+| Swing; June | Sasha Hutchings | Understudy/Swing |
+| Swing; Louise | Shanel Bailey | Understudy/Swing |
+| Swing; Tulsa; Yonkers; Little Rock; Angie | Cole Newburg | Understudy/Swing |
+| Swing; Uncle Jocko/Kringelein; Georgie; Pop | Ken Robinson | Understudy/Swing |
+| Swing; Yonkers; Little Rock; Angie | Iain Young | Understudy/Swing |
+| Tessie Tura; Mazeppa; Electra/Miss Cratchitt | Natalie Wachen | Understudy/Swing |
 
 ## Cast Replacements
 
 | Character | Performer | Credit |
 | --- | --- | --- |
-| Agnes; Balloon Girl; Louise | Lisa Rohinsky | Replacement Performer |
-| Balloon Girl; Baby Louise | Jaclyn Taylor Ruggiero | Replacement Performer |
-| Boy Scout | Jacob Clemente | Replacement Performer |
-| Dainty June | Nicole Mangi | Replacement Performer |
-| Herbie | Andrew Boyer | Replacement Performer |
-| Rene; Waitress | Nancy Renee Braun | Replacement Performer |
-| Rose | Linda Balgord | Replacement Performer |
-| Swing | Meg Guzulescu | Replacement Performer |
-| Tessie Tura | Jessica Rush | Replacement Performer |
-| Tulsa; Uncle Jocko | Matty Price | Replacement Performer |
+| Agnes | Dori Waymer | Replacement Performer |
+| Agnes; Marjorie May/Waitress; Dolores | Jordan Wynn | Replacement Performer |
+| Agnes; Marjorie May/Waitress; Dolores | Shanel Bailey | Replacement Performer |
+| Agnes; Marjorie May/Waitress; Dolores; Vaudeville Specialty Act | Sasha Hutchings | Replacement Performer |
+| Balloon Girl | Jade Smith | Replacement Performer |
+| Balloon Girl | Kyleigh Vickers | Replacement Performer |
+| Balloon Girl | Marley Lianne Gomes | Replacement Performer |
+| Bourgeron-Cochon | Zachary Daniel Jones | Replacement Performer |
+| Cigar | Ken Robinson | Replacement Performer |
+| Georgie; Louise | Aliah James | Replacement Performer |
+| Herbie; Weber/Pastey/Announcer/Phil; Mr. Goldstone/Cigar/Bourgeron-Cochon | Harry Bouvy | Replacement Performer |
+| June | Krystal Mackie | Replacement Performer |
+| Mr. Goldstone | James McMenamin | Replacement Performer |
+| Newsboy | Hunter Capellán | Replacement Performer |
+| Pastey/Phil/Announcer | Brendan Sheehan | Replacement Performer |
+| Renee; Mazeppa | Kellie Jean Hoagland | Replacement Performer |
+| Rose | Montego Glover | Replacement Performer |
+| Swing; Yonkers; Little Rock; Angie | Sam Faulkner | Replacement Performer |
+| Tulsa | Tony d’Alelio | Replacement Performer |
+| Tulsa; Vaudeville Specialty Act | Iain Young | Replacement Performer |
+| Uncle Jocko's Kiddies; Balloon Girl | Mila Jaymes | Replacement Performer |
+| Uncle Jocko's Kiddies; Newsboys | Eric Williams | Replacement Performer |
+| Uncle Jocko/Kringelein; Georgie; Pop | Juson Williams | Replacement Performer |
+| Vaudeville Specialty Act | Cole Newburg | Replacement Performer |
+| Vaudeville Specialty Act; Renee | Majo Rivero | Replacement Performer |
+| Vaudeville Specialty Act; Tessie Tura; Electra/Miss Cratchitt | Sally Shaw | Replacement Performer |
+| Weber | Andrew Kober | Replacement Performer |
 
 ## Guest Appearances
 
@@ -1386,102 +1632,103 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Conductor | Jeffrey Harris |
-| Associate Musical Director | Jeffrey Harris |
-| Conductor | Patrick Vaccariello |
-| Music Arrangements | Patrick Vaccariello |
-| Musical Director | Patrick Vaccariello |
+| Additional Orchestrations & Arrangements | Daryl Waters |
+| Associate Conductor | Adam Cole Klepper |
+| Associate Music Director | Adam Cole Klepper |
+| Conductor | Andy Einhorn |
+| Dance Music Arrangements | John Kander |
+| Music Supervision, Music Direction, Additional Orchestrations, and Additional Arrangements | Andy Einhorn |
 | Orchestrations | Robert Ginzler, Sid Ramin |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
-| Assistant Choreographer | Roger Preston Smith |
-| Assistant Director | Isaac Klein |
-| Director | Arthur Laurents |
-| Original Direction and Choreography | Jerome Robbins |
-| Reproduction Choreographer | Bonnie Walker |
+| Associate Choreographer | Amanda Castro, Chloe Davis |
+| Associate Director | Carson Crow |
+| Choreography | Camille A Brown |
+| Director | George C Wolfe |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
-| Assistant Lighting Designer | Amanda Zieve |
-| Assistant Scenic Designer | Adrienne Kapalko |
-| Assistant Sound Designer | David Stollings |
-| Associate Costume Designer | Martha Bromelmeier |
-| Associate Lighting Designer | Ryan O'Gara |
-| Associate Scenic Designer | Jerome Martin |
-| Associate Sound Designer | David Bullard |
-| Associate Wig Designer | Giovanna Calabretta |
-| Costume Design | Martin Pakledinaz |
-| Lighting Design | Howell Binkley |
-| Make-Up Design | Angelina Avallone |
-| Scenic Design | James Youmans |
-| Sound Design | Dan Moses Schreier |
-| Wig & Hair Design | Paul Huntley |
+| Assistant Costume Designer | Kitty Cassetti |
+| Assistant Hair and Wig Designer | Jennifer Marie Frazier |
+| Assistant Lighting Designer | Jacob Zedek, Nicholas Pollock |
+| Assistant Scenic Designer | Anthony Freitas, Emma Antenen, Mike Kaukl, Samuel Vawter |
+| Assistant Sound Designer | Malachy Kronberg |
+| Associate Costume Designer | Devario D. Simmons, Joshua Quinn |
+| Associate Hair and Wig Designer | Sun Ju Kim |
+| Associate Lighting Designer | Mitchell Fenton |
+| Associate Makeup Designer | Suki Tsujimoto |
+| Associate Scenic Designer | Evan Adamson |
+| Associate Sound Designer | Will Pickens |
+| Costume Design | Toni Leslie James |
+| Hair and Wig Design | Mia Neal |
+| Lighting Design | Jules Fisher, Peggy Eisenhauer |
+| Makeup Design | Michael Clifton |
+| Scenic Design | Santo Loquasto |
+| Sound Design | Scott Lehrer |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
-| Producer | David Ian, Debra Black, Jack Viertel, Roger Berlind, Roger Horchow Productions, Roy Furman, Scott Rudin, Ted Hartley, The RFBV Group |
+| Co-Producer | 42nd.Club, A Perfect Team Productions, Adam Hyndman, All That JJAS, Archer Entertainment, Bill and Sally Martin, Cohen Soto, Concord Theatricals, Creative Partners Productions, Crumhale Taylor Productions, Cue to Cue Productions, Cynthia J. Tong, DJD Productions, DMQR Productions, Da Silva Stone, Dale Franzen, David Lai, Flipswitch Entertainment, Frankly Spoken Productions, Grant Spark Productions, Happy Recap Productions, James L Nederlander, Jamila Ponton Bragg, Janet and Marvin Rosen, Jay &amp; Mary Sullivan, John Gore Organization, Johnson Maggio Productions, KarmaHendelMcCabe, Ken Davenport, Kerry Washington, Kors Le Pere Theatricals LLC, LaCroix Eisenberg, Lamar Richardson, Little Lamb Productions, Marguerite Steed Hoffman, Mike Audet, Mohari Media, No Guarantees Productions, Pamela Hurst-Della Pietra &amp; Stephen Della Pietra, Patti Sanford Roberts &amp; Michael Roberts, Patty Baker, Peter May, RTK Rose, Regian Davison, Rob Acton, Roy Furman, Roy Gabay, Sandra and Howard Hoffen, Sara Beth Zivitz, Score 3 Partners, Silva Theatrical Group, Some People, Stone Arch Theatricals, Storyboard Entertainment, The Adams Hendel Group, The Array VI, The Broadway Investor's Club, The Industry Standard Group, Theatre Producers of Color, Thomas M. Neff, Tom Tuft, Treamici Gooding, Viajes Miranda, Waiting in the Wings Productions, Wendy Federman &amp; Heni Koenigsberg, Whitney Williams, Willette &amp; Manny Klausner |
+| Lead Producer | Mara Isaacs, Tom Kirdahy |
+| Producer | Diane Scott Carter, Kevin Ryan |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
-| Assistant Stage Manager | Nancy Elizabeth Vest, Tom Capps |
-| Assistant to Martin Pakledinaz | Sarah Cubbage, Tescia Seufferlein |
-| Associate Company Manager | Townsend Teague |
-| Casting | Jay Binder |
-| Company Manager | Sammy Ledbetter |
-| Dance Captain | Bill Bateman |
-| General Manager | Laura Green, Richard Frankel Productions |
-| General Press Representative | Barlow Hartman |
-| Music Preparation/Music Copying | Anixter Rice Music Services |
-| Musical Coordinator | Seymour Red Press |
-| Press Representative | John Barlow, Melissa Bixler, Michael Hartman, Ryan Ratelle |
-| Production Manager | Juniper Street Productions |
-| Production Stage Manager | Craig Jacobs |
-| Promotions/Marketing | Broadway Print And+Mail |
-| Stage Manager | Gary Mickelson |
-| Synthesizer Programmer | Randy Cohen |
-| Technical Supervisor | Juniper Street Productions |
+| Advertising & Marketing | AKA |
+| Assistant Company Manager | Luca Fontes |
+| Assistant Dance Captain | Krystal Mackie |
+| Assistant Stage Manager | Chelsea Olivia Friday, Danielle Ranno, Edmond O'Neal |
+| Associate General Manager | Kyle Christopher |
+| Casting | Heidi Griffiths, Jordan Thaler |
+| Company Manager | Claire Trempe |
+| Dance Captain | Kellie Jean Hoagland |
+| Dialect & Voice Coach | Kate Wilson |
+| General Manager | Danielle Karliner Naish, Joe Christopher, RCI Theatricals |
+| General Press Representative | Polk &amp; Co. |
+| Music Copyist | 7th Avenue Music Service, Josephine Bearden |
+| Press Representative | Alex Hudome, Lilly Claar, Matt Polk, Meredith Foster, Nina Chae-Gordon, Wayne Wolfe |
+| Production Photographer | Julieta Cervantes |
+| Production Stage Manager | Rick Steiger |
+| Props Supervisor | JR Goodman, Ray Wetmore |
+| Stage Manager | Amy Marsico |
 
 ## Orchestra
 
 | Role | Person |
 | --- | --- |
-| Alto sax/Clarinet/Piccolo/Flute | Tom Murray |
-| Bass | Brian Cassier |
-| Cello | Peter Prosser, Vivian Israel |
-| Drums | Paul Pizzuti |
-| French Horn | Nancy Billmann |
-| Harp | Susan Jolles |
-| Keyboards | Jeffrey Harris |
-| Percussion | Thad Wheeler |
-| Special Keyboard Arrangements | Danny Troob, Nathan Kelly |
-| Trombone | Bruce Eidem, Robert Fournier, Wayne Goodman |
-| Trumpet | James de+la+Garza, John Chudoba, Kamau Adilifu, Tony Kadleck |
-| Viola | Crystal Garner, Sally Shumway |
-| Violin | Dana Ianculovici, Eric DeGioia, Fritz Krakowski, Marilyn Reynolds |
-| Woodwinds | Adam Kolker, Dennis Anderson, Edward Salkin, John Winder, Ralph Olsen |
+| Bass | Greg Chudzik |
+| Cello | Alon Bisk, Meaghan Burke, Nelly Rocha |
+| Drums/Percussion | Alvester Garnett |
+| French Horn | Eric C. Davis |
+| Harp | Tomina Parvanova Lyden |
+| Percussion | Brandon Ilaw |
+| Piano | Adam Cole Klepper |
+| Trombone | Hitomi Yakata-Garcia, Nick Grinder, Ron Wilkins |
+| Trumpet | Chloe Rowlands, Ravi Best, Sophie Manoloff |
+| Violin | Ben Russell, Hajnal Pivnick, Kayla Williams, Sita Chay |
+| Violin/Concertmaster | Tomoko Akaboshi |
 
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
-| Based on the Presentation by | New York City Center Encores! |
+| Animal Trainer | Bill Berloni |
 | Book | Arthur Laurents |
 | Lyrics | Stephen Sondheim |
 | Music | Jule Styne |
-| Original Dance Arrangements | John Kander |
-| Photographer | Paul Kolnik |
-| Rehearsal Pianist | Jim Laev |
-| Suggested by the memoirs of | Gypsy Rose Lee |
+| Music Coordinator | Tomoko Akaboshi |
+| Production Management | Sightline Productions |
+| Reed | Ben Kono, Chris Reza, Emily Pecoraro, Greg Riley, Zachary Zinger |
+| Suggested by the Memoir of | Gypsy Rose Lee |
 
 ## Box Office
 

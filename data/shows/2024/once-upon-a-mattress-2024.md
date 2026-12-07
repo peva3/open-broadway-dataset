@@ -31,245 +31,215 @@ venues:
 people:
   cast:
     - character: "Princess Winnifred"
-      performer: "Sarah Jessica Parker"
-      person_id: "98746"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "The Queen Aggravain"
-      performer: "Mary Lou Rosato"
-      person_id: "76007"
+      performer: "Sutton Foster"
+      person_id: "102288"
       billing: null
       start: null
       end: null
       note: null
     - character: "Prince Dauntless"
-      performer: "David Aaron Baker"
-      person_id: "21471"
+      performer: "Michael Urie"
+      person_id: "79248"
       billing: null
       start: null
       end: null
       note: null
-    - character: "The King Sextimus"
-      performer: "Heath Lamberts"
-      person_id: "44840"
+    - character: "Queen Aggravain"
+      performer: "Ana Gasteyer"
+      person_id: "4464"
       billing: null
       start: null
       end: null
       note: null
-    - character: "Lady Larken"
-      performer: "Jane Krakowski"
-      person_id: "52646"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Sir Harry"
-      performer: "Lewis Cleale"
-      person_id: "67007"
+    - character: "Wizard"
+      performer: "Brooks Ashmanskas"
+      person_id: "13086"
       billing: null
       start: null
       end: null
       note: null
     - character: "Jester"
-      performer: "David Hibbard"
-      person_id: "21844"
+      performer: "Daniel Breaker"
+      person_id: "20869"
       billing: null
       start: null
       end: null
       note: null
-    - character: "Minstrel"
-      performer: "Lawrence Clayton"
-      person_id: "65270"
+    - character: "Sir Harry"
+      performer: "Will Chase"
+      person_id: "109934"
       billing: null
       start: null
       end: null
       note: null
-    - character: "Master Merton"
-      performer: "Tom Alan Robbins"
-      person_id: "105274"
+    - character: "Lady Larken"
+      performer: "Nikki Renee Daniels"
+      person_id: "84849"
       billing: null
       start: null
       end: null
       note: null
-    - character: "The Royal Cellist"
-      performer: "Laura Bontrager"
-      person_id: "64859"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble; The Nightingale of Samarkand"
-      performer: "Ann Brown"
-      person_id: "5203"
+    - character: "King Sextimus the Silent"
+      performer: "David Patrick Kelly"
+      person_id: "22122"
       billing: null
       start: null
       end: null
       note: null
     - character: "Ensemble"
-      performer: "Maria Calabrese"
-      person_id: "73060"
+      performer: "Daniel Beeman"
+      person_id: "pbp-danielbeeman"
       billing: null
       start: null
       end: null
       note: null
-    - character: "Other Player; Ensemble"
-      performer: "Nick Cokas"
-      person_id: "84654"
+    - character: "Lady Rowena; \"The Swamps of Home\" Backup Vocalist; Nightingale of Samarkand; Ensemble"
+      performer: "Wendi Bergamini"
+      person_id: "109679"
       billing: null
       start: null
       end: null
       note: null
-    - character: "Prince (Prologue); Ensemble"
-      performer: "David Elder"
-      person_id: "21698"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Thursday Farrar"
-      person_id: "104863"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "The Royal Ballet; Ensemble"
-      performer: "Pascale Faye"
-      person_id: "86753"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Queen (Prologue); Ensemble"
-      performer: "David Jennings"
-      person_id: "21888"
+    - character: "Princess #11; \"The Swamps of Home\" Backup Vocalist; Ensemble"
+      performer: "Taylor Marie Daniel"
+      person_id: "pbp-taylormariedaniel"
       billing: null
       start: null
       end: null
       note: null
     - character: "Ensemble"
-      performer: "Sebastian LaCause"
-      person_id: "99191"
+      performer: "Cicily Daniels"
+      person_id: "18257"
       billing: null
       start: null
       end: null
       note: null
     - character: "Ensemble"
-      performer: "Janet Metz"
-      person_id: "52918"
+      performer: "Ben Davis"
+      person_id: "9164"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Princess #10; \"The Swamps of Home\" Backup Vocalist; Ensemble"
+      performer: "Oyoyo Joi"
+      person_id: "pbp-oyoyojoi"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Prologue Puppeteer; Princess #12; Ensemble"
+      performer: "Amanda LaMotte"
+      person_id: "4184"
       billing: null
       start: null
       end: null
       note: null
     - character: "Ensemble"
-      performer: "Jason Opsahl"
-      person_id: "53167"
+      performer: "Michael Olaribigbe"
+      person_id: "pbp-michaelolaribigbe"
       billing: null
       start: null
       end: null
       note: null
     - character: "Ensemble"
-      performer: "Tina Ou"
-      person_id: "105141"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "The Royal Ballet; Other Player; Ensemble"
-      performer: "Arte Phillips"
-      person_id: "6805"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Maitre 'd; Other Player; Ensemble"
-      performer: "Stephen Reed"
-      person_id: "101385"
+      performer: "Adam Roberts"
+      person_id: "pbp-adamroberts"
       billing: null
       start: null
       end: null
       note: null
     - character: "Ensemble"
-      performer: "Aixa M. Rosario Medina"
-      person_id: "pbp-aixamrosariomedina"
+      performer: "Jeffrey Schecter"
+      person_id: "54345"
       billing: null
       start: null
       end: null
       note: null
-    - character: "Princess #12; Ensemble"
-      performer: "Jennifer Smith"
-      person_id: "54606"
+    - character: "Ensemble"
+      performer: "Darius Wright"
+      person_id: "21280"
       billing: null
       start: null
       end: null
       note: null
-    - character: "Princess (Prologue); Royal Quizmaster; Ensemble"
-      performer: "Bob Walton"
-      person_id: "12175"
+    - character: "\"Very Soft Shoes\" Dance Soloist; Ensemble"
+      performer: "Richard Riaz Yoder"
+      person_id: "93083"
       billing: null
       start: null
       end: null
       note: null
   understudies:
-    - character: "Swing"
-      performer: "Pamela Gold"
-      person_id: "86635"
-      covers: null
-      start: null
-      end: null
-    - character: "Swing"
-      performer: "Thomas Titone"
-      person_id: "104774"
-      covers: null
-      start: null
-      end: null
     - character: "Princess Winnifred"
-      performer: "Janet Metz"
-      person_id: "52918"
+      performer: "Kara Lindsay"
+      person_id: "61742"
       covers: null
       start: null
       end: null
-    - character: "The King Sextimus"
-      performer: "Tom Alan Robbins"
-      person_id: "105274"
+    - character: "Swing"
+      performer: "Sheldon Henry"
+      person_id: "99681"
       covers: null
       start: null
       end: null
-    - character: "The Queen Aggravain"
-      performer: "Jennifer Smith"
-      person_id: "54606"
+    - character: "Swing; Princess Winnifred"
+      performer: "Sarah Michele Lindsey"
+      person_id: "pbp-sarahmichelelindsey"
       covers: null
       start: null
       end: null
-    - character: "Jester; Prince Dauntless"
-      performer: "Bob Walton"
-      person_id: "12175"
+    - character: "Prince Dauntless; Sir Harry"
+      performer: "Daniel Beeman"
+      person_id: "pbp-danielbeeman"
       covers: null
       start: null
       end: null
-    - character: "Sir Harry"
-      performer: "David Elder"
-      person_id: "21698"
+    - character: "Queen Aggravain"
+      performer: "Wendi Bergamini"
+      person_id: "109679"
       covers: null
       start: null
       end: null
-    - character: "Lady Larken"
-      performer: "Ann Brown"
-      person_id: "5203"
+    - character: "Queen Aggravain; Lady Larken"
+      performer: "Cicily Daniels"
+      person_id: "18257"
       covers: null
       start: null
       end: null
-    - character: "Master Merton"
-      performer: "Stephen Reed"
-      person_id: "101385"
+    - character: "King Sextimus the Silent; Sir Harry; Wizard"
+      performer: "Ben Davis"
+      person_id: "9164"
       covers: null
       start: null
       end: null
-    - character: "Minstrel"
-      performer: "Jason Opsahl"
-      person_id: "53167"
+    - character: "Lady Larkin"
+      performer: "Oyoyo Joi"
+      person_id: "pbp-oyoyojoi"
+      covers: null
+      start: null
+      end: null
+    - character: "Jester"
+      performer: "Michael Olaribigbe"
+      person_id: "pbp-michaelolaribigbe"
+      covers: null
+      start: null
+      end: null
+    - character: "Prince Dauntless"
+      performer: "Adam Roberts"
+      person_id: "pbp-adamroberts"
+      covers: null
+      start: null
+      end: null
+    - character: "King Sextimus the Silent; Wizard"
+      performer: "Jeffrey Schecter"
+      person_id: "54345"
+      covers: null
+      start: null
+      end: null
+    - character: "Jester"
+      performer: "Darius Wright"
+      person_id: "21280"
       covers: null
       start: null
       end: null
@@ -277,291 +247,400 @@ people:
   standbys: []
   creative:
     - department: "music"
-      role: "Musical Director"
-      name: "Eric Stern"
-      person_id: "31258"
-    - department: "music"
       role: "Conductor"
-      name: "Eric Stern"
-      person_id: "31258"
+      name: "Annbritt duChateau"
+      person_id: "5767"
     - department: "music"
       role: "Associate Conductor"
-      name: "Todd Ellison"
-      person_id: "105223"
+      name: "Charity Wicks"
+      person_id: "pbp-charitywicks"
+    - department: "music"
+      role: "Assistant Conductor"
+      name: "Chris Kong"
+      person_id: "pbp-chriskong"
+    - department: "music"
+      role: "Music Supervisor"
+      name: "Mary Mitchell Campbell"
+      person_id: "76121"
+    - department: "music"
+      role: "Music Director"
+      name: "Annbritt duChateau"
+      person_id: "5767"
     - department: "music"
       role: "Orchestrations"
       name: "Bruce Coughlin"
       person_id: "13145"
     - department: "music"
-      role: "Incidental Music Arrangements"
-      name: "Eric Stern"
-      person_id: "31258"
-    - department: "music"
-      role: "Vocal Arrangements"
-      name: "Eric Stern"
-      person_id: "31258"
+      role: "Associate Music Director"
+      name: "Charity Wicks"
+      person_id: "pbp-charitywicks"
+    - department: "writing"
+      role: "Adaptation"
+      name: "Amy Sherman-Palladino"
+      person_id: "pbp-amyshermanpalladino"
     - department: "direction"
       role: "Director"
-      name: "Gerald Gutierrez"
-      person_id: "39886"
+      name: "Lear deBessonet"
+      person_id: "pbp-leardebessonet"
     - department: "direction"
       role: "Choreographer"
-      name: "Liza Gennaro"
-      person_id: "68152"
+      name: "Lorin Latarro"
+      person_id: "68668"
     - department: "direction"
-      role: "Assistant to the Director"
-      name: "Philip Shneidman"
-      person_id: "pbp-philipshneidman"
+      role: "Associate Director"
+      name: "Martavius Parrish"
+      person_id: "pbp-martaviusparrish"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Karima Karkori"
+      person_id: "pbp-karimakarkori"
+    - department: "direction"
+      role: "Associate Choreographer"
+      name: "Matthew Steffens"
+      person_id: "76779"
+    - department: "direction"
+      role: "Assistant Choreographer"
+      name: "Niani Feelings"
+      person_id: "pbp-nianifeelings"
     - department: "design"
       role: "Scenic Design"
-      name: "John Lee Beatty"
-      person_id: "57964"
+      name: "David Zinn"
+      person_id: "22451"
     - department: "design"
       role: "Costume Design"
-      name: "Jane Greenwood"
-      person_id: "52592"
+      name: "Andrea Hood"
+      person_id: "pbp-andreahood"
     - department: "design"
       role: "Lighting Design"
-      name: "Pat Collins"
-      person_id: "86779"
+      name: "Justin Townsend"
+      person_id: "61605"
     - department: "design"
       role: "Sound Design"
-      name: "Thomas Morse"
-      person_id: "104668"
+      name: "Kai Harada"
+      person_id: "61692"
     - department: "design"
-      role: "Hair and Wig Design"
-      name: "Paul Huntley"
-      person_id: "87708"
+      role: "Hair, Wig, Makeup Design"
+      name: "J Jared Janas"
+      person_id: "49556"
     - department: "design"
-      role: "Associate Costume Design"
-      name: "Angelina Avallone"
-      person_id: "5008"
+      role: "Associate Scenic Designer"
+      name: "Tim McMath"
+      person_id: "pbp-timmcmath"
     - department: "design"
-      role: "Associate Lighting Design"
-      name: "Rita Kogler"
-      person_id: "93495"
+      role: "Associate Costume Designer"
+      name: "Matthew Gregg"
+      person_id: "pbp-matthewgregg"
     - department: "design"
-      role: "Associate Sound Design"
-      name: "JR Conklin"
-      person_id: "49976"
+      role: "Assistant Costume Designer"
+      name: "Azalea Fairley"
+      person_id: "pbp-azaleafairley"
     - department: "design"
-      role: "Assistant Scenic Design"
-      name: "Shelley Barclay"
-      person_id: "99706"
+      role: "Assistant Costume Designer"
+      name: "Benjamin Weigel"
+      person_id: "pbp-benjaminweigel"
     - department: "design"
-      role: "Assistant Scenic Design"
-      name: "Eric Renschler"
-      person_id: "31232"
+      role: "Associate Lighting Designer"
+      name: "Nick Solyom"
+      person_id: "84715"
     - department: "design"
-      role: "Assistant Costume Design"
-      name: "MaryAnn D Smith"
-      person_id: "76366"
+      role: "Assistant Lighting Designer"
+      name: "Christopher Wong"
+      person_id: "pbp-christopherwong"
     - department: "design"
-      role: "Assistant Lighting Design"
-      name: "Alexandra Pontone"
-      person_id: "2762"
+      role: "Associate Sound Designer"
+      name: "Isabella Curry"
+      person_id: "pbp-isabellacurry"
     - department: "design"
-      role: "Assistant to Lighting Designer"
-      name: "D M Wood"
-      person_id: "20355"
+      role: "Associate Hair & Wig Designer"
+      name: "Tony Lauro"
+      person_id: "pbp-tonylauro"
   producers:
-    - role: "Executive Producer"
-      name: "David, Strong, Warner, Inc."
-      person_id: "pbp-davidstrongwarnerinc"
     - role: "Producer"
-      name: "The+Dodgers"
-      person_id: "103739"
+      name: "Seaview"
+      person_id: "pbp-seaview"
     - role: "Producer"
-      name: "Joop Van+Den+Ende"
-      person_id: "59240"
+      name: "Creative Partners Productions"
+      person_id: "pbp-creativepartnersproductions"
+    - role: "Producer"
+      name: "Jenny Gersten &amp; Half Zip Productions"
+      person_id: "pbp-jennygerstenamphalfzipproductions"
+    - role: "Producer"
+      name: "Hugo Six"
+      person_id: "pbp-hugosix"
+    - role: "Co-Producer"
+      name: "Cohen-Gutterman Productions"
+      person_id: "pbp-cohenguttermanproductions"
+    - role: "Co-Producer"
+      name: "Bob Boyett"
+      person_id: "11941"
+    - role: "Co-Producer"
+      name: "Stephen C. Byrd"
+      person_id: "pbp-stephencbyrd"
+    - role: "Co-Producer"
+      name: "Kate Cannova"
+      person_id: "pbp-katecannova"
+    - role: "Co-Producer"
+      name: "Pamela Hurst-Della Pietra &amp; Stephen Della Pietra"
+      person_id: "pbp-pamelahurstdellapietraampstephendellapietra"
+    - role: "Co-Producer"
+      name: "Nicole Eisenberg"
+      person_id: "pbp-nicoleeisenberg"
+    - role: "Co-Producer"
+      name: "LD Entertainment"
+      person_id: "pbp-ldentertainment"
+    - role: "Co-Producer"
+      name: "John Paterakis"
+      person_id: "pbp-johnpaterakis"
+    - role: "Co-Producer"
+      name: "Jay &amp; Mary Sullivan"
+      person_id: "pbp-jayampmarysullivan"
+    - role: "Co-Producer"
+      name: "Richard Batchelder &amp; Brady Brim-DeForest"
+      person_id: "pbp-richardbatchelderampbradybrimdeforest"
+    - role: "Co-Producer"
+      name: "We Eat Dreams Productions"
+      person_id: "pbp-weeatdreamsproductions"
+    - role: "Co-Producer"
+      name: "Judith Ann Abrams"
+      person_id: "pbp-judithannabrams"
+    - role: "Co-Producer"
+      name: "Sharon Azrieli"
+      person_id: "pbp-sharonazrieli"
+    - role: "Co-Producer"
+      name: "Amy &amp; PJ Lampi"
+      person_id: "pbp-amyamppjlampi"
+    - role: "Co-Producer"
+      name: "Beginning of a Beautiful Friendship"
+      person_id: "pbp-beginningofabeautifulfriendship"
+    - role: "Co-Producer"
+      name: "Adam Cohen"
+      person_id: "pbp-adamcohen"
+    - role: "Co-Producer"
+      name: "Sally Jacobs &amp; Warren Baker"
+      person_id: "pbp-sallyjacobsampwarrenbaker"
+    - role: "Co-Producer"
+      name: "Kors Le Pere Theatricals LLC"
+      person_id: "pbp-korsleperetheatricalsllc"
+    - role: "Co-Producer"
+      name: "Pamela Lloyd"
+      person_id: "pbp-pamelalloyd"
+    - role: "Co-Producer"
+      name: "Steve Peters"
+      person_id: "pbp-stevepeters"
+    - role: "Co-Producer"
+      name: "Suzanne Schoch Rehl &amp; Scott Rehl"
+      person_id: "pbp-suzanneschochrehlampscottrehl"
+    - role: "Co-Producer"
+      name: "Trafalgar Entertainment"
+      person_id: "pbp-trafalgarentertainment"
+    - role: "Co-Producer"
+      name: "Dennis Trunfio"
+      person_id: "pbp-dennistrunfio"
+    - role: "Co-Producer"
+      name: "Viva Diva USA Inc"
+      person_id: "pbp-vivadivausainc"
+    - role: "Co-Producer"
+      name: "Mark Weinstein"
+      person_id: "pbp-markweinstein"
+    - role: "Co-Producer"
+      name: "Michael Wolk"
+      person_id: "pbp-michaelwolk"
+    - role: "Co-Producer"
+      name: "Acton Carter Deignan Willman Productions"
+      person_id: "pbp-actoncarterdeignanwillmanproductions"
+    - role: "Co-Producer"
+      name: "Crumhale Taylor Productions"
+      person_id: "pbp-crumhaletaylorproductions"
+    - role: "Co-Producer"
+      name: "Davis &amp; Tatooles"
+      person_id: "pbp-davisamptatooles"
+    - role: "Co-Producer"
+      name: "Jamie deRoy"
+      person_id: "52368"
+    - role: "Co-Producer"
+      name: "Howard Overby Fink &amp; Rubin Productions"
+      person_id: "pbp-howardoverbyfinkamprubinproductions"
+    - role: "Co-Producer"
+      name: "Mark Parkman Fairview Productions"
+      person_id: "pbp-markparkmanfairviewproductions"
+    - role: "Co-Producer"
+      name: "TNT Schmookler"
+      person_id: "pbp-tntschmookler"
+    - role: "Co-Producer"
+      name: "Under the Mattress"
+      person_id: "pbp-underthemattress"
+    - role: "Co-Producer"
+      name: "Chema Verduzco &amp; Rebelle Media"
+      person_id: "pbp-chemaverduzcoamprebellemedia"
+    - role: "Co-Producer"
+      name: "Winkler &amp; Smalberg"
+      person_id: "pbp-winklerampsmalberg"
+    - role: "Co-Producer"
+      name: "New York City Center"
+      person_id: "pbp-newyorkcitycenter"
     - role: "Executive Producer"
-      name: "Dodger Management Group"
-      person_id: "23691"
+      name: "Sue Wagner"
+      person_id: "101953"
+    - role: "Executive Producer"
+      name: "John Johnson"
+      person_id: "57844"
+    - role: "Executive Producer"
+      name: "Jillian Robbins"
+      person_id: "55428"
   crew:
-    - role: "Synthesizer Programmer"
-      name: "Bruce Samuels"
-      person_id: "13243"
-    - role: "Music Preparation"
-      name: "Peter Miller"
-      person_id: "pbp-petermiller"
-    - role: "Assistant to Ms. Gennaro"
-      name: "Bill Badolato"
-      person_id: "11029"
-    - role: "Assistant to Ms. Greenwood"
-      name: "Milan Shahani"
-      person_id: "79684"
-    - role: "Production Supervisor"
-      name: "Steven Beckler"
-      person_id: "101619"
-    - role: "Production Stage Manager"
-      name: "Steven Beckler"
-      person_id: "101619"
-    - role: "Production Manager"
-      name: "Peter Fulbright"
-      person_id: "89162"
-    - role: "Stage Manager"
-      name: "Brian Meister"
-      person_id: "12913"
-    - role: "Assistant Stage Manager"
-      name: "Tracy Burns"
-      person_id: "106064"
-    - role: "Assistant Technical Supervisor"
-      name: "Robert W. Schuck"
-      person_id: "pbp-robertwschuck"
     - role: "Casting"
-      name: "Jay Binder"
-      person_id: "53242"
+      name: "The Telsey Office"
+      person_id: "pbp-thetelseyoffice"
+    - role: "Casting"
+      name: "Craig Burns"
+      person_id: "pbp-craigburns"
     - role: "Dance Captain"
-      name: "Thomas Titone"
-      person_id: "104774"
+      name: "Sarah Michele Lindsey"
+      person_id: "pbp-sarahmichelelindsey"
+    - role: "Assistant Dance Captain"
+      name: "Wendi Bergamini"
+      person_id: "109679"
+    - role: "Production Stage Manager"
+      name: "Cody Renard Richard"
+      person_id: "19253"
+    - role: "Stage Manager"
+      name: "Deanna Weiner"
+      person_id: "pbp-deannaweiner"
+    - role: "Assistant Stage Manager"
+      name: "Angela M. Griggs"
+      person_id: "pbp-angelamgriggs"
+    - role: "Production Props Supervisor"
+      name: "Ray Wetmore"
+      person_id: "pbp-raywetmore"
+    - role: "Production Props Supervisor"
+      name: "JR Goodman"
+      person_id: "pbp-jrgoodman"
     - role: "General Manager"
-      name: "David, Strong, Warner, Inc."
-      person_id: "pbp-davidstrongwarnerinc"
+      name: "Megan Curren"
+      person_id: "77954"
     - role: "Associate General Manager"
-      name: "Steven H David"
-      person_id: "101655"
+      name: "Dylan Glen"
+      person_id: "pbp-dylanglen"
     - role: "Company Manager"
-      name: "Marcia Goldberg"
-      person_id: "72150"
-    - role: "Assistant Company Manager"
-      name: "Brian Sumby"
-      person_id: "12960"
+      name: "Brian DeCaluwe"
+      person_id: "pbp-briandecaluwe"
+    - role: "Associate Company Manager"
+      name: "Allison Kupfer"
+      person_id: "pbp-allisonkupfer"
+    - role: "General Press Representative"
+      name: "Vivacity Media Group"
+      person_id: "pbp-vivacitymediagroup"
     - role: "Press Representative"
-      name: "Aperture Public Relations"
-      person_id: "pbp-aperturepublicrelations"
+      name: "Leslie Papa"
+      person_id: "pbp-lesliepapa"
     - role: "Press Representative"
-      name: "Adrian Bryan Brown"
-      person_id: "1156"
+      name: "Whitney Holden Gore"
+      person_id: "pbp-whitneyholdengore"
     - role: "Press Representative"
-      name: "Susanne Tighe"
-      person_id: "102256"
+      name: "Caitlin Brightman"
+      person_id: "pbp-caitlinbrightman"
     - role: "Press Representative"
-      name: "Amy Jacobs"
-      person_id: "4379"
-    - role: "Marketing Consultant"
-      name: "Margery Singer"
-      person_id: "72795"
+      name: "Caroline Meredith"
+      person_id: "pbp-carolinemeredith"
     - role: "Advertising"
-      name: "Serino Coyne"
-      person_id: "pbp-serinocoyne"
+      name: "SpotCo"
+      person_id: "pbp-spotco"
+    - role: "Digital Marketing"
+      name: "SINE Digital"
+      person_id: "pbp-sinedigital"
+    - role: "Stage Manager"
+      name: "Jhanaë K-C Bonnick"
+      person_id: "pbp-jhanaekcbonnick"
   orchestra:
-    - instrument: "Keyboards"
-      performer: "Todd Ellison"
-      person_id: "105223"
+    - instrument: "Keyboard 1"
+      performer: "Charity Wicks"
+      person_id: "pbp-charitywicks"
       chair: null
-    - instrument: "Concert Master"
-      performer: "Michael Roth"
-      person_id: "79129"
+    - instrument: "Keyboard 2"
+      performer: "Chris Kong"
+      person_id: "pbp-chriskong"
+      chair: null
+    - instrument: "Reeds"
+      performer: "Dave Noland"
+      person_id: "21433"
+      chair: null
+    - instrument: "Reeds"
+      performer: "Jeremy Clayton"
+      person_id: "pbp-jeremyclayton"
+      chair: null
+    - instrument: "Reeds"
+      performer: "Mark Thrasher"
+      person_id: "74822"
+      chair: null
+    - instrument: "Trumpets"
+      performer: "John Chudoba"
+      person_id: "57121"
+      chair: null
+    - instrument: "Trumpets"
+      performer: "Shawn Edmonds"
+      person_id: "pbp-shawnedmonds"
+      chair: null
+    - instrument: "Trombone"
+      performer: "John Allred"
+      person_id: "56766"
+      chair: null
+    - instrument: "Drums/Percussion"
+      performer: "Rich Rosenzweig"
+      person_id: "92445"
+      chair: null
+    - instrument: "Violin/Concertmaster"
+      performer: "Robert Zubrycki"
+      person_id: "95031"
+      chair: null
+    - instrument: "Violins"
+      performer: "Yuko Naito-Gotay"
+      person_id: "pbp-yukonaitogotay"
+      chair: null
+    - instrument: "Violins"
+      performer: "Maura Giannini"
+      person_id: "pbp-mauragiannini"
+      chair: null
+    - instrument: "Viola"
+      performer: "Andrew Griffin"
+      person_id: "pbp-andrewgriffin"
+      chair: null
+    - instrument: "Cellos"
+      performer: "Deborah Assael Migliore"
+      person_id: "22663"
+      chair: null
+    - instrument: "Cellos"
+      performer: "Caryl Paisner"
+      person_id: "15221"
       chair: null
     - instrument: "Bass"
-      performer: "Richard Sarpola"
-      person_id: "93119"
+      performer: "Mark Verdino"
+      person_id: "pbp-markverdino"
       chair: null
-    - instrument: "Cello"
-      performer: "Daniel D Miller"
-      person_id: "20890"
+    - instrument: "Reeds"
+      performer: "Devin DiMauro"
+      person_id: "pbp-devindimauro"
       chair: null
-    - instrument: "Cello"
+    - instrument: "Violins"
+      performer: "Hiroko Taguchi"
+      person_id: "47090"
+      chair: null
+    - instrument: "Cellos"
       performer: "Laura Bontrager"
       person_id: "64859"
       chair: null
-    - instrument: "Drums/Percussion"
-      performer: "John Meyers"
-      person_id: "58153"
-      chair: null
-    - instrument: "Keyboards"
-      performer: "Adam Ben David"
-      person_id: "756"
-      chair: null
-    - instrument: "Trombone"
-      performer: "Keith O'Quinn"
-      person_id: "63007"
-      chair: null
-    - instrument: "Trumpet"
-      performer: "Glenn Drewes"
-      person_id: "40962"
-      chair: null
-    - instrument: "Trumpet"
-      performer: "Joe Mosello"
-      person_id: "56437"
-      chair: null
-    - instrument: "Viola"
-      performer: "Liuh Wen Ting"
-      person_id: "68115"
-      chair: null
-    - instrument: "Woodwinds"
-      performer: "Roger Rosenberg"
-      person_id: "95458"
-      chair: null
-    - instrument: "Woodwinds"
-      performer: "Rick Heckman"
-      person_id: "93327"
-      chair: null
-    - instrument: "Woodwinds"
-      performer: "Edward Joffe"
-      person_id: "28024"
-      chair: null
   replacements:
     - role: "Replacement Performer"
-      name: "Thomas Titone"
-      person_id: "104774"
-      character: "Ensemble"
+      name: "Amanda LaMotte"
+      person_id: "4184"
+      character: "\"The Swamps of Home\" Backup Vocalist"
     - role: "Replacement Performer"
-      name: "Jeff Siebert"
-      person_id: "54224"
-      character: "Ensemble"
+      name: "Taylor Marie Daniel"
+      person_id: "pbp-taylormariedaniel"
+      character: "Princess #10"
     - role: "Replacement Performer"
-      name: "Joyce Chittick"
-      person_id: "60497"
-      character: "Ensemble"
-    - role: "Replacement Performer"
-      name: "Valencia Yearwood"
-      person_id: "pbp-valenciayearwood"
-      character: "Ensemble"
-    - role: "Replacement Performer"
-      name: "Alex Sanchez"
-      person_id: "2543"
-      character: "Ensemble; Jester; Other Player; Senior Jester; The Royal Ballet"
-    - role: "Replacement Performer"
-      name: "Scott Jovovich"
-      person_id: "99005"
-      character: "Ensemble; Prince (Prologue)"
-    - role: "Replacement Performer"
-      name: "Rosemary Loar"
-      person_id: "96291"
-      character: "Ensemble; Swing; Master Merton; The Queen Aggravain"
-    - role: "Replacement Performer"
-      name: "Stephen Reed"
-      person_id: "101385"
-      character: "Jester"
-    - role: "Replacement Performer"
-      name: "David Jennings"
-      person_id: "21888"
-      character: "Minstrel"
-    - role: "Replacement Performer"
-      name: "Jason Opsahl"
-      person_id: "53167"
-      character: "Prince Dauntless"
-    - role: "Replacement Performer"
-      name: "James Hindman"
-      person_id: "51652"
-      character: "Princess (Prologue)"
-    - role: "Replacement Performer"
-      name: "Nick Cokas"
-      person_id: "84654"
-      character: "Sir Harry"
-    - role: "Replacement Performer"
-      name: "Thom Christopher Warren"
-      person_id: "pbp-thomchristopherwarren"
-      character: "Swing; Jester; Prince Dauntless; Sir Harry"
-    - role: "Replacement Performer"
-      name: "Tina Ou"
-      person_id: "105141"
-      character: "The Royal Ballet"
-    - role: "Replacement Performer"
-      name: "Dana Winograd"
-      person_id: "pbp-danawinograd"
-      character: "The Royal Cellist"
+      name: "Oyoyo Joi"
+      person_id: "pbp-oyoyojoi"
+      character: "Princess #11"
   guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
@@ -702,7 +781,7 @@ awards:
     result: "nominated"
     recipient: "Sutton Foster"
     recipient_type: "person"
-    person_id: null
+    person_id: "102288"
     productions:
       - "Once Upon a Mattress"
     production_ids:
@@ -717,7 +796,7 @@ awards:
     result: "won"
     recipient: "Michael Urie"
     recipient_type: "person"
-    person_id: null
+    person_id: "79248"
     productions:
       - "Once Upon a Mattress"
     production_ids:
@@ -762,7 +841,7 @@ awards:
     result: "nominated"
     recipient: "Michael Urie"
     recipient_type: "person"
-    person_id: null
+    person_id: "79248"
     productions:
       - "Once Upon a Mattress"
     production_ids:
@@ -833,32 +912,26 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| Ensemble | Thursday Farrar |
-| Ensemble | Tina Ou |
-| Ensemble | Janet Metz |
-| Ensemble | Jason Opsahl |
-| Ensemble | Maria Calabrese |
-| Ensemble | Sebastian LaCause |
-| Ensemble | Aixa M. Rosario Medina |
-| Ensemble; The Nightingale of Samarkand | Ann Brown |
-| Jester | David Hibbard |
-| Lady Larken | Jane Krakowski |
-| Maitre 'd; Other Player; Ensemble | Stephen Reed |
-| Master Merton | Tom Alan Robbins |
-| Minstrel | Lawrence Clayton |
-| Other Player; Ensemble | Nick Cokas |
-| Prince (Prologue); Ensemble | David Elder |
-| Prince Dauntless | David Aaron Baker |
-| Princess #12; Ensemble | Jennifer Smith |
-| Princess (Prologue); Royal Quizmaster; Ensemble | Bob Walton |
-| Princess Winnifred | Sarah Jessica Parker |
-| Queen (Prologue); Ensemble | David Jennings |
-| Sir Harry | Lewis Cleale |
-| The King Sextimus | Heath Lamberts |
-| The Queen Aggravain | Mary Lou Rosato |
-| The Royal Ballet; Ensemble | Pascale Faye |
-| The Royal Ballet; Other Player; Ensemble | Arte Phillips |
-| The Royal Cellist | Laura Bontrager |
+| "Very Soft Shoes" Dance Soloist; Ensemble | Richard Riaz Yoder |
+| Ensemble | Cicily Daniels |
+| Ensemble | Darius Wright |
+| Ensemble | Jeffrey Schecter |
+| Ensemble | Ben Davis |
+| Ensemble | Adam Roberts |
+| Ensemble | Daniel Beeman |
+| Ensemble | Michael Olaribigbe |
+| Jester | Daniel Breaker |
+| King Sextimus the Silent | David Patrick Kelly |
+| Lady Larken | Nikki Renee Daniels |
+| Lady Rowena; "The Swamps of Home" Backup Vocalist; Nightingale of Samarkand; Ensemble | Wendi Bergamini |
+| Prince Dauntless | Michael Urie |
+| Princess #10; "The Swamps of Home" Backup Vocalist; Ensemble | Oyoyo Joi |
+| Princess #11; "The Swamps of Home" Backup Vocalist; Ensemble | Taylor Marie Daniel |
+| Princess Winnifred | Sutton Foster |
+| Prologue Puppeteer; Princess #12; Ensemble | Amanda LaMotte |
+| Queen Aggravain | Ana Gasteyer |
+| Sir Harry | Will Chase |
+| Wizard | Brooks Ashmanskas |
 
 Roles are alphabetical; the source does not preserve billing order.
 
@@ -866,36 +939,26 @@ Roles are alphabetical; the source does not preserve billing order.
 
 | Character | Performer | Credit |
 | --- | --- | --- |
-| Jester; Prince Dauntless | Bob Walton | Understudy/Swing |
-| Lady Larken | Ann Brown | Understudy/Swing |
-| Master Merton | Stephen Reed | Understudy/Swing |
-| Minstrel | Jason Opsahl | Understudy/Swing |
-| Princess Winnifred | Janet Metz | Understudy/Swing |
-| Sir Harry | David Elder | Understudy/Swing |
-| Swing | Thomas Titone | Understudy/Swing |
-| Swing | Pamela Gold | Understudy/Swing |
-| The King Sextimus | Tom Alan Robbins | Understudy/Swing |
-| The Queen Aggravain | Jennifer Smith | Understudy/Swing |
+| Jester | Darius Wright | Understudy/Swing |
+| Jester | Michael Olaribigbe | Understudy/Swing |
+| King Sextimus the Silent; Sir Harry; Wizard | Ben Davis | Understudy/Swing |
+| King Sextimus the Silent; Wizard | Jeffrey Schecter | Understudy/Swing |
+| Lady Larkin | Oyoyo Joi | Understudy/Swing |
+| Prince Dauntless | Adam Roberts | Understudy/Swing |
+| Prince Dauntless; Sir Harry | Daniel Beeman | Understudy/Swing |
+| Princess Winnifred | Kara Lindsay | Understudy/Swing |
+| Queen Aggravain | Wendi Bergamini | Understudy/Swing |
+| Queen Aggravain; Lady Larken | Cicily Daniels | Understudy/Swing |
+| Swing | Sheldon Henry | Understudy/Swing |
+| Swing; Princess Winnifred | Sarah Michele Lindsey | Understudy/Swing |
 
 ## Cast Replacements
 
 | Character | Performer | Credit |
 | --- | --- | --- |
-| Ensemble | Thomas Titone | Replacement Performer |
-| Ensemble | Jeff Siebert | Replacement Performer |
-| Ensemble | Joyce Chittick | Replacement Performer |
-| Ensemble | Valencia Yearwood | Replacement Performer |
-| Ensemble; Jester; Other Player; Senior Jester; The Royal Ballet | Alex Sanchez | Replacement Performer |
-| Ensemble; Prince (Prologue) | Scott Jovovich | Replacement Performer |
-| Ensemble; Swing; Master Merton; The Queen Aggravain | Rosemary Loar | Replacement Performer |
-| Jester | Stephen Reed | Replacement Performer |
-| Minstrel | David Jennings | Replacement Performer |
-| Prince Dauntless | Jason Opsahl | Replacement Performer |
-| Princess (Prologue) | James Hindman | Replacement Performer |
-| Sir Harry | Nick Cokas | Replacement Performer |
-| Swing; Jester; Prince Dauntless; Sir Harry | Thom Christopher Warren | Replacement Performer |
-| The Royal Ballet | Tina Ou | Replacement Performer |
-| The Royal Cellist | Dana Winograd | Replacement Performer |
+| "The Swamps of Home" Backup Vocalist | Amanda LaMotte | Replacement Performer |
+| Princess #10 | Taylor Marie Daniel | Replacement Performer |
+| Princess #11 | Oyoyo Joi | Replacement Performer |
 
 ## Guest Appearances
 
@@ -905,94 +968,99 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Conductor | Todd Ellison |
-| Conductor | Eric Stern |
-| Incidental Music Arrangements | Eric Stern |
-| Musical Director | Eric Stern |
+| Assistant Conductor | Chris Kong |
+| Associate Conductor | Charity Wicks |
+| Associate Music Director | Charity Wicks |
+| Conductor | Annbritt duChateau |
+| Music Director | Annbritt duChateau |
+| Music Supervisor | Mary Mitchell Campbell |
 | Orchestrations | Bruce Coughlin |
-| Vocal Arrangements | Eric Stern |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
-| Assistant to the Director | Philip Shneidman |
-| Choreographer | Liza Gennaro |
-| Director | Gerald Gutierrez |
+| Assistant Choreographer | Niani Feelings |
+| Assistant Director | Karima Karkori |
+| Associate Choreographer | Matthew Steffens |
+| Associate Director | Martavius Parrish |
+| Choreographer | Lorin Latarro |
+| Director | Lear deBessonet |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
-| Assistant Costume Design | MaryAnn D Smith |
-| Assistant Lighting Design | Alexandra Pontone |
-| Assistant Scenic Design | Eric Renschler, Shelley Barclay |
-| Assistant to Lighting Designer | D M Wood |
-| Associate Costume Design | Angelina Avallone |
-| Associate Lighting Design | Rita Kogler |
-| Associate Sound Design | JR Conklin |
-| Costume Design | Jane Greenwood |
-| Hair and Wig Design | Paul Huntley |
-| Lighting Design | Pat Collins |
-| Scenic Design | John Lee Beatty |
-| Sound Design | Thomas Morse |
+| Assistant Costume Designer | Azalea Fairley, Benjamin Weigel |
+| Assistant Lighting Designer | Christopher Wong |
+| Associate Costume Designer | Matthew Gregg |
+| Associate Hair & Wig Designer | Tony Lauro |
+| Associate Lighting Designer | Nick Solyom |
+| Associate Scenic Designer | Tim McMath |
+| Associate Sound Designer | Isabella Curry |
+| Costume Design | Andrea Hood |
+| Hair, Wig, Makeup Design | J Jared Janas |
+| Lighting Design | Justin Townsend |
+| Scenic Design | David Zinn |
+| Sound Design | Kai Harada |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
-| Executive Producer | David, Strong, Warner, Inc., Dodger Management Group |
-| Producer | Joop Van+Den+Ende, The+Dodgers |
+| Co-Producer | Acton Carter Deignan Willman Productions, Adam Cohen, Amy &amp; PJ Lampi, Beginning of a Beautiful Friendship, Bob Boyett, Chema Verduzco &amp; Rebelle Media, Cohen-Gutterman Productions, Crumhale Taylor Productions, Davis &amp; Tatooles, Dennis Trunfio, Howard Overby Fink &amp; Rubin Productions, Jamie deRoy, Jay &amp; Mary Sullivan, John Paterakis, Judith Ann Abrams, Kate Cannova, Kors Le Pere Theatricals LLC, LD Entertainment, Mark Parkman Fairview Productions, Mark Weinstein, Michael Wolk, New York City Center, Nicole Eisenberg, Pamela Hurst-Della Pietra &amp; Stephen Della Pietra, Pamela Lloyd, Richard Batchelder &amp; Brady Brim-DeForest, Sally Jacobs &amp; Warren Baker, Sharon Azrieli, Stephen C. Byrd, Steve Peters, Suzanne Schoch Rehl &amp; Scott Rehl, TNT Schmookler, Trafalgar Entertainment, Under the Mattress, Viva Diva USA Inc, We Eat Dreams Productions, Winkler &amp; Smalberg |
+| Executive Producer | Jillian Robbins, John Johnson, Sue Wagner |
+| Producer | Creative Partners Productions, Hugo Six, Jenny Gersten &amp; Half Zip Productions, Seaview |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
-| Assistant Company Manager | Brian Sumby |
-| Assistant Stage Manager | Tracy Burns |
-| Assistant Technical Supervisor | Robert W. Schuck |
-| Assistant to Ms. Gennaro | Bill Badolato |
-| Assistant to Ms. Greenwood | Milan Shahani |
-| Associate General Manager | Steven H David |
-| Casting | Jay Binder |
-| Company Manager | Marcia Goldberg |
-| Dance Captain | Thomas Titone |
-| General Manager | David, Strong, Warner, Inc. |
-| Marketing Consultant | Margery Singer |
-| Music Preparation | Peter Miller |
-| Press Representative | Adrian Bryan Brown, Amy Jacobs, Aperture Public Relations, Susanne Tighe |
-| Production Manager | Peter Fulbright |
-| Production Stage Manager | Steven Beckler |
-| Production Supervisor | Steven Beckler |
-| Stage Manager | Brian Meister |
-| Synthesizer Programmer | Bruce Samuels |
+| Advertising | SpotCo |
+| Assistant Dance Captain | Wendi Bergamini |
+| Assistant Stage Manager | Angela M. Griggs |
+| Associate Company Manager | Allison Kupfer |
+| Associate General Manager | Dylan Glen |
+| Casting | Craig Burns, The Telsey Office |
+| Company Manager | Brian DeCaluwe |
+| Dance Captain | Sarah Michele Lindsey |
+| Digital Marketing | SINE Digital |
+| General Manager | Megan Curren |
+| General Press Representative | Vivacity Media Group |
+| Press Representative | Caitlin Brightman, Caroline Meredith, Leslie Papa, Whitney Holden Gore |
+| Production Props Supervisor | JR Goodman, Ray Wetmore |
+| Production Stage Manager | Cody Renard Richard |
+| Stage Manager | Deanna Weiner, Jhanaë K-C Bonnick |
 
 ## Orchestra
 
 | Role | Person |
 | --- | --- |
-| Bass | Richard Sarpola |
-| Cello | Daniel D Miller, Laura Bontrager |
-| Concert Master | Michael Roth |
-| Drums/Percussion | John Meyers |
-| Keyboards | Adam Ben David, Todd Ellison |
-| Trombone | Keith O'Quinn |
-| Trumpet | Glenn Drewes, Joe Mosello |
-| Viola | Liuh Wen Ting |
-| Woodwinds | Edward Joffe, Rick Heckman, Roger Rosenberg |
+| Bass | Mark Verdino |
+| Cellos | Caryl Paisner, Deborah Assael Migliore, Laura Bontrager |
+| Drums/Percussion | Rich Rosenzweig |
+| Keyboard 1 | Charity Wicks |
+| Keyboard 2 | Chris Kong |
+| Reeds | Dave Noland, Devin DiMauro, Jeremy Clayton, Mark Thrasher |
+| Trombone | John Allred |
+| Trumpets | John Chudoba, Shawn Edmonds |
+| Viola | Andrew Griffin |
+| Violin/Concertmaster | Robert Zubrycki |
+| Violins | Hiroko Taguchi, Maura Giannini, Yuko Naito-Gotay |
 
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
-| Based on "The Princess and the Pea" | Hans Christian Andersen |
 | Book | Dean Fuller, Jay Thompson, Marshall Barer |
-| Dance Arrangements | Tom Fay |
+| General Management | Wagner Johnson Productions |
 | Lyrics | Marshall Barer |
 | Music | Mary Rodgers |
-| Music Coordinator | John Miller |
-| Princess Pratfall Coordinator | Rick Sordelet |
+| Music Coordinator | Kimberlee Wertz |
+| Music Copying | Adam Beskind, Josh Clayton |
+| Physical Comedy & Effects | Skylar Fox |
+| Production Management | Juniper Street Productions |
+| Synthesizer Programming | Randy Cohen, Randy Cohen Keyboards |
 
 ## Box Office
 

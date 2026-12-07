@@ -1447,7 +1447,7 @@ people:
       chair: null
     - instrument: "Kit Kat Band - Trumpet"
       performer: "Rich Raffio"
-      person_id: "pbp-richraffio"
+      person_id: "ibdbp-richraffio"
       chair: null
     - instrument: "Kit Kat Band - Trumpet"
       performer: "Linda Romoff"

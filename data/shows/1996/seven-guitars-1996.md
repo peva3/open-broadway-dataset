@@ -170,7 +170,7 @@ people:
     - department: "writing"
       role: "Originally Presented at National Playwright's Conference of"
       name: "The Eugene O'Neill Memorial Theatre Center"
-      person_id: "pbp-theeugeneoneillmemorialtheatrecenter"
+      person_id: "ibdbp-theeugeneoneillmemorialtheatrecenter"
     - department: "writing"
       role: "Writer"
       name: "August Wilson"

@@ -505,7 +505,7 @@ people:
       person_id: "ibdbp-nationalangels"
     - role: "Producer"
       name: "Sonia Friedman"
-      person_id: "ibdbp-soniafriedman"
+      person_id: "pbp-soniafriedman"
     - role: "Producer"
       name: "Deborah Taylor"
       person_id: "22715"

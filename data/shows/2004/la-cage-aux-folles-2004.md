@@ -896,7 +896,7 @@ people:
       person_id: "ibdbp-emmacasalekatzman"
     - role: "Production Assistant"
       name: "Chad Lewis"
-      person_id: "pbp-chadlewis"
+      person_id: "ibdbp-chadlewis"
     - role: "Production Assistant"
       name: "Alex Libby"
       person_id: "2510"

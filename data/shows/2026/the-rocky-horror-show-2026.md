@@ -31,282 +31,226 @@ venues:
 people:
   cast:
     - character: "Narrator"
-      performer: "Dick Cavett"
-      person_id: "23448"
+      performer: "Rachel Dratch"
+      person_id: "90837"
       billing: null
       start: null
       end: null
       note: null
     - character: "Unnamed role"
-      performer: "Penn &amp; Teller"
-      person_id: "pbp-pennampteller"
+      performer: "Margaret Cho"
+      person_id: "pbp-margaretcho"
       billing: null
       start: null
       end: null
       note: null
     - character: "Unnamed role"
-      performer: "Sally Jessy Raphael"
-      person_id: "pbp-sallyjessyraphael"
+      performer: "Rosie O'Donnell"
+      person_id: "96335"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Brad"
+      performer: "Andrew Durand"
+      person_id: "4692"
       billing: null
       start: null
       end: null
       note: null
     - character: "Unnamed role"
-      performer: "Cindy Adams"
-      person_id: "pbp-cindyadams"
+      performer: "Kevin McHale"
+      person_id: "pbp-kevinmchale"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Frank-N-Furter"
+      performer: "Luke Evans"
+      person_id: "pbp-lukeevans"
       billing: null
       start: null
       end: null
       note: null
     - character: "Unnamed role"
-      performer: "Jerry Springer"
-      person_id: "pbp-jerryspringer"
+      performer: "Jake Shears"
+      person_id: "pbp-jakeshears"
       billing: null
       start: null
       end: null
       note: null
     - character: "Unnamed role"
-      performer: "Dave Holmes"
-      person_id: "pbp-daveholmes"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Gilbert Gottfried"
-      person_id: "pbp-gilbertgottfried"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Robin Leach"
-      person_id: "pbp-robinleach"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Dick Cavett"
-      person_id: "23448"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Kate Clinton"
-      person_id: "pbp-kateclinton"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dr. Scott; Eddie"
-      performer: "Lea DeLaria"
-      person_id: "65468"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Jason Wooten"
-      person_id: "53211"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Brad Majors"
-      performer: "Jarrod Emick"
-      person_id: "53089"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Luke Perry"
-      person_id: "pbp-lukeperry"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "John Jeffrey Martin"
-      person_id: "57837"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Columbia; Usherette"
-      performer: "Joan Jett"
-      person_id: "55939"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Kristen Lee Kelly"
-      person_id: "64137"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Ana Gasteyer"
-      person_id: "4464"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Liz Larsen"
-      person_id: "68132"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Janet Weiss"
-      performer: "Alice Ripley"
-      person_id: "3444"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Magenta; Usherette"
-      performer: "Daphne Rubin Vega"
-      person_id: "21244"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Frank 'N' Furter"
-      performer: "Tom Hewitt"
-      person_id: "105440"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Terrence Mann"
-      person_id: "103492"
+      performer: "Paul Soileau"
+      person_id: "pbp-paulsoileau"
       billing: null
       start: null
       end: null
       note: null
     - character: "Riff Raff"
-      performer: "Raul Esparza"
-      person_id: "91447"
+      performer: "Amber Gray"
+      person_id: "4222"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Eddie; Dr. Scott"
+      performer: "Harvey Guillén"
+      person_id: "pbp-harveyguillen"
       billing: null
       start: null
       end: null
       note: null
     - character: "Unnamed role"
-      performer: "Sebastian Bach"
-      person_id: "pbp-sebastianbach"
+      performer: "George Salazar"
+      person_id: "39362"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Janet"
+      performer: "Stephanie Hsu"
+      person_id: "101141"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Lorna Courtney"
+      person_id: "68681"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Magenta"
+      performer: "Juliette Lewis"
+      person_id: "pbp-juliettelewis"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Sherie Rene Scott"
+      person_id: "99772"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Anania"
+      person_id: "pbp-anania"
       billing: null
       start: null
       end: null
       note: null
     - character: "Rocky"
-      performer: "Sebastian LaCause"
-      person_id: "99191"
+      performer: "Josh Rivera"
+      person_id: "pbp-joshrivera"
       billing: null
       start: null
       end: null
       note: null
     - character: "Unnamed role"
-      performer: "Jonathan Sharp"
-      person_id: "59196"
+      performer: "Jimin Moon"
+      person_id: "pbp-jiminmoon"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Columbia"
+      performer: "Michaela Jaé Rodriguez"
+      person_id: "pbp-michaelajaerodriguez"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Valentina"
+      person_id: "pbp-valentina"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Caleb Quezon"
+      person_id: "pbp-calebquezon"
       billing: null
       start: null
       end: null
       note: null
     - character: "Phantom"
-      performer: "Kevin Cahoon"
-      person_id: "63605"
+      performer: "Boy Radio"
+      person_id: "pbp-boyradio"
       billing: null
       start: null
       end: null
       note: null
     - character: "Phantom"
-      performer: "Deidre Goodwin"
-      person_id: "22795"
+      performer: "Caleb Quezon"
+      person_id: "pbp-calebquezon"
       billing: null
       start: null
       end: null
       note: null
     - character: "Phantom"
-      performer: "Aiko Nakasone"
-      person_id: "1444"
+      performer: "Larkin Reilly"
+      person_id: "pbp-larkinreilly"
       billing: null
       start: null
       end: null
       note: null
     - character: "Phantom"
-      performer: "Mark Price"
-      person_id: "74766"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Phantom"
-      performer: "Jonathan Sharp"
-      person_id: "59196"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Phantom"
-      performer: "James Stovall"
-      person_id: "52183"
+      performer: "Paul Soileau"
+      person_id: "pbp-paulsoileau"
       billing: null
       start: null
       end: null
       note: null
   understudies:
-    - character: "Swing; Columbia; Janet Weiss"
-      performer: "Kristen Lee Kelly"
-      person_id: "64137"
+    - character: "Swing; Janet; Magenta"
+      performer: "Renée Albulario"
+      person_id: "pbp-reneealbulario"
       covers: null
       start: null
       end: null
-    - character: "Swing; Brad Majors; Riff Raff; Rocky"
-      performer: "John Jeffrey Martin"
-      person_id: "57837"
+    - character: "Swing; Magenta; Riff Raff"
+      performer: "Anania"
+      person_id: "pbp-anania"
       covers: null
       start: null
       end: null
-    - character: "Brad Majors; Rocky"
-      performer: "Jonathan Sharp"
-      person_id: "59196"
+    - character: "Swing; Riff Raff; Eddie/Dr. Scott; Brad"
+      performer: "Andres Quintero"
+      person_id: "pbp-andresquintero"
       covers: null
       start: null
       end: null
-    - character: "Columbia; Janet Weiss; Magenta"
-      performer: "Aiko Nakasone"
-      person_id: "1444"
+    - character: "Swing; Brad; Narrator; Eddie/Dr. Scott"
+      performer: "John Yi"
+      person_id: "pbp-johnyi"
       covers: null
       start: null
       end: null
-    - character: "Frank 'N' Furter; Narrator"
-      performer: "Kevin Cahoon"
-      person_id: "63605"
+    - character: "Frank-N-Furter; Rocky"
+      performer: "Boy Radio"
+      person_id: "pbp-boyradio"
       covers: null
       start: null
       end: null
-    - character: "Dr. Scott; Eddie; Frank 'N' Furter; Narrator"
-      performer: "James Stovall"
-      person_id: "52183"
+    - character: "Columbia; Rocky"
+      performer: "Caleb Quezon"
+      person_id: "pbp-calebquezon"
       covers: null
       start: null
       end: null
-    - character: "Magenta"
-      performer: "Deidre Goodwin"
-      person_id: "22795"
+    - character: "Janet; Columbia"
+      performer: "Larkin Reilly"
+      person_id: "pbp-larkinreilly"
       covers: null
       start: null
       end: null
-    - character: "Dr. Scott; Eddie; Riff Raff"
-      performer: "Mark Price"
-      person_id: "74766"
+    - character: "Frank-n-Furter; Narrator"
+      performer: "Paul Soileau"
+      person_id: "pbp-paulsoileau"
       covers: null
       start: null
       end: null
@@ -314,222 +258,312 @@ people:
   standbys: []
   creative:
     - department: "music"
-      role: "Musical Director"
-      name: "Henry Aronson"
-      person_id: "45987"
-    - department: "music"
       role: "Conductor"
-      name: "Henry Aronson"
-      person_id: "45987"
+      name: "Jane Cardona"
+      person_id: "pbp-janecardona"
     - department: "music"
       role: "Associate Conductor"
-      name: "John Korba"
-      person_id: "57902"
+      name: "Shannon Ford"
+      person_id: "99491"
     - department: "music"
-      role: "Conductor"
-      name: "Lon Hoyt"
-      person_id: "68464"
-    - department: "music"
-      role: "New Orchestrations"
-      name: "Doug Katsaros"
-      person_id: "25589"
+      role: "Orchestrations"
+      name: "Kris Kukul"
+      person_id: "64116"
     - department: "music"
       role: "Original Orchestrations"
       name: "Richard Hartley"
       person_id: "92801"
-    - department: "music"
-      role: "Vocal Arrangements"
-      name: "Henry Aronson"
-      person_id: "45987"
+    - department: "writing"
+      role: "Dramaturg"
+      name: "Chris Mills"
+      person_id: "pbp-chrismills"
     - department: "direction"
       role: "Director"
+      name: "Sam Pinkleton"
+      person_id: "98172"
+    - department: "direction"
+      role: "Choreography"
+      name: "Ani Taj"
+      person_id: "5060"
+    - department: "direction"
+      role: "Associate Director"
+      name: "Kedian Keohan"
+      person_id: "pbp-kediankeohan"
+    - department: "direction"
+      role: "Associate Choreographer"
+      name: "Emily Madigan"
+      person_id: "pbp-emilymadigan"
+    - department: "direction"
+      role: "Director of Marketing, Roundabout Theatre Company"
+      name: "Sandy Block"
+      person_id: "98530"
+    - department: "direction"
+      role: "Director of Development, Roundabout Theatre Company"
+      name: "Lane Hosmer"
+      person_id: "pbp-lanehosmer"
+    - department: "direction"
+      role: "Director of Development, Roundabout Theatre Company"
+      name: "Erin Mooney"
+      person_id: "pbp-erinmooney"
+    - department: "direction"
+      role: "Director of Development, Roundabout Theatre Company"
+      name: "Kristen Robinson"
+      person_id: "pbp-kristenrobinson"
+    - department: "direction"
+      role: "Director of Artistic Producing and Play Development, Roundabout Theatre Company"
+      name: "Nicole Tingir MacMillan"
+      person_id: "pbp-nicoletingirmacmillan"
+    - department: "direction"
+      role: "Director of Artistic Producing and Play Development, Roundabout Theatre Company"
+      name: "Abigail Katz"
+      person_id: "pbp-abigailkatz"
+    - department: "direction"
+      role: "Interim Artistic Director, Roundabout Theatre Company"
+      name: "Scott Ellis"
+      person_id: "98960"
+    - department: "direction"
+      role: "Managing Director, Roundabout Theatre Company"
+      name: "Rebecca Habel"
+      person_id: "91870"
+    - department: "direction"
+      role: "Founding Director, Roundabout Theatre Company"
+      name: "Gene Feist"
+      person_id: "37932"
+    - department: "direction"
+      role: "Marketing Director"
+      name: "Damien Hewitt"
+      person_id: "pbp-damienhewitt"
+    - department: "direction"
+      role: "Marketing Director"
+      name: "Jessica Ludwig"
+      person_id: "55182"
+    - department: "direction"
+      role: "Artistic Director, Roundabout Theatre Company"
       name: "Christopher Ashley"
       person_id: "18005"
-    - department: "direction"
-      role: "Choreographer"
-      name: "Jerry Mitchell"
-      person_id: "54992"
-    - department: "direction"
-      role: "Assistant Director"
-      name: "Jules Ochoa"
-      person_id: "60880"
-    - department: "direction"
-      role: "Assistant Choreographer"
-      name: "Angie Schworer"
-      person_id: "5039"
-    - department: "design"
-      role: "Scenic Design"
-      name: "David Rockwell"
-      person_id: "22204"
     - department: "design"
       role: "Costume Design"
-      name: "David C Woolard"
-      person_id: "21586"
-    - department: "design"
-      role: "Original Costume Design"
-      name: "Sue Blane"
-      person_id: "101909"
+      name: "David Israel Reynoso"
+      person_id: "pbp-davidisraelreynoso"
     - department: "design"
       role: "Lighting Design"
-      name: "Paul Gallo"
-      person_id: "87618"
+      name: "Jane Cox"
+      person_id: "52524"
     - department: "design"
       role: "Sound Design"
-      name: "T Richard Fitzgerald"
-      person_id: "102831"
+      name: "Brian Ronan"
+      person_id: "12938"
     - department: "design"
-      role: "Sound Design"
-      name: "Domonic Sack"
-      person_id: "23896"
+      role: "Hair and Wig Design"
+      name: "Alberto “Albee” Alvarado"
+      person_id: "pbp-albertoalbeealvarado"
     - department: "design"
-      role: "Wig & Make-Up Design"
-      name: "Tom Watson"
-      person_id: "105667"
+      role: "Makeup Design"
+      name: "Sterling Tull"
+      person_id: "pbp-sterlingtull"
     - department: "design"
-      role: "Associate Lighting Designer"
-      name: "Philip S Rosenberg"
-      person_id: "89837"
-    - department: "design"
-      role: "Associate Lighting Designer"
-      name: "Scott Davis"
-      person_id: "98954"
+      role: "Associate Costume Designer"
+      name: "Matthew C. Hampton"
+      person_id: "pbp-matthewchampton"
     - department: "design"
       role: "Associate Lighting Designer"
-      name: "Daniel Ordower"
-      person_id: "21028"
+      name: "Oona Curley"
+      person_id: "pbp-oonacurley"
     - department: "design"
-      role: "Assistant Scenic Designer"
-      name: "Michael Brown"
-      person_id: "78494"
+      role: "Associate Lighting Designer"
+      name: "Erica Lauren Maholmes"
+      person_id: "pbp-ericalaurenmaholmes"
     - department: "design"
-      role: "Assistant Scenic Designer"
-      name: "Barry Richards"
-      person_id: "8587"
+      role: "Assistant Lighting Designer"
+      name: "Nick Solyom"
+      person_id: "84715"
     - department: "design"
-      role: "Make-Up Artist"
-      name: "Milagros Medina Cerdeira"
-      person_id: "79680"
+      role: "Associate Sound Designer"
+      name: "Caecilia Armstrong"
+      person_id: "pbp-caeciliaarmstrong"
+    - department: "design"
+      role: "Associate Hair and Wig Designer"
+      name: "Briana Capo"
+      person_id: "pbp-brianacapo"
+    - department: "design"
+      role: "Associate Hair & Wig Designer"
+      name: "Kim Parker"
+      person_id: "pbp-kimparker"
+    - department: "design"
+      role: "Associate Makeup Designer"
+      name: "Veli “Vee” Sadiku"
+      person_id: "pbp-veliveesadiku"
   producers:
     - role: "Producer"
-      name: "Jordan Roth"
-      person_id: "59264"
+      name: "Roundabout Theatre Company"
+      person_id: "96436"
+    - role: "Executive Producer, Roundabout Theatre Company"
+      name: "Sydney Beers"
+      person_id: "102516"
+    - role: "Producer"
+      name: "Trafalgar Entertainment"
+      person_id: "pbp-trafalgarentertainment"
+    - role: "Producer"
+      name: "The+Dodgers"
+      person_id: "103739"
+    - role: "Co-Producer"
+      name: "Gina Vernaci"
+      person_id: "pbp-ginavernaci"
+    - role: "Co-Producer"
+      name: "Abrams Corr Riemer Productions"
+      person_id: "pbp-abramscorrriemerproductions"
+    - role: "Co-Producer"
+      name: "Grove • Reg"
+      person_id: "pbp-grovereg"
+    - role: "Co-Producer"
+      name: "Mallory Factor &amp; Rupert Gavin"
+      person_id: "pbp-malloryfactoramprupertgavin"
+    - role: "Co-Producer"
+      name: "Independent Presenters Network"
+      person_id: "pbp-independentpresentersnetwork"
+    - role: "Co-Producer"
+      name: "David L. Shapiro"
+      person_id: "pbp-davidlshapiro"
+    - role: "Co-Producer"
+      name: "The Shubert Organization"
+      person_id: "103908"
+    - role: "Co-Producer"
+      name: "David Hsieh/Ira Kleinman"
+      person_id: "pbp-davidhsiehirakleinman"
+    - role: "Co-Producer"
+      name: "Kleinman Entertainment Group/Todd Pines, Ike &amp; Jordan Kier"
+      person_id: "pbp-kleinmanentertainmentgrouptoddpinesikeampjordankier"
+    - role: "Co-Producer"
+      name: "Sound Investors"
+      person_id: "pbp-soundinvestors"
+    - role: "Co-Producer"
+      name: "Yuan Yue'er/ATW Culture"
+      person_id: "pbp-yuanyueeratwculture"
+    - role: "Co-Producer"
+      name: "Nick Padgett"
+      person_id: "pbp-nickpadgett"
+    - role: "Co-Producer"
+      name: "James Jensen"
+      person_id: "pbp-jamesjensen"
+    - role: "Co-Producer"
+      name: "John Gore Organization"
+      person_id: "pbp-johngoreorganization"
+    - role: "Co-Producer"
+      name: "TheatreDreams, Inc."
+      person_id: "pbp-theatredreamsinc"
+    - role: "Co-Producer"
+      name: "Sean Nyberg"
+      person_id: "pbp-seannyberg"
   crew:
-    - role: "Musical Coordinator"
-      name: "John Miller"
-      person_id: "58164"
-    - role: "Music Preparation"
-      name: "Emily Grishman Music Preparation"
-      person_id: "30709"
-    - role: "Production Stage Manager"
-      name: "Brian Meister"
-      person_id: "12913"
-    - role: "Stage Manager"
-      name: "Brendan Smith"
-      person_id: "12744"
-    - role: "Stage Manager"
-      name: "Marisha Ploski"
-      person_id: "74269"
-    - role: "Technical Supervisor"
-      name: "Peter Fulbright"
-      person_id: "89162"
-    - role: "Technical Supervisor"
-      name: "Tech Production Services, Inc."
-      person_id: "pbp-techproductionservicesinc"
     - role: "Casting"
-      name: "Bernard Telsey"
-      person_id: "9697"
+      name: "Carrie Gardner"
+      person_id: "15107"
+    - role: "Casting"
+      name: "Stephen Kopel"
+      person_id: "101315"
     - role: "Dance Captain"
-      name: "Mark Price"
-      person_id: "74766"
-    - role: "General Manager"
-      name: "Richard Frankel Productions"
-      person_id: "92732"
-    - role: "General Manager"
-      name: "David W. Caldwell"
-      person_id: "pbp-davidwcaldwell"
-    - role: "Company Manager"
-      name: "Eric Muratalla"
-      person_id: "31212"
-    - role: "Associate Company Manager"
-      name: "Jackie Newman"
-      person_id: "50824"
-    - role: "General Press Representative"
-      name: "The Jacksina Company, Inc."
-      person_id: "pbp-thejacksinacompanyinc"
-    - role: "Press Representative"
-      name: "Judy Jacksina"
-      person_id: "60793"
-    - role: "Press Representative"
-      name: "Heather Prince"
-      person_id: "pbp-heatherprince"
-    - role: "Press Representative"
-      name: "Laura Williams"
-      person_id: "pbp-laurawilliams"
-    - role: "Promotions/Marketing"
-      name: "TMG - The Marketing Group"
-      person_id: "pbp-tmgthemarketinggroup"
-    - role: "Advertising"
-      name: "Serino Coyne"
-      person_id: "pbp-serinocoyne"
-    - role: "Promotions"
-      name: "Leanne Schanzer Promotions"
-      person_id: "65526"
+      name: "Renée Albulario"
+      person_id: "pbp-reneealbulario"
+    - role: "Production Manager"
+      name: "Hudson Theatrical Associates"
+      person_id: "47629"
     - role: "Production Stage Manager"
-      name: "David Hyslop"
-      person_id: "21874"
+      name: "Bryan Bauer"
+      person_id: "pbp-bryanbauer"
+    - role: "Stage Manager"
+      name: "Shelley Miles"
+      person_id: "pbp-shelleymiles"
+    - role: "Assistant Stage Manager"
+      name: "Ryan Patrick Kane"
+      person_id: "pbp-ryanpatrickkane"
+    - role: "Production Properties Supervision"
+      name: "Addison Heeren"
+      person_id: "pbp-addisonheeren"
+    - role: "General Manager"
+      name: "Jessica Niebanck"
+      person_id: "55188"
     - role: "Company Manager"
-      name: "Penelope Daulton"
-      person_id: "88750"
+      name: "Andy Lieberman"
+      person_id: "pbp-andylieberman"
+    - role: "Assistant Company Manager"
+      name: "Devin Ramirez"
+      person_id: "pbp-devinramirez"
+    - role: "General Press Representative"
+      name: "Polk &amp; Co."
+      person_id: "pbp-polkampco"
+    - role: "Press Representative"
+      name: "Matt Polk"
+      person_id: "76618"
+    - role: "Press Representative"
+      name: "Alana Karpoff"
+      person_id: "1973"
+    - role: "Press Representative"
+      name: "Jessica Johnson"
+      person_id: "pbp-jessicajohnson"
+    - role: "Press Representative"
+      name: "Chaliece Dillon"
+      person_id: "pbp-chaliecedillon"
+    - role: "Press Representative"
+      name: "Molly Higgins"
+      person_id: "pbp-mollyhiggins"
+    - role: "Advertising"
+      name: "SpotCo"
+      person_id: "pbp-spotco"
+    - role: "Production Photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
+    - role: "Production Supervisor"
+      name: "Neil A Mazzella"
+      person_id: "84093"
+    - role: "General Manager"
+      name: "Dodger Management Group"
+      person_id: "23691"
+    - role: "General Manager"
+      name: "Dana Sherman"
+      person_id: "20810"
+    - role: "Associate Company Manager"
+      name: "Rachel Roberson"
+      person_id: "pbp-rachelroberson"
+    - role: "Assistant Company Manager"
+      name: "David Rhea"
+      person_id: "pbp-davidrhea"
+    - role: "Press Representative"
+      name: "Niamh McCarthy"
+      person_id: "pbp-niamhmccarthy"
   orchestra:
     - instrument: "Keyboard"
-      performer: "Henry Aronson"
-      person_id: "45987"
+      performer: "Jane Cardona"
+      person_id: "pbp-janecardona"
       chair: null
     - instrument: "Drums"
-      performer: "Clint de Ganon"
-      person_id: "19149"
+      performer: "Shannon Ford"
+      person_id: "99491"
       chair: null
-    - instrument: "Electric Bass"
-      performer: "Irio O'Farrill Jr."
-      person_id: "48605"
+    - instrument: "Saxophones"
+      performer: "Lynn Ligammari"
+      person_id: "pbp-lynnligammari"
       chair: null
-    - instrument: "Guitar"
-      performer: "John Benthal"
-      person_id: "56892"
+    - instrument: "Guitars"
+      performer: "Nate Brown"
+      person_id: "83884"
+      chair: null
+    - instrument: "Bass"
+      performer: "Winston Roye"
+      person_id: "112047"
+      chair: null
+    - instrument: "Keyboard Programmer"
+      performer: "Randy Cohen Keyboards"
+      person_id: "pbp-randycohenkeyboards"
       chair: null
   replacements:
     - role: "Replacement Performer"
-      name: "Daniel C Levine"
-      person_id: "20875"
-      character: "Phantom"
+      name: "Tassy Kirbas"
+      person_id: "pbp-tassykirbas"
+      character: "Phantom; Swing; Janet; Columbia"
     - role: "Replacement Performer"
-      name: "Matthew Morrison"
-      person_id: "76741"
-      character: "Phantom"
-    - role: "Replacement Performer"
-      name: "Yassmin Alers"
-      person_id: "112245"
-      character: "Phantom; Magenta"
-    - role: "Replacement Performer"
-      name: "Rosa Curry"
-      person_id: "95904"
-      character: "Phantom; Magenta"
-    - role: "Replacement Performer"
-      name: "Asa Somers"
-      person_id: "7449"
-      character: "Phantom; Narrator"
-    - role: "Replacement Performer"
-      name: "Jason Wooten"
-      person_id: "53211"
-      character: "Phantom; Riff Raff"
-    - role: "Replacement Performer"
-      name: "Jim Osorno"
-      person_id: "55532"
-      character: "Phantom; Swing"
-    - role: "Replacement Performer"
-      name: "Denise Summerford"
-      person_id: "22984"
-      character: "Swing; Columbia; Janet Weiss"
+      name: "Preston Perez"
+      person_id: "pbp-prestonperez"
+      character: "Swing; Narrator; Brad; Eddie/Dr. Scott; Rocky"
   guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
@@ -740,7 +774,7 @@ awards:
     result: "nominated"
     recipient: "Ani Taj"
     recipient_type: "person"
-    person_id: null
+    person_id: "5060"
     productions:
       - "The Rocky Horror Show"
     production_ids:
@@ -770,7 +804,7 @@ awards:
     result: "nominated"
     recipient: "Alberto “Albee” Alvarado"
     recipient_type: "person"
-    person_id: null
+    person_id: "pbp-albertoalbeealvarado"
     productions:
       - "The Rocky Horror Show"
     production_ids:
@@ -785,7 +819,7 @@ awards:
     result: "nominated"
     recipient: "David Israel Reynoso"
     recipient_type: "person"
-    person_id: null
+    person_id: "pbp-davidisraelreynoso"
     productions:
       - "The Rocky Horror Show"
     production_ids:
@@ -800,7 +834,7 @@ awards:
     result: "nominated"
     recipient: "dots"
     recipient_type: "person"
-    person_id: null
+    person_id: "pbp-dots"
     productions:
       - "The Rocky Horror Show"
     production_ids:
@@ -815,7 +849,7 @@ awards:
     result: "nominated"
     recipient: "Stephanie Hsu"
     recipient_type: "person"
-    person_id: null
+    person_id: "101141"
     productions:
       - "The Rocky Horror Show"
     production_ids:
@@ -830,7 +864,7 @@ awards:
     result: "nominated"
     recipient: "Luke Evans"
     recipient_type: "person"
-    person_id: null
+    person_id: "pbp-lukeevans"
     productions:
       - "The Rocky Horror Show"
     production_ids:
@@ -875,7 +909,7 @@ awards:
     result: "nominated"
     recipient: "Stephanie Hsu"
     recipient_type: "person"
-    person_id: null
+    person_id: "101141"
     productions:
       - "The Rocky Horror Show"
     production_ids:
@@ -890,7 +924,7 @@ awards:
     result: "nominated"
     recipient: "Luke Evans"
     recipient_type: "person"
-    person_id: null
+    person_id: "pbp-lukeevans"
     productions:
       - "The Rocky Horror Show"
     production_ids:
@@ -905,7 +939,7 @@ awards:
     result: "nominated"
     recipient: "Sam Pinkleton"
     recipient_type: "person"
-    person_id: null
+    person_id: "98172"
     productions:
       - "The Rocky Horror Show"
     production_ids:
@@ -920,7 +954,7 @@ awards:
     result: "nominated"
     recipient: "Andrew Durand"
     recipient_type: "person"
-    person_id: null
+    person_id: "4692"
     productions:
       - "The Rocky Horror Show"
     production_ids:
@@ -935,7 +969,7 @@ awards:
     result: "nominated"
     recipient: "Luke Evans"
     recipient_type: "person"
-    person_id: null
+    person_id: "pbp-lukeevans"
     productions:
       - "The Rocky Horror Show"
     production_ids:
@@ -950,7 +984,7 @@ awards:
     result: "won"
     recipient: "Luke Evans"
     recipient_type: "person"
-    person_id: null
+    person_id: "pbp-lukeevans"
     productions:
       - "The Rocky Horror Show"
     production_ids:
@@ -1022,39 +1056,31 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| Brad Majors | Jarrod Emick |
-| Columbia; Usherette | Joan Jett |
-| Dr. Scott; Eddie | Lea DeLaria |
-| Frank 'N' Furter | Tom Hewitt |
-| Janet Weiss | Alice Ripley |
-| Magenta; Usherette | Daphne Rubin Vega |
-| Narrator | Dick Cavett |
-| Phantom | Aiko Nakasone |
-| Phantom | Deidre Goodwin |
-| Phantom | James Stovall |
-| Phantom | Jonathan Sharp |
-| Phantom | Kevin Cahoon |
-| Phantom | Mark Price |
-| Riff Raff | Raul Esparza |
-| Rocky | Sebastian LaCause |
-| Unnamed role | Terrence Mann |
-| Unnamed role | Dick Cavett |
-| Unnamed role | Ana Gasteyer |
-| Unnamed role | Jason Wooten |
-| Unnamed role | John Jeffrey Martin |
-| Unnamed role | Jonathan Sharp |
-| Unnamed role | Kristen Lee Kelly |
-| Unnamed role | Liz Larsen |
-| Unnamed role | Cindy Adams |
-| Unnamed role | Dave Holmes |
-| Unnamed role | Gilbert Gottfried |
-| Unnamed role | Jerry Springer |
-| Unnamed role | Kate Clinton |
-| Unnamed role | Luke Perry |
-| Unnamed role | Penn &amp; Teller |
-| Unnamed role | Robin Leach |
-| Unnamed role | Sally Jessy Raphael |
-| Unnamed role | Sebastian Bach |
+| Brad | Andrew Durand |
+| Columbia | Michaela Jaé Rodriguez |
+| Eddie; Dr. Scott | Harvey Guillén |
+| Frank-N-Furter | Luke Evans |
+| Janet | Stephanie Hsu |
+| Magenta | Juliette Lewis |
+| Narrator | Rachel Dratch |
+| Phantom | Boy Radio |
+| Phantom | Caleb Quezon |
+| Phantom | Larkin Reilly |
+| Phantom | Paul Soileau |
+| Riff Raff | Amber Gray |
+| Rocky | Josh Rivera |
+| Unnamed role | George Salazar |
+| Unnamed role | Lorna Courtney |
+| Unnamed role | Rosie O'Donnell |
+| Unnamed role | Sherie Rene Scott |
+| Unnamed role | Anania |
+| Unnamed role | Caleb Quezon |
+| Unnamed role | Jake Shears |
+| Unnamed role | Jimin Moon |
+| Unnamed role | Kevin McHale |
+| Unnamed role | Margaret Cho |
+| Unnamed role | Paul Soileau |
+| Unnamed role | Valentina |
 
 Roles are alphabetical; the source does not preserve billing order.
 
@@ -1062,27 +1088,21 @@ Roles are alphabetical; the source does not preserve billing order.
 
 | Character | Performer | Credit |
 | --- | --- | --- |
-| Brad Majors; Rocky | Jonathan Sharp | Understudy/Swing |
-| Columbia; Janet Weiss; Magenta | Aiko Nakasone | Understudy/Swing |
-| Dr. Scott; Eddie; Frank 'N' Furter; Narrator | James Stovall | Understudy/Swing |
-| Dr. Scott; Eddie; Riff Raff | Mark Price | Understudy/Swing |
-| Frank 'N' Furter; Narrator | Kevin Cahoon | Understudy/Swing |
-| Magenta | Deidre Goodwin | Understudy/Swing |
-| Swing; Brad Majors; Riff Raff; Rocky | John Jeffrey Martin | Understudy/Swing |
-| Swing; Columbia; Janet Weiss | Kristen Lee Kelly | Understudy/Swing |
+| Columbia; Rocky | Caleb Quezon | Understudy/Swing |
+| Frank-N-Furter; Rocky | Boy Radio | Understudy/Swing |
+| Frank-n-Furter; Narrator | Paul Soileau | Understudy/Swing |
+| Janet; Columbia | Larkin Reilly | Understudy/Swing |
+| Swing; Brad; Narrator; Eddie/Dr. Scott | John Yi | Understudy/Swing |
+| Swing; Janet; Magenta | Renée Albulario | Understudy/Swing |
+| Swing; Magenta; Riff Raff | Anania | Understudy/Swing |
+| Swing; Riff Raff; Eddie/Dr. Scott; Brad | Andres Quintero | Understudy/Swing |
 
 ## Cast Replacements
 
 | Character | Performer | Credit |
 | --- | --- | --- |
-| Phantom | Daniel C Levine | Replacement Performer |
-| Phantom | Matthew Morrison | Replacement Performer |
-| Phantom; Magenta | Yassmin Alers | Replacement Performer |
-| Phantom; Magenta | Rosa Curry | Replacement Performer |
-| Phantom; Narrator | Asa Somers | Replacement Performer |
-| Phantom; Riff Raff | Jason Wooten | Replacement Performer |
-| Phantom; Swing | Jim Osorno | Replacement Performer |
-| Swing; Columbia; Janet Weiss | Denise Summerford | Replacement Performer |
+| Phantom; Swing; Janet; Columbia | Tassy Kirbas | Replacement Performer |
+| Swing; Narrator; Brad; Eddie/Dr. Scott; Rocky | Preston Perez | Replacement Performer |
 
 ## Guest Appearances
 
@@ -1092,87 +1112,105 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Conductor | John Korba |
-| Conductor | Henry Aronson, Lon Hoyt |
-| Musical Director | Henry Aronson |
-| New Orchestrations | Doug Katsaros |
+| Associate Conductor | Shannon Ford |
+| Conductor | Jane Cardona |
+| Orchestrations | Kris Kukul |
 | Original Orchestrations | Richard Hartley |
-| Vocal Arrangements | Henry Aronson |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
-| Assistant Choreographer | Angie Schworer |
-| Assistant Director | Jules Ochoa |
-| Choreographer | Jerry Mitchell |
-| Director | Christopher Ashley |
+| Artistic Director, Roundabout Theatre Company | Christopher Ashley |
+| Associate Choreographer | Emily Madigan |
+| Associate Director | Kedian Keohan |
+| Choreography | Ani Taj |
+| Director | Sam Pinkleton |
+| Director of Artistic Producing and Play Development, Roundabout Theatre Company | Abigail Katz, Nicole Tingir MacMillan |
+| Director of Development, Roundabout Theatre Company | Erin Mooney, Kristen Robinson, Lane Hosmer |
+| Director of Marketing, Roundabout Theatre Company | Sandy Block |
+| Founding Director, Roundabout Theatre Company | Gene Feist |
+| Interim Artistic Director, Roundabout Theatre Company | Scott Ellis |
+| Managing Director, Roundabout Theatre Company | Rebecca Habel |
+| Marketing Director | Damien Hewitt, Jessica Ludwig |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
-| Assistant Scenic Designer | Barry Richards, Michael Brown |
-| Associate Lighting Designer | Daniel Ordower, Philip S Rosenberg, Scott Davis |
-| Costume Design | David C Woolard |
-| Lighting Design | Paul Gallo |
-| Make-Up Artist | Milagros Medina Cerdeira |
-| Original Costume Design | Sue Blane |
-| Scenic Design | David Rockwell |
-| Sound Design | Domonic Sack, T Richard Fitzgerald |
-| Wig & Make-Up Design | Tom Watson |
+| Assistant Lighting Designer | Nick Solyom |
+| Associate Costume Designer | Matthew C. Hampton |
+| Associate Hair & Wig Designer | Kim Parker |
+| Associate Hair and Wig Designer | Briana Capo |
+| Associate Lighting Designer | Erica Lauren Maholmes, Oona Curley |
+| Associate Makeup Designer | Veli “Vee” Sadiku |
+| Associate Sound Designer | Caecilia Armstrong |
+| Costume Design | David Israel Reynoso |
+| Hair and Wig Design | Alberto “Albee” Alvarado |
+| Lighting Design | Jane Cox |
+| Makeup Design | Sterling Tull |
+| Sound Design | Brian Ronan |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
-| Producer | Jordan Roth |
+| Co-Producer | Abrams Corr Riemer Productions, David Hsieh/Ira Kleinman, David L. Shapiro, Gina Vernaci, Grove • Reg, Independent Presenters Network, James Jensen, John Gore Organization, Kleinman Entertainment Group/Todd Pines, Ike &amp; Jordan Kier, Mallory Factor &amp; Rupert Gavin, Nick Padgett, Sean Nyberg, Sound Investors, The Shubert Organization, TheatreDreams, Inc., Yuan Yue'er/ATW Culture |
+| Executive Producer, Roundabout Theatre Company | Sydney Beers |
+| Producer | Roundabout Theatre Company, The+Dodgers, Trafalgar Entertainment |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
-| Associate Company Manager | Jackie Newman |
-| Casting | Bernard Telsey |
-| Company Manager | Eric Muratalla, Penelope Daulton |
-| Dance Captain | Mark Price |
-| General Manager | David W. Caldwell, Richard Frankel Productions |
-| General Press Representative | The Jacksina Company, Inc. |
-| Music Preparation | Emily Grishman Music Preparation |
-| Musical Coordinator | John Miller |
-| Press Representative | Heather Prince, Judy Jacksina, Laura Williams |
-| Production Stage Manager | Brian Meister, David Hyslop |
-| Promotions | Leanne Schanzer Promotions |
-| Promotions/Marketing | TMG - The Marketing Group |
-| Stage Manager | Brendan Smith, Marisha Ploski |
-| Technical Supervisor | Peter Fulbright, Tech Production Services, Inc. |
+| Advertising | SpotCo |
+| Assistant Company Manager | David Rhea, Devin Ramirez |
+| Assistant Stage Manager | Ryan Patrick Kane |
+| Associate Company Manager | Rachel Roberson |
+| Casting | Carrie Gardner, Stephen Kopel |
+| Company Manager | Andy Lieberman |
+| Dance Captain | Renée Albulario |
+| General Manager | Dana Sherman, Dodger Management Group, Jessica Niebanck |
+| General Press Representative | Polk &amp; Co. |
+| Press Representative | Alana Karpoff, Chaliece Dillon, Jessica Johnson, Matt Polk, Molly Higgins, Niamh McCarthy |
+| Production Manager | Hudson Theatrical Associates |
+| Production Photographer | Joan Marcus |
+| Production Properties Supervision | Addison Heeren |
+| Production Stage Manager | Bryan Bauer |
+| Production Supervisor | Neil A Mazzella |
+| Stage Manager | Shelley Miles |
 
 ## Orchestra
 
 | Role | Person |
 | --- | --- |
-| Drums | Clint de Ganon |
-| Electric Bass | Irio O'Farrill Jr. |
-| Guitar | John Benthal |
-| Keyboard | Henry Aronson |
+| Bass | Winston Roye |
+| Drums | Shannon Ford |
+| Guitars | Nate Brown |
+| Keyboard | Jane Cardona |
+| Keyboard Programmer | Randy Cohen Keyboards |
+| Saxophones | Lynn Ligammari |
 
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
+| Additional Social Media Strategy and Content | Austin Spero |
+| Associate Music Coordinator | Anja Wood |
 | Book | Richard O'Brien |
-| Flying Effects | Antigravity, Inc. |
-| Licensor | The Rocky Horror Company Ltd. |
+| Chief Advancement Officer, Roundabout Theatre Company | Christopher Nave |
+| Intimacy Coordinator | Ann James |
 | Lyrics | Richard O'Brien |
 | Music | Richard O'Brien |
-| Photographer | Carol Rosegg, Joseph Cultice |
-| Produced by Arrangement with The Rocky Horror Company Ltd. | Christopher Malcolm, Howard Panter, Richard O'Brien |
-| Rehearsal Pianist | John Korba, Lon Hoyt |
-| Sets and Effects | Showmotion, Inc. |
-| Synthesizer | John Korba |
-| Synthesizer Programming | Henry Aronson |
-| Video Design | batwin + robin productions |
+| Music Coordinator | Michael Aarons, M² Music |
+| Music Copying | Anixter Rice Music Services, Danielle Gimbal, Richard Rockage, Russ Anixter |
+| Music Direction | Kris Kukul |
+| President/CEO, Roundabout Theatre Company, in memoriam | Todd Haimes |
+| Produced in association with | The+Dodgers, Trafalgar Entertainment |
+| Production Videographers | Super Awesome Friends |
+| Set Design | dots |
+| Social Media & Web Manager | Jenna Craig |
+| Social Media Strategy & Content | Austin Spero |
 
 ## Box Office
 

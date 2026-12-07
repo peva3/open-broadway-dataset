@@ -303,7 +303,7 @@ people:
       person_id: "ibdbp-bltcommunicationsinc"
     - role: "Casting"
       name: "Jim Carnahan Casting"
-      person_id: "ibdbp-jimcarnahancasting"
+      person_id: "pbp-jimcarnahancasting"
   orchestra:
     - instrument: "producer (chairman, the shubert organization)"
       performer: "Philip J Smith"

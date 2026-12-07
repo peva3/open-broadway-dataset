@@ -30,326 +30,300 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Tommy"
-      performer: "Michael Cerveris"
-      person_id: "78530"
+    - character: "Tommy Walker"
+      performer: "Ali Louis Bourzgui"
+      person_id: "pbp-alilouisbourzgui"
       billing: null
       start: null
       end: null
       note: null
-    - character: "Unnamed role"
-      performer: "Peter Ermides"
-      person_id: "pbp-peterermides"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Tommy, Age 4 [Alternate]"
-      performer: "Crysta Macalush"
-      person_id: "20068"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Emily Hart"
-      person_id: "pbp-emilyhart"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Kimberly Hannon"
-      person_id: "pbp-kimberlyhannon"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Tommy, Age 4 [Alternate]"
-      performer: "Carly Jane Steinborn"
-      person_id: "14579"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Tommy, Age 10"
-      performer: "Buddy Smith"
-      person_id: "13443"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Michael Zeidman"
-      person_id: "pbp-michaelzeidman"
+    - character: "Mrs. Walker"
+      performer: "Alison Luff"
+      person_id: "3599"
       billing: null
       start: null
       end: null
       note: null
     - character: "Captain Walker"
-      performer: "Jonathan Dokuchitz"
-      person_id: "59120"
+      performer: "Adam Jacobs"
+      person_id: "790"
       billing: null
       start: null
       end: null
       note: null
-    - character: "Unnamed role"
-      performer: "J Mark McVey"
-      person_id: "49626"
+    - character: "Uncle Ernie"
+      performer: "John Ambrosino"
+      person_id: "pbp-johnambrosino"
       billing: null
       start: null
       end: null
       note: null
     - character: "Cousin Kevin"
-      performer: "Anthony Barrile"
-      person_id: "6125"
+      performer: "Bobby Conte"
+      person_id: "pbp-bobbyconte"
       billing: null
       start: null
       end: null
       note: null
-    - character: "Uncle Ernie"
-      performer: "Paul Kandel"
-      person_id: "87741"
+    - character: "Acid Queen; Data Analyst"
+      performer: "Christina Sajous"
+      person_id: "17877"
       billing: null
       start: null
       end: null
       note: null
-    - character: "Mrs. Walker"
-      performer: "Marcia Mitzman"
-      person_id: "pbp-marciamitzman"
+    - character: "Sally Simpson; Ensemble"
+      performer: "Haley Gustafson"
+      person_id: "pbp-haleygustafson"
       billing: null
       start: null
       end: null
       note: null
-    - character: "Unnamed role"
-      performer: "Jessica Molaskey"
-      person_id: "55184"
+    - character: "Allied Soldier; Kevin's Father; 2nd Pinball Lad; Ensemble"
+      performer: "Jeremiah Alsop"
+      person_id: "pbp-jeremiahalsop"
       billing: null
       start: null
       end: null
       note: null
-    - character: "Unnamed role"
-      performer: "Laura Dean"
-      person_id: "64887"
+    - character: "Ensemble"
+      performer: "Ronnie S. Bowman Jr."
+      person_id: "pbp-ronniesbowmanjr"
       billing: null
       start: null
       end: null
       note: null
-    - character: "Unnamed role"
-      performer: "Christy Tarr"
-      person_id: "18189"
+    - character: "Minister; Ensemble"
+      performer: "Mike Cannon"
+      person_id: "79575"
       billing: null
       start: null
       end: null
       note: null
-    - character: "The Gypsy"
-      performer: "Cheryl Freeman"
-      person_id: "17500"
+    - character: "Commanding Officer; News Vendor; D.J.; Ensemble"
+      performer: "Tyler James Eisenreich"
+      person_id: "pbp-tylerjameseisenreich"
       billing: null
       start: null
       end: null
       note: null
-    - character: "Allied Solder #2; Ensemble; Local Lad; Security Guard"
-      performer: "Michael Arnold"
-      person_id: "78423"
+    - character: "Judge; Hawker; Specialist; Ensemble"
+      performer: "Sheldon Henry"
+      person_id: "99681"
       billing: null
       start: null
       end: null
       note: null
-    - character: "Ensemble; Minister; Mr. Simpson"
-      performer: "Bill Buell"
-      person_id: "11058"
+    - character: "Nurse; Minister's Wife; Ensemble"
+      performer: "Aliah James"
+      person_id: "pbp-aliahjames"
       billing: null
       start: null
       end: null
       note: null
-    - character: "Ensemble; Kevin's Mother; Local Lass"
-      performer: "Maria Calabrese"
-      person_id: "73060"
+    - character: "Chief Resident; Camera Operator; Ensemble"
+      performer: "Tassy Kirbas"
+      person_id: "pbp-tassykirbas"
       billing: null
       start: null
       end: null
       note: null
-    - character: "Ensemble; Local Lass"
-      performer: "Tracy Nicole Chapman"
-      person_id: "106083"
+    - character: "Nurse; Kevin's Mother; Psychiatrist; Camera Operator; Ensemble"
+      performer: "Lily Kren"
+      person_id: "pbp-lilykren"
       billing: null
       start: null
       end: null
       note: null
-    - character: "Ensemble; Local Lad; Security Guard"
-      performer: "Paul Dobie"
-      person_id: "87560"
+    - character: "Tommy, Age 10"
+      performer: "Quinten Kusheba"
+      person_id: "pbp-quintenkusheba"
       billing: null
       start: null
       end: null
       note: null
-    - character: "D.J.; Ensemble; Judge; Kevin's Father; News Vendor"
-      performer: "Tom Flynn"
-      person_id: "105392"
+    - character: "Tommy, Age 10"
+      performer: "Reese Levine"
+      person_id: "pbp-reeselevine"
       billing: null
       start: null
       end: null
       note: null
-    - character: "Ensemble; Minister's Wife"
-      performer: "Jody Gelb"
-      person_id: "56203"
+    - character: "Lover; Psychiatrist's Assistant; Reporter; Mr. Simpson; Ensemble"
+      performer: "Nathan Lucrezio"
+      person_id: "83933"
       billing: null
       start: null
       end: null
       note: null
-    - character: "2nd Pinball Lad; Ensemble; Local Lad; Security Guard"
-      performer: "Christian Hoff"
-      person_id: "17823"
+    - character: "Head Nurse; Managing Director; Ensemble"
+      performer: "Alexandra Matteo"
+      person_id: "pbp-alexandramatteo"
       billing: null
       start: null
       end: null
       note: null
-    - character: "1st Pinball Lad; Allied Solder #1; Ensemble; Local Lad; Security Guard"
-      performer: "Donnie Kehr"
-      person_id: "24494"
+    - character: "First Officer; 1st Pinball Lad; Ensemble"
+      performer: "Mark Mitrano"
+      person_id: "pbp-markmitrano"
       billing: null
       start: null
       end: null
       note: null
-    - character: "Ensemble; Local Lass; Mrs. Simpson"
-      performer: "Pam Klinger"
-      person_id: "86596"
+    - character: "Bartender; Camera Operator; Ensemble"
+      performer: "Reagan Pender"
+      person_id: "pbp-reaganpender"
       billing: null
       start: null
       end: null
       note: null
-    - character: "Ensemble; Local Lass; Nurse"
-      performer: "Lisa Leguillou"
-      person_id: "68013"
+    - character: "Tommy, Age 4"
+      performer: "Cecilia Ann Popp"
+      person_id: "pbp-ceciliaannpopp"
       billing: null
       start: null
       end: null
       note: null
-    - character: "Ensemble; Specialist"
-      performer: "Norm Lewis"
-      person_id: "85263"
+    - character: "Allied Soldier; Harmonica Player; Ensemble"
+      performer: "Daniel Quadrino"
+      person_id: "21043"
       billing: null
       start: null
       end: null
       note: null
-    - character: "Ensemble; Hawker; Local Lad; Officer #1; Security Guard"
-      performer: "Michael McElroy"
-      person_id: "78963"
+    - character: "Tommy, Age 4"
+      performer: "Olive Ross-Kline"
+      person_id: "pbp-oliverosskline"
       billing: null
       start: null
       end: null
       note: null
-    - character: "Ensemble; Harmonica Player; Lover"
-      performer: "Lee Morgan"
-      person_id: "65683"
+    - character: "Nurse; Mrs. Simpson; Ensemble"
+      performer: "Jenna Nicole Schoen"
+      person_id: "pbp-jennanicoleschoen"
       billing: null
       start: null
       end: null
       note: null
-    - character: "Ensemble; Local Lass; Specialist's Assistant"
-      performer: "Alice Ripley"
-      person_id: "3444"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble; Local Lass; Sally Simpson"
-      performer: "Sherie Rene Scott"
-      person_id: "99772"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble; Local Lad; Officer #2; Security Guard"
-      performer: "Timothy Warmen"
-      person_id: "105114"
+    - character: "Allied Soldier; Ensemble"
+      performer: "Andrew Tufano"
+      person_id: "pbp-andrewtufano"
       billing: null
       start: null
       end: null
       note: null
   understudies:
+    - character: "Swing; Mrs. Walker; Acid Queen; Data Analyst; Mrs. Simpson"
+      performer: "Afra Hines"
+      person_id: "1255"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Captain Walker; Minister/Lover; Lad 1; Lad 2"
+      performer: "David Paul Kidder"
+      person_id: "pbp-davidpaulkidder"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Hawker/Specialist; Lad 2"
+      performer: "Brett Michael Lockley"
+      person_id: "pbp-brettmichaellockley"
+      covers: null
+      start: null
+      end: null
     - character: "Swing"
-      performer: "Victoria Lecta Cave"
-      person_id: "107293"
+      performer: "Dee Tomasetta"
+      person_id: "pbp-deetomasetta"
       covers: null
       start: null
       end: null
-    - character: "Swing; Cousin Kevin; Tommy"
-      performer: "Romain Frugé"
-      person_id: "95568"
+    - character: "Cousin Kevin"
+      performer: "Jeremiah Alsop"
+      person_id: "pbp-jeremiahalsop"
       covers: null
       start: null
       end: null
-    - character: "Swing; Captain Walker"
-      performer: "Todd Hunter"
-      person_id: "105232"
-      covers: null
-      start: null
-      end: null
-    - character: "Swing; The Gypsy"
-      performer: "Tracey Langran"
-      person_id: "106047"
-      covers: null
-      start: null
-      end: null
-    - character: "Uncle Ernie"
-      performer: "Bill Buell"
-      person_id: "11058"
-      covers: null
-      start: null
-      end: null
-    - character: "The Gypsy"
-      performer: "Tracy Nicole Chapman"
-      person_id: "106083"
+    - character: "Hawker/Specialist"
+      performer: "Ronnie S. Bowman Jr."
+      person_id: "pbp-ronniesbowmanjr"
       covers: null
       start: null
       end: null
     - character: "Captain Walker"
-      performer: "Paul Dobie"
-      person_id: "87560"
+      performer: "Mike Cannon"
+      person_id: "79575"
       covers: null
       start: null
       end: null
-    - character: "Uncle Ernie"
-      performer: "Tom Flynn"
-      person_id: "105392"
-      covers: null
-      start: null
-      end: null
-    - character: "Mrs. Walker"
-      performer: "Jody Gelb"
-      person_id: "56203"
-      covers: null
-      start: null
-      end: null
-    - character: "Cousin Kevin; Tommy"
-      performer: "Donnie Kehr"
-      person_id: "24494"
-      covers: null
-      start: null
-      end: null
-    - character: "Mrs. Walker"
-      performer: "Pam Klinger"
-      person_id: "86596"
-      covers: null
-      start: null
-      end: null
-    - character: "Mrs. Walker"
-      performer: "Alice Ripley"
-      person_id: "3444"
-      covers: null
-      start: null
-      end: null
-    - character: "Tommy, Age 10"
-      performer: "Ari Vernon"
-      person_id: "6518"
+    - character: "Tommy; Lad 1"
+      performer: "Tyler James Eisenreich"
+      person_id: "pbp-tylerjameseisenreich"
       covers: null
       start: null
       end: null
     - character: "Captain Walker"
-      performer: "Timothy Warmen"
-      person_id: "105114"
+      performer: "Sheldon Henry"
+      person_id: "99681"
+      covers: null
+      start: null
+      end: null
+    - character: "Mrs. Walker"
+      performer: "Aliah James"
+      person_id: "pbp-aliahjames"
+      covers: null
+      start: null
+      end: null
+    - character: "Acid Queen"
+      performer: "Tassy Kirbas"
+      person_id: "pbp-tassykirbas"
+      covers: null
+      start: null
+      end: null
+    - character: "Data Analyst; Mrs. Simpson"
+      performer: "Lily Kren"
+      person_id: "pbp-lilykren"
+      covers: null
+      start: null
+      end: null
+    - character: "Uncle Ernie"
+      performer: "Nathan Lucrezio"
+      person_id: "83933"
+      covers: null
+      start: null
+      end: null
+    - character: "Sally Simpson"
+      performer: "Alexandra Matteo"
+      person_id: "pbp-alexandramatteo"
+      covers: null
+      start: null
+      end: null
+    - character: "Tommy; Cousin Kevin"
+      performer: "Mark Mitrano"
+      person_id: "pbp-markmitrano"
+      covers: null
+      start: null
+      end: null
+    - character: "Uncle Ernie"
+      performer: "Reagan Pender"
+      person_id: "pbp-reaganpender"
+      covers: null
+      start: null
+      end: null
+    - character: "Tommy; Cousin Kevin"
+      performer: "Daniel Quadrino"
+      person_id: "21043"
+      covers: null
+      start: null
+      end: null
+    - character: "Mrs. Walker; Sally Simpson"
+      performer: "Jenna Nicole Schoen"
+      person_id: "pbp-jennanicoleschoen"
+      covers: null
+      start: null
+      end: null
+    - character: "Minister/Lover"
+      performer: "Andrew Tufano"
+      person_id: "pbp-andrewtufano"
       covers: null
       start: null
       end: null
@@ -357,396 +331,384 @@ people:
   standbys: []
   creative:
     - department: "music"
-      role: "Musical Director"
-      name: "Joseph Church"
-      person_id: "59488"
-    - department: "music"
       role: "Conductor"
-      name: "Joseph Church"
-      person_id: "59488"
+      name: "Rick Fox"
+      person_id: "93321"
     - department: "music"
       role: "Associate Conductor"
-      name: "Jeanine Tesori"
-      person_id: "53921"
+      name: "Kevin Ramessar"
+      person_id: "pbp-kevinramessar"
     - department: "music"
-      role: "Associate Conductor"
-      name: "Jan Rosenberg"
-      person_id: "52429"
+      role: "Assistant Conductor"
+      name: "Amanda Morton"
+      person_id: "pbp-amandamorton"
     - department: "music"
-      role: "Associate Conductor"
-      name: "Henry Aronson"
-      person_id: "45987"
+      role: "Music Director"
+      name: "Rick Fox"
+      person_id: "93321"
     - department: "music"
-      role: "Associate Conductor"
-      name: "Mick Rossi"
-      person_id: "79473"
+      role: "Additional Orchestrations"
+      name: "Rick Fox"
+      person_id: "93321"
     - department: "music"
-      role: "Music Orchestrator"
+      role: "Orchestrations"
       name: "Steve Margoshes"
       person_id: "101546"
-    - department: "music"
-      role: "Musical Supervisor"
-      name: "Joseph Church"
-      person_id: "59488"
     - department: "direction"
       role: "Director"
       name: "Des McAnuff"
       person_id: "23162"
     - department: "direction"
       role: "Choreographer"
-      name: "Wayne Cilento"
-      person_id: "109592"
+      name: "Lorin Latarro"
+      person_id: "68668"
     - department: "direction"
-      role: "Assistant to the Choreographer"
-      name: "Lisa Mordente"
-      person_id: "68034"
+      role: "Associate Director"
+      name: "Michael Bello"
+      person_id: "pbp-michaelbello"
     - department: "direction"
-      role: "Assistant Director"
-      name: "Michael Wilson"
-      person_id: "79298"
+      role: "Associate Choreographer"
+      name: "Dee Tomasetta"
+      person_id: "pbp-deetomasetta"
     - department: "direction"
-      role: "Assistant Director"
-      name: "Lisa Portes"
-      person_id: "pbp-lisaportes"
+      role: "Assistant Choreographer"
+      name: "Sarah Parker"
+      person_id: "pbp-sarahparker"
+    - department: "direction"
+      role: "Fight Director"
+      name: "Steve Rankin"
+      person_id: "101574"
     - department: "design"
       role: "Scenic Design"
-      name: "John Arnone"
-      person_id: "56788"
+      name: "David Korins"
+      person_id: "21926"
     - department: "design"
       role: "Costume Design"
-      name: "David C Woolard"
-      person_id: "21586"
+      name: "Sarafina Bush"
+      person_id: "pbp-sarafinabush"
     - department: "design"
       role: "Lighting Design"
-      name: "Chris Parry"
-      person_id: "17754"
-    - department: "design"
-      role: "Sound Design"
-      name: "Steve Canyon Kennedy"
-      person_id: "101493"
+      name: "Amanda Zieve"
+      person_id: "4210"
     - department: "design"
       role: "Projection Design"
-      name: "Wendall K Harrington"
-      person_id: "109666"
+      name: "Peter Nigrini"
+      person_id: "89359"
     - department: "design"
-      role: "Projection Graphics"
-      name: "Eriksson Design, Inc"
-      person_id: "pbp-erikssondesigninc"
+      role: "Sound Design"
+      name: "Gareth Owen"
+      person_id: "37598"
     - department: "design"
-      role: "Projection Photography"
-      name: "Jock Pottle"
-      person_id: "56180"
+      role: "Wig and Hair Design"
+      name: "Charles G LaPointe"
+      person_id: "16325"
     - department: "design"
-      role: "Projection Photography"
-      name: "Peter Cunningham"
-      person_id: "89088"
+      role: "Associate Scenic Designer"
+      name: "Justin West"
+      person_id: "pbp-justinwest"
     - department: "design"
-      role: "Projection Production Coordinator"
-      name: "Sage Marie Carter"
-      person_id: "97810"
+      role: "Assistant Scenic Designer"
+      name: "Richie Ouellette"
+      person_id: "pbp-richieouellette"
     - department: "design"
-      role: "Hair Design"
-      name: "David H Lawrence"
-      person_id: "21808"
+      role: "Associate Costume Designer"
+      name: "Courtney Irizarry"
+      person_id: "pbp-courtneyirizarry"
     - department: "design"
-      role: "Associate Sound Design"
-      name: "Jon Weston"
-      person_id: "59075"
+      role: "Associate Costume Designer"
+      name: "Amanda Jenks"
+      person_id: "pbp-amandajenks"
     - department: "design"
-      role: "Associate Projection Design"
-      name: "Bo G Eriksson"
-      person_id: "11910"
+      role: "Assistant Costume Designer"
+      name: "Haley Tynes"
+      person_id: "pbp-haleytynes"
     - department: "design"
-      role: "Assistant Lighting Design"
-      name: "Jeffrey Whitsett"
-      person_id: "54368"
+      role: "Assistant Costume Designer"
+      name: "Martín Lara Avila"
+      person_id: "pbp-martinlaraavila"
     - department: "design"
-      role: "Assistant Lighting Design"
-      name: "Katy Orrick"
-      person_id: "62796"
+      role: "Associate Lighting Designer"
+      name: "Brandon Rosen"
+      person_id: "pbp-brandonrosen"
     - department: "design"
-      role: "Second Assistant Lighting Designer"
-      name: "Tim Becker"
-      person_id: "104921"
+      role: "Assistant Lighting Designer"
+      name: "McKenna Ebert"
+      person_id: "pbp-mckennaebert"
+    - department: "design"
+      role: "Associate Projection Designer"
+      name: "Lacey Erb"
+      person_id: "pbp-laceyerb"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Matt Peploe"
+      person_id: "pbp-mattpeploe"
+    - department: "design"
+      role: "Associate Hair & Wig Designer"
+      name: "Rachael Geier"
+      person_id: "pbp-rachaelgeier"
   producers:
-    - role: "Executive Producer"
-      name: "David, Strong, Warner, Inc."
-      person_id: "pbp-davidstrongwarnerinc"
-    - role: "Executive Producer"
-      name: "Scott Zeiger"
-      person_id: "99091"
-    - role: "Executive Producer"
-      name: "Gary Gunas"
-      person_id: "37708"
     - role: "Producer"
-      name: "PACE Theatrical Group, Inc."
-      person_id: "pbp-pacetheatricalgroupinc"
+      name: "Stephen Gabriel"
+      person_id: "pbp-stephengabriel"
     - role: "Producer"
-      name: "The+Dodgers"
-      person_id: "103739"
-    - role: "Producer"
-      name: "Kardana Productions"
-      person_id: "61744"
-    - role: "Producer, Kardana Productions"
-      name: "John N. Hart Jr."
-      person_id: "58220"
-    - role: "Producer"
-      name: "The John F. Kennedy Center for the Performing Arts"
-      person_id: "pbp-thejohnfkennedycenterfortheperformingarts"
+      name: "Ira Pittelman"
+      person_id: "48369"
+    - role: "Co-Producer"
+      name: "Sue Gilad &amp; Larry Rogowsky"
+      person_id: "pbp-suegiladamplarryrogowsky"
+    - role: "Co-Producer"
+      name: "Maggio • Abrams"
+      person_id: "pbp-maggioabrams"
+    - role: "Co-Producer"
+      name: "Tom Tuft and Glenn Fuhrman"
+      person_id: "pbp-tomtuftandglennfuhrman"
+    - role: "Co-Producer"
+      name: "Batman Harris/Elliott Cornelious"
+      person_id: "pbp-batmanharriselliottcornelious"
+    - role: "Co-Producer"
+      name: "Laura Matalon/Spencer Waller"
+      person_id: "pbp-lauramatalonspencerwaller"
+    - role: "Co-Producer"
+      name: "Richard Winkler"
+      person_id: "93268"
+    - role: "Co-Producer"
+      name: "Sheldon Stone"
+      person_id: "pbp-sheldonstone"
+    - role: "Co-Producer"
+      name: "Firemused Productions/Stone Arch Theatricals"
+      person_id: "pbp-firemusedproductionsstonearchtheatricals"
+    - role: "Co-Producer"
+      name: "LeonoffFedermanWolofsky Productions/Koenigsberg Batchelder"
+      person_id: "pbp-leonofffedermanwolofskyproductionskoenigsbergbatchelder"
+    - role: "Co-Producer"
+      name: "Roy Putrino/Narang Moran"
+      person_id: "pbp-royputrinonarangmoran"
+    - role: "Co-Producer"
+      name: "Rich Martino"
+      person_id: "pbp-richmartino"
+    - role: "Co-Producer"
+      name: "Aged In Wood/Lee • Sachs"
+      person_id: "pbp-agedinwoodleesachs"
+    - role: "Co-Producer"
+      name: "Paul and Margaret Liljenquist"
+      person_id: "pbp-paulandmargaretliljenquist"
+    - role: "Co-Producer"
+      name: "R and R Productions"
+      person_id: "pbp-randrproductions"
+    - role: "Co-Producer"
+      name: "Marla McNally Phillips"
+      person_id: "pbp-marlamcnallyphillips"
+    - role: "Co-Producer"
+      name: "Merrie Robin"
+      person_id: "pbp-merrierobin"
+    - role: "Co-Producer"
+      name: "O’Neill Snow"
+      person_id: "pbp-oneillsnow"
+    - role: "Co-Producer"
+      name: "Work Light Productions"
+      person_id: "pbp-worklightproductions"
+    - role: "Co-Producer"
+      name: "Nederlander Presentations Inc"
+      person_id: "84078"
+    - role: "Co-Producer"
+      name: "Independent Presenters Network"
+      person_id: "pbp-independentpresentersnetwork"
+    - role: "Co-Producer"
+      name: "John Gore Organization"
+      person_id: "pbp-johngoreorganization"
+    - role: "Co-Producer"
+      name: "Palomino Performing Arts"
+      person_id: "pbp-palominoperformingarts"
+    - role: "Co-Producer"
+      name: "Wavelength Productions"
+      person_id: "pbp-wavelengthproductions"
+    - role: "Co-Producer"
+      name: "Robert Nederlander, Jr."
+      person_id: "pbp-robertnederlanderjr"
+    - role: "Co-Producer"
+      name: "Botwin Ignal Dawson"
+      person_id: "pbp-botwinignaldawson"
+    - role: "Co-Producer"
+      name: "Jamie deRoy"
+      person_id: "52368"
+    - role: "Co-Producer"
+      name: "Betsy Dollinger"
+      person_id: "pbp-betsydollinger"
+    - role: "Co-Producer"
+      name: "Stacey Woolf Feinberg"
+      person_id: "pbp-staceywoolffeinberg"
+    - role: "Co-Producer"
+      name: "Gold Weinstein"
+      person_id: "pbp-goldweinstein"
+    - role: "Co-Producer"
+      name: "Tyce Green"
+      person_id: "pbp-tycegreen"
+    - role: "Co-Producer"
+      name: "Jenen/Rubin"
+      person_id: "pbp-jenenrubin"
+    - role: "Co-Producer"
+      name: "Jim Kierstead"
+      person_id: "pbp-jimkierstead"
+    - role: "Co-Producer"
+      name: "Marco Santarelli"
+      person_id: "pbp-marcosantarelli"
+    - role: "Co-Producer"
+      name: "Nancy Timmers"
+      person_id: "pbp-nancytimmers"
+    - role: "Co-Producer"
+      name: "Thomas B. McGrath"
+      person_id: "pbp-thomasbmcgrath"
+    - role: "Co-Producer"
+      name: "Olympus Theatricals"
+      person_id: "86056"
+    - role: "Co-Producer"
+      name: "The Goodman Theatre"
+      person_id: "pbp-thegoodmantheatre"
     - role: "Original Producer"
-      name: "LaJolla Playhouse"
-      person_id: "64469"
+      name: "The Goodman Theatre"
+      person_id: "pbp-thegoodmantheatre"
   crew:
-    - role: "Musical Coordinator"
-      name: "John Miller"
-      person_id: "58164"
-    - role: "Music Preparation"
-      name: "Donald Oliver"
-      person_id: "24345"
-    - role: "Music Preparation"
-      name: "Evan Morris"
-      person_id: "pbp-evanmorris"
-    - role: "Music Preparation"
-      name: "Chelsea Music Services, Inc."
-      person_id: "pbp-chelseamusicservicesinc"
-    - role: "Synthesizer Programmer"
-      name: "Ted Baker"
-      person_id: "103173"
-    - role: "Company Manager"
-      name: "Sandra Carlson"
-      person_id: "98469"
-    - role: "Advertising"
-      name: "Serino Coyne"
-      person_id: "pbp-serinocoyne"
-    - role: "Assistant to Mr. Arnone"
-      name: "Paul Kelly"
-      person_id: "87745"
-    - role: "Assistant to Mr. Arnone"
-      name: "David Gallo"
-      person_id: "21753"
-    - role: "Assistant to Mr. Woolard"
-      name: "Kim Krumm Sorenson"
-      person_id: "pbp-kimkrummsorenson"
-    - role: "Assistant to Mr. Woolard"
-      name: "Daniele Hollywood"
-      person_id: "21107"
-    - role: "Assistant to Mr. Lawrence"
-      name: "Linda Rice"
-      person_id: "67813"
-    - role: "Production Stage Manager"
-      name: "Frank Hartenstein"
-      person_id: "35543"
-    - role: "Stage Manager"
-      name: "Karen Armstrong"
-      person_id: "61756"
-    - role: "Assistant Stage Manager"
-      name: "Kelly A Martindale"
-      person_id: "63068"
-    - role: "Assistant Stage Manager"
-      name: "Jill Larmett"
-      person_id: "pbp-jilllarmett"
-    - role: "Technical Supervisor"
-      name: "Gene O'Donovan"
-      person_id: "38003"
-    - role: "Technical Supervisor"
-      name: "Neil A Mazzella"
-      person_id: "84093"
-    - role: "Casting (L.A.)"
-      name: "Mary Margiotta"
-      person_id: "pbp-marymargiotta"
-    - role: "Casting (L.A.)"
-      name: "Brian Chavanne"
-      person_id: "pbp-brianchavanne"
-    - role: "Casting (NY)"
-      name: "Hughes / Moss Casting"
-      person_id: "pbp-hughesmosscasting"
+    - role: "Music Preparation Services/Music Copying"
+      name: "Anixter Rice Music Services"
+      person_id: "pbp-anixterricemusicservices"
+    - role: "Music Preparation Services/Music Copying"
+      name: "Russ Anixter"
+      person_id: "pbp-russanixter"
+    - role: "Casting"
+      name: "The TRC Company"
+      person_id: "pbp-thetrccompany"
+    - role: "Casting"
+      name: "Merri Sugarman"
+      person_id: "78282"
+    - role: "Additional Chicago Casting"
+      name: "Lauren Port"
+      person_id: "pbp-laurenport"
+    - role: "Additional Chicago Casting"
+      name: "Rachael Jimenez"
+      person_id: "pbp-rachaeljimenez"
     - role: "Dance Captain"
-      name: "Lisa Leguillou"
-      person_id: "68013"
+      name: "Dee Tomasetta"
+      person_id: "pbp-deetomasetta"
+    - role: "Assistant Dance Captain"
+      name: "Nathan Lucrezio"
+      person_id: "83933"
+    - role: "Production Manager"
+      name: "Rhys Williams"
+      person_id: "92400"
+    - role: "Production Stage Manager"
+      name: "Tripp Phillips"
+      person_id: "106182"
+    - role: "Stage Manager"
+      name: "Jason Hindelang"
+      person_id: "53129"
+    - role: "Assistant Stage Manager"
+      name: "Rebecca Azenberg"
+      person_id: "pbp-rebeccaazenberg"
+    - role: "Production Props Supervisor"
+      name: "Emiliano Pares"
+      person_id: "pbp-emilianopares"
+    - role: "Fight Captain"
+      name: "Jeremiah Alsop"
+      person_id: "pbp-jeremiahalsop"
     - role: "Dialect Coach"
-      name: "Elizabeth Smith"
-      person_id: "29754"
+      name: "Charley Layton"
+      person_id: "pbp-charleylayton"
+    - role: "Vocal Coach"
+      name: "Katie Agresta"
+      person_id: "pbp-katieagresta"
     - role: "General Manager"
-      name: "David, Strong, Warner, Inc."
-      person_id: "pbp-davidstrongwarnerinc"
-    - role: "Press Representative"
+      name: "Bespoke Theatricals"
+      person_id: "10137"
+    - role: "Associate General Manager"
+      name: "Michael Demniak"
+      person_id: "pbp-michaeldemniak"
+    - role: "Assistant General Manager"
+      name: "Kerrick Dougherty"
+      person_id: "pbp-kerrickdougherty"
+    - role: "Company Manager"
+      name: "Claire Manning"
+      person_id: "pbp-clairemanning"
+    - role: "Associate Company Manager"
+      name: "Ben Otten"
+      person_id: "pbp-benotten"
+    - role: "General Press Representative"
       name: "Aperture Public Relations"
       person_id: "pbp-aperturepublicrelations"
-    - role: "Marketing Consultant"
-      name: "Margery Singer"
-      person_id: "72795"
-    - role: "Assistant Company Manager"
-      name: "Karl Baudendistel"
-      person_id: "61878"
-    - role: "Production Stage Manager"
-      name: "Karen Armstrong"
-      person_id: "61756"
-    - role: "Stage Manager"
-      name: "Dan Hild"
-      person_id: "20662"
-    - role: "Assistant Stage Manager"
-      name: "Donna A Drake"
-      person_id: "24428"
-    - role: "Assistant Dance Captain"
-      name: "Joyce Chittick"
-      person_id: "60497"
-    - role: "Assistant Company Manager"
-      name: "Joshua Rosenblum"
-      person_id: "60370"
+    - role: "Press Representative"
+      name: "Adrian Bryan Brown"
+      person_id: "1156"
+    - role: "Press Representative"
+      name: "Susanne Tighe"
+      person_id: "102256"
+    - role: "Press Representative"
+      name: "Faith Maciolek"
+      person_id: "pbp-faithmaciolek"
+    - role: "Advertising & Marketing"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
+    - role: "Digital Marketing"
+      name: "Marathon Digital"
+      person_id: "pbp-marathondigital"
+    - role: "Production Photographer"
+      name: "Matthew Murphy"
+      person_id: "pbp-matthewmurphy"
+    - role: "Production Photographer"
+      name: "Evan Zimmerman"
+      person_id: "pbp-evanzimmerman"
   orchestra:
-    - instrument: "Keyboards"
-      performer: "Henry Aronson"
-      person_id: "45987"
+    - instrument: "Keyboard 2"
+      performer: "Rick Fox"
+      person_id: "93321"
       chair: null
-    - instrument: "Keyboards"
-      performer: "Mick Rossi"
-      person_id: "79473"
+    - instrument: "Guitar 1"
+      performer: "Kevin Ramessar"
+      person_id: "pbp-kevinramessar"
       chair: null
-    - instrument: "Bass"
-      performer: "Steve Gelfand"
-      person_id: "101516"
+    - instrument: "Keyboard 3"
+      performer: "Amanda Morton"
+      person_id: "pbp-amandamorton"
       chair: null
-    - instrument: "Bass"
-      performer: "David Kuhn"
-      person_id: "21939"
+    - instrument: "French Horn"
+      performer: "Priscilla Rinehart"
+      person_id: "pbp-priscillarinehart"
       chair: null
-    - instrument: "Cello"
-      performer: "Maria Kitsopoulous"
-      person_id: "73103"
+    - instrument: "Percussion"
+      performer: "Javier Diaz"
+      person_id: "53220"
       chair: null
     - instrument: "Drums"
-      performer: "Luther Rix"
-      person_id: "70257"
+      performer: "Jim Widlowski"
+      person_id: "pbp-jimwidlowski"
       chair: null
-    - instrument: "French Horn"
-      performer: "Kaitilin Mahoney"
-      person_id: "61698"
+    - instrument: "Keyboard 1"
+      performer: "Mark Berman"
+      person_id: "74582"
       chair: null
-    - instrument: "French Horn"
-      performer: "Alexandra Cook"
-      person_id: "pbp-alexandracook"
-      chair: null
-    - instrument: "Guitars"
+    - instrument: "Guitar 2"
       performer: "Kevin Kuhn"
       person_id: "63658"
       chair: null
-    - instrument: "Guitars"
-      performer: "John Putnam"
-      person_id: "58368"
+    - instrument: "Bass/House Contractor"
+      performer: "Irio O'Farrill"
+      person_id: "pbp-irioofarrill"
       chair: null
-    - instrument: "Keyboards"
-      performer: "Ted Baker"
-      person_id: "103173"
+    - instrument: "Keyboards Programmer"
+      performer: "Randy Cohen"
+      person_id: "91355"
       chair: null
-    - instrument: "Keyboards"
-      performer: "Jeanine Tesori"
-      person_id: "53921"
+    - instrument: "Keyboards Programmer"
+      performer: "Randy Cohen Keyboards"
+      person_id: "pbp-randycohenkeyboards"
       chair: null
-    - instrument: "Percussion"
-      performer: "John Meyers"
-      person_id: "58153"
+    - instrument: "Guitar Programmer"
+      performer: "Cameron Rasmussen"
+      person_id: "pbp-cameronrasmussen"
       chair: null
-    - instrument: "Percussion"
-      performer: "Charles Descarfino"
-      person_id: "16169"
+    - instrument: "Bass"
+      performer: "Ivan Bodley"
+      person_id: "pbp-ivanbodley"
       chair: null
-    - instrument: "Viola"
-      performer: "Crystal Garner"
-      person_id: "20077"
-      chair: null
-    - instrument: "Violin"
-      performer: "Cecelia Hobbs Gardner"
-      person_id: "15554"
-      chair: null
-    - instrument: "Violin"
-      performer: "Dale Stuckenbruck"
-      person_id: "20546"
-      chair: null
-  replacements:
-    - role: "Replacement Performer"
-      name: "Matt Zarley"
-      person_id: "76647"
-      character: "1st Pinball Lad; Allied Solder #1; Ensemble; Local Lad; Security Guard; Tommy"
-    - role: "Replacement Performer"
-      name: "Clarke Thorell"
-      person_id: "18741"
-      character: "2nd Pinball Lad; Ensemble; Local Lad; Security Guard"
-    - role: "Replacement Performer"
-      name: "Aaron Ellis"
-      person_id: "pbp-aaronellis"
-      character: "Allied Solder #2; Ensemble; Local Lad; Security Guard; Cousin Kevin"
-    - role: "Replacement Performer"
-      name: "Matt Farnsworth"
-      person_id: "76577"
-      character: "Captain Walker"
-    - role: "Replacement Performer"
-      name: "Tom Rocco"
-      person_id: "pbp-tomrocco"
-      character: "D.J.; Ensemble; Judge; Kevin's Father; News Vendor; Captain Walker; Uncle Ernie"
-    - role: "Replacement Performer"
-      name: "Alton Fitzgerald White"
-      person_id: "4057"
-      character: "Ensemble; Hawker; Local Lad; Officer #1; Security Guard"
-    - role: "Replacement Performer"
-      name: "Jolie Jenkins"
-      person_id: "pbp-joliejenkins"
-      character: "Ensemble; Kevin's Mother; Local Lass"
-    - role: "Replacement Performer"
-      name: "Jim Newman"
-      person_id: "55527"
-      character: "Ensemble; Local Lad; Officer #2; Security Guard; Captain Walker"
-    - role: "Replacement Performer"
-      name: "Kevin Cahoon"
-      person_id: "63605"
-      character: "Ensemble; Local Lad; Security Guard"
-    - role: "Replacement Performer"
-      name: "Lacey Kohl"
-      person_id: "64483"
-      character: "Ensemble; Local Lass; Sally Simpson"
-    - role: "Replacement Performer"
-      name: "Angela Garrison"
-      person_id: "pbp-angelagarrison"
-      character: "Ensemble; Local Lass; Specialist's Assistant; Mrs. Walker"
-    - role: "Replacement Performer"
-      name: "April Nixon"
-      person_id: "6420"
-      character: "Ensemble; Local Lass; The Gypsy"
-    - role: "Replacement Performer"
-      name: "Jeanine Morick"
-      person_id: "53919"
-      character: "Ensemble; Minister's Wife"
-    - role: "Replacement Performer"
-      name: "Steven Cates"
-      person_id: "pbp-stevencates"
-      character: "Ensemble; Specialist"
-    - role: "Replacement Performer"
-      name: "Lon Hoyt"
-      person_id: "68464"
-      character: "Harmonica Player"
-    - role: "Replacement Performer"
-      name: "Adrian Bailey"
-      person_id: "1153"
-      character: "Hawker"
-    - role: "Replacement Performer"
-      name: "Joyce Chittick"
-      person_id: "60497"
-      character: "Nurse; Swing"
-    - role: "Replacement Performer"
-      name: "Doug Friedman"
-      person_id: "pbp-dougfriedman"
-      character: "Swing"
-    - role: "Replacement Performer"
-      name: "Steve Dahlem"
-      person_id: "pbp-stevedahlem"
-      character: "Swing; Captain Walker"
-    - role: "Replacement Performer"
-      name: "Troy Myers"
-      person_id: "106233"
-      character: "Swing; Cousin Kevin"
-    - role: "Replacement Performer"
-      name: "Peter Ermides"
-      person_id: "pbp-peterermides"
-      character: "Swing; Cousin Kevin; Tommy"
+  replacements: []
   guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
@@ -897,7 +859,7 @@ awards:
     result: "nominated"
     recipient: "Lorin Latarro"
     recipient_type: "person"
-    person_id: null
+    person_id: "68668"
     productions:
       - "The Who's Tommy"
     production_ids:
@@ -957,7 +919,7 @@ awards:
     result: "nominated"
     recipient: "Ali Louis Bourzgui"
     recipient_type: "person"
-    person_id: null
+    person_id: "pbp-alilouisbourzgui"
     productions:
       - "The Who's Tommy"
     production_ids:
@@ -987,7 +949,7 @@ awards:
     result: "nominated"
     recipient: "Ali Louis Bourzgui"
     recipient_type: "person"
-    person_id: null
+    person_id: "pbp-alilouisbourzgui"
     productions:
       - "The Who's Tommy"
     production_ids:
@@ -1002,7 +964,7 @@ awards:
     result: "nominated"
     recipient: "Lorin Latarro"
     recipient_type: "person"
-    person_id: null
+    person_id: "68668"
     productions:
       - "The Who's Tommy"
     production_ids:
@@ -1017,7 +979,7 @@ awards:
     result: "nominated"
     recipient: "Amanda Zieve"
     recipient_type: "person"
-    person_id: null
+    person_id: "4210"
     productions:
       - "The Who's Tommy"
     production_ids:
@@ -1032,7 +994,7 @@ awards:
     result: "nominated"
     recipient: "Gareth Owen"
     recipient_type: "person"
-    person_id: null
+    person_id: "37598"
     productions:
       - "The Who's Tommy"
     production_ids:
@@ -1047,7 +1009,7 @@ awards:
     result: "won"
     recipient: "Peter Nigrini"
     recipient_type: "person"
-    person_id: null
+    person_id: "89359"
     productions:
       - "The Who's Tommy"
     production_ids:
@@ -1062,7 +1024,7 @@ awards:
     result: "won"
     recipient: "Ali Louis Bourzgui"
     recipient_type: "person"
-    person_id: null
+    person_id: "pbp-alilouisbourzgui"
     productions:
       - "The Who's Tommy"
     production_ids:
@@ -1137,40 +1099,32 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| 1st Pinball Lad; Allied Solder #1; Ensemble; Local Lad; Security Guard | Donnie Kehr |
-| 2nd Pinball Lad; Ensemble; Local Lad; Security Guard | Christian Hoff |
-| Allied Solder #2; Ensemble; Local Lad; Security Guard | Michael Arnold |
-| Captain Walker | Jonathan Dokuchitz |
-| Cousin Kevin | Anthony Barrile |
-| D.J.; Ensemble; Judge; Kevin's Father; News Vendor | Tom Flynn |
-| Ensemble; Harmonica Player; Lover | Lee Morgan |
-| Ensemble; Hawker; Local Lad; Officer #1; Security Guard | Michael McElroy |
-| Ensemble; Kevin's Mother; Local Lass | Maria Calabrese |
-| Ensemble; Local Lad; Officer #2; Security Guard | Timothy Warmen |
-| Ensemble; Local Lad; Security Guard | Paul Dobie |
-| Ensemble; Local Lass | Tracy Nicole Chapman |
-| Ensemble; Local Lass; Mrs. Simpson | Pam Klinger |
-| Ensemble; Local Lass; Nurse | Lisa Leguillou |
-| Ensemble; Local Lass; Sally Simpson | Sherie Rene Scott |
-| Ensemble; Local Lass; Specialist's Assistant | Alice Ripley |
-| Ensemble; Minister's Wife | Jody Gelb |
-| Ensemble; Minister; Mr. Simpson | Bill Buell |
-| Ensemble; Specialist | Norm Lewis |
-| Mrs. Walker | Marcia Mitzman |
-| The Gypsy | Cheryl Freeman |
-| Tommy | Michael Cerveris |
-| Tommy, Age 10 | Buddy Smith |
-| Tommy, Age 4 [Alternate] | Carly Jane Steinborn |
-| Tommy, Age 4 [Alternate] | Crysta Macalush |
-| Uncle Ernie | Paul Kandel |
-| Unnamed role | Christy Tarr |
-| Unnamed role | J Mark McVey |
-| Unnamed role | Jessica Molaskey |
-| Unnamed role | Laura Dean |
-| Unnamed role | Emily Hart |
-| Unnamed role | Kimberly Hannon |
-| Unnamed role | Michael Zeidman |
-| Unnamed role | Peter Ermides |
+| Acid Queen; Data Analyst | Christina Sajous |
+| Allied Soldier; Ensemble | Andrew Tufano |
+| Allied Soldier; Harmonica Player; Ensemble | Daniel Quadrino |
+| Allied Soldier; Kevin's Father; 2nd Pinball Lad; Ensemble | Jeremiah Alsop |
+| Bartender; Camera Operator; Ensemble | Reagan Pender |
+| Captain Walker | Adam Jacobs |
+| Chief Resident; Camera Operator; Ensemble | Tassy Kirbas |
+| Commanding Officer; News Vendor; D.J.; Ensemble | Tyler James Eisenreich |
+| Cousin Kevin | Bobby Conte |
+| Ensemble | Ronnie S. Bowman Jr. |
+| First Officer; 1st Pinball Lad; Ensemble | Mark Mitrano |
+| Head Nurse; Managing Director; Ensemble | Alexandra Matteo |
+| Judge; Hawker; Specialist; Ensemble | Sheldon Henry |
+| Lover; Psychiatrist's Assistant; Reporter; Mr. Simpson; Ensemble | Nathan Lucrezio |
+| Minister; Ensemble | Mike Cannon |
+| Mrs. Walker | Alison Luff |
+| Nurse; Kevin's Mother; Psychiatrist; Camera Operator; Ensemble | Lily Kren |
+| Nurse; Minister's Wife; Ensemble | Aliah James |
+| Nurse; Mrs. Simpson; Ensemble | Jenna Nicole Schoen |
+| Sally Simpson; Ensemble | Haley Gustafson |
+| Tommy Walker | Ali Louis Bourzgui |
+| Tommy, Age 10 | Quinten Kusheba |
+| Tommy, Age 10 | Reese Levine |
+| Tommy, Age 4 | Cecilia Ann Popp |
+| Tommy, Age 4 | Olive Ross-Kline |
+| Uncle Ernie | John Ambrosino |
 
 Roles are alphabetical; the source does not preserve billing order.
 
@@ -1178,46 +1132,29 @@ Roles are alphabetical; the source does not preserve billing order.
 
 | Character | Performer | Credit |
 | --- | --- | --- |
-| Captain Walker | Timothy Warmen | Understudy/Swing |
-| Captain Walker | Paul Dobie | Understudy/Swing |
-| Cousin Kevin; Tommy | Donnie Kehr | Understudy/Swing |
-| Mrs. Walker | Alice Ripley | Understudy/Swing |
-| Mrs. Walker | Jody Gelb | Understudy/Swing |
-| Mrs. Walker | Pam Klinger | Understudy/Swing |
-| Swing | Victoria Lecta Cave | Understudy/Swing |
-| Swing; Captain Walker | Todd Hunter | Understudy/Swing |
-| Swing; Cousin Kevin; Tommy | Romain Frugé | Understudy/Swing |
-| Swing; The Gypsy | Tracey Langran | Understudy/Swing |
-| The Gypsy | Tracy Nicole Chapman | Understudy/Swing |
-| Tommy, Age 10 | Ari Vernon | Understudy/Swing |
-| Uncle Ernie | Tom Flynn | Understudy/Swing |
-| Uncle Ernie | Bill Buell | Understudy/Swing |
+| Acid Queen | Tassy Kirbas | Understudy/Swing |
+| Captain Walker | Mike Cannon | Understudy/Swing |
+| Captain Walker | Sheldon Henry | Understudy/Swing |
+| Cousin Kevin | Jeremiah Alsop | Understudy/Swing |
+| Data Analyst; Mrs. Simpson | Lily Kren | Understudy/Swing |
+| Hawker/Specialist | Ronnie S. Bowman Jr. | Understudy/Swing |
+| Minister/Lover | Andrew Tufano | Understudy/Swing |
+| Mrs. Walker | Aliah James | Understudy/Swing |
+| Mrs. Walker; Sally Simpson | Jenna Nicole Schoen | Understudy/Swing |
+| Sally Simpson | Alexandra Matteo | Understudy/Swing |
+| Swing | Dee Tomasetta | Understudy/Swing |
+| Swing; Captain Walker; Minister/Lover; Lad 1; Lad 2 | David Paul Kidder | Understudy/Swing |
+| Swing; Hawker/Specialist; Lad 2 | Brett Michael Lockley | Understudy/Swing |
+| Swing; Mrs. Walker; Acid Queen; Data Analyst; Mrs. Simpson | Afra Hines | Understudy/Swing |
+| Tommy; Cousin Kevin | Daniel Quadrino | Understudy/Swing |
+| Tommy; Cousin Kevin | Mark Mitrano | Understudy/Swing |
+| Tommy; Lad 1 | Tyler James Eisenreich | Understudy/Swing |
+| Uncle Ernie | Nathan Lucrezio | Understudy/Swing |
+| Uncle Ernie | Reagan Pender | Understudy/Swing |
 
 ## Cast Replacements
 
-| Character | Performer | Credit |
-| --- | --- | --- |
-| 1st Pinball Lad; Allied Solder #1; Ensemble; Local Lad; Security Guard; Tommy | Matt Zarley | Replacement Performer |
-| 2nd Pinball Lad; Ensemble; Local Lad; Security Guard | Clarke Thorell | Replacement Performer |
-| Allied Solder #2; Ensemble; Local Lad; Security Guard; Cousin Kevin | Aaron Ellis | Replacement Performer |
-| Captain Walker | Matt Farnsworth | Replacement Performer |
-| D.J.; Ensemble; Judge; Kevin's Father; News Vendor; Captain Walker; Uncle Ernie | Tom Rocco | Replacement Performer |
-| Ensemble; Hawker; Local Lad; Officer #1; Security Guard | Alton Fitzgerald White | Replacement Performer |
-| Ensemble; Kevin's Mother; Local Lass | Jolie Jenkins | Replacement Performer |
-| Ensemble; Local Lad; Officer #2; Security Guard; Captain Walker | Jim Newman | Replacement Performer |
-| Ensemble; Local Lad; Security Guard | Kevin Cahoon | Replacement Performer |
-| Ensemble; Local Lass; Sally Simpson | Lacey Kohl | Replacement Performer |
-| Ensemble; Local Lass; Specialist's Assistant; Mrs. Walker | Angela Garrison | Replacement Performer |
-| Ensemble; Local Lass; The Gypsy | April Nixon | Replacement Performer |
-| Ensemble; Minister's Wife | Jeanine Morick | Replacement Performer |
-| Ensemble; Specialist | Steven Cates | Replacement Performer |
-| Harmonica Player | Lon Hoyt | Replacement Performer |
-| Hawker | Adrian Bailey | Replacement Performer |
-| Nurse; Swing | Joyce Chittick | Replacement Performer |
-| Swing | Doug Friedman | Replacement Performer |
-| Swing; Captain Walker | Steve Dahlem | Replacement Performer |
-| Swing; Cousin Kevin | Troy Myers | Replacement Performer |
-| Swing; Cousin Kevin; Tommy | Peter Ermides | Replacement Performer |
+No cast replacements recorded.
 
 ## Guest Appearances
 
@@ -1227,102 +1164,112 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Conductor | Henry Aronson, Jan Rosenberg, Jeanine Tesori, Mick Rossi |
-| Conductor | Joseph Church |
-| Music Orchestrator | Steve Margoshes |
-| Musical Director | Joseph Church |
-| Musical Supervisor | Joseph Church |
+| Additional Orchestrations | Rick Fox |
+| Assistant Conductor | Amanda Morton |
+| Associate Conductor | Kevin Ramessar |
+| Conductor | Rick Fox |
+| Music Director | Rick Fox |
+| Orchestrations | Steve Margoshes |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
-| Assistant Director | Lisa Portes, Michael Wilson |
-| Assistant to the Choreographer | Lisa Mordente |
-| Choreographer | Wayne Cilento |
+| Assistant Choreographer | Sarah Parker |
+| Associate Choreographer | Dee Tomasetta |
+| Associate Director | Michael Bello |
+| Choreographer | Lorin Latarro |
 | Director | Des McAnuff |
+| Fight Director | Steve Rankin |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
-| Assistant Lighting Design | Jeffrey Whitsett, Katy Orrick |
-| Associate Projection Design | Bo G Eriksson |
-| Associate Sound Design | Jon Weston |
-| Costume Design | David C Woolard |
-| Hair Design | David H Lawrence |
-| Lighting Design | Chris Parry |
-| Projection Design | Wendall K Harrington |
-| Projection Graphics | Eriksson Design, Inc |
-| Projection Photography | Jock Pottle, Peter Cunningham |
-| Projection Production Coordinator | Sage Marie Carter |
-| Scenic Design | John Arnone |
-| Second Assistant Lighting Designer | Tim Becker |
-| Sound Design | Steve Canyon Kennedy |
+| Assistant Costume Designer | Haley Tynes, Martín Lara Avila |
+| Assistant Lighting Designer | McKenna Ebert |
+| Assistant Scenic Designer | Richie Ouellette |
+| Associate Costume Designer | Amanda Jenks, Courtney Irizarry |
+| Associate Hair & Wig Designer | Rachael Geier |
+| Associate Lighting Designer | Brandon Rosen |
+| Associate Projection Designer | Lacey Erb |
+| Associate Scenic Designer | Justin West |
+| Associate Sound Designer | Matt Peploe |
+| Costume Design | Sarafina Bush |
+| Lighting Design | Amanda Zieve |
+| Projection Design | Peter Nigrini |
+| Scenic Design | David Korins |
+| Sound Design | Gareth Owen |
+| Wig and Hair Design | Charles G LaPointe |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
-| Executive Producer | David, Strong, Warner, Inc., Gary Gunas, Scott Zeiger |
-| Original Producer | LaJolla Playhouse |
-| Producer | Kardana Productions, PACE Theatrical Group, Inc., The John F. Kennedy Center for the Performing Arts, The+Dodgers |
-| Producer, Kardana Productions | John N. Hart Jr. |
+| Co-Producer | Aged In Wood/Lee • Sachs, Batman Harris/Elliott Cornelious, Betsy Dollinger, Botwin Ignal Dawson, Firemused Productions/Stone Arch Theatricals, Gold Weinstein, Independent Presenters Network, Jamie deRoy, Jenen/Rubin, Jim Kierstead, John Gore Organization, Laura Matalon/Spencer Waller, LeonoffFedermanWolofsky Productions/Koenigsberg Batchelder, Maggio • Abrams, Marco Santarelli, Marla McNally Phillips, Merrie Robin, Nancy Timmers, Nederlander Presentations Inc, Olympus Theatricals, O’Neill Snow, Palomino Performing Arts, Paul and Margaret Liljenquist, R and R Productions, Rich Martino, Richard Winkler, Robert Nederlander, Jr., Roy Putrino/Narang Moran, Sheldon Stone, Stacey Woolf Feinberg, Sue Gilad &amp; Larry Rogowsky, The Goodman Theatre, Thomas B. McGrath, Tom Tuft and Glenn Fuhrman, Tyce Green, Wavelength Productions, Work Light Productions |
+| Original Producer | The Goodman Theatre |
+| Producer | Ira Pittelman, Stephen Gabriel |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
-| Assistant Company Manager | Joshua Rosenblum, Karl Baudendistel |
-| Assistant Dance Captain | Joyce Chittick |
-| Assistant Stage Manager | Donna A Drake, Jill Larmett, Kelly A Martindale |
-| Assistant to Mr. Arnone | David Gallo, Paul Kelly |
-| Assistant to Mr. Lawrence | Linda Rice |
-| Assistant to Mr. Woolard | Daniele Hollywood, Kim Krumm Sorenson |
-| Casting (L.A.) | Brian Chavanne, Mary Margiotta |
-| Casting (NY) | Hughes / Moss Casting |
-| Company Manager | Sandra Carlson |
-| Dance Captain | Lisa Leguillou |
-| Dialect Coach | Elizabeth Smith |
-| General Manager | David, Strong, Warner, Inc. |
-| Marketing Consultant | Margery Singer |
-| Music Preparation | Chelsea Music Services, Inc., Donald Oliver, Evan Morris |
-| Musical Coordinator | John Miller |
-| Press Representative | Aperture Public Relations |
-| Production Stage Manager | Frank Hartenstein, Karen Armstrong |
-| Stage Manager | Dan Hild, Karen Armstrong |
-| Synthesizer Programmer | Ted Baker |
-| Technical Supervisor | Gene O'Donovan, Neil A Mazzella |
+| Additional Chicago Casting | Lauren Port, Rachael Jimenez |
+| Advertising & Marketing | Serino Coyne |
+| Assistant Dance Captain | Nathan Lucrezio |
+| Assistant General Manager | Kerrick Dougherty |
+| Assistant Stage Manager | Rebecca Azenberg |
+| Associate Company Manager | Ben Otten |
+| Associate General Manager | Michael Demniak |
+| Casting | Merri Sugarman, The TRC Company |
+| Company Manager | Claire Manning |
+| Dance Captain | Dee Tomasetta |
+| Dialect Coach | Charley Layton |
+| Digital Marketing | Marathon Digital |
+| Fight Captain | Jeremiah Alsop |
+| General Manager | Bespoke Theatricals |
+| General Press Representative | Aperture Public Relations |
+| Music Preparation Services/Music Copying | Anixter Rice Music Services, Russ Anixter |
+| Press Representative | Adrian Bryan Brown, Faith Maciolek, Susanne Tighe |
+| Production Manager | Rhys Williams |
+| Production Photographer | Evan Zimmerman, Matthew Murphy |
+| Production Props Supervisor | Emiliano Pares |
+| Production Stage Manager | Tripp Phillips |
+| Stage Manager | Jason Hindelang |
+| Vocal Coach | Katie Agresta |
 
 ## Orchestra
 
 | Role | Person |
 | --- | --- |
-| Bass | David Kuhn, Steve Gelfand |
-| Cello | Maria Kitsopoulous |
-| Drums | Luther Rix |
-| French Horn | Alexandra Cook, Kaitilin Mahoney |
-| Guitars | John Putnam, Kevin Kuhn |
-| Keyboards | Henry Aronson, Jeanine Tesori, Mick Rossi, Ted Baker |
-| Percussion | Charles Descarfino, John Meyers |
-| Viola | Crystal Garner |
-| Violin | Cecelia Hobbs Gardner, Dale Stuckenbruck |
+| Bass | Ivan Bodley |
+| Bass/House Contractor | Irio O'Farrill |
+| Drums | Jim Widlowski |
+| French Horn | Priscilla Rinehart |
+| Guitar 1 | Kevin Ramessar |
+| Guitar 2 | Kevin Kuhn |
+| Guitar Programmer | Cameron Rasmussen |
+| Keyboard 1 | Mark Berman |
+| Keyboard 2 | Rick Fox |
+| Keyboard 3 | Amanda Morton |
+| Keyboards Programmer | Randy Cohen, Randy Cohen Keyboards |
+| Percussion | Javier Diaz |
 
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
-| Additional music and lyrics | John Entwistle, Keith Moon |
+| Additional Arrangements | Ron Melrose |
+| Additional Music | John Entwistle, Sonny Boy Williamson |
 | Book | Des McAnuff, Pete Townshend |
-| Featured Songs | Sonny Boy Williamson |
-| Fight Direction | Steve Rankin |
-| Flying Effects | Flying by Foy |
+| House Contractor | Kevin Kuhn |
 | Lyrics | Pete Townshend |
 | Music | Pete Townshend |
-| Photographer | Joan Marcus, Marc Bryan Brown |
-| Special Effects | Gregory Meeh |
-| Video Design | batwin + robin productions |
+| Music Coordinator | John Miller |
+| Music Supervision | Ron Melrose |
+| Original Synth Programming | Ted Baker |
+| People & Culture Partner | K+K Reset |
+| Playback Engineer & Synchronization Specialist | Enrico de Trizio |
 
 ## Box Office
 

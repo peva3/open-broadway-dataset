@@ -682,7 +682,7 @@ people:
       person_id: "pbp-scottmdelman"
     - role: "Producer"
       name: "Sonia Friedman"
-      person_id: "ibdbp-soniafriedman"
+      person_id: "pbp-soniafriedman"
     - role: "Producer"
       name: "Ruth Hendel"
       person_id: "97217"

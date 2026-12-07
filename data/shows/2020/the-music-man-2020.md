@@ -770,7 +770,7 @@ people:
       chair: null
     - instrument: "Violin"
       performer: "Chala Yancy"
-      person_id: "ibdbp-chalayancy"
+      person_id: "pbp-chalayancy"
       chair: null
     - instrument: "Violin"
       performer: "Martin Agee"

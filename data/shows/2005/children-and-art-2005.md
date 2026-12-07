@@ -1261,7 +1261,7 @@ people:
       person_id: "106605"
     - role: "Stage Manager"
       name: "Chad Lewis"
-      person_id: "pbp-chadlewis"
+      person_id: "ibdbp-chadlewis"
     - role: "Stage Manager"
       name: "Kenneth J McGee"
       person_id: "63364"

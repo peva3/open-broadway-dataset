@@ -835,7 +835,7 @@ people:
     - department: "design"
       role: "Associate Vari*Lite Designer"
       name: "Richard Knight"
-      person_id: "pbp-richardknight"
+      person_id: "ibdbp-richardknight"
     - department: "design"
       role: "Associate Projection Designer"
       name: "Sage Marie Carter"

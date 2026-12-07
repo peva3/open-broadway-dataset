@@ -780,7 +780,7 @@ people:
     - department: "design"
       role: "Associate Vari*Lite Designer"
       name: "Richard Knight"
-      person_id: "pbp-richardknight"
+      person_id: "ibdbp-richardknight"
     - department: "design"
       role: "Assistant to the Scenic Designer"
       name: "Sarah Lambert"

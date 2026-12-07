@@ -788,7 +788,7 @@ people:
       person_id: "55455"
     - role: "Casting"
       name: "Jim Carnahan Casting"
-      person_id: "ibdbp-jimcarnahancasting"
+      person_id: "pbp-jimcarnahancasting"
     - role: "Press Representative"
       name: "Boneau  Bryan Brown"
       person_id: "12374"

@@ -915,7 +915,7 @@ people:
       chair: null
     - instrument: "Violin"
       performer: "Ashley Horne"
-      person_id: "ibdbp-ashleyhorne"
+      person_id: "pbp-ashleyhorne"
       chair: null
     - instrument: "Violin"
       performer: "Robert Shaw"

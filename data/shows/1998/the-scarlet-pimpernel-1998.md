@@ -1315,7 +1315,7 @@ people:
       chair: null
     - instrument: "Violins"
       performer: "Ashley Horne"
-      person_id: "ibdbp-ashleyhorne"
+      person_id: "pbp-ashleyhorne"
       chair: null
     - instrument: "Violins"
       performer: "Joan Kwuon"

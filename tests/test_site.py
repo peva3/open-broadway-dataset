@@ -123,6 +123,7 @@ def test_official_site_metadata_is_summarized_and_linked() -> None:
 def test_venue_aliases_and_run_based_gaps() -> None:
     assert build_site.canonical_venue("Vivian Beaumont Theatre") == "Vivian Beaumont Theater"
     assert build_site.canonical_venue("Majestic Theatre (Broadway)") == "Majestic Theatre"
+    assert build_site.canonical_venue("Booth Theatre (Broadway)") == "Booth Theatre"
     shows = [
         {
             "title": "First",

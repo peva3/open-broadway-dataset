@@ -792,7 +792,7 @@ people:
       person_id: "104230"
     - role: "Automated Lighting Programmer"
       name: "Richard Knight"
-      person_id: "pbp-richardknight"
+      person_id: "ibdbp-richardknight"
     - role: "Automated Lighting Programmer"
       name: "Art Rich"
       person_id: "6794"

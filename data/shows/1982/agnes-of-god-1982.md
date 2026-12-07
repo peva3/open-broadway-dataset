@@ -139,7 +139,7 @@ people:
     - department: "writing"
       role: "Originally Performed at The National Playwright's Conference of"
       name: "The Eugene O'Neill Memorial Theatre Center"
-      person_id: "pbp-theeugeneoneillmemorialtheatrecenter"
+      person_id: "ibdbp-theeugeneoneillmemorialtheatrecenter"
     - department: "direction"
       role: "director"
       name: "Michael Lindsay Hogg"

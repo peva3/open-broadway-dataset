@@ -1146,7 +1146,7 @@ people:
       person_id: "pbp-arianebrandt"
     - role: "Production Assistant"
       name: "Chad Lewis"
-      person_id: "pbp-chadlewis"
+      person_id: "ibdbp-chadlewis"
     - role: "Production Assistant"
       name: "Kelly Stillwell"
       person_id: "63109"

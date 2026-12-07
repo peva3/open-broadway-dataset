@@ -473,7 +473,7 @@ people:
       person_id: "12374"
     - role: "Production Assistant"
       name: "Chad Lewis"
-      person_id: "pbp-chadlewis"
+      person_id: "ibdbp-chadlewis"
     - role: "Production Assistant"
       name: "Sarah Duncan"
       person_id: "ibdbp-sarahduncan"

@@ -534,7 +534,7 @@ people:
       person_id: "pbp-jeandoumanian"
     - role: "Producer"
       name: "Sonia Friedman"
-      person_id: "ibdbp-soniafriedman"
+      person_id: "pbp-soniafriedman"
     - role: "Producer"
       name: "TulchinBartner Productions"
       person_id: "106307"

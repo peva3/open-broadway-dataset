@@ -1717,7 +1717,7 @@ people:
       end: null
     - character: "Lumiere"
       performer: "Billy Sprague, Jr."
-      person_id: "pbp-billyspraguejr"
+      person_id: "ibdbp-billyspraguejr"
       covers: null
       start: null
       end: null
@@ -2782,7 +2782,7 @@ people:
       character: "Townsperson, Enchanted Object; Lumiere"
     - role: "Replacement Performer"
       name: "Billy Sprague, Jr."
-      person_id: "pbp-billyspraguejr"
+      person_id: "ibdbp-billyspraguejr"
       character: "Townsperson, Enchanted Object; Lumiere"
     - role: "Replacement Performer"
       name: "Bret Hanna-Shuford"

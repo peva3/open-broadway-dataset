@@ -789,7 +789,7 @@ people:
       chair: null
     - instrument: "Violin"
       performer: "Ashley Horne"
-      person_id: "ibdbp-ashleyhorne"
+      person_id: "pbp-ashleyhorne"
       chair: null
     - instrument: "Violin"
       performer: "Britt Swenson"
@@ -857,7 +857,7 @@ people:
       chair: null
     - instrument: "Bass"
       performer: "Anthony Morris"
-      person_id: "pbp-anthonymorris"
+      person_id: "ibdbp-anthonymorris"
       chair: null
     - instrument: "Flute"
       performer: "Helen Campo"

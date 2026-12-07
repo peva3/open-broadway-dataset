@@ -30,647 +30,431 @@ venues:
   tours: []
 people:
   cast:
+    - character: "Coalhouse Walker, Jr."
+      performer: "Joshua Henry"
+      person_id: "60359"
+      billing: null
+      start: null
+      end: null
+      note: null
     - character: "Mother"
-      performer: "Marin Mazzie"
-      person_id: "73897"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Donna Bullock"
-      person_id: "24432"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Coalhouse Walker Jr."
-      performer: "Brian Stokes Mitchell"
-      person_id: "12956"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Alton Fitzgerald White"
-      person_id: "4057"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "James Stovall"
-      person_id: "52183"
+      performer: "Caissie Levy"
+      person_id: "13966"
       billing: null
       start: null
       end: null
       note: null
     - character: "Tateh"
-      performer: "Peter Friedman"
-      person_id: "89159"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "John Rubinstein"
-      person_id: "58464"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Michael Rupert"
-      person_id: "79135"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Sarah"
-      performer: "Audra McDonald"
-      person_id: "7581"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Darlesia Cearcy"
-      person_id: "21302"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "LaChanze"
-      person_id: "64465"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "The Little Boy"
-      performer: "Alex Strange"
-      person_id: "2553"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Christopher Cordell"
-      person_id: "pbp-christophercordell"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Anthony Blair Hall"
-      person_id: "6129"
+      performer: "Brandon Uranowitz"
+      person_id: "12674"
       billing: null
       start: null
       end: null
       note: null
     - character: "Father"
-      performer: "Mark Jacoby"
-      person_id: "74675"
+      performer: "Colin Donnell"
+      person_id: "19310"
       billing: null
       start: null
       end: null
       note: null
     - character: "Unnamed role"
-      performer: "John Dossett"
-      person_id: "57296"
+      performer: "Ben Davis"
+      person_id: "9164"
       billing: null
       start: null
       end: null
       note: null
     - character: "Unnamed role"
-      performer: "Joseph Dellger"
-      person_id: "59538"
+      performer: "Matthew Scott"
+      person_id: "76768"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sarah"
+      performer: "Nichelle Lewis"
+      person_id: "pbp-nichellelewis"
       billing: null
       start: null
       end: null
       note: null
     - character: "Mother's Younger Brother"
-      performer: "Steven Sutcliffe"
-      person_id: "101718"
+      performer: "Ben Levi Ross"
+      person_id: "pbp-benleviross"
       billing: null
       start: null
       end: null
       note: null
     - character: "Unnamed role"
-      performer: "Scott Carollo"
-      person_id: "pbp-scottcarollo"
+      performer: "Jake Pedersen"
+      person_id: "pbp-jakepedersen"
       billing: null
       start: null
       end: null
       note: null
     - character: "Emma Goldman"
-      performer: "Judy Kaye"
-      person_id: "60795"
+      performer: "Shaina Taub"
+      person_id: "pbp-shainataub"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Julie Benko"
+      person_id: "61141"
       billing: null
       start: null
       end: null
       note: null
     - character: "Evelyn Nesbit"
-      performer: "Lynnette Perry"
-      person_id: "70523"
+      performer: "Anna Grace Barlow"
+      person_id: "pbp-annagracebarlow"
       billing: null
       start: null
       end: null
       note: null
     - character: "Unnamed role"
-      performer: "Janine LaManna"
-      person_id: "53021"
+      performer: "Morgan Marcell"
+      person_id: "81804"
       billing: null
       start: null
       end: null
       note: null
     - character: "Unnamed role"
-      performer: "Michelle Dawson"
-      person_id: "79417"
+      performer: "Marina Kondo"
+      person_id: "pbp-marinakondo"
       billing: null
       start: null
       end: null
       note: null
-    - character: "Unnamed role"
-      performer: "Michele Ragusa"
-      person_id: "79392"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "The Little Girl"
-      performer: "Lea Michele"
-      person_id: "65474"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Elizabeth Lundberg"
-      person_id: "pbp-elizabethlundberg"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Grandfather; Foreman"
-      performer: "Conrad McLaren"
-      person_id: "19503"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Thomas Toner"
-      person_id: "104776"
+    - character: "Booker T. Washington"
+      performer: "John Clay III"
+      person_id: "57132"
       billing: null
       start: null
       end: null
       note: null
     - character: "Harry Houdini"
-      performer: "Jim Corti"
-      person_id: "55464"
+      performer: "Rodd Cyrus"
+      person_id: "pbp-roddcyrus"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Little Boy"
+      performer: "Nick Barrington"
+      person_id: "pbp-nickbarrington"
       billing: null
       start: null
       end: null
       note: null
     - character: "Unnamed role"
-      performer: "Bernie Yvon"
-      person_id: "pbp-bernieyvon"
+      performer: "Jackson Parker Gill"
+      person_id: "pbp-jacksonparkergill"
       billing: null
       start: null
       end: null
       note: null
-    - character: "Willie Conklin"
-      performer: "David Mucci"
-      person_id: "22084"
+    - character: "The Little Girl"
+      performer: "Tabitha Lawing"
+      person_id: "pbp-tabithalawing"
       billing: null
       start: null
       end: null
       note: null
-    - character: "Booker T. Washington"
-      performer: "Tommy Hollis"
-      person_id: "105732"
+    - character: "Unnamed role"
+      performer: "Aerina DeBoer"
+      person_id: "pbp-aerinadeboer"
       billing: null
       start: null
       end: null
       note: null
-    - character: "Ensemble"
-      performer: "Shaun Amyot"
-      person_id: "99569"
+    - character: "Unnamed role"
+      performer: "Ellie May Sennett"
+      person_id: "pbp-elliemaysennett"
       billing: null
       start: null
       end: null
       note: null
-    - character: "Ensemble"
-      performer: "Darlene Bel Grayson"
-      person_id: "21291"
+    - character: "Baron's Assistant; Trolley Conductor; Ensemble"
+      performer: "Nicholas Barrón"
+      person_id: "pbp-nicholasbarron"
       billing: null
       start: null
       end: null
       note: null
-    - character: "Ensemble; Stanford White"
-      performer: "Kevin Bogue"
-      person_id: "63595"
+    - character: "Welfare Official; Ensemble"
+      performer: "Lauren Blackman"
+      person_id: "65060"
       billing: null
       start: null
       end: null
       note: null
-    - character: "Ensemble"
-      performer: "Sondra M Bonitto"
-      person_id: "100515"
+    - character: "Sarah's Friend; Ensemble"
+      performer: "Allison Blackwell"
+      person_id: "3859"
       billing: null
       start: null
       end: null
       note: null
-    - character: "Admiral Peary; Ensemble; Reporter"
-      performer: "Rod Campbell"
-      person_id: "95253"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Jamie Chandler Torns"
-      person_id: "52339"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Henry Ford; Policeman; Town Hall Bureaucrat"
-      performer: "Larry Daggett"
-      person_id: "64671"
+    - character: "Brigit; Ensemble"
+      performer: "Briana Carlson Goodman"
+      person_id: "12976"
       billing: null
       start: null
       end: null
       note: null
     - character: "Ensemble"
-      performer: "Ralph Deaton"
-      person_id: "91041"
+      performer: "Jordan Chin"
+      person_id: "pbp-jordanchin"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Stanford White; D.A. Charles S. Whitman; Doctor; Customer; Ensemble"
+      performer: "Billy Cohen"
+      person_id: "11484"
       billing: null
       start: null
       end: null
       note: null
     - character: "Ensemble"
-      performer: "Rodrick Dixon"
-      person_id: "95329"
+      performer: "Rheaume Crenshaw"
+      person_id: "92362"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Kathleen; Ensemble"
+      performer: "Ellie Fishman"
+      person_id: "pbp-elliefishman"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Henry Ford; Policeman #1; Train Conductor; Ensemble"
+      performer: "Jason Forbach"
+      person_id: "53120"
       billing: null
       start: null
       end: null
       note: null
     - character: "Ensemble"
-      performer: "Bernard Dotson"
-      person_id: "9582"
+      performer: "Ta'Nika Gibson"
+      person_id: "pbp-tanikagibson"
       billing: null
       start: null
       end: null
       note: null
     - character: "Ensemble"
-      performer: "Donna Dunmire"
-      person_id: "24441"
+      performer: "David Jennings"
+      person_id: "21888"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Coalhouse Walker III"
+      performer: "Kaleb Johnson"
+      person_id: "pbp-kalebjohnson"
       billing: null
       start: null
       end: null
       note: null
     - character: "Ensemble"
-      performer: "Adam Dyer"
-      person_id: "772"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Black Lawyer; Ensemble; Gang Member; Matthew Henson"
-      performer: "Duane Martin Foster"
-      person_id: "25864"
+      performer: "Marina Kondo"
+      person_id: "pbp-marinakondo"
       billing: null
       start: null
       end: null
       note: null
     - character: "Ensemble"
-      performer: "Patty Goble"
-      person_id: "87390"
+      performer: "Morgan Marcell"
+      person_id: "81804"
       billing: null
       start: null
       end: null
       note: null
-    - character: "Ensemble; Harry K. Thaw; Policeman"
-      performer: "Colton Green"
-      person_id: "19389"
+    - character: "Coalhouse Walker III"
+      performer: "Kane Emmanuel Miller"
+      person_id: "pbp-kaneemmanuelmiller"
       billing: null
       start: null
       end: null
       note: null
-    - character: "Ensemble"
-      performer: "Elisa Heinsohn"
-      person_id: "29383"
+    - character: "Grandfather; Judge; Ensemble"
+      performer: "Tom Nelis"
+      person_id: "105533"
       billing: null
       start: null
       end: null
       note: null
-    - character: "2nd Bureaucrat; Ensemble; Kathleen; Welfare Official"
-      performer: "Anne Kanengeiser"
-      person_id: "5844"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Clerk; Ensemble; Fireman; Reporter"
-      performer: "Jeffrey Kuhn"
-      person_id: "54314"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble; Pas de Deux"
-      performer: "Keith LaMelle Thomas"
-      person_id: "62994"
+    - character: "Reporter; Ensemble"
+      performer: "Kent Overshown"
+      person_id: "pbp-kentovershown"
       billing: null
       start: null
       end: null
       note: null
     - character: "Ensemble"
-      performer: "Joe Langworth"
-      person_id: "56375"
+      performer: "Kayla Pecchioni"
+      person_id: "pbp-kaylapecchioni"
       billing: null
       start: null
       end: null
       note: null
-    - character: "Conductor; Ensemble"
-      performer: "Joe Locarro"
-      person_id: "56385"
+    - character: "J.P. Morgan; Admiral Peary; Ensemble"
+      performer: "John Rapson"
+      person_id: "58406"
       billing: null
       start: null
       end: null
       note: null
-    - character: "Baron's Assistant; Brigit; Ensemble"
-      performer: "Anne L Nathan"
-      person_id: "5851"
+    - character: "Coalhouse Follower; Ensemble"
+      performer: "Deandre Sevon"
+      person_id: "pbp-deandresevon"
       billing: null
       start: null
       end: null
       note: null
-    - character: "Ensemble"
-      performer: "Panchali Null"
-      person_id: "86703"
+    - character: "Willie Conklin; Harry K. Thaw; Jury Foreman; Policeman #2; Ensemble"
+      performer: "Jacob Keith Watson"
+      person_id: "50882"
       billing: null
       start: null
       end: null
       note: null
-    - character: "J. P. Morgan; Judge"
-      performer: "Mike O'Carroll"
-      person_id: "79627"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Mimi Quillin"
-      person_id: "80189"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Little Coalhouse [Alternate]"
-      performer: "Michael Redd"
-      person_id: "79098"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble; Pas de Deux"
-      performer: "Monica L Richards"
-      person_id: "81657"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Little Coalhouse [Alternate]"
-      performer: "Shane Rogers"
-      person_id: "99478"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Orgena Rose"
-      person_id: "86127"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Charles S. Whitman; Ensemble; Reporter; Trolley Conductor"
-      performer: "Gordon Stanley"
-      person_id: "41355"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Angela Teek"
-      person_id: "4991"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Sarah's Friend"
-      performer: "Vanessa Townsell"
-      person_id: "pbp-vanessatownsell"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Allyson Tucker"
-      person_id: "3907"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Leon Williams"
-      person_id: "66287"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dirty Old Man; Doctor; Ensemble; White Lawyer"
-      performer: "Bruce Winant"
-      person_id: "13268"
+    - character: "Matthew Henson; Ensemble"
+      performer: "Alan Wiggins"
+      person_id: "1959"
       billing: null
       start: null
       end: null
       note: null
   understudies:
-    - character: "Swing"
-      performer: "Karen Andrew"
-      person_id: "61754"
+    - character: "Swing; Matthew Henson; Coalhouse Follower; Reporter"
+      performer: "Eean Sherrod Cochran"
+      person_id: "pbp-eeansherrodcochran"
       covers: null
       start: null
       end: null
-    - character: "Swing"
-      performer: "John D Baker"
-      person_id: "57204"
+    - character: "Swing; Mother; Emma Goldman; Brigit; Kathleen; Welfare Official"
+      performer: "Kerry Conte"
+      person_id: "pbp-kerryconte"
       covers: null
       start: null
       end: null
-    - character: "Swing; Matthew Henson"
-      performer: "Mark Cassius"
-      person_id: "74599"
+    - character: "Swing; Tateh; Harry Houdini; Grandfather/Judge; Henry Ford/Policeman #1/Train Conductor; Willie Conklin/Harry K. Thaw/Jury Foreman/Police #2; J.P. Morgan/Admiral Peary; Stanford White/D.A. Charles S. Whitman/Doctor/Customer; Baron's Assistant/Trolley Conductor"
+      performer: "Nick Gaswirth"
+      person_id: "84664"
       covers: null
       start: null
       end: null
-    - character: "Swing"
-      performer: "Dioni Michelle Collins"
-      person_id: "23631"
+    - character: "Swing; Sarah's Friend"
+      performer: "Jenny Mollet"
+      person_id: "pbp-jennymollet"
       covers: null
       start: null
       end: null
-    - character: "Swing"
-      performer: "Mary Sharon Dziedzic"
-      person_id: "76251"
+    - character: "Swing; Father; Grandfather/Judge; Henry Ford/Policeman #1/Train Conductor; Willie Conklin/Harry K. Thaw/Jury Foreman/Police #2; J.P. Morgan/Admiral Peary; Stanford White/D.A. Charles S. Whitman/Doctor/Customer; Baron's Assistant/Trolley Conductor"
+      performer: "Matthew Scott"
+      person_id: "76768"
       covers: null
       start: null
       end: null
-    - character: "Swing; Baron's Assistant; Brigit; Emma Goldman; Welfare Official"
-      performer: "Valerie Hawkins"
-      person_id: "106599"
+    - character: "Mother’s Younger Brother"
+      performer: "Nicholas Barrón"
+      person_id: "pbp-nicholasbarron"
       covers: null
       start: null
       end: null
-    - character: "Swing"
-      performer: "Kennl Hobson"
-      person_id: "63487"
-      covers: null
-      start: null
-      end: null
-    - character: "Swing; Admiral Peary; Charles S. Whitman; Father; Grandfather; Henry Ford; J. P. Morgan"
-      performer: "Todd Thurston"
-      person_id: "105257"
-      covers: null
-      start: null
-      end: null
-    - character: "Sarah's Friend"
-      performer: "Darlene Bel Grayson"
-      person_id: "21291"
-      covers: null
-      start: null
-      end: null
-    - character: "Sarah's Friend"
-      performer: "Sondra M Bonitto"
-      person_id: "100515"
-      covers: null
-      start: null
-      end: null
-    - character: "Father; Foreman; Trolley Conductor"
-      performer: "Rod Campbell"
-      person_id: "95253"
-      covers: null
-      start: null
-      end: null
-    - character: "Evelyn Nesbit"
-      performer: "Jamie Chandler Torns"
-      person_id: "52339"
-      covers: null
-      start: null
-      end: null
-    - character: "Tateh"
-      performer: "Jim Corti"
-      person_id: "55464"
-      covers: null
-      start: null
-      end: null
-    - character: "The Little Boy"
-      performer: "Pierce Cravens"
-      person_id: "90141"
-      covers: null
-      start: null
-      end: null
-    - character: "The Little Girl"
-      performer: "Nicole Dos Santos"
-      person_id: "84774"
-      covers: null
-      start: null
-      end: null
-    - character: "Booker T. Washington; Coalhouse Walker Jr."
-      performer: "Duane Martin Foster"
-      person_id: "25864"
+    - character: "Understudy/Swing"
+      performer: "Nicholas Barrón"
+      person_id: "pbp-nicholasbarron"
       covers: null
       start: null
       end: null
     - character: "Mother"
-      performer: "Patty Goble"
-      person_id: "87390"
-      covers: null
-      start: null
-      end: null
-    - character: "Charles S. Whitman; Harry Houdini"
-      performer: "Colton Green"
-      person_id: "19389"
-      covers: null
-      start: null
-      end: null
-    - character: "Evelyn Nesbit"
-      performer: "Elisa Heinsohn"
-      person_id: "29383"
-      covers: null
-      start: null
-      end: null
-    - character: "Mother"
-      performer: "Anne Kanengeiser"
-      person_id: "5844"
-      covers: null
-      start: null
-      end: null
-    - character: "Harry Houdini; Mother's Younger Brother"
-      performer: "Jeffrey Kuhn"
-      person_id: "54314"
-      covers: null
-      start: null
-      end: null
-    - character: "Harry Houdini; Mother's Younger Brother"
-      performer: "Joe Langworth"
-      person_id: "56375"
-      covers: null
-      start: null
-      end: null
-    - character: "Mother's Younger Brother"
-      performer: "Joe Locarro"
-      person_id: "56385"
+      performer: "Lauren Blackman"
+      person_id: "65060"
       covers: null
       start: null
       end: null
     - character: "Emma Goldman"
-      performer: "Anne L Nathan"
-      person_id: "5851"
+      performer: "Briana Carlson Goodman"
+      person_id: "12976"
+      covers: null
+      start: null
+      end: null
+    - character: "Coalhouse Walker, Jr."
+      performer: "John Clay III"
+      person_id: "57132"
+      covers: null
+      start: null
+      end: null
+    - character: "Tateh; Harry Houdini"
+      performer: "Billy Cohen"
+      person_id: "11484"
+      covers: null
+      start: null
+      end: null
+    - character: "Sarah's Friend"
+      performer: "Rheaume Crenshaw"
+      person_id: "92362"
+      covers: null
+      start: null
+      end: null
+    - character: "Father; Mother's Younger Brother"
+      performer: "Jason Forbach"
+      person_id: "53120"
       covers: null
       start: null
       end: null
     - character: "Sarah"
-      performer: "Monica L Richards"
-      person_id: "81657"
+      performer: "Ta'Nika Gibson"
+      person_id: "pbp-tanikagibson"
       covers: null
       start: null
       end: null
-    - character: "Sarah"
-      performer: "Orgena Rose"
-      person_id: "86127"
-      covers: null
-      start: null
-      end: null
-    - character: "Sarah"
-      performer: "Angela Teek"
-      person_id: "4991"
+    - character: "The Little Boy"
+      performer: "Jackson Parker Gill"
+      person_id: "pbp-jacksonparkergill"
       covers: null
       start: null
       end: null
     - character: "Booker T. Washington"
-      performer: "Leon Williams"
-      person_id: "66287"
+      performer: "David Jennings"
+      person_id: "21888"
       covers: null
       start: null
       end: null
-    - character: "Henry Ford; Tateh; Willie Conklin"
-      performer: "Bruce Winant"
-      person_id: "13268"
+    - character: "Evelyn Nesbit"
+      performer: "Marina Kondo"
+      person_id: "pbp-marinakondo"
+      covers: null
+      start: null
+      end: null
+    - character: "Evelyn Nesbit"
+      performer: "Morgan Marcell"
+      person_id: "81804"
+      covers: null
+      start: null
+      end: null
+    - character: "Coalhouse Walker, Jr.; Booker T. Washington"
+      performer: "Kent Overshown"
+      person_id: "pbp-kentovershown"
+      covers: null
+      start: null
+      end: null
+    - character: "Sarah"
+      performer: "Kayla Pecchioni"
+      person_id: "pbp-kaylapecchioni"
+      covers: null
+      start: null
+      end: null
+    - character: "The Little Girl"
+      performer: "Ellie May Sennett"
+      person_id: "pbp-elliemaysennett"
       covers: null
       start: null
       end: null
@@ -678,516 +462,535 @@ people:
   standbys: []
   creative:
     - department: "music"
-      role: "Musical Director"
-      name: "David Loud"
-      person_id: "22008"
-    - department: "music"
       role: "Conductor"
-      name: "David Loud"
-      person_id: "22008"
-    - department: "music"
-      role: "Associate Conductor"
       name: "James Moore"
       person_id: "51931"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Danny Percefull"
+      person_id: "pbp-dannypercefull"
+    - department: "music"
+      role: "Assistant Conductor"
+      name: "Cynthia Meng"
+      person_id: "pbp-cynthiameng"
+    - department: "music"
+      role: "Conductor"
+      name: "Danny Percefull"
+      person_id: "pbp-dannypercefull"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Paul Byssainthe Jr."
+      person_id: "pbp-paulbyssainthejr"
     - department: "music"
       role: "Vocal Arrangements"
       name: "Stephen Flaherty"
       person_id: "101263"
     - department: "music"
-      role: "Music Orchestrator"
+      role: "Music Director"
+      name: "James Moore"
+      person_id: "51931"
+    - department: "music"
+      role: "Orchestrations"
       name: "William David Brohn"
       person_id: "110475"
     - department: "music"
-      role: "Musical Supervisor"
-      name: "Jeffrey Huard"
-      person_id: "54308"
+      role: "Associate Music Director"
+      name: "Paul Byssainthe Jr."
+      person_id: "pbp-paulbyssainthejr"
     - department: "music"
-      role: "Dance Music Arrangements"
-      name: "David Krane"
-      person_id: "21932"
+      role: "Music Supervisor"
+      name: "James Moore"
+      person_id: "51931"
+    - department: "music"
+      role: "Music Director"
+      name: "Danny Percefull"
+      person_id: "pbp-dannypercefull"
     - department: "direction"
       role: "Director"
-      name: "Frank Galati"
-      person_id: "35473"
+      name: "Lear deBessonet"
+      person_id: "pbp-leardebessonet"
     - department: "direction"
-      role: "Livent Resident Director"
-      name: "Anne Allan"
-      person_id: "pbp-anneallan"
+      role: "LCT Kewsong Lee Artistic Director"
+      name: "Lear deBessonet"
+      person_id: "pbp-leardebessonet"
     - department: "direction"
-      role: "Musical Staging"
-      name: "Graciela Daniele"
-      person_id: "41747"
-    - department: "direction"
-      role: "Associate Resident Director"
-      name: "Tara Young"
-      person_id: "103093"
-    - department: "direction"
-      role: "Associate Resident Director"
-      name: "Stafford Arima"
-      person_id: "100769"
-    - department: "direction"
-      role: "Associate Choreographer"
-      name: "Willie Rosario"
-      person_id: "111775"
-    - department: "direction"
-      role: "Technical Director"
-      name: "Peter W Lamb"
-      person_id: "89463"
+      role: "Choreography"
+      name: "Ellenore Scott"
+      person_id: "pbp-ellenorescott"
     - department: "direction"
       role: "Fight Director"
-      name: "Joe Bostick"
-      person_id: "56244"
+      name: "Lorenzo Pisoni"
+      person_id: "68570"
     - department: "direction"
-      role: "Additional Fight Staging"
-      name: "BH Barry"
-      person_id: "7994"
+      role: "Associate Director"
+      name: "Victoria Davidjohn"
+      person_id: "pbp-victoriadavidjohn"
+    - department: "direction"
+      role: "Drama League Assistant Director"
+      name: "Nathaniel Claridad"
+      person_id: "pbp-nathanielclaridad"
+    - department: "direction"
+      role: "Associate Choreographer"
+      name: "Voltaire Wade Greene"
+      person_id: "108290"
+    - department: "direction"
+      role: "LCT Managing Director"
+      name: "Mike Schleifer"
+      person_id: "pbp-mikeschleifer"
+    - department: "direction"
+      role: "LCT Executive Director of Development and Planning"
+      name: "Naomi Grabel"
+      person_id: "pbp-naomigrabel"
+    - department: "design"
+      role: "Scenic Design"
+      name: "David Korins"
+      person_id: "21926"
     - department: "design"
       role: "Costume Design"
-      name: "Santo Loquasto"
-      person_id: "98591"
-    - department: "design"
-      role: "Associate Costume Design"
-      name: "Janet Grant"
-      person_id: "52870"
+      name: "Linda Cho"
+      person_id: "67727"
     - department: "design"
       role: "Lighting Design"
-      name: "Jules Fisher"
-      person_id: "60857"
+      name: "Adam Honoré"
+      person_id: "pbp-adamhonore"
     - department: "design"
       role: "Lighting Design"
-      name: "Peggy Eisenhauer"
-      person_id: "88542"
-    - department: "design"
-      role: "Sound Design"
-      name: "Jonathan Deans"
-      person_id: "59116"
+      name: "Donald Holder"
+      person_id: "24273"
     - department: "design"
       role: "Projection Design"
-      name: "Wendall K Harrington"
-      person_id: "109666"
+      name: "59 Studio"
+      person_id: "pbp-59studio"
     - department: "design"
-      role: "Associate Costume Design"
-      name: "Mitchell Bloom"
-      person_id: "81186"
+      role: "Projection Design"
+      name: "Benjamin Pearcy"
+      person_id: "9435"
     - department: "design"
-      role: "Associate Sound Design"
-      name: "Christopher Jordan"
-      person_id: "18100"
+      role: "Projection Design"
+      name: "Brad Peterson"
+      person_id: "12581"
     - department: "design"
-      role: "Associate Sound Design"
-      name: "Peter Hylenski"
-      person_id: "89234"
+      role: "Sound Design"
+      name: "Kai Harada"
+      person_id: "61692"
     - department: "design"
-      role: "Assistant Lighting Design"
-      name: "Edward Pierce"
-      person_id: "28208"
+      role: "Hair and Wig Design"
+      name: "Tom Watson"
+      person_id: "105667"
     - department: "design"
-      role: "Assistant Costume Design"
-      name: "Hugh Hamrick"
-      person_id: "pbp-hughhamrick"
+      role: "Makeup Design"
+      name: "Ashley Ryan"
+      person_id: "7489"
     - department: "design"
-      role: "Assistant Costume Design"
-      name: "Hyun Joo Kim"
-      person_id: "47849"
+      role: "Associate Set Designer"
+      name: "Justin West"
+      person_id: "pbp-justinwest"
     - department: "design"
-      role: "Associate Scenic Design"
-      name: "Randi Savoy"
-      person_id: "pbp-randisavoy"
+      role: "Assistant Set Designer"
+      name: "Amanda Stephens"
+      person_id: "pbp-amandastephens"
     - department: "design"
-      role: "Assistant Scenic Design"
-      name: "Harry Matheu"
-      person_id: "pbp-harrymatheu"
+      role: "Assistant Set Designer"
+      name: "Anton Volovsek"
+      person_id: "pbp-antonvolovsek"
     - department: "design"
-      role: "Assistant Costume Design"
-      name: "Melanie Huston"
-      person_id: "78043"
+      role: "Assistant Set Designer"
+      name: "Emmie Finckel"
+      person_id: "pbp-emmiefinckel"
     - department: "design"
-      role: "Assistant Costume Design"
-      name: "Nancy Granfield"
-      person_id: "pbp-nancygranfield"
+      role: "Assistant Set Designer"
+      name: "Andrew Bellomo"
+      person_id: "pbp-andrewbellomo"
+    - department: "design"
+      role: "Assistant Set Designer"
+      name: "Alexander Kuhn"
+      person_id: "pbp-alexanderkuhn"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Patrick Bevilacqua"
+      person_id: "87147"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Natalie Loveland"
+      person_id: "pbp-natalieloveland"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Alec Viken Ohanian"
+      person_id: "pbp-alecvikenohanian"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Elida Berry-Donat"
+      person_id: "pbp-elidaberrydonat"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Shannon Clarke"
+      person_id: "pbp-shannonclarke"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Victoria Bain"
+      person_id: "pbp-victoriabain"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Natalie Shipley"
+      person_id: "pbp-natalieshipley"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Owen Meadows"
+      person_id: "pbp-owenmeadows"
+    - department: "design"
+      role: "Associate Hair and Wig Designer"
+      name: "Will Vicari"
+      person_id: "pbp-willvicari"
   producers:
     - role: "Producer"
-      name: "Livent, Inc."
-      person_id: "pbp-liventinc"
+      name: "Lincoln Center Theater"
+      person_id: "pbp-lincolncentertheater"
+    - role: "LCT Executive Producer"
+      name: "Bartlett Sher"
+      person_id: "8630"
+    - role: "Stacey and Eric Mindich Producer"
+      name: "Nicole Kastrinos"
+      person_id: "84782"
+    - role: "Producer"
+      name: "Tom Kirdahy"
+      person_id: "pbp-tomkirdahy"
+    - role: "Producer"
+      name: "Kevin Ryan"
+      person_id: "63710"
+    - role: "Producer"
+      name: "Robert Greenblatt"
+      person_id: "94173"
+    - role: "Producer"
+      name: "Lamar Richardson"
+      person_id: "pbp-lamarrichardson"
+    - role: "Co-Producer"
+      name: "Thomas M. Neff"
+      person_id: "pbp-thomasmneff"
+    - role: "Co-Producer"
+      name: "Roy and Jill Furman"
+      person_id: "pbp-royandjillfurman"
+    - role: "Co-Producer"
+      name: "Stephanie P McClelland"
+      person_id: "101159"
+    - role: "Co-Producer"
+      name: "Michael Page"
+      person_id: "79043"
+    - role: "Co-Producer"
+      name: "Acton Rothschild Productions/Willette and Manny Klausner"
+      person_id: "pbp-actonrothschildproductionswilletteandmannyklausner"
+    - role: "Co-Producer"
+      name: "Alexander-Taylor Deignan/Jay and Mary Sullivan"
+      person_id: "pbp-alexandertaylordeignanjayandmarysullivan"
+    - role: "Co-Producer"
+      name: "D’Angora Padgett Productions/Janet and Marvin Rosen"
+      person_id: "pbp-dangorapadgettproductionsjanetandmarvinrosen"
+    - role: "Co-Producer"
+      name: "Maggio Lane/Rubin Bolosh"
+      person_id: "pbp-maggiolanerubinbolosh"
+    - role: "Co-Producer"
+      name: "Peter May/Coluzzi Cohen"
+      person_id: "pbp-petermaycoluzzicohen"
+    - role: "Originating Producer"
+      name: "New York City Center"
+      person_id: "pbp-newyorkcitycenter"
   crew:
-    - role: "Musical Coordinator"
-      name: "John Monaco"
-      person_id: "58182"
-    - role: "Music Contractor"
-      name: "Susan Follari"
-      person_id: "102086"
+    - role: "Creative Consultant"
+      name: "Christopher Gattelli"
+      person_id: "18077"
+    - role: "Casting"
+      name: "The Telsey Office"
+      person_id: "pbp-thetelseyoffice"
+    - role: "Casting"
+      name: "Craig Burns"
+      person_id: "pbp-craigburns"
+    - role: "Dance Captain"
+      name: "Eean Sherrod Cochran"
+      person_id: "pbp-eeansherrodcochran"
+    - role: "Fight Captain"
+      name: "Eean Sherrod Cochran"
+      person_id: "pbp-eeansherrodcochran"
     - role: "Production Manager"
-      name: "Peter W Lamb"
-      person_id: "89463"
+      name: "Paul Smithyman"
+      person_id: "87999"
     - role: "Production Stage Manager"
-      name: "Randall Whitescarver"
-      person_id: "91308"
-    - role: "Production Stage Manager"
-      name: "Tom Capps"
-      person_id: "105321"
-    - role: "Stage Manager"
-      name: "Dean R Greer"
-      person_id: "22589"
-    - role: "Assistant Stage Manager"
-      name: "Bernita Robinson"
-      person_id: "9805"
-    - role: "Assistant Stage Manager"
-      name: "Robbie Young"
-      person_id: "93648"
-    - role: "Technical Supervisor"
-      name: "Robert Whelan"
-      person_id: "94989"
-    - role: "Casting"
-      name: "Beth Russell"
-      person_id: "10340"
-    - role: "Casting"
-      name: "Arnold J. Mungioli"
-      person_id: "pbp-arnoldjmungioli"
-    - role: "Dance Captain"
-      name: "Keith LaMelle Thomas"
-      person_id: "62994"
+      name: "Cody Renard Richard"
+      person_id: "19253"
+    - role: "1st Assistant Stage Manager"
+      name: "Aaron Elgart"
+      person_id: "pbp-aaronelgart"
+    - role: "2nd Assistant Stage Manager"
+      name: "Imani Champion"
+      person_id: "pbp-imanichampion"
+    - role: "3rd Assistant Stage Manager"
+      name: "Heather Englander"
+      person_id: "pbp-heatherenglander"
+    - role: "Props Supervisor"
+      name: "Rachel M. F. Kenner"
+      person_id: "pbp-rachelmfkenner"
+    - role: "Dialect Coach"
+      name: "Deborah Hecht"
+      person_id: "22686"
     - role: "General Manager"
-      name: "Frank Scardino"
-      person_id: "35938"
+      name: "Nathan Gehan"
+      person_id: "83920"
+    - role: "Associate General Manager"
+      name: "Laura Stuart"
+      person_id: "65023"
+    - role: "Associate General Manager"
+      name: "James R. Geoghegan"
+      person_id: "pbp-jamesrgeoghegan"
     - role: "Company Manager"
-      name: "Jim Brandeberry"
-      person_id: "55446"
-    - role: "Associate Company Manager"
-      name: "Ken Davenport"
-      person_id: "63151"
+      name: "Matthew Markoff"
+      person_id: "76734"
+    - role: "Assistant Company Manager"
+      name: "Clarissa Po"
+      person_id: "pbp-clarissapo"
     - role: "General Press Representative"
-      name: "Ian Rand"
-      person_id: "47952"
-    - role: "New York Press Representative"
-      name: "Mary Bryant"
-      person_id: "75633"
-    - role: "New York Press Representative"
-      name: "Wayne Wolfe"
-      person_id: "109632"
-    - role: "Promotions"
-      name: "Keith Hurd"
-      person_id: "62987"
+      name: "DKC/O&amp;M"
+      person_id: "pbp-dkcoampm"
+    - role: "Press Representative"
+      name: "Rick Miramontez"
+      person_id: "93343"
+    - role: "Press Representative"
+      name: "Marie Bshara"
+      person_id: "pbp-mariebshara"
+    - role: "Press Representative"
+      name: "Kendall Edwards"
+      person_id: "pbp-kendalledwards"
+    - role: "Press Representative"
+      name: "Morgan Zysman"
+      person_id: "pbp-morganzysman"
+    - role: "Press Representative"
+      name: "Bailey Everett"
+      person_id: "pbp-baileyeverett"
+    - role: "Advertising"
+      name: "AKA"
+      person_id: "pbp-aka"
+    - role: "Chief Marketing Officer"
+      name: "Robert Jones"
+      person_id: "94315"
+    - role: "Production Stage Manager"
+      name: "Timothy R Semon"
+      person_id: "105093"
     - role: "Production Supervisor"
-      name: "Randall Whitescarver"
-      person_id: "91308"
-    - role: "Assistant Production Manager"
-      name: "Corin Gutteridge"
-      person_id: "19760"
-    - role: "Assistant Fight Captain"
-      name: "Colton Green"
-      person_id: "19389"
-    - role: "Dance Captain"
-      name: "Susan Burk"
-      person_id: "pbp-susanburk"
-    - role: "Assistant Dance Captain"
-      name: "Bernard Dotson"
-      person_id: "9582"
+      name: "Cody Renard Richard"
+      person_id: "19253"
+    - role: "1st Assistant Stage Manager"
+      name: "Imani Champion"
+      person_id: "pbp-imanichampion"
+    - role: "2nd Assistant Stage Manager"
+      name: "Nic Steffes"
+      person_id: "pbp-nicsteffes"
   orchestra:
-    - instrument: "Concert Master"
-      performer: "Paul Woodiel"
-      person_id: "88100"
+    - instrument: "Piano"
+      performer: "Danny Percefull"
+      person_id: "pbp-dannypercefull"
       chair: null
-    - instrument: "Bass"
-      performer: "Robert Renino"
-      person_id: "94725"
+    - instrument: "Keyboard"
+      performer: "Danny Percefull"
+      person_id: "pbp-dannypercefull"
       chair: null
-    - instrument: "Cello"
-      performer: "Jenny Langham"
-      person_id: "54660"
+    - instrument: "Keyboard"
+      performer: "Cynthia Meng"
+      person_id: "pbp-cynthiameng"
       chair: null
-    - instrument: "Cello"
-      performer: "Vivian Israel"
-      person_id: "108165"
+    - instrument: "Woodwind"
+      performer: "Andrew Rehrig"
+      person_id: "pbp-andrewrehrig"
       chair: null
-    - instrument: "Clarinet/E. Flat Clarinet"
-      performer: "Owen Kotler"
-      person_id: "86417"
+    - instrument: "Woodwind"
+      performer: "Hsan-Fong Chen"
+      person_id: "pbp-hsanfongchen"
       chair: null
-    - instrument: "Drums"
-      performer: "Marty Morrell"
-      person_id: "75427"
+    - instrument: "Woodwind"
+      performer: "Jonathan Levine"
+      person_id: "59160"
       chair: null
-    - instrument: "Flute/Alto Sax/Soprano Sax/ Bass Clarinet"
-      performer: "Vincent DellaRocca"
-      person_id: "107409"
+    - instrument: "Woodwind"
+      performer: "Emma Reinhart"
+      person_id: "pbp-emmareinhart"
       chair: null
-    - instrument: "Flute/Piccolo"
-      performer: "Brian Miller"
-      person_id: "12914"
+    - instrument: "Trumpet"
+      performer: "Alex Bender"
+      person_id: "2456"
       chair: null
-    - instrument: "French Horns"
-      performer: "Paul Riggio"
-      person_id: "87942"
+    - instrument: "Trumpet"
+      performer: "Rebecca Steinberg"
+      person_id: "pbp-rebeccasteinberg"
       chair: null
-    - instrument: "French Horns"
-      performer: "Lisa Pike"
-      person_id: "pbp-lisapike"
+    - instrument: "French Horn"
+      performer: "William De Vos"
+      person_id: "110484"
       chair: null
-    - instrument: "Guitar/Banjo/Mandolin"
-      performer: "Greg Utzig"
-      person_id: "41919"
-      chair: null
-    - instrument: "Oboe/English Horn"
-      performer: "Bill Meredith"
-      person_id: "11210"
-      chair: null
-    - instrument: "Percussion"
-      performer: "Bruce Doctor"
-      person_id: "13156"
+    - instrument: "French Horn"
+      performer: "Judy Yin-Chi Lee"
+      person_id: "pbp-judyyinchilee"
       chair: null
     - instrument: "Trombone"
-      performer: "Charles Gordon"
-      person_id: "16364"
+      performer: "Jason Jackson"
+      person_id: "53139"
       chair: null
-    - instrument: "Trumpet"
-      performer: "Jeffrey Kievit"
-      person_id: "54311"
+    - instrument: "Trombone"
+      performer: "Jeff Caswell"
+      person_id: "54152"
       chair: null
-    - instrument: "Trumpet"
-      performer: "Christian Jaudes"
-      person_id: "17826"
+    - instrument: "Tuba"
+      performer: "Andrew Bove"
+      person_id: "pbp-andrewbove"
       chair: null
-    - instrument: "Tuba/Baritone Horn"
-      performer: "Earl McIntyre"
-      person_id: "26416"
+    - instrument: "Percussion"
+      performer: "Sean Ritenauer"
+      person_id: "99170"
+      chair: null
+    - instrument: "Drums"
+      performer: "Rich Rosenzweig"
+      person_id: "92445"
+      chair: null
+    - instrument: "Guitar"
+      performer: "Eric B Davis"
+      person_id: "31106"
+      chair: null
+    - instrument: "Banjo"
+      performer: "Eric B Davis"
+      person_id: "31106"
+      chair: null
+    - instrument: "Harp"
+      performer: "Stacey Shames"
+      person_id: "100748"
+      chair: null
+    - instrument: "Violin (Concert Master)"
+      performer: "Una Tone"
+      person_id: "pbp-unatone"
+      chair: null
+    - instrument: "Violin"
+      performer: "Ashley Horne"
+      person_id: "pbp-ashleyhorne"
+      chair: null
+    - instrument: "Violin"
+      performer: "Chala Yancy"
+      person_id: "pbp-chalayancy"
+      chair: null
+    - instrument: "Violin"
+      performer: "Sarah Zun"
+      person_id: "pbp-sarahzun"
+      chair: null
+    - instrument: "Violin"
+      performer: "Epongue Ekille"
+      person_id: "pbp-epongueekille"
+      chair: null
+    - instrument: "Violin"
+      performer: "Lily Holgate"
+      person_id: "pbp-lilyholgate"
       chair: null
     - instrument: "Viola"
-      performer: "Richard Clark"
-      person_id: "92599"
+      performer: "Tia Allen"
+      person_id: "pbp-tiaallen"
       chair: null
     - instrument: "Viola"
-      performer: "Susan Follari"
-      person_id: "102086"
+      performer: "Molly Goldman"
+      person_id: "pbp-mollygoldman"
       chair: null
-    - instrument: "Violin"
-      performer: "Lesa Terry"
-      person_id: "66618"
+    - instrument: "Cello"
+      performer: "Laura Bontrager"
+      person_id: "64859"
       chair: null
-    - instrument: "Violin"
-      performer: "Blair Lawhead"
-      person_id: "pbp-blairlawhead"
+    - instrument: "Cello"
+      performer: "Caryl Paisner"
+      person_id: "15221"
       chair: null
-    - instrument: "Violin"
-      performer: "Christopher Cardona"
-      person_id: "pbp-christophercardona"
+    - instrument: "Bass"
+      performer: "Corey Schutzer"
+      person_id: "pbp-coreyschutzer"
       chair: null
-    - instrument: "Violin"
-      performer: "Cecelia Hobbs Gardner"
-      person_id: "15554"
+    - instrument: "Keyboard Programming"
+      performer: "James Harp"
+      person_id: "pbp-jamesharp"
       chair: null
-    - instrument: "Violin"
-      performer: "Ella Rutkovsky"
-      person_id: "29871"
+    - instrument: "Trumpet"
+      performer: "Timothy Schadt"
+      person_id: "105097"
+      chair: null
+    - instrument: "Piano"
+      performer: "Caleb Hoyer"
+      person_id: "pbp-calebhoyer"
+      chair: null
+    - instrument: "Keyboard"
+      performer: "Caleb Hoyer"
+      person_id: "pbp-calebhoyer"
       chair: null
   replacements:
     - role: "Replacement Performer"
-      name: "Ann Van Cleave"
-      person_id: "5450"
-      character: "2nd Bureaucrat; Ensemble; Kathleen; Welfare Official; Mother"
+      name: "Jake Pedersen"
+      person_id: "pbp-jakepedersen"
+      character: "Baron's Assistant; Trolley Conductor; Ensemble; Mother's Younger Brother"
     - role: "Replacement Performer"
-      name: "Valerie Hawkins"
-      person_id: "106599"
-      character: "2nd Bureaucrat; Kathleen"
+      name: "Alan Wiggins"
+      person_id: "1959"
+      character: "Booker T. Washington"
     - role: "Replacement Performer"
-      name: "Kennl Hobson"
-      person_id: "63487"
-      character: "Black Lawyer; Gang Member; Matthew Henson"
+      name: "Alijah Joseph"
+      person_id: "pbp-alijahjoseph"
+      character: "Coalhouse Walker III"
     - role: "Replacement Performer"
-      name: "Todd Thurston"
-      person_id: "105257"
-      character: "Child Buyer; Clerk; Conductor; Doctor; Fireman; Foreman; Policeman; Reporter; Town Hall Bureaucrat; Trolley Conductor; Willie Conklin"
+      name: "Caleb Stallings"
+      person_id: "pbp-calebstallings"
+      character: "Coalhouse Walker III"
     - role: "Replacement Performer"
-      name: "John D Baker"
-      person_id: "57204"
-      character: "Child Buyer; Clerk; Conductor; Doctor; Fireman; Harry K. Thaw; Policeman; Reporter; Stanford White; Town Hall Bureaucrat"
+      name: "Hunter Harlem Beadle"
+      person_id: "pbp-hunterharlembeadle"
+      character: "Coalhouse Walker III"
     - role: "Replacement Performer"
-      name: "Paul Harman"
-      person_id: "87672"
-      character: "Child Buyer; Doctor; Ensemble"
+      name: "Kameron Lyons"
+      person_id: "pbp-kameronlyons"
+      character: "Coalhouse Walker III"
     - role: "Replacement Performer"
-      name: "Ron Trenouth"
-      person_id: "pbp-rontrenouth"
-      character: "Child Buyer; Doctor; Ensemble"
-    - role: "Replacement Performer"
-      name: "Leon Williams"
-      person_id: "66287"
-      character: "Coalhouse Walker Jr."
-    - role: "Replacement Performer"
-      name: "JD Webster"
-      person_id: "49886"
+      name: "Destinee Rea"
+      person_id: "23191"
       character: "Ensemble"
     - role: "Replacement Performer"
-      name: "Jeff Hairston"
-      person_id: "54179"
+      name: "Keenan D. Washington"
+      person_id: "pbp-keenandwashington"
       character: "Ensemble"
     - role: "Replacement Performer"
-      name: "Johmaalya Adelekan"
-      person_id: "56708"
+      name: "Olivia Hernandez"
+      person_id: "pbp-oliviahernandez"
       character: "Ensemble"
     - role: "Replacement Performer"
-      name: "Kimberly Dawn Neumann"
-      person_id: "63843"
-      character: "Ensemble"
+      name: "Ellie Fishman"
+      person_id: "pbp-elliefishman"
+      character: "Evelyn Nesbit"
     - role: "Replacement Performer"
-      name: "Kimberly JaJuan"
-      person_id: "63853"
-      character: "Ensemble"
+      name: "Paul Slade Smith"
+      person_id: "87993"
+      character: "Grandfather; Judge; Ensemble"
     - role: "Replacement Performer"
-      name: "Laurie Williamson"
-      person_id: "65207"
-      character: "Ensemble"
+      name: "Nick Gaswirth"
+      person_id: "84664"
+      character: "J.P. Morgan; Admiral Peary; Ensemble"
     - role: "Replacement Performer"
-      name: "Leslie Bell"
-      person_id: "66655"
-      character: "Ensemble"
-    - role: "Replacement Performer"
-      name: "Adam Hunter"
-      person_id: "787"
-      character: "Ensemble"
-    - role: "Replacement Performer"
-      name: "Nora Brennan"
-      person_id: "85175"
-      character: "Ensemble"
-    - role: "Replacement Performer"
-      name: "Rosena M Hill+Jackson"
-      person_id: "96317"
-      character: "Ensemble"
-    - role: "Replacement Performer"
-      name: "Rusty Mowery"
-      person_id: "97018"
-      character: "Ensemble"
-    - role: "Replacement Performer"
-      name: "Sean Grant"
-      person_id: "99136"
-      character: "Ensemble"
-    - role: "Replacement Performer"
-      name: "James Delisco Beeks"
-      person_id: "pbp-jamesdeliscobeeks"
-      character: "Ensemble"
-    - role: "Replacement Performer"
-      name: "Josh Tower"
-      person_id: "pbp-joshtower"
-      character: "Ensemble"
-    - role: "Replacement Performer"
-      name: "Mindy Franzese Wild"
-      person_id: "pbp-mindyfranzesewild"
-      character: "Ensemble"
-    - role: "Replacement Performer"
-      name: "Zoie Quinde"
-      person_id: "pbp-zoiequinde"
-      character: "Ensemble"
-    - role: "Replacement Performer"
-      name: "Mary Sharon Dziedzic"
-      person_id: "76251"
-      character: "Ensemble; 2nd Bureaucrat; Baron's Assistant; Brigit; Kathleen; Welfare Official"
-    - role: "Replacement Performer"
-      name: "Amy Bodnar"
-      person_id: "4340"
-      character: "Ensemble; Evelyn Nesbit"
-    - role: "Replacement Performer"
-      name: "Robert Loftin"
-      person_id: "94437"
-      character: "Ensemble; Harry K. Thaw; Policeman"
-    - role: "Replacement Performer"
-      name: "Roberta Duchak"
-      person_id: "pbp-robertaduchak"
-      character: "Ensemble; Mother"
-    - role: "Replacement Performer"
-      name: "Eric Jordan Young"
-      person_id: "31177"
-      character: "Ensemble; Pas de Deux"
-    - role: "Replacement Performer"
-      name: "Deidre Lang"
-      person_id: "pbp-deidrelang"
-      character: "Ensemble; Pas de Deux"
-    - role: "Replacement Performer"
-      name: "Albert Christmas"
-      person_id: "pbp-albertchristmas"
-      character: "Ensemble; Swing; Black Lawyer; Gang Member; Matthew Henson; Pas de Deux"
-    - role: "Replacement Performer"
-      name: "Erick Devine"
-      person_id: "31328"
-      character: "Foreman; J. P. Morgan"
-    - role: "Replacement Performer"
-      name: "Rod Campbell"
-      person_id: "95253"
-      character: "Grandfather"
-    - role: "Replacement Performer"
-      name: "Joe Langworth"
-      person_id: "56375"
-      character: "Harry K. Thaw; Stanford White"
-    - role: "Replacement Performer"
-      name: "David Masenheimer"
-      person_id: "22043"
-      character: "Henry Ford"
-    - role: "Replacement Performer"
-      name: "Gordon Stanley"
-      person_id: "41355"
-      character: "J. P. Morgan; Judge"
-    - role: "Replacement Performer"
-      name: "Davon Harris"
-      person_id: "pbp-davonharris"
-      character: "Little Coalhouse [Alternate]"
-    - role: "Replacement Performer"
-      name: "Isaiah S. Henderson"
-      person_id: "pbp-isaiahshenderson"
-      character: "Little Coalhouse [Alternate]"
-    - role: "Replacement Performer"
-      name: "Landel Thorman"
-      person_id: "pbp-landelthorman"
-      character: "Little Coalhouse [Alternate]"
-    - role: "Replacement Performer"
-      name: "Allyson Tucker"
-      person_id: "3907"
-      character: "Pas de Deux"
-    - role: "Replacement Performer"
-      name: "Karen Andrew"
-      person_id: "61754"
-      character: "Pas de Deux"
-    - role: "Replacement Performer"
-      name: "Bernard Dotson"
-      person_id: "9582"
-      character: "Pas de Deux; Pas de Deux"
-    - role: "Replacement Performer"
-      name: "Thomas Toner"
-      person_id: "104776"
-      character: "Reporter"
-    - role: "Replacement Performer"
-      name: "Lovena Fox"
-      person_id: "pbp-lovenafox"
+      name: "Jenny Mollet"
+      person_id: "pbp-jennymollet"
       character: "Sarah"
     - role: "Replacement Performer"
-      name: "Tina Fabrique"
-      person_id: "105125"
-      character: "Sarah's Friend"
+      name: "Allysa Shorte"
+      person_id: "3906"
+      character: "Swing; Brigit; Kathleen; Welfare Official"
     - role: "Replacement Performer"
-      name: "Michael Hyatt"
-      person_id: "pbp-michaelhyatt"
-      character: "Sarah's Friend"
+      name: "Brandon LaVar"
+      person_id: "pbp-brandonlavar"
+      character: "Swing; Matthew Henson; Coalhouse Follower; Reporter"
     - role: "Replacement Performer"
-      name: "Janice Lorraine Holt"
-      person_id: "52992"
-      character: "Swing"
+      name: "Ben Cherry"
+      person_id: "9157"
+      character: "Swing; Tateh; Harry Houdini; Grandfather/Judge; Henry Ford/Policeman #1/Train Conductor; Willie Conklin/Harry K. Thaw/Jury Foreman/Police #2; J.P. Morgan/Admiral Peary; Stanford White/D.A. Charles S. Whitman/Doctor/Customer; Baron's Assistant/Trolley Conductor"
     - role: "Replacement Performer"
-      name: "Michael Demby Cain"
-      person_id: "79314"
-      character: "Swing"
+      name: "Greyson Chapman"
+      person_id: "pbp-greysonchapman"
+      character: "The Little Boy"
     - role: "Replacement Performer"
-      name: "Robert Barry Fleming"
-      person_id: "93746"
-      character: "Swing"
-    - role: "Replacement Performer"
-      name: "Sherry Boone"
-      person_id: "99812"
-      character: "Swing"
-    - role: "Replacement Performer"
-      name: "Jacquelyn Hodges"
-      person_id: "pbp-jacquelynhodges"
-      character: "Swing"
-    - role: "Replacement Performer"
-      name: "Susan Burk"
-      person_id: "pbp-susanburk"
-      character: "Swing"
+      name: "Aerina DeBoer"
+      person_id: "pbp-aerinadeboer"
+      character: "The Little Girl"
   guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
@@ -1473,7 +1276,7 @@ awards:
     result: "won"
     recipient: "Joshua Henry"
     recipient_type: "person"
-    person_id: null
+    person_id: "60359"
     productions:
       - "Ragtime"
     production_ids:
@@ -1488,7 +1291,7 @@ awards:
     result: "nominated"
     recipient: "Brandon Uranowitz"
     recipient_type: "person"
-    person_id: null
+    person_id: "12674"
     productions:
       - "Ragtime"
     production_ids:
@@ -1503,7 +1306,7 @@ awards:
     result: "won"
     recipient: "Caissie Levy"
     recipient_type: "person"
-    person_id: null
+    person_id: "13966"
     productions:
       - "Ragtime"
     production_ids:
@@ -1518,7 +1321,7 @@ awards:
     result: "nominated"
     recipient: "Ben Levi Ross"
     recipient_type: "person"
-    person_id: null
+    person_id: "pbp-benleviross"
     productions:
       - "Ragtime"
     production_ids:
@@ -1533,7 +1336,7 @@ awards:
     result: "nominated"
     recipient: "Nichelle Lewis"
     recipient_type: "person"
-    person_id: null
+    person_id: "pbp-nichellelewis"
     productions:
       - "Ragtime"
     production_ids:
@@ -1548,7 +1351,7 @@ awards:
     result: "nominated"
     recipient: "Linda Cho"
     recipient_type: "person"
-    person_id: null
+    person_id: "67727"
     productions:
       - "Ragtime"
     production_ids:
@@ -1578,7 +1381,7 @@ awards:
     result: "won"
     recipient: "Kai Harada"
     recipient_type: "person"
-    person_id: null
+    person_id: "61692"
     productions:
       - "Ragtime"
     production_ids:
@@ -1593,7 +1396,7 @@ awards:
     result: "nominated"
     recipient: "Lear deBessonet"
     recipient_type: "person"
-    person_id: null
+    person_id: "pbp-leardebessonet"
     productions:
       - "Ragtime"
     production_ids:
@@ -1608,7 +1411,7 @@ awards:
     result: "nominated"
     recipient: "Ellenore Scott"
     recipient_type: "person"
-    person_id: null
+    person_id: "pbp-ellenorescott"
     productions:
       - "Ragtime"
     production_ids:
@@ -1623,7 +1426,7 @@ awards:
     result: "nominated"
     recipient: "Ellenore Scott"
     recipient_type: "person"
-    person_id: null
+    person_id: "pbp-ellenorescott"
     productions:
       - "Ragtime"
     production_ids:
@@ -1653,7 +1456,7 @@ awards:
     result: "nominated"
     recipient: "Adam Honoré"
     recipient_type: "person"
-    person_id: null
+    person_id: "pbp-adamhonore"
     productions:
       - "Ragtime"
     production_ids:
@@ -1668,7 +1471,7 @@ awards:
     result: "nominated"
     recipient: "Donald Holder"
     recipient_type: "person"
-    person_id: null
+    person_id: "24273"
     productions:
       - "Ragtime"
     production_ids:
@@ -1683,7 +1486,7 @@ awards:
     result: "nominated"
     recipient: "Kai Harada"
     recipient_type: "person"
-    person_id: null
+    person_id: "61692"
     productions:
       - "Ragtime"
     production_ids:
@@ -1698,7 +1501,7 @@ awards:
     result: "won"
     recipient: "Lear deBessonet"
     recipient_type: "person"
-    person_id: null
+    person_id: "pbp-leardebessonet"
     productions:
       - "Ragtime"
     production_ids:
@@ -1713,7 +1516,7 @@ awards:
     result: "won"
     recipient: "Ben Levi Ross"
     recipient_type: "person"
-    person_id: null
+    person_id: "pbp-benleviross"
     productions:
       - "Ragtime"
     production_ids:
@@ -1728,7 +1531,7 @@ awards:
     result: "won"
     recipient: "Caissie Levy"
     recipient_type: "person"
-    person_id: null
+    person_id: "13966"
     productions:
       - "Ragtime"
     production_ids:
@@ -1743,7 +1546,7 @@ awards:
     result: "won"
     recipient: "Joshua Henry"
     recipient_type: "person"
-    person_id: null
+    person_id: "60359"
     productions:
       - "Ragtime"
     production_ids:
@@ -1758,7 +1561,7 @@ awards:
     result: "nominated"
     recipient: "Brandon Uranowitz"
     recipient_type: "person"
-    person_id: null
+    person_id: "12674"
     productions:
       - "Ragtime"
     production_ids:
@@ -1803,7 +1606,7 @@ awards:
     result: "nominated"
     recipient: "Caissie Levy"
     recipient_type: "person"
-    person_id: null
+    person_id: "13966"
     productions:
       - "Ragtime"
     production_ids:
@@ -1818,7 +1621,7 @@ awards:
     result: "nominated"
     recipient: "Brandon Uranowitz"
     recipient_type: "person"
-    person_id: null
+    person_id: "12674"
     productions:
       - "Ragtime"
     production_ids:
@@ -1833,7 +1636,7 @@ awards:
     result: "won"
     recipient: "Joshua Henry"
     recipient_type: "person"
-    person_id: null
+    person_id: "60359"
     productions:
       - "Ragtime"
     production_ids:
@@ -1848,7 +1651,7 @@ awards:
     result: "won"
     recipient: "Lear deBessonet"
     recipient_type: "person"
-    person_id: null
+    person_id: "pbp-leardebessonet"
     productions:
       - "Ragtime"
     production_ids:
@@ -1878,7 +1681,7 @@ awards:
     result: "won"
     recipient: "59 Studio"
     recipient_type: "person"
-    person_id: null
+    person_id: "pbp-59studio"
     productions:
       - "Ragtime"
     production_ids:
@@ -1893,7 +1696,7 @@ awards:
     result: "won"
     recipient: "Ben Levi Ross"
     recipient_type: "person"
-    person_id: null
+    person_id: "pbp-benleviross"
     productions:
       - "Ragtime"
     production_ids:
@@ -1908,7 +1711,7 @@ awards:
     result: "nominated"
     recipient: "Brandon Uranowitz"
     recipient_type: "person"
-    person_id: null
+    person_id: "12674"
     productions:
       - "Ragtime"
     production_ids:
@@ -1923,7 +1726,7 @@ awards:
     result: "won"
     recipient: "Joshua Henry"
     recipient_type: "person"
-    person_id: null
+    person_id: "60359"
     productions:
       - "Ragtime"
     production_ids:
@@ -1938,7 +1741,7 @@ awards:
     result: "won"
     recipient: "Lear deBessonet"
     recipient_type: "person"
-    person_id: null
+    person_id: "pbp-leardebessonet"
     productions:
       - "Ragtime"
     production_ids:
@@ -2027,73 +1830,49 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| 2nd Bureaucrat; Ensemble; Kathleen; Welfare Official | Anne Kanengeiser |
-| Admiral Peary; Ensemble; Reporter | Rod Campbell |
-| Baron's Assistant; Brigit; Ensemble | Anne L Nathan |
-| Black Lawyer; Ensemble; Gang Member; Matthew Henson | Duane Martin Foster |
-| Booker T. Washington | Tommy Hollis |
-| Charles S. Whitman; Ensemble; Reporter; Trolley Conductor | Gordon Stanley |
-| Clerk; Ensemble; Fireman; Reporter | Jeffrey Kuhn |
-| Coalhouse Walker Jr. | Brian Stokes Mitchell |
-| Conductor; Ensemble | Joe Locarro |
-| Dirty Old Man; Doctor; Ensemble; White Lawyer | Bruce Winant |
-| Emma Goldman | Judy Kaye |
-| Ensemble | Sondra M Bonitto |
-| Ensemble | Darlene Bel Grayson |
-| Ensemble | Donna Dunmire |
-| Ensemble | Elisa Heinsohn |
-| Ensemble | Allyson Tucker |
-| Ensemble | Angela Teek |
-| Ensemble | Jamie Chandler Torns |
-| Ensemble | Joe Langworth |
-| Ensemble | Leon Williams |
-| Ensemble | Adam Dyer |
-| Ensemble | Mimi Quillin |
-| Ensemble | Orgena Rose |
-| Ensemble | Panchali Null |
-| Ensemble | Patty Goble |
-| Ensemble | Ralph Deaton |
-| Ensemble | Rodrick Dixon |
-| Ensemble | Bernard Dotson |
-| Ensemble | Shaun Amyot |
-| Ensemble; Harry K. Thaw; Policeman | Colton Green |
-| Ensemble; Pas de Deux | Keith LaMelle Thomas |
-| Ensemble; Pas de Deux | Monica L Richards |
-| Ensemble; Stanford White | Kevin Bogue |
-| Evelyn Nesbit | Lynnette Perry |
-| Father | Mark Jacoby |
-| Grandfather; Foreman | Conrad McLaren |
-| Harry Houdini | Jim Corti |
-| Henry Ford; Policeman; Town Hall Bureaucrat | Larry Daggett |
-| J. P. Morgan; Judge | Mike O'Carroll |
-| Little Coalhouse [Alternate] | Michael Redd |
-| Little Coalhouse [Alternate] | Shane Rogers |
-| Mother | Marin Mazzie |
-| Mother's Younger Brother | Steven Sutcliffe |
-| Sarah | Audra McDonald |
-| Sarah's Friend | Vanessa Townsell |
-| Tateh | Peter Friedman |
-| The Little Boy | Alex Strange |
-| The Little Girl | Lea Michele |
-| Unnamed role | Thomas Toner |
-| Unnamed role | Darlesia Cearcy |
-| Unnamed role | Donna Bullock |
-| Unnamed role | Alton Fitzgerald White |
-| Unnamed role | James Stovall |
-| Unnamed role | Janine LaManna |
-| Unnamed role | John Dossett |
-| Unnamed role | John Rubinstein |
-| Unnamed role | Joseph Dellger |
-| Unnamed role | Anthony Blair Hall |
-| Unnamed role | LaChanze |
-| Unnamed role | Michael Rupert |
-| Unnamed role | Michele Ragusa |
-| Unnamed role | Michelle Dawson |
-| Unnamed role | Bernie Yvon |
-| Unnamed role | Christopher Cordell |
-| Unnamed role | Elizabeth Lundberg |
-| Unnamed role | Scott Carollo |
-| Willie Conklin | David Mucci |
+| Baron's Assistant; Trolley Conductor; Ensemble | Nicholas Barrón |
+| Booker T. Washington | John Clay III |
+| Brigit; Ensemble | Briana Carlson Goodman |
+| Coalhouse Follower; Ensemble | Deandre Sevon |
+| Coalhouse Walker III | Kaleb Johnson |
+| Coalhouse Walker III | Kane Emmanuel Miller |
+| Coalhouse Walker, Jr. | Joshua Henry |
+| Emma Goldman | Shaina Taub |
+| Ensemble | David Jennings |
+| Ensemble | Morgan Marcell |
+| Ensemble | Rheaume Crenshaw |
+| Ensemble | Jordan Chin |
+| Ensemble | Kayla Pecchioni |
+| Ensemble | Marina Kondo |
+| Ensemble | Ta'Nika Gibson |
+| Evelyn Nesbit | Anna Grace Barlow |
+| Father | Colin Donnell |
+| Grandfather; Judge; Ensemble | Tom Nelis |
+| Harry Houdini | Rodd Cyrus |
+| Henry Ford; Policeman #1; Train Conductor; Ensemble | Jason Forbach |
+| J.P. Morgan; Admiral Peary; Ensemble | John Rapson |
+| Kathleen; Ensemble | Ellie Fishman |
+| Matthew Henson; Ensemble | Alan Wiggins |
+| Mother | Caissie Levy |
+| Mother's Younger Brother | Ben Levi Ross |
+| Reporter; Ensemble | Kent Overshown |
+| Sarah | Nichelle Lewis |
+| Sarah's Friend; Ensemble | Allison Blackwell |
+| Stanford White; D.A. Charles S. Whitman; Doctor; Customer; Ensemble | Billy Cohen |
+| Tateh | Brandon Uranowitz |
+| The Little Boy | Nick Barrington |
+| The Little Girl | Tabitha Lawing |
+| Unnamed role | Julie Benko |
+| Unnamed role | Matthew Scott |
+| Unnamed role | Morgan Marcell |
+| Unnamed role | Ben Davis |
+| Unnamed role | Aerina DeBoer |
+| Unnamed role | Ellie May Sennett |
+| Unnamed role | Jackson Parker Gill |
+| Unnamed role | Jake Pedersen |
+| Unnamed role | Marina Kondo |
+| Welfare Official; Ensemble | Lauren Blackman |
+| Willie Conklin; Harry K. Thaw; Jury Foreman; Policeman #2; Ensemble | Jacob Keith Watson |
 
 Roles are alphabetical; the source does not preserve billing order.
 
@@ -2101,92 +1880,50 @@ Roles are alphabetical; the source does not preserve billing order.
 
 | Character | Performer | Credit |
 | --- | --- | --- |
-| Booker T. Washington | Leon Williams | Understudy/Swing |
-| Booker T. Washington; Coalhouse Walker Jr. | Duane Martin Foster | Understudy/Swing |
-| Charles S. Whitman; Harry Houdini | Colton Green | Understudy/Swing |
-| Emma Goldman | Anne L Nathan | Understudy/Swing |
-| Evelyn Nesbit | Elisa Heinsohn | Understudy/Swing |
-| Evelyn Nesbit | Jamie Chandler Torns | Understudy/Swing |
-| Father; Foreman; Trolley Conductor | Rod Campbell | Understudy/Swing |
-| Harry Houdini; Mother's Younger Brother | Jeffrey Kuhn | Understudy/Swing |
-| Harry Houdini; Mother's Younger Brother | Joe Langworth | Understudy/Swing |
-| Henry Ford; Tateh; Willie Conklin | Bruce Winant | Understudy/Swing |
-| Mother | Anne Kanengeiser | Understudy/Swing |
-| Mother | Patty Goble | Understudy/Swing |
-| Mother's Younger Brother | Joe Locarro | Understudy/Swing |
-| Sarah | Angela Teek | Understudy/Swing |
-| Sarah | Monica L Richards | Understudy/Swing |
-| Sarah | Orgena Rose | Understudy/Swing |
-| Sarah's Friend | Sondra M Bonitto | Understudy/Swing |
-| Sarah's Friend | Darlene Bel Grayson | Understudy/Swing |
-| Swing | Dioni Michelle Collins | Understudy/Swing |
-| Swing | John D Baker | Understudy/Swing |
-| Swing | Karen Andrew | Understudy/Swing |
-| Swing | Kennl Hobson | Understudy/Swing |
-| Swing | Mary Sharon Dziedzic | Understudy/Swing |
-| Swing; Admiral Peary; Charles S. Whitman; Father; Grandfather; Henry Ford; J. P. Morgan | Todd Thurston | Understudy/Swing |
-| Swing; Baron's Assistant; Brigit; Emma Goldman; Welfare Official | Valerie Hawkins | Understudy/Swing |
-| Swing; Matthew Henson | Mark Cassius | Understudy/Swing |
-| Tateh | Jim Corti | Understudy/Swing |
-| The Little Boy | Pierce Cravens | Understudy/Swing |
-| The Little Girl | Nicole Dos Santos | Understudy/Swing |
+| Booker T. Washington | David Jennings | Understudy/Swing |
+| Coalhouse Walker, Jr. | John Clay III | Understudy/Swing |
+| Coalhouse Walker, Jr.; Booker T. Washington | Kent Overshown | Understudy/Swing |
+| Emma Goldman | Briana Carlson Goodman | Understudy/Swing |
+| Evelyn Nesbit | Morgan Marcell | Understudy/Swing |
+| Evelyn Nesbit | Marina Kondo | Understudy/Swing |
+| Father; Mother's Younger Brother | Jason Forbach | Understudy/Swing |
+| Mother | Lauren Blackman | Understudy/Swing |
+| Mother’s Younger Brother | Nicholas Barrón | Understudy/Swing |
+| Sarah | Kayla Pecchioni | Understudy/Swing |
+| Sarah | Ta'Nika Gibson | Understudy/Swing |
+| Sarah's Friend | Rheaume Crenshaw | Understudy/Swing |
+| Swing; Father; Grandfather/Judge; Henry Ford/Policeman #1/Train Conductor; Willie Conklin/Harry K. Thaw/Jury Foreman/Police #2; J.P. Morgan/Admiral Peary; Stanford White/D.A. Charles S. Whitman/Doctor/Customer; Baron's Assistant/Trolley Conductor | Matthew Scott | Understudy/Swing |
+| Swing; Matthew Henson; Coalhouse Follower; Reporter | Eean Sherrod Cochran | Understudy/Swing |
+| Swing; Mother; Emma Goldman; Brigit; Kathleen; Welfare Official | Kerry Conte | Understudy/Swing |
+| Swing; Sarah's Friend | Jenny Mollet | Understudy/Swing |
+| Swing; Tateh; Harry Houdini; Grandfather/Judge; Henry Ford/Policeman #1/Train Conductor; Willie Conklin/Harry K. Thaw/Jury Foreman/Police #2; J.P. Morgan/Admiral Peary; Stanford White/D.A. Charles S. Whitman/Doctor/Customer; Baron's Assistant/Trolley Conductor | Nick Gaswirth | Understudy/Swing |
+| Tateh; Harry Houdini | Billy Cohen | Understudy/Swing |
+| The Little Boy | Jackson Parker Gill | Understudy/Swing |
+| The Little Girl | Ellie May Sennett | Understudy/Swing |
+| Understudy/Swing | Nicholas Barrón | Understudy/Swing |
 
 ## Cast Replacements
 
 | Character | Performer | Credit |
 | --- | --- | --- |
-| 2nd Bureaucrat; Ensemble; Kathleen; Welfare Official; Mother | Ann Van Cleave | Replacement Performer |
-| 2nd Bureaucrat; Kathleen | Valerie Hawkins | Replacement Performer |
-| Black Lawyer; Gang Member; Matthew Henson | Kennl Hobson | Replacement Performer |
-| Child Buyer; Clerk; Conductor; Doctor; Fireman; Foreman; Policeman; Reporter; Town Hall Bureaucrat; Trolley Conductor; Willie Conklin | Todd Thurston | Replacement Performer |
-| Child Buyer; Clerk; Conductor; Doctor; Fireman; Harry K. Thaw; Policeman; Reporter; Stanford White; Town Hall Bureaucrat | John D Baker | Replacement Performer |
-| Child Buyer; Doctor; Ensemble | Paul Harman | Replacement Performer |
-| Child Buyer; Doctor; Ensemble | Ron Trenouth | Replacement Performer |
-| Coalhouse Walker Jr. | Leon Williams | Replacement Performer |
-| Ensemble | JD Webster | Replacement Performer |
-| Ensemble | Jeff Hairston | Replacement Performer |
-| Ensemble | Johmaalya Adelekan | Replacement Performer |
-| Ensemble | Kimberly Dawn Neumann | Replacement Performer |
-| Ensemble | Kimberly JaJuan | Replacement Performer |
-| Ensemble | Laurie Williamson | Replacement Performer |
-| Ensemble | Leslie Bell | Replacement Performer |
-| Ensemble | Adam Hunter | Replacement Performer |
-| Ensemble | Nora Brennan | Replacement Performer |
-| Ensemble | Rosena M Hill+Jackson | Replacement Performer |
-| Ensemble | Rusty Mowery | Replacement Performer |
-| Ensemble | Sean Grant | Replacement Performer |
-| Ensemble | James Delisco Beeks | Replacement Performer |
-| Ensemble | Josh Tower | Replacement Performer |
-| Ensemble | Mindy Franzese Wild | Replacement Performer |
-| Ensemble | Zoie Quinde | Replacement Performer |
-| Ensemble; 2nd Bureaucrat; Baron's Assistant; Brigit; Kathleen; Welfare Official | Mary Sharon Dziedzic | Replacement Performer |
-| Ensemble; Evelyn Nesbit | Amy Bodnar | Replacement Performer |
-| Ensemble; Harry K. Thaw; Policeman | Robert Loftin | Replacement Performer |
-| Ensemble; Mother | Roberta Duchak | Replacement Performer |
-| Ensemble; Pas de Deux | Eric Jordan Young | Replacement Performer |
-| Ensemble; Pas de Deux | Deidre Lang | Replacement Performer |
-| Ensemble; Swing; Black Lawyer; Gang Member; Matthew Henson; Pas de Deux | Albert Christmas | Replacement Performer |
-| Foreman; J. P. Morgan | Erick Devine | Replacement Performer |
-| Grandfather | Rod Campbell | Replacement Performer |
-| Harry K. Thaw; Stanford White | Joe Langworth | Replacement Performer |
-| Henry Ford | David Masenheimer | Replacement Performer |
-| J. P. Morgan; Judge | Gordon Stanley | Replacement Performer |
-| Little Coalhouse [Alternate] | Davon Harris | Replacement Performer |
-| Little Coalhouse [Alternate] | Isaiah S. Henderson | Replacement Performer |
-| Little Coalhouse [Alternate] | Landel Thorman | Replacement Performer |
-| Pas de Deux | Allyson Tucker | Replacement Performer |
-| Pas de Deux | Karen Andrew | Replacement Performer |
-| Pas de Deux; Pas de Deux | Bernard Dotson | Replacement Performer |
-| Reporter | Thomas Toner | Replacement Performer |
-| Sarah | Lovena Fox | Replacement Performer |
-| Sarah's Friend | Tina Fabrique | Replacement Performer |
-| Sarah's Friend | Michael Hyatt | Replacement Performer |
-| Swing | Janice Lorraine Holt | Replacement Performer |
-| Swing | Michael Demby Cain | Replacement Performer |
-| Swing | Robert Barry Fleming | Replacement Performer |
-| Swing | Sherry Boone | Replacement Performer |
-| Swing | Jacquelyn Hodges | Replacement Performer |
-| Swing | Susan Burk | Replacement Performer |
+| Baron's Assistant; Trolley Conductor; Ensemble; Mother's Younger Brother | Jake Pedersen | Replacement Performer |
+| Booker T. Washington | Alan Wiggins | Replacement Performer |
+| Coalhouse Walker III | Alijah Joseph | Replacement Performer |
+| Coalhouse Walker III | Caleb Stallings | Replacement Performer |
+| Coalhouse Walker III | Hunter Harlem Beadle | Replacement Performer |
+| Coalhouse Walker III | Kameron Lyons | Replacement Performer |
+| Ensemble | Destinee Rea | Replacement Performer |
+| Ensemble | Keenan D. Washington | Replacement Performer |
+| Ensemble | Olivia Hernandez | Replacement Performer |
+| Evelyn Nesbit | Ellie Fishman | Replacement Performer |
+| Grandfather; Judge; Ensemble | Paul Slade Smith | Replacement Performer |
+| J.P. Morgan; Admiral Peary; Ensemble | Nick Gaswirth | Replacement Performer |
+| Sarah | Jenny Mollet | Replacement Performer |
+| Swing; Brigit; Kathleen; Welfare Official | Allysa Shorte | Replacement Performer |
+| Swing; Matthew Henson; Coalhouse Follower; Reporter | Brandon LaVar | Replacement Performer |
+| Swing; Tateh; Harry Houdini; Grandfather/Judge; Henry Ford/Policeman #1/Train Conductor; Willie Conklin/Harry K. Thaw/Jury Foreman/Police #2; J.P. Morgan/Admiral Peary; Stanford White/D.A. Charles S. Whitman/Doctor/Customer; Baron's Assistant/Trolley Conductor | Ben Cherry | Replacement Performer |
+| The Little Boy | Greyson Chapman | Replacement Performer |
+| The Little Girl | Aerina DeBoer | Replacement Performer |
 
 ## Guest Appearances
 
@@ -2196,107 +1933,121 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Conductor | James Moore |
-| Conductor | David Loud |
-| Dance Music Arrangements | David Krane |
-| Music Orchestrator | William David Brohn |
-| Musical Director | David Loud |
-| Musical Supervisor | Jeffrey Huard |
+| Assistant Conductor | Cynthia Meng |
+| Associate Conductor | Danny Percefull, Paul Byssainthe Jr. |
+| Associate Music Director | Paul Byssainthe Jr. |
+| Conductor | Danny Percefull, James Moore |
+| Music Director | Danny Percefull, James Moore |
+| Music Supervisor | James Moore |
+| Orchestrations | William David Brohn |
 | Vocal Arrangements | Stephen Flaherty |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
-| Additional Fight Staging | BH Barry |
-| Associate Choreographer | Willie Rosario |
-| Associate Resident Director | Stafford Arima, Tara Young |
-| Director | Frank Galati |
-| Fight Director | Joe Bostick |
-| Livent Resident Director | Anne Allan |
-| Musical Staging | Graciela Daniele |
-| Technical Director | Peter W Lamb |
+| Associate Choreographer | Voltaire Wade Greene |
+| Associate Director | Victoria Davidjohn |
+| Choreography | Ellenore Scott |
+| Director | Lear deBessonet |
+| Drama League Assistant Director | Nathaniel Claridad |
+| Fight Director | Lorenzo Pisoni |
+| LCT Executive Director of Development and Planning | Naomi Grabel |
+| LCT Kewsong Lee Artistic Director | Lear deBessonet |
+| LCT Managing Director | Mike Schleifer |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
-| Assistant Costume Design | Hugh Hamrick, Hyun Joo Kim, Melanie Huston, Nancy Granfield |
-| Assistant Lighting Design | Edward Pierce |
-| Assistant Scenic Design | Harry Matheu |
-| Associate Costume Design | Janet Grant, Mitchell Bloom |
-| Associate Scenic Design | Randi Savoy |
-| Associate Sound Design | Christopher Jordan, Peter Hylenski |
-| Costume Design | Santo Loquasto |
-| Lighting Design | Jules Fisher, Peggy Eisenhauer |
-| Projection Design | Wendall K Harrington |
-| Sound Design | Jonathan Deans |
+| Assistant Costume Designer | Alec Viken Ohanian, Elida Berry-Donat |
+| Assistant Lighting Designer | Natalie Shipley |
+| Assistant Set Designer | Alexander Kuhn, Amanda Stephens, Andrew Bellomo, Anton Volovsek, Emmie Finckel |
+| Associate Costume Designer | Natalie Loveland, Patrick Bevilacqua |
+| Associate Hair and Wig Designer | Will Vicari |
+| Associate Lighting Designer | Shannon Clarke, Victoria Bain |
+| Associate Set Designer | Justin West |
+| Associate Sound Designer | Owen Meadows |
+| Costume Design | Linda Cho |
+| Hair and Wig Design | Tom Watson |
+| Lighting Design | Adam Honoré, Donald Holder |
+| Makeup Design | Ashley Ryan |
+| Projection Design | 59 Studio, Benjamin Pearcy, Brad Peterson |
+| Scenic Design | David Korins |
+| Sound Design | Kai Harada |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
-| Producer | Livent, Inc. |
+| Co-Producer | Acton Rothschild Productions/Willette and Manny Klausner, Alexander-Taylor Deignan/Jay and Mary Sullivan, D’Angora Padgett Productions/Janet and Marvin Rosen, Maggio Lane/Rubin Bolosh, Michael Page, Peter May/Coluzzi Cohen, Roy and Jill Furman, Stephanie P McClelland, Thomas M. Neff |
+| LCT Executive Producer | Bartlett Sher |
+| Originating Producer | New York City Center |
+| Producer | Kevin Ryan, Lamar Richardson, Lincoln Center Theater, Robert Greenblatt, Tom Kirdahy |
+| Stacey and Eric Mindich Producer | Nicole Kastrinos |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
-| Assistant Dance Captain | Bernard Dotson |
-| Assistant Fight Captain | Colton Green |
-| Assistant Production Manager | Corin Gutteridge |
-| Assistant Stage Manager | Bernita Robinson, Robbie Young |
-| Associate Company Manager | Ken Davenport |
-| Casting | Arnold J. Mungioli, Beth Russell |
-| Company Manager | Jim Brandeberry |
-| Dance Captain | Keith LaMelle Thomas, Susan Burk |
-| General Manager | Frank Scardino |
-| General Press Representative | Ian Rand |
-| Music Contractor | Susan Follari |
-| Musical Coordinator | John Monaco |
-| New York Press Representative | Mary Bryant, Wayne Wolfe |
-| Production Manager | Peter W Lamb |
-| Production Stage Manager | Randall Whitescarver, Tom Capps |
-| Production Supervisor | Randall Whitescarver |
-| Promotions | Keith Hurd |
-| Stage Manager | Dean R Greer |
-| Technical Supervisor | Robert Whelan |
+| 1st Assistant Stage Manager | Aaron Elgart, Imani Champion |
+| 2nd Assistant Stage Manager | Imani Champion, Nic Steffes |
+| 3rd Assistant Stage Manager | Heather Englander |
+| Advertising | AKA |
+| Assistant Company Manager | Clarissa Po |
+| Associate General Manager | James R. Geoghegan, Laura Stuart |
+| Casting | Craig Burns, The Telsey Office |
+| Chief Marketing Officer | Robert Jones |
+| Company Manager | Matthew Markoff |
+| Creative Consultant | Christopher Gattelli |
+| Dance Captain | Eean Sherrod Cochran |
+| Dialect Coach | Deborah Hecht |
+| Fight Captain | Eean Sherrod Cochran |
+| General Manager | Nathan Gehan |
+| General Press Representative | DKC/O&amp;M |
+| Press Representative | Bailey Everett, Kendall Edwards, Marie Bshara, Morgan Zysman, Rick Miramontez |
+| Production Manager | Paul Smithyman |
+| Production Stage Manager | Cody Renard Richard, Timothy R Semon |
+| Production Supervisor | Cody Renard Richard |
+| Props Supervisor | Rachel M. F. Kenner |
 
 ## Orchestra
 
 | Role | Person |
 | --- | --- |
-| Bass | Robert Renino |
-| Cello | Jenny Langham, Vivian Israel |
-| Clarinet/E. Flat Clarinet | Owen Kotler |
-| Concert Master | Paul Woodiel |
-| Drums | Marty Morrell |
-| Flute/Alto Sax/Soprano Sax/ Bass Clarinet | Vincent DellaRocca |
-| Flute/Piccolo | Brian Miller |
-| French Horns | Lisa Pike, Paul Riggio |
-| Guitar/Banjo/Mandolin | Greg Utzig |
-| Oboe/English Horn | Bill Meredith |
-| Percussion | Bruce Doctor |
-| Trombone | Charles Gordon |
-| Trumpet | Christian Jaudes, Jeffrey Kievit |
-| Tuba/Baritone Horn | Earl McIntyre |
-| Viola | Richard Clark, Susan Follari |
-| Violin | Blair Lawhead, Cecelia Hobbs Gardner, Christopher Cardona, Ella Rutkovsky, Lesa Terry |
+| Banjo | Eric B Davis |
+| Bass | Corey Schutzer |
+| Cello | Caryl Paisner, Laura Bontrager |
+| Drums | Rich Rosenzweig |
+| French Horn | Judy Yin-Chi Lee, William De Vos |
+| Guitar | Eric B Davis |
+| Harp | Stacey Shames |
+| Keyboard | Caleb Hoyer, Cynthia Meng, Danny Percefull |
+| Keyboard Programming | James Harp |
+| Percussion | Sean Ritenauer |
+| Piano | Caleb Hoyer, Danny Percefull |
+| Trombone | Jason Jackson, Jeff Caswell |
+| Trumpet | Alex Bender, Rebecca Steinberg, Timothy Schadt |
+| Tuba | Andrew Bove |
+| Viola | Molly Goldman, Tia Allen |
+| Violin | Ashley Horne, Chala Yancy, Epongue Ekille, Lily Holgate, Sarah Zun |
+| Violin (Concert Master) | Una Tone |
+| Woodwind | Andrew Rehrig, Emma Reinhart, Hsan-Fong Chen, Jonathan Levine |
 
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
-| Based on the novel "Ragtime" by | E L Doctorow |
+| Aerial Coordinator | Lorenzo Pisoni |
+| Based on the novel, "Ragtime," by | E L Doctorow |
 | Book | Terrence McNally |
+| General Management | ShowTown Theatricals |
 | Lyrics | Lynn Ahrens |
-| Magic Illusions | Franz Harary |
 | Music | Stephen Flaherty |
-| Photographer | Catherine Ashmore |
-| Production Costume Coordinator | Janet Grant |
-| Production Design | Eugene Lee |
-| Synthesizer I | Steve Marzullo |
-| Synthesizer II | James Moore |
+| Music Coordinator | Jill Dell'Abate |
+| Music Copying | Josh Clayton |
+| Production Photography | Evan Zimmerman, Matthew Murphy, MurphyMade |
+| Sensitivity Specialist | Ann James |
 
 ## Box Office
 

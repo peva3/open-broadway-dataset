@@ -30,84 +30,123 @@ venues:
   tours: []
 people:
   cast:
+    - character: "Doaker Charles"
+      performer: "Samuel L Jackson"
+      person_id: "98369"
+      billing: null
+      start: null
+      end: null
+      note: null
     - character: "Boy Willie"
-      performer: "Charles S Dutton"
-      person_id: "16932"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Lymon"
-      performer: "Rocky Carroll"
-      person_id: "95247"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Maretha"
-      performer: "Apryl R Foster"
-      person_id: "6424"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Doaker"
-      performer: "Carl Gordon"
-      person_id: "14278"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Grace"
-      performer: "Lisa Gay Hamilton"
-      person_id: "67985"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Avery"
-      performer: "Tommy Hollis"
-      person_id: "105732"
+      performer: "John David Washington"
+      person_id: "pbp-johndavidwashington"
       billing: null
       start: null
       end: null
       note: null
     - character: "Berniece"
-      performer: "S Epatha Merkerson"
-      person_id: "97603"
+      performer: "Danielle Brooks"
+      person_id: "21111"
       billing: null
       start: null
       end: null
       note: null
     - character: "Wining Boy"
-      performer: "Lou Myers"
-      person_id: "68917"
+      performer: "Michael Potts"
+      person_id: "79073"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lymon"
+      performer: "Ray Fisher"
+      person_id: "91510"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Avery"
+      performer: "Trai Byers"
+      person_id: "pbp-traibyers"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Charles Browning"
+      person_id: "16014"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Grace"
+      performer: "April Matthis"
+      person_id: "pbp-aprilmatthis"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Maretha"
+      performer: "Jurnee Swan"
+      person_id: "pbp-jurneeswan"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Marthea at certain performances"
+      performer: "Nadia Daniel"
+      person_id: "pbp-nadiadaniel"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sutter's Ghost"
+      performer: "Greg Mehrten"
+      person_id: "pbp-gregmehrten"
       billing: null
       start: null
       end: null
       note: null
   understudies:
-    - character: "Wining Boy"
-      performer: "Danny Robinson Clark"
-      person_id: "21198"
-      covers: null
-      start: null
-      end: null
-    - character: "Boy Willie; Lymon"
-      performer: "Samuel L Jackson"
-      person_id: "98369"
-      covers: null
-      start: null
-      end: null
-    - character: "Maretha"
-      performer: "Khanya Mkhize"
-      person_id: "63746"
-      covers: null
-      start: null
-      end: null
     - character: "Berniece; Grace"
-      performer: "Kim Staunton"
-      person_id: "63825"
+      performer: "Shirine Babb"
+      person_id: "99869"
+      covers: null
+      start: null
+      end: null
+    - character: "Avery; Boy Willie; Lymon"
+      performer: "Charles Browning"
+      person_id: "16014"
+      covers: null
+      start: null
+      end: null
+    - character: "Doaker Charles"
+      performer: "Peter Jay Fernandez"
+      person_id: "89247"
+      covers: null
+      start: null
+      end: null
+    - character: "Grace; Berniece"
+      performer: "Sharina Martin"
+      person_id: "pbp-sharinamartin"
+      covers: null
+      start: null
+      end: null
+    - character: "Boy Willie; Avery"
+      performer: "Warner Miller"
+      person_id: "109462"
+      covers: null
+      start: null
+      end: null
+    - character: "Lymon; Wining Boy"
+      performer: "Doron JéPaul"
+      person_id: "pbp-doronjepaul"
+      covers: null
+      start: null
+      end: null
+    - character: "Wining Boy; Doaker Charles"
+      performer: "Kim Sullivan"
+      person_id: "pbp-kimsullivan"
       covers: null
       start: null
       end: null
@@ -115,96 +154,255 @@ people:
   standbys: []
   creative:
     - department: "music"
-      role: "Incidental Music"
-      name: "Dwight D Andrews"
-      person_id: "25972"
-    - department: "music"
-      role: "Incidental Music Director"
-      name: "Dwight D Andrews"
-      person_id: "25972"
+      role: "Music Director"
+      name: "Jason Michael Webb"
+      person_id: "53163"
     - department: "writing"
-      role: "Writer"
+      role: "Playwright"
       name: "August Wilson"
       person_id: "7678"
     - department: "direction"
       role: "Director"
-      name: "Lloyd Richards"
-      person_id: "68260"
+      name: "LaTanya Richardson+Jackson"
+      person_id: "64474"
+    - department: "direction"
+      role: "Choreography"
+      name: "Otis Sallid"
+      person_id: "86320"
+    - department: "direction"
+      role: "Associate Director"
+      name: "Evan Coles"
+      person_id: "pbp-evancoles"
+    - department: "direction"
+      role: "Fight Director"
+      name: "Thomas Schall"
+      person_id: "104739"
     - department: "design"
       role: "Scenic Design"
-      name: "E. David Cosier, Jr."
-      person_id: "pbp-edavidcosierjr"
+      name: "Beowulf Boritt"
+      person_id: "9520"
     - department: "design"
       role: "Costume Design"
-      name: "Constanza Romero"
-      person_id: "19637"
+      name: "Toni Leslie James"
+      person_id: "105802"
     - department: "design"
       role: "Lighting Design"
-      name: "Christopher Akerlind"
-      person_id: "18002"
+      name: "Japhy Weideman"
+      person_id: "53051"
+    - department: "design"
+      role: "Projection Design"
+      name: "Jeff Sugg"
+      person_id: "54232"
     - department: "design"
       role: "Sound Design"
-      name: "Tom Clark"
-      person_id: "105334"
+      name: "Scott Lehrer"
+      person_id: "99012"
+    - department: "design"
+      role: "Hair & Wig Design"
+      name: "Cookie Jordan"
+      person_id: "19665"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "Alexis Distler"
+      person_id: "2804"
+    - department: "design"
+      role: "Assistant Scenic Designer"
+      name: "Romello Diamunique Huins"
+      person_id: "pbp-romellodiamuniquehuins"
+    - department: "design"
+      role: "Assistant Scenic Designer"
+      name: "Jason Lajka"
+      person_id: "pbp-jasonlajka"
+    - department: "design"
+      role: "Assistant Scenic Designer"
+      name: "Jared Rutherford"
+      person_id: "pbp-jaredrutherford"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Michael Magaraci"
+      person_id: "pbp-michaelmagaraci"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Bee Gable"
+      person_id: "pbp-beegable"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Natali Arco"
+      person_id: "pbp-nataliarco"
+    - department: "design"
+      role: "Associate Projection Designer"
+      name: "Brian Pacelli"
+      person_id: "pbp-brianpacelli"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Germán Martinez"
+      person_id: "pbp-germanmartinez"
+    - department: "design"
+      role: "Assistant Sound Designer"
+      name: "Alex Neumann"
+      person_id: "2527"
+    - department: "design"
+      role: "Make-Up Designer"
+      name: "Kirk Cambridge-Del Pesche"
+      person_id: "pbp-kirkcambridgedelpesche"
   producers:
     - role: "Producer"
-      name: "Lloyd Richards"
-      person_id: "68260"
+      name: "Brian Anthony Moreland"
+      person_id: "pbp-briananthonymoreland"
     - role: "Producer"
-      name: "Yale Repertory Theatre"
-      person_id: "112215"
+      name: "Sonia Friedman"
+      person_id: "pbp-soniafriedman"
     - role: "Producer"
-      name: "Center Theatre Group"
-      person_id: "pbp-centertheatregroup"
+      name: "Tom Kirdahy"
+      person_id: "pbp-tomkirdahy"
     - role: "Producer"
-      name: "Gordon Davidson"
-      person_id: "41263"
-    - role: "Producer"
-      name: "Jujamcyn Theaters"
-      person_id: "pbp-jujamcyntheaters"
+      name: "Kandi Burruss &amp; Todd Tucker"
+      person_id: "pbp-kandiburrussamptoddtucker"
+    - role: "Co-Producer"
+      name: "Hunter Arnold"
+      person_id: "pbp-hunterarnold"
+    - role: "Co-Producer"
+      name: "Playing Field"
+      person_id: "pbp-playingfield"
+    - role: "Co-Producer"
+      name: "Mallory Factor &amp; Rupert Gavin"
+      person_id: "pbp-malloryfactoramprupertgavin"
+    - role: "Co-Producer"
+      name: "FBK Productions/42nd.Club"
+      person_id: "pbp-fbkproductions42ndclub"
+    - role: "Co-Producer"
+      name: "Jay Alix &amp; Una Jackman"
+      person_id: "pbp-jayalixampunajackman"
+    - role: "Co-Producer"
+      name: "Creative Partners Productions"
+      person_id: "pbp-creativepartnersproductions"
+    - role: "Co-Producer"
+      name: "Harris Rubin Productions"
+      person_id: "pbp-harrisrubinproductions"
+    - role: "Co-Producer"
+      name: "Marguerite Steed Hoffman"
+      person_id: "pbp-margueritesteedhoffman"
+    - role: "Co-Producer"
+      name: "Alia Jones-Harvey"
+      person_id: "pbp-aliajonesharvey"
+    - role: "Co-Producer"
+      name: "Mark Gordon Pictures"
+      person_id: "pbp-markgordonpictures"
+    - role: "Co-Producer"
+      name: "Stephanie P McClelland"
+      person_id: "101159"
+    - role: "Co-Producer"
+      name: "Moore Delman"
+      person_id: "pbp-mooredelman"
+    - role: "Co-Producer"
+      name: "James L Nederlander"
+      person_id: "51770"
+    - role: "Co-Producer"
+      name: "Seriff Productions LLC"
+      person_id: "pbp-seriffproductionsllc"
+    - role: "Co-Producer"
+      name: "The Shubert Organization"
+      person_id: "103908"
+    - role: "Co-Producer"
+      name: "Salman Al-Rashid/Jamie deRoy"
+      person_id: "pbp-salmanalrashidjamiederoy"
+    - role: "Co-Producer"
+      name: "Brad Blume/Cliff Hopkins"
+      person_id: "pbp-bradblumecliffhopkins"
+    - role: "Co-Producer"
+      name: "Jean Doumanian/Fakston Productions"
+      person_id: "pbp-jeandoumanianfakstonproductions"
+    - role: "Co-Producer"
+      name: "Edgewood/DMQR Productions"
+      person_id: "pbp-edgewooddmqrproductions"
+    - role: "Co-Producer"
+      name: "Jay &amp; Cindy Gutterman/Rose &amp; Luigi Caiola"
+      person_id: "pbp-jayampcindyguttermanroseampluigicaiola"
+    - role: "Co-Producer"
+      name: "Van Kaplan/Lu-Shawn Thompson"
+      person_id: "pbp-vankaplanlushawnthompson"
+    - role: "Co-Producer"
+      name: "Erik A. King/FineWomen"
+      person_id: "pbp-erikakingfinewomen"
+    - role: "Co-Producer"
+      name: "Marc David Levine/William Frisbie"
+      person_id: "pbp-marcdavidlevinewilliamfrisbie"
+    - role: "Co-Producer"
+      name: "Syrinda Elizabeth Paige/Kevin Ryan &amp; Diane Scott Carter"
+      person_id: "pbp-syrindaelizabethpaigekevinryanampdianescottcarter"
+    - role: "Co-Producer"
+      name: "Silva Theatrical Group/Tilted"
+      person_id: "pbp-silvatheatricalgrouptilted"
+    - role: "Co-Producer"
+      name: "Thomas Swayne/Cynthia J. Tong"
+      person_id: "pbp-thomasswaynecynthiajtong"
     - role: "Associate Producer"
-      name: "Stephen J Albert"
-      person_id: "101297"
-    - role: "Executive Producer"
-      name: "Benjamin Mordecai"
-      person_id: "9428"
+      name: "Constanza Romero"
+      person_id: "19637"
   crew:
-    - role: "Production Supervisor"
-      name: "Neil A Mazzella"
-      person_id: "84093"
+    - role: "Casting"
+      name: "Calleri Jensen Davis"
+      person_id: "pbp-callerijensendavis"
     - role: "Production Stage Manager"
-      name: "Karen L Carpenter"
-      person_id: "61800"
-    - role: "Stage Manager"
-      name: "Russell W Johnson"
-      person_id: "97009"
-    - role: "Casting"
-      name: "Meg Simon"
-      person_id: "77948"
-    - role: "Casting"
-      name: "Fran Kumin"
-      person_id: "pbp-frankumin"
-    - role: "General Manager"
-      name: "Laurel Ann Wilson"
-      person_id: "65048"
+      name: "Beverly Jenkins"
+      person_id: "10941"
+    - role: "Assistant Stage Manager"
+      name: "Heather Hogan"
+      person_id: "44865"
+    - role: "Production Props Supervisor"
+      name: "Kathy FabianPropstar"
+      person_id: "62716"
+    - role: "Voice Coach"
+      name: "Kate Wilson"
+      person_id: "62142"
+    - role: "Associate General Manager"
+      name: "Andrew Joy"
+      person_id: "pbp-andrewjoy"
+    - role: "Assistant General Manager"
+      name: "Devon Miller"
+      person_id: "pbp-devonmiller"
     - role: "Company Manager"
-      name: "Sally Campbell Morse"
-      person_id: "97900"
-    - role: "General Press Representative"
-      name: "Jeffrey Richards Associates"
-      person_id: "54339"
-    - role: "Marketing Consultant"
-      name: "Delphine Lester"
-      person_id: "22902"
+      name: "Eduardo Castro"
+      person_id: "27618"
+    - role: "Assistant Company Manager"
+      name: "Jared Pereida"
+      person_id: "pbp-jaredpereida"
+    - role: "Press Representative"
+      name: "DKC/O&amp;M"
+      person_id: "pbp-dkcoampm"
+    - role: "Press Representative"
+      name: "Rick Miramontez"
+      person_id: "93343"
+    - role: "Press Representative"
+      name: "Marie Bshara"
+      person_id: "pbp-mariebshara"
+    - role: "Press Representative"
+      name: "Kendall Edwards"
+      person_id: "pbp-kendalledwards"
+    - role: "Press Representative"
+      name: "Bailey Everett"
+      person_id: "pbp-baileyeverett"
     - role: "Advertising"
-      name: "Serino Coyne"
-      person_id: "pbp-serinocoyne"
+      name: "AKA"
+      person_id: "pbp-aka"
+    - role: "Production Photographer"
+      name: "Julieta Cervantes"
+      person_id: "pbp-julietacervantes"
+    - role: "Stage Manager"
+      name: "Heather Hogan"
+      person_id: "44865"
+    - role: "Assistant Stage Manager"
+      name: "James Darrah"
+      person_id: "51393"
+    - role: "Press Representative"
+      name: "Gerilyn Shur"
+      person_id: "pbp-gerilynshur"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
-      name: "John Henry Redwood"
-      person_id: "pbp-johnhenryredwood"
-      character: "Avery; Doaker"
+      name: "Rosalyn Coleman"
+      person_id: "95998"
+      character: "Berniece"
   guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
@@ -335,7 +533,7 @@ awards:
     result: "nominated"
     recipient: "Cookie Jordan"
     recipient_type: "person"
-    person_id: null
+    person_id: "19665"
     productions:
       - "The Piano Lesson"
     production_ids:
@@ -350,7 +548,7 @@ awards:
     result: "nominated"
     recipient: "Japhy Weideman"
     recipient_type: "person"
-    person_id: null
+    person_id: "53051"
     productions:
       - "The Piano Lesson"
     production_ids:
@@ -365,7 +563,7 @@ awards:
     result: "nominated"
     recipient: "Danielle Brooks"
     recipient_type: "person"
-    person_id: null
+    person_id: "21111"
     productions:
       - "The Piano Lesson"
     production_ids:
@@ -380,7 +578,7 @@ awards:
     result: "nominated"
     recipient: "Ray Fisher"
     recipient_type: "person"
-    person_id: null
+    person_id: "91510"
     productions:
       - "The Piano Lesson"
     production_ids:
@@ -425,7 +623,7 @@ awards:
     result: "nominated"
     recipient: "Danielle Brooks"
     recipient_type: "person"
-    person_id: null
+    person_id: "21111"
     productions:
       - "The Piano Lesson"
     production_ids:
@@ -440,7 +638,7 @@ awards:
     result: "nominated"
     recipient: "John David Washington"
     recipient_type: "person"
-    person_id: null
+    person_id: "pbp-johndavidwashington"
     productions:
       - "The Piano Lesson"
     production_ids:
@@ -455,7 +653,7 @@ awards:
     result: "nominated"
     recipient: "Danielle Brooks"
     recipient_type: "person"
-    person_id: null
+    person_id: "21111"
     productions:
       - "The Piano Lesson"
     production_ids:
@@ -470,7 +668,7 @@ awards:
     result: "nominated"
     recipient: "Michael Potts"
     recipient_type: "person"
-    person_id: null
+    person_id: "79073"
     productions:
       - "The Piano Lesson"
     production_ids:
@@ -485,7 +683,7 @@ awards:
     result: "won"
     recipient: "John David Washington"
     recipient_type: "person"
-    person_id: null
+    person_id: "pbp-johndavidwashington"
     productions:
       - "The Piano Lesson"
     production_ids:
@@ -556,14 +754,17 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| Avery | Tommy Hollis |
-| Berniece | S Epatha Merkerson |
-| Boy Willie | Charles S Dutton |
-| Doaker | Carl Gordon |
-| Grace | Lisa Gay Hamilton |
-| Lymon | Rocky Carroll |
-| Maretha | Apryl R Foster |
-| Wining Boy | Lou Myers |
+| Avery | Trai Byers |
+| Berniece | Danielle Brooks |
+| Boy Willie | John David Washington |
+| Doaker Charles | Samuel L Jackson |
+| Grace | April Matthis |
+| Lymon | Ray Fisher |
+| Maretha | Jurnee Swan |
+| Marthea at certain performances | Nadia Daniel |
+| Sutter's Ghost | Greg Mehrten |
+| Unnamed role | Charles Browning |
+| Wining Boy | Michael Potts |
 
 Roles are alphabetical; the source does not preserve billing order.
 
@@ -571,16 +772,19 @@ Roles are alphabetical; the source does not preserve billing order.
 
 | Character | Performer | Credit |
 | --- | --- | --- |
-| Berniece; Grace | Kim Staunton | Understudy/Swing |
-| Boy Willie; Lymon | Samuel L Jackson | Understudy/Swing |
-| Maretha | Khanya Mkhize | Understudy/Swing |
-| Wining Boy | Danny Robinson Clark | Understudy/Swing |
+| Avery; Boy Willie; Lymon | Charles Browning | Understudy/Swing |
+| Berniece; Grace | Shirine Babb | Understudy/Swing |
+| Boy Willie; Avery | Warner Miller | Understudy/Swing |
+| Doaker Charles | Peter Jay Fernandez | Understudy/Swing |
+| Grace; Berniece | Sharina Martin | Understudy/Swing |
+| Lymon; Wining Boy | Doron JéPaul | Understudy/Swing |
+| Wining Boy; Doaker Charles | Kim Sullivan | Understudy/Swing |
 
 ## Cast Replacements
 
 | Character | Performer | Credit |
 | --- | --- | --- |
-| Avery; Doaker | John Henry Redwood | Replacement Performer |
+| Berniece | Rosalyn Coleman | Replacement Performer |
 
 ## Guest Appearances
 
@@ -590,45 +794,62 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Incidental Music | Dwight D Andrews |
-| Incidental Music Director | Dwight D Andrews |
+| Music Director | Jason Michael Webb |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
-| Director | Lloyd Richards |
+| Associate Director | Evan Coles |
+| Choreography | Otis Sallid |
+| Director | LaTanya Richardson+Jackson |
+| Fight Director | Thomas Schall |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
-| Costume Design | Constanza Romero |
-| Lighting Design | Christopher Akerlind |
-| Scenic Design | E. David Cosier, Jr. |
-| Sound Design | Tom Clark |
+| Assistant Costume Designer | Bee Gable |
+| Assistant Scenic Designer | Jared Rutherford, Jason Lajka, Romello Diamunique Huins |
+| Assistant Sound Designer | Alex Neumann |
+| Associate Costume Designer | Michael Magaraci |
+| Associate Lighting Designer | Natali Arco |
+| Associate Projection Designer | Brian Pacelli |
+| Associate Scenic Designer | Alexis Distler |
+| Associate Sound Designer | Germán Martinez |
+| Costume Design | Toni Leslie James |
+| Hair & Wig Design | Cookie Jordan |
+| Lighting Design | Japhy Weideman |
+| Make-Up Designer | Kirk Cambridge-Del Pesche |
+| Projection Design | Jeff Sugg |
+| Scenic Design | Beowulf Boritt |
+| Sound Design | Scott Lehrer |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
-| Associate Producer | Stephen J Albert |
-| Executive Producer | Benjamin Mordecai |
-| Producer | Center Theatre Group, Gordon Davidson, Jujamcyn Theaters, Lloyd Richards, Yale Repertory Theatre |
+| Associate Producer | Constanza Romero |
+| Co-Producer | Alia Jones-Harvey, Brad Blume/Cliff Hopkins, Creative Partners Productions, Edgewood/DMQR Productions, Erik A. King/FineWomen, FBK Productions/42nd.Club, Harris Rubin Productions, Hunter Arnold, James L Nederlander, Jay &amp; Cindy Gutterman/Rose &amp; Luigi Caiola, Jay Alix &amp; Una Jackman, Jean Doumanian/Fakston Productions, Mallory Factor &amp; Rupert Gavin, Marc David Levine/William Frisbie, Marguerite Steed Hoffman, Mark Gordon Pictures, Moore Delman, Playing Field, Salman Al-Rashid/Jamie deRoy, Seriff Productions LLC, Silva Theatrical Group/Tilted, Stephanie P McClelland, Syrinda Elizabeth Paige/Kevin Ryan &amp; Diane Scott Carter, The Shubert Organization, Thomas Swayne/Cynthia J. Tong, Van Kaplan/Lu-Shawn Thompson |
+| Producer | Brian Anthony Moreland, Kandi Burruss &amp; Todd Tucker, Sonia Friedman, Tom Kirdahy |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
-| Casting | Fran Kumin, Meg Simon |
-| Company Manager | Sally Campbell Morse |
-| General Manager | Laurel Ann Wilson |
-| General Press Representative | Jeffrey Richards Associates |
-| Marketing Consultant | Delphine Lester |
-| Production Stage Manager | Karen L Carpenter |
-| Production Supervisor | Neil A Mazzella |
-| Stage Manager | Russell W Johnson |
+| Advertising | AKA |
+| Assistant Company Manager | Jared Pereida |
+| Assistant General Manager | Devon Miller |
+| Assistant Stage Manager | Heather Hogan, James Darrah |
+| Associate General Manager | Andrew Joy |
+| Casting | Calleri Jensen Davis |
+| Company Manager | Eduardo Castro |
+| Press Representative | Bailey Everett, DKC/O&amp;M, Gerilyn Shur, Kendall Edwards, Marie Bshara, Rick Miramontez |
+| Production Photographer | Julieta Cervantes |
+| Production Props Supervisor | Kathy FabianPropstar |
+| Production Stage Manager | Beverly Jenkins |
+| Stage Manager | Heather Hogan |
+| Voice Coach | Kate Wilson |
 
 ## Orchestra
 
@@ -638,8 +859,11 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Originally Mounted in 1987 | Huntington Theatre Company, Yale Repertory Theatre |
-| Produced in Association with | Huntington Theatre Company, Manhattan+Theatre+Club, The Eugene O'Neill Memorial Theatre Center, The Goodman Theatre, The Old Globe Theatre |
+| Additional Music | Jason Michael Webb |
+| Community Outreach Influencer | Irene Gandy |
+| General Management | Foresight Theatrical, Lane Marsh |
+| Music | Alvin Hough Jr., Jason Michael Webb |
+| Production Management | Juniper Street Productions |
 
 ## Box Office
 

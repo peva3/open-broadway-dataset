@@ -206,7 +206,7 @@ people:
     - department: "writing"
       role: "Originally presented as a staged reading at the 1984 National Playwrights Conference"
       name: "The Eugene O'Neill Memorial Theatre Center"
-      person_id: "pbp-theeugeneoneillmemorialtheatrecenter"
+      person_id: "ibdbp-theeugeneoneillmemorialtheatrecenter"
     - department: "writing"
       role: "Originally presented as a staged reading at the 1984 National Playwrights Conference at"
       name: "The Eugene O'Neill Theatre Center"

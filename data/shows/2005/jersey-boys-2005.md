@@ -1185,7 +1185,7 @@ people:
       person_id: "79412"
     - role: "Stage Manager"
       name: "Chad Lewis"
-      person_id: "pbp-chadlewis"
+      person_id: "ibdbp-chadlewis"
     - role: "Stage Manager"
       name: "Brendan M. Fay"
       person_id: "pbp-brendanmfay"

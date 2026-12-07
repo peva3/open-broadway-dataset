@@ -288,7 +288,7 @@ people:
       person_id: "57844"
     - role: "Producer"
       name: "Sonia Friedman"
-      person_id: "ibdbp-soniafriedman"
+      person_id: "pbp-soniafriedman"
     - role: "Producer"
       name: "Tulchin / Bartner"
       person_id: "ibdbp-tulchinbartner"

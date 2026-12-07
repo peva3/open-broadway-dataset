@@ -30,390 +30,210 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Brother Maynard; Guard 1; Sir Robin"
-      performer: "David Hyde Pierce"
-      person_id: "21872"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Martin Moran"
-      person_id: "75325"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Clay Aiken"
-      person_id: "18890"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Robert Petkoff"
-      person_id: "94659"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "David Hibbard"
-      person_id: "21844"
+    - character: "Mayor; Patsy; Guard 2"
+      performer: "Christopher Fitzgerald"
+      person_id: "18069"
       billing: null
       start: null
       end: null
       note: null
     - character: "King Arthur"
-      performer: "Tim Curry"
-      person_id: "104936"
+      performer: "James Monroe Iglehart"
+      person_id: "51929"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sir Lancelot; The French Taunter; Knight of Ni; Tim the Enchanter"
+      performer: "Taran Killam"
+      person_id: "pbp-tarankillam"
       billing: null
       start: null
       end: null
       note: null
     - character: "Unnamed role"
-      performer: "John Bolton"
-      person_id: "56925"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Jonathan Hadary"
-      person_id: "59144"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Stephen Collins"
-      person_id: "101227"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Simon Russell Beale"
-      person_id: "100303"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Michael Siberry"
-      person_id: "79178"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Harry Groener"
-      person_id: "44009"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Knight of Ni; Sir Lancelot; The French Taunter; Tim the Enchanter"
-      performer: "Hank Azaria"
-      person_id: "43041"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Chris Hoch"
-      person_id: "17717"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Steve Kazee"
-      person_id: "101533"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Hank Azaria"
-      person_id: "43041"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Alan Tudyk"
-      person_id: "1947"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Rick Holmes"
-      person_id: "93331"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Prince Herbert's Father; Sir Dennis Galahad; The Black Knight"
-      performer: "Christopher Sieber"
-      person_id: "18151"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Christopher Sieber"
-      person_id: "18151"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Lewis Cleale"
-      person_id: "67007"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Bradley Dean"
-      person_id: "12611"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Guard 2; Mayor; Patsy"
-      performer: "Michael McGrath"
-      person_id: "78970"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Drew Lachey"
-      person_id: "pbp-drewlachey"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Concorde; Dennis's Mother; Sir Bedevere"
-      performer: "Steve Rosen"
-      person_id: "101580"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Jeffrey Kuhn"
-      person_id: "54314"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Jeff Dattilo"
-      person_id: "pbp-jeffdattilo"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Brad Oscar"
-      person_id: "12580"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Steve Rosen"
-      person_id: "101580"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Wally Dunn"
-      person_id: "108873"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "French Guard; Historian; Minstrel; Not Dead Fred; Prince Herbert"
-      performer: "Christian Borle"
-      person_id: "17807"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Tom Deckman"
-      person_id: "105352"
+      performer: "Alex Brightman"
+      person_id: "2461"
       billing: null
       start: null
       end: null
       note: null
     - character: "The Lady of the Lake"
-      performer: "Sara Ramirez"
-      person_id: "98657"
+      performer: "Leslie Rodriguez Kritzer"
+      person_id: "pbp-leslierodriguezkritzer"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Historian; Not Dead Fred; Baby; Nun; Mime; Minstrel; Prince Herbert; Bunny"
+      performer: "Ethan Slater"
+      person_id: "31921"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dennis' Mother; Sir Bedevere; Concorde"
+      performer: "Jimmy Smagula"
+      person_id: "55706"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sir Robin; Guard 1; Brother Maynard"
+      performer: "Michael Urie"
+      person_id: "79248"
       billing: null
       start: null
       end: null
       note: null
     - character: "Unnamed role"
-      performer: "Marin Mazzie"
-      person_id: "73897"
+      performer: "Jonathan Bennett"
+      person_id: "pbp-jonathanbennett"
       billing: null
       start: null
       end: null
       note: null
-    - character: "Unnamed role"
-      performer: "Merle Dandridge"
-      person_id: "78260"
+    - character: "Sir Dennis Galahad; The Black Knight; Prince Herbert's Father"
+      performer: "Nik Walker"
+      person_id: "84833"
       billing: null
       start: null
       end: null
       note: null
-    - character: "Unnamed role"
-      performer: "Lauren Kennedy Brady"
-      person_id: "pbp-laurenkennedybrady"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Hannah Waddingham"
-      person_id: "pbp-hannahwaddingham"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble; Minstrel; Sir Bors"
-      performer: "Brad Bradley"
-      person_id: "12560"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble; French Guard"
-      performer: "Thomas Cannizzaro"
-      person_id: "104384"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "God [Recorded Voice]"
-      performer: "John Cleese"
-      person_id: "57133"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble; Sir Not Appearing"
-      performer: "Kevin Covert"
-      person_id: "63620"
+    - character: "Sir Not Appearing; Ensemble"
+      performer: "Daniel Beeman"
+      person_id: "pbp-danielbeeman"
       billing: null
       start: null
       end: null
       note: null
     - character: "Ensemble"
-      performer: "Jennifer Frankel"
-      person_id: "54524"
+      performer: "Maria Briggs"
+      person_id: "pbp-mariabriggs"
       billing: null
       start: null
       end: null
       note: null
     - character: "Ensemble"
-      performer: "Lisa Gajda"
-      person_id: "67984"
+      performer: "Gabriella Enriquez"
+      person_id: "pbp-gabriellaenriquez"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "French Guard; Minstrel; Ensemble"
+      performer: "Michael Fatica"
+      person_id: "78651"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sir Bors; Ensemble"
+      performer: "Denis Lambert"
+      person_id: "22943"
       billing: null
       start: null
       end: null
       note: null
     - character: "Ensemble"
-      performer: "Jenny Hill"
-      person_id: "54656"
+      performer: "Shina Ann Morris"
+      person_id: "99866"
       billing: null
       start: null
       end: null
       note: null
-    - character: "Ensemble; Minstrel"
-      performer: "Emily Hsu"
-      person_id: "30721"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Abbey O'Brien"
-      person_id: "518"
+    - character: "Minstrel; Ensemble"
+      performer: "Kaylee Olson"
+      person_id: "pbp-kayleeolson"
       billing: null
       start: null
       end: null
       note: null
     - character: "Ensemble"
-      performer: "Ariel Reid"
-      person_id: "6540"
+      performer: "Kristin Piro"
+      person_id: "64166"
       billing: null
       start: null
       end: null
       note: null
-    - character: "Ensemble; French Guard; Minstrel"
-      performer: "Greg Reuter"
-      person_id: "41902"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Brian Shepard"
-      person_id: "12951"
+    - character: "French Guard; Ensemble"
+      performer: "Drew Redington"
+      person_id: "25832"
       billing: null
       start: null
       end: null
       note: null
     - character: "Ensemble"
-      performer: "Scott Taylor"
-      person_id: "99071"
+      performer: "Tyler Roberts"
+      person_id: "pbp-tylerroberts"
       billing: null
       start: null
       end: null
       note: null
   understudies:
-    - character: "King Arthur; Sir Bedevere; Sir Dennis Galahad; Sir Lancelot; Sir Robin"
-      performer: "John Bolton"
-      person_id: "56925"
+    - character: "Sir Lancelot; Sir Robin; Patsy; Historian"
+      performer: "David Josefsberg"
+      person_id: "21896"
       covers: null
       start: null
       end: null
-    - character: "Historian; Not Dead Fred; Patsy; Prince Herbert; Sir Bedevere; Sir Lancelot; Sir Robin"
-      performer: "James Ludwig"
-      person_id: "51827"
+    - character: "King Arthur; Sir Galahad; Sir Lancelot; Sir Bedevere"
+      performer: "Graham Stevens"
+      person_id: "pbp-grahamstevens"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Anju Cloud"
+      person_id: "pbp-anjucloud"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Darrell T. Joe"
+      person_id: "pbp-darrelltjoe"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; The Lady of the Lake"
+      performer: "Lily Kaufmann"
+      person_id: "pbp-lilykaufmann"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Charlie Sutton"
+      person_id: "17243"
+      covers: null
+      start: null
+      end: null
+    - character: "Sir Robin"
+      performer: "Daniel Beeman"
+      person_id: "pbp-danielbeeman"
       covers: null
       start: null
       end: null
     - character: "The Lady of the Lake"
-      performer: "Darlene Wilson"
-      person_id: "21300"
+      performer: "Gabriella Enriquez"
+      person_id: "pbp-gabriellaenriquez"
       covers: null
       start: null
       end: null
-    - character: "Swing"
-      performer: "Pamela Remler"
-      person_id: "86677"
+    - character: "Sir Lancelot; Historian"
+      performer: "Michael Fatica"
+      person_id: "78651"
       covers: null
       start: null
       end: null
-    - character: "Swing"
-      performer: "Rick Spaans"
-      person_id: "93360"
+    - character: "King Arthur; Sir Galahad"
+      performer: "Denis Lambert"
+      person_id: "22943"
       covers: null
       start: null
       end: null
-    - character: "Understudy"
-      performer: "Brad Bradley"
-      person_id: "12560"
+    - character: "Patsy; Sir Bedevere"
+      performer: "Drew Redington"
+      person_id: "25832"
       covers: null
       start: null
       end: null
@@ -421,506 +241,403 @@ people:
   standbys: []
   creative:
     - department: "music"
-      role: "Musical Director"
-      name: "Todd Ellison"
-      person_id: "105223"
-    - department: "music"
       role: "Conductor"
-      name: "Todd Ellison"
-      person_id: "105223"
+      name: "John Bell"
+      person_id: "pbp-johnbell"
     - department: "music"
       role: "Associate Conductor"
-      name: "Ethyl Will"
-      person_id: "32267"
-    - department: "music"
-      role: "Associate Conductor"
-      name: "Antony Geralis"
-      person_id: "6390"
+      name: "Danny Percefull"
+      person_id: "pbp-dannypercefull"
     - department: "music"
       role: "Assistant Conductor"
-      name: "Randy Cohen"
-      person_id: "91355"
+      name: "Adam Cole Klepper"
+      person_id: "pbp-adamcoleklepper"
     - department: "music"
       role: "Orchestrations"
       name: "Larry Hochman"
       person_id: "64720"
     - department: "music"
-      role: "Music Arrangements"
+      role: "Music Arranger"
       name: "Glen Kelly"
       person_id: "40925"
-    - department: "music"
-      role: "Vocal Arrangements"
-      name: "Todd Ellison"
-      person_id: "105223"
     - department: "direction"
-      role: "Director"
-      name: "Mike Nichols"
-      person_id: "79625"
-    - department: "direction"
-      role: "Choreographer"
-      name: "Casey Nicholaw"
-      person_id: "15244"
+      role: "Choreography"
+      name: "Josh Rhodes"
+      person_id: "60323"
     - department: "direction"
       role: "Associate Director"
-      name: "Peter Lawrence"
-      person_id: "89290"
+      name: "Deidre Goodwin"
+      person_id: "22795"
     - department: "direction"
       role: "Associate Choreographer"
-      name: "Darlene Wilson"
-      person_id: "21300"
+      name: "Charlie Sutton"
+      person_id: "17243"
     - department: "direction"
-      role: "Fight Director"
-      name: "David DeBesse"
-      person_id: "21665"
+      role: "Ticketing & Revenue Director"
+      name: "Brian DeVito"
+      person_id: "pbp-briandevito"
+    - department: "direction"
+      role: "Marketing Director"
+      name: "Anna Pitera DeVito"
+      person_id: "pbp-annapiteradevito"
     - department: "design"
       role: "Scenic Design"
-      name: "Tim Hatley"
-      person_id: "104950"
-    - department: "design"
-      role: "Costume Design"
-      name: "Tim Hatley"
-      person_id: "104950"
-    - department: "design"
-      role: "Lighting Design"
-      name: "Hugh Vanstone"
-      person_id: "47745"
-    - department: "design"
-      role: "Sound Design"
-      name: "ACME Sound Partners"
-      person_id: "444"
+      name: "Paul Tate dePoo III"
+      person_id: "pbp-paultatedepooiii"
     - department: "design"
       role: "Projection Design"
-      name: "Elaine J McCarthy"
-      person_id: "28888"
+      name: "Paul Tate dePoo III"
+      person_id: "pbp-paultatedepooiii"
+    - department: "design"
+      role: "Costume Design"
+      name: "Jennifer Caprio"
+      person_id: "54507"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Cory Pattak"
+      person_id: "19858"
+    - department: "design"
+      role: "Sound Design"
+      name: "Kai Harada"
+      person_id: "61692"
+    - department: "design"
+      role: "Sound Design"
+      name: "Haley Parcher"
+      person_id: "pbp-haleyparcher"
     - department: "design"
       role: "Hair and Wig Design"
-      name: "David Brian Brown"
-      person_id: "21564"
+      name: "Tom Watson"
+      person_id: "105667"
     - department: "design"
-      role: "Make-Up Design"
-      name: "Joseph A Campayno"
-      person_id: "59361"
+      role: "Specialty Makeup Designer"
+      name: "Rachel Roberts"
+      person_id: "90869"
     - department: "design"
       role: "Associate Scenic Designer"
-      name: "Paul Weimer"
-      person_id: "88082"
+      name: "Anthony Freitas"
+      person_id: "pbp-anthonyfreitas"
     - department: "design"
       role: "Associate Costume Designer"
-      name: "Scott Traugott"
-      person_id: "99074"
+      name: "Anna Blazer"
+      person_id: "pbp-annablazer"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Heather Neil"
+      person_id: "pbp-heatherneil"
     - department: "design"
       role: "Associate Lighting Designer"
-      name: "Philip S Rosenberg"
-      person_id: "89837"
-    - department: "design"
-      role: "Associate Projection Designer"
-      name: "Gareth Smith"
-      person_id: "37600"
-    - department: "design"
-      role: "Associate Special Effects Designer"
-      name: "Vivien Leone"
-      person_id: "108228"
-    - department: "design"
-      role: "Assistant Scenic Designer"
-      name: "Raul Abrego"
-      person_id: "91442"
-    - department: "design"
-      role: "Assistant Scenic Designer"
-      name: "Derek Stenborg"
-      person_id: "23131"
-    - department: "design"
-      role: "UK Assistant Designer"
-      name: "Andy Edwards"
-      person_id: "4861"
-    - department: "design"
-      role: "Assistant Costume Designer"
-      name: "Cory Ching"
-      person_id: "19853"
-    - department: "design"
-      role: "Assistant Costume Designer"
-      name: "Robert J Martin"
-      person_id: "94291"
+      name: "Jessica Creager"
+      person_id: "pbp-jessicacreager"
     - department: "design"
       role: "Assistant Lighting Designer"
-      name: "John Viesta"
-      person_id: "58736"
+      name: "Will Elphingstone"
+      person_id: "pbp-willelphingstone"
     - department: "design"
-      role: "Assistant Sound Designer"
-      name: "Sten Severson"
-      person_id: "101103"
-    - department: "design"
-      role: "Assistant Projection Designer"
-      name: "Ariel Sachter Zeltzer"
-      person_id: "6541"
+      role: "Associate Projection Designer"
+      name: "Daniel Vatsky"
+      person_id: "21086"
     - department: "design"
       role: "Assistant Projection Designer"
-      name: "Jacob Daniel Pinholster"
-      person_id: "50867"
+      name: "Brittany Bland"
+      person_id: "pbp-brittanybland"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Owen Meadows"
+      person_id: "pbp-owenmeadows"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Joshua Blaisdell"
+      person_id: "pbp-joshuablaisdell"
+    - department: "design"
+      role: "Associate Hair and Wig Designer"
+      name: "Will Vicari"
+      person_id: "pbp-willvicari"
+    - department: "design"
+      role: "Chairmain, The John F. Kennedy Center for the Performing Arts"
+      name: "David M. Rubenstein"
+      person_id: "pbp-davidmrubenstein"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Amanda Jenks"
+      person_id: "pbp-amandajenks"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Heather Neil"
+      person_id: "pbp-heatherneil"
   producers:
     - role: "Producer"
-      name: "Ostar Productions"
-      person_id: "86294"
-    - role: "Producer"
-      name: "Bob Boyett"
-      person_id: "11941"
-    - role: "Producer"
-      name: "The Shubert Organization"
-      person_id: "103908"
-    - role: "Producer"
-      name: "Arielle Tepper"
-      person_id: "pbp-arielletepper"
-    - role: "Producer"
-      name: "Stephanie P McClelland"
-      person_id: "101159"
-    - role: "Producer"
-      name: "Lawrence Horowitz"
-      person_id: "pbp-lawrencehorowitz"
-    - role: "Producer"
-      name: "Elan McAllister"
-      person_id: "pbp-elanmcallister"
-    - role: "Producer"
-      name: "Allan S. Gordon"
-      person_id: "pbp-allansgordon"
-    - role: "Producer"
-      name: "Independent Presenters Network"
-      person_id: "pbp-independentpresentersnetwork"
+      name: "Jeffrey Finn"
+      person_id: "54293"
+    - role: "Executive Producer"
+      name: "Jeffrey Finn"
+      person_id: "54293"
     - role: "Producer"
       name: "Roy Furman"
       person_id: "96532"
-    - role: "Producer"
-      name: "GRS Associates"
-      person_id: "pbp-grsassociates"
-    - role: "Producer"
-      name: "JAM Theatricals"
-      person_id: "50021"
-    - role: "Producer"
-      name: "TGA Entertainment"
-      person_id: "pbp-tgaentertainment"
-    - role: "Producer"
-      name: "Clear Channel Entertainment"
-      person_id: "18943"
-    - role: "Associate Producer"
-      name: "Randi Grossman"
-      person_id: "91314"
-    - role: "Associate Producer"
-      name: "Tisch/Avnet Financial"
-      person_id: "pbp-tischavnetfinancial"
+    - role: "Co-Producer"
+      name: "Bob Boyett"
+      person_id: "11941"
+    - role: "Co-Producer"
+      name: "The Shubert Organization"
+      person_id: "103908"
+    - role: "Co-Producer"
+      name: "Jujamcyn Theaters/ATG Productions"
+      person_id: "pbp-jujamcyntheatersatgproductions"
+    - role: "Co-Producer"
+      name: "Steve Traxler"
+      person_id: "101604"
+    - role: "Co-Producer"
+      name: "Mary Lu Roffe"
+      person_id: "pbp-maryluroffe"
+    - role: "Co-Producer"
+      name: "Sanford Robertson"
+      person_id: "98578"
+    - role: "Co-Producer"
+      name: "Cue to Cue Productions"
+      person_id: "pbp-cuetocueproductions"
+    - role: "Co-Producer"
+      name: "Independent Presenters Network"
+      person_id: "pbp-independentpresentersnetwork"
+    - role: "Co-Producer"
+      name: "Stephanie P McClelland"
+      person_id: "101159"
+    - role: "Co-Producer"
+      name: "Peter May"
+      person_id: "pbp-petermay"
+    - role: "Co-Producer"
+      name: "The Araca Group"
+      person_id: "103674"
+    - role: "Co-Producer"
+      name: "Gary &amp; Marlene Cohen"
+      person_id: "pbp-garyampmarlenecohen"
+    - role: "Co-Producer"
+      name: "Ergo Entertainment"
+      person_id: "pbp-ergoentertainment"
+    - role: "Co-Producer"
+      name: "John Gore Organization"
+      person_id: "pbp-johngoreorganization"
+    - role: "Co-Producer"
+      name: "Niedland Gutterman"
+      person_id: "pbp-niedlandgutterman"
+    - role: "Co-Producer"
+      name: "Hornos • Moellenberg"
+      person_id: "pbp-hornosmoellenberg"
+    - role: "Co-Producer"
+      name: "James L Nederlander"
+      person_id: "51770"
+    - role: "Co-Producer"
+      name: "Nancy Pittelman"
+      person_id: "pbp-nancypittelman"
+    - role: "Co-Producer"
+      name: "One Queen Two Knights"
+      person_id: "pbp-onequeentwoknights"
+    - role: "Co-Producer"
+      name: "Adam Riemer"
+      person_id: "pbp-adamriemer"
+    - role: "Co-Producer"
+      name: "Iris Smith"
+      person_id: "48637"
+    - role: "Co-Producer"
+      name: "Theatrical Rights Worldwide"
+      person_id: "pbp-theatricalrightsworldwide"
+    - role: "Co-Producer"
+      name: "Viva Diva USA Inc"
+      person_id: "pbp-vivadivausainc"
+    - role: "Co-Producer"
+      name: "Edward Walson"
+      person_id: "28366"
+    - role: "Co-Producer"
+      name: "The John F. Kennedy Center for the Performing Arts"
+      person_id: "pbp-thejohnfkennedycenterfortheperformingarts"
   crew:
-    - role: "Musical Coordinator"
-      name: "Michael Keller"
-      person_id: "78841"
-    - role: "Production Stage Manager"
-      name: "Peter Lawrence"
-      person_id: "89290"
-    - role: "Production Manager"
-      name: "Gene O'Donovan"
-      person_id: "38003"
-    - role: "Production Manager"
-      name: "Aurora Productions"
-      person_id: "7773"
-    - role: "Stage Manager"
-      name: "Mahlon Kruse"
-      person_id: "71668"
-    - role: "Stage Manager"
-      name: "Jim Woolley"
-      person_id: "55595"
-    - role: "Stage Manager"
-      name: "Rachel Wolff"
-      person_id: "90886"
+    - role: "Music Preparation"
+      name: "Josh Clayton"
+      person_id: "pbp-joshclayton"
+    - role: "Casting"
+      name: "JZ Casting"
+      person_id: "pbp-jzcasting"
+    - role: "Casting"
+      name: "Geoff Josselson"
+      person_id: "38170"
+    - role: "Casting"
+      name: "Katja Zarolinski"
+      person_id: "pbp-katjazarolinski"
+    - role: "Dance Captain"
+      name: "Charlie Sutton"
+      person_id: "17243"
     - role: "Fight Captain"
-      name: "Greg Reuter"
-      person_id: "41902"
-    - role: "Vocal Coach"
+      name: "Charlie Sutton"
+      person_id: "17243"
+    - role: "Production Stage Manager"
+      name: "Matthew Lacey"
+      person_id: "76722"
+    - role: "Stage Manager"
+      name: "Willie Porter"
+      person_id: "111772"
+    - role: "Assistant Stage Manager"
+      name: "Michael Domue"
+      person_id: "pbp-michaeldomue"
+    - role: "Production Props Supervisor"
+      name: "Ray Wetmore"
+      person_id: "pbp-raywetmore"
+    - role: "Production Props Supervisor"
+      name: "JR Goodman"
+      person_id: "pbp-jrgoodman"
+    - role: "Dialect Coach"
       name: "Kate Wilson"
       person_id: "62142"
-    - role: "Casting"
-      name: "The TRC Company"
-      person_id: "pbp-thetrccompany"
-    - role: "Dance Captain"
-      name: "Pamela Remler"
-      person_id: "86677"
-    - role: "Dance Captain"
-      name: "Scott Taylor"
-      person_id: "99071"
-    - role: "Production Associate"
-      name: "Lisa Gilbar"
-      person_id: "67986"
+    - role: "General Manager"
+      name: "RCI Theatricals"
+      person_id: "90812"
+    - role: "Associate General Manager"
+      name: "Kyle Christopher"
+      person_id: "pbp-kylechristopher"
     - role: "Company Manager"
-      name: "Elie Landau"
-      person_id: "29318"
+      name: "Brian Tucker"
+      person_id: "pbp-briantucker"
     - role: "Assistant Company Manager"
-      name: "Nathan Gehan"
-      person_id: "83920"
+      name: "Emmy Steele"
+      person_id: "pbp-emmysteele"
+    - role: "General Press Representative"
+      name: "Polk &amp; Co."
+      person_id: "pbp-polkampco"
     - role: "Press Representative"
-      name: "Aperture Public Relations"
-      person_id: "pbp-aperturepublicrelations"
+      name: "Matt Polk"
+      person_id: "76618"
     - role: "Press Representative"
-      name: "Adrian Bryan Brown"
-      person_id: "1156"
+      name: "Kelly Stotmeister"
+      person_id: "pbp-kellystotmeister"
     - role: "Press Representative"
-      name: "Jackie Green"
-      person_id: "50800"
+      name: "Lauren Duffy"
+      person_id: "pbp-laurenduffy"
     - role: "Press Representative"
-      name: "Aaron Meier"
-      person_id: "491"
-    - role: "Marketing"
-      name: "HHC Marketing"
-      person_id: "pbp-hhcmarketing"
+      name: "Nina Chae-Gordon"
+      person_id: "pbp-ninachaegordon"
     - role: "Advertising"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
-    - role: "Production Stage Manager"
-      name: "Mahlon Kruse"
-      person_id: "71668"
-    - role: "Production Stage Manager"
-      name: "Frank Lombardi"
-      person_id: "35687"
-    - role: "Stage Manager"
-      name: "Chad Lewis"
-      person_id: "pbp-chadlewis"
-    - role: "Stage Manager"
-      name: "Sheri K. Turner"
-      person_id: "pbp-sherikturner"
-    - role: "Stage Manager"
-      name: "Allison A Lee"
-      person_id: "3856"
-    - role: "Stage Manager"
-      name: "Kenneth J McGee"
-      person_id: "63364"
-    - role: "Fight Captain"
-      name: "Thomas Cannizzaro"
-      person_id: "104384"
-    - role: "Dance Captain"
-      name: "Rick Spaans"
-      person_id: "93360"
-    - role: "Dance Captain"
-      name: "Beth Johnson Nicely"
-      person_id: "10311"
-    - role: "Dance Captain"
-      name: "Lee A Wilkins"
-      person_id: "65545"
-    - role: "Dance Captain"
-      name: "Callie Carter"
-      person_id: "14009"
-    - role: "Company Manager"
-      name: "Edward J Nelson"
-      person_id: "28009"
-    - role: "Associate Company Manager"
-      name: "Katharine Croke"
-      person_id: "pbp-katharinecroke"
-    - role: "Assistant Company Manager"
-      name: "Justin Sweeney"
-      person_id: "61603"
+    - role: "Marketing"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
+    - role: "Digital Marketing"
+      name: "SINE Digital"
+      person_id: "pbp-sinedigital"
+    - role: "Production Photographer"
+      name: "Matthew Murphy"
+      person_id: "pbp-matthewmurphy"
+    - role: "Assistant Dance Captain"
+      name: "Lily Kaufmann"
+      person_id: "pbp-lilykaufmann"
   orchestra:
-    - instrument: "Keyboard 1"
-      performer: "Ethyl Will"
-      person_id: "32267"
-      chair: null
-    - instrument: "Concertmaster"
-      performer: "Ann Labin"
-      person_id: "5321"
-      chair: null
-    - instrument: "Violin"
-      performer: "Ann Labin"
-      person_id: "5321"
-      chair: null
-    - instrument: "Bass"
-      performer: "David Kuhn"
-      person_id: "21939"
-      chair: null
-    - instrument: "Cello"
-      performer: "Diane Barere"
-      person_id: "23341"
-      chair: null
-    - instrument: "Drums"
-      performer: "Sean McDaniel"
-      person_id: "99153"
-      chair: null
-    - instrument: "French Horn"
-      performer: "Zohar Schondorf"
-      person_id: "112623"
-      chair: null
-    - instrument: "Guitars"
-      performer: "Scott Kuney"
-      person_id: "99009"
-      chair: null
     - instrument: "Keyboard 2"
-      performer: "Antony Geralis"
-      person_id: "6390"
+      performer: "Danny Percefull"
+      person_id: "pbp-dannypercefull"
+      chair: null
+    - instrument: "Keyboard 1"
+      performer: "Adam Cole Klepper"
+      person_id: "pbp-adamcoleklepper"
+      chair: null
+    - instrument: "Flute"
+      performer: "Jeremy Clayton"
+      person_id: "pbp-jeremyclayton"
+      chair: null
+    - instrument: "Piccolo"
+      performer: "Jeremy Clayton"
+      person_id: "pbp-jeremyclayton"
+      chair: null
+    - instrument: "Oboe"
+      performer: "Jeremy Clayton"
+      person_id: "pbp-jeremyclayton"
+      chair: null
+    - instrument: "Clarinet"
+      performer: "Jeremy Clayton"
+      person_id: "pbp-jeremyclayton"
+      chair: null
+    - instrument: "Clarinet"
+      performer: "Mark Thrasher"
+      person_id: "74822"
+      chair: null
+    - instrument: "Bass Clarinet"
+      performer: "Mark Thrasher"
+      person_id: "74822"
+      chair: null
+    - instrument: "Bassoon"
+      performer: "Mark Thrasher"
+      person_id: "74822"
       chair: null
     - instrument: "Lead Trumpet"
-      performer: "John Chudoba"
-      person_id: "57121"
-      chair: null
-    - instrument: "Percussion"
-      performer: "Dave Mancuso"
-      person_id: "21422"
-      chair: null
-    - instrument: "Reeds"
-      performer: "Kenneth Dybisz"
-      person_id: "pbp-kennethdybisz"
-      chair: null
-    - instrument: "Reeds"
-      performer: "Alden Banta"
-      person_id: "2356"
-      chair: null
-    - instrument: "Trombone"
-      performer: "Mark Patterson"
-      person_id: "74757"
+      performer: "Alex Bender"
+      person_id: "2456"
       chair: null
     - instrument: "Trumpet"
-      performer: "Anthony Gorruso"
-      person_id: "6172"
+      performer: "Trevor Neumann"
+      person_id: "106146"
       chair: null
-    - instrument: "Viola"
-      performer: "Richard Brice"
-      person_id: "92553"
-      chair: null
-    - instrument: "Violin"
-      performer: "Ming Yeh"
-      person_id: "80253"
-      chair: null
-    - instrument: "Violin"
-      performer: "Maura Giannini"
-      person_id: "pbp-mauragiannini"
-      chair: null
-    - instrument: "Keyboard 1"
-      performer: "Randy Cohen"
-      person_id: "91355"
+    - instrument: "Trombone"
+      performer: "Burt Mason"
+      person_id: "pbp-burtmason"
       chair: null
     - instrument: "French Horn"
-      performer: "Theresa MacDonnell"
-      person_id: "104246"
+      performer: "Kyle Hoyt"
+      person_id: "pbp-kylehoyt"
       chair: null
-    - instrument: "Trumpet 1"
-      performer: "Craig Johnson"
-      person_id: "19972"
+    - instrument: "Drums"
+      performer: "Rich Rosenzweig"
+      person_id: "92445"
+      chair: null
+    - instrument: "Percussion"
+      performer: "Colleen Bernstein"
+      person_id: "pbp-colleenbernstein"
+      chair: null
+    - instrument: "Banjo"
+      performer: "Hidayat Honari"
+      person_id: "pbp-hidayathonari"
+      chair: null
+    - instrument: "Acoustic/Electric Bass"
+      performer: "Peter Donovan"
+      person_id: "89116"
+      chair: null
+    - instrument: "Violin (Concertmaster)"
+      performer: "Suzy Perelman"
+      person_id: "102417"
+      chair: null
+    - instrument: "Violin"
+      performer: "Kiku Enomoto"
+      person_id: "pbp-kikuenomoto"
+      chair: null
+    - instrument: "Violin"
+      performer: "Una Tone"
+      person_id: "pbp-unatone"
+      chair: null
+    - instrument: "Viola"
+      performer: "Molly Goldman"
+      person_id: "pbp-mollygoldman"
+      chair: null
+    - instrument: "Cello"
+      performer: "Katherine Cherbas"
+      person_id: "pbp-katherinecherbas"
+      chair: null
+    - instrument: "Original Keyboard & Drum Programming"
+      performer: "Jim Abbott"
+      person_id: "55429"
+      chair: null
+    - instrument: "Banjo"
+      performer: "Justin Rothberg"
+      person_id: "pbp-justinrothberg"
+      chair: null
+    - instrument: "Acoustic/Electric Bass"
+      performer: "Corey Schutzer"
+      person_id: "pbp-coreyschutzer"
       chair: null
   replacements:
     - role: "Replacement Performer"
-      name: "Michael O'Donnell"
-      person_id: "79020"
-      character: "Brother Maynard; Dennis's Mother; Historian; Mayor; Patsy; Prince Herbert; Sir Bedevere; Sir Lancelot; Sir Robin; The French Taunter"
-    - role: "Replacement Performer"
-      name: "Brandi Wooten"
-      person_id: "12642"
+      name: "Olivia Ashley Reed"
+      person_id: "pbp-oliviaashleyreed"
       character: "Ensemble"
     - role: "Replacement Performer"
-      name: "Amy Heggins"
-      person_id: "4373"
-      character: "Ensemble"
-    - role: "Replacement Performer"
-      name: "Andrew Fitch"
-      person_id: "4697"
-      character: "Ensemble"
-    - role: "Replacement Performer"
-      name: "Joanne Manning"
-      person_id: "56135"
-      character: "Ensemble"
-    - role: "Replacement Performer"
-      name: "Vanessa Sonon"
-      person_id: "pbp-vanessasonon"
-      character: "Ensemble"
-    - role: "Replacement Performer"
-      name: "Billy Sprague, Jr."
-      person_id: "pbp-billyspraguejr"
-      character: "Ensemble; French Guard; Minstrel"
-    - role: "Replacement Performer"
-      name: "Jonathan Brody"
-      person_id: "59103"
-      character: "Ensemble; French Guard; Understudy"
-    - role: "Replacement Performer"
-      name: "Brian J Marcum"
-      person_id: "12879"
-      character: "Ensemble; Minstrel; Sir Bors"
-    - role: "Replacement Performer"
-      name: "Lindsay Lopez"
-      person_id: "pbp-lindsaylopez"
-      character: "Ensemble; Minstrel; Swing"
-    - role: "Replacement Performer"
-      name: "Asmeret Ghebremichael"
-      person_id: "7506"
-      character: "Ensemble; Minstrel; Understudy"
-    - role: "Replacement Performer"
-      name: "Patrick Wetzel"
-      person_id: "87275"
-      character: "Ensemble; Monk; Sir Not Appearing"
-    - role: "Replacement Performer"
-      name: "Kevin Crewell"
-      person_id: "pbp-kevincrewell"
-      character: "Ensemble; Monk; Sir Not Appearing"
-    - role: "Replacement Performer"
-      name: "Matt Crowle"
-      person_id: "pbp-mattcrowle"
-      character: "Ensemble; Nun; Understudy"
-    - role: "Replacement Performer"
-      name: "Kristie Kerwin"
-      person_id: "pbp-kristiekerwin"
-      character: "Ensemble; Swing"
-    - role: "Replacement Performer"
-      name: "Drew McVety"
-      person_id: "25827"
-      character: "King Arthur; Sir Bedevere; Sir Dennis Galahad; Sir Lancelot; Sir Robin"
-    - role: "Replacement Performer"
-      name: "Anthony Holds"
-      person_id: "6179"
-      character: "King Arthur; Sir Bedevere; Sir Dennis Galahad; Sir Lancelot; Sir Robin"
-    - role: "Replacement Performer"
-      name: "Kevin Covert"
-      person_id: "63620"
-      character: "Monk"
-    - role: "Replacement Performer"
-      name: "Gavin Lodge"
-      person_id: "37812"
-      character: "Monk; Sir Not Appearing; Ensemble; French Guard; Minstrel; Understudy"
-    - role: "Replacement Performer"
-      name: "Brian Shepard"
-      person_id: "12951"
-      character: "Nun; Understudy"
-    - role: "Replacement Performer"
-      name: "Chris Hoch"
-      person_id: "17717"
-      character: "Standby"
-    - role: "Replacement Performer"
-      name: "Beth Johnson Nicely"
-      person_id: "10311"
+      name: "Matt Bauman"
+      person_id: "pbp-mattbauman"
       character: "Swing"
-    - role: "Replacement Performer"
-      name: "Callie Carter"
-      person_id: "14009"
-      character: "Swing"
-    - role: "Replacement Performer"
-      name: "Lee A Wilkins"
-      person_id: "65545"
-      character: "Swing; Understudy"
-    - role: "Replacement Performer"
-      name: "Stephanie Gibson"
-      person_id: "101137"
-      character: "The Lady of the Lake"
-    - role: "Replacement Performer"
-      name: "Rosena M Hill+Jackson"
-      person_id: "96317"
-      character: "The Lady of the Lake"
-    - role: "Replacement Performer"
-      name: "Napiera Groves"
-      person_id: "pbp-napieragroves"
-      character: "The Lady of the Lake"
-    - role: "Replacement Performer"
-      name: "Thomas Cannizzaro"
-      person_id: "104384"
-      character: "Understudy"
-    - role: "Replacement Performer"
-      name: "Emily Hsu"
-      person_id: "30721"
-      character: "Understudy"
-    - role: "Replacement Performer"
-      name: "Greg Reuter"
-      person_id: "41902"
-      character: "Understudy"
-    - role: "Replacement Performer"
-      name: "Jenny Hill"
-      person_id: "54656"
-      character: "Understudy"
   guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
@@ -1071,7 +788,7 @@ awards:
     result: "nominated"
     recipient: "Leslie Rodriguez Kritzer"
     recipient_type: "person"
-    person_id: null
+    person_id: "pbp-leslierodriguezkritzer"
     productions:
       - "Spamalot"
     production_ids:
@@ -1101,7 +818,7 @@ awards:
     result: "nominated"
     recipient: "Leslie Rodriguez Kritzer"
     recipient_type: "person"
-    person_id: null
+    person_id: "pbp-leslierodriguezkritzer"
     productions:
       - "Spamalot"
     production_ids:
@@ -1131,7 +848,7 @@ awards:
     result: "nominated"
     recipient: "Leslie Rodriguez Kritzer"
     recipient_type: "person"
-    person_id: null
+    person_id: "pbp-leslierodriguezkritzer"
     productions:
       - "Spamalot"
     production_ids:
@@ -1202,56 +919,26 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| Brother Maynard; Guard 1; Sir Robin | David Hyde Pierce |
-| Concorde; Dennis's Mother; Sir Bedevere | Steve Rosen |
-| Ensemble | Brian Shepard |
-| Ensemble | Abbey O'Brien |
-| Ensemble | Jennifer Frankel |
-| Ensemble | Jenny Hill |
-| Ensemble | Ariel Reid |
-| Ensemble | Lisa Gajda |
-| Ensemble | Scott Taylor |
-| Ensemble; French Guard | Thomas Cannizzaro |
-| Ensemble; French Guard; Minstrel | Greg Reuter |
-| Ensemble; Minstrel | Emily Hsu |
-| Ensemble; Minstrel; Sir Bors | Brad Bradley |
-| Ensemble; Sir Not Appearing | Kevin Covert |
-| French Guard; Historian; Minstrel; Not Dead Fred; Prince Herbert | Christian Borle |
-| God [Recorded Voice] | John Cleese |
-| Guard 2; Mayor; Patsy | Michael McGrath |
-| King Arthur | Tim Curry |
-| Knight of Ni; Sir Lancelot; The French Taunter; Tim the Enchanter | Hank Azaria |
-| Prince Herbert's Father; Sir Dennis Galahad; The Black Knight | Christopher Sieber |
-| The Lady of the Lake | Sara Ramirez |
-| Unnamed role | Simon Russell Beale |
-| Unnamed role | Stephen Collins |
-| Unnamed role | Steve Kazee |
-| Unnamed role | Steve Rosen |
-| Unnamed role | Tom Deckman |
-| Unnamed role | Wally Dunn |
-| Unnamed role | Brad Oscar |
-| Unnamed role | Bradley Dean |
-| Unnamed role | Chris Hoch |
-| Unnamed role | Christopher Sieber |
-| Unnamed role | Clay Aiken |
-| Unnamed role | Alan Tudyk |
-| Unnamed role | David Hibbard |
-| Unnamed role | Hank Azaria |
-| Unnamed role | Harry Groener |
-| Unnamed role | Jeffrey Kuhn |
-| Unnamed role | John Bolton |
-| Unnamed role | Jonathan Hadary |
-| Unnamed role | Lewis Cleale |
-| Unnamed role | Marin Mazzie |
-| Unnamed role | Martin Moran |
-| Unnamed role | Merle Dandridge |
-| Unnamed role | Michael Siberry |
-| Unnamed role | Rick Holmes |
-| Unnamed role | Robert Petkoff |
-| Unnamed role | Drew Lachey |
-| Unnamed role | Hannah Waddingham |
-| Unnamed role | Jeff Dattilo |
-| Unnamed role | Lauren Kennedy Brady |
+| Dennis' Mother; Sir Bedevere; Concorde | Jimmy Smagula |
+| Ensemble | Kristin Piro |
+| Ensemble | Shina Ann Morris |
+| Ensemble | Gabriella Enriquez |
+| Ensemble | Maria Briggs |
+| Ensemble | Tyler Roberts |
+| French Guard; Ensemble | Drew Redington |
+| French Guard; Minstrel; Ensemble | Michael Fatica |
+| King Arthur | James Monroe Iglehart |
+| Mayor; Patsy; Guard 2 | Christopher Fitzgerald |
+| Minstrel; Ensemble | Kaylee Olson |
+| Sir Bors; Ensemble | Denis Lambert |
+| Sir Dennis Galahad; The Black Knight; Prince Herbert's Father | Nik Walker |
+| Sir Lancelot; The French Taunter; Knight of Ni; Tim the Enchanter | Taran Killam |
+| Sir Not Appearing; Ensemble | Daniel Beeman |
+| Sir Robin; Guard 1; Brother Maynard | Michael Urie |
+| The Historian; Not Dead Fred; Baby; Nun; Mime; Minstrel; Prince Herbert; Bunny | Ethan Slater |
+| The Lady of the Lake | Leslie Rodriguez Kritzer |
+| Unnamed role | Alex Brightman |
+| Unnamed role | Jonathan Bennett |
 
 Roles are alphabetical; the source does not preserve billing order.
 
@@ -1259,48 +946,24 @@ Roles are alphabetical; the source does not preserve billing order.
 
 | Character | Performer | Credit |
 | --- | --- | --- |
-| Historian; Not Dead Fred; Patsy; Prince Herbert; Sir Bedevere; Sir Lancelot; Sir Robin | James Ludwig | Understudy/Swing |
-| King Arthur; Sir Bedevere; Sir Dennis Galahad; Sir Lancelot; Sir Robin | John Bolton | Understudy/Swing |
-| Swing | Pamela Remler | Understudy/Swing |
-| Swing | Rick Spaans | Understudy/Swing |
-| The Lady of the Lake | Darlene Wilson | Understudy/Swing |
-| Understudy | Brad Bradley | Understudy/Swing |
+| King Arthur; Sir Galahad | Denis Lambert | Understudy/Swing |
+| King Arthur; Sir Galahad; Sir Lancelot; Sir Bedevere | Graham Stevens | Understudy/Swing |
+| Patsy; Sir Bedevere | Drew Redington | Understudy/Swing |
+| Sir Lancelot; Historian | Michael Fatica | Understudy/Swing |
+| Sir Lancelot; Sir Robin; Patsy; Historian | David Josefsberg | Understudy/Swing |
+| Sir Robin | Daniel Beeman | Understudy/Swing |
+| Swing | Charlie Sutton | Understudy/Swing |
+| Swing | Anju Cloud | Understudy/Swing |
+| Swing | Darrell T. Joe | Understudy/Swing |
+| Swing; The Lady of the Lake | Lily Kaufmann | Understudy/Swing |
+| The Lady of the Lake | Gabriella Enriquez | Understudy/Swing |
 
 ## Cast Replacements
 
 | Character | Performer | Credit |
 | --- | --- | --- |
-| Brother Maynard; Dennis's Mother; Historian; Mayor; Patsy; Prince Herbert; Sir Bedevere; Sir Lancelot; Sir Robin; The French Taunter | Michael O'Donnell | Replacement Performer |
-| Ensemble | Brandi Wooten | Replacement Performer |
-| Ensemble | Amy Heggins | Replacement Performer |
-| Ensemble | Andrew Fitch | Replacement Performer |
-| Ensemble | Joanne Manning | Replacement Performer |
-| Ensemble | Vanessa Sonon | Replacement Performer |
-| Ensemble; French Guard; Minstrel | Billy Sprague, Jr. | Replacement Performer |
-| Ensemble; French Guard; Understudy | Jonathan Brody | Replacement Performer |
-| Ensemble; Minstrel; Sir Bors | Brian J Marcum | Replacement Performer |
-| Ensemble; Minstrel; Swing | Lindsay Lopez | Replacement Performer |
-| Ensemble; Minstrel; Understudy | Asmeret Ghebremichael | Replacement Performer |
-| Ensemble; Monk; Sir Not Appearing | Patrick Wetzel | Replacement Performer |
-| Ensemble; Monk; Sir Not Appearing | Kevin Crewell | Replacement Performer |
-| Ensemble; Nun; Understudy | Matt Crowle | Replacement Performer |
-| Ensemble; Swing | Kristie Kerwin | Replacement Performer |
-| King Arthur; Sir Bedevere; Sir Dennis Galahad; Sir Lancelot; Sir Robin | Drew McVety | Replacement Performer |
-| King Arthur; Sir Bedevere; Sir Dennis Galahad; Sir Lancelot; Sir Robin | Anthony Holds | Replacement Performer |
-| Monk | Kevin Covert | Replacement Performer |
-| Monk; Sir Not Appearing; Ensemble; French Guard; Minstrel; Understudy | Gavin Lodge | Replacement Performer |
-| Nun; Understudy | Brian Shepard | Replacement Performer |
-| Standby | Chris Hoch | Replacement Performer |
-| Swing | Beth Johnson Nicely | Replacement Performer |
-| Swing | Callie Carter | Replacement Performer |
-| Swing; Understudy | Lee A Wilkins | Replacement Performer |
-| The Lady of the Lake | Stephanie Gibson | Replacement Performer |
-| The Lady of the Lake | Rosena M Hill+Jackson | Replacement Performer |
-| The Lady of the Lake | Napiera Groves | Replacement Performer |
-| Understudy | Thomas Cannizzaro | Replacement Performer |
-| Understudy | Emily Hsu | Replacement Performer |
-| Understudy | Greg Reuter | Replacement Performer |
-| Understudy | Jenny Hill | Replacement Performer |
+| Ensemble | Olivia Ashley Reed | Replacement Performer |
+| Swing | Matt Bauman | Replacement Performer |
 
 ## Guest Appearances
 
@@ -1310,113 +973,131 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Conductor | Randy Cohen |
-| Associate Conductor | Antony Geralis, Ethyl Will |
-| Conductor | Todd Ellison |
-| Music Arrangements | Glen Kelly |
-| Musical Director | Todd Ellison |
+| Assistant Conductor | Adam Cole Klepper |
+| Associate Conductor | Danny Percefull |
+| Conductor | John Bell |
+| Music Arranger | Glen Kelly |
 | Orchestrations | Larry Hochman |
-| Vocal Arrangements | Todd Ellison |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
-| Associate Choreographer | Darlene Wilson |
-| Associate Director | Peter Lawrence |
-| Choreographer | Casey Nicholaw |
-| Director | Mike Nichols |
-| Fight Director | David DeBesse |
+| Associate Choreographer | Charlie Sutton |
+| Associate Director | Deidre Goodwin |
+| Choreography | Josh Rhodes |
+| Marketing Director | Anna Pitera DeVito |
+| Ticketing & Revenue Director | Brian DeVito |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
-| Assistant Costume Designer | Cory Ching, Robert J Martin |
-| Assistant Lighting Designer | John Viesta |
-| Assistant Projection Designer | Ariel Sachter Zeltzer, Jacob Daniel Pinholster |
-| Assistant Scenic Designer | Derek Stenborg, Raul Abrego |
-| Assistant Sound Designer | Sten Severson |
-| Associate Costume Designer | Scott Traugott |
-| Associate Lighting Designer | Philip S Rosenberg |
-| Associate Projection Designer | Gareth Smith |
-| Associate Scenic Designer | Paul Weimer |
-| Associate Special Effects Designer | Vivien Leone |
-| Costume Design | Tim Hatley |
-| Hair and Wig Design | David Brian Brown |
-| Lighting Design | Hugh Vanstone |
-| Make-Up Design | Joseph A Campayno |
-| Projection Design | Elaine J McCarthy |
-| Scenic Design | Tim Hatley |
-| Sound Design | ACME Sound Partners |
-| UK Assistant Designer | Andy Edwards |
+| Assistant Costume Designer | Heather Neil |
+| Assistant Lighting Designer | Will Elphingstone |
+| Assistant Projection Designer | Brittany Bland |
+| Associate Costume Designer | Amanda Jenks, Anna Blazer, Heather Neil |
+| Associate Hair and Wig Designer | Will Vicari |
+| Associate Lighting Designer | Jessica Creager |
+| Associate Projection Designer | Daniel Vatsky |
+| Associate Scenic Designer | Anthony Freitas |
+| Associate Sound Designer | Joshua Blaisdell, Owen Meadows |
+| Chairmain, The John F. Kennedy Center for the Performing Arts | David M. Rubenstein |
+| Costume Design | Jennifer Caprio |
+| Hair and Wig Design | Tom Watson |
+| Lighting Design | Cory Pattak |
+| Projection Design | Paul Tate dePoo III |
+| Scenic Design | Paul Tate dePoo III |
+| Sound Design | Haley Parcher, Kai Harada |
+| Specialty Makeup Designer | Rachel Roberts |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
-| Associate Producer | Randi Grossman, Tisch/Avnet Financial |
-| Producer | Allan S. Gordon, Arielle Tepper, Bob Boyett, Clear Channel Entertainment, Elan McAllister, GRS Associates, Independent Presenters Network, JAM Theatricals, Lawrence Horowitz, Ostar Productions, Roy Furman, Stephanie P McClelland, TGA Entertainment, The Shubert Organization |
+| Co-Producer | Adam Riemer, Bob Boyett, Cue to Cue Productions, Edward Walson, Ergo Entertainment, Gary &amp; Marlene Cohen, Hornos • Moellenberg, Independent Presenters Network, Iris Smith, James L Nederlander, John Gore Organization, Jujamcyn Theaters/ATG Productions, Mary Lu Roffe, Nancy Pittelman, Niedland Gutterman, One Queen Two Knights, Peter May, Sanford Robertson, Stephanie P McClelland, Steve Traxler, The Araca Group, The John F. Kennedy Center for the Performing Arts, The Shubert Organization, Theatrical Rights Worldwide, Viva Diva USA Inc |
+| Executive Producer | Jeffrey Finn |
+| Producer | Jeffrey Finn, Roy Furman |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
 | Advertising | Serino Coyne |
-| Assistant Company Manager | Justin Sweeney, Nathan Gehan |
-| Associate Company Manager | Katharine Croke |
-| Casting | The TRC Company |
-| Company Manager | Edward J Nelson, Elie Landau |
-| Dance Captain | Beth Johnson Nicely, Callie Carter, Lee A Wilkins, Pamela Remler, Rick Spaans, Scott Taylor |
-| Fight Captain | Greg Reuter, Thomas Cannizzaro |
-| Marketing | HHC Marketing |
-| Musical Coordinator | Michael Keller |
-| Press Representative | Aaron Meier, Adrian Bryan Brown, Aperture Public Relations, Jackie Green |
-| Production Associate | Lisa Gilbar |
-| Production Manager | Aurora Productions, Gene O'Donovan |
-| Production Stage Manager | Frank Lombardi, Mahlon Kruse, Peter Lawrence |
-| Stage Manager | Allison A Lee, Chad Lewis, Jim Woolley, Kenneth J McGee, Mahlon Kruse, Rachel Wolff, Sheri K. Turner |
-| Vocal Coach | Kate Wilson |
+| Assistant Company Manager | Emmy Steele |
+| Assistant Dance Captain | Lily Kaufmann |
+| Assistant Stage Manager | Michael Domue |
+| Associate General Manager | Kyle Christopher |
+| Casting | Geoff Josselson, JZ Casting, Katja Zarolinski |
+| Company Manager | Brian Tucker |
+| Dance Captain | Charlie Sutton |
+| Dialect Coach | Kate Wilson |
+| Digital Marketing | SINE Digital |
+| Fight Captain | Charlie Sutton |
+| General Manager | RCI Theatricals |
+| General Press Representative | Polk &amp; Co. |
+| Marketing | Serino Coyne |
+| Music Preparation | Josh Clayton |
+| Press Representative | Kelly Stotmeister, Lauren Duffy, Matt Polk, Nina Chae-Gordon |
+| Production Photographer | Matthew Murphy |
+| Production Props Supervisor | JR Goodman, Ray Wetmore |
+| Production Stage Manager | Matthew Lacey |
+| Stage Manager | Willie Porter |
 
 ## Orchestra
 
 | Role | Person |
 | --- | --- |
-| Bass | David Kuhn |
-| Cello | Diane Barere |
-| Concertmaster | Ann Labin |
-| Drums | Sean McDaniel |
-| French Horn | Theresa MacDonnell, Zohar Schondorf |
-| Guitars | Scott Kuney |
-| Keyboard 1 | Ethyl Will, Randy Cohen |
-| Keyboard 2 | Antony Geralis |
-| Lead Trumpet | John Chudoba |
-| Percussion | Dave Mancuso |
-| Reeds | Alden Banta, Kenneth Dybisz |
-| Trombone | Mark Patterson |
-| Trumpet | Anthony Gorruso |
-| Trumpet 1 | Craig Johnson |
-| Viola | Richard Brice |
-| Violin | Ann Labin, Maura Giannini, Ming Yeh |
+| Acoustic/Electric Bass | Corey Schutzer, Peter Donovan |
+| Banjo | Hidayat Honari, Justin Rothberg |
+| Bass Clarinet | Mark Thrasher |
+| Bassoon | Mark Thrasher |
+| Cello | Katherine Cherbas |
+| Clarinet | Jeremy Clayton, Mark Thrasher |
+| Drums | Rich Rosenzweig |
+| Flute | Jeremy Clayton |
+| French Horn | Kyle Hoyt |
+| Keyboard 1 | Adam Cole Klepper |
+| Keyboard 2 | Danny Percefull |
+| Lead Trumpet | Alex Bender |
+| Oboe | Jeremy Clayton |
+| Original Keyboard & Drum Programming | Jim Abbott |
+| Percussion | Colleen Bernstein |
+| Piccolo | Jeremy Clayton |
+| Trombone | Burt Mason |
+| Trumpet | Trevor Neumann |
+| Viola | Molly Goldman |
+| Violin | Kiku Enomoto, Una Tone |
+| Violin (Concertmaster) | Suzy Perelman |
 
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
-| Based on the screenplay <i>Monty Python and the Holy Grail</i> | Eric Idle, Graham Chapman, John Cleese, Michael Palin, Terry Gilliam, Terry Jones |
+| Additional Arrangements | John Bell |
+| Alto Sax | Jeremy Clayton |
+| Based on the original screenplay "Monty Python and the Holy Grail" by | Eric Idle, Graham Chapman, John Cleese, Michael Palin, Terry Gilliam, Terry Jones |
 | Book | Eric Idle |
-| Costume Associate | Ilona Somogyi |
-| Electronic Music Programming | Jim Abbott |
-| General Management | 101 Productions, Ltd. |
+| Content and Community | Super Awesome Friends |
+| DEI + HR Partner | Tiffanie Claude |
+| Direction | Josh Rhodes |
+| Electric | Hidayat Honari, Justin Rothberg |
+| General Management | Danielle Karliner Naish, Joe Christopher |
 | Lyrics | Eric Idle |
-| Magic Consultant | Marshall Magoon |
 | Music | Eric Idle, John Du+Prez |
-| Music Copying | Emily Grishman Music Preparation |
-| Photographer | Joan Marcus |
-| Puppetry Consultant | Michael Curry |
-| Rehearsal Drummer | Sean McDaniel |
-| Rehearsal Pianist | Antony Geralis, Ethyl Will, Glen Kelly |
-| Special Effects Design | Gregory Meeh |
+| Music Coordinator | David Lai |
+| Music Direction | John Bell |
+| Music Supervision | John Bell |
+| Nylon | Hidayat Honari, Justin Rothberg |
+| President, The John F. Kennedy Center for the Performing Arts | Deborah F. Rutter |
+| Production Photography | Evan Zimmerman |
+| Recorder | Jeremy Clayton |
+| Steel | Hidayat Honari, Justin Rothberg |
+| Synthesizer Programming | Randy Cohen, Randy Cohen Keyboards |
+| Technical Supervision | Sightline Productions |
+| Tenor Sax | Mark Thrasher |
+| Ukelele | Justin Rothberg |
+| Ukulele | Hidayat Honari |
 
 ## Box Office
 

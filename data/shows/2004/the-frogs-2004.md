@@ -811,7 +811,7 @@ people:
       person_id: "ibdbp-serinocoyneinc"
     - role: "Production Assistant"
       name: "Chad Lewis"
-      person_id: "pbp-chadlewis"
+      person_id: "ibdbp-chadlewis"
     - role: "Production Assistant"
       name: "Rachel Wolff"
       person_id: "90886"

@@ -125,6 +125,7 @@
     const typeSelect = $("#type-filter");
     const statusSelect = $("#status-filter");
     const decadeSelect = $("#decade-filter");
+    const seasonSelect = $("#season-filter");
     const sortSelect = $("#sort-filter");
     const awardsBox = $("#has-awards");
     const grossBox = $("#has-grosses");
@@ -139,6 +140,7 @@
     const params = new URLSearchParams(location.search);
     search.value = params.get("q") || "";
     if (decadeSelect) decadeSelect.value = params.get("decade") || "";
+    if (seasonSelect) seasonSelect.value = params.get("season") || "";
     if (typeSelect) typeSelect.value = params.get("type") || "";
     if (statusSelect) statusSelect.value = params.get("status") || "";
     if (sortSelect) sortSelect.value = params.get("sort") || "relevance";
@@ -148,6 +150,7 @@
     const activeQuery = () => ({
       q: fold(search.value),
       decade: decadeSelect?.value || "",
+      season: seasonSelect?.value || "",
       type: typeSelect?.value || "",
       status: statusSelect?.value || "",
       awards: Boolean(awardsBox?.checked),
@@ -159,6 +162,7 @@
       Boolean(
         state.q ||
         state.decade ||
+        state.season ||
         state.type ||
         state.status ||
         state.awards ||
@@ -243,6 +247,7 @@
       const searching = isSearching(state);
       setParam("q", search.value.trim());
       setParam("decade", state.decade);
+      setParam("season", state.season);
       setParam("type", state.type);
       setParam("status", state.status);
       setParam("awards", state.awards ? "1" : "");
@@ -275,6 +280,7 @@
       filtered = shows.filter((show) => {
         if (state.decade === "undated" && show.decade !== null) return false;
         if (state.decade && state.decade !== "undated" && String(show.decade) !== state.decade) return false;
+        if (state.season && String(show.season) !== state.season) return false;
         if (state.type && show.type !== state.type) return false;
         if (state.status && show.status !== state.status) return false;
         if (state.awards && !show.awards) return false;
@@ -290,6 +296,8 @@
         if (sort === "performances") return (b.performances || 0) - (a.performances || 0);
         if (sort === "awards") return (b.awards || 0) - (a.awards || 0);
         if (sort === "year-desc") return (b.year || 0) - (a.year || 0) || a.title.localeCompare(b.title);
+        if (sort === "season-asc") return (a.season || 9999) - (b.season || 9999) || a.title.localeCompare(b.title);
+        if (sort === "season-desc") return (b.season || 0) - (a.season || 0) || a.title.localeCompare(b.title);
         if (state.q) return score(a, state.q) - score(b, state.q) || (b.year || 0) - (a.year || 0);
         return (b.year || 0) - (a.year || 0) || a.title.localeCompare(b.title);
       });
@@ -299,7 +307,7 @@
     };
 
     search.addEventListener("input", debounce(apply));
-    [typeSelect, statusSelect, decadeSelect, sortSelect].forEach((element) => element?.addEventListener("change", apply));
+    [typeSelect, statusSelect, decadeSelect, seasonSelect, sortSelect].forEach((element) => element?.addEventListener("change", apply));
     [awardsBox, grossBox].forEach((element) => element?.addEventListener("change", apply));
     more.addEventListener("click", () => {
       shown += 60;
@@ -308,6 +316,7 @@
     back?.addEventListener("click", () => {
       search.value = "";
       if (decadeSelect) decadeSelect.value = "";
+      if (seasonSelect) seasonSelect.value = "";
       if (typeSelect) typeSelect.value = "";
       if (statusSelect) statusSelect.value = "";
       if (sortSelect) sortSelect.value = "relevance";

@@ -31,112 +31,62 @@ venues:
 people:
   cast:
     - character: "Catherine"
-      performer: "Mary Louise Parker"
-      person_id: "76018"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Jennifer Jason Leigh"
-      person_id: "54548"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Anne Heche"
-      person_id: "5832"
+      performer: "Ayo Edebiri"
+      person_id: "pbp-ayoedebiri"
       billing: null
       start: null
       end: null
       note: null
     - character: "Robert"
-      performer: "Larry Bryggman"
-      person_id: "64657"
+      performer: "Don Cheadle"
+      person_id: "pbp-doncheadle"
       billing: null
       start: null
       end: null
       note: null
-    - character: "Unnamed role"
-      performer: "Len Cariou"
-      person_id: "65919"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Patrick Tovatt"
-      person_id: "87263"
+    - character: "Hal"
+      performer: "Jin Ha"
+      person_id: "55725"
       billing: null
       start: null
       end: null
       note: null
     - character: "Claire"
-      performer: "Johanna Day"
-      person_id: "56690"
+      performer: "Kara Young"
+      person_id: "pbp-karayoung"
       billing: null
       start: null
       end: null
       note: null
     - character: "Unnamed role"
-      performer: "Kate Jennings Grant"
-      person_id: "62056"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Seana Kofoed"
-      person_id: "99179"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Hal"
-      performer: "Ben Shenkman"
-      person_id: "9297"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Stephen Kunken"
-      person_id: "101317"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Neil Patrick Harris"
-      person_id: "84158"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Josh Hamilton"
-      person_id: "60306"
+      performer: "Adrienne Warren"
+      person_id: "1242"
       billing: null
       start: null
       end: null
       note: null
   understudies:
-    - character: "Catherine; Claire"
-      performer: "Caroline Bootle"
-      person_id: "14895"
-      covers: null
-      start: null
-      end: null
-    - character: "Hal"
-      performer: "Adam Dannheisser"
-      person_id: "767"
+    - character: "Catherine"
+      performer: "Noah Michal"
+      person_id: "pbp-noahmichal"
       covers: null
       start: null
       end: null
     - character: "Robert"
-      performer: "Ron Parady"
-      person_id: "95669"
+      performer: "Thomas Silcott"
+      person_id: "pbp-thomassilcott"
+      covers: null
+      start: null
+      end: null
+    - character: "Hal"
+      performer: "Major Curda"
+      person_id: "pbp-majorcurda"
+      covers: null
+      start: null
+      end: null
+    - character: "Claire"
+      performer: "Shayvawn Webster"
+      person_id: "pbp-shayvawnwebster"
       covers: null
       start: null
       end: null
@@ -147,172 +97,183 @@ people:
       role: "Playwright"
       name: "David Auburn"
       person_id: "21509"
-    - department: "writing"
-      role: "Dramaturg"
-      name: "Christian Parker"
-      person_id: "17835"
     - department: "direction"
       role: "Director"
-      name: "Daniel Sullivan"
-      person_id: "21069"
+      name: "Thomas Kail"
+      person_id: "104579"
     - department: "direction"
-      role: "Director of Marketing"
-      name: "Debra Waxman Pilla"
-      person_id: "22749"
+      role: "Associate Director"
+      name: "Tiffany Nichole Greene"
+      person_id: "pbp-tiffanynicholegreene"
     - department: "direction"
-      role: "Director of Development"
-      name: "Andrew D Hamingson"
-      person_id: "4683"
-    - department: "direction"
-      role: "Director of Artistic Development"
-      name: "Clifford Lee Johnson, III"
-      person_id: "pbp-cliffordleejohnsoniii"
-    - department: "direction"
-      role: "MTC Artistic Director"
-      name: "Lynne Meadow"
-      person_id: "70508"
-    - department: "direction"
-      role: "Associate Artistic Director"
-      name: "Michael Bush"
-      person_id: "78508"
+      role: "Fight Director"
+      name: "Rocio Mendez"
+      person_id: "pbp-rociomendez"
     - department: "design"
-      role: "Sound Design"
-      name: "John Gromada"
-      person_id: "57599"
+      role: "Scenic Design"
+      name: "Teresa L. Williams"
+      person_id: "pbp-teresalwilliams"
     - department: "design"
       role: "Costume Design"
-      name: "Jess Goldstein"
-      person_id: "55077"
+      name: "Dede Ayite"
+      person_id: "22756"
     - department: "design"
       role: "Lighting Design"
-      name: "Pat Collins"
-      person_id: "86779"
+      name: "Amanda Zieve"
+      person_id: "4210"
+    - department: "design"
+      role: "Co-Sound Design"
+      name: "Justin Ellington"
+      person_id: "61568"
+    - department: "design"
+      role: "Co-Sound Design"
+      name: "Connor Wang"
+      person_id: "pbp-connorwang"
+    - department: "design"
+      role: "Hair & Wig Design"
+      name: "Mia Neal"
+      person_id: "pbp-mianeal"
+    - department: "design"
+      role: "Makeup Design"
+      name: "J Jared Janas"
+      person_id: "49556"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "Matthew Buttrey"
+      person_id: "pbp-matthewbuttrey"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Michelle Ridley"
+      person_id: "79447"
     - department: "design"
       role: "Associate Lighting Designer"
-      name: "D M Wood"
-      person_id: "20355"
+      name: "Brandon Rosen"
+      person_id: "pbp-brandonrosen"
     - department: "design"
-      role: "Assistant Set Designer"
-      name: "Eric Renschler"
-      person_id: "31232"
+      role: "Assistant Lighting Designer"
+      name: "McKenna Ebert"
+      person_id: "pbp-mckennaebert"
     - department: "design"
-      role: "Assistant Costume Designer"
-      name: "Daryl A Stone"
-      person_id: "21358"
+      role: "Associate Sound Designer"
+      name: "Jaechelle Johnson"
+      person_id: "pbp-jaechellejohnson"
     - department: "design"
       role: "Assistant Sound Designer"
-      name: "Michael Creason"
-      person_id: "78555"
+      name: "Tauheedah “Tate” Abdullah"
+      person_id: "pbp-tauheedahtateabdullah"
+    - department: "design"
+      role: "Associate Hair & Wig Designer"
+      name: "Dana Frazier-Middleton"
+      person_id: "pbp-danafraziermiddleton"
   producers:
     - role: "Producer"
-      name: "Manhattan+Theatre+Club"
-      person_id: "71863"
-    - role: "MTC Executive Producer"
-      name: "Barry Grove"
-      person_id: "8536"
+      name: "Thomas Kail"
+      person_id: "104579"
     - role: "Producer"
-      name: "Roger Berlind"
-      person_id: "95353"
-    - role: "Producer"
-      name: "Carole Shorenstein Hays"
-      person_id: "14881"
-    - role: "Producer"
-      name: "Jujamcyn Theaters"
-      person_id: "pbp-jujamcyntheaters"
-    - role: "Producer"
-      name: "Ostar Productions"
-      person_id: "86294"
-    - role: "Producer"
-      name: "Daryl Roth"
-      person_id: "21367"
-    - role: "Producer"
-      name: "Stuart Thompson"
-      person_id: "101874"
+      name: "Mike Bosner"
+      person_id: "pbp-mikebosner"
+    - role: "Co-Producer"
+      name: "Higher Ground"
+      person_id: "pbp-higherground"
+    - role: "Co-Producer"
+      name: "Jeffrey A. Sine"
+      person_id: "pbp-jeffreyasine"
+    - role: "Co-Producer"
+      name: "AEG Presents/Jay Marciano"
+      person_id: "pbp-aegpresentsjaymarciano"
+    - role: "Co-Producer"
+      name: "Miranda Gohh"
+      person_id: "pbp-mirandagohh"
+    - role: "Co-Producer"
+      name: "Origin Story Productions"
+      person_id: "pbp-originstoryproductions"
+    - role: "Co-Producer"
+      name: "Viajes Miranda"
+      person_id: "pbp-viajesmiranda"
+    - role: "Co-Producer"
+      name: "Pamela Hurst-Della Pietra &amp; Stephen Della Pietra"
+      person_id: "pbp-pamelahurstdellapietraampstephendellapietra"
+    - role: "Co-Producer"
+      name: "John Gore Organization"
+      person_id: "pbp-johngoreorganization"
+    - role: "Co-Producer"
+      name: "Lehman Oki Productions"
+      person_id: "pbp-lehmanokiproductions"
+    - role: "Co-Producer"
+      name: "LRBC Productions"
+      person_id: "pbp-lrbcproductions"
+    - role: "Co-Producer"
+      name: "LAMF Nyberg"
+      person_id: "pbp-lamfnyberg"
+    - role: "Co-Producer"
+      name: "No Guarantees Productions"
+      person_id: "pbp-noguaranteesproductions"
+    - role: "Co-Producer"
+      name: "Nothing Ventured Productions"
+      person_id: "pbp-nothingventuredproductions"
+    - role: "Co-Producer"
+      name: "Riccardo Schmid"
+      person_id: "pbp-riccardoschmid"
+    - role: "Co-Producer"
+      name: "The Council"
+      person_id: "pbp-thecouncil"
+    - role: "Co-Producer"
+      name: "The Shubert Organization"
+      person_id: "103908"
+    - role: "Co-Producer"
+      name: "TPOC Strus"
+      person_id: "pbp-tpocstrus"
+    - role: "Co-Producer"
+      name: "Andy Jones"
+      person_id: "pbp-andyjones"
   crew:
-    - role: "MTC Production Manager"
-      name: "Michael R Moody"
-      person_id: "79086"
+    - role: "Casting"
+      name: "Daniel Swee"
+      person_id: "21074"
     - role: "Production Stage Manager"
-      name: "James Harker"
-      person_id: "51619"
-    - role: "Stage Manager"
-      name: "Heather Cousens"
-      person_id: "44851"
-    - role: "Technical Supervisor"
-      name: "Neil A Mazzella"
-      person_id: "84093"
-    - role: "Casting"
-      name: "Nancy Piccione"
-      person_id: "83565"
-    - role: "Casting"
-      name: "David Caparelliotis"
-      person_id: "21599"
-    - role: "General Manager"
-      name: "Stuart Thompson Productions"
-      person_id: "101875"
-    - role: "MTC General Manager"
-      name: "Harold Wolpert"
-      person_id: "43485"
-    - role: "MTC Associate General Manager"
-      name: "Gilbert Medina"
-      person_id: "pbp-gilbertmedina"
+      name: "Sara Gammage"
+      person_id: "pbp-saragammage"
+    - role: "Assistant Stage Manager"
+      name: "Marcedès Clanton"
+      person_id: "pbp-marcedesclanton"
+    - role: "Production Props Supervisor"
+      name: "Denise J. Grillo"
+      person_id: "pbp-denisejgrillo"
     - role: "Company Manager"
-      name: "James Triner"
-      person_id: "52228"
-    - role: "General Press Representative"
-      name: "Aperture Public Relations"
-      person_id: "pbp-aperturepublicrelations"
+      name: "Ryan Sweeney"
+      person_id: "pbp-ryansweeney"
+    - role: "Associate Company Manager"
+      name: "Kelley Ho"
+      person_id: "pbp-kelleyho"
     - role: "Press Representative"
-      name: "Chris Boneau"
-      person_id: "pbp-chrisboneau"
+      name: "Rick Miramontez"
+      person_id: "93343"
     - role: "Press Representative"
-      name: "Steven Padla"
-      person_id: "pbp-stevenpadla"
+      name: "Aaron Meier"
+      person_id: "491"
     - role: "Press Representative"
-      name: "Rachel Applegate"
-      person_id: "pbp-rachelapplegate"
-    - role: "Marketing Consultant"
-      name: "TMG - The Marketing Group"
-      person_id: "pbp-tmgthemarketinggroup"
-    - role: "Marketing Consultant"
-      name: "Leanne Schanzer Promotions"
-      person_id: "65526"
+      name: "Imani Punch"
+      person_id: "pbp-imanipunch"
+    - role: "Press Representative"
+      name: "Elda Kahssay"
+      person_id: "pbp-eldakahssay"
     - role: "Advertising"
-      name: "Eliran Murphy Group"
-      person_id: "pbp-eliranmurphygroup"
-    - role: "Advertising"
-      name: "Jon Bierman"
-      person_id: "59010"
-    - role: "Stage Manager"
-      name: "Thea Bradshaw Scott"
-      person_id: "103965"
-    - role: "Assistant Company Manager"
-      name: "Shawn M Fertitta"
-      person_id: "99590"
-    - role: "Press Associate"
-      name: "Martine Sainvil"
-      person_id: "75400"
-    - role: "Press Associate"
-      name: "Jim Byk"
-      person_id: "55452"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
+    - role: "Marketing"
+      name: "The Season"
+      person_id: "pbp-theseason"
+    - role: "Website & Email Marketing"
+      name: "Flyer Web"
+      person_id: "pbp-flyerweb"
+    - role: "Influencer Marketing"
+      name: "Relay Influence"
+      person_id: "pbp-relayinfluence"
+    - role: "Production Photographer"
+      name: "Matthew Murphy"
+      person_id: "pbp-matthewmurphy"
   orchestra: []
-  replacements:
-    - role: "Replacement Performer"
-      name: "Andrea Anders"
-      person_id: "pbp-andreaanders"
-      character: "Catherine; Claire"
-    - role: "Replacement Performer"
-      name: "Stephen Kunken"
-      person_id: "101317"
-      character: "Hal"
-    - role: "Replacement Performer"
-      name: "Brian Hutchison"
-      person_id: "12876"
-      character: "Hal"
-    - role: "Replacement Performer"
-      name: "Baylen Thomas"
-      person_id: "8704"
-      character: "Hal"
+  replacements: []
   guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
@@ -443,7 +404,7 @@ awards:
     result: "nominated"
     recipient: "Ayo Edebiri"
     recipient_type: "person"
-    person_id: null
+    person_id: "pbp-ayoedebiri"
     productions:
       - "Proof"
     production_ids:
@@ -458,7 +419,7 @@ awards:
     result: "nominated"
     recipient: "Kara Young"
     recipient_type: "person"
-    person_id: null
+    person_id: "pbp-karayoung"
     productions:
       - "Proof"
     production_ids:
@@ -473,7 +434,7 @@ awards:
     result: "won"
     recipient: "Ayo Edebiri"
     recipient_type: "person"
-    person_id: null
+    person_id: "pbp-ayoedebiri"
     productions:
       - "Proof"
     production_ids:
@@ -546,19 +507,11 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| Catherine | Mary Louise Parker |
-| Claire | Johanna Day |
-| Hal | Ben Shenkman |
-| Robert | Larry Bryggman |
-| Unnamed role | Stephen Kunken |
-| Unnamed role | Jennifer Jason Leigh |
-| Unnamed role | Anne Heche |
-| Unnamed role | Josh Hamilton |
-| Unnamed role | Kate Jennings Grant |
-| Unnamed role | Len Cariou |
-| Unnamed role | Neil Patrick Harris |
-| Unnamed role | Patrick Tovatt |
-| Unnamed role | Seana Kofoed |
+| Catherine | Ayo Edebiri |
+| Claire | Kara Young |
+| Hal | Jin Ha |
+| Robert | Don Cheadle |
+| Unnamed role | Adrienne Warren |
 
 Roles are alphabetical; the source does not preserve billing order.
 
@@ -566,18 +519,14 @@ Roles are alphabetical; the source does not preserve billing order.
 
 | Character | Performer | Credit |
 | --- | --- | --- |
-| Catherine; Claire | Caroline Bootle | Understudy/Swing |
-| Hal | Adam Dannheisser | Understudy/Swing |
-| Robert | Ron Parady | Understudy/Swing |
+| Catherine | Noah Michal | Understudy/Swing |
+| Claire | Shayvawn Webster | Understudy/Swing |
+| Hal | Major Curda | Understudy/Swing |
+| Robert | Thomas Silcott | Understudy/Swing |
 
 ## Cast Replacements
 
-| Character | Performer | Credit |
-| --- | --- | --- |
-| Catherine; Claire | Andrea Anders | Replacement Performer |
-| Hal | Stephen Kunken | Replacement Performer |
-| Hal | Brian Hutchison | Replacement Performer |
-| Hal | Baylen Thomas | Replacement Performer |
+No cast replacements recorded.
 
 ## Guest Appearances
 
@@ -591,51 +540,51 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Artistic Director | Michael Bush |
-| Director | Daniel Sullivan |
-| Director of Artistic Development | Clifford Lee Johnson, III |
-| Director of Development | Andrew D Hamingson |
-| Director of Marketing | Debra Waxman Pilla |
-| MTC Artistic Director | Lynne Meadow |
+| Associate Director | Tiffany Nichole Greene |
+| Director | Thomas Kail |
+| Fight Director | Rocio Mendez |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
-| Assistant Costume Designer | Daryl A Stone |
-| Assistant Set Designer | Eric Renschler |
-| Assistant Sound Designer | Michael Creason |
-| Associate Lighting Designer | D M Wood |
-| Costume Design | Jess Goldstein |
-| Lighting Design | Pat Collins |
-| Sound Design | John Gromada |
+| Assistant Lighting Designer | McKenna Ebert |
+| Assistant Sound Designer | Tauheedah “Tate” Abdullah |
+| Associate Costume Designer | Michelle Ridley |
+| Associate Hair & Wig Designer | Dana Frazier-Middleton |
+| Associate Lighting Designer | Brandon Rosen |
+| Associate Scenic Designer | Matthew Buttrey |
+| Associate Sound Designer | Jaechelle Johnson |
+| Co-Sound Design | Connor Wang, Justin Ellington |
+| Costume Design | Dede Ayite |
+| Hair & Wig Design | Mia Neal |
+| Lighting Design | Amanda Zieve |
+| Makeup Design | J Jared Janas |
+| Scenic Design | Teresa L. Williams |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
-| MTC Executive Producer | Barry Grove |
-| Producer | Carole Shorenstein Hays, Daryl Roth, Jujamcyn Theaters, Manhattan+Theatre+Club, Ostar Productions, Roger Berlind, Stuart Thompson |
+| Co-Producer | AEG Presents/Jay Marciano, Andy Jones, Higher Ground, Jeffrey A. Sine, John Gore Organization, LAMF Nyberg, LRBC Productions, Lehman Oki Productions, Miranda Gohh, No Guarantees Productions, Nothing Ventured Productions, Origin Story Productions, Pamela Hurst-Della Pietra &amp; Stephen Della Pietra, Riccardo Schmid, TPOC Strus, The Council, The Shubert Organization, Viajes Miranda |
+| Producer | Mike Bosner, Thomas Kail |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
-| Advertising | Eliran Murphy Group, Jon Bierman |
-| Assistant Company Manager | Shawn M Fertitta |
-| Casting | David Caparelliotis, Nancy Piccione |
-| Company Manager | James Triner |
-| General Manager | Stuart Thompson Productions |
-| General Press Representative | Aperture Public Relations |
-| MTC Associate General Manager | Gilbert Medina |
-| MTC General Manager | Harold Wolpert |
-| MTC Production Manager | Michael R Moody |
-| Marketing Consultant | Leanne Schanzer Promotions, TMG - The Marketing Group |
-| Press Associate | Jim Byk, Martine Sainvil |
-| Press Representative | Chris Boneau, Rachel Applegate, Steven Padla |
-| Production Stage Manager | James Harker |
-| Stage Manager | Heather Cousens, Thea Bradshaw Scott |
-| Technical Supervisor | Neil A Mazzella |
+| Advertising | Serino Coyne |
+| Assistant Stage Manager | Marcedès Clanton |
+| Associate Company Manager | Kelley Ho |
+| Casting | Daniel Swee |
+| Company Manager | Ryan Sweeney |
+| Influencer Marketing | Relay Influence |
+| Marketing | The Season |
+| Press Representative | Aaron Meier, Elda Kahssay, Imani Punch, Rick Miramontez |
+| Production Photographer | Matthew Murphy |
+| Production Props Supervisor | Denise J. Grillo |
+| Production Stage Manager | Sara Gammage |
+| Website & Email Marketing | Flyer Web |
 
 ## Orchestra
 
@@ -645,9 +594,13 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Original Music | John Gromada |
-| Photographer | Joan Marcus |
-| Set Design | John Lee Beatty |
+| Digital Media | ARTHOUSE |
+| General Management | Baseline Theatrical, James Hickey, Marina Hyson, Nick Lugo |
+| Intimacy Coordinator | Ann James |
+| Original Music | Kris Bowers |
+| Public Relations | DKC/O&amp;M |
+| Social Media | Marathon Digital |
+| Technical Supervision | Hudson Theatrical Associates |
 
 ## Box Office
 

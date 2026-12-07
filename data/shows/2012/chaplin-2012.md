@@ -1182,7 +1182,7 @@ awards:
     result: "nominated"
     recipient: "Christopher Curtis"
     recipient_type: "person"
-    person_id: "18052"
+    person_id: "18051"
     productions:
       - "Chaplin"
     production_ids:
@@ -1197,7 +1197,7 @@ awards:
     result: "nominated"
     recipient: "Christopher Curtis"
     recipient_type: "person"
-    person_id: "18052"
+    person_id: "18051"
     productions:
       - "Chaplin"
     production_ids:

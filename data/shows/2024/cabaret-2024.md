@@ -30,577 +30,377 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Master of Ceremonies"
-      performer: "Alan Cumming"
-      person_id: "1794"
+    - character: "Emcee"
+      performer: "Eddie Redmayne"
+      person_id: "26807"
       billing: null
       start: null
       end: null
       note: null
     - character: "Unnamed role"
-      performer: "Adam Pascal"
-      person_id: "811"
+      performer: "Billy Porter"
+      person_id: "11600"
       billing: null
       start: null
       end: null
       note: null
     - character: "Unnamed role"
-      performer: "Jon Secada"
-      person_id: "pbp-jonsecada"
+      performer: "Orville Peck"
+      person_id: "pbp-orvillepeck"
       billing: null
       start: null
       end: null
       note: null
     - character: "Unnamed role"
-      performer: "Neil Patrick Harris"
-      person_id: "84158"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "John Stamos"
-      person_id: "58592"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Raul Esparza"
-      person_id: "91447"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Matt McGrath"
-      person_id: "76607"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Vance Avery"
-      person_id: "106694"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Michael C Hall"
-      person_id: "78514"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Robert Sella"
-      person_id: "94792"
+      performer: "Adam Lambert"
+      person_id: "pbp-adamlambert"
       billing: null
       start: null
       end: null
       note: null
     - character: "Sally Bowles"
-      performer: "Natasha Richardson"
-      person_id: "83880"
+      performer: "Gayle Rankin"
+      person_id: "37850"
       billing: null
       start: null
       end: null
       note: null
     - character: "Unnamed role"
-      performer: "Katrina Yaukey"
-      person_id: "62791"
+      performer: "Marisha Wallace"
+      person_id: "74270"
       billing: null
       start: null
       end: null
       note: null
     - character: "Unnamed role"
-      performer: "Melina Kanakaredes"
-      person_id: "pbp-melinakanakaredes"
+      performer: "Eva Noblezada"
+      person_id: "32655"
       billing: null
       start: null
       end: null
       note: null
     - character: "Unnamed role"
-      performer: "Deborah Gibson"
-      person_id: "pbp-deborahgibson"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Heather Laws"
-      person_id: "44869"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Jane Leeves"
-      person_id: "pbp-janeleeves"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Molly Ringwald"
-      person_id: "81565"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Milena Govich"
-      person_id: "79927"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Brooke Shields"
-      person_id: "13075"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Kate Shindle"
-      person_id: "62127"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Gina Gershon"
-      person_id: "40588"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Katie Finneran"
-      person_id: "62755"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Lea Thompson"
-      person_id: "pbp-leathompson"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Joely Fisher"
-      person_id: "pbp-joelyfisher"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Susan Egan"
-      person_id: "102079"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Linda Romoff"
-      person_id: "67816"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Mary McCormack"
-      person_id: "76082"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Jennifer Jason Leigh"
-      person_id: "54548"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Herr Schultz"
-      performer: "Ron Rifkin"
-      person_id: "95681"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Tom Bosley"
-      person_id: "105302"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Hal Robinson"
-      person_id: "42930"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Hal Linden"
-      person_id: "42911"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Larry Keith"
-      person_id: "64732"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Dick Latessa"
-      person_id: "23494"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Laurence Luckinbill"
-      person_id: "65130"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Scott Robertson"
-      person_id: "99047"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Tony Roberts"
-      person_id: "105955"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Clifford Bradshaw"
-      performer: "John Benjamin Hickey"
-      person_id: "56887"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Rick Holmes"
-      person_id: "93331"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Matthew Greer"
-      person_id: "76699"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Michael Hayden"
-      person_id: "78756"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Boyd Gaines"
-      person_id: "12539"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ernst Ludwig"
-      performer: "Denis O'Hare"
-      person_id: "22947"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Peter Benson"
-      person_id: "89024"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Martin Moran"
-      person_id: "75325"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Michael Stuhlbarg"
-      person_id: "79217"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Fraulein Kost; Fritzie (Kit Kat Girl)"
-      performer: "Michele Pawk"
-      person_id: "79390"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Liz McConahay"
-      person_id: "68136"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Victoria Clark"
-      person_id: "107276"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Jane Summerhays"
-      person_id: "52771"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Penny Ayn Maas"
-      person_id: "88768"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Candy Buckley"
-      person_id: "14142"
+      performer: "Auli'i Cravalho"
+      person_id: "pbp-auliicravalho"
       billing: null
       start: null
       end: null
       note: null
     - character: "Fraulein Schneider"
-      performer: "Mary Louise Wilson"
-      person_id: "76021"
+      performer: "Bebe Neuwirth"
+      person_id: "8957"
       billing: null
       start: null
       end: null
       note: null
     - character: "Unnamed role"
-      performer: "Mariette Hartley"
-      person_id: "pbp-mariettehartley"
+      performer: "Ellen Harvey"
+      person_id: "29942"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cliff"
+      performer: "Ato Blankson Wood"
+      person_id: "7545"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Herr Schultz"
+      performer: "Steven Skybell"
+      person_id: "101711"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ernst Ludwig"
+      performer: "Henry Gottfried"
+      person_id: "pbp-henrygottfried"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fritzie; Kost"
+      performer: "Natascia Diaz"
+      person_id: "83873"
       billing: null
       start: null
       end: null
       note: null
     - character: "Unnamed role"
-      performer: "Alma Cuervo"
-      person_id: "3922"
+      performer: "Michelle Aravena"
+      person_id: "79408"
       billing: null
       start: null
       end: null
       note: null
-    - character: "Unnamed role"
-      performer: "Polly Bergen"
-      person_id: "90276"
+    - character: "Frenchie"
+      performer: "Gabi Campo"
+      person_id: "37421"
       billing: null
       start: null
       end: null
       note: null
-    - character: "Unnamed role"
-      performer: "Carole Shelley"
-      person_id: "14880"
+    - character: "Helga"
+      performer: "Ayla Ciccone-Burton"
+      person_id: "pbp-aylacicconeburton"
       billing: null
       start: null
       end: null
       note: null
-    - character: "Unnamed role"
-      performer: "Blair Brown"
-      person_id: "11693"
+    - character: "Hans"
+      performer: "Colin Cunliffe"
+      person_id: "19308"
       billing: null
       start: null
       end: null
       note: null
-    - character: "Boy Soprano"
-      performer: "Alex Bowen"
-      person_id: "2458"
+    - character: "Victor"
+      performer: "Marty Lauter"
+      person_id: "pbp-martylauter"
       billing: null
       start: null
       end: null
       note: null
-    - character: "Frenchie (Kit Kat Girl); Gorilla"
-      performer: "Joyce Chittick"
-      person_id: "60497"
+    - character: "Herman; Train Officer; Max"
+      performer: "Loren Lester"
+      person_id: "pbp-lorenlester"
       billing: null
       start: null
       end: null
       note: null
-    - character: "Unnamed role"
-      performer: "Laura Sheehy"
-      person_id: "pbp-laurasheehy"
+    - character: "Lulu"
+      performer: "David Merino"
+      person_id: "pbp-davidmerino"
       billing: null
       start: null
       end: null
       note: null
-    - character: "Victor (Kit Kat Boy)"
-      performer: "Brian Duguay"
-      person_id: "12842"
+    - character: "Bobby"
+      performer: "Julian Ramos"
+      person_id: "pbp-julianramos"
       billing: null
       start: null
       end: null
       note: null
-    - character: "Lulu (Kit Kat Girl)"
-      performer: "Erin Hill"
-      person_id: "31379"
+    - character: "Texas"
+      performer: "MiMi Scardulla"
+      person_id: "pbp-mimiscardulla"
       billing: null
       start: null
       end: null
       note: null
-    - character: "Unnamed role"
-      performer: "Alison Ewing"
-      person_id: "pbp-alisonewing"
+    - character: "Rosie"
+      performer: "Paige Smallwood"
+      person_id: "pbp-paigesmallwood"
       billing: null
       start: null
       end: null
       note: null
-    - character: "Unnamed role"
-      performer: "Victoria Lecta Cave"
-      person_id: "107293"
+    - character: "Offstage Singer"
+      performer: "Hannah Florence"
+      person_id: "43067"
       billing: null
       start: null
       end: null
       note: null
-    - character: "Bobby (Kit Kat Boy)"
-      performer: "Michael O'Donnell"
-      person_id: "79020"
+    - character: "Offstage Singer"
+      performer: "Christian Kidd"
+      person_id: "pbp-christiankidd"
       billing: null
       start: null
       end: null
       note: null
-    - character: "Helga (Kit Kat Girl)"
-      performer: "Kristin Olness"
-      person_id: "64165"
+    - character: "Offstage Singer"
+      performer: "Corinne Munsch"
+      person_id: "pbp-corinnemunsch"
       billing: null
       start: null
       end: null
       note: null
-    - character: "Rosie (Kit Kat Girl)"
-      performer: "Christina Pawl"
-      person_id: "17870"
+    - character: "Offstage Singer"
+      performer: "Karl Skyler Urban"
+      person_id: "pbp-karlskylerurban"
       billing: null
       start: null
       end: null
       note: null
-    - character: "Texas (Kit Kat Girl)"
-      performer: "Leenya Rideout"
-      person_id: "65778"
+    - character: "Prologue Dancer"
+      performer: "Alaïa"
+      person_id: "pbp-alaia"
       billing: null
       start: null
       end: null
       note: null
-    - character: "Unnamed role"
-      performer: "Tamra Hayden"
-      person_id: "pbp-tamrahayden"
+    - character: "Prologue Dancer"
+      performer: "Iron Bryan"
+      person_id: "pbp-ironbryan"
       billing: null
       start: null
       end: null
       note: null
-    - character: "Custom Official; Herman (Kit Kat Boy); Max"
-      performer: "Fred Rose"
-      person_id: "36619"
+    - character: "Prologue Musician, Piano & Bass"
+      performer: "Brian Russell Carey"
+      person_id: "pbp-brianrussellcarey"
       billing: null
       start: null
       end: null
       note: null
-    - character: "Unnamed role"
-      performer: "Maurice Villa-Lobos"
-      person_id: "pbp-mauricevillalobos"
+    - character: "Prologue Musician, Violin"
+      performer: "Francesca Dawis"
+      person_id: "pbp-francescadawis"
       billing: null
       start: null
       end: null
       note: null
-    - character: "Hans (Kit Kat Boy); Rudy"
-      performer: "Bill Szobody"
-      person_id: "11301"
+    - character: "Prologue Dancer"
+      performer: "Will Ervin Jr."
+      person_id: "pbp-willervinjr"
       billing: null
       start: null
       end: null
       note: null
-    - character: "Unnamed role"
-      performer: "Richard Costa"
-      person_id: "92619"
+    - character: "Prologue Dancer"
+      performer: "Sun Kim"
+      person_id: "pbp-sunkim"
       billing: null
       start: null
       end: null
       note: null
-    - character: "Unnamed role"
-      performer: "Thomas Cannizzaro"
-      person_id: "104384"
+    - character: "Prologue Dancer"
+      performer: "Deja McNair-Kyles"
+      person_id: "pbp-dejamcnairkyles"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Prologue Musician, Accordian"
+      performer: "Maeve Stier"
+      person_id: "pbp-maevestier"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Prologue Musician, Clarinet"
+      performer: "Michael Winograd"
+      person_id: "pbp-michaelwinograd"
       billing: null
       start: null
       end: null
       note: null
   understudies:
-    - character: "Fraulein Schneider"
-      performer: "Taina Elg"
-      person_id: "102938"
+    - character: "Swing; Fritzie/Kost"
+      performer: "Hannah Florence"
+      person_id: "43067"
       covers: null
       start: null
       end: null
-    - character: "Herr Schultz"
-      performer: "Bruce Katzman"
-      person_id: "13195"
+    - character: "Swing; Clifford Bradshaw"
+      performer: "Pedro Garza"
+      person_id: "pbp-pedrogarza"
       covers: null
       start: null
       end: null
-    - character: "Swing; Master of Ceremonies"
-      performer: "Vance Avery"
-      person_id: "106694"
+    - character: "Understudy/Swing"
+      performer: "Calvin Leon Smith"
+      person_id: "pbp-calvinleonsmith"
       covers: null
       start: null
       end: null
-    - character: "Swing; Sally Bowles"
-      performer: "Linda Romoff"
-      person_id: "67816"
+    - character: "Swing"
+      performer: "Christian Kidd"
+      person_id: "pbp-christiankidd"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Fritzie/Kost"
+      performer: "Corinne Munsch"
+      person_id: "pbp-corinnemunsch"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Chloé Nadon-Enriquez"
+      person_id: "pbp-chloenadonenriquez"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Ernst Ludwig"
+      performer: "Karl Skyler Urban"
+      person_id: "pbp-karlskylerurban"
+      covers: null
+      start: null
+      end: null
+    - character: "Prologue Musician, Dedicated Substitute"
+      performer: "Keiji Ishiguri"
+      person_id: "pbp-keijiishiguri"
+      covers: null
+      start: null
+      end: null
+    - character: "Prologue Dancer Swing"
+      performer: "Ida Saki"
+      person_id: "pbp-idasaki"
+      covers: null
+      start: null
+      end: null
+    - character: "Prologue Dancer Swing"
+      performer: "Spencer James Weidie"
+      person_id: "pbp-spencerjamesweidie"
       covers: null
       start: null
       end: null
     - character: "Sally Bowles"
-      performer: "Joyce Chittick"
-      person_id: "60497"
+      performer: "Gabi Campo"
+      person_id: "37421"
       covers: null
       start: null
       end: null
-    - character: "Clifford Bradshaw"
-      performer: "Brian Duguay"
-      person_id: "12842"
+    - character: "Ernst Ludwig; Herr Schultz"
+      performer: "Colin Cunliffe"
+      person_id: "19308"
       covers: null
       start: null
       end: null
-    - character: "Fraulein Kost"
-      performer: "Erin Hill"
-      person_id: "31379"
+    - character: "Fraulein Schneider"
+      performer: "Natascia Diaz"
+      person_id: "83873"
       covers: null
       start: null
       end: null
-    - character: "Ernst Ludwig"
-      performer: "Fred Rose"
-      person_id: "36619"
+    - character: "Emcee"
+      performer: "Marty Lauter"
+      person_id: "pbp-martylauter"
+      covers: null
+      start: null
+      end: null
+    - character: "Herr Schultz"
+      performer: "Loren Lester"
+      person_id: "pbp-lorenlester"
+      covers: null
+      start: null
+      end: null
+    - character: "Emcee"
+      performer: "David Merino"
+      person_id: "pbp-davidmerino"
+      covers: null
+      start: null
+      end: null
+    - character: "Cliff Bradshaw"
+      performer: "Julian Ramos"
+      person_id: "pbp-julianramos"
+      covers: null
+      start: null
+      end: null
+    - character: "Fraulein Schneider"
+      performer: "MiMi Scardulla"
+      person_id: "pbp-mimiscardulla"
+      covers: null
+      start: null
+      end: null
+    - character: "Sally Bowles"
+      performer: "Paige Smallwood"
+      person_id: "pbp-paigesmallwood"
       covers: null
       start: null
       end: null
@@ -608,449 +408,585 @@ people:
   standbys: []
   creative:
     - department: "music"
-      role: "Musical Director"
-      name: "Patrick Vaccariello"
-      person_id: "87266"
-    - department: "music"
-      role: "Assistant Musical Director"
-      name: "Fred Lassen"
-      person_id: "36510"
+      role: "Conductor"
+      name: "Jennifer Whyte"
+      person_id: "pbp-jenniferwhyte"
     - department: "music"
       role: "Conductor"
-      name: "Maggie Torre"
-      person_id: "71657"
+      name: "Meghann Zervoulis Bate"
+      person_id: "pbp-meghannzervoulisbate"
     - department: "music"
-      role: "Associate Conductor"
-      name: "Jim Laev"
-      person_id: "55503"
+      role: "Conductor"
+      name: "Anessa Marie Scolpini"
+      person_id: "pbp-anessamariescolpini"
     - department: "music"
-      role: "Associate Conductor"
-      name: "John O'Neill"
-      person_id: "58262"
+      role: "Music Supervisor"
+      name: "Jennifer Whyte"
+      person_id: "pbp-jenniferwhyte"
     - department: "music"
-      role: "Orchestrations"
-      name: "Michael Gibson"
-      person_id: "78695"
+      role: "Music Director"
+      name: "Jennifer Whyte"
+      person_id: "pbp-jenniferwhyte"
     - department: "music"
-      role: "Dance and Incidental Music Arrangements"
-      name: "David Krane"
-      person_id: "21932"
+      role: "Prologue Composer & Prologue Music Director"
+      name: "Angus MacRae"
+      person_id: "pbp-angusmacrae"
     - department: "music"
-      role: "Original Dance Music Arrangements"
-      name: "David Baker"
-      person_id: "21516"
+      role: "Associate Music Director"
+      name: "Meghann Zervoulis Bate"
+      person_id: "pbp-meghannzervoulisbate"
+    - department: "music"
+      role: "Music Director"
+      name: "Meghann Zervoulis Bate"
+      person_id: "pbp-meghannzervoulisbate"
+    - department: "music"
+      role: "Music Director"
+      name: "Anessa Marie Scolpini"
+      person_id: "pbp-anessamariescolpini"
+    - department: "music"
+      role: "Associate Music Director"
+      name: "Anessa Marie Scolpini"
+      person_id: "pbp-anessamariescolpini"
+    - department: "music"
+      role: "Associate Music Director"
+      name: "Eli Schildkraut"
+      person_id: "pbp-elischildkraut"
     - department: "direction"
       role: "Director"
-      name: "Sam Mendes"
-      person_id: "98157"
-    - department: "direction"
-      role: "The Donmar Warehouse Production Director"
-      name: "Sam Mendes"
-      person_id: "98157"
-    - department: "direction"
-      role: "The Donmar Warehouse Artistic Director"
-      name: "Sam Mendes"
-      person_id: "98157"
-    - department: "direction"
-      role: "Co-Director"
-      name: "Rob Marshall"
-      person_id: "93609"
+      name: "Rebecca Frecknall"
+      person_id: "pbp-rebeccafrecknall"
     - department: "direction"
       role: "Choreographer"
-      name: "Rob Marshall"
-      person_id: "93609"
+      name: "Julia Cheng"
+      person_id: "pbp-juliacheng"
     - department: "direction"
-      role: "Associate Director"
-      name: "Jennifer Uphoff Gray"
-      person_id: "54615"
+      role: "Prologue Director & Cabaret Associate Director"
+      name: "Jordan Fein"
+      person_id: "pbp-jordanfein"
     - department: "direction"
-      role: "Associate Director"
-      name: "BT McNicholl"
-      person_id: "8013"
+      role: "US Associate Director"
+      name: "Danny Sharron"
+      person_id: "pbp-dannysharron"
     - department: "direction"
-      role: "Associate Choreographer"
-      name: "Cynthia Onrubia"
-      person_id: "20226"
+      role: "UK Associate Choreographer"
+      name: "Kayla Lomas-Kirton"
+      person_id: "pbp-kaylalomaskirton"
     - department: "direction"
-      role: "Technical Director"
-      name: "Peter Barbieri"
-      person_id: "89010"
+      role: "US Associate Choreographer"
+      name: "Ilia Jessica Castro"
+      person_id: "pbp-iliajessicacastro"
     - department: "direction"
-      role: "Roundabout Director of Casting"
-      name: "Jim Carnahan"
-      person_id: "55454"
+      role: "Assistant Choreographer"
+      name: "Jena VanElslander"
+      person_id: "54400"
     - department: "direction"
-      role: "Roundabout Administrative Director"
-      name: "Sydney Beers"
-      person_id: "102516"
+      role: "Fight Director"
+      name: "Thomas Schall"
+      person_id: "104739"
     - department: "direction"
-      role: "Roundabout Director of Marketing"
-      name: "David B Steffen"
-      person_id: "21512"
+      role: "Intimacy Director"
+      name: "Lauren Kiele DeLeon"
+      person_id: "pbp-laurenkieledeleon"
     - department: "direction"
-      role: "Roundabout Director of Development and Public Affairs"
-      name: "Julia C Levy"
-      person_id: "60922"
+      role: "Marketing Director"
+      name: "Anna Pitera DeVito"
+      person_id: "pbp-annapiteradevito"
     - department: "direction"
-      role: "Roundabout Artistic Director"
-      name: "Todd Haimes"
-      person_id: "105230"
-    - department: "direction"
-      role: "Roundabout Founding Director"
-      name: "Gene Feist"
-      person_id: "37932"
+      role: "Prologue Associate Choreographer"
+      name: "Jena VanElslander"
+      person_id: "54400"
     - department: "design"
-      role: "Costume Design"
-      name: "William Ivey Long"
-      person_id: "110901"
+      role: "Scenic, Theatre and Costume Design"
+      name: "Tom Scutt"
+      person_id: "105605"
     - department: "design"
       role: "Lighting Design"
-      name: "Peggy Eisenhauer"
-      person_id: "88542"
-    - department: "design"
-      role: "Lighting Design"
-      name: "Mike Baldassari"
-      person_id: "79566"
+      name: "Isabella Byrd"
+      person_id: "pbp-isabellabyrd"
     - department: "design"
       role: "Sound Design"
-      name: "Brian Ronan"
-      person_id: "12938"
+      name: "Nick Lidster"
+      person_id: "pbp-nicklidster"
     - department: "design"
-      role: "Hair Design"
-      name: "Randy Houston Mercer"
-      person_id: "91372"
+      role: "Sound Design"
+      name: "Autograph"
+      person_id: "pbp-autograph"
     - department: "design"
-      role: "Make-Up Design"
-      name: "Randy Houston Mercer"
-      person_id: "91372"
+      role: "Wigs & Hair Design"
+      name: "Sam Cox"
+      person_id: "pbp-samcox"
     - department: "design"
-      role: "Wig Design"
-      name: "Paul Huntley"
-      person_id: "87708"
+      role: "Makeup Design"
+      name: "Guy Common"
+      person_id: "pbp-guycommon"
     - department: "design"
-      role: "Associate Scenic Design"
-      name: "Scott Pask"
-      person_id: "99036"
+      role: "Associate Scenic Designer"
+      name: "Andrew Moerdyk"
+      person_id: "pbp-andrewmoerdyk"
     - department: "design"
-      role: "Associate Costume Design"
-      name: "Susan O'Donnell"
-      person_id: "102153"
+      role: "Associate Scenic Designer"
+      name: "Matthew Buttrey"
+      person_id: "pbp-matthewbuttrey"
     - department: "design"
-      role: "Associate Lighting Design"
-      name: "David Lander"
-      person_id: "21954"
+      role: "U.K. Assistant Scenic Designer"
+      name: "David Allen"
+      person_id: "21489"
     - department: "design"
-      role: "Assistant Scenic Design"
-      name: "Jane Epperson"
-      person_id: "52558"
+      role: "U.K. Assistant Scenic Designer"
+      name: "Richard Henley"
+      person_id: "pbp-richardhenley"
     - department: "design"
-      role: "Assistant Scenic Design"
-      name: "Zhanna Gurvich"
-      person_id: "112587"
+      role: "U.K. Assistant Scenic Designer"
+      name: "Anya Allin"
+      person_id: "pbp-anyaallin"
     - department: "design"
-      role: "Assistant Scenic Design"
-      name: "Akiko Kosaka"
-      person_id: "pbp-akikokosaka"
+      role: "U.K. Assistant Scenic Designer"
+      name: "George Sanger"
+      person_id: "pbp-georgesanger"
     - department: "design"
-      role: "Assistant Scenic Design"
-      name: "Pi-te Pan"
-      person_id: "pbp-pitepan"
+      role: "U.K. Associate Costume Designer"
+      name: "Lucy Martin"
+      person_id: "70037"
     - department: "design"
-      role: "Assistant Scenic Design"
-      name: "Kris Stone"
-      person_id: "64119"
+      role: "U.S. Associate Costume Designer"
+      name: "Rachel Townsend"
+      person_id: "pbp-racheltownsend"
     - department: "design"
-      role: "Assistant Costume Design"
-      name: "Martha Bromelmeier"
-      person_id: "75048"
+      role: "Assistant Costume Designer"
+      name: "Isabel Martin"
+      person_id: "pbp-isabelmartin"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Savannah Wetzel"
+      person_id: "pbp-savannahwetzel"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Timothy Reed"
+      person_id: "105094"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Paul Toben"
+      person_id: "88046"
+    - department: "design"
+      role: "Prologue Associate Sound Designer"
+      name: "Alejandro Fajardo"
+      person_id: "pbp-alejandrofajardo"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Kat Zhou"
+      person_id: "pbp-katzhou"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Will Pickens"
+      person_id: "110030"
+    - department: "design"
+      role: "Prologue Associate Sound Designer"
+      name: "Niamh Gaffney"
+      person_id: "pbp-niamhgaffney"
+    - department: "design"
+      role: "Associate Hair Designer"
+      name: "Jimmy Goode"
+      person_id: "55661"
+    - department: "design"
+      role: "Associate Makeup Designer"
+      name: "Brian Strumwasser"
+      person_id: "12957"
   producers:
     - role: "Producer"
-      name: "Roundabout Theatre Company"
-      person_id: "96436"
+      name: "ATG Entertainment"
+      person_id: "pbp-atgentertainment"
     - role: "Executive Producer"
-      name: "Sydney Beers"
-      person_id: "102516"
+      name: "ATG Entertainment"
+      person_id: "pbp-atgentertainment"
+    - role: "Producer"
+      name: "Underbelly"
+      person_id: "pbp-underbelly"
+    - role: "Producer"
+      name: "Gavin Kalin Productions"
+      person_id: "pbp-gavinkalinproductions"
+    - role: "Producer"
+      name: "Hunter Arnold"
+      person_id: "pbp-hunterarnold"
+    - role: "Producer"
+      name: "Smith &amp; Brant Theatricals"
+      person_id: "pbp-smithampbranttheatricals"
+    - role: "Producer"
+      name: "Wessex Grove"
+      person_id: "pbp-wessexgrove"
+    - role: "Co-Producer"
+      name: "Julie Boardman"
+      person_id: "pbp-julieboardman"
+    - role: "Co-Producer"
+      name: "Tom Smedes"
+      person_id: "105618"
+    - role: "Co-Producer"
+      name: "Peter Stern"
+      person_id: "89438"
+    - role: "Co-Producer"
+      name: "Heather Shields"
+      person_id: "pbp-heathershields"
+    - role: "Co-Producer"
+      name: "Caiola Productions"
+      person_id: "pbp-caiolaproductions"
+    - role: "Co-Producer"
+      name: "Kate Cannova"
+      person_id: "pbp-katecannova"
+    - role: "Co-Producer"
+      name: "Adam Blanshay Productions &amp; Nicolas Talar"
+      person_id: "pbp-adamblanshayproductionsampnicolastalar"
+    - role: "Co-Producer"
+      name: "Aleri Entertainment"
+      person_id: "pbp-alerientertainment"
+    - role: "Co-Producer"
+      name: "Alex Levy Productions"
+      person_id: "pbp-alexlevyproductions"
+    - role: "Co-Producer"
+      name: "Bunny Rabbit Productions"
+      person_id: "pbp-bunnyrabbitproductions"
+    - role: "Co-Producer"
+      name: "D’Angora Padgett Productions"
+      person_id: "pbp-dangorapadgettproductions"
+    - role: "Co-Producer"
+      name: "Cyrene Esposito"
+      person_id: "pbp-cyreneesposito"
+    - role: "Co-Producer"
+      name: "David Treatman"
+      person_id: "pbp-davidtreatman"
+    - role: "Co-Producer"
+      name: "Eddie Redmayne"
+      person_id: "26807"
+    - role: "Co-Producer"
+      name: "The Array IV"
+      person_id: "pbp-thearrayiv"
+    - role: "Co-Producer"
+      name: "Bad Robot Live"
+      person_id: "pbp-badrobotlive"
+    - role: "Co-Producer"
+      name: "BlueJay Productions"
+      person_id: "pbp-bluejayproductions"
+    - role: "Co-Producer"
+      name: "Grace Street Creative Group"
+      person_id: "pbp-gracestreetcreativegroup"
+    - role: "Co-Producer"
+      name: "Iocane Productions"
+      person_id: "pbp-iocaneproductions"
+    - role: "Co-Producer"
+      name: "Jim Kierstead"
+      person_id: "pbp-jimkierstead"
+    - role: "Co-Producer"
+      name: "Marco Santarelli"
+      person_id: "pbp-marcosantarelli"
+    - role: "Co-Producer"
+      name: "Tokyo Broadcasting System Television"
+      person_id: "pbp-tokyobroadcastingsystemtelevision"
+    - role: "Co-Producer"
+      name: "George Waud"
+      person_id: "pbp-georgewaud"
+    - role: "Co-Producer"
+      name: "Yonge Street Theatricals"
+      person_id: "pbp-yongestreettheatricals"
+    - role: "Co-Producer"
+      name: "Federman Koenigsberg Productions/Sara Beth Zivitz"
+      person_id: "pbp-federmankoenigsbergproductionssarabethzivitz"
+    - role: "Co-Producer"
+      name: "Tina Marie Casamento/Jennifer Johns"
+      person_id: "pbp-tinamariecasamentojenniferjohns"
+    - role: "Co-Producer"
+      name: "M. Kilburg Reedy/Tilman Kemmler"
+      person_id: "pbp-mkilburgreedytilmankemmler"
+    - role: "Co-Producer"
+      name: "Greenspan Proffer/Kat Kit 4"
+      person_id: "pbp-greenspanprofferkatkit4"
+    - role: "Co-Producer"
+      name: "Patty Baker/Matthew Christopher Pietras"
+      person_id: "pbp-pattybakermatthewchristopherpietras"
+    - role: "Co-Producer"
+      name: "Broadway Strategic Return Fund/Red Mountain Theatre Company"
+      person_id: "pbp-broadwaystrategicreturnfundredmountaintheatrecompany"
+    - role: "Co-Producer"
+      name: "Evan Coles/The Cohn Sisters"
+      person_id: "pbp-evancolesthecohnsisters"
+    - role: "Co-Producer"
+      name: "Nolan Doran/Fakston Productions"
+      person_id: "pbp-nolandoranfakstonproductions"
+    - role: "Co-Producer"
+      name: "Epic Theatricals/Jeffrey Grove"
+      person_id: "pbp-epictheatricalsjeffreygrove"
+    - role: "Co-Producer"
+      name: "Jessica Goldman Foung/Andrew Paradis"
+      person_id: "pbp-jessicagoldmanfoungandrewparadis"
+    - role: "Co-Producer"
+      name: "William Frisbie/Tilted"
+      person_id: "pbp-williamfrisbietilted"
+    - role: "Co-Producer"
+      name: "Marguerite Steed Hoffman/Willette &amp; Manny Klausner"
+      person_id: "pbp-margueritesteedhoffmanwilletteampmannyklausner"
+    - role: "Co-Producer"
+      name: "Vasi Laurence/Stephen C Byrd"
+      person_id: "pbp-vasilaurencestephencbyrd"
+    - role: "Co-Producer"
+      name: "Brian &amp; Dayna Lee/City Cowboy Productions"
+      person_id: "pbp-brianampdaynaleecitycowboyproductions"
+    - role: "Co-Producer"
+      name: "Maybe This Time/3D Productions"
+      person_id: "pbp-maybethistime3dproductions"
+    - role: "Co-Producer"
+      name: "Nothing Ventured Productions/Theatre Producers of Color"
+      person_id: "pbp-nothingventuredproductionstheatreproducersofcolor"
+    - role: "Co-Producer"
+      name: "Perfectly Marvelous/Catherine Schreiber &amp; Co."
+      person_id: "pbp-perfectlymarvelouscatherineschreiberampco"
+    - role: "Co-Producer"
+      name: "Second Act/Freedom Theatricals"
+      person_id: "pbp-secondactfreedomtheatricals"
+    - role: "Co-Producer"
+      name: "SSP Holdings/Todd &amp; Bronwyn Bradley"
+      person_id: "pbp-sspholdingstoddampbronwynbradley"
+    - role: "Co-Producer"
+      name: "Two Ladies/Nicole Eisenberg"
+      person_id: "pbp-twoladiesnicoleeisenberg"
+    - role: "Co-Producer"
+      name: "Ilana Woldenberg/W Stage Productions"
+      person_id: "pbp-ilanawoldenbergwstageproductions"
+    - role: "Co-Producer"
+      name: "The Wolf Pack/Burnt Umber Productions"
+      person_id: "pbp-thewolfpackburntumberproductions"
+    - role: "Co-Producer"
+      name: "The Shubert Organization"
+      person_id: "103908"
   crew:
-    - role: "Musical Coordinator"
-      name: "John Monaco"
-      person_id: "58182"
-    - role: "Music Preparation"
-      name: "Donald Oliver"
-      person_id: "24345"
-    - role: "Music Preparation"
-      name: "Evan Morris"
-      person_id: "pbp-evanmorris"
-    - role: "Music Preparation"
-      name: "Chelsea Music Services, Inc."
-      person_id: "pbp-chelseamusicservicesinc"
-    - role: "Production Manager"
-      name: "Michael Curry"
-      person_id: "78569"
-    - role: "Production Stage Manager"
-      name: "Peter Hanson"
-      person_id: "89208"
-    - role: "Stage Manager"
-      name: "Jon Krause"
-      person_id: "59039"
-    - role: "Assistant Stage Manager"
-      name: "Scott Crawford"
-      person_id: "pbp-scottcrawford"
     - role: "Casting"
-      name: "Pat McCorkle"
-      person_id: "86830"
-    - role: "Associate Casting"
-      name: "Matt Schreiber"
-      person_id: "76626"
+      name: "The Telsey Office"
+      person_id: "pbp-thetelseyoffice"
+    - role: "Casting"
+      name: "Bernard Telsey"
+      person_id: "9697"
+    - role: "Casting"
+      name: "Kristian Charbonier"
+      person_id: "pbp-kristiancharbonier"
     - role: "Dance Captain"
-      name: "Joyce Chittick"
-      person_id: "60497"
-    - role: "Dialect Coach"
-      name: "Tim Monich"
-      person_id: "104975"
-    - role: "Company / House Manager"
-      name: "Beth Venable"
-      person_id: "pbp-bethvenable"
-    - role: "Roundabout Company Manager"
-      name: "Peilin Chou"
-      person_id: "88735"
-    - role: "General Press Representative"
-      name: "Aperture Public Relations"
-      person_id: "pbp-aperturepublicrelations"
-    - role: "Press Representative"
-      name: "Adrian Bryan Brown"
-      person_id: "1156"
-    - role: "Press Representative"
-      name: "Erin Dunn"
-      person_id: "pbp-erindunn"
-    - role: "Press Representative"
-      name: "Jackie Green"
-      person_id: "50800"
-    - role: "Press Representative"
-      name: "Andrew Palladino"
-      person_id: "pbp-andrewpalladino"
-    - role: "Press Representative"
-      name: "Amy Nieporent"
-      person_id: "pbp-amynieporent"
-    - role: "Advertising"
-      name: "Nappi / Eliran / Murphy, Ltd."
-      person_id: "pbp-nappieliranmurphyltd"
-    - role: "Roundabout General Manager"
-      name: "Ellen Richard"
-      person_id: "29995"
-    - role: "Production Supervisor"
-      name: "Steve Beers"
-      person_id: "101481"
+      name: "Corinne Munsch"
+      person_id: "pbp-corinnemunsch"
+    - role: "Assistant Dance Captain"
+      name: "MiMi Scardulla"
+      person_id: "pbp-mimiscardulla"
+    - role: "Prologue Dance Captain"
+      name: "Spencer James Weidie"
+      person_id: "pbp-spencerjamesweidie"
+    - role: "Production Manager"
+      name: "Sightline Productions"
+      person_id: "pbp-sightlineproductions"
+    - role: "Production Manager"
+      name: "Gary Beestone Associates"
+      person_id: "pbp-garybeestoneassociates"
     - role: "Production Stage Manager"
-      name: "Richard Hester"
-      person_id: "92816"
-    - role: "Production Stage Manager"
-      name: "Peter Wolf"
-      person_id: "89484"
-    - role: "Production Stage Manager"
-      name: "Sydney Beers"
-      person_id: "102516"
+      name: "Thomas Recktenwald"
+      person_id: "104724"
+    - role: "Stage Manager"
+      name: "Derek Michael DiGregorio"
+      person_id: "pbp-derekmichaeldigregorio"
+    - role: "Fight Captain"
+      name: "Derek Michael DiGregorio"
+      person_id: "pbp-derekmichaeldigregorio"
     - role: "Assistant Stage Manager"
-      name: "Jenny Dewar"
-      person_id: "54645"
-    - role: "Dance Captain"
-      name: "Jeff Siebert"
-      person_id: "54224"
+      name: "Shelley Miles"
+      person_id: "pbp-shelleymiles"
+    - role: "Assistant Stage Manager"
+      name: "Anita Shastri"
+      person_id: "pbp-anitashastri"
+    - role: "Assistant Stage Manager"
+      name: "Cherie B. Tay"
+      person_id: "pbp-cheriebtay"
+    - role: "Assistant Stage Manager"
+      name: "Danielle Teague-Daniels"
+      person_id: "pbp-danielleteaguedaniels"
+    - role: "Production Props Supervisor"
+      name: "Ray Wetmore"
+      person_id: "pbp-raywetmore"
+    - role: "Production Props Supervisor"
+      name: "JR Goodman"
+      person_id: "pbp-jrgoodman"
+    - role: "Dialect Coach"
+      name: "Jane Guyer Fujita"
+      person_id: "pbp-janeguyerfujita"
+    - role: "Vocal Coach"
+      name: "Claire Underwood"
+      person_id: "pbp-claireunderwood"
+    - role: "Vocal Coach"
+      name: "Chris York"
+      person_id: "pbp-chrisyork"
+    - role: "Vocal Coach"
+      name: "Joan Lader"
+      person_id: "pbp-joanlader"
+    - role: "General Manager"
+      name: "Chris Morey"
+      person_id: "17745"
     - role: "Company Manager"
-      name: "Barbara Crompton"
-      person_id: "8189"
-    - role: "Roundabout Company Manager"
-      name: "Denys Baker"
-      person_id: "23102"
+      name: "Michael Leibring"
+      person_id: "pbp-michaelleibring"
+    - role: "Associate Company Manager"
+      name: "Annie Schroeder"
+      person_id: "pbp-annieschroeder"
+    - role: "Assistant Company Manager"
+      name: "Thomas Bertron"
+      person_id: "pbp-thomasbertron"
+    - role: "General Press Representative"
+      name: "DKC/O&amp;M"
+      person_id: "pbp-dkcoampm"
+    - role: "Press Representative"
+      name: "Rick Miramontez"
+      person_id: "93343"
+    - role: "Press Representative"
+      name: "Aaron Meier"
+      person_id: "491"
+    - role: "Press Representative"
+      name: "Briana Sanchez"
+      person_id: "pbp-brianasanchez"
+    - role: "Press Representative"
+      name: "Morgan Zysman"
+      person_id: "pbp-morganzysman"
+    - role: "Advertising"
+      name: "AKA"
+      person_id: "pbp-aka"
+    - role: "Marketing"
+      name: "AKA"
+      person_id: "pbp-aka"
+    - role: "Production Photographer"
+      name: "Marc Brenner"
+      person_id: "pbp-marcbrenner"
+    - role: "Assistant Dance Captain"
+      name: "Karl Skyler Urban"
+      person_id: "pbp-karlskylerurban"
+    - role: "Prologue Dance Captain"
+      name: "Ida Saki"
+      person_id: "pbp-idasaki"
+    - role: "Assistant Stage Manager"
+      name: "Lou Reed Williams"
+      person_id: "pbp-loureedwilliams"
+    - role: "Dialect Coach"
+      name: "Eliza Simpson"
+      person_id: "pbp-elizasimpson"
+    - role: "Company Manager"
+      name: "Ryan Sweeney"
+      person_id: "pbp-ryansweeney"
   orchestra:
-    - instrument: "Kit Kat Band - Piano"
-      performer: "Patrick Vaccariello"
-      person_id: "87266"
+    - instrument: "Piano"
+      performer: "Jennifer Whyte"
+      person_id: "pbp-jenniferwhyte"
       chair: null
-    - instrument: "Kit Kat Band - Keyboards"
-      performer: "Fred Lassen"
-      person_id: "36510"
+    - instrument: "Clarinet"
+      performer: "Michael Thomas"
+      person_id: "pbp-michaelthomas"
       chair: null
-    - instrument: "Kit Kat Band - Alto & Tenor Sax / Flute"
-      performer: "Brian Duguay"
-      person_id: "12842"
+    - instrument: "Clarinet"
+      performer: "Vito Chiavuzzo"
+      person_id: "pbp-vitochiavuzzo"
       chair: null
-    - instrument: "Kit Kat Band - Banjo / Accordian"
-      performer: "Michele Pawk"
-      person_id: "79390"
+    - instrument: "Trumpet"
+      performer: "Hugo Moreno"
+      person_id: "pbp-hugomoreno"
       chair: null
-    - instrument: "Kit Kat Band - Banjo / Accordian"
-      performer: "Vance Avery"
-      person_id: "106694"
+    - instrument: "Trombone"
+      performer: "Reginald Chapman"
+      person_id: "pbp-reginaldchapman"
       chair: null
-    - instrument: "Kit Kat Band - Bass"
-      performer: "William Sloat"
-      person_id: "111512"
+    - instrument: "Drums"
+      performer: "Sean McDaniel"
+      person_id: "99153"
       chair: null
-    - instrument: "Kit Kat Band - Cello"
-      performer: "Fred Rose"
-      person_id: "36619"
+    - instrument: "Percussion"
+      performer: "Sean McDaniel"
+      person_id: "99153"
       chair: null
-    - instrument: "Kit Kat Band - Clarinet"
-      performer: "Denis O'Hare"
-      person_id: "22947"
+    - instrument: "Keyboard"
+      performer: "Meghann Zervoulis Bate"
+      person_id: "pbp-meghannzervoulisbate"
       chair: null
-    - instrument: "Kit Kat Band - Clarinet"
-      performer: "Michael O'Donnell"
-      person_id: "79020"
+    - instrument: "Accordion"
+      performer: "Meghann Zervoulis Bate"
+      person_id: "pbp-meghannzervoulisbate"
       chair: null
-    - instrument: "Kit Kat Band - Clarinet / Tenor Sax"
-      performer: "Kristin Olness"
-      person_id: "64165"
+    - instrument: "Banjo"
+      performer: "Claudia Chopek"
+      person_id: "pbp-claudiachopek"
       chair: null
-    - instrument: "Kit Kat Band - Drums"
-      performer: "Gary Tillman"
-      person_id: "37779"
+    - instrument: "Violin"
+      performer: "Claudia Chopek"
+      person_id: "pbp-claudiachopek"
       chair: null
-    - instrument: "Kit Kat Band - Harp, Alto & Tenor Sax / Flute"
-      performer: "Erin Hill"
-      person_id: "31379"
+    - instrument: "Viola"
+      performer: "Claudia Chopek"
+      person_id: "pbp-claudiachopek"
       chair: null
-    - instrument: "Kit Kat Band - Trombone"
-      performer: "Bill Szobody"
-      person_id: "11301"
+    - instrument: "Double Bass"
+      performer: "Matt Aronoff"
+      person_id: "pbp-mattaronoff"
       chair: null
-    - instrument: "Kit Kat Band - Trumpet"
-      performer: "Rich Raffio"
-      person_id: "pbp-richraffio"
+    - instrument: "Piano"
+      performer: "Meghann Zervoulis Bate"
+      person_id: "pbp-meghannzervoulisbate"
       chair: null
-    - instrument: "Kit Kat Band - Trumpet"
-      performer: "Linda Romoff"
-      person_id: "67816"
+    - instrument: "Piano"
+      performer: "Anessa Marie Scolpini"
+      person_id: "pbp-anessamariescolpini"
       chair: null
-    - instrument: "Kit Kat Band - Trumpet"
-      performer: "Christina Pawl"
-      person_id: "17870"
+    - instrument: "Keyboard"
+      performer: "Anessa Marie Scolpini"
+      person_id: "pbp-anessamariescolpini"
       chair: null
-    - instrument: "Kit Kat Band - Violin"
-      performer: "Leenya Rideout"
-      person_id: "65778"
+    - instrument: "Accordion"
+      performer: "Anessa Marie Scolpini"
+      person_id: "pbp-anessamariescolpini"
+      chair: null
+    - instrument: "Drums"
+      performer: "Matt Smallcomb"
+      person_id: "pbp-mattsmallcomb"
+      chair: null
+    - instrument: "Percussion"
+      performer: "Matt Smallcomb"
+      person_id: "pbp-mattsmallcomb"
+      chair: null
+    - instrument: "Keyboard"
+      performer: "Eli Schildkraut"
+      person_id: "pbp-elischildkraut"
+      chair: null
+    - instrument: "Accordion"
+      performer: "Eli Schildkraut"
+      person_id: "pbp-elischildkraut"
       chair: null
   replacements:
     - role: "Replacement Performer"
-      name: "Michael Curry"
-      person_id: "78569"
-      character: "Clifford Bradshaw"
-    - role: "Replacement Performer"
-      name: "Michael O'Donnell"
-      person_id: "79020"
-      character: "Clifford Bradshaw; Master of Ceremonies"
-    - role: "Replacement Performer"
-      name: "Victoria Lecta Cave"
-      person_id: "107293"
-      character: "Fraulein Kost"
-    - role: "Replacement Performer"
-      name: "Leenya Rideout"
-      person_id: "65778"
-      character: "Fraulein Kost"
-    - role: "Replacement Performer"
-      name: "Heather Laws"
-      person_id: "44869"
-      character: "Fraulein Kost; Sally Bowles"
-    - role: "Replacement Performer"
-      name: "Maureen Moore"
-      person_id: "77080"
+      name: "Michelle Aravena"
+      person_id: "79408"
       character: "Fraulein Schneider"
     - role: "Replacement Performer"
-      name: "Barbara Andres"
-      person_id: "8110"
-      character: "Fraulein Schneider"
+      name: "MiMi Scardulla"
+      person_id: "pbp-mimiscardulla"
+      character: "Fritzie/Kost"
     - role: "Replacement Performer"
-      name: "Gordon Stanley"
-      person_id: "41355"
-      character: "Herr Schultz"
+      name: "Jada Simone Clark"
+      person_id: "pbp-jadasimoneclark"
+      character: "Helga"
     - role: "Replacement Performer"
-      name: "Hal Robinson"
-      person_id: "42930"
-      character: "Herr Schultz"
+      name: "Price Waldman"
+      person_id: "90399"
+      character: "Herman; Train Officer; Max; Herr Schultz"
     - role: "Replacement Performer"
-      name: "Sal Mistretta"
-      person_id: "97834"
-      character: "Herr Schultz"
+      name: "Déa Thatcher"
+      person_id: "pbp-deathatcher"
+      character: "Prologue Musician, Accordion"
     - role: "Replacement Performer"
-      name: "Scott Robertson"
-      person_id: "99047"
-      character: "Herr Schultz"
+      name: "Kayla Jenerson"
+      person_id: "pbp-kaylajenerson"
+      character: "Rosie; Vacation Swing; Swing"
     - role: "Replacement Performer"
-      name: "Amanda Watkins"
-      person_id: "4206"
+      name: "Ayla Ciccone-Burton"
+      person_id: "pbp-aylacicconeburton"
       character: "Sally Bowles"
     - role: "Replacement Performer"
-      name: "Milena Govich"
-      person_id: "79927"
-      character: "Sally Bowles"
-    - role: "Replacement Performer"
-      name: "Alison Ewing"
-      person_id: "pbp-alisonewing"
-      character: "Sally Bowles"
-    - role: "Replacement Performer"
-      name: "Stacey Sipowicz"
-      person_id: "100749"
+      name: "Maya Bowles"
+      person_id: "pbp-mayabowles"
       character: "Swing"
-    - role: "Replacement Performer"
-      name: "Susan Taylor"
-      person_id: "102206"
-      character: "Swing"
-    - role: "Replacement Performer"
-      name: "Erin Hill"
-      person_id: "31379"
-      character: "Swing"
-    - role: "Replacement Performer"
-      name: "Jeff Siebert"
-      person_id: "54224"
-      character: "Swing"
-    - role: "Replacement Performer"
-      name: "Jennifer Werner"
-      person_id: "54624"
-      character: "Swing"
-    - role: "Replacement Performer"
-      name: "Manoel Felciano"
-      person_id: "71887"
-      character: "Swing"
-    - role: "Replacement Performer"
-      name: "Michael Arnold"
-      person_id: "78423"
-      character: "Swing"
-    - role: "Replacement Performer"
-      name: "Alyssa Stec"
-      person_id: "pbp-alyssastec"
-      character: "Swing"
-    - role: "Replacement Performer"
-      name: "David Finch"
-      person_id: "pbp-davidfinch"
-      character: "Swing"
-    - role: "Replacement Performer"
-      name: "Joshua Judge"
-      person_id: "pbp-joshuajudge"
-      character: "Swing"
-    - role: "Replacement Performer"
-      name: "Lori Eure"
-      person_id: "pbp-lorieure"
-      character: "Swing"
-    - role: "Replacement Performer"
-      name: "Tom Judson"
-      person_id: "pbp-tomjudson"
-      character: "Swing"
-    - role: "Replacement Performer"
-      name: "Maurice Villa-Lobos"
-      person_id: "pbp-mauricevillalobos"
-      character: "Swing; Ernst Ludwig"
-    - role: "Replacement Performer"
-      name: "Penny Ayn Maas"
-      person_id: "88768"
-      character: "Swing; Fraulein Kost"
-    - role: "Replacement Performer"
-      name: "Derek Isetti"
-      person_id: "pbp-derekisetti"
-      character: "Swing; Master of Ceremonies"
-    - role: "Replacement Performer"
-      name: "Katrina Yaukey"
-      person_id: "62791"
-      character: "Swing; Sally Bowles"
   guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
@@ -1486,7 +1422,7 @@ awards:
     result: "nominated"
     recipient: "Eddie Redmayne"
     recipient_type: "person"
-    person_id: null
+    person_id: "26807"
     productions:
       - "Cabaret at the Kit Kat Club"
     production_ids:
@@ -1501,7 +1437,7 @@ awards:
     result: "nominated"
     recipient: "Gayle Rankin"
     recipient_type: "person"
-    person_id: null
+    person_id: "37850"
     productions:
       - "Cabaret at the Kit Kat Club"
     production_ids:
@@ -1516,7 +1452,7 @@ awards:
     result: "nominated"
     recipient: "Steven Skybell"
     recipient_type: "person"
-    person_id: null
+    person_id: "101711"
     productions:
       - "Cabaret at the Kit Kat Club"
     production_ids:
@@ -1531,7 +1467,7 @@ awards:
     result: "nominated"
     recipient: "Bebe Neuwirth"
     recipient_type: "person"
-    person_id: null
+    person_id: "8957"
     productions:
       - "Cabaret at the Kit Kat Club"
     production_ids:
@@ -1546,7 +1482,7 @@ awards:
     result: "won"
     recipient: "Tom Scutt"
     recipient_type: "person"
-    person_id: null
+    person_id: "105605"
     productions:
       - "Cabaret at the Kit Kat Club"
     production_ids:
@@ -1561,7 +1497,7 @@ awards:
     result: "nominated"
     recipient: "Tom Scutt"
     recipient_type: "person"
-    person_id: null
+    person_id: "105605"
     productions:
       - "Cabaret at the Kit Kat Club"
     production_ids:
@@ -1576,7 +1512,7 @@ awards:
     result: "nominated"
     recipient: "Isabella Byrd"
     recipient_type: "person"
-    person_id: null
+    person_id: "pbp-isabellabyrd"
     productions:
       - "Cabaret at the Kit Kat Club"
     production_ids:
@@ -1621,7 +1557,7 @@ awards:
     result: "nominated"
     recipient: "Julia Cheng"
     recipient_type: "person"
-    person_id: null
+    person_id: "pbp-juliacheng"
     productions:
       - "Cabaret"
     production_ids:
@@ -1636,7 +1572,7 @@ awards:
     result: "won"
     recipient: "Nick Lidster"
     recipient_type: "person"
-    person_id: null
+    person_id: "pbp-nicklidster"
     productions:
       - "Cabaret"
     production_ids:
@@ -1651,7 +1587,7 @@ awards:
     result: "won"
     recipient: "Autograph"
     recipient_type: "person"
-    person_id: null
+    person_id: "pbp-autograph"
     productions:
       - "Cabaret"
     production_ids:
@@ -1666,7 +1602,7 @@ awards:
     result: "nominated"
     recipient: "Rebecca Frecknall"
     recipient_type: "person"
-    person_id: null
+    person_id: "pbp-rebeccafrecknall"
     productions:
       - "Cabaret"
     production_ids:
@@ -1681,7 +1617,7 @@ awards:
     result: "won"
     recipient: "Bebe Neuwirth"
     recipient_type: "person"
-    person_id: null
+    person_id: "8957"
     productions:
       - "Cabaret"
     production_ids:
@@ -1696,7 +1632,7 @@ awards:
     result: "nominated"
     recipient: "Gayle Rankin"
     recipient_type: "person"
-    person_id: null
+    person_id: "37850"
     productions:
       - "Cabaret"
     production_ids:
@@ -1741,7 +1677,7 @@ awards:
     result: "nominated"
     recipient: "Eddie Redmayne"
     recipient_type: "person"
-    person_id: null
+    person_id: "26807"
     productions:
       - "Cabaret"
     production_ids:
@@ -1756,7 +1692,7 @@ awards:
     result: "nominated"
     recipient: "Gayle Rankin"
     recipient_type: "person"
-    person_id: null
+    person_id: "37850"
     productions:
       - "Cabaret"
     production_ids:
@@ -1771,7 +1707,7 @@ awards:
     result: "nominated"
     recipient: "Rebecca Frecknall"
     recipient_type: "person"
-    person_id: null
+    person_id: "pbp-rebeccafrecknall"
     productions:
       - "Cabaret"
     production_ids:
@@ -1786,7 +1722,7 @@ awards:
     result: "nominated"
     recipient: "Bebe Neuwirth"
     recipient_type: "person"
-    person_id: null
+    person_id: "8957"
     productions:
       - "Cabaret"
     production_ids:
@@ -1875,81 +1811,43 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| Bobby (Kit Kat Boy) | Michael O'Donnell |
-| Boy Soprano | Alex Bowen |
-| Clifford Bradshaw | John Benjamin Hickey |
-| Custom Official; Herman (Kit Kat Boy); Max | Fred Rose |
-| Ernst Ludwig | Denis O'Hare |
-| Fraulein Kost; Fritzie (Kit Kat Girl) | Michele Pawk |
-| Fraulein Schneider | Mary Louise Wilson |
-| Frenchie (Kit Kat Girl); Gorilla | Joyce Chittick |
-| Hans (Kit Kat Boy); Rudy | Bill Szobody |
-| Helga (Kit Kat Girl) | Kristin Olness |
-| Herr Schultz | Ron Rifkin |
-| Lulu (Kit Kat Girl) | Erin Hill |
-| Master of Ceremonies | Alan Cumming |
-| Rosie (Kit Kat Girl) | Christina Pawl |
-| Sally Bowles | Natasha Richardson |
-| Texas (Kit Kat Girl) | Leenya Rideout |
-| Unnamed role | Susan Egan |
-| Unnamed role | Thomas Cannizzaro |
-| Unnamed role | Tom Bosley |
-| Unnamed role | Tony Roberts |
-| Unnamed role | Vance Avery |
-| Unnamed role | Victoria Clark |
-| Unnamed role | Victoria Lecta Cave |
-| Unnamed role | Blair Brown |
-| Unnamed role | Boyd Gaines |
-| Unnamed role | Brooke Shields |
-| Unnamed role | Candy Buckley |
-| Unnamed role | Carole Shelley |
-| Unnamed role | Dick Latessa |
-| Unnamed role | Alma Cuervo |
-| Unnamed role | Gina Gershon |
-| Unnamed role | Hal Linden |
-| Unnamed role | Hal Robinson |
-| Unnamed role | Heather Laws |
-| Unnamed role | Jane Summerhays |
-| Unnamed role | Jennifer Jason Leigh |
-| Unnamed role | John Stamos |
-| Unnamed role | Kate Shindle |
-| Unnamed role | Katie Finneran |
-| Unnamed role | Katrina Yaukey |
-| Unnamed role | Larry Keith |
-| Unnamed role | Laurence Luckinbill |
-| Unnamed role | Linda Romoff |
-| Unnamed role | Liz McConahay |
-| Unnamed role | Martin Moran |
-| Unnamed role | Mary McCormack |
-| Unnamed role | Matt McGrath |
-| Unnamed role | Matthew Greer |
-| Unnamed role | Michael C Hall |
-| Unnamed role | Michael Hayden |
-| Unnamed role | Michael Stuhlbarg |
-| Unnamed role | Milena Govich |
-| Unnamed role | Adam Pascal |
-| Unnamed role | Molly Ringwald |
-| Unnamed role | Neil Patrick Harris |
-| Unnamed role | Penny Ayn Maas |
-| Unnamed role | Peter Benson |
-| Unnamed role | Polly Bergen |
-| Unnamed role | Raul Esparza |
-| Unnamed role | Richard Costa |
-| Unnamed role | Rick Holmes |
-| Unnamed role | Robert Sella |
-| Unnamed role | Scott Robertson |
-| Unnamed role | Alison Ewing |
-| Unnamed role | Deborah Gibson |
-| Unnamed role | Jane Leeves |
-| Unnamed role | Joely Fisher |
-| Unnamed role | Jon Secada |
-| Unnamed role | Laura Sheehy |
-| Unnamed role | Lea Thompson |
-| Unnamed role | Mariette Hartley |
-| Unnamed role | Maurice Villa-Lobos |
-| Unnamed role | Melina Kanakaredes |
-| Unnamed role | Tamra Hayden |
-| Victor (Kit Kat Boy) | Brian Duguay |
+| Bobby | Julian Ramos |
+| Cliff | Ato Blankson Wood |
+| Emcee | Eddie Redmayne |
+| Ernst Ludwig | Henry Gottfried |
+| Fraulein Schneider | Bebe Neuwirth |
+| Frenchie | Gabi Campo |
+| Fritzie; Kost | Natascia Diaz |
+| Hans | Colin Cunliffe |
+| Helga | Ayla Ciccone-Burton |
+| Herman; Train Officer; Max | Loren Lester |
+| Herr Schultz | Steven Skybell |
+| Lulu | David Merino |
+| Offstage Singer | Hannah Florence |
+| Offstage Singer | Christian Kidd |
+| Offstage Singer | Corinne Munsch |
+| Offstage Singer | Karl Skyler Urban |
+| Prologue Dancer | Alaïa |
+| Prologue Dancer | Deja McNair-Kyles |
+| Prologue Dancer | Iron Bryan |
+| Prologue Dancer | Sun Kim |
+| Prologue Dancer | Will Ervin Jr. |
+| Prologue Musician, Accordian | Maeve Stier |
+| Prologue Musician, Clarinet | Michael Winograd |
+| Prologue Musician, Piano & Bass | Brian Russell Carey |
+| Prologue Musician, Violin | Francesca Dawis |
+| Rosie | Paige Smallwood |
+| Sally Bowles | Gayle Rankin |
+| Texas | MiMi Scardulla |
+| Unnamed role | Billy Porter |
+| Unnamed role | Ellen Harvey |
+| Unnamed role | Eva Noblezada |
+| Unnamed role | Marisha Wallace |
+| Unnamed role | Michelle Aravena |
+| Unnamed role | Adam Lambert |
+| Unnamed role | Auli'i Cravalho |
+| Unnamed role | Orville Peck |
+| Victor | Marty Lauter |
 
 Roles are alphabetical; the source does not preserve billing order.
 
@@ -1957,49 +1855,38 @@ Roles are alphabetical; the source does not preserve billing order.
 
 | Character | Performer | Credit |
 | --- | --- | --- |
-| Clifford Bradshaw | Brian Duguay | Understudy/Swing |
-| Ernst Ludwig | Fred Rose | Understudy/Swing |
-| Fraulein Kost | Erin Hill | Understudy/Swing |
-| Fraulein Schneider | Taina Elg | Understudy/Swing |
-| Herr Schultz | Bruce Katzman | Understudy/Swing |
-| Sally Bowles | Joyce Chittick | Understudy/Swing |
-| Swing; Master of Ceremonies | Vance Avery | Understudy/Swing |
-| Swing; Sally Bowles | Linda Romoff | Understudy/Swing |
+| Cliff Bradshaw | Julian Ramos | Understudy/Swing |
+| Emcee | David Merino | Understudy/Swing |
+| Emcee | Marty Lauter | Understudy/Swing |
+| Ernst Ludwig; Herr Schultz | Colin Cunliffe | Understudy/Swing |
+| Fraulein Schneider | Natascia Diaz | Understudy/Swing |
+| Fraulein Schneider | MiMi Scardulla | Understudy/Swing |
+| Herr Schultz | Loren Lester | Understudy/Swing |
+| Prologue Dancer Swing | Ida Saki | Understudy/Swing |
+| Prologue Dancer Swing | Spencer James Weidie | Understudy/Swing |
+| Prologue Musician, Dedicated Substitute | Keiji Ishiguri | Understudy/Swing |
+| Sally Bowles | Gabi Campo | Understudy/Swing |
+| Sally Bowles | Paige Smallwood | Understudy/Swing |
+| Swing | Chloé Nadon-Enriquez | Understudy/Swing |
+| Swing | Christian Kidd | Understudy/Swing |
+| Swing; Clifford Bradshaw | Pedro Garza | Understudy/Swing |
+| Swing; Ernst Ludwig | Karl Skyler Urban | Understudy/Swing |
+| Swing; Fritzie/Kost | Hannah Florence | Understudy/Swing |
+| Swing; Fritzie/Kost | Corinne Munsch | Understudy/Swing |
+| Understudy/Swing | Calvin Leon Smith | Understudy/Swing |
 
 ## Cast Replacements
 
 | Character | Performer | Credit |
 | --- | --- | --- |
-| Clifford Bradshaw | Michael Curry | Replacement Performer |
-| Clifford Bradshaw; Master of Ceremonies | Michael O'Donnell | Replacement Performer |
-| Fraulein Kost | Victoria Lecta Cave | Replacement Performer |
-| Fraulein Kost | Leenya Rideout | Replacement Performer |
-| Fraulein Kost; Sally Bowles | Heather Laws | Replacement Performer |
-| Fraulein Schneider | Maureen Moore | Replacement Performer |
-| Fraulein Schneider | Barbara Andres | Replacement Performer |
-| Herr Schultz | Gordon Stanley | Replacement Performer |
-| Herr Schultz | Hal Robinson | Replacement Performer |
-| Herr Schultz | Sal Mistretta | Replacement Performer |
-| Herr Schultz | Scott Robertson | Replacement Performer |
-| Sally Bowles | Amanda Watkins | Replacement Performer |
-| Sally Bowles | Milena Govich | Replacement Performer |
-| Sally Bowles | Alison Ewing | Replacement Performer |
-| Swing | Stacey Sipowicz | Replacement Performer |
-| Swing | Susan Taylor | Replacement Performer |
-| Swing | Erin Hill | Replacement Performer |
-| Swing | Jeff Siebert | Replacement Performer |
-| Swing | Jennifer Werner | Replacement Performer |
-| Swing | Manoel Felciano | Replacement Performer |
-| Swing | Michael Arnold | Replacement Performer |
-| Swing | Alyssa Stec | Replacement Performer |
-| Swing | David Finch | Replacement Performer |
-| Swing | Joshua Judge | Replacement Performer |
-| Swing | Lori Eure | Replacement Performer |
-| Swing | Tom Judson | Replacement Performer |
-| Swing; Ernst Ludwig | Maurice Villa-Lobos | Replacement Performer |
-| Swing; Fraulein Kost | Penny Ayn Maas | Replacement Performer |
-| Swing; Master of Ceremonies | Derek Isetti | Replacement Performer |
-| Swing; Sally Bowles | Katrina Yaukey | Replacement Performer |
+| Fraulein Schneider | Michelle Aravena | Replacement Performer |
+| Fritzie/Kost | MiMi Scardulla | Replacement Performer |
+| Helga | Jada Simone Clark | Replacement Performer |
+| Herman; Train Officer; Max; Herr Schultz | Price Waldman | Replacement Performer |
+| Prologue Musician, Accordion | Déa Thatcher | Replacement Performer |
+| Rosie; Vacation Swing; Swing | Kayla Jenerson | Replacement Performer |
+| Sally Bowles | Ayla Ciccone-Burton | Replacement Performer |
+| Swing | Maya Bowles | Replacement Performer |
 
 ## Guest Appearances
 
@@ -2009,113 +1896,116 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Musical Director | Fred Lassen |
-| Associate Conductor | Jim Laev, John O'Neill |
-| Conductor | Maggie Torre |
-| Dance and Incidental Music Arrangements | David Krane |
-| Musical Director | Patrick Vaccariello |
-| Orchestrations | Michael Gibson |
-| Original Dance Music Arrangements | David Baker |
+| Associate Music Director | Anessa Marie Scolpini, Eli Schildkraut, Meghann Zervoulis Bate |
+| Conductor | Anessa Marie Scolpini, Jennifer Whyte, Meghann Zervoulis Bate |
+| Music Director | Anessa Marie Scolpini, Jennifer Whyte, Meghann Zervoulis Bate |
+| Music Supervisor | Jennifer Whyte |
+| Prologue Composer & Prologue Music Director | Angus MacRae |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
-| Associate Choreographer | Cynthia Onrubia |
-| Associate Director | BT McNicholl, Jennifer Uphoff Gray |
-| Choreographer | Rob Marshall |
-| Co-Director | Rob Marshall |
-| Director | Sam Mendes |
-| Roundabout Administrative Director | Sydney Beers |
-| Roundabout Artistic Director | Todd Haimes |
-| Roundabout Director of Casting | Jim Carnahan |
-| Roundabout Director of Development and Public Affairs | Julia C Levy |
-| Roundabout Director of Marketing | David B Steffen |
-| Roundabout Founding Director | Gene Feist |
-| Technical Director | Peter Barbieri |
-| The Donmar Warehouse Artistic Director | Sam Mendes |
-| The Donmar Warehouse Production Director | Sam Mendes |
+| Assistant Choreographer | Jena VanElslander |
+| Choreographer | Julia Cheng |
+| Director | Rebecca Frecknall |
+| Fight Director | Thomas Schall |
+| Intimacy Director | Lauren Kiele DeLeon |
+| Marketing Director | Anna Pitera DeVito |
+| Prologue Associate Choreographer | Jena VanElslander |
+| Prologue Director & Cabaret Associate Director | Jordan Fein |
+| UK Associate Choreographer | Kayla Lomas-Kirton |
+| US Associate Choreographer | Ilia Jessica Castro |
+| US Associate Director | Danny Sharron |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
-| Assistant Costume Design | Martha Bromelmeier |
-| Assistant Scenic Design | Akiko Kosaka, Jane Epperson, Kris Stone, Pi-te Pan, Zhanna Gurvich |
-| Associate Costume Design | Susan O'Donnell |
-| Associate Lighting Design | David Lander |
-| Associate Scenic Design | Scott Pask |
-| Costume Design | William Ivey Long |
-| Hair Design | Randy Houston Mercer |
-| Lighting Design | Mike Baldassari, Peggy Eisenhauer |
-| Make-Up Design | Randy Houston Mercer |
-| Sound Design | Brian Ronan |
-| Wig Design | Paul Huntley |
+| Assistant Costume Designer | Isabel Martin, Savannah Wetzel |
+| Assistant Lighting Designer | Kat Zhou |
+| Associate Hair Designer | Jimmy Goode |
+| Associate Lighting Designer | Paul Toben, Timothy Reed |
+| Associate Makeup Designer | Brian Strumwasser |
+| Associate Scenic Designer | Andrew Moerdyk, Matthew Buttrey |
+| Associate Sound Designer | Will Pickens |
+| Lighting Design | Isabella Byrd |
+| Makeup Design | Guy Common |
+| Prologue Associate Sound Designer | Alejandro Fajardo, Niamh Gaffney |
+| Scenic, Theatre and Costume Design | Tom Scutt |
+| Sound Design | Autograph, Nick Lidster |
+| U.K. Assistant Scenic Designer | Anya Allin, David Allen, George Sanger, Richard Henley |
+| U.K. Associate Costume Designer | Lucy Martin |
+| U.S. Associate Costume Designer | Rachel Townsend |
+| Wigs & Hair Design | Sam Cox |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
-| Executive Producer | Sydney Beers |
-| Producer | Roundabout Theatre Company |
+| Co-Producer | Adam Blanshay Productions &amp; Nicolas Talar, Aleri Entertainment, Alex Levy Productions, Bad Robot Live, BlueJay Productions, Brian &amp; Dayna Lee/City Cowboy Productions, Broadway Strategic Return Fund/Red Mountain Theatre Company, Bunny Rabbit Productions, Caiola Productions, Cyrene Esposito, David Treatman, D’Angora Padgett Productions, Eddie Redmayne, Epic Theatricals/Jeffrey Grove, Evan Coles/The Cohn Sisters, Federman Koenigsberg Productions/Sara Beth Zivitz, George Waud, Grace Street Creative Group, Greenspan Proffer/Kat Kit 4, Heather Shields, Ilana Woldenberg/W Stage Productions, Iocane Productions, Jessica Goldman Foung/Andrew Paradis, Jim Kierstead, Julie Boardman, Kate Cannova, M. Kilburg Reedy/Tilman Kemmler, Marco Santarelli, Marguerite Steed Hoffman/Willette &amp; Manny Klausner, Maybe This Time/3D Productions, Nolan Doran/Fakston Productions, Nothing Ventured Productions/Theatre Producers of Color, Patty Baker/Matthew Christopher Pietras, Perfectly Marvelous/Catherine Schreiber &amp; Co., Peter Stern, SSP Holdings/Todd &amp; Bronwyn Bradley, Second Act/Freedom Theatricals, The Array IV, The Shubert Organization, The Wolf Pack/Burnt Umber Productions, Tina Marie Casamento/Jennifer Johns, Tokyo Broadcasting System Television, Tom Smedes, Two Ladies/Nicole Eisenberg, Vasi Laurence/Stephen C Byrd, William Frisbie/Tilted, Yonge Street Theatricals |
+| Executive Producer | ATG Entertainment |
+| Producer | ATG Entertainment, Gavin Kalin Productions, Hunter Arnold, Smith &amp; Brant Theatricals, Underbelly, Wessex Grove |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
-| Advertising | Nappi / Eliran / Murphy, Ltd. |
-| Assistant Stage Manager | Jenny Dewar, Scott Crawford |
-| Associate Casting | Matt Schreiber |
-| Casting | Pat McCorkle |
-| Company / House Manager | Beth Venable |
-| Company Manager | Barbara Crompton |
-| Dance Captain | Jeff Siebert, Joyce Chittick |
-| Dialect Coach | Tim Monich |
-| General Press Representative | Aperture Public Relations |
-| Music Preparation | Chelsea Music Services, Inc., Donald Oliver, Evan Morris |
-| Musical Coordinator | John Monaco |
-| Press Representative | Adrian Bryan Brown, Amy Nieporent, Andrew Palladino, Erin Dunn, Jackie Green |
-| Production Manager | Michael Curry |
-| Production Stage Manager | Peter Hanson, Peter Wolf, Richard Hester, Sydney Beers |
-| Production Supervisor | Steve Beers |
-| Roundabout Company Manager | Denys Baker, Peilin Chou |
-| Roundabout General Manager | Ellen Richard |
-| Stage Manager | Jon Krause |
+| Advertising | AKA |
+| Assistant Company Manager | Thomas Bertron |
+| Assistant Dance Captain | Karl Skyler Urban, MiMi Scardulla |
+| Assistant Stage Manager | Anita Shastri, Cherie B. Tay, Danielle Teague-Daniels, Lou Reed Williams, Shelley Miles |
+| Associate Company Manager | Annie Schroeder |
+| Casting | Bernard Telsey, Kristian Charbonier, The Telsey Office |
+| Company Manager | Michael Leibring, Ryan Sweeney |
+| Dance Captain | Corinne Munsch |
+| Dialect Coach | Eliza Simpson, Jane Guyer Fujita |
+| Fight Captain | Derek Michael DiGregorio |
+| General Manager | Chris Morey |
+| General Press Representative | DKC/O&amp;M |
+| Marketing | AKA |
+| Press Representative | Aaron Meier, Briana Sanchez, Morgan Zysman, Rick Miramontez |
+| Production Manager | Gary Beestone Associates, Sightline Productions |
+| Production Photographer | Marc Brenner |
+| Production Props Supervisor | JR Goodman, Ray Wetmore |
+| Production Stage Manager | Thomas Recktenwald |
+| Prologue Dance Captain | Ida Saki, Spencer James Weidie |
+| Stage Manager | Derek Michael DiGregorio |
+| Vocal Coach | Chris York, Claire Underwood, Joan Lader |
 
 ## Orchestra
 
 | Role | Person |
 | --- | --- |
-| Kit Kat Band - Alto & Tenor Sax / Flute | Brian Duguay |
-| Kit Kat Band - Banjo / Accordian | Michele Pawk, Vance Avery |
-| Kit Kat Band - Bass | William Sloat |
-| Kit Kat Band - Cello | Fred Rose |
-| Kit Kat Band - Clarinet | Denis O'Hare, Michael O'Donnell |
-| Kit Kat Band - Clarinet / Tenor Sax | Kristin Olness |
-| Kit Kat Band - Drums | Gary Tillman |
-| Kit Kat Band - Harp, Alto & Tenor Sax / Flute | Erin Hill |
-| Kit Kat Band - Keyboards | Fred Lassen |
-| Kit Kat Band - Piano | Patrick Vaccariello |
-| Kit Kat Band - Trombone | Bill Szobody |
-| Kit Kat Band - Trumpet | Christina Pawl, Linda Romoff, Rich Raffio |
-| Kit Kat Band - Violin | Leenya Rideout |
+| Accordion | Anessa Marie Scolpini, Eli Schildkraut, Meghann Zervoulis Bate |
+| Banjo | Claudia Chopek |
+| Clarinet | Michael Thomas, Vito Chiavuzzo |
+| Double Bass | Matt Aronoff |
+| Drums | Matt Smallcomb, Sean McDaniel |
+| Keyboard | Anessa Marie Scolpini, Eli Schildkraut, Meghann Zervoulis Bate |
+| Percussion | Matt Smallcomb, Sean McDaniel |
+| Piano | Anessa Marie Scolpini, Jennifer Whyte, Meghann Zervoulis Bate |
+| Trombone | Reginald Chapman |
+| Trumpet | Hugo Moreno |
+| Viola | Claudia Chopek |
+| Violin | Claudia Chopek |
 
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
-| Based on stories by | Christopher Isherwood |
-| Based on the play <i>I Am a Camera</i> by | John Van+Druten |
+| Alto Sax | Michael Thomas |
+| Based on the play by | John Van+Druten |
+| Based on the stories by | Christopher Isherwood |
 | Book | Joe Masteroff |
-| Electronic Music System Design | Andrew Barrett |
-| Inspired by the 1993 production of "Cabaret" at | The Donmar Warehouse |
-| Kit Kat Band - Alto Sax | Joyce Chittick |
+| Digital | AKA |
+| General Management | 101 Productions, Ltd. |
 | Lyrics | Fred Ebb |
 | Music | John Kander |
-| Photographer | Joan Marcus |
-| Produced in Association with | Anita Waxman, Elizabeth Williams |
-| Roundabout Artistic Associate | Jim Carnahan |
-| Set and Club Design | Robert Brill |
+| Music Coordinator | Kristy Norter |
+| Music Copying | Alden Terry, Emily Grishman Music Preparation |
+| Tenor Sax | Vito Chiavuzzo |
+| Vocal Supervisor | Claire Underwood |
 
 ## Box Office
 

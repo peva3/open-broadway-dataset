@@ -105,7 +105,7 @@ people:
     - department: "writing"
       role: "First presented as a staged reading during the 1986 National Playwrights Conference"
       name: "The Eugene O'Neill Memorial Theatre Center"
-      person_id: "pbp-theeugeneoneillmemorialtheatrecenter"
+      person_id: "ibdbp-theeugeneoneillmemorialtheatrecenter"
     - department: "writing"
       role: "First presented as a staged reading during the 1986 National Playwrights Conference at the"
       name: "The Eugene O'Neill Theatre Center"
