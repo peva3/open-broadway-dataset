@@ -637,6 +637,7 @@
         "department": {
           "enum": [
             "music",
+            "writing",
             "direction",
             "design"
           ]

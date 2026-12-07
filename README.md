@@ -108,6 +108,32 @@ A single record can be rendered with `--id`, but a full run is the reproducible
 operation. The renderer is conservative: it fills a missing bucket only when the
 source identifies the production by title, date and (where available) theatre.
 
+### Monthly maintenance
+
+Two local jobs keep the corpus current between full rebuilds. Both dry-run by
+default and stage files under `data/cache/monthly/`; `--apply` is required to
+write anything under `data/shows/`.
+
+```bash
+# Discover productions that opened since the last successful run (or 45 days).
+PYTHONPATH=src .venv/bin/python scripts/monthly_discover.py --since 2026-10-01 --limit 20
+
+# Refresh open-ended, future-closing and recently opened records.
+PYTHONPATH=src .venv/bin/python scripts/monthly_backfill.py --limit 25
+
+# Review the JSON report, then apply the same reviewed batch.
+PYTHONPATH=src .venv/bin/python scripts/monthly_backfill.py --limit 25 --json
+PYTHONPATH=src .venv/bin/python scripts/monthly_backfill.py --limit 25 --apply
+```
+
+Discovery requires a Playbill production entry for its opening date and theatre;
+it will not invent a record from a box-office run alone. Backfill only fills
+missing values, extends a closing date that has already passed, appends new
+weekly grosses, adds Playbill credits and adds a missing official site. It never
+shortens a run, deletes a credit or replaces an existing weekly value, and
+ambiguous Playbill matches are skipped. Full flags, the safety model and the
+source-cache refresh order are in [`docs/SCRIPTS.md`](docs/SCRIPTS.md).
+
 ## Website
 
 The public site is a static build of the corpus. It has no server, database or
@@ -179,6 +205,8 @@ Known limitations are recorded rather than hidden:
 
 - [`docs/SOURCES.md`](docs/SOURCES.md) — source inventory, licences, measured
   yields, rejected sources and the coverage ceiling.
+- [`docs/SCRIPTS.md`](docs/SCRIPTS.md) — monthly discovery/backfill commands,
+  flags, safety model, cache refresh order and limitations.
 - [`docs/DISCOVERY.md`](docs/DISCOVERY.md) — search, social, citation and AI
   discovery surfaces, plus the publishing checklist.
 - [`docs/SCHEMA.md`](docs/SCHEMA.md) — field-by-field schema notes.

@@ -13,7 +13,7 @@ import json
 import re
 import unicodedata
 from dataclasses import dataclass
-from datetime import date
+from datetime import date, timedelta
 
 from .grosses import BoxOffice
 from .obd import GuestAppearance, Person, Show, Theatre
@@ -991,7 +991,13 @@ def _gaps(
             "This run was discovered from weekly box-office reports, not the seed "
             "dataset; credits, awards and opening-night details still need verification."
         )
-        if show.closing_date:
+        if (
+            show.closing_date
+            and show.box_end
+            and show.closing_date <= show.box_end + timedelta(days=7)
+        ):
+            # Only say this when the date really was inferred from the last
+            # reported week. A Playbill-anchored closing date is verified.
             gaps.append(
                 "The closing date is the last week with a box-office report, not a "
                 "verified closing date."

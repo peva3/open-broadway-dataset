@@ -1,5 +1,110 @@
 # Scripts
 
+## Monthly maintenance
+
+Two local, repeatable jobs keep the corpus current between full rebuilds. Both
+are **dry-run by default**: they stage proposed Markdown under
+`data/cache/monthly/stage/` and write nothing to `data/shows/` until `--apply`
+is passed. `data/cache/` is gitignored, so staged files cannot be committed by
+accident. The scripts never publish the site, never push to git and do not use
+GitHub Actions.
+
+```bash
+# Discover productions that opened since the last successful run (or 45 days).
+PYTHONPATH=src .venv/bin/python scripts/monthly_discover.py --limit 20
+
+# Same, as a deterministic JSON report; run it twice and diff the output.
+PYTHONPATH=src .venv/bin/python scripts/monthly_discover.py --json > /tmp/discover.json
+
+# Refresh open-ended, future-closing and recently opened records.
+PYTHONPATH=src .venv/bin/python scripts/monthly_backfill.py --limit 25
+
+# Apply a reviewed batch. Discovery only creates new paths; backfill backs up
+# each file under data/cache/monthly/backup/<date>/ before writing it.
+PYTHONPATH=src .venv/bin/python scripts/monthly_discover.py --since 2026-10-01 --apply
+PYTHONPATH=src .venv/bin/python scripts/monthly_backfill.py --show galileo --apply
+```
+
+The shared implementation lives in `src/broadway_charts/monthly.py`; the two
+scripts are thin argument wrappers. Tests are in `tests/test_monthly.py` and use
+fixtures only — they never touch the network.
+
+### Flags
+
+| Flag | Discovery | Backfill | Meaning |
+| --- | :---: | :---: | --- |
+| `--since YYYY-MM-DD` | ✓ |  | Discovery cutoff. Default: last successful run, else 45 days before `--today`. |
+| `--today YYYY-MM-DD` | ✓ | ✓ | Override the clock for reproducible runs. |
+| `--limit N` | ✓ | ✓ | Process at most N candidates/targets. |
+| `--show FRAGMENT` | ✓ | ✓ | Restrict to matching id, title, slug or theatre fragment. |
+| `--shows DIR` | ✓ | ✓ | Canonical corpus (default `data/shows`). |
+| `--cache DIR` | ✓ | ✓ | Cache root (default `data/cache`). |
+| `--data DIR` | ✓ | ✓ | Seed CSV directory used for existing person ids/theatres. |
+| `--schema FILE` | ✓ | ✓ | Schema v4 contract (default `schema/show.schema.json`). |
+| `--workers N` | ✓ | ✓ | Parallelism for bounded network prefetch with `--fetch`. |
+| `--fetch` | ✓ | ✓ | Allow network access for missing Playbill credits (and, for discovery, Wikipedia). Off by default. |
+| `--apply` | ✓ | ✓ | Write the staged changes. Without it the command is a dry run. |
+| `--json` | ✓ | ✓ | Print a deterministic JSON report (no timestamps). |
+| `--report FILE` | ✓ | ✓ | Also write the JSON report to a file. |
+| `--state FILE` / `--no-state` | ✓ | ✓ | Read/write or ignore the last-success state file. |
+| `--stage-dir DIR` / `--backup-dir DIR` | ✓ | ✓ | Override staging/backup locations. |
+| `--recent-days N` / `--horizon-days N` |  | ✓ | Expand backfill to recently opened or recently closed records. |
+
+### Safety model
+
+- **Matching** uses title + opening date/year + theatre. A title alone is never
+  enough. `find_existing_production` requires a date or theatre agreement; a
+  same-title/same-year record at another house is reported as ambiguous and is
+  not overwritten or duplicated.
+- **Revivals** are matched by their own Playbill id, uri and credit cache. A new
+  `Hair` cannot inherit the 1990 production's cast. New `pbp-`/`ibdbp-` ids are
+  created only by the existing `playbill_shows.fill`/`ibdb_wayback.fill`
+  helpers, so existing numeric person ids are reused when a name resolves.
+- **Discovery is anchored.** A new record is only generated when a Playbill
+  production entry supplies an opening date and theatre. A box-office-only run
+  is reported as `no-playbill-anchor` instead of being turned into a record with
+  guessed dates.
+- **Nothing is overwritten.** Discovery aborts a candidate whose target file
+  already exists. Backfill never shortens a closing date, never replaces an
+  existing weekly gross, never deletes a credit, and never rewrites a source
+  entry unless the official-site registry is demonstrably newer.
+- **Validation.** Every new or changed record is parsed back with `yaml`, checked
+  against the schema v4 contract (a small built-in draft-2020-12 subset), and
+  round-tripped through the renderer's YAML serializer before it can be staged.
+- **Idempotency.** A second run with unchanged caches produces no changes and
+  the same JSON report. The state file is written only on a successful
+  `--apply`; `--no-state` leaves it untouched.
+
+### Source coverage and limitations
+
+- Discovery reads `data/cache/playbill_shows/entries.json`, the Playbill weekly
+  gross cache, `data/cache/playbill_credits`, `data/cache/wikipedia/index.json`
+  and `data/cache/official_sites/registry.json`. It does not refresh those
+  caches itself. Refresh them with the existing commands before a monthly run:
+  `python -m broadway_charts boxoffice`, `python -m broadway_charts vault`,
+  `python -m broadway_charts enrich` and
+  `python scripts/fetch_official_sites.py`.
+- With `--fetch`, only missing Playbill credit lists/synopses and Wikipedia
+  matches for discovery are fetched. The existing helpers provide retries,
+  timeouts and on-disk caching. Official websites and box-office weeks stay
+  cache-only; use their dedicated scripts to refresh them.
+- Backfill updates a conservative subset: missing opening/preview/closing dates,
+  missing performance/preview counts, new weekly box-office rows, new cast,
+  understudy, replacement, creative, producer, crew and orchestra credits, and
+  a missing official-site source. It does not recompute awards, plot text,
+  source material, adaptations, recordings, or historical credits it cannot
+  attribute to the matched Playbill entry.
+- A record that already has a future closing date is not shortened; a record
+  with a manual official-site URL is not replaced by an older registry row.
+  These cases are surfaced as unchanged rather than silently "corrected".
+- The schema validator is intentionally a local subset of JSON Schema. It checks
+  the keywords used by `schema/show.schema.json` and is covered by the test
+  suite; it is not a general-purpose validator.
+- These scripts are maintenance tools, not a full rebuild. If source schemas or
+  the seed change materially, run the documented full pipeline instead.
+
+## Play texts
+
 Full-length scripts for public-domain productions live beside the dataset but
 never inside the show file: a play can run to 200 KB of OCR text, while the
 markdown record is mostly structured credits.

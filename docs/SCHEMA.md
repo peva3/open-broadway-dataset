@@ -66,7 +66,7 @@ people:
   understudies:  [{character, performer, person_id, covers, start, end}]
   swings:        []   # reserved
   standbys:      []   # reserved
-  creative:      [{department, role, name, person_id}]   # department: music | direction | design
+  creative:      [{department, role, name, person_id}]   # department: music | writing | direction | design
   producers:     [{role, name, person_id}]
   crew:          [{role, name, person_id}]
   orchestra:     [{instrument, performer, person_id, chair}]
