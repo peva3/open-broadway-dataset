@@ -4,8 +4,8 @@
   "description": "Every Broadway production since 1927: casts, credits, theatres, awards, box office and sources.",
   "start_url": "/open-broadway-dataset/",
   "display": "standalone",
-  "background_color": "#f1ebdf",
-  "theme_color": "#17130f",
+  "background_color": "#ffffff",
+  "theme_color": "#1d1d1f",
   "icons": [
     {
       "src": "assets/apple-touch-icon.png",
