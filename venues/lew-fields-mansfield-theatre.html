@@ -33,17 +33,18 @@
 <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
 <link rel="manifest" href="../site.webmanifest">
-<link rel="stylesheet" href="../assets/site.css?v=4409b6dca3">
-<script defer src="../assets/site.js?v=4409b6dca3"></script>
+<link rel="stylesheet" href="../assets/site.css?v=044c90fc9e">
+<script defer src="../assets/site.js?v=044c90fc9e"></script>
 
 </head>
-<body data-page="venue" data-root="../" data-version="4409b6dca3">
+<body data-page="venue" data-root="../" data-version="044c90fc9e">
 <a class="skip" href="#main">Skip to content</a>
 <header class="masthead">
   <div class="wrap masthead-rule"><span>New York · 1927–2026</span><span>A public record of the Broadway stage</span></div>
   <div class="wrap masthead-inner">
     <a class="brand" href="../index.html"><strong>Open Broadway</strong><span>Dataset</span></a>
     <nav class="nav" aria-label="Primary"><a href="../index.html">Productions</a><a href="../people.html">People</a><a href="../venues.html" aria-current="page">Venues</a><a href="../coverage.html">Coverage</a><a href="../submit.html">Submit</a><a href="../about.html">About</a></nav>
+    <button class="search-toggle" type="button" data-search-open aria-label="Search shows, people and venues">Search</button>
   </div>
 </header>
 <main id="main">
@@ -89,5 +90,17 @@
     </nav>
   </div>
 </footer>
+<dialog class="global-search" id="global-search" aria-labelledby="global-search-title">
+  <div class="global-search-head">
+    <div><p class="search-kicker">Open Broadway Dataset</p><h2 id="global-search-title">Search the record</h2></div>
+    <button class="sheet-close" type="button" data-search-close aria-label="Close search">×</button>
+  </div>
+  <div class="global-search-field">
+    <input id="global-search-input" type="search" placeholder="Show, person or theatre" autocomplete="off" spellcheck="false" aria-label="Search shows, people and venues">
+  </div>
+  <div class="global-search-results" id="global-search-results" aria-live="polite">
+    <p class="search-hint">Search every production, credited person and Broadway theatre in the dataset.</p>
+  </div>
+</dialog>
 </body>
 </html>

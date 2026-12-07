@@ -467,6 +467,95 @@
     });
   }
 
+  function initGlobalSearch() {
+    const dialog = $("#global-search");
+    if (!dialog) return;
+    const input = $("#global-search-input");
+    const results = $("#global-search-results");
+    let index = null;
+    let loading = false;
+
+    const load = () => {
+      if (index || loading) return;
+      loading = true;
+      fetch(`${ROOT}data/search.json?v=${VERSION}`)
+        .then((response) => {
+          if (!response.ok) throw new Error(`HTTP ${response.status}`);
+          return response.json();
+        })
+        .then((data) => { index = data; render(); })
+        .catch(() => {
+          loading = false;
+          results.innerHTML = '<p class="search-hint">The search index could not be loaded.</p>';
+        });
+    };
+
+    const group = (label, rows) => {
+      if (!rows.length) return "";
+      return `<section class="search-group"><h3>${label}</h3><ul>${rows.join("")}</ul></section>`;
+    };
+
+    const render = () => {
+      if (!index) return;
+      const query = fold(input.value).trim();
+      if (!query) {
+        results.innerHTML = '<p class="search-hint">Type a production, person or theatre.</p>';
+        return;
+      }
+      const terms = query.split(/\s+/).filter(Boolean);
+      const match = (item) => terms.every((term) => item[3].includes(term));
+      const rank = (item) => (item[3].startsWith(query) ? 0 : 1);
+      const pick = (rows) => rows.filter(match).sort((a, b) => rank(a) - rank(b) || a[0].localeCompare(b[0])).slice(0, 8);
+
+      const shows = pick(index.shows).map(([title, year, slug]) =>
+        `<li><a class="search-result" href="${ROOT}shows/${encodeURIComponent(slug)}.html"><strong>${escapeHTML(title)}</strong><span>${escapeHTML(year ?? "")} · Production</span></a></li>`);
+      const people = pick(index.people).map(([name, id, count]) =>
+        `<li><a class="search-result" href="${ROOT}people.html?person=${encodeURIComponent(id)}"><strong>${escapeHTML(name)}</strong><span>${fmtInt(count)} production${count === 1 ? "" : "s"} · Person</span></a></li>`);
+      const venues = pick(index.venues).map(([name, slug, count]) =>
+        `<li><a class="search-result" href="${ROOT}venues/${encodeURIComponent(slug)}.html"><strong>${escapeHTML(name)}</strong><span>${fmtInt(count)} production${count === 1 ? "" : "s"} · Theatre</span></a></li>`);
+
+      if (!shows.length && !people.length && !venues.length) {
+        results.innerHTML = `<p class="search-hint">No matches for “${escapeHTML(input.value.trim())}”.</p>`;
+        return;
+      }
+      results.innerHTML = group("Productions", shows) + group("People", people) + group("Theatres", venues);
+      const first = results.querySelector(".search-result");
+      if (first) first.dataset.first = "true";
+    };
+
+    const open = () => {
+      if (!dialog.open) dialog.showModal();
+      load();
+      input.focus();
+      input.select();
+    };
+
+    document.querySelectorAll("[data-search-open]").forEach((button) => button.addEventListener("click", open));
+    document.querySelectorAll("[data-search-close]").forEach((button) => button.addEventListener("click", () => dialog.close()));
+    input.addEventListener("input", debounce(render, 80));
+    dialog.addEventListener("click", (event) => { if (event.target === dialog) dialog.close(); });
+    dialog.addEventListener("keydown", (event) => {
+      if (event.key === "ArrowDown") {
+        const first = results.querySelector(".search-result");
+        if (first) { event.preventDefault(); first.focus(); }
+      }
+    });
+    input.addEventListener("keydown", (event) => {
+      if (event.key === "Enter") {
+        const first = results.querySelector(".search-result");
+        if (first) { event.preventDefault(); first.click(); }
+      }
+    });
+    document.addEventListener("keydown", (event) => {
+      if (event.key !== "/" || dialog.open) return;
+      const target = event.target;
+      if (target instanceof HTMLInputElement || target instanceof HTMLTextAreaElement || target instanceof HTMLSelectElement) return;
+      event.preventDefault();
+      open();
+    });
+  }
+
+  initGlobalSearch();
   initYears();
   initShows();
   initPeople();
