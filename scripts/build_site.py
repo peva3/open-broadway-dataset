@@ -741,6 +741,7 @@ def shell(
   <div class="wrap masthead-inner">
     <a class="brand" href="{root}index.html"><strong>Open Broadway</strong><span>Dataset</span></a>
     {nav_html(root, current)}
+    <button class="search-toggle" type="button" data-search-open aria-label="Search shows, people and venues">Search</button>
   </div>
 </header>
 <main id="main">{body}</main>
@@ -757,6 +758,18 @@ def shell(
     </nav>
   </div>
 </footer>
+<dialog class="global-search" id="global-search" aria-labelledby="global-search-title">
+  <div class="global-search-head">
+    <div><p class="search-kicker">Open Broadway Dataset</p><h2 id="global-search-title">Search the record</h2></div>
+    <button class="sheet-close" type="button" data-search-close aria-label="Close search">×</button>
+  </div>
+  <div class="global-search-field">
+    <input id="global-search-input" type="search" placeholder="Show, person or theatre" autocomplete="off" spellcheck="false" aria-label="Search shows, people and venues">
+  </div>
+  <div class="global-search-results" id="global-search-results" aria-live="polite">
+    <p class="search-hint">Search every production, credited person and Broadway theatre in the dataset.</p>
+  </div>
+</dialog>
 </body>
 </html>
 """
@@ -2570,6 +2583,27 @@ def write_people(out: Path, people: dict[str, dict[str, Any]]) -> int:
     return len(index)
 
 
+def write_search_index(out: Path, summaries: list[dict[str, Any]], venues: dict[str, list[dict[str, Any]]]) -> None:
+    """Write the compact index behind the global show / person / venue search."""
+    people_path = out / "data" / "people.json"
+    people = json.loads(people_path.read_text(encoding="utf-8")) if people_path.exists() else []
+    index = {
+        "shows": [
+            [show["title"], show.get("year"), show["slug"], show.get("kt") or fold(show["title"])]
+            for show in summaries
+        ],
+        "people": [
+            [person.get("name") or "", person.get("id") or "", person.get("shows") or 0, person.get("k") or ""]
+            for person in people
+        ],
+        "venues": [
+            [name, slugify(name), len(shows), fold(name)]
+            for name, shows in sorted(venues.items(), key=lambda item: fold(item[0]))
+        ],
+    }
+    write_json(out / "data" / "search.json", index)
+
+
 def build_stats(
     totals: dict[str, Any],
     decades: dict[int | None, dict[str, Any]],
@@ -2728,6 +2762,7 @@ def build_site(out: Path, *, limit: int | None = None, shards: int = SHARDS) -> 
     write_json(out / "data" / "years.json", year_entries)
     write_json(out / "data" / "dataset.jsonld", dataset_json_ld(stats))
     write_people(out, people)
+    write_search_index(out, summaries, venues)
 
     (out / "years").mkdir()
     for entry in year_entries:

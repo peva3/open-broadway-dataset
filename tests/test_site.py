@@ -35,6 +35,14 @@ def test_limited_build_writes_pages_and_indexes(tmp_path: Path) -> None:
     assert (out / "submit.html").exists()
     assert (out / ".nojekyll").exists()
     assert (out / "sitemap.xml").exists()
+    search = json.loads((out / "data" / "search.json").read_text())
+    assert set(search) == {"shows", "people", "venues"}
+    assert len(search["shows"]) == 12
+    assert len(search["people"]) == stats["people"]
+    assert len(search["venues"]) == stats["venues"]
+    index_html = (out / "index.html").read_text()
+    assert 'id="global-search"' in index_html
+    assert "data-search-open" in index_html
     assert (out / "data" / "years.json").exists()
     years = json.loads((out / "data" / "years.json").read_text())
     assert years

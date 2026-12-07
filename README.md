@@ -123,8 +123,9 @@ scripts/publish_site.sh                      # rebuild and force-push gh-pages
 
 `build_site.py` writes one page per production, a lazy-loading year index with
 one page per season, a searchable production index, a people index and person
-shards, a venue index with one page per theatre, a coverage dashboard, an
-evidence-submission page, an about/source page, a sitemap and `.nojekyll`. `--limit N` builds a small preview. Publishing is intentionally
+shards, a venue index with one page per theatre, a global search covering
+productions, people and venues, a coverage dashboard, an evidence-submission
+page, an about/source page, a sitemap and `.nojekyll`. `--limit N` builds a small preview. Publishing is intentionally
 manual; the repository does not use GitHub Actions. The generator, assets and
 tests are versioned on `main`, while the rendered output lives only on
 `gh-pages`.
