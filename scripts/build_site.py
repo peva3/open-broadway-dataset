@@ -745,7 +745,7 @@ def shell(
 <meta name="twitter:description" content="{esc(description)}">
 <meta name="twitter:image" content="{SOCIAL_IMAGE}">
 <meta name="twitter:image:alt" content="Open Broadway Dataset — every Broadway production since 1927">
-<meta name="theme-color" content="#17130f">
+<meta name="theme-color" content="#ffffff">
 {site_ld}
 <link rel="icon" href="{root}favicon.ico" sizes="any">
 <link rel="icon" href="{root}assets/favicon.svg" type="image/svg+xml">
@@ -758,23 +758,25 @@ def shell(
 <body data-page="{esc(page)}" data-root="{esc(root)}" data-version="{ASSET_VERSION}">
 <a class="skip" href="#main">Skip to content</a>
 <header class="masthead">
-  <div class="wrap masthead-rule">
-    <span class="masthead-motto">An open record of the Broadway stage</span>
-    <span class="masthead-place">New York</span>
-    <span class="masthead-edition">Edition of {EDITION_DATE}</span>
-  </div>
   <div class="wrap masthead-inner">
-    <a class="brand" href="{root}index.html"><strong>Open Broadway</strong><span>Dataset</span></a>
-    <div class="masthead-nav">
-      {nav_html(root, current)}
-      <button class="search-toggle" type="button" data-search-open aria-label="Search shows, people and venues">Search <span class="key" aria-hidden="true">/</span></button>
-    </div>
+    <a class="brand" href="{root}index.html" aria-label="Open Broadway Dataset home">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 32 32" fill="none"><rect width="32" height="32" rx="8" fill="currentColor"/><path d="M9.5 22.5v-7a6.5 6.5 0 0 1 13 0v7M7 22.5h18" stroke="#fff" stroke-width="2.4" stroke-linecap="round"/></svg>
+      </span>
+      <span class="brand-text"><strong>Open Broadway</strong><span>Dataset</span></span>
+    </a>
+    {nav_html(root, current)}
+    <button class="search-toggle" type="button" data-search-open aria-label="Search shows, people and venues">
+      <svg class="search-toggle-icon" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><path d="m16.5 16.5 4.5 4.5"></path></svg>
+      <span class="search-toggle-text">Search</span>
+      <span class="key" aria-hidden="true">/</span>
+    </button>
   </div>
 </header>
 <main id="main">{body}</main>
 <footer class="footer">
   <div class="wrap footer-inner">
-    <div>
+    <div class="footer-about">
       <p class="footer-mark">Open Broadway Dataset</p>
       <p class="footer-provenance">An open, versioned record of every Broadway production since <i>Show Boat</i> opened on 27 December 1927. Compiled from Playbill, the Tony Awards, archived IBDB, Wikipedia and the sources listed in <a href="{REPO_URL}/blob/main/docs/SOURCES.md">docs/SOURCES.md</a>.</p>
     </div>
@@ -1069,6 +1071,7 @@ def render_show_page(show: dict[str, Any], summary: dict[str, Any]) -> str:
             '<div class="section-head"><h2>Awards</h2><span class="note">'
             + fmt_int(len(awards))
             + " records</span></div>"
+            '<p class="scroll-hint">Swipe the table sideways to see every column.</p>'
             '<div class="scroll-x"><table class="credit-table"><thead><tr>'
             '<th scope="col">Year</th><th scope="col">Body</th><th scope="col">Category</th>'
             '<th scope="col">Result</th><th scope="col">Recipient</th></tr></thead><tbody>'
@@ -1324,47 +1327,23 @@ def index_page(stats: dict[str, Any], year_entries: list[dict[str, Any]]) -> str
     tiles = "".join(year_tile_html(entry) for entry in year_entries)
     body = f"""
 <div class="wrap">
-  <section class="front">
-    <div class="front-lead">
-      <p class="edition-line"><span>New York</span><span>{EDITION_DATE}</span></p>
-      <h1 class="front-title">The Broadway record<br>1927–2026</h1>
-      <p class="standfirst">An open, versioned archive of every Broadway production since <i>Show Boat</i> opened on 27 December 1927: casts and creative teams, theatres and run dates, awards, weekly box office, and a source behind every field.</p>
-      <p class="front-provenance"><b>Compiled from</b> Playbill, the Tony Awards, archived IBDB, Wikipedia, Variety and the yearbooks and archives listed in the source inventory.</p>
-    </div>
-    <aside class="front-aside">
-      <p class="aside-kicker">From the record</p>
-      <p class="aside-note">A gap in this record is not a zero. Where a source did not survive, the dataset says so rather than inventing a name.</p>
-      <p class="aside-link"><a href="coverage.html">Read the coverage notes →</a></p>
-      <p class="aside-edition">Edited in New York<br>Corrections by readers<br><a href="submit.html">Send a note →</a></p>
-    </aside>
-  </section>
-
-  <dl class="ledger" aria-label="Totals in this edition">
-    <div><dt>Productions</dt><dd>{fmt_int(stats['shows'])}</dd></div>
-    <div><dt>People</dt><dd>{fmt_int(stats['people'])}</dd></div>
-    <div><dt>Credit rows</dt><dd>{fmt_int(stats['credits'])}</dd></div>
-    <div><dt>Award records</dt><dd>{fmt_int(stats['awards'])}</dd></div>
-    <div><dt>Box-office weeks</dt><dd>{fmt_int(stats['weeks'])}</dd></div>
-  </dl>
-
-  <section class="year-browser" id="year-browser" aria-labelledby="years-title">
-    <div class="section-head"><h2 id="years-title">The year index</h2><span class="note">1927–2026 · newest first</span></div>
-    <p class="year-intro">Productions are filed under the year they opened. Select a year for its complete production list, cast totals and award record.</p>
-    <div class="year-grid" id="year-grid">{tiles}</div>
-    <div class="year-sentinel" id="year-sentinel" aria-hidden="true"></div>
-    <p class="year-loading" id="year-loading" hidden>Loading more years…</p>
+  <section class="front" aria-labelledby="front-title">
+    <p class="edition-line"><span>Open dataset</span>&nbsp;&middot; <span>New York</span>&nbsp;&middot; <span>Edition of {EDITION_DATE}</span></p>
+    <h1 class="front-title" id="front-title">Every Broadway production since 1927.</h1>
+    <p class="standfirst">An open, versioned record of {fmt_int(stats['shows'])} productions — casts and creative teams, theatres and run dates, awards, weekly box office, and a source behind every field.</p>
+    <p class="front-provenance"><b>Free to browse, cite and reuse.</b> Compiled from Playbill, the Tony Awards, archived IBDB, Wikipedia and Variety.</p>
   </section>
 
   <section class="search-section" aria-labelledby="search-title">
-    <div class="section-head"><h2 id="search-title">Search the index</h2><span class="note">Title · theatre · cast</span></div>
+    <h2 class="sr-only" id="search-title">Search the production index</h2>
     <div class="panel search-panel">
       <div class="search-line">
         <label class="search-box" for="show-search">
           <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><path d="m16.5 16.5 4.5 4.5"></path></svg>
           <span class="sr-only">Search productions</span>
-          <input id="show-search" type="search" placeholder="Title, theatre, or cast…" autocomplete="off" spellcheck="false">
+          <input id="show-search" type="search" placeholder="Search productions" autocomplete="off" spellcheck="false">
         </label>
-        <button class="btn ghost" id="random-show" type="button" title="Open a random production">Random ↗</button>
+        <button class="btn ghost" id="random-show" type="button" title="Open a random production">Random show</button>
       </div>
       <div class="filters">
         <span class="filter-label">Filter</span>
@@ -1396,6 +1375,7 @@ def index_page(stats: dict[str, Any], year_entries: list[dict[str, Any]]) -> str
           <option value="awards">Most awards</option>
         </select>
       </div>
+      <p class="search-note">Search by title, theatre or cast. Filter the full production index, or press <kbd>/</kbd> to search people and theatres.</p>
     </div>
 
     <div id="production-results" hidden>
@@ -1408,6 +1388,22 @@ def index_page(stats: dict[str, Any], year_entries: list[dict[str, Any]]) -> str
       <div class="empty" id="show-empty" hidden>No productions match those filters.</div>
       <div class="more-wrap"><button class="btn ghost" id="show-more" type="button" hidden>Show more</button></div>
     </div>
+  </section>
+
+  <dl class="ledger" aria-label="Totals in this edition">
+    <div><dt>Productions</dt><dd>{fmt_int(stats['shows'])}</dd></div>
+    <div><dt>People</dt><dd>{fmt_int(stats['people'])}</dd></div>
+    <div><dt>Credit rows</dt><dd>{fmt_int(stats['credits'])}</dd></div>
+    <div><dt>Award records</dt><dd>{fmt_int(stats['awards'])}</dd></div>
+    <div><dt>Box office weeks</dt><dd>{fmt_int(stats['weeks'])}</dd></div>
+  </dl>
+
+  <section class="year-browser" id="year-browser" aria-labelledby="years-title">
+    <div class="section-head"><h2 id="years-title">Browse by year</h2><span class="note">1927–2026 · newest first</span></div>
+    <p class="year-intro">Productions are filed under the year they opened. Choose a year for its full production list.</p>
+    <div class="year-grid" id="year-grid">{tiles}</div>
+    <div class="year-sentinel" id="year-sentinel" aria-hidden="true"></div>
+    <p class="year-loading" id="year-loading" hidden>Loading more years…</p>
   </section>
 </div>
 """
@@ -1441,7 +1437,7 @@ def people_page(stats: dict[str, Any]) -> str:
     </div>
   </div>
   <div class="results-head">
-    <h2>People</h2>
+    <h2>Directory</h2>
     <span class="result-count" id="people-count">Loading…</span>
   </div>
   <div class="people-layout">
@@ -1765,6 +1761,7 @@ def venue_page(name: str, shows: list[dict[str, Any]], notes: list[dict[str, Any
     </aside>
     <div class="detail-main">
       <div class="section-head"><h2>Productions at this venue</h2><span class="note">Oldest first</span></div>
+      <p class="scroll-hint">Swipe the table sideways to see every column.</p>
       <div class="scroll-x"><table class="venue-table"><thead><tr>
         <th scope="col" class="num">Year</th><th scope="col">Production</th><th scope="col">Run</th><th scope="col" class="num">Perfs</th><th scope="col">Status</th>
       </tr></thead><tbody>{''.join(rows)}</tbody></table></div>
@@ -1828,7 +1825,7 @@ def coverage_cell(covered: int, total: int) -> str:
     tone = "low" if ratio < 40 else ("high" if ratio >= 90 else "")
     return (
         f'<div class="bar {tone}" title="{covered:,} of {total:,}"><i style="width:{ratio}%"></i></div>'
-        f'<span style="font-size:.68rem;color:var(--muted);white-space:nowrap">{covered:,} / {total:,} · {ratio}%</span>'
+        f'<span class="coverage-value">{covered:,} / {total:,} · {ratio}%</span>'
     )
 
 
@@ -1870,7 +1867,7 @@ def coverage_page(stats: dict[str, Any]) -> str:
     )
 
     body = f"""
-<div class="wrap">
+<div class="wrap coverage-page">
   <header class="page-head">
     <p class="eyebrow">Coverage</p>
     <h1>What the record<br>holds — and what it does not.</h1>
@@ -2227,9 +2224,8 @@ def write_site_assets(out: Path) -> None:
         shutil.copyfile(ASSETS_DIR / name, assets / name)
     (assets / "favicon.svg").write_text(
         """<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
-<rect width="64" height="64" fill="#17130f"/>
-<circle cx="32" cy="30" r="13" fill="none" stroke="#f6f1e6" stroke-width="4"/>
-<path d="M32 43v12M22 55h20" stroke="#a4262c" stroke-width="4"/>
+<rect width="64" height="64" rx="16" fill="#0b57d0"/>
+<path d="M19 46V31a13 13 0 0 1 26 0v15M14 46h36" fill="none" stroke="#ffffff" stroke-width="5" stroke-linecap="round"/>
 </svg>
 """,
         encoding="utf-8",
@@ -2244,8 +2240,8 @@ def write_site_assets(out: Path) -> None:
                 "description": "Every Broadway production since 1927: casts, credits, theatres, awards, box office and sources.",
                 "start_url": "/open-broadway-dataset/",
                 "display": "standalone",
-                "background_color": "#f1ebdf",
-                "theme_color": "#17130f",
+                "background_color": "#ffffff",
+                "theme_color": "#1d1d1f",
                 "icons": [
                     {"src": "assets/apple-touch-icon.png", "sizes": "180x180", "type": "image/png"}
                 ],
