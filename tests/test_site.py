@@ -140,3 +140,10 @@ def test_venue_aliases_and_run_based_gaps() -> None:
     assert len(gaps) == 1
     assert gaps[0]["start"] == "2005-01-01"
     assert gaps[0]["end"] == "2008-01-01"
+
+
+def test_award_body_reads_dataset_field() -> None:
+    assert build_site.award_body_key({"award": "tony"}) == "tony"
+    assert build_site.award_body_key({"award": "Tony Awards"}) == "tony awards"
+    assert build_site.award_body_key({"body": "tony-awards"}) == "tony-awards"
+    assert build_site.award_body_key({}) == ""

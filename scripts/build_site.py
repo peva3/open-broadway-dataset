@@ -1529,6 +1529,13 @@ def show_row_html(show: dict[str, Any], root: str = "") -> str:
     )
 
 
+def award_body_key(award: Any) -> str:
+    """The dataset uses `award`; older drafts used `body`."""
+    if not isinstance(award, dict):
+        return ""
+    return as_text(award.get("award") or award.get("body")).casefold()
+
+
 def build_year_entries(
     by_year: dict[int | None, list[dict[str, Any]]],
     cast_people: dict[int | None, set[str]],
@@ -2775,7 +2782,7 @@ def build_site(out: Path, *, limit: int | None = None, shards: int = SHARDS) -> 
                 year_cast_people[year_key].add(identity)
         for award in (row for row in as_list(show.get("awards")) if isinstance(row, dict)):
             result = as_text(award.get("result")).casefold()
-            body = as_text(award.get("body")).casefold()
+            body = award_body_key(award)
             if result == "won":
                 year_award_wins[year_key] += 1
                 if body in {"tony", "tony-awards", "tonyawards"}:
