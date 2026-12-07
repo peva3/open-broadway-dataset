@@ -31,20 +31,6 @@ venues:
 people:
   cast:
     - character: "Performer"
-      performer: "Diana Sands"
-      person_id: "23316"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "George Grizzard"
-      person_id: "38820"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
       performer: "Jordan Charney"
       person_id: "59248"
       billing: null
@@ -52,22 +38,8 @@ people:
       end: null
       note: null
     - character: "Performer"
-      performer: "Karen Grassle"
-      person_id: "61785"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
       performer: "Micki Grant"
       person_id: "79504"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Roy London"
-      person_id: "96572"
       billing: null
       start: null
       end: null
@@ -305,12 +277,8 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Barbara | Karen Grassle |
 | Gloria | Diana Sands |
-| Performer | Diana Sands |
-| Performer | George Grizzard |
 | Performer | Jordan Charney |
-| Performer | Karen Grassle |
 | Performer | Micki Grant |
-| Performer | Roy London |
 | Robert | Roy London |
 | Vincent | George Grizzard |
 

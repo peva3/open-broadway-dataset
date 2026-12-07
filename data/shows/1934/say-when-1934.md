@@ -219,13 +219,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Bank Guard"
-      performer: "Jack Richards"
-      person_id: "50601"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Lady of the Ensemble"
       performer: "Joan Igon"
       person_id: "55935"
@@ -250,13 +243,6 @@ people:
     - character: "Gentleman of the Ensemble"
       performer: "\"ii\" Joe Carroll"
       person_id: "56269"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Gentleman of the Ensemble"
-      performer: "John Albert"
-      person_id: "56752"
       billing: null
       start: null
       end: null
@@ -320,13 +306,6 @@ people:
     - character: "Lady of the Ensemble"
       performer: "Martha Tibbetts"
       person_id: "75173"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Gentleman of the Ensemble"
-      performer: "Martin Sheppard"
-      person_id: "75361"
       billing: null
       start: null
       end: null
@@ -598,7 +577,6 @@ No pre-Broadway engagement recorded.
 | Aimee Bates | Dennie Moore |
 | Alice | Helen Buck |
 | An Inspector; Gentleman of the Ensemble | Martin Sheppard |
-| Bank Guard | Jack Richards |
 | Bank Guard; Gentleman of the Ensemble | Jack Richards |
 | Bank Guard; Gentleman of the Ensemble | Joe Carroll |
 | Betty | Betty Dell |
@@ -616,11 +594,9 @@ No pre-Broadway engagement recorded.
 | Gentleman of the Ensemble | Frank Worden |
 | Gentleman of the Ensemble | George B Herman |
 | Gentleman of the Ensemble | "ii" Joe Carroll |
-| Gentleman of the Ensemble | John Albert |
 | Gentleman of the Ensemble | John Walsh |
 | Gentleman of the Ensemble | "i" John Walsh |
 | Gentleman of the Ensemble | M O'Brien |
-| Gentleman of the Ensemble | Martin Sheppard |
 | Gentleman of the Ensemble | Mickey Moore |
 | Jane | Linda Watkins |
 | Jimmy Blake | Bob Hope |

@@ -45,30 +45,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "One of \"The Stepp Sisters\""
-      performer: "Brenda Pressley"
-      person_id: "12725"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Dave & The Sweethearts"
       performer: "Candy Darling"
       person_id: "14144"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "One of \"The Five Tuxedoes\""
-      performer: "Charles Bernard"
-      person_id: "15973"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "One of \"Little Albert and the Tru-Tones\""
-      performer: "Charles Randolph Wright"
-      person_id: "16877"
       billing: null
       start: null
       end: null
@@ -87,13 +66,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble"
-      performer: "David Thomé"
-      person_id: "22343"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "The Stepp Sisters"
       performer: "Deborah Burrell"
       person_id: "22667"
@@ -108,23 +80,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble"
-      performer: "Jamie Patterson"
-      person_id: "52358"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Effie Melody White"
       performer: "Jennifer Holliday"
       person_id: "54542"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Jerry"
-      performer: "Joe Lynn"
-      person_id: "56389"
       billing: null
       start: null
       end: null
@@ -136,23 +94,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Mr. Morgan"
-      performer: "Larry Stewart"
-      person_id: "64808"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "M.C./Mr. Morgan"
       performer: "\"ii\" Larry Stewart"
       person_id: "64810"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Joanne"
-      performer: "Linda Lloyd"
-      person_id: "67784"
       billing: null
       start: null
       end: null
@@ -178,13 +122,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Film Executive"
-      performer: "Paul Binotto"
-      person_id: "87462"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble"
       performer: "Phylicia Ayers Allen"
       person_id: "89990"
@@ -199,30 +136,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble"
-      performer: "Scott Plank"
-      person_id: "99039"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Sheila Ellis"
-      person_id: "99626"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Deena Jones"
       performer: "Sheryl Lee Ralph"
       person_id: "99848"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "One of \"The Sweethearts\""
-      performer: "Stephanie Eley"
-      person_id: "101133"
       billing: null
       start: null
       end: null
@@ -272,13 +188,6 @@ people:
     - character: "Unnamed role"
       performer: "Lawrence Clayton"
       person_id: "65270"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Tony Franklin"
-      person_id: "105889"
       billing: null
       start: null
       end: null
@@ -356,13 +265,6 @@ people:
     - character: "Michelle Morris; One of \"The Stepp Sisters\""
       performer: "Deborah Burrell"
       person_id: "22667"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Brenda Pressley"
-      person_id: "12725"
       billing: null
       start: null
       end: null
@@ -2650,14 +2552,10 @@ No pre-Broadway engagement recorded.
 | Deena Jones | Sheryl Lee Ralph |
 | Edna Burke; Ensemble | Sheila Ellis |
 | Effie Melody White | Jennifer Holliday |
-| Ensemble | David Thomé |
 | Ensemble | Frank Mastrocola |
-| Ensemble | Jamie Patterson |
 | Ensemble | Phylicia Ayers Allen |
 | Ensemble | Phylicia Rashad |
 | Ensemble | Ronald Dunham |
-| Ensemble | Scott Plank |
-| Ensemble | Sheila Ellis |
 | Ensemble; Film Executive; One of "Little Albert and the Tru-Tones"; One of "The Five Tuxedoes"; One of "The James Early Band" | Weyman Thompson |
 | Ensemble; Film Executive; One of "The James Early Band" | Scott Plank |
 | Ensemble; Jerry; Tiny Joe Dixon | Joe Lynn |
@@ -2671,24 +2569,16 @@ No pre-Broadway engagement recorded.
 | Ensemble; One of "Little Albert and the Tru-Tones"; One of "The James Early Band" | Wellington Perkins |
 | Ensemble; One of "The Sweethearts" | Stephanie Eley |
 | Ensemble; One of "The Sweethearts" | Candy Darling |
-| Film Executive | Paul Binotto |
 | Frank; Ensemble | David Thomé |
 | James Thunder Early | Cleavant Derricks |
-| Jerry | Joe Lynn |
-| Joanne | Linda Lloyd |
 | Les Style | Cheryl Alexander |
 | Lorrell Robinson | Loretta Devine |
 | M.C./Mr. Morgan | "ii" Larry Stewart |
 | Marty | Vondie Curtis Hall |
 | Michelle Morris; One of "The Stepp Sisters" | Deborah Burrell |
-| Mr. Morgan | Larry Stewart |
-| One of "Little Albert and the Tru-Tones" | Charles Randolph Wright |
-| One of "The Five Tuxedoes" | Charles Bernard |
 | One of "The James Early Band" | Thomas Scott Gordon |
 | One of "The Stepp Sisters" | Vanessa Bell |
-| One of "The Stepp Sisters" | Brenda Pressley |
 | One of "The Stepp Sisters"; Ensemble | Vanessa Bell Calloway |
-| One of "The Sweethearts" | Stephanie Eley |
 | One of "The Sweethearts" | Carol Logen |
 | Performer | Brenda Braxton |
 | Performer | Milton Craig Nealy |
@@ -2699,10 +2589,8 @@ No pre-Broadway engagement recorded.
 | Tiny Joe Dixon/Jerry | "i" Joe Lynn |
 | Unnamed role | Susan Beaubian |
 | Unnamed role | Teresa Burrell |
-| Unnamed role | Tony Franklin |
 | Unnamed role | Wellington Perkins |
 | Unnamed role | Weyman Thompson |
-| Unnamed role | Brenda Pressley |
 | Unnamed role | Bud Vest |
 | Unnamed role | David Alan Grier |
 | Unnamed role | Deborah Burrell |

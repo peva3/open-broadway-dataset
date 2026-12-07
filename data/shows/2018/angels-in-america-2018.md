@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "The Angel"
-      performer: "Amanda Lawrence"
-      person_id: "4185"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Angel Shadow"
       performer: "Amy Blackman"
       person_id: "4338"
@@ -44,30 +37,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Prior Walter"
-      performer: "Andrew Garfield"
-      person_id: "4702"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "The Angel"
-      performer: "Beth Malone"
-      person_id: "10314"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Angel Shadow"
       performer: "Curt James"
       person_id: "20110"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Harper Pitt"
-      performer: "Denise Gough"
-      person_id: "22966"
       billing: null
       start: null
       end: null
@@ -142,13 +114,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Belize"
-      performer: "Nathan Stewart Jarrett"
-      person_id: "83951"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble"
       performer: "Patrick Andrews"
       person_id: "87142"
@@ -173,13 +138,6 @@ people:
     - character: "Angel Shadow"
       performer: "Silvia Vrskova"
       person_id: "100248"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Hannah Pitt"
-      performer: "Susan Brown"
-      person_id: "102043"
       billing: null
       start: null
       end: null
@@ -215,13 +173,6 @@ people:
     - character: "Emily; Sister Ella Chapter; A Homeless Woman; The Angel"
       performer: "Amanda Lawrence"
       person_id: "4185"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Beth Malone"
-      person_id: "10314"
       billing: null
       start: null
       end: null
@@ -898,28 +849,21 @@ No pre-Broadway engagement recorded.
 | Angel Shadow | Rowan Ian Seamus |
 | Angel Shadow | Rowan Ian Seamus Magee |
 | Belize | Genesis Oliver |
-| Belize | Nathan Stewart Jarrett |
 | Emily [at certain performances]; Sister Ella Chapter [at certain performances]; A Homeless Woman [at certain performances]; The Angel [at certain performances] | Beth Malone |
 | Emily; Sister Ella Chapter; A Homeless Woman; The Angel | Amanda Lawrence |
 | Ensemble | Glynis Bell |
 | Ensemble | Patrick Andrews |
-| Hannah Pitt | Susan Brown |
-| Harper Pitt | Denise Gough |
 | Harper Pitt; Martin Heller | Denise Gough |
 | Joe Pitt | Lee Pace |
 | Joseph Pitt | Lee Aaron Rosen |
 | Joseph Pitt; Prior 1; The Eskimo | Lee Pace |
 | Louis Ironson | James McArdle |
 | Mr. Lies; Belize | Nathan Stewart Jarrett |
-| Prior Walter | Andrew Garfield |
 | Prior Walter; The Man in the Park | Andrew Garfield |
 | Rabbi Isidor Chemelwitz; Henry; Hannah Pitt; Ethel Rosenberg | Susan Brown |
 | Roy Cohn | Nathan Lane |
 | Roy M. Cohn | Mark Nelson |
 | Roy M. Cohn; Prior 2 | Nathan Lane |
-| The Angel | Beth Malone |
-| The Angel | Amanda Lawrence |
-| Unnamed role | Beth Malone |
 
 Roles are alphabetical; the source does not preserve billing order.
 

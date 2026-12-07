@@ -30,48 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Performer"
-      performer: "Basil Langton"
-      person_id: "8668"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Colin Fox"
-      person_id: "19312"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "James Luisi"
-      person_id: "51828"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Michael Lewis"
-      person_id: "78898"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Muni Seroff"
-      person_id: "82878"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Richard Monette"
-      person_id: "92988"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Churchill"
       performer: "John Colicos"
       person_id: "57148"
@@ -364,12 +322,6 @@ No pre-Broadway engagement recorded.
 | Helen MacDonald | Patricia Wheel |
 | Lord Cherwell | Joseph Shaw |
 | Messenger | David Thomas |
-| Performer | Colin Fox |
-| Performer | James Luisi |
-| Performer | Michael Lewis |
-| Performer | Muni Seroff |
-| Performer | Basil Langton |
-| Performer | Richard Monette |
 | The Sculptor | Muni Seroff |
 
 Roles are alphabetical; the source does not preserve billing order.

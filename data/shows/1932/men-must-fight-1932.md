@@ -44,13 +44,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Unnamed role"
-      performer: "Edgar Barrier"
-      person_id: "26877"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Peggy Chase"
       performer: "Erin O'Brien Moore"
       person_id: "31387"
@@ -269,7 +262,6 @@ No pre-Broadway engagement recorded.
 | Peggy Chase | Erin O'Brien Moore |
 | Robert Seward | Douglass Montgomery |
 | Siebert | Percy Moore |
-| Unnamed role | Edgar Barrier |
 
 Roles are alphabetical; the source does not preserve billing order.
 

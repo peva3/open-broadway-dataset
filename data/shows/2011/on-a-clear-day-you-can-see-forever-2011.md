@@ -31,27 +31,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Hannah"
-      performer: "Alex Ellis"
-      person_id: "2480"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Paula"
-      performer: "Alysha Umphress"
-      person_id: "4149"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Stage Manager"
-      performer: "Benjamin Eakeley"
-      person_id: "9387"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Performer"
       performer: "Christianne Tisdale"
       person_id: "17846"
@@ -83,13 +62,6 @@ people:
     - character: "Dr. Mark Bruckner"
       performer: "Harry Connick Jr."
       person_id: "43851"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Leora Kahn"
-      performer: "Heather Ayers"
-      person_id: "44846"
       billing: null
       start: null
       end: null
@@ -153,13 +125,6 @@ people:
     - character: "Dr. Mark Bruckner"
       performer: "Sean Allan Krill"
       person_id: "99112"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Sawyer"
-      performer: "Tyler Maynard"
-      person_id: "106348"
       billing: null
       start: null
       end: null
@@ -1088,16 +1053,13 @@ No pre-Broadway engagement recorded.
 | Ensemble | Grasan Kingsberry |
 | Ensemble | Kendal Hartse |
 | Ensemble; Paula | Alysha Umphress |
-| Hannah | Alex Ellis |
 | Hannah; Ensemble | Alex Ellis |
-| Leora Kahn | Heather Ayers |
 | Leora Kahn; Club Vedado Singer; Betsy Rappaport; Cynthia Roland; Radio Singer | Heather Ayers |
 | Maurice | Paul O'Brien |
 | Melinda Wells | Jessie Mueller |
 | Mrs. Loyd | Lori Wilner |
 | Muriel | Sarah Stiles |
 | Muriel Bunson | Sarah Stiles |
-| Paula | Alysha Umphress |
 | Performer | Christianne Tisdale |
 | Performer | Grasan Kingsberry |
 | Performer | Kendal Hartse |
@@ -1105,9 +1067,7 @@ No pre-Broadway engagement recorded.
 | Performer | Philip Hoffman |
 | Preston; Announcer; Radio Singer; Stage Manager; Ensemble | Benjamin Eakeley |
 | Roger; Sawyer; Radio Singer; Ensemble | Tyler Maynard |
-| Sawyer | Tyler Maynard |
 | Sharone | Kerry O'Malley |
-| Stage Manager | Benjamin Eakeley |
 | Vera; Mrs. Hatch; Mrs. Lloyd; Radio Singer | Lori Wilner |
 | Warren | Drew Gehling |
 | Warren Smith | Drew Gehling |

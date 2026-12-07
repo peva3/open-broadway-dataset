@@ -45,13 +45,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Neighbor/Neighbors' Neighbor"
-      performer: "Bonnie Simmons"
-      person_id: "12449"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Neighbor"
       performer: "Candace Rogers"
       person_id: "14122"
@@ -66,20 +59,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Waitress"
-      performer: "D'arcy Phifer"
-      person_id: "20302"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Neighbor/Neighbors' Neighbor"
-      performer: "D Michael Heath"
-      person_id: "20358"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Postman"
       performer: "Dan O'Sullivan"
       person_id: "20719"
@@ -90,27 +69,6 @@ people:
     - character: "Pasquale"
       performer: "Darren Nimnicht"
       person_id: "21331"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Jake"
-      performer: "David Miles"
-      person_id: "22065"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Neighbor"
-      performer: "Dean Badolato"
-      person_id: "22557"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Neighbor"
-      performer: "Dee Etta Rowe"
-      person_id: "22766"
       billing: null
       start: null
       end: null
@@ -171,23 +129,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Neighbor"
-      performer: "Kevin Wilson"
-      person_id: "63728"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Performer"
       performer: "Laurie Scandurra"
       person_id: "65200"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "The Priest"
-      performer: "Lawrence Asher"
-      person_id: "65245"
       billing: null
       start: null
       end: null
@@ -209,13 +153,6 @@ people:
     - character: "Neighbor's Lady"
       performer: "Melanie Helton"
       person_id: "78040"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Bus Driver"
-      performer: "Michael Capes"
-      person_id: "78518"
       billing: null
       start: null
       end: null
@@ -290,20 +227,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Busboy"
-      performer: "Tim Flavin"
-      person_id: "104945"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Neighbor"
-      performer: "Tina Paul"
-      person_id: "105142"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Max; Neighbor"
       performer: "Steven Alex Cole"
       person_id: "101616"
@@ -367,23 +290,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "The Doctor"
-      performer: "Joe McGrath"
-      person_id: "56420"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Jake; Neighbor"
       performer: "David Miles"
       person_id: "22065"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "The Postman"
-      performer: "Dan O'Sullivan"
-      person_id: "20719"
       billing: null
       start: null
       end: null
@@ -840,8 +749,6 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Al; Neighbor | Kevin Wilson |
-| Bus Driver | Michael Capes |
-| Busboy | Tim Flavin |
 | Busboy; Neighbor | Tim Flavin |
 | Cashier Brakeman | Bill Hastings |
 | Ciccio | Franco Spoto |
@@ -850,19 +757,14 @@ No pre-Broadway engagement recorded.
 | Doctor | Joe McGrath |
 | Giuseppe | Gene Varrone |
 | Herman | Dennis Warning |
-| Jake | David Miles |
 | Jake; Neighbor | David Miles |
 | Joe | Richard Muenz |
 | Marie | Adrienne Leonetti |
 | Max; Neighbor | Steven Alex Cole |
-| Neighbor | Tina Paul |
 | Neighbor | Bonnie Simmons |
 | Neighbor | Candace Rogers |
 | Neighbor | Carla Wilkins |
 | Neighbor | D Michael Heath |
-| Neighbor | Dean Badolato |
-| Neighbor | Dee Etta Rowe |
-| Neighbor | Kevin Wilson |
 | Neighbor | Patrice Pickering |
 | Neighbor | Richard Croft |
 | Neighbor | Richard White |
@@ -870,8 +772,6 @@ No pre-Broadway engagement recorded.
 | Neighbor/Neighbors' Neighbor | Smith Wordes |
 | Neighbor/Neighbors' Neighbor | Stephen Dubov |
 | Neighbor/Neighbors' Neighbor | Steven Alex Cole |
-| Neighbor/Neighbors' Neighbor | Bonnie Simmons |
-| Neighbor/Neighbors' Neighbor | D Michael Heath |
 | Neighbor/Neighbors' Neighbor | Karen Giombetti |
 | Neighbor/Neighbors' Neighbor | Sally Williams |
 | Neighbor; Neighbor's Lady | Dee Etta Rowe |
@@ -892,12 +792,8 @@ No pre-Broadway engagement recorded.
 | Postman | Dan O'Sullivan |
 | Rosabella | Linda Michele |
 | Rosabella | Sharon Daniels |
-| The Doctor | Joe McGrath |
-| The Postman | Dan O'Sullivan |
-| The Priest | Lawrence Asher |
 | Tony | Frederick Burchinal |
 | Tony | Giorgio Tozzi |
-| Waitress | D'arcy Phifer |
 
 Roles are alphabetical; the source does not preserve billing order.
 

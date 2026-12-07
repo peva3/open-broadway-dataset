@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Fourth Student"
-      performer: "Antonio Passy"
-      person_id: "6376"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Second Student"
       performer: "Arnold Emanuel"
       person_id: "6704"
@@ -47,13 +40,6 @@ people:
     - character: "Ensemble"
       performer: "Arnold Emmanuel"
       person_id: "6705"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Charles Davis"
-      person_id: "16154"
       billing: null
       start: null
       end: null
@@ -138,13 +124,6 @@ people:
     - character: "Ensemble"
       performer: "Louis Pennewell"
       person_id: "69222"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Martin Cravath"
-      person_id: "75238"
       billing: null
       start: null
       end: null
@@ -343,15 +322,12 @@ No pre-Broadway engagement recorded.
 | Chief of Gendarmes | George Nash |
 | David Shapiro | Maurice Schwartz |
 | Ensemble | Zack Rosen |
-| Ensemble | Charles Davis |
 | Ensemble | Constantin Krummel |
 | Ensemble | Arnold Emmanuel |
 | Ensemble | Louis Pennewell |
-| Ensemble | Martin Cravath |
 | Ensemble; First Student | Martin Cravath |
 | Ensemble; Fourth Student | Antonio Passy |
 | Ensemble; Third Student | Charles Davis |
-| Fourth Student | Antonio Passy |
 | Greensberg | Harry Worth |
 | Hourwitch | Charles Livingstone |
 | Ivanoff | Edward Leiter |

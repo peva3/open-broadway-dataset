@@ -228,13 +228,6 @@ people:
       end: null
       note: null
     - character: "Ensemble"
-      performer: "Estelle Floyd"
-      person_id: "31759"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
       performer: "Ethel Moses"
       person_id: "32142"
       billing: null
@@ -279,13 +272,6 @@ people:
     - character: "Ensemble"
       performer: "Gladstone Waldrip"
       person_id: "40704"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Faro Dealer"
-      performer: "Gladstone Waldrup"
-      person_id: "40705"
       billing: null
       start: null
       end: null
@@ -346,13 +332,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Jim"
-      performer: "Jack Daley"
-      person_id: "50176"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble"
       performer: "James Lillard"
       person_id: "51812"
@@ -363,13 +342,6 @@ people:
     - character: "Ensemble"
       performer: "James McKay"
       person_id: "51899"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Pete"
-      performer: "James Swift"
-      person_id: "52192"
       billing: null
       start: null
       end: null
@@ -486,34 +458,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble"
-      performer: "Maurine Holmes"
-      person_id: "77265"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Mildred Schwenke"
-      person_id: "79875"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Magnolia"
-      performer: "Norma Terris"
-      person_id: "85340"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Pat Mann"
-      person_id: "86822"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Joe"
       performer: "Paul Robeson"
       person_id: "87947"
@@ -524,13 +468,6 @@ people:
     - character: "Ensemble"
       performer: "Pauline Pennell"
       person_id: "88293"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Phil Sheridan"
-      person_id: "89627"
       billing: null
       start: null
       end: null
@@ -580,13 +517,6 @@ people:
     - character: "Frank"
       performer: "Sammy White"
       person_id: "98288"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dolly"
-      performer: "Tana Kamp"
-      person_id: "103027"
       billing: null
       start: null
       end: null
@@ -1064,7 +994,6 @@ No pre-Broadway engagement recorded.
 | Cap'n Andy | Charles Winninger |
 | Charlie (Doorman at the Trocadero) | J Louis Johnson |
 | Charlie; Ensemble | J Louis Johnson |
-| Dolly | Tana Kamp |
 | Dolly; Ensemble | Tana Kamp |
 | Ellie | Eva Puck |
 | Ensemble | Bessie Allison |
@@ -1091,7 +1020,6 @@ No pre-Broadway engagement recorded.
 | Ensemble | Edgar Hall |
 | Ensemble | Elida Webb |
 | Ensemble | Elsie Rossi |
-| Ensemble | Estelle Floyd |
 | Ensemble | Ethel Moses |
 | Ensemble | Eunice Holmes |
 | Ensemble | Gladstone Waldrip |
@@ -1121,11 +1049,7 @@ No pre-Broadway engagement recorded.
 | Ensemble | Mamie Cartier |
 | Ensemble | Marion Hairston |
 | Ensemble | Maude Simmons |
-| Ensemble | Maurine Holmes |
-| Ensemble | Mildred Schwenke |
-| Ensemble | Pat Mann |
 | Ensemble | Pauline Pennell |
-| Ensemble | Phil Sheridan |
 | Ensemble | Rachel Beech |
 | Ensemble | Ray Giles |
 | Ensemble | Rhogenia Jamison |
@@ -1135,14 +1059,12 @@ No pre-Broadway engagement recorded.
 | Ensemble; Gambler | Phil Sheridan |
 | Ensemble; Man with guitar | Pat Mann |
 | Ethel; Ensemble | Estelle Floyd |
-| Faro Dealer | Gladstone Waldrup |
 | Faro Dealer; Jeb | Gladstone Waldrup |
 | Frank | Sam White |
 | Frank | Sammy White |
 | Gaylord Ravenal | Dennis King |
 | Hazel; Ensemble | Maurine Holmes |
 | Jake | Robert Faricy |
-| Jim | Jack Daley |
 | Jim; Backwoodsman | Jack Daley |
 | Joe | Paul Robeson |
 | Julie | Helen Morgan |
@@ -1151,7 +1073,6 @@ No pre-Broadway engagement recorded.
 | La Belle Fatima | Dorothy Denese |
 | Landlady | Annie Hart |
 | Lottie | Gertrude Walker |
-| Magnolia | Norma Terris |
 | Mary | Mari Hellgren |
 | Mary (another child) | Mari Helgren |
 | Mother Superior; Ensemble | Mildred Schwenke |
@@ -1159,7 +1080,6 @@ No pre-Broadway engagement recorded.
 | Old Lady on the Levee | Laura Clairon |
 | Old Sport; Pete | James Swift |
 | Parthy Ann Hawks | Edna May Oliver |
-| Pete | James Swift |
 | Queenie | Tess Gardella |
 | Rubber Face | Francis X Mahoney |
 | Sister | V Ann Kaye |

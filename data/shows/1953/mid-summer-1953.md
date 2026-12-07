@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Unnamed role"
-      performer: "Barry Blake"
-      person_id: "8511"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Edouard"
       performer: "Billy Jeffries"
       person_id: "11546"
@@ -319,7 +312,6 @@ No pre-Broadway engagement recorded.
 | Mr. Strobel | Howard Smith |
 | Mrs. Lenoir | Suzanne Caubaye |
 | Rosie | Mary James |
-| Unnamed role | Barry Blake |
 | Val | Mark Stevens |
 
 Roles are alphabetical; the source does not preserve billing order.

@@ -58,13 +58,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Patient #1"
-      performer: "Bruce McCarty"
-      person_id: "13215"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Martini"
       performer: "Danton Stone"
       person_id: "21224"
@@ -802,7 +795,6 @@ No pre-Broadway engagement recorded.
 | Martini | Danton Stone |
 | Nurse Flinn | Stephanie Childers |
 | Nurse Ratched | Amy Morton |
-| Patient #1 | Bruce McCarty |
 | Patient #1; Technician #1 | Bruce McCarty |
 | Patient #2 | Steven Marcus |
 | Randle P. McMurphy | Gary Sinise |

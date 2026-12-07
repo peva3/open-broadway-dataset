@@ -30,93 +30,9 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Performer"
-      performer: "Adam Chanler Berat"
-      person_id: "764"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Joan"
       performer: "Condola Rashad"
       person_id: "19425"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Daniel Sunjata"
-      person_id: "21073"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Jack Davenport"
-      person_id: "50180"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "John Glover"
-      person_id: "57566"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Lou Sumrall"
-      person_id: "68937"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Matthew Saldivar"
-      person_id: "76764"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Maurice Jones"
-      person_id: "77172"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Max Gordon Moore"
-      person_id: "77338"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Patrick Page"
-      person_id: "87246"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Robert Stanton"
-      person_id: "94836"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Russell G Jones"
-      person_id: "96940"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Walter Bobbie"
-      person_id: "108942"
       billing: null
       start: null
       end: null
@@ -795,18 +711,6 @@ No pre-Broadway engagement recorded.
 | Joan | Condola Rashad |
 | Monseigneur de la Trémouille; Page to Warwick | Russell G Jones |
 | Page to Dunois; Canon de Courcelles | Maurice Jones |
-| Performer | Walter Bobbie |
-| Performer | Daniel Sunjata |
-| Performer | Jack Davenport |
-| Performer | John Glover |
-| Performer | Lou Sumrall |
-| Performer | Adam Chanler Berat |
-| Performer | Matthew Saldivar |
-| Performer | Maurice Jones |
-| Performer | Max Gordon Moore |
-| Performer | Patrick Page |
-| Performer | Robert Stanton |
-| Performer | Russell G Jones |
 | Robert de Baudricourt; The Inquisitor | Patrick Page |
 | Steward to Baudricourt; Chaplain de Stogumber; An English Soldier | Robert Stanton |
 | The Court Page; Ensemble | Ben Horner |

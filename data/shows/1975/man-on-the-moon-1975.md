@@ -30,20 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Miss America"
-      performer: "Brenda Bergman"
-      person_id: "12701"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "King Can"
-      performer: "Dennis Doherty"
-      person_id: "23029"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Pluto"
       performer: "E Lynn Nickerson"
       person_id: "26162"
@@ -429,12 +415,10 @@ No pre-Broadway engagement recorded.
 | Angel | Genevieve Waite |
 | Dr. Bomb | Harlan S Foss |
 | Ernie Hardy | Eric Lang |
-| King Can | Dennis Doherty |
 | King Can; President | Dennis Doherty |
 | Leroy | Mark Lawhead |
 | Mars | John Patrick Sundine |
 | Mercury; Miss America | Brenda Bergman |
-| Miss America | Brenda Bergman |
 | Neptune | Jennifer Elder |
 | Pluto | E Lynn Nickerson |
 | Saturn | Jeanette Chastonay |

@@ -66,13 +66,6 @@ people:
       end: null
       note: null
     - character: "Singer"
-      performer: "Blake Ritter"
-      person_id: "11715"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Singer"
       performer: "Charles Leighton"
       person_id: "16639"
       billing: null
@@ -82,13 +75,6 @@ people:
     - character: "Nettie Fowler"
       performer: "Christine Johnson"
       person_id: "17931"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Singer"
-      performer: "Connie Baxter"
-      person_id: "19434"
       billing: null
       start: null
       end: null
@@ -145,13 +131,6 @@ people:
     - character: "David Bascombe"
       performer: "Franklyn Fox"
       person_id: "36218"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Virginia Frazer"
-      performer: "Ginna Moise"
-      person_id: "40629"
       billing: null
       start: null
       end: null
@@ -213,13 +192,6 @@ people:
       end: null
       note: null
     - character: "Singer"
-      performer: "Joan Keenan"
-      person_id: "55943"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Singer"
       performer: "John Harrold"
       person_id: "57665"
       billing: null
@@ -255,22 +227,8 @@ people:
       end: null
       note: null
     - character: "Dancer"
-      performer: "Larry Evers"
-      person_id: "64688"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dancer"
       performer: "Lee Lauterbur"
       person_id: "65649"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Singer"
-      performer: "Lester Freedman"
-      person_id: "66828"
       billing: null
       start: null
       end: null
@@ -310,13 +268,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Penny Sinclair"
-      performer: "Marilyn Merkt"
-      person_id: "73860"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Dancer"
       performer: "Marjory Svetlik"
       person_id: "74546"
@@ -352,13 +303,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "June Girl"
-      performer: "Pearl Lang"
-      person_id: "88388"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Boatswain"
       performer: "Peter Birch"
       person_id: "89028"
@@ -373,30 +317,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Enoch Snow, Jr."
-      performer: "Ralph Linn"
-      person_id: "91110"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Louise's Friends"
       performer: "Ralph Tucker"
       person_id: "91210"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Singer"
-      performer: "Richard H Gordon"
-      person_id: "92783"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "1st Policeman"
-      performer: "Robert Byrn"
-      person_id: "93829"
       billing: null
       start: null
       end: null
@@ -425,13 +348,6 @@ people:
     - character: "Dancer"
       performer: "Sonia Joroff"
       person_id: "100525"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Susan Peters"
-      performer: "Suzanne Tafel"
-      person_id: "102394"
       billing: null
       start: null
       end: null
@@ -481,13 +397,6 @@ people:
     - character: "1st Policeman; Singer"
       performer: "Robert Byrn"
       person_id: "93829"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dr. Seldon; Starkeeper"
-      performer: "Russell Collins"
-      person_id: "96932"
       billing: null
       start: null
       end: null
@@ -1002,7 +911,6 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | 1st Heavenly Friend | Jay Velie |
-| 1st Policeman | Robert Byrn |
 | 1st Policeman; Singer | Robert Byrn |
 | 2nd Heavenly Friend | Tom McDuffie |
 | 2nd Policeman; Dancer | Larry Evers |
@@ -1024,7 +932,6 @@ No pre-Broadway engagement recorded.
 | Dancer | Andrea Downing |
 | Dancer | Ken Leroy |
 | Dancer | Kenneth LeRoy |
-| Dancer | Larry Evers |
 | Dancer | Lee Lauterbur |
 | Dancer | Lynn Joelson |
 | Dancer | Margaret Cuddy |
@@ -1035,9 +942,7 @@ No pre-Broadway engagement recorded.
 | Dancer; Enoch Snow, Jr. | Ralph Linn |
 | Dancer; June Girl | Pearl Lang |
 | David Bascombe | Franklyn Fox |
-| Dr. Seldon; Starkeeper | Russell Collins |
 | Enoch Snow | Eric Mattson |
-| Enoch Snow, Jr. | Ralph Linn |
 | Hannah Bentley | Annabelle Lyon |
 | Heavenly Friend | Tom McDuffie |
 | Jennie; Singer | Joan Keenan |
@@ -1046,7 +951,6 @@ No pre-Broadway engagement recorded.
 | Jonathan Chase; Singer | Richard H Gordon |
 | Juggler | Lew Foldes |
 | Julie Jordan | Jan Clayton |
-| June Girl | Pearl Lang |
 | Louise | Bambi Linn |
 | Louise's Friend | Kathleen Comegys |
 | Louise's Friend | Ralph Tucker |
@@ -1054,33 +958,25 @@ No pre-Broadway engagement recorded.
 | Louise's Friends | Ralph Tucker |
 | Mrs. Mullin | Jean Casto |
 | Nettie Fowler | Christine Johnson |
-| Penny Sinclair | Marilyn Merkt |
 | Penny Sinclair; Singer | Marilyn Merkt |
 | Principal; Singer | Lester Freedman |
 | Singer | Tom Duffey |
 | Singer | Verlyn Webb |
-| Singer | Blake Ritter |
 | Singer | Charles Leighton |
-| Singer | Connie Baxter |
 | Singer | Glory Wills |
 | Singer | Gordon Taylor |
 | Singer | Iva Withers |
-| Singer | Joan Keenan |
 | Singer | John Harrold |
 | Singer | Anne Calvert |
 | Singer | Josephine Collins |
-| Singer | Lester Freedman |
 | Singer | Louis Freed |
 | Singer | Martha Carver |
 | Singer | Neil Chirico |
 | Singer | Beatrice Miller |
-| Singer | Richard H Gordon |
 | Singer; Susan Peters | Suzanne Tafel |
 | Singer; Virginia Frazer | Ginna Moise |
 | Starkeeper/Dr. Seldon | Russell Collins |
-| Susan Peters | Suzanne Tafel |
 | Unnamed role | Iva Withers |
-| Virginia Frazer | Ginna Moise |
 
 Roles are alphabetical; the source does not preserve billing order.
 

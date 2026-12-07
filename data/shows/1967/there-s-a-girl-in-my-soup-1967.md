@@ -65,13 +65,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Andrew"
-      performer: "Jon Pertwee"
-      person_id: "59056"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Clare"
       performer: "Judith Searle"
       person_id: "60737"
@@ -383,7 +376,6 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| Andrew | Jon Pertwee |
 | Andrew; Performer | Jon Pertwee |
 | Clare | Judith Searle |
 | Clare | Rita Gam |

@@ -115,13 +115,6 @@ people:
       end: null
       note: null
     - character: "Unnamed role"
-      performer: "George Wright Jr."
-      person_id: "39628"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
       performer: "Cordelia MacDonald"
       person_id: "19728"
       billing: null
@@ -301,7 +294,6 @@ No pre-Broadway engagement recorded.
 | Struthers | James C Lane |
 | Townley Town | Kenneth Hunter |
 | Unnamed role | Cordelia MacDonald |
-| Unnamed role | George Wright Jr. |
 | Unnamed role | Helen Crane |
 | Unnamed role | Leonard Carey |
 | Unnamed role | Molly Ricardel |

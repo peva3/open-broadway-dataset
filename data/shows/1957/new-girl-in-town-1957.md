@@ -37,13 +37,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Singer"
-      performer: "Ann Williams"
-      person_id: "5465"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Chris"
       performer: "Cameron Prud'homme"
       person_id: "14052"
@@ -65,13 +58,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Singer"
-      performer: "Deedy Irwin"
-      person_id: "22782"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Oscar"
       performer: "Del Anderson"
       person_id: "22811"
@@ -86,34 +72,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Mrs. Smith"
-      performer: "Dorothy Stinnette"
-      person_id: "25416"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dancer"
-      performer: "Drusilla Davis"
-      person_id: "25853"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Pete"
-      performer: "Eddie Phillips"
-      person_id: "26799"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Henry"
-      performer: "Edgar Daniels"
-      person_id: "26890"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Dancer"
       performer: "Ethel Martin"
       person_id: "32122"
@@ -124,13 +82,6 @@ people:
     - character: "Mat"
       performer: "George D Wallace"
       person_id: "38568"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Rose"
-      performer: "Ginny Perlowin"
-      person_id: "40636"
       billing: null
       start: null
       end: null
@@ -170,30 +121,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Singer"
-      performer: "Jean Handzlik"
-      person_id: "53581"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Singer"
-      performer: "Jeff Killion"
-      person_id: "54189"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Dancer"
       performer: "Joan Petlack"
       person_id: "56005"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Masher"
-      performer: "John Aristides"
-      person_id: "56786"
       billing: null
       start: null
       end: null
@@ -212,30 +142,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Singer"
-      performer: "Louis Polacek"
-      person_id: "69226"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Lily"
       performer: "Lulu Bates"
       person_id: "70188"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Singer"
-      performer: "Mara Landi"
-      person_id: "71956"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Katie"
-      performer: "Mara Lynn"
-      person_id: "71958"
       billing: null
       start: null
       end: null
@@ -262,43 +171,8 @@ people:
       end: null
       note: null
     - character: "Dancer"
-      performer: "Pat Ferrier"
-      person_id: "86791"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Svenson"
-      performer: "Ray Mason"
-      person_id: "91576"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dowling"
-      performer: "Ripple Lewis"
-      person_id: "93430"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ivy"
-      performer: "Rita Noble"
-      person_id: "93516"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dancer"
       performer: "Robert Bakanic"
       person_id: "93732"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Singer"
-      performer: "Stokey Gray"
-      person_id: "101782"
       billing: null
       start: null
       end: null
@@ -896,7 +770,6 @@ No pre-Broadway engagement recorded.
 | Dancer | Claiborne Cary |
 | Dancer | Dale Moreda |
 | Dancer | Dorothy Dushock |
-| Dancer | Drusilla Davis |
 | Dancer | Ethel Martin |
 | Dancer | Alton Ruff |
 | Dancer | Harvey Evans |
@@ -906,54 +779,37 @@ No pre-Broadway engagement recorded.
 | Dancer | Joan Petlak |
 | Dancer | John Nola |
 | Dancer | Marie Kolin |
-| Dancer | Pat Ferrier |
 | Dancer | Robert Bakanic |
 | Dancer; Flo | Drusilla Davis |
 | Dancer; Katie | Mara Lynn |
 | Dancer; Masher | John Aristides |
 | Dancer; Moll | Pat Ferrier |
 | Dancer; Pete | Eddie Phillips |
-| Dowling | Ripple Lewis |
 | Dowling; Singer | Ripple Lewis |
-| Henry | Edgar Daniels |
 | Henry; Singer | Edgar Daniels |
-| Ivy | Rita Noble |
 | Johnson; Singer | Jeff Killion |
-| Katie | Mara Lynn |
 | Krimp | John Ford |
 | Krimp; Singer | John Ford |
 | Lily | Lulu Bates |
 | Marthy | Thelma Ritter |
-| Masher | John Aristides |
 | Mat | George D Wallace |
 | Mat | George Wallace |
 | Mrs. Dowling; Singer | Ann Williams |
 | Mrs. Hammacher; Singer | Jean Handzlik |
-| Mrs. Smith | Dorothy Stinnette |
 | Mrs. Smith; Singer | Dorothy Stinnette |
 | Oscar | Del Anderson |
 | Pearl; Singer | Mara Landi |
-| Pete | Eddie Phillips |
 | Politician; Seaman; Singer | HF Green |
 | Reporter | Herb Fields |
 | Reporter; Singer | Herbert Fields |
-| Rose | Ginny Perlowin |
 | Rose; Singer | Ginny Perlowin |
 | Seaman | H F Green |
-| Singer | Stokey Gray |
-| Singer | Deedy Irwin |
-| Singer | Jean Handzlik |
-| Singer | Jeff Killion |
-| Singer | Ann Williams |
-| Singer | Louis Polacek |
-| Singer | Mara Landi |
 | Singer | "ii" Michael Quinn |
 | Singer; Smith | Stokey Gray |
 | Singer; Svenson | Ray Mason |
 | Singer; Violet | Deedy Irwin |
 | Singer; Waiter | Louis Polacek |
 | Smith | Stokely Gray |
-| Svenson | Ray Mason |
 | Unnamed role | Evelyn Ward |
 
 Roles are alphabetical; the source does not preserve billing order.

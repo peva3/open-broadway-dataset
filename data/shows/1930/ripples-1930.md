@@ -464,13 +464,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble"
-      performer: "Paul Paulus"
-      person_id: "87900"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Mary Willoughby"
       performer: "Paula Stone"
       person_id: "88184"
@@ -481,13 +474,6 @@ people:
     - character: "Mrs. Sterling"
       performer: "Pearl Hight"
       person_id: "88381"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Millicent"
-      performer: "Peggy Bancroft"
-      person_id: "88482"
       billing: null
       start: null
       end: null
@@ -900,7 +886,6 @@ No pre-Broadway engagement recorded.
 | Ensemble | Ned Lynn |
 | Ensemble | Nickie Pittell |
 | Ensemble | Nina Valero |
-| Ensemble | Paul Paulus |
 | Ensemble | Peggy Sowden |
 | Ensemble | Ludwig |
 | Ensemble | Raymond Hunt |
@@ -923,7 +908,6 @@ No pre-Broadway engagement recorded.
 | Lollipop | Colonel Casper |
 | Malcolm Fairman | Edward Allen |
 | Mary Willoughby | Paula Stone |
-| Millicent | Peggy Bancroft |
 | Mrs. John Pillsbury | Althea Heinly |
 | Mrs. Sterling | Pearl Hight |
 | Mrs. Willoughby | Fred Stone |

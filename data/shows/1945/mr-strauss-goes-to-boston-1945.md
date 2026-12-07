@@ -72,30 +72,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Policeman McGillicuddy"
-      performer: "Brian O'Mara"
-      person_id: "12924"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Mrs. Byrd"
       performer: "Cecile Sherman"
       person_id: "15655"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Dennis Dengate"
-      person_id: "23026"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Inspector Gogarty"
-      performer: "Don Fiser"
-      person_id: "23962"
       billing: null
       start: null
       end: null
@@ -124,13 +103,6 @@ people:
     - character: "Pepi"
       performer: "Florence Sundstrom"
       person_id: "34270"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Frank Finn"
-      person_id: "35452"
       billing: null
       start: null
       end: null
@@ -177,44 +149,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble"
-      performer: "John Harrold"
-      person_id: "57665"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Butler"
-      performer: "John Oliver"
-      person_id: "58268"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Joseph Monte"
-      person_id: "59866"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Mrs. Dexter"
       performer: "Lailye Tenen"
       person_id: "64513"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Larry Gilbert"
-      person_id: "64704"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Aide to President"
-      performer: "Lee Edwards"
-      person_id: "65606"
       billing: null
       start: null
       end: null
@@ -285,13 +222,6 @@ people:
     - character: "Ensemble"
       performer: "Olga Pavlova"
       person_id: "85788"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Man in Overalls"
-      performer: "Paul Mario"
-      person_id: "87812"
       billing: null
       start: null
       end: null
@@ -660,11 +590,9 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | A Photographer; Ensemble | John Harrold |
 | A Waiter; Ensemble; Man in Overalls | Paul Mario |
-| Aide to President | Lee Edwards |
 | Aide to President; Ensemble | Lee Edwards |
 | Bellhop; Ensemble | Frank Finn |
 | Brook Whitney | Virginia MacWatters |
-| Butler | John Oliver |
 | Butler; Ensemble | John Oliver |
 | Corps de Ballet | Stephen Billings |
 | Corps de Ballet | Sylvia de Penso |
@@ -683,14 +611,9 @@ No pre-Broadway engagement recorded.
 | Dapper Dan Pepper | Ralph Dumke |
 | Earl; Ensemble; Policeman McGillicuddy | Brian O'Mara |
 | Elmo Tilt | Edward J Lambert |
-| Ensemble | Dennis Dengate |
 | Ensemble | Doris Elliot |
-| Ensemble | Frank Finn |
 | Ensemble | Alma Fernandez |
 | Ensemble | Jeanne Beauvais |
-| Ensemble | John Harrold |
-| Ensemble | Joseph Monte |
-| Ensemble | Larry Gilbert |
 | Ensemble | Arlene Carmen |
 | Ensemble | Lucy Hillary |
 | Ensemble | Mary Lou Wallace |
@@ -703,9 +626,7 @@ No pre-Broadway engagement recorded.
 | Ensemble; Second Reporter | Larry Gilbert |
 | Ensemble; Third Reporter | Joseph Monte |
 | Hetty Stauss | Ruth Matteson |
-| Inspector Gogarty | Don Fiser |
 | Johann Strauss | George Rigaud |
-| Man in Overalls | Paul Mario |
 | Mr. Whitney | Sydney Grant |
 | Mrs. Blakely | Rose Perfect |
 | Mrs. Byrd | Cecile Sherman |
@@ -714,7 +635,6 @@ No pre-Broadway engagement recorded.
 | Mrs. Iverson | Marie Barova |
 | Mrs. Taylor | Arlene Dahl |
 | Pepi | Florence Sundstrom |
-| Policeman McGillicuddy | Brian O'Mara |
 | President Grant | Norman Roland |
 | Solo Dancer | Harold Lang |
 | Solo Dancer | Margit DeKova |

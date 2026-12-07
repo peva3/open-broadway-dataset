@@ -142,13 +142,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Announcer"
-      performer: "Richard Kraft"
-      person_id: "92890"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Mickey"
       performer: "Stephen Elliott"
       person_id: "101254"
@@ -323,7 +316,6 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Andy Whitman | Maxwell Glanville |
-| Announcer | Richard Kraft |
 | Announcer; Bobby; Hotel Clerk | Richard Kraft |
 | Bartender | John Hewitt |
 | Becky | Jacqueline Andre |

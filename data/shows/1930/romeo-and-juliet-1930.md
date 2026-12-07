@@ -107,23 +107,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Page to Paris"
-      performer: "Gordon Wallace"
-      person_id: "41365"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Montague"
       performer: "Harold Moulton"
       person_id: "43381"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Henry Howard"
-      person_id: "46189"
       billing: null
       start: null
       end: null
@@ -159,20 +145,6 @@ people:
     - character: "Escalus"
       performer: "Jacob Ben Ami"
       person_id: "50863"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Friar John"
-      performer: "Joseph Kramm"
-      person_id: "59738"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Lee Hillery"
-      person_id: "65628"
       billing: null
       start: null
       end: null
@@ -462,9 +434,7 @@ No pre-Broadway engagement recorded.
 | Ensemble | Estelle Scheer |
 | Ensemble | Florida Friebus |
 | Ensemble | Frederic Giuliano |
-| Ensemble | Henry Howard |
 | Ensemble | Irene Sharaff |
-| Ensemble | Lee Hillery |
 | Ensemble | May Sarton |
 | Ensemble | Mooney Diamond |
 | Ensemble | Renee Orsell |
@@ -472,7 +442,6 @@ No pre-Broadway engagement recorded.
 | Ensemble; Page to Paris | Gordon Wallace |
 | Ensemble; Watchman | Henry Howard |
 | Escalus | Jacob Ben Ami |
-| Friar John | Joseph Kramm |
 | Friar John; An Old Man | Joseph Kramm |
 | Friar Laurence | Sayre Crawley |
 | Gregory | Robert Lewis |
@@ -486,7 +455,6 @@ No pre-Broadway engagement recorded.
 | Nurse to Juliet | Leona Roberts |
 | Page to Capulet | Amy Chandler |
 | Page to Mercutio | Vernon Jones |
-| Page to Paris | Gordon Wallace |
 | Paris | Blake Scott |
 | Peter; Ensemble | Burgess Meredith |
 | Romeo | Donald Cameron |

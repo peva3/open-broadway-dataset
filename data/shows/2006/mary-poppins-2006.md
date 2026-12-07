@@ -37,13 +37,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble"
-      performer: "Ann Arvia"
-      person_id: "5187"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Mary Poppins"
       performer: "Ashley Brown"
       person_id: "7471"
@@ -59,13 +52,6 @@ people:
       end: null
       note: null
     - character: "Ensemble"
-      performer: "Brian Letendre"
-      person_id: "12895"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
       performer: "Case Dillard"
       person_id: "15229"
       billing: null
@@ -75,13 +61,6 @@ people:
     - character: "Bird Woman"
       performer: "Cass Morgan"
       person_id: "15264"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Glamorous Doll"
-      performer: "Catherine Walker"
-      person_id: "15480"
       billing: null
       start: null
       end: null
@@ -128,23 +107,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Policeman"
-      performer: "James Hindman"
-      person_id: "51652"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Mrs. Brill"
       performer: "Jane Carr"
       person_id: "52504"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Mrs. Corry"
-      performer: "Janelle Anne Robinson"
-      person_id: "52815"
       billing: null
       start: null
       end: null
@@ -205,13 +170,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble"
-      performer: "Matt Loehr"
-      person_id: "76600"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Michael Banks"
       performer: "Matthew Gumley"
       person_id: "76701"
@@ -220,29 +178,8 @@ people:
       end: null
       note: null
     - character: "Ensemble"
-      performer: "Megan Osterhaus"
-      person_id: "77969"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Admiral Boom"
-      performer: "Michael McCarty"
-      person_id: "78956"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
       performer: "Michelle Loucadoux"
       person_id: "79428"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Park Keeper"
-      performer: "Nick Corley"
-      person_id: "84657"
       billing: null
       start: null
       end: null
@@ -283,20 +220,6 @@ people:
       end: null
       note: null
     - character: "Ensemble"
-      performer: "Ruth Gottschall"
-      person_id: "97182"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Sean McCourt"
-      person_id: "99152"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
       performer: "Shekitra Starke"
       person_id: "99664"
       billing: null
@@ -324,30 +247,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble"
-      performer: "Tyler Maynard"
-      person_id: "106348"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Vasthy Mompoint"
-      person_id: "106747"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Unnamed role"
       performer: "Steffanie Leigh"
       person_id: "101022"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Ashley Brown"
-      person_id: "7471"
       billing: null
       start: null
       end: null
@@ -416,13 +318,6 @@ people:
       end: null
       note: null
     - character: "Unnamed role"
-      performer: "Megan Osterhaus"
-      person_id: "77969"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
       performer: "Blythe Wilson"
       person_id: "pbp-blythewilson"
       billing: null
@@ -458,22 +353,8 @@ people:
       end: null
       note: null
     - character: "Unnamed role"
-      performer: "Janelle Anne Robinson"
-      person_id: "52815"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
       performer: "Jessica Sheridan"
       person_id: "55204"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Ann Arvia"
-      person_id: "5187"
       billing: null
       start: null
       end: null
@@ -514,13 +395,6 @@ people:
       end: null
       note: null
     - character: "Unnamed role"
-      performer: "Ruth Gottschall"
-      person_id: "97182"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
       performer: "Q Smith"
       person_id: "90559"
       billing: null
@@ -551,13 +425,6 @@ people:
     - character: "Unnamed role"
       performer: "Jeff Steitzer"
       person_id: "54228"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Jane Banks [at certain performances]"
-      performer: "Katherine Leigh Doherty"
-      person_id: "62314"
       billing: null
       start: null
       end: null
@@ -695,20 +562,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Jane Banks [at certain performances]"
-      performer: "Kathryn Faughnan"
-      person_id: "62613"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Michael Banks [at certain performances]"
-      performer: "Matthew Gumley"
-      person_id: "76701"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Unnamed role"
       performer: "Aidan Gemme"
       person_id: "1430"
@@ -838,27 +691,6 @@ people:
     - character: "Unnamed role"
       performer: "Zach Rand"
       person_id: "pbp-zachrand"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Michael Banks [at certain performances]"
-      performer: "Henry Hodges"
-      person_id: "46185"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Jane Banks [at certain performances]"
-      performer: "Delaney Moro"
-      person_id: "22831"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Michael Banks [at certain performances]"
-      performer: "Alexander Scheitinger"
-      person_id: "2694"
       billing: null
       start: null
       end: null
@@ -4558,29 +4390,20 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| Admiral Boom | Michael McCarty |
 | Admiral Boom; Bank Chairman; Ensemble | Michael McCarty |
 | Annie; Ensemble; Katie Nanna | Megan Osterhaus |
 | Bert | Gavin Lee |
 | Bird Woman | Cass Morgan |
 | Ensemble | Tony Mansker |
-| Ensemble | Tyler Maynard |
-| Ensemble | Vasthy Mompoint |
-| Ensemble | Brian Letendre |
 | Ensemble | Case Dillard |
 | Ensemble | Dominic Roberts |
 | Ensemble | Eric B Anthony |
-| Ensemble | Ann Arvia |
 | Ensemble | Jesse Nager |
 | Ensemble | Kathleen Nanni |
 | Ensemble | Kevin Samual Yee |
 | Ensemble | Kristin Carbone |
-| Ensemble | Matt Loehr |
-| Ensemble | Megan Osterhaus |
 | Ensemble | Michelle Loucadoux |
 | Ensemble | Phillip Spaeth |
-| Ensemble | Ruth Gottschall |
-| Ensemble | Sean McCourt |
 | Ensemble | Shekitra Starke |
 | Ensemble | Kevin Samuel Yee |
 | Ensemble | Kevin Yee |
@@ -4599,31 +4422,21 @@ No pre-Broadway engagement recorded.
 | Ensemble; William | Eric Anthony |
 | George Banks | Daniel H Jenkins |
 | George Banks | Daniel Jenkins |
-| Glamorous Doll | Catherine Walker |
 | Jane Banks | Delaney Moro |
 | Jane Banks | Katherine Leigh Doherty |
 | Jane Banks | Kathryn Faughnan |
-| Jane Banks [at certain performances] | Delaney Moro |
-| Jane Banks [at certain performances] | Katherine Leigh Doherty |
-| Jane Banks [at certain performances] | Kathryn Faughnan |
 | Mary Poppins | Ashley Brown |
 | Michael Banks | Alexander Scheitinger |
 | Michael Banks | Henry Hodges |
 | Michael Banks | Matthew Gumley |
-| Michael Banks [at certain performances] | Alexander Scheitinger |
-| Michael Banks [at certain performances] | Henry Hodges |
-| Michael Banks [at certain performances] | Matthew Gumley |
 | Mrs. Brill | Jane Carr |
-| Mrs. Corry | Janelle Anne Robinson |
 | Mrs. Corry | Janelle A. Robinson |
-| Park Keeper | Nick Corley |
 | Performer | Stephanie Kurtzuba |
 | Performer | Suzanne Hylenski |
 | Performer | Brian Collier |
 | Performer | Nicolas Dromard |
 | Performer | Pam Bradley |
 | Performer | Rommy Sandhu |
-| Policeman | James Hindman |
 | Robertson Ay | Mark Price |
 | Unnamed role | Steffanie Leigh |
 | Unnamed role | Aidan Gemme |
@@ -4635,8 +4448,6 @@ No pre-Broadway engagement recorded.
 | Unnamed role | Hayden Signoretti |
 | Unnamed role | Andrew Keenan Bolger |
 | Unnamed role | Jacob Levine |
-| Unnamed role | Ann Arvia |
-| Unnamed role | Janelle Anne Robinson |
 | Unnamed role | Jeff Binder |
 | Unnamed role | Jeff Steitzer |
 | Unnamed role | Jenny Galloway |
@@ -4650,16 +4461,13 @@ No pre-Broadway engagement recorded.
 | Unnamed role | Laird Mackintosh |
 | Unnamed role | Laura Michelle Kelly |
 | Unnamed role | Lewis Grosso |
-| Unnamed role | Ashley Brown |
 | Unnamed role | Matthew Schechter |
-| Unnamed role | Megan Osterhaus |
 | Unnamed role | Neil McCaffrey |
 | Unnamed role | Nicolas Dromard |
 | Unnamed role | Nicole Bocchi |
 | Unnamed role | Noah Marlowe |
 | Unnamed role | Q Smith |
 | Unnamed role | Rachel Resheff |
-| Unnamed role | Ruth Gottschall |
 | Unnamed role | Scarlett Strallen |
 | Unnamed role | Adam Fiorentino |
 | Unnamed role | Alexandra Berro |

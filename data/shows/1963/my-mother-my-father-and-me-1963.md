@@ -30,83 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Performer"
-      performer: "Avril Gentles"
-      person_id: "7863"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Don Billett"
-      person_id: "23911"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Helen Martin"
-      person_id: "45420"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Henry Gibson"
-      person_id: "46146"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Heywood Hale Broun"
-      person_id: "46936"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Joe E Marks"
-      person_id: "56309"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Lili Darvas"
-      person_id: "67220"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Royce Wallace"
-      person_id: "96679"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Ruth Gordon"
-      person_id: "97178"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Sudie Bond"
-      person_id: "101898"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Walter Matthau"
-      person_id: "109196"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Waiter"
       performer: "Don Billett"
       person_id: "23911"
@@ -497,17 +420,6 @@ No pre-Broadway engagement recorded.
 | Mrs. Lazar | Sudie Bond |
 | Mrs. Parker | Elaine Swann |
 | Negro Woman | Royce Wallace |
-| Performer | Sudie Bond |
-| Performer | Walter Matthau |
-| Performer | Don Billett |
-| Performer | Helen Martin |
-| Performer | Henry Gibson |
-| Performer | Heywood Hale Broun |
-| Performer | Joe E Marks |
-| Performer | Lili Darvas |
-| Performer | Avril Gentles |
-| Performer | Royce Wallace |
-| Performer | Ruth Gordon |
 | Rona Halpern | Ruth Gordon |
 | Styron | Melvin Stewart |
 | Tonio Crazzo | Tom Pedi |

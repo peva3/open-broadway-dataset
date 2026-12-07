@@ -157,13 +157,6 @@ people:
       end: null
       note: null
     - character: "Unnamed role"
-      performer: "Iva Withers"
-      person_id: "49087"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
       performer: "Violet Dunn"
       person_id: "107646"
       billing: null
@@ -601,7 +594,6 @@ No pre-Broadway engagement recorded.
 | Unnamed role | Sudie Bond |
 | Unnamed role | Tom Poston |
 | Unnamed role | Violet Dunn |
-| Unnamed role | Iva Withers |
 | Unnamed role | June Allyson |
 | Unnamed role | Lilia Skala |
 | Unnamed role | Mary K Wells |

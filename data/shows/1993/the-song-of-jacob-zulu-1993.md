@@ -37,13 +37,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Lt. Malan"
-      performer: "Alan Wilder"
-      person_id: "1960"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Chorus"
       performer: "Albert Mazibuko"
       person_id: "2164"
@@ -58,51 +51,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Policeman"
-      performer: "Cedric Young"
-      person_id: "15691"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Magistrate"
-      performer: "Daniel Oreskes"
-      person_id: "21029"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Guerilla"
-      performer: "Danny Johnson"
-      person_id: "21180"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "John Dawkins"
-      performer: "David Connelly"
-      person_id: "21634"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Magistrate/Mr. Van Heerden/Mr. Jeppe"
       performer: "Don Oreskes"
       person_id: "24057"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Mrs. Sabelo"
-      performer: "Erika L Heard"
-      person_id: "31358"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Michael Dube"
-      performer: "Gary DeWitt Marshall"
-      person_id: "37691"
       billing: null
       start: null
       end: null
@@ -184,13 +135,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Michael Jeppe"
-      performer: "Nicholas Cross Wodtke"
-      person_id: "84549"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Mrs. Zulu/Mrs. Mgobese/Ma Buthelezi"
       performer: "Pat Bowie"
       person_id: "86764"
@@ -215,27 +159,6 @@ people:
     - character: "Interpreter/Policeman/Student/Jacob's Superior"
       performer: "Seth Sibaisda"
       person_id: "99348"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Interpreter"
-      performer: "Seth Sibanda"
-      person_id: "99349"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ruth Dabe"
-      performer: "Tania Richard"
-      person_id: "103046"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Mr. X"
-      performer: "Zakes Mokae"
-      person_id: "112504"
       billing: null
       start: null
       end: null
@@ -856,31 +779,20 @@ No pre-Broadway engagement recorded.
 | Commissar; Percy; Policeman; Teacher; Uncle Mdishwa | Cedric Young |
 | Dr. Shaw; John Dawkins | David Connelly |
 | Fumani; Guerilla; Mr. Vilakazi | Danny Johnson |
-| Guerilla | Danny Johnson |
 | Guerilla; Ma Bythelezi; Mrs. Ngobese; Mrs. Zulu | Pat Bowie |
 | Guerilla; Martin Zulu; Zebulun | Leelai Demoz |
 | Guerilla; Mbongeni; Michael Dube; Policeman; Student | Gary DeWitt Marshall |
-| Interpreter | Seth Sibanda |
 | Interpreter/Policeman/Student/Jacob's Superior | Seth Sibaisda |
 | Interpreter; Jacob's Superior; Policeman | Seth Sibanda |
 | Itshe; Mr. X; Rev. Zulu | Zakes Mokae |
 | Jacob Zulu | K Todd Freeman |
-| John Dawkins | David Connelly |
 | Judge Neville | Robert Breuler |
 | Lt. Kramer; Michael Jeppe | Nicholas Cross Wodtke |
-| Lt. Malan | Alan Wilder |
-| Magistrate | Daniel Oreskes |
 | Magistrate/Mr. Van Heerden/Mr. Jeppe | Don Oreskes |
 | Magistrate; Mr. Jeppe; Mr. Van Heerden | Daniel Oreskes |
 | Martin Zulu/Zebulun/Guerrilla | Leelai Demoz |
 | Marty Frankel | Gerry Becker |
-| Michael Dube | Gary DeWitt Marshall |
-| Michael Jeppe | Nicholas Cross Wodtke |
-| Mr. X | Zakes Mokae |
-| Mrs. Sabelo | Erika L Heard |
 | Mrs. Zulu/Mrs. Mgobese/Ma Buthelezi | Pat Bowie |
-| Policeman | Cedric Young |
-| Ruth Dabe | Tania Richard |
 
 Roles are alphabetical; the source does not preserve billing order.
 

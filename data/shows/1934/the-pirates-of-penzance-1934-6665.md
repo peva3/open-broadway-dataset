@@ -122,13 +122,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Major General Stanley"
-      performer: "Martyn Green"
-      person_id: "75436"
-      billing: null
-      start: null
-      end: null
-      note: null
   understudies: []
   swings: []
   standbys: []
@@ -284,7 +277,6 @@ No pre-Broadway engagement recorded.
 | KateGeneral Stanley's Daughter | Maisie Baxter |
 | Mabel | Kathleen Frances |
 | MabelGeneral Stanley's Daughter | Kathleen Frances |
-| Major General Stanley | Martyn Green |
 | Major-General Stanley | Martyn Green |
 | Ruth | Dorothy Gill |
 | Samuel | Richard Walker |

@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Servant"
-      performer: "Andre Schlesser"
-      person_id: "4554"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Joshua Farnaby"
       performer: "Daniel Sorano"
       person_id: "21062"
@@ -370,7 +363,6 @@ No pre-Broadway engagement recorded.
 | Lord Montagu | Jean Topart |
 | Marie | Maria Casares |
 | Master Eneas Dulverton | Georges Riquier |
-| Servant | Andre Schlesser |
 | Simone Renard | Philippe Noiret |
 
 Roles are alphabetical; the source does not preserve billing order.

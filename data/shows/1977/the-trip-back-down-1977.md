@@ -65,20 +65,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Bar Girl"
-      performer: "Carol Chanco"
-      person_id: "14685"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Chuck"
-      performer: "Charles Brant"
-      person_id: "16003"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Chuck"
       performer: "Dean Vallas"
       person_id: "22600"
@@ -100,20 +86,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Neighbor"
-      performer: "Gordon Oas Heim"
-      person_id: "41330"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Waitress"
-      performer: "Gwendolyn Brown"
-      person_id: "42430"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "JoAnn Meeghan"
       performer: "Jill André"
       person_id: "55363"
@@ -128,23 +100,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Dave"
-      performer: "John Randolph Jones"
-      person_id: "58403"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Performer"
       performer: "Philip Oxnam"
       person_id: "89809"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Party Guest"
-      performer: "William Andrews"
-      person_id: "110179"
       billing: null
       start: null
       end: null
@@ -487,14 +445,11 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Autograph Man; Bartender; Neighbor | Gordon Oas Heim |
-| Bar Girl | Carol Chanco |
 | Bar Girl; Party Guest | Carol Chanco |
 | Barbara Horvath | Doris Belack |
 | Bobby HorvaTh | John Cullum |
-| Chuck | Charles Brant |
 | Chuck | Dean Vallas |
 | Chuck; Factory Worker | Charles Brant |
-| Dave | John Randolph Jones |
 | Dave; Man; Mechanic; Party Guest; Policeman; Schmidt | John Randolph Jones |
 | Factory Worker; Man; Party Guest; Richie | William Andrews |
 | Frank Horvath | Arlen Dean Snyder |
@@ -502,13 +457,10 @@ No pre-Broadway engagement recorded.
 | Jan | Blaise Bulfair |
 | JoAnn Meeghan | Jill André |
 | John Meeghan | Andrew Jarkowsky |
-| Neighbor | Gordon Oas Heim |
 | Pam | Alexa Spencer |
-| Party Guest | William Andrews |
 | Party Guest; Waitress | Gwendolyn Brown |
 | Performer | Philip Oxnam |
 | Super Joe Weller | Anthony Call |
-| Waitress | Gwendolyn Brown |
 | Will Horvath | Edward Seamon |
 
 Roles are alphabetical; the source does not preserve billing order.

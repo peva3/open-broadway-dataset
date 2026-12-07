@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Styles"
-      performer: "John Kani"
-      person_id: "57859"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Sizwe Banzi"
       performer: "Winston Ntshona"
       person_id: "112044"
@@ -359,7 +352,6 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Buntu; Styles | John Kani |
 | Sizwe Banzi | Winston Ntshona |
-| Styles | John Kani |
 
 Roles are alphabetical; the source does not preserve billing order.
 

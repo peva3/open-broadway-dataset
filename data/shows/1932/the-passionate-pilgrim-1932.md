@@ -79,13 +79,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "John Richardson"
-      performer: "Donald Wilson"
-      person_id: "24406"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Anne Hathaway"
       performer: "Emily Ross"
       person_id: "30775"
@@ -302,7 +295,6 @@ No pre-Broadway engagement recorded.
 | Earl of Southampton | George Macready |
 | Florian | Percival Vivian |
 | Hemings | John Bryan |
-| John Richardson | Donald Wilson |
 | John Richardson; Earl of Pembroke | Donald Wilson |
 | Lady Bridget Manners | Beverly Roberts |
 | Mistress Elizabeth Vernon | Ara Gerald |

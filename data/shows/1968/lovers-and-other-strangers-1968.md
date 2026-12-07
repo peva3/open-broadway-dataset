@@ -37,20 +37,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Richy"
-      performer: "Bobby Alto"
-      person_id: "12240"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Joan"
-      performer: "Candy Azzara"
-      person_id: "14140"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Hal"
       performer: "Dick Van Patten"
       person_id: "23535"
@@ -61,13 +47,6 @@ people:
     - character: "Johnny"
       performer: "Gerald S O'Laughlin"
       person_id: "39935"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Bea"
-      performer: "Helen Verbit"
-      person_id: "45668"
       billing: null
       start: null
       end: null
@@ -86,44 +65,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Susan"
-      performer: "Mariclare Costello"
-      person_id: "73303"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Mike"
-      performer: "Marvin Lichterman"
-      person_id: "75478"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Bernice"
       performer: "Mary Louise Wilson"
       person_id: "76021"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Wilma"
-      performer: "Renée Taylor"
-      person_id: "92273"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Frank"
-      performer: "Richard Castellano"
-      person_id: "92587"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Jerry"
-      performer: "Ron Carey"
-      person_id: "95603"
       billing: null
       start: null
       end: null
@@ -138,13 +82,6 @@ people:
     - character: "Performer"
       performer: "William Lazarus"
       person_id: "111051"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Brenda"
-      performer: "Zohra Lampert"
-      person_id: "112624"
       billing: null
       start: null
       end: null
@@ -530,32 +467,23 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| Bea | Helen Verbit |
 | Bea (Part IV) | Helen Verbit |
 | Bernice | Mary Louise Wilson |
-| Brenda | Zohra Lampert |
 | Brenda (Part I) | Zohra Lampert |
 | Cathy | Kay Michaels |
-| Frank | Richard Castellano |
 | Frank (Part IV) | Richard Castellano |
 | Hal | Dick Van Patten |
-| Jerry | Ron Carey |
 | Jerry (Part I) | Ron Carey |
-| Joan | Candy Azzara |
 | Joan (Part IV) | Candy Azzara |
 | Johnny | Gerald S O'Laughlin |
 | Johnny (Part II) | Gerald S O'Loughlin |
-| Mike | Marvin Lichterman |
 | Mike (Part III) | Marvin Lichterman |
 | Performer | William Lazarus |
 | Performer | Johnny Armen |
 | Performer | Barbara Young |
 | Performer | Sharon Longo |
-| Richy | Bobby Alto |
 | Richy (Part IV) | Bobby Alto |
-| Susan | Mariclare Costello |
 | Susan (Part III) | Mariclare Costello |
-| Wilma | Renée Taylor |
 | Wilma (Part II) | Renée Taylor |
 
 Roles are alphabetical; the source does not preserve billing order.

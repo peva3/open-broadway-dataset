@@ -51,13 +51,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "John Jeckyll"
-      performer: "John Glover"
-      person_id: "57566"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Bobby Brahms"
       performer: "Justin Kirk"
       person_id: "61576"
@@ -840,7 +833,6 @@ No pre-Broadway engagement recorded.
 | Gregory Mitchell | Stephen Bogardus |
 | James Jeckyll | Kirk Jackson |
 | James Jeckyll; John Jeckyll | John Glover |
-| John Jeckyll | John Glover |
 | Perry Sellars | Anthony Heald |
 | Ramon Fornos | David Noroña |
 | Ramon Fornos | Randy Becker |

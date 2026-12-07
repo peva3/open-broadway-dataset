@@ -31,29 +31,8 @@ venues:
 people:
   cast:
     - character: "Dancing Ensemble"
-      performer: "Adolph Sambogna"
-      person_id: "1135"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dancing Ensemble"
       performer: "Al Sambogna"
       person_id: "1667"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Singing Ensemble"
-      performer: "Bernice Saunders"
-      person_id: "9768"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dancing Ensemble"
-      performer: "Blair Hammond"
-      person_id: "11697"
       billing: null
       start: null
       end: null
@@ -93,30 +72,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "The Wicked Owner of a House of Ill Repute"
-      performer: "Elaine Swann"
-      person_id: "28931"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Nellie Malone"
       performer: "Ethel Shutta"
       person_id: "32193"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Randolph of the Royal Mounted"
-      performer: "George D Wallace"
-      person_id: "38568"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dancing Ensemble"
-      performer: "Gerald Teijelo"
-      person_id: "39949"
       billing: null
       start: null
       end: null
@@ -135,44 +93,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Gentleman"
-      performer: "Jay Velie"
-      person_id: "53364"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Sydney Harris"
-      performer: "Jeremiah Morris"
-      person_id: "54706"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Christopher Lawrence Cromwell"
       performer: "Jon Cypher"
       person_id: "59020"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Singing Ensemble"
-      performer: "Julie Sargant"
-      person_id: "61239"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "The Evil Chang Lu"
-      performer: "Kirby Smith"
-      person_id: "63912"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "A Harem Girl"
-      performer: "Linda Donovan"
-      person_id: "67736"
       billing: null
       start: null
       end: null
@@ -184,20 +107,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "A Eunuch"
-      performer: "Martin Ambrose"
-      person_id: "75209"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Jennie Malone"
-      performer: "Mary Martin"
-      person_id: "76066"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Dancing Ensemble"
       performer: "Mollie Sterns"
       person_id: "81513"
@@ -205,37 +114,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Deputy"
-      performer: "Oran Osburn"
-      person_id: "86105"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Singing Ensemble"
-      performer: "Rico Froehlich"
-      person_id: "93389"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dong Foo"
-      performer: "Robert Murray"
-      person_id: "94578"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Christopher Lawrence Cromwell"
       performer: "Robin Bailey"
       person_id: "95115"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "A Harem Girl"
-      performer: "Sally Ackerman"
-      person_id: "97876"
       billing: null
       start: null
       end: null
@@ -248,22 +129,8 @@ people:
       end: null
       note: null
     - character: "Singing Ensemble"
-      performer: "Sharon Vaughn"
-      person_id: "99555"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Singing Ensemble"
       performer: "\"i\" Sharon Vaughn"
       person_id: "99556"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Charlie"
-      performer: "Stan Watt"
-      person_id: "100816"
       billing: null
       start: null
       end: null
@@ -750,14 +617,11 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | A Croupier; Casey O'Harrison; Delivery Man | Steve Elmore |
-| A Eunuch | Martin Ambrose |
 | A Eunuch; Dancing Ensemble | Blair Hammond |
 | A Eunuch; Deputy; Singing Ensemble | Martin Ambrose |
 | A Guardian; Dancing Ensemble | Adolph Sambogna |
 | A Guardian; Dancing Ensemble; Dong Foo; Shine Boy | Robert Murray |
 | A Guardian; Dancing Ensemble; Lu Wong | Gerald Teijelo |
-| A Harem Girl | Linda Donovan |
-| A Harem Girl | Sally Ackerman |
 | A Harem Girl; A Tragic Virgin Sold into White Slavery; Stella | Linda Donovan |
 | A Harem Girl; Dancing Ensemble | Sally Ackerman |
 | A Harem Girl; Dancing Ensemble; Rita Bradley | Diane Coup&eacute; |
@@ -768,24 +632,16 @@ No pre-Broadway engagement recorded.
 | Abe O'Shaughnessy | Jack DeLon |
 | Bessie Mae Sue; The Wicked Owner of a House of Ill Repute | Elaine Swann |
 | Casey O'Harrison | Stephen Elmore |
-| Charlie | Stan Watt |
 | Christopher Lawrence Cromwell | Jon Cypher |
 | Christopher Lawrence Cromwell | Robin Bailey |
-| Dancing Ensemble | Adolph Sambogna |
-| Dancing Ensemble | Blair Hammond |
 | Dancing Ensemble | Al Sambogna |
-| Dancing Ensemble | Gerald Teijelo |
 | Dancing Ensemble | Mollie Sterns |
-| Deputy | Oran Osburn |
 | Deputy; Singing Ensemble | Oran Osburn |
-| Dong Foo | Robert Murray |
 | Fire Chief; Gentleman; Sheriff Pugsley | Jay Velie |
 | Flower Girl | Debbie Scott |
-| Gentleman | Jay Velie |
 | Gregory Hyman; Sultan; The Evil Chang Lu | Kirby Smith |
 | Indian Fakir; Sydney Harris; The Bear | Jeremiah Morris |
 | James O'Conner; Omar; Randolph of the Royal Mounted | George D Wallace |
-| Jennie Malone | Mary Martin |
 | Jennie Malone; Our Melissa; Shalamar | Mary Martin |
 | Kevin O'Conner | Brian Chapin |
 | Linda O'Conner | Connie Scott |
@@ -793,21 +649,13 @@ No pre-Broadway engagement recorded.
 | Nellie Malone | Ethel Shutta |
 | O'Conner's Wardrobe Mistress; Singing Ensemble | Bernice Saunders |
 | Our Melissa | Christina Lind |
-| Randolph of the Royal Mounted | George D Wallace |
 | Rita Bradley | Diane Coupé |
-| Singing Ensemble | Julie Sargant |
 | Singing Ensemble | Lispet Nelson |
-| Singing Ensemble | Rico Froehlich |
-| Singing Ensemble | Bernice Saunders |
-| Singing Ensemble | Sharon Vaughn |
 | Singing Ensemble | "i" Sharon Vaughn |
 | Stage Manager; Charlie | Stan Watt |
-| Sydney Harris | Jeremiah Morris |
 | Teddy | Sean Peters |
-| The Evil Chang Lu | Kirby Smith |
 | The Piano Player | Woody Kessler |
 | The Pony | Misty |
-| The Wicked Owner of a House of Ill Repute | Elaine Swann |
 
 Roles are alphabetical; the source does not preserve billing order.
 

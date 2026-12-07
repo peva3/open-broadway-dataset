@@ -45,29 +45,8 @@ people:
       end: null
       note: null
     - character: "Ensemble"
-      performer: "Betty Dair"
-      person_id: "10553"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Betty Davis"
-      person_id: "10555"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
       performer: "Carol Laski"
       person_id: "14758"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Charles Christie"
-      person_id: "16081"
       billing: null
       start: null
       end: null
@@ -82,13 +61,6 @@ people:
     - character: "Ensemble"
       performer: "Claude Goehring"
       person_id: "18781"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Cornelia Chason"
-      person_id: "19802"
       billing: null
       start: null
       end: null
@@ -198,30 +170,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Butler"
-      performer: "Herbert Weber"
-      person_id: "46755"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ivan Tarnoff"
       performer: "Hugh Miller"
       person_id: "47711"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Lieutenant Muller"
-      performer: "Jack Lee"
-      person_id: "50412"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Jack Leslie"
-      person_id: "50420"
       billing: null
       start: null
       end: null
@@ -236,20 +187,6 @@ people:
     - character: "Ensemble"
       performer: "Jerry Moore"
       person_id: "54993"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "First Girl"
-      performer: "Joan Dudley"
-      person_id: "55889"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Captain Von Zedlitz"
-      performer: "John J Walsh"
-      person_id: "57821"
       billing: null
       start: null
       end: null
@@ -271,13 +208,6 @@ people:
     - character: "Ilsa"
       performer: "Kathleen Edwardes"
       person_id: "62471"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Sergeant"
-      performer: "Kenneth Paige"
-      person_id: "63414"
       billing: null
       start: null
       end: null
@@ -311,13 +241,6 @@ people:
       end: null
       note: null
     - character: "Ensemble"
-      performer: "Marie Valday"
-      person_id: "73730"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
       performer: "Mary McDonald"
       person_id: "76084"
       billing: null
@@ -338,23 +261,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Lieutenant Hauser"
-      performer: "Ralph Slear"
-      person_id: "91182"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble"
       performer: "Robert Grant"
       person_id: "94170"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Roy Vitalis"
-      person_id: "96646"
       billing: null
       start: null
       end: null
@@ -394,30 +303,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Lieutenant Schantz"
-      performer: "Victor Young"
-      person_id: "107268"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Lieutenant Kaufman"
       performer: "Walter Meek"
       person_id: "109206"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Lieutenant Donnheim"
-      performer: "Walter Nagle"
-      person_id: "109224"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Walter Palm"
-      person_id: "109243"
       billing: null
       start: null
       end: null
@@ -751,10 +639,8 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | A Cossack; Butler; Ensemble | Herbert Weber |
 | Anton Androssy | Victor Casmore |
-| Butler | Herbert Weber |
 | Captain Bauer; Ensemble | Charles Christie |
 | Captain Goerlich; Ensemble | Walter Palm |
-| Captain Von Zedlitz | John J Walsh |
 | Captain Von Zedlitz; Sergeant Karloff | John J Walsh |
 | Colonel Petroff | Leonard Ceeley |
 | Colonel Popen | Philip Lord |
@@ -763,16 +649,11 @@ No pre-Broadway engagement recorded.
 | Elias Butterman | Solly Ward |
 | Elsa; Ensemble | Cornelia Chason |
 | Ensemble | Sonia De Calva |
-| Ensemble | Betty Dair |
-| Ensemble | Betty Davis |
-| Ensemble | Walter Palm |
 | Ensemble | Wilbur Demarest |
 | Ensemble | William Hubert |
 | Ensemble | Carol Laski |
-| Ensemble | Charles Christie |
 | Ensemble | Charles Kingsley |
 | Ensemble | Claude Goehring |
-| Ensemble | Cornelia Chason |
 | Ensemble | Donald Smith |
 | Ensemble | Earl Marvin |
 | Ensemble | Earl Mason |
@@ -784,7 +665,6 @@ No pre-Broadway engagement recorded.
 | Ensemble | Fred Stamm |
 | Ensemble | Frederick Grieve |
 | Ensemble | Giles McIntyre |
-| Ensemble | Jack Leslie |
 | Ensemble | James Sheri |
 | Ensemble | Jerry Moore |
 | Ensemble | Joseph Conley |
@@ -792,38 +672,30 @@ No pre-Broadway engagement recorded.
 | Ensemble | Margaret Miller |
 | Ensemble | Arthur Singer |
 | Ensemble | Marie Costello |
-| Ensemble | Marie Valday |
 | Ensemble | Mary McDonald |
 | Ensemble | Owen Pauline |
 | Ensemble | Robert Grant |
-| Ensemble | Roy Vitalis |
 | Ensemble | Sam Bunin |
 | Ensemble; First Girl | Joan Dudley |
 | Ensemble; Sergeant | Kenneth Paige |
 | Ensemble; Third Girl | Marie Valday |
 | Eva; Ensemble; Second Girl | Betty Dair |
-| First Girl | Joan Dudley |
 | Hans Von Arnheim; Ensemble | Jack Leslie |
 | Ilma Sachalow | Ethel Norris |
 | Ilsa | Kathleen Edwardes |
 | Ivan Tarnoff | Hugh Miller |
-| Lieutenant Donnheim | Walter Nagle |
 | Lieutenant Donnheim; Ensemble | Walter Nagle |
 | Lieutenant Dorch; Ensemble | Roy Vitalis |
 | Lieutenant Franz Almasy | Guy Robertson |
-| Lieutenant Hauser | Ralph Slear |
 | Lieutenant Hauser; Ensemble | Ralph Slear |
 | Lieutenant Kaufman | Walter Meek |
-| Lieutenant Muller | Jack Lee |
 | Lieutenant Muller; Ensemble | Jack Lee |
-| Lieutenant Schantz | Victor Young |
 | Lieutenant Schantz; Ensemble | Victor Young |
 | Major Orloff | Arthur Geary |
 | Mitzi | Katherine Skidmore |
 | Nicoli | Samuel Krevoff |
 | Orderly | Gerald Moore |
 | Sacha Sachalow | Donald Burr |
-| Sergeant | Kenneth Paige |
 
 Roles are alphabetical; the source does not preserve billing order.
 

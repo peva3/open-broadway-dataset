@@ -170,13 +170,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Alice"
-      performer: "Nancy Johnston"
-      person_id: "83509"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ayah"
       performer: "Patricia Phillips"
       person_id: "87085"
@@ -334,13 +327,6 @@ people:
     - character: "Unnamed role"
       performer: "Priscilla Quinby"
       person_id: "pbp-priscillaquinby"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Mary Lennox [Alternate]"
-      performer: "Kimberly Mahon"
-      person_id: "63857"
       billing: null
       start: null
       end: null
@@ -2024,7 +2010,6 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| Alice | Nancy Johnston |
 | Alice; Mrs. Winthrop | Nancy Johnston |
 | Archibald Craven | Greg Zerkle |
 | Archibald Craven | Mandy Patinkin |
@@ -2048,7 +2033,6 @@ No pre-Broadway engagement recorded.
 | Mary Lennox | Daisy Eagan |
 | Mary Lennox | Kimberly Mahon |
 | Mary Lennox | Melody Kay |
-| Mary Lennox [Alternate] | Kimberly Mahon |
 | Mrs. Medlock | Barbara Rosenblat |
 | Performer | Bill Nolte |
 | Performer | Jane Seaman |

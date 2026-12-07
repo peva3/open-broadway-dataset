@@ -58,13 +58,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Jeff"
-      performer: "Herbert Ashton"
-      person_id: "46518"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Jimmie McGuire"
       performer: "Herbert Ashton Jr."
       person_id: "46519"
@@ -232,7 +225,6 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Betty Strange | Mary Wall |
 | Jack Harold | Harold Webster |
-| Jeff | Herbert Ashton |
 | Jeff; Jimmie McGuire | Herbert Ashton |
 | Jimmie McGuire | Herbert Ashton Jr. |
 | Marguerite Strange | Jane Marbury |

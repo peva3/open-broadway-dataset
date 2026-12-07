@@ -58,13 +58,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "M.P."
-      performer: "Ian Blackman"
-      person_id: "47899"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Second Nun"
       performer: "Jane Cecil"
       person_id: "52507"
@@ -107,13 +100,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "White Man"
-      performer: "Peter J Downing"
-      person_id: "89240"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Bunny Flingus"
       performer: "Stockard Channing"
       person_id: "101777"
@@ -152,13 +138,6 @@ people:
     - character: "Unnamed role"
       performer: "Patricia Clarkson"
       person_id: "86949"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "John Mahoney"
-      person_id: "58050"
       billing: null
       start: null
       end: null
@@ -949,16 +928,13 @@ No pre-Broadway engagement recorded.
 | El Dorado Bartender; White Man | Peter J Downing |
 | Head Nun | Patricia Falkenhain |
 | Little Nun | Ann Talman |
-| M.P. | Ian Blackman |
 | Ronnie Shaughnessy | Ben Stiller |
 | Second Nun | Jane Cecil |
 | Second Nun | Kathleen McKiernan |
 | Unnamed role | Christine Baranski |
 | Unnamed role | Jack Wallace |
-| Unnamed role | John Mahoney |
 | Unnamed role | Patricia Clarkson |
 | White Man | Brian Evers |
-| White Man | Peter J Downing |
 
 Roles are alphabetical; the source does not preserve billing order.
 

@@ -79,13 +79,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Vesey"
-      performer: "George R Taylor"
-      person_id: "39283"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Mr. Fitzgerald"
       performer: "Gerard Hayden"
       person_id: "40036"
@@ -335,7 +328,6 @@ No pre-Broadway engagement recorded.
 | Policeman | Mitchell Harris |
 | Priest; Vesey | George R Taylor |
 | Professor Mellett | J P Wilson |
-| Vesey | George R Taylor |
 | Waiter | Lawrence Hurdle |
 | Waiter | Lawrence M Hurdle |
 

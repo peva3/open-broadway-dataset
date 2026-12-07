@@ -135,13 +135,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Unnamed role"
-      performer: "Rita Wilson"
-      person_id: "93555"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Sidney Drexel"
       performer: "Jerry Adler"
       person_id: "54877"
@@ -903,7 +896,6 @@ No pre-Broadway engagement recorded.
 | Stewie Drexel | Lewis J Stadlen |
 | Unnamed role | Glenne Headly |
 | Unnamed role | Jason Alexander |
-| Unnamed role | Rita Wilson |
 
 Roles are alphabetical; the source does not preserve billing order.
 

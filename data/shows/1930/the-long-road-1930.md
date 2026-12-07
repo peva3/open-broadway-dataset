@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Bugler"
-      performer: "Arthur Nulens"
-      person_id: "7208"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Sergeant Maidvale"
       performer: "Arthur Porter"
       person_id: "7243"
@@ -54,13 +47,6 @@ people:
     - character: "Corporal Shorty Davis"
       performer: "Edgar Nelson"
       person_id: "26936"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Another Gassed Soldier"
-      performer: "Harold Clarke"
-      person_id: "43234"
       billing: null
       start: null
       end: null
@@ -156,13 +142,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Captain Dodd"
-      performer: "Ray Earles"
-      person_id: "91508"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Regimental Runner"
       performer: "Ronald Savery"
       person_id: "95808"
@@ -180,20 +159,6 @@ people:
     - character: "Signal Sergeant"
       performer: "Walter Munroe"
       person_id: "109217"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Walking Wounded"
-      performer: "Walter Owens"
-      person_id: "109238"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Walking Wounded"
-      performer: "William Edwards"
-      person_id: "110561"
       billing: null
       start: null
       end: null
@@ -359,12 +324,9 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | 2nd Lieut. Henry Dale | Kirk Ames |
 | Ambulance Sergeant | Harry Wallace |
-| Another Gassed Soldier | Harold Clarke |
 | Another Gassed Soldier; Walking Wounded | Harold Clarke |
 | Bess Thomas | Helen Brooks |
-| Bugler | Arthur Nulens |
 | Bugler; Walking Wounded | Arthur Nulens |
-| Captain Dodd | Ray Earles |
 | Captain Dodd; Walking Wounded | Ray Earles |
 | Captain Jack Beecher | Howard Miller |
 | Captain Wedgecombe | W Messenger Bellis |
@@ -381,8 +343,6 @@ No pre-Broadway engagement recorded.
 | Sergeant Maidvale | Arthur Porter |
 | Sergeant Spike Black | Claude Cooper |
 | Signal Sergeant | Walter Munroe |
-| Walking Wounded | Walter Owens |
-| Walking Wounded | William Edwards |
 | Walking Wounded | James Eakens |
 | Walking Wounded | James J Coyle |
 | Walking Wounded | Randall Fryer |

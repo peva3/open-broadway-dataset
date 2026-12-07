@@ -121,13 +121,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "The Hassid"
-      performer: "Jerry Matz"
-      person_id: "54983"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Yankel"
       performer: "Jon Rothstein"
       person_id: "59061"
@@ -662,7 +655,6 @@ No pre-Broadway engagement recorded.
 | Reed Player | David Hopkins |
 | Srulik | Avner Eisenberg |
 | The Dummy | Gordon Joseph Weiss |
-| The Hassid | Jerry Matz |
 | The Rich Man | Richard M Davidson |
 | Weiskopf | Donal Donnelly |
 | Yankel | Jon Rothstein |

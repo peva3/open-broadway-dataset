@@ -30,62 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Performer"
-      performer: "Barbara Eda Young"
-      person_id: "8204"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Garrett Morris"
-      person_id: "37636"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Joan Pringle"
-      person_id: "56009"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Joseph Mascolo"
-      person_id: "59824"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Philip Bosco"
-      person_id: "89670"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Ralph Drischell"
-      person_id: "91046"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Ray Fry"
-      person_id: "91512"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Robert Phalen"
-      person_id: "94663"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Blade; Indian"
       performer: "Paul Benjamin"
       person_id: "87454"
@@ -532,14 +476,6 @@ No pre-Broadway engagement recorded.
 | Indian | Muriel Miguel |
 | Indian; Spider Lady | Michael Levin |
 | Mickey Free | Don Plumley |
-| Performer | Garrett Morris |
-| Performer | Joan Pringle |
-| Performer | Joseph Mascolo |
-| Performer | Barbara Eda Young |
-| Performer | Philip Bosco |
-| Performer | Ralph Drischell |
-| Performer | Ray Fry |
-| Performer | Robert Phalen |
 | Young Man | Andy Robinson |
 
 Roles are alphabetical; the source does not preserve billing order.

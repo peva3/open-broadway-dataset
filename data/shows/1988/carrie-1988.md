@@ -44,23 +44,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble"
-      performer: "Catherine Coffey"
-      person_id: "15342"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Chris"
       performer: "Charlotte d'Amboise"
       person_id: "17405"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Christopher Solari"
-      person_id: "18154"
       billing: null
       start: null
       end: null
@@ -135,13 +121,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble"
-      performer: "Kevin Coyne"
-      person_id: "63621"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Miss Gardner"
       performer: "Lillias White"
       person_id: "67599"
@@ -163,30 +142,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble"
-      performer: "Mark Santoro"
-      person_id: "74789"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Swing Dancer"
       performer: "Mary Ann Lamb"
       person_id: "75541"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Mary Ann Oedy"
-      person_id: "75549"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Matthew Dickens"
-      person_id: "76681"
       billing: null
       start: null
       end: null
@@ -198,30 +156,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble"
-      performer: "Michelle Nelson"
-      person_id: "79437"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Michèle Du+Verney"
-      person_id: "79467"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Tommy"
       performer: "Paul Gyngell"
       person_id: "87658"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Rosemarie Jackson"
-      person_id: "96265"
       billing: null
       start: null
       end: null
@@ -236,13 +173,6 @@ people:
     - character: "Scott"
       performer: "Scott Wise"
       person_id: "99089"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Suzanne Maria Thomas"
-      person_id: "102362"
       billing: null
       start: null
       end: null
@@ -898,16 +828,6 @@ No pre-Broadway engagement recorded.
 | Chris | Charlotte d'Amboise |
 | Christopher | Christopher Solari |
 | David | David Danns |
-| Ensemble | Suzanne Maria Thomas |
-| Ensemble | Catherine Coffey |
-| Ensemble | Christopher Solari |
-| Ensemble | Kevin Coyne |
-| Ensemble | Mark Santoro |
-| Ensemble | Mary Ann Oedy |
-| Ensemble | Matthew Dickens |
-| Ensemble | Michelle Nelson |
-| Ensemble | Michèle Du+Verney |
-| Ensemble | Rosemarie Jackson |
 | Eric | Eric Gilliom |
 | Gary | Gary Co burn |
 | Jamie | Jamie Beth Chandler |

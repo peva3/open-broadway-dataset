@@ -31,27 +31,6 @@ venues:
 people:
   cast:
     - character: "Performer"
-      performer: "Barbara Montgomery"
-      person_id: "8331"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Frank Adu"
-      person_id: "35164"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Seret Scott"
-      person_id: "99276"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
       performer: "Trazana Beverley"
       person_id: "106111"
       billing: null
@@ -350,9 +329,6 @@ No pre-Broadway engagement recorded.
 | Jesus | Lowell Copeland |
 | Mama | Barbara Montgomery |
 | Performer | Trazana Beverley |
-| Performer | Frank Adu |
-| Performer | Barbara Montgomery |
-| Performer | Seret Scott |
 | Spectre | Frank Adu |
 | Spectre | Rosanna Carter |
 | Spectre | Diane Bivens |

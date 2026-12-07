@@ -86,13 +86,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Sonia"
-      performer: "Devra Kline"
-      person_id: "23212"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Guard"
       performer: "Dick Humphrey"
       person_id: "23478"
@@ -107,23 +100,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "First Commissar"
-      performer: "Edward Becker"
-      person_id: "27690"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Dancer"
       performer: "Estelle Aza"
       person_id: "31742"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Chief Commissar"
-      performer: "Forrest Green"
-      person_id: "34438"
       billing: null
       start: null
       end: null
@@ -138,13 +117,6 @@ people:
     - character: "Commissar Markovitch"
       performer: "George Tobias"
       person_id: "39484"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dancer"
-      performer: "Geraldine Delaney"
-      person_id: "39974"
       billing: null
       start: null
       end: null
@@ -187,13 +159,6 @@ people:
     - character: "Choreographer"
       performer: "Kenneth Chertok"
       person_id: "63311"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Assistant Director"
-      performer: "Lee Barry"
-      person_id: "65559"
       billing: null
       start: null
       end: null
@@ -275,23 +240,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Reporter"
-      performer: "Tony Gardell"
-      person_id: "105890"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Dancer"
       performer: "Verna Cain"
       person_id: "106967"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Hotel Doorman"
-      performer: "Walter Kelvin"
-      person_id: "109148"
       billing: null
       start: null
       end: null
@@ -320,13 +271,6 @@ people:
     - character: "First Commissar; Guard; Reporter"
       performer: "Edward Becker"
       person_id: "27690"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "M. Fabour; Movie Director"
-      performer: "Paul Best"
-      person_id: "87460"
       billing: null
       start: null
       end: null
@@ -872,12 +816,10 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Anna | Alexandra Moss |
-| Assistant Director | Lee Barry |
 | Assistant Director; Guard | Lee Barry |
 | Bibinski | David Opatoshu |
 | Bookstall Man | Louis Polacek |
 | Brankov | Leon Belasco |
-| Chief Commissar | Forrest Green |
 | Chief Commissar; Grisha | Forrest Green |
 | Choreographer | Kenneth Chertok |
 | Commissar Markovitch | George Tobias |
@@ -888,7 +830,6 @@ No pre-Broadway engagement recorded.
 | Dancer | Carol Stevens |
 | Dancer | Estelle Aza |
 | Dancer | George Foster |
-| Dancer | Geraldine Delaney |
 | Dancer | John Ray |
 | Dancer | Martin Allen |
 | Dancer | Barbara Bostock |
@@ -896,26 +837,21 @@ No pre-Broadway engagement recorded.
 | Dancer | Pat McBride |
 | Dancer; Flower Girl | Geraldine Delaney |
 | Dancer; Sonia | Devra Kline |
-| First Commissar | Edward Becker |
 | First Commissar; Guard; Reporter | Edward Becker |
 | French Comrade | Win Mayo |
 | French Comrade | Arthur Ulisse |
 | Guard | Dick Humphrey |
-| Hotel Doorman | Walter Kelvin |
 | Hotel Doorman; President of Politburo | Walter Kelvin |
 | Hotel Manager | Stanley Simmonds |
 | Ivanov | Henry Lascoe |
 | Janice Dayton | Gretchen Wyler |
 | M. Fabour/Movie Director | Paul Best |
-| M. Fabour; Movie Director | Paul Best |
 | Minister; Reporter | Tony Gardell |
 | Ninotchka | Hildegarde Neff |
 | Peter Ilyitch Boroff | Philip Sterling |
 | Pierre Bouchard | Marcel Hillaire |
-| Reporter | Tony Gardell |
 | Reporter | Arthur Rubin |
 | Saleslady | Ludi Claire |
-| Sonia | Devra Kline |
 | Steve Canfield | Don Ameche |
 | Unnamed role | Lawrence Brooks |
 | Vera | Julie Newmar |

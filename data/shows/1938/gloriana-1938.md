@@ -44,13 +44,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Performer"
-      performer: "Anthony Kemble Cooper"
-      person_id: "6194"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Spanish Grandee"
       performer: "Arthur Davison"
       person_id: "6946"
@@ -243,13 +236,6 @@ people:
     - character: "English Solider"
       performer: "Randolph Wade"
       person_id: "91342"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Robert Breen"
-      person_id: "93794"
       billing: null
       start: null
       end: null
@@ -485,8 +471,6 @@ No pre-Broadway engagement recorded.
 | Lady Mary | Celeste Holm |
 | Mountjoy | Leslie Denison |
 | Pater Mariana | Benedict McQuarrie |
-| Performer | Anthony Kemble Cooper |
-| Performer | Robert Breen |
 | Performer; Northumberland | Robert Breen |
 | Performer; Southampton | Anthony Kemble Cooper |
 | Philip of Spain | Harold Vermilyea |

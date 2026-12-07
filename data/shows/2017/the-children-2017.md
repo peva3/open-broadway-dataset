@@ -30,27 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Performer"
-      performer: "Deborah Findlay"
-      person_id: "22679"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Francesca Annis"
-      person_id: "34892"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Ron Cook"
-      person_id: "95608"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Rose"
       performer: "Francesca Annis"
       person_id: "34892"
@@ -517,9 +496,6 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Hazel | Deborah Findlay |
-| Performer | Deborah Findlay |
-| Performer | Francesca Annis |
-| Performer | Ron Cook |
 | Robin | Ron Cook |
 | Rose | Francesca Annis |
 

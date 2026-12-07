@@ -101,13 +101,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Major General Stanley"
-      performer: "Martyn Green"
-      person_id: "75436"
-      billing: null
-      start: null
-      end: null
-      note: null
   understudies: []
   swings: []
   standbys: []
@@ -267,7 +260,6 @@ No pre-Broadway engagement recorded.
 | Isabel | Enid Walsh |
 | Kate | Joan Gillingham |
 | Mabel | Helen Roberts |
-| Major General Stanley | Martyn Green |
 | Major-General Stanley | Martyn Green |
 | Ruth | Ella Halman |
 | Samuel | Richard Dunn |

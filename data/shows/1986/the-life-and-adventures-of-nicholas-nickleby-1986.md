@@ -30,51 +30,9 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Arthur Gride"
-      performer: "Alan David"
-      person_id: "1797"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Stable Boy"
-      performer: "Alan Gill"
-      person_id: "1825"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Tilda Price"
-      performer: "Alison Rose"
-      person_id: "3606"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Mr. Bane"
-      performer: "Allan Hendrick"
-      person_id: "3677"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Bolder"
-      performer: "Bryan Torfeh"
-      person_id: "13317"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Performer"
       performer: "Caroline Ryder"
       person_id: "14960"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "John Browdie"
-      performer: "Clive Wood"
-      person_id: "19192"
       billing: null
       start: null
       end: null
@@ -86,114 +44,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Newman Noggs"
-      performer: "David Collings"
-      person_id: "21628"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Mr. Wagstaff"
-      performer: "David Delve"
-      person_id: "21667"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Kate Nickleby"
-      performer: "DeNica Fairman"
-      person_id: "22534"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Milliner"
-      performer: "Eve Pearce"
-      person_id: "32777"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Mrs. Nickleby"
-      performer: "Frances Cuka"
-      person_id: "34583"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Brooker"
-      performer: "George Raistrick"
-      person_id: "39287"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Sir Matthew Pupker"
-      performer: "Hubert Rees"
-      person_id: "47618"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Married Woman"
-      performer: "Ian East"
-      person_id: "47910"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Milliner"
-      performer: "Jane Carr"
-      person_id: "52504"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Young Woman"
-      performer: "Jane Whittenshaw"
-      person_id: "52804"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Coates"
-      performer: "Jimmy Gardner"
-      person_id: "55659"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "William"
-      performer: "Jimmy Yuill"
-      person_id: "55723"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ralph Nickleby"
-      performer: "John Carlisle"
-      person_id: "57079"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Smike"
       performer: "John Lynch"
       person_id: "58011"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Miss Bravassa"
-      performer: "Karen Archer"
-      person_id: "61755"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Waitress"
-      performer: "Karen Lancaster"
-      person_id: "61802"
       billing: null
       start: null
       end: null
@@ -205,41 +58,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Mrs. Squeers"
-      performer: "Pat Keen"
-      person_id: "86814"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Tix"
-      performer: "Raymond Platt"
-      person_id: "91782"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Phib"
-      performer: "Rebecca Saire"
-      person_id: "91894"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Mr. Snawley"
-      performer: "Richard Simpson"
-      person_id: "93152"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dr. Lumbey"
-      performer: "Roderick Horn"
-      person_id: "95286"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Performer"
       performer: "Ruth Trouncer"
       person_id: "97454"
@@ -247,37 +65,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Mrs. Snevellicci"
-      performer: "Shirley King"
-      person_id: "99924"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Mr. Hetherington"
-      performer: "Simon Templeman"
-      person_id: "100307"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Performer"
       performer: "Stephen Finlay"
       person_id: "101261"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Colonel Chowser"
-      performer: "Timothy Kightley"
-      person_id: "105074"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Walter Bray"
-      performer: "Tony Jay"
-      person_id: "105908"
       billing: null
       start: null
       end: null
@@ -893,70 +683,40 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Alphonse; Babysitter; Belling; Frank Cheeryble; Milliner; Mr. Bane | Allan Hendrick |
 | Angry Fellow; Jackson; Lord Frederick Verisopht; Mr. Hetherington; Policeman | Simon Templeman |
-| Arthur Gride | Alan David |
 | Arthur Gride; Mobbs; Mr. Folair; Mr. Mantalini | Alan David |
 | Baby Kenwig; Fanny Squeers; Milliner; Miss Snevellicci; Peg Sliderskew | Jane Carr |
 | Baby Kenwig; Milliner; The Infant Phenomenon; Tilda Price | Alison Rose |
-| Bolder | Bryan Torfeh |
 | Bolder; Master Crummles; Mr. Pyke; Opera Singer; Policeman | Bryan Torfeh |
 | Box-Keeper; Coates; Flunkey; Mr. Fluggers; Old Lord; Tim Linkinwater | Jimmy Gardner |
-| Brooker | George Raistrick |
 | Brooker; Casino Proprietor; Coachman; Headwaiter; Irate Gentleman; Jennings; Mr. Kenwigs | George Raistrick |
 | Captain Adams; Mr. Pailey; Scaley; William; Young Wackford Squeers | Jimmy Yuill |
 | Charles Cheeryble; Colonel Chowser; Croupier; Flunkey; Mr. Lillyvick; Surgeon; Tomkins | Timothy Kightley |
-| Coates | Jimmy Gardner |
 | Cobbey; Kate Nickleby; Mrs. Curdle | DeNica Fairman |
-| Colonel Chowser | Timothy Kightley |
-| Dr. Lumbey | Roderick Horn |
 | Dr. Lumbey; Minister; Mr. Lenville; Opera Singer; Pugstyles; Umpire | Roderick Horn |
 | Furious Man; Mr. Squeers; Mr. Wagstaff | David Delve |
 | George; Graymarsh; Keeper; Mr. Bonney; Stable Boy; Waiter; Westwood | Alan Gill |
 | Guard; Married Woman; Milliner; Mr. Crowl; Roberts | Ian East |
 | Hannah; Milliner; Miss Belvawney; Morleena Kenwigs; Snawley Major; Waiter; Young Fiancée; Young Woman | Jane Whittenshaw |
 | Hawk's Rival; Newman Noggs | David Collings |
-| John Browdie | Clive Wood |
 | John Browdie; Sir Mulberry Hawk | Clive Wood |
-| Kate Nickleby | DeNica Fairman |
 | Lady From Downstairs; Milliner; Miss La Creevy; Mrs. Grudden | Eve Pearce |
 | Landlord; Married Woman; Milliner; Mr. Blightey; Mr. Cutler; Mr. Snawley; Mr. Snobb | Richard Simpson |
 | Madame Mantalini; Miss Bravassa; Mrs. Cutler; Mrs. Snawley; Mrs. Wititterley; Nurse; Sprouter | Karen Archer |
 | Madeline Bray; Miss Ledrock; Mrs. Kenwigs' Sister; Phib; Rich Lady; Waitress | Rebecca Saire |
-| Married Woman | Ian East |
 | Married Woman; Master Percy Crummles; Milliner; Mr. Pluck; Snawley Minor; The Man Next Door; Tix | Raymond Platt |
-| Milliner | Eve Pearce |
-| Milliner | Jane Carr |
 | Milliner; Miss Henrietta Petowker; Opera Singer; Pitcher; Waitress | Karen Lancaster |
-| Miss Bravassa | Karen Archer |
 | Miss Green; Miss Knag; Mrs. Nickleby; Peters | Frances Cuka |
-| Mr. Bane | Allan Hendrick |
 | Mr. Curdle; Mr. Wititterley; Ned Cheeryble; Sir Matthew Pupker | Hubert Rees |
-| Mr. Hetherington | Simon Templeman |
-| Mr. Snawley | Richard Simpson |
 | Mr. Snevellicci; Ralph Nickleby | John Carlisle |
 | Mr. Vincent Crummles; Walter Bray | Tony Jay |
-| Mr. Wagstaff | David Delve |
 | Mrs. Crummles; Mrs. Squeers; Stout Lady | Pat Keen |
 | Mrs. Kenwigs; Mrs. Lenville; Mrs. Snevellicci; Rich Lady | Shirley King |
-| Mrs. Nickleby | Frances Cuka |
-| Mrs. Snevellicci | Shirley King |
-| Mrs. Squeers | Pat Keen |
-| Newman Noggs | David Collings |
 | Nicholas Nickleby | Michael Siberry |
 | Performer | Stephen Finlay |
 | Performer | Caroline Ryder |
 | Performer | Colin Campbell |
 | Performer | Ruth Trouncer |
-| Phib | Rebecca Saire |
-| Ralph Nickleby | John Carlisle |
-| Sir Matthew Pupker | Hubert Rees |
 | Smike | John Lynch |
-| Stable Boy | Alan Gill |
-| Tilda Price | Alison Rose |
-| Tix | Raymond Platt |
-| Waitress | Karen Lancaster |
-| Walter Bray | Tony Jay |
-| William | Jimmy Yuill |
-| Young Woman | Jane Whittenshaw |
 
 Roles are alphabetical; the source does not preserve billing order.
 

@@ -31,13 +31,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Baker"
-      performer: "Barry J Tarallo"
-      person_id: "8544"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Gad/Baker"
       performer: "Barry Tarallo"
       person_id: "8598"
@@ -129,13 +122,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Simeon"
-      performer: "Kenneth Bryan"
-      person_id: "63298"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Women's Chorus"
       performer: "Lauren Goler"
       person_id: "65070"
@@ -167,13 +153,6 @@ people:
     - character: "Benjamin"
       performer: "Philip Carrubba"
       person_id: "89683"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Mrs. Potiphar"
-      performer: "Randon Lo"
-      person_id: "91344"
       billing: null
       start: null
       end: null
@@ -213,23 +192,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ishmaelite"
-      performer: "Tom Carder"
-      person_id: "105322"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Unnamed role"
       performer: "David Cassidy"
       person_id: "21607"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Doug Voet"
-      person_id: "25619"
       billing: null
       start: null
       end: null
@@ -1434,7 +1399,6 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Asher | David Asher |
-| Baker | Barry J Tarallo |
 | Baker; Gad | Barry J Tarallo |
 | Benjamin | Philip Carrubba |
 | Butler; Simeon | Kenneth Bryan |
@@ -1447,7 +1411,6 @@ No pre-Broadway engagement recorded.
 | Chorus Woman | Renée Warren |
 | Dan | James Rich |
 | Gad/Baker | Barry Tarallo |
-| Ishmaelite | Tom Carder |
 | Ishmaelite; Pharaoh | Tom Carder |
 | Ishmaelite; Potiphar | David Ardao |
 | Issachar | Peter Kapetan |
@@ -1457,16 +1420,13 @@ No pre-Broadway engagement recorded.
 | Judah | Stephen Hope |
 | Levi | Steve McNaughton |
 | lssachar | Peter Kapetan |
-| Mrs. Potiphar | Randon Lo |
 | Mrs. Potiphar; Chorus Woman | Randon Lo |
 | Napthali | Charlie Serrano |
 | Narrator | Laurie Beechman |
 | Performer | John Ganzer |
 | Performer | Rosalyn Rahn |
 | Reuben | Robert Hyman |
-| Simeon | Kenneth Bryan |
 | Unnamed role | David Cassidy |
-| Unnamed role | Doug Voet |
 | Unnamed role | Allen Fawcett |
 | Unnamed role | Peter Samuel |
 | Unnamed role | Sharon Catherine Brown |

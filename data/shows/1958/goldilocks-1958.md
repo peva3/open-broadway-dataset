@@ -107,13 +107,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Singer"
-      performer: "Gene Varrone"
-      person_id: "38047"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Dancer"
       performer: "George Jack"
       person_id: "38934"
@@ -275,13 +268,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Andy"
-      performer: "Richard Armbruster"
-      person_id: "92478"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Singer"
       performer: "Rita Noble"
       person_id: "93516"
@@ -320,13 +306,6 @@ people:
     - character: "Singer"
       performer: "Sadie McCollum"
       person_id: "97781"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Singer"
-      performer: "Sam Greene"
-      person_id: "98093"
       billing: null
       start: null
       end: null
@@ -869,7 +848,6 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| Andy | Richard Armbruster |
 | Andy; Singer | Richard Armbruster |
 | Bessie | Margaret Hamilton |
 | Chauffeur | Samye Van |
@@ -910,7 +888,6 @@ No pre-Broadway engagement recorded.
 | Singer | Suzanne Stahl |
 | Singer | Del Anderson |
 | Singer | Evelyn Taylor |
-| Singer | Gene Varrone |
 | Singer | Jane Carlyle |
 | Singer | Jeanne Grant |
 | Singer | John Carter |
@@ -919,7 +896,6 @@ No pre-Broadway engagement recorded.
 | Singer | Rita Noble |
 | Singer | Rufus Smith |
 | Singer | Sadie McCollum |
-| Singer | Sam Greene |
 
 Roles are alphabetical; the source does not preserve billing order.
 

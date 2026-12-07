@@ -30,48 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Performer"
-      performer: "Alicia Silverstone"
-      person_id: "3541"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Ari Graynor"
-      person_id: "6512"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Cheyenne Jackson"
-      person_id: "17582"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Daniel Breaker"
-      person_id: "20869"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Henry Winkler"
-      person_id: "46463"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Jenni Barber"
-      person_id: "54427"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Mandrew"
       performer: "Cheyenne Jackson"
       person_id: "17582"
@@ -559,12 +517,6 @@ No pre-Broadway engagement recorded.
 | Lee | Daniel Breaker |
 | Mandrew | Cheyenne Jackson |
 | Peeps | Ari Graynor |
-| Performer | Cheyenne Jackson |
-| Performer | Daniel Breaker |
-| Performer | Alicia Silverstone |
-| Performer | Henry Winkler |
-| Performer | Jenni Barber |
-| Performer | Ari Graynor |
 | Sara | Alicia Silverstone |
 | Sundown LeMay | Jenni Barber |
 

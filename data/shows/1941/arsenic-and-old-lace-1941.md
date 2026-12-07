@@ -156,13 +156,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Elaine Harper; Elaine Harper"
-      performer: "Helen Brooks"
-      person_id: "45034"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Unnamed role"
       performer: "Margaret Joyce"
       person_id: "72485"
@@ -450,7 +443,6 @@ No pre-Broadway engagement recorded.
 | Abby Brewster | Josephine Hull |
 | Dr. Einstein | Edgar Stehli |
 | Elaine Harper | Helen Brooks |
-| Elaine Harper; Elaine Harper | Helen Brooks |
 | Jonathan Brewster | Boris Karloff |
 | Lieutenant Rooney | Victor Sutherland |
 | Martha Brewster | Jean Adair |

@@ -93,13 +93,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ali"
-      performer: "Charles Braswell"
-      person_id: "16004"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble"
       performer: "Cheryl Kilgren"
       person_id: "17504"
@@ -285,13 +278,6 @@ people:
     - character: "Nancy Foyle"
       performer: "Patricia Harty"
       person_id: "87005"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Patti Mariano"
-      person_id: "87356"
       billing: null
       start: null
       end: null
@@ -719,7 +705,6 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| Ali | Charles Braswell |
 | Ali; Joe | Charles Braswell |
 | Alvin Lush | Paul O'Keefe |
 | Arab, Italian, passenger, steward and child | Dan Siretta |
@@ -751,7 +736,6 @@ No pre-Broadway engagement recorded.
 | Ensemble | Mary Ellen O'Keefe |
 | Ensemble | Nancy Lynch |
 | Ensemble | Pat Ferrier |
-| Ensemble | Patti Mariano |
 | Ensemble | Paul Gross |
 | Ensemble | S Curtis Hood |
 | Ensemble | Anne Fraser |

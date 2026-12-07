@@ -38,20 +38,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Lumberman"
-      performer: "Clark Sterling"
-      person_id: "18731"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Indian"
-      performer: "Conley Schnaterbeck"
-      person_id: "19428"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Gideon"
       performer: "Craig Peralta"
       person_id: "19985"
@@ -62,13 +48,6 @@ people:
     - character: "Benjamin"
       performer: "D Scot Davidge"
       person_id: "20371"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Townsperson"
-      performer: "David Pavlovsky"
-      person_id: "22128"
       billing: null
       start: null
       end: null
@@ -87,58 +66,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Lumberman"
-      performer: "Don Steffy"
-      person_id: "24110"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Townsperson"
-      performer: "Fred Curt"
-      person_id: "36366"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Townsperson"
-      performer: "Gary Moss"
-      person_id: "37748"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Townsperson"
-      performer: "Gino Gaudio"
-      person_id: "40643"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Preacher"
-      performer: "Jack Ritschel"
-      person_id: "50606"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Townsperson"
-      performer: "James Horvath"
-      person_id: "51664"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Liza"
       performer: "Jan Mussetter"
       person_id: "52421"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Townsperson"
-      performer: "Jeanne Bates"
-      person_id: "53932"
       billing: null
       start: null
       end: null
@@ -153,13 +83,6 @@ people:
     - character: "Ephraim"
       performer: "Jeffrey Reynolds"
       person_id: "54337"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Townsperson"
-      performer: "Kevin McCready"
-      person_id: "63679"
       billing: null
       start: null
       end: null
@@ -188,20 +111,6 @@ people:
     - character: "Performer"
       performer: "Mark McKerracher"
       person_id: "74725"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Mrs. Perkins"
-      performer: "Marykatherine Somers"
-      person_id: "76392"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dorcas' sister"
-      performer: "Marylou Hume"
-      person_id: "76401"
       billing: null
       start: null
       end: null
@@ -818,19 +727,15 @@ No pre-Broadway engagement recorded.
 | Carl; Lumberman; Townsperson | Don Steffy |
 | Daniel | Jeff Calhoun |
 | Dorcas | Manette LaChance |
-| Dorcas' sister | Marylou Hume |
 | Dorcas' sister; Townsperson | Marylou Hume |
 | Ephraim | Jeffrey Reynolds |
 | Frank | Michael Ragan |
 | Gideon | Craig Peralta |
-| Indian | Conley Schnaterbeck |
 | Indian; Townsperson | Conley Schnaterbeck |
 | Jeb; Lumberman; Townsperson | Russell Garrett |
 | Joel; Lumberman; Townsperson | Clark Sterling |
 | Liza | Jan Mussetter |
 | Luke; Lumberman; Townsperson | James Horvath |
-| Lumberman | Clark Sterling |
-| Lumberman | Don Steffy |
 | Lumberman | Russell Giesenschlag |
 | Lumberman; Matt; Townsperson | Gary Moss |
 | Lumberman; Townsperson; Zeke | Kevin McCready |
@@ -839,11 +744,9 @@ No pre-Broadway engagement recorded.
 | Mr. Bixby; Townsperson | Fred Curt |
 | Mr. Perkins; Townsperson | Gino Gaudio |
 | Mrs. Bixby; Townsperson | Jeanne Bates |
-| Mrs. Perkins | Marykatherine Somers |
 | Mrs. Perkins; Townsperson | Marykatherine Somers |
 | Performer | Veronica Page |
 | Performer | Mark McKerracher |
-| Preacher | Jack Ritschel |
 | Preacher; Townsperson | Jack Ritschel |
 | Ruth | Sha Newman |
 | Sarah | Linda Hoxit |
@@ -851,13 +754,6 @@ No pre-Broadway engagement recorded.
 | Townsboy; Townsperson | David Pavlovsky |
 | Townsperson | Stephanie Stromer |
 | Townsperson | Cheryl Crandall |
-| Townsperson | David Pavlovsky |
-| Townsperson | Fred Curt |
-| Townsperson | Gary Moss |
-| Townsperson | Gino Gaudio |
-| Townsperson | James Horvath |
-| Townsperson | Jeanne Bates |
-| Townsperson | Kevin McCready |
 | Townsperson | Sam Singhaus |
 
 Roles are alphabetical; the source does not preserve billing order.

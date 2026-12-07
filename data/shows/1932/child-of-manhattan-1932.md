@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Doctor"
-      performer: "Alexander Campbell"
-      person_id: "2593"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Nurse"
       performer: "Alice John"
       person_id: "3322"
@@ -385,7 +378,6 @@ No pre-Broadway engagement recorded.
 | Clifford | Charles Cromer |
 | Constance | Joan Hamilton |
 | Cootch Dancer | Mercia Marquez |
-| Doctor | Alexander Campbell |
 | Eggleston | Joseph H Roeder |
 | Flo | Judy Abbot |
 | Gladys | Mary Orr |

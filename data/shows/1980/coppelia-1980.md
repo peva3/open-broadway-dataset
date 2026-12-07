@@ -72,41 +72,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Franz [Alternate]"
-      performer: "Denys Ganio"
-      person_id: "23103"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Franz [Alternate]"
-      performer: "Jean Charles Gil"
-      person_id: "53817"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Swanilda [Alternate]"
-      performer: "Karen Kain"
-      person_id: "61795"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Swanilda [Alternate]"
-      performer: "Dominique Khalfouni"
-      person_id: "23888"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Franz [Alternate]"
-      performer: "Peter Schaufuss"
-      person_id: "89420"
-      billing: null
-      start: null
-      end: null
-      note: null
   understudies: []
   swings: []
   standbys: []
@@ -216,13 +181,8 @@ No pre-Broadway engagement recorded.
 | Franz | Denys Ganio |
 | Franz | Jean Charles Gil |
 | Franz | Peter Schaufuss |
-| Franz [Alternate] | Denys Ganio |
-| Franz [Alternate] | Jean Charles Gil |
-| Franz [Alternate] | Peter Schaufuss |
 | Swanilda | Dominique Khalfouni |
 | Swanilda | Karen Kain |
-| Swanilda [Alternate] | Dominique Khalfouni |
-| Swanilda [Alternate] | Karen Kain |
 
 Roles are alphabetical; the source does not preserve billing order.
 

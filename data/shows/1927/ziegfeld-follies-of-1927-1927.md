@@ -926,23 +926,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Performer; Performer"
-      performer: "Virginia Roberts"
-      person_id: "108007"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Performer"
       performer: "Dorothy E Ryan"
       person_id: "25053"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer; Performer"
-      performer: "Wanda Stevenson"
-      person_id: "109412"
       billing: null
       start: null
       end: null
@@ -1301,8 +1287,6 @@ No pre-Broadway engagement recorded.
 | Performer | Fairchild &amp; Rainger |
 | Performer | Helen Hayes |
 | Performer | Mixi |
-| Performer; Performer | Virginia Roberts |
-| Performer; Performer | Wanda Stevenson |
 | Unnamed role | Gladys Young |
 
 Roles are alphabetical; the source does not preserve billing order.

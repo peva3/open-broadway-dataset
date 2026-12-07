@@ -31,13 +31,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Specialist's Assistant"
-      performer: "Alice Ripley"
-      person_id: "3444"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Cousin Kevin"
       performer: "Anthony Barrile"
       person_id: "6125"
@@ -48,13 +41,6 @@ people:
     - character: "Tommy"
       performer: "Ari Vernon"
       person_id: "6518"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Bill Buell"
-      person_id: "11058"
       billing: null
       start: null
       end: null
@@ -80,30 +66,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "2nd Pinball Lad"
-      performer: "Christian Hoff"
-      person_id: "17823"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Tommy, Age 4"
       performer: "Crysta Macalush"
       person_id: "20068"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Local Lad"
-      performer: "Donnie Kehr"
-      person_id: "24494"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Minister's Wife"
-      performer: "Jody Gelb"
-      person_id: "56203"
       billing: null
       start: null
       end: null
@@ -115,20 +80,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Lover"
-      performer: "Lee Morgan"
-      person_id: "65683"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Lisa Leguillou"
-      person_id: "68013"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Mrs. Walker"
       performer: "Marcia Mitzman+Gaven"
       person_id: "72178"
@@ -136,51 +87,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Maria Calabrese"
-      person_id: "73060"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Security Guard"
-      performer: "Michael Arnold"
-      person_id: "78423"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Tommy"
       performer: "Michael Cerveris"
       person_id: "78530"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Hawker"
-      performer: "Michael McElroy"
-      person_id: "78963"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Norm Lewis"
-      person_id: "85263"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Local Lass"
-      performer: "Pam Klinger"
-      person_id: "86596"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Paul Dobie"
-      person_id: "87560"
       billing: null
       start: null
       end: null
@@ -206,13 +115,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Local Lad"
-      performer: "Timothy Warmen"
-      person_id: "105114"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Performer"
       performer: "Todd Hunter"
       person_id: "105232"
@@ -220,23 +122,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Kevin's Father"
-      performer: "Tom Flynn"
-      person_id: "105392"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Performer"
       performer: "Tracey Langran"
       person_id: "106047"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Tracy Nicole Chapman"
-      person_id: "106083"
       billing: null
       start: null
       end: null
@@ -255,13 +143,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Tommy, Age 4 [Alternate]"
-      performer: "Crysta Macalush"
-      person_id: "20068"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Unnamed role"
       performer: "Emily Hart"
       person_id: "pbp-emilyhart"
@@ -272,13 +153,6 @@ people:
     - character: "Unnamed role"
       performer: "Kimberly Hannon"
       person_id: "pbp-kimberlyhannon"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Tommy, Age 4 [Alternate]"
-      performer: "Carly Jane Steinborn"
-      person_id: "14579"
       billing: null
       start: null
       end: null
@@ -2397,18 +2271,11 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | 1st Pinball Lad; Allied Solder #1; Ensemble; Local Lad; Security Guard | Donnie Kehr |
-| 2nd Pinball Lad | Christian Hoff |
 | 2nd Pinball Lad; Ensemble; Local Lad; Security Guard | Christian Hoff |
 | Allied Solder #2; Ensemble; Local Lad; Security Guard | Michael Arnold |
 | Captain Walker | Jonathan Dokuchitz |
 | Cousin Kevin | Anthony Barrile |
 | D.J.; Ensemble; Judge; Kevin's Father; News Vendor | Tom Flynn |
-| Ensemble | Tracy Nicole Chapman |
-| Ensemble | Bill Buell |
-| Ensemble | Lisa Leguillou |
-| Ensemble | Norm Lewis |
-| Ensemble/Other Roles | Maria Calabrese |
-| Ensemble/Other Roles | Paul Dobie |
 | Ensemble; Harmonica Player; Lover | Lee Morgan |
 | Ensemble; Hawker; Local Lad; Officer #1; Security Guard | Michael McElroy |
 | Ensemble; Kevin's Mother; Local Lass | Maria Calabrese |
@@ -2422,13 +2289,6 @@ No pre-Broadway engagement recorded.
 | Ensemble; Minister's Wife | Jody Gelb |
 | Ensemble; Minister; Mr. Simpson | Bill Buell |
 | Ensemble; Specialist | Norm Lewis |
-| Hawker | Michael McElroy |
-| Kevin's Father | Tom Flynn |
-| Local Lad | Timothy Warmen |
-| Local Lad | Donnie Kehr |
-| Local Lass | Pam Klinger |
-| Lover | Lee Morgan |
-| Minister's Wife | Jody Gelb |
 | Mrs. Walker | Marcia Mitzman+Gaven |
 | Mrs. Walker | Marcia Mitzman |
 | Performer | Todd Hunter |
@@ -2436,8 +2296,6 @@ No pre-Broadway engagement recorded.
 | Performer | Victoria Lecta Cave |
 | Performer | Romain Frugé |
 | Sally Simpson | Sherie Scott |
-| Security Guard | Michael Arnold |
-| Specialist's Assistant | Alice Ripley |
 | The Gypsy | Cheryl Freeman |
 | Tommy | Ari Vernon |
 | Tommy | Michael Cerveris |
@@ -2445,8 +2303,6 @@ No pre-Broadway engagement recorded.
 | Tommy, Age 10 | Buddy Smith |
 | Tommy, Age 4 | Carly Jane Steinborn |
 | Tommy, Age 4 | Crysta Macalush |
-| Tommy, Age 4 [Alternate] | Carly Jane Steinborn |
-| Tommy, Age 4 [Alternate] | Crysta Macalush |
 | Uncle Ernie | Paul Kandel |
 | Unnamed role | Christy Tarr |
 | Unnamed role | J Mark McVey |

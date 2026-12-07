@@ -219,13 +219,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Bowman Witherspoon"
-      performer: "G Albert Smith"
-      person_id: "37259"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Peter Whitfield"
       performer: "Douglass Watson"
       person_id: "25774"
@@ -490,7 +483,6 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Antoinette | Bethel Leslie |
 | Bowman WiTherspoon | G Albert Smith |
-| Bowman Witherspoon | G Albert Smith |
 | Cassie | Georgia Burke |
 | Child | Irene Treadwill |
 | Child | Patsy Carol |

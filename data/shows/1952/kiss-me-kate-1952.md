@@ -38,13 +38,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Hortensio (Second Suitor)"
-      performer: "Alfred Homan"
-      person_id: "2975"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble"
       performer: "Bill Harris"
       person_id: "11144"
@@ -115,13 +108,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble"
-      performer: "Emory Bass"
-      person_id: "30985"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Specialty Dancer"
       performer: "Ernest Brown"
       person_id: "31457"
@@ -174,13 +160,6 @@ people:
     - character: "Lilli Vanessi / Katharine"
       performer: "Holly Harris"
       person_id: "47148"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Haberdasher"
-      performer: "Jan Kovac"
-      person_id: "52403"
       billing: null
       start: null
       end: null
@@ -265,13 +244,6 @@ people:
     - character: "Ensemble"
       performer: "Marilyn Hanson"
       person_id: "73840"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Cab Driver"
-      performer: "Max Hart"
-      person_id: "77344"
       billing: null
       start: null
       end: null
@@ -590,7 +562,6 @@ No pre-Broadway engagement recorded.
 | 1st Man | Hank Henry |
 | 2d Man | Sparky Kaye |
 | Bill Calhoun / Lucentio | Frank Derbas |
-| Cab Driver | Max Hart |
 | Cab Driver; Ensemble | Max Hart |
 | Ensemble | Sylvia Chaney |
 | Ensemble | Bill Harris |
@@ -601,7 +572,6 @@ No pre-Broadway engagement recorded.
 | Ensemble | Albertina Horstmann |
 | Ensemble | Doris Atkinson |
 | Ensemble | Edward Whitman |
-| Ensemble | Emory Bass |
 | Ensemble | Esta Beck |
 | Ensemble | Florence Miller |
 | Ensemble | Frank Green |
@@ -624,11 +594,9 @@ No pre-Broadway engagement recorded.
 | Fred Graham / Petruchio | Robert Wright |
 | Fred Graham / Petruchio | "ii" Robert Wright |
 | Gremio (First Suitor) | Jim Howard |
-| Haberdasher | Jan Kovac |
 | Harrison Howell | Lionel Ince |
 | Harry Trevor / Baptista | Nat Burns |
 | Hattie | Lillyan Brown |
-| Hortensio (Second Suitor) | Alfred Homan |
 | Lilli Vanessi / Katharine | Holly Harris |
 | Lois Lane / Bianca | Marilyn Day |
 | Paul | Bobby Johnson |

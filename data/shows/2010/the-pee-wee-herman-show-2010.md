@@ -58,13 +58,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Bear"
-      performer: "Drew Powell"
-      person_id: "25830"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Puppeteer"
       performer: "Eric Novak"
       person_id: "31219"
@@ -108,20 +101,6 @@ people:
       end: null
       note: null
     - character: "Voice"
-      performer: "Josh Meyers"
-      person_id: "60316"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "King of Cartoons"
-      performer: "Lance Roberts"
-      person_id: "64562"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Voice"
       performer: "Lexy Fridell"
       person_id: "67091"
       billing: null
@@ -159,20 +138,6 @@ people:
     - character: "Cowboy Curtis"
       performer: "Phil LaMarr"
       person_id: "89591"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Pee-Wee Herman"
-      performer: "Paul Reubens"
-      person_id: "87937"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Voice [Chairy, Magic Screen, Ginger, Fish, Flowers]"
-      performer: "Lexy Fridell"
-      person_id: "67091"
       billing: null
       start: null
       end: null
@@ -770,18 +735,15 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| Bear | Drew Powell |
 | Bear; Voice [Mr. Window, Randy, Flowers] | Drew Powell |
 | Cowboy Curtis | Phil LaMarr |
 | Firefighter; Voice [Conky, Clocky, Fish, Randy, Shamwow] | Josh Meyers |
 | Jambi the Genie | John Paragon |
 | Jambi; Voice [Pterri] | John Paragon |
-| King of Cartoons | Lance Roberts |
 | King of Cartoons; Voice [Globey, Mr. Knucklehead, Flowers] | Lance Roberts |
 | Mailman Mike | John Moody |
 | Miss Yvonne | Lynne Marie Stewart |
 | Pee-wee Herman | Paul Reubens |
-| Pee-Wee Herman | Paul Reubens |
 | Puppeteer | Chris de+Ville |
 | Puppeteer | Eric Novak |
 | Puppeteer | Amanda Villalobos |
@@ -794,9 +756,7 @@ No pre-Broadway engagement recorded.
 | Sergio | Jesse Garcia |
 | Sergio the Handyman | Jesse Garcia |
 | Voice | Ceasar Samayoa |
-| Voice | Josh Meyers |
 | Voice | Lexy Fridell |
-| Voice [Chairy, Magic Screen, Ginger, Fish, Flowers] | Lexy Fridell |
 
 Roles are alphabetical; the source does not preserve billing order.
 

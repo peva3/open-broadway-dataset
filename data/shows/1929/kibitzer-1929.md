@@ -100,13 +100,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "An Officer"
-      performer: "George Spelvin"
-      person_id: "39424"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Customer"
       performer: "George Spelvin Jr."
       person_id: "39425"
@@ -406,7 +399,6 @@ No pre-Broadway engagement recorded.
 | 2nd Neighbor | Beatrice Bayard |
 | A Barometer Salesman | Travis "Weather"  Hoke |
 | A Butcher | Fred M Mitchell |
-| An Officer | George Spelvin |
 | Bill Livingston | Nelan H Jaap |
 | Briggs | Samuel T Godfrey |
 | Customer | George Spelvin Jr. |

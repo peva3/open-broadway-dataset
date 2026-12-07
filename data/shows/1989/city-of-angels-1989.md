@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Yamato"
-      performer: "Alvin Lum"
-      person_id: "4103"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Member of The Angel City 4"
       performer: "Amy Jane London"
       person_id: "4380"
@@ -44,44 +37,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Margaret"
-      performer: "Carolee Carmello"
-      person_id: "14884"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Performer"
       performer: "Chrissy Faith"
       person_id: "17795"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Carla Haywood"
-      performer: "Dee Hoty"
-      person_id: "22768"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Peter Kingsley"
-      performer: "Doug Tompos"
-      person_id: "25617"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Hairdresser"
-      performer: "Eleanor Glockner"
-      person_id: "29054"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Shoeshine"
-      performer: "Evan Thompson"
-      person_id: "32733"
       billing: null
       start: null
       end: null
@@ -100,13 +58,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Big Six"
-      performer: "Herschel Sparber"
-      person_id: "46894"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Member of The Angel City 4"
       performer: "Jackie Presti"
       person_id: "50830"
@@ -121,37 +72,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Dr. Mandril"
-      performer: "James Cahill"
-      person_id: "51301"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Del Dacosta"
-      performer: "James Hindman"
-      person_id: "51652"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Stone"
       performer: "James Naughton"
       person_id: "51959"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Gabby"
-      performer: "Kay McClelland"
-      person_id: "62860"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Werner Kriegler"
-      performer: "Keith Perry"
-      person_id: "63011"
       billing: null
       start: null
       end: null
@@ -170,51 +93,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Avril Raines"
-      performer: "Rachel York"
-      person_id: "90887"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Oolie"
-      performer: "Randy Graff"
-      person_id: "91366"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Studio Cop"
-      performer: "Raymond Xifo"
-      person_id: "91825"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Irwin S. Irving"
-      performer: "René Auberjonois"
-      person_id: "92259"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Jimmy Powers"
       performer: "Scott Waara"
       person_id: "99076"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Munoz"
-      performer: "Shawn Elliott"
-      person_id: "99587"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Orderly"
-      performer: "Tom Galantich"
-      person_id: "105397"
       billing: null
       start: null
       end: null
@@ -264,13 +145,6 @@ people:
     - character: "Unnamed role"
       performer: "Susan Terry"
       person_id: "102207"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Carolee Carmello"
-      person_id: "14884"
       billing: null
       start: null
       end: null
@@ -2284,50 +2158,34 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Alaura Kingsley; Carla Haywood | Dee Hoty |
 | Anna; Hairdresser; Margie | Eleanor Glockner |
-| Avril Raines | Rachel York |
 | Avril Raines; Mallory Kingsley | Rachel York |
 | Barber; Dr. Mandril | James Cahill |
-| Big Six | Herschel Sparber |
 | Big Six; Studio Cop | Herschel Sparber |
 | Bobbi; Gabby | Kay McClelland |
 | Bootsie | Jacquey Maltby |
 | Buddy Fidler; Irwin S. Irving | René Auberjonois |
-| Carla Haywood | Dee Hoty |
 | Cinematographer; Yamato | Alvin Lum |
 | Commissioner Gaines; Shoeshine | Evan Thompson |
-| Del Dacosta | James Hindman |
 | Del Dacosta; Mahoney; Orderly | James Hindman |
 | Donna; Oolie | Randy Graff |
-| Dr. Mandril | James Cahill |
-| Gabby | Kay McClelland |
 | Gene; Officer Pasco; Orderly | Tom Galantich |
 | Gerald Pierce; Peter Kingsley | Doug Tompos |
-| Hairdresser | Eleanor Glockner |
-| Irwin S. Irving | René Auberjonois |
 | Jimmy Powers | Scott Waara |
 | Luther Kingsley; Werner Kriegler | Keith Perry |
-| Margaret | Carolee Carmello |
 | Margaret; Stand-In | Carolee Carmello |
 | Member of The Angel City 4 | Gary Kahn |
 | Member of The Angel City 4 | Amy Jane London |
 | Member of The Angel City 4 | Jackie Presti |
 | Member of The Angel City 4 | Peter Davis |
-| Munoz | Shawn Elliott |
 | Munoz; Pancho Vargas | Shawn Elliott |
-| Oolie | Randy Graff |
-| Orderly | Tom Galantich |
 | Performer | Chrissy Faith |
 | Performer | Marcus Neville |
-| Peter Kingsley | Doug Tompos |
-| Shoeshine | Evan Thompson |
 | Sonny; Studio Cop | Raymond Xifo |
 | Stine | Gregg Edelman |
 | Stone | James Naughton |
-| Studio Cop | Raymond Xifo |
 | Unnamed role | Susan Terry |
 | Unnamed role | Tom Wopat |
 | Unnamed role | Bob Walton |
-| Unnamed role | Carolee Carmello |
 | Unnamed role | Christopher Wynkoop |
 | Unnamed role | Donna Bullock |
 | Unnamed role | Elizabeth Ward Land |
@@ -2343,8 +2201,6 @@ No pre-Broadway engagement recorded.
 | Unnamed role | Richard Kline |
 | Unnamed role | Sal Viviano |
 | Unnamed role | Steven Weisbart |
-| Werner Kriegler | Keith Perry |
-| Yamato | Alvin Lum |
 
 Roles are alphabetical; the source does not preserve billing order.
 

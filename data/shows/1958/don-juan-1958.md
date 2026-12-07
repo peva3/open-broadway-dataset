@@ -44,13 +44,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Gusman"
-      performer: "Georges Riquier"
-      person_id: "39665"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Don Luis"
       performer: "Georges Wilson"
       person_id: "39672"
@@ -89,13 +82,6 @@ people:
     - character: "Dona Elvira"
       performer: "Monique Chaumette"
       person_id: "81673"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Commander"
-      performer: "Philippe Noiret"
-      person_id: "89891"
       billing: null
       start: null
       end: null
@@ -356,14 +342,12 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Charlotte | Zanie Campan |
-| Commander | Philippe Noiret |
 | Commander; La Ramee | Philippe Noiret |
 | Don Alonso | Roger Mollien |
 | Don Carlos | Jean Topart |
 | Don Juan | Jean Vilar |
 | Don Luis | Georges Wilson |
 | Dona Elvira | Monique Chaumette |
-| Gusman | Georges Riquier |
 | Gusman; Poor Man | Georges Riquier |
 | La Violette | Coussonneau |
 | M. Dimanche | Jean Paul Moulinot |

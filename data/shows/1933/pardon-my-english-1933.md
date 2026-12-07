@@ -66,13 +66,6 @@ people:
       end: null
       note: null
     - character: "Lady of the Ensemble"
-      performer: "Betty Hamilton"
-      person_id: "10626"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Lady of the Ensemble"
       performer: "Billie Seward"
       person_id: "11409"
       billing: null
@@ -562,20 +555,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Gentleman of the Ensemble"
-      performer: "William Lilling"
-      person_id: "111077"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Anna"
-      performer: "Wilma Roeloff"
-      person_id: "111854"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Girl; Lady of the Ensemble"
       performer: "Betty Hamilton"
       person_id: "10626"
@@ -842,7 +821,6 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| Anna | Wilma Roeloff |
 | Anna; Lady of the Ensemble | Wilma Roeloff |
 | Another College Student; Gentleman of the Ensemble | William Lilling |
 | College Student | Robert Spencer |
@@ -852,7 +830,6 @@ No pre-Broadway engagement recorded.
 | Gentleman of the Ensemble | Tom Lannon |
 | Gentleman of the Ensemble | Vance Eliott |
 | Gentleman of the Ensemble | Vance Elliott |
-| Gentleman of the Ensemble | William Lilling |
 | Gentleman of the Ensemble | Albert Amato |
 | Gentleman of the Ensemble | Don Cortez |
 | Gentleman of the Ensemble | Eddie Ryan |
@@ -881,7 +858,6 @@ No pre-Broadway engagement recorded.
 | Inn-Keeper | George Shields |
 | Johnny Stewart | Carl Randall |
 | Karl | John Cortez |
-| Lady of the Ensemble | Betty Hamilton |
 | Lady of the Ensemble | Virginia Howard |
 | Lady of the Ensemble | Billie Seward |
 | Lady of the Ensemble | Clare Carter |

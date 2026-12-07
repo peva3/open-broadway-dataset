@@ -86,13 +86,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Unnamed role"
-      performer: "Edith Gresham"
-      person_id: "27078"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Pupil"
       performer: "Edith Lyon"
       person_id: "27132"
@@ -226,13 +219,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Unnamed role"
-      performer: "Mathilde Baring"
-      person_id: "76526"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Frau Alden"
       performer: "May Ediss"
       person_id: "77620"
@@ -257,20 +243,6 @@ people:
     - character: "Pupil"
       performer: "Renah Homer"
       person_id: "92132"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Roberta Beatty"
-      person_id: "95037"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Rose Hobart"
-      person_id: "96129"
       billing: null
       start: null
       end: null
@@ -585,10 +557,6 @@ No pre-Broadway engagement recorded.
 | Pupil | Ruth Ryan |
 | Pupil | Sarita Coffyn |
 | The Grand Duchess | Charlotte Walker |
-| Unnamed role | Edith Gresham |
-| Unnamed role | Mathilde Baring |
-| Unnamed role | Roberta Beatty |
-| Unnamed role | Rose Hobart |
 
 Roles are alphabetical; the source does not preserve billing order.
 

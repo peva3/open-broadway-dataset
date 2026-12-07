@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Gentleman and suitor"
-      performer: "Christopher Hurst"
-      person_id: "18092"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Rynaldo"
       performer: "David Lloyd Meredith"
       person_id: "21999"
@@ -47,20 +40,6 @@ people:
     - character: "Diana"
       performer: "Deirdra Morris"
       person_id: "22797"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Maid"
-      performer: "Elizabeth Rider"
-      person_id: "29730"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Gentleman and suitor"
-      performer: "Gary Sharkey"
-      person_id: "37765"
       billing: null
       start: null
       end: null
@@ -86,13 +65,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Soldier"
-      performer: "Graham Turner"
-      person_id: "41788"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Helena"
       performer: "Harriet Walter"
       person_id: "43602"
@@ -107,13 +79,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Soldier"
-      performer: "John McAndrew"
-      person_id: "58088"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "The Duke of Florence"
       performer: "John Rogan"
       person_id: "58453"
@@ -121,23 +86,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Maid"
-      performer: "June Watts"
-      person_id: "61517"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Te Countess of Rossillion"
       performer: "Margaret Tyzack"
       person_id: "72691"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Maid"
-      performer: "Noelyn George"
-      person_id: "85127"
       billing: null
       start: null
       end: null
@@ -180,27 +131,6 @@ people:
     - character: "Captain Parolles"
       performer: "Stephen Moore"
       person_id: "101351"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Violenta"
-      performer: "Susan Jane Tanner"
-      person_id: "102112"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Gentleman and suitor"
-      performer: "Tom Hunsinger"
-      person_id: "105452"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Maid"
-      performer: "Vivienne Argent"
-      person_id: "108236"
       billing: null
       start: null
       end: null
@@ -851,9 +781,6 @@ No pre-Broadway engagement recorded.
 | Captain Dumaine, the elder | Peter Land |
 | Captain Parolles | Stephen Moore |
 | Diana | Deirdra Morris |
-| Gentleman and suitor | Tom Hunsinger |
-| Gentleman and suitor | Christopher Hurst |
-| Gentleman and suitor | Gary Sharkey |
 | Gentleman and suitor; Soldier | Tom Hunsinger |
 | Gentleman and suitor; Soldier | Christopher Hurst |
 | Gentleman and suitor; Soldier | Gary Sharkey |
@@ -866,19 +793,12 @@ No pre-Broadway engagement recorded.
 | Lady; Maid; Waitress | Noelyn George |
 | Lavache | Geoffrey Hutchings |
 | Lord Lafeu | Robert Eddison |
-| Maid | Vivienne Argent |
-| Maid | Elizabeth Rider |
-| Maid | June Watts |
-| Maid | Noelyn George |
 | Morgan | Roger Allam |
 | Rynaldo | David Lloyd Meredith |
-| Soldier | Graham Turner |
-| Soldier | John McAndrew |
 | Te Countess of Rossillion | Margaret Tyzack |
 | The Countess of Rossillion | Margaret Tyzack |
 | The Duke of Florence | John Rogan |
 | The King of France | John Franklyn Robbins |
-| Violenta | Susan Jane Tanner |
 | Widow Capilet | Gillian Webb |
 
 Roles are alphabetical; the source does not preserve billing order.

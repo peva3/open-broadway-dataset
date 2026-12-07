@@ -30,23 +30,9 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Soldier"
-      performer: "Alex Hyde White"
-      person_id: "2500"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Emperor Napoleon I"
       performer: "Armand Assante"
       person_id: "6633"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Monk"
-      performer: "Arthur Burns"
-      person_id: "6887"
       billing: null
       start: null
       end: null
@@ -79,13 +65,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Monk"
-      performer: "Joe Zaloom"
-      person_id: "56558"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Soldier"
       performer: "John Martinuzzi"
       person_id: "58072"
@@ -107,23 +86,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Javel"
-      performer: "Ralph Drischell"
-      person_id: "91046"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Pope Pius VII"
       performer: "Roy Dotrice"
       person_id: "96517"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Monk"
-      performer: "Stephen Stout"
-      person_id: "101409"
       billing: null
       start: null
       end: null
@@ -480,16 +445,11 @@ No pre-Broadway engagement recorded.
 | Emperor Napoleon I | Armand Assante |
 | Empress Josephine | Etain O'Malley |
 | Empress Josephine | Maria Tucci |
-| Javel | Ralph Drischell |
 | Maurice; Soldier | Alex Hyde White |
-| Monk | Stephen Stout |
-| Monk | Joe Zaloom |
-| Monk | Arthur Burns |
 | Monk; Tailor | Arthur Burns |
 | Papal Chamberlain | Donald Linahan |
 | Pope Pius VII | Roy Dotrice |
 | Radet | Michael Tolaydo |
-| Soldier | Alex Hyde White |
 | Soldier | John Martinuzzi |
 
 Roles are alphabetical; the source does not preserve billing order.

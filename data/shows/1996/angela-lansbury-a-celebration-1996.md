@@ -44,13 +44,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "\"Broadway\" dancer"
-      performer: "Andrew Currie"
-      person_id: "4681"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Performer"
       performer: "Barbara Cook"
       person_id: "8186"
@@ -61,20 +54,6 @@ people:
     - character: "Performer"
       performer: "Bea Arthur"
       person_id: "8709"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "\"Broadway\" dancer"
-      performer: "Bill Burns"
-      person_id: "11061"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "\"Broadway\" dancer"
-      performer: "Brad Aspel"
-      person_id: "12557"
       billing: null
       start: null
       end: null
@@ -103,13 +82,6 @@ people:
     - character: "Singer"
       performer: "Deborah Magid"
       person_id: "22699"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "\"Broadway\" dancer"
-      performer: "Dennis Daniels"
-      person_id: "23023"
       billing: null
       start: null
       end: null
@@ -185,13 +157,6 @@ people:
       end: null
       note: null
     - character: "\"Mame\" Performer"
-      performer: "John Sheridan"
-      person_id: "58547"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "\"Mame\" Performer"
       performer: "Joseph Rich"
       person_id: "59961"
       billing: null
@@ -243,13 +208,6 @@ people:
     - character: "Performer"
       performer: "Liz Smith"
       person_id: "68145"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "\"Broadway\" dancer"
-      performer: "Mark Santoro"
-      person_id: "74789"
       billing: null
       start: null
       end: null
@@ -317,13 +275,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "\"Mame\" Performer"
-      performer: "Robert Wersinger"
-      person_id: "94984"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Performer"
       performer: "Sam Harris"
       person_id: "98102"
@@ -387,20 +338,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "\"Me and My Town\" Dancer"
-      performer: "Joel Blum"
-      person_id: "56565"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "\"Me and My Town\" Dancer"
-      performer: "Gregg Burge"
-      person_id: "41931"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "\"Broadway\" Dancer; \"Mame\" Performer"
       performer: "Bill Burns"
       person_id: "11061"
@@ -418,20 +355,6 @@ people:
     - character: "\"Broadway\" Dancer; \"Mame\" Performer"
       performer: "Dennis Daniels"
       person_id: "23023"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "\"Me and My Town\" Dancer"
-      performer: "Michael Gruber"
-      person_id: "78736"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "\"Broadway\" Dancer"
-      performer: "Dennis Karr"
-      person_id: "23044"
       billing: null
       start: null
       end: null
@@ -460,13 +383,6 @@ people:
     - character: "\"Broadway\" Dancer; \"Mame\" Performer"
       performer: "Robert Wersinger"
       person_id: "94984"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "\"Me and My Town\" Dancer"
-      performer: "Scott Wise"
-      person_id: "99089"
       billing: null
       start: null
       end: null
@@ -684,12 +600,6 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| "Broadway" dancer | Bill Burns |
-| "Broadway" dancer | Brad Aspel |
-| "Broadway" dancer | Dennis Daniels |
-| "Broadway" Dancer | Dennis Karr |
-| "Broadway" dancer | Andrew Currie |
-| "Broadway" dancer | Mark Santoro |
 | "Broadway" Dancer; "Mame" Performer | Bill Burns |
 | "Broadway" Dancer; "Mame" Performer | Brad Aspel |
 | "Broadway" Dancer; "Mame" Performer | Dennis Daniels |
@@ -701,22 +611,16 @@ No pre-Broadway engagement recorded.
 | "Mame" Performer | Christiane Farr Wersinger |
 | "Mame" Performer | Diana Brownstone |
 | "Mame" Performer | Andrea Andresakis |
-| "Mame" Performer | John Sheridan |
 | "Mame" Performer | Joseph Rich |
 | "Mame" Performer | Linda Bowen |
 | "Mame" Performer | Marlena Marshall Abaza |
 | "Mame" Performer | Melissa Rouse |
 | "Mame" Performer | Peggy A Taphorn |
-| "Mame" Performer | Robert Wersinger |
 | "Mame" Performer | Peggy Taphorn |
 | "Me and My Town" dancer | Gregg Burge |
-| "Me and My Town" Dancer | Gregg Burge |
 | "Me and My Town" dancer | Joel Blum |
-| "Me and My Town" Dancer | Joel Blum |
 | "Me and My Town" dancer | Michael Gruber |
-| "Me and My Town" Dancer | Michael Gruber |
 | "Me and My Town" dancer | Scott Wise |
-| "Me and My Town" Dancer | Scott Wise |
 | Beauregard | Scott T Stevens |
 | Broadway Dancer | Dennis Karr |
 | Host | Nathan Lane |

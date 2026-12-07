@@ -303,13 +303,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Joe"
-      performer: "William Swetland"
-      person_id: "111562"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Abe Tobias"
       performer: "Wolfe Barzell"
       person_id: "112077"
@@ -505,7 +498,6 @@ No pre-Broadway engagement recorded.
 | Honeymooner | Herbert Vigran |
 | Honeymooner | Sandra Gould |
 | Itchy Flexner | Philip Van Zandt |
-| Joe | William Swetland |
 | Joe; The Voice of Kare-Free | William Swetland |
 | Kitty | Lily Winton |
 | Lois | Connie Lent |

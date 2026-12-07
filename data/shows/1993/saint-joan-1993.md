@@ -37,30 +37,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Gilles de Rais"
-      performer: "Bill Camp"
-      person_id: "11069"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Knight"
-      performer: "Charles Geyer"
-      person_id: "16347"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Page to Dunois"
       performer: "Danny Burstein"
       person_id: "21151"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "English Soldier"
-      performer: "David Adkins"
-      person_id: "21478"
       billing: null
       start: null
       end: null
@@ -79,20 +58,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Robert de Baudricourt"
-      performer: "Edmund C Davys"
-      person_id: "27281"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Elizabeth Marvel"
-      person_id: "29670"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble"
       performer: "Emily Baer"
       person_id: "30663"
@@ -103,34 +68,6 @@ people:
     - character: "Captain la Hire"
       performer: "Helmar Augustus Cooper"
       person_id: "45861"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Baudricourt's Steward"
-      performer: "Ivar Brogger"
-      person_id: "49145"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dunois"
-      performer: "Jay O Sanders"
-      person_id: "53330"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "The Archbishop of Rheims"
-      performer: "John Franklyn Robbins"
-      person_id: "57482"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Richard de Beauchamp"
-      performer: "John Neville"
-      person_id: "58233"
       billing: null
       start: null
       end: null
@@ -163,13 +100,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Peter Cauchon"
-      performer: "Louis Turenne"
-      person_id: "69291"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Joan"
       performer: "Maryann Plunkett"
       person_id: "76377"
@@ -187,13 +117,6 @@ people:
     - character: "The Inquisitor"
       performer: "Nicholas Kepros"
       person_id: "84585"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Thomas de Courcelles"
-      performer: "Peter McRobbie"
-      person_id: "89334"
       billing: null
       start: null
       end: null
@@ -229,13 +152,6 @@ people:
     - character: "Ensemble"
       performer: "Ted Brunson"
       person_id: "103182"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Tom Lacy"
-      person_id: "105475"
       billing: null
       start: null
       end: null
@@ -755,7 +671,6 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| Baudricourt's Steward | Ivar Brogger |
 | Baudricourt's Steward; Delegate from Rome | Ivar Brogger |
 | Bertrand de Poulengey | Rod McLachlan |
 | Brother Martin Ladvenu | Lorne Kennedy |
@@ -766,9 +681,7 @@ No pre-Broadway engagement recorded.
 | Chaplain de Stogumber | Remak Ramsay |
 | Court Page; Thomas de Courcelles (Canon of Paris) | Peter McRobbie |
 | Duchesse de la Trémouille | Elizabeth Marvel |
-| Dunois | Jay O Sanders |
 | Dunois (The Bastard of Orleans) | Jay O Sanders |
-| English Soldier | David Adkins |
 | English Soldier; Knight | Charles Geyer |
 | English Soldier; Knight | Rick Holmes |
 | English Soldier; Knight; Page to Warwick | David Adkins |
@@ -779,26 +692,17 @@ No pre-Broadway engagement recorded.
 | Ensemble | Kam Metcalf |
 | Ensemble | Kevin Shinick |
 | Ensemble | Roslyn Cohn |
-| Gilles de Rais | Bill Camp |
 | Gilles de Rais (Bluebeard) | Bill Camp |
 | Joan | Maryann Plunkett |
-| Knight | Charles Geyer |
 | Knight | Richard Holmes |
 | Page to Dunois | Danny Burstein |
 | Peter Cauchon | Alan Mixon |
-| Peter Cauchon | Louis Turenne |
 | Peter Cauchon (Bishop of Beauvais) | Louis Turenne |
-| Richard de Beauchamp | John Neville |
 | Richard de Beauchamp (Earl of Warwick) | John Neville |
-| Robert de Baudricourt | Edmund C Davys |
-| The Archbishop of Rheims | John Franklyn Robbins |
 | The Archbishop of Rheims; The Executioner | John Franklyn Robbins |
 | The Dauphin | Michael Stuhlbarg |
 | The Dauphin (later, Charles VII of France) | Michael Stuhlbarg |
 | The Inquisitor | Nicholas Kepros |
-| Thomas de Courcelles | Peter McRobbie |
-| Unnamed role | Tom Lacy |
-| Unnamed role | Elizabeth Marvel |
 
 Roles are alphabetical; the source does not preserve billing order.
 

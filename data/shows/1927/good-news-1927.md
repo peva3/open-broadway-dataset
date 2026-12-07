@@ -276,13 +276,6 @@ people:
       end: null
       note: null
     - character: "Ensemble"
-      performer: "Jack Kennedy"
-      person_id: "50377"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
       performer: "Joe Carey"
       person_id: "56267"
       billing: null
@@ -705,7 +698,6 @@ No pre-Broadway engagement recorded.
 | Ensemble | Irene Warner |
 | Ensemble | Irving Carter |
 | Ensemble | Jack Boggs |
-| Ensemble | Jack Kennedy |
 | Ensemble | Anita Pam |
 | Ensemble | Joe Carey |
 | Ensemble | John McAvoy |

@@ -100,13 +100,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Judge Beasley"
-      performer: "George Christie"
-      person_id: "38514"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Carroll"
       performer: "Hugh Lester"
       person_id: "47697"
@@ -156,13 +149,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Dean"
-      performer: "Joseph Kennedy"
-      person_id: "59723"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Jan Ashe"
       performer: "Kay Johnson"
       person_id: "62841"
@@ -173,13 +159,6 @@ people:
     - character: "Stephen Ashe"
       performer: "Lester Lonergan"
       person_id: "66844"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Jack"
-      performer: "Lou Turner"
-      person_id: "68942"
       billing: null
       start: null
       end: null
@@ -390,7 +369,6 @@ No pre-Broadway engagement recorded.
 | Bill Wilfong | James H Bell |
 | Carroll | Hugh Lester |
 | Clerk of the Court | George Benson |
-| Dean | Joseph Kennedy |
 | Dean; Foreman of Jury | Joseph Kennedy |
 | Dwight Sutro | George Baxter |
 | Fresno Kelly | John Irwin |
@@ -398,10 +376,8 @@ No pre-Broadway engagement recorded.
 | Gwennie Wilfong | Ellen Dorr |
 | Hooper | William E Barry |
 | Hooper | William Edwin Barry |
-| Jack | Lou Turner |
 | Jack; A Gambler | Lou Turner |
 | Jan Ashe | Kay Johnson |
-| Judge Beasley | George Christie |
 | Judge Beasley; Ramsay Joliffe | George Christie |
 | Mrs. Deborah Ashe | Adelaide Prince |
 | Mrs. Dorothea Joliffe | Jane Houston |

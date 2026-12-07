@@ -31,36 +31,8 @@ venues:
 people:
   cast:
     - character: "Dancer"
-      performer: "Alex Stevens"
-      person_id: "2551"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Saloon Girl"
-      performer: "Anna Marie Moylan"
-      person_id: "5632"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dancer"
       performer: "Barbara Gine"
       person_id: "8230"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Duchess of Burlingame"
-      performer: "Barbara Newman"
-      person_id: "8341"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Singer"
-      performer: "Barney Johnston"
-      person_id: "8466"
       billing: null
       start: null
       end: null
@@ -72,23 +44,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Wounded Sailor"
-      performer: "Bill Starr"
-      person_id: "11289"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Banjo"
       performer: "Billy Faier"
       person_id: "11509"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Patrick Tobin"
-      performer: "Bob Daley"
-      person_id: "11970"
       billing: null
       start: null
       end: null
@@ -121,23 +79,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Professor Gardella"
-      performer: "Dale Malone"
-      person_id: "20532"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Dancer"
       performer: "Diana Hunter"
       person_id: "23284"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dancer"
-      performer: "Don Emmons"
-      person_id: "23955"
       billing: null
       start: null
       end: null
@@ -170,13 +114,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Dancer"
-      performer: "Joe Pronto"
-      person_id: "56471"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Christmas Morgan"
       performer: "Joe Sirola"
       person_id: "56511"
@@ -198,20 +135,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Germaine"
-      performer: "Lynn Gay Lorino"
-      person_id: "70436"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Mrs. Wadlington"
-      performer: "Lynne Osborne"
-      person_id: "70510"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Singer"
       performer: "Marian Haraldson"
       person_id: "73208"
@@ -222,20 +145,6 @@ people:
     - character: "Dancer"
       performer: "Mark Ross"
       person_id: "74777"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Male Passenger"
-      performer: "Marvin Goodis"
-      person_id: "75465"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Count Feranti"
-      performer: "Michael Davis"
-      person_id: "78590"
       billing: null
       start: null
       end: null
@@ -254,23 +163,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Mother"
-      performer: "Nada Rowand"
-      person_id: "83288"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Dancer"
       performer: "Nanette Rosen"
       person_id: "83640"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Mr. Wadlington"
-      performer: "Norman Fredericks"
-      person_id: "85404"
       billing: null
       start: null
       end: null
@@ -282,30 +177,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "The Grand Duchess Marie Nicholaiovna"
-      performer: "Patricia Kelly"
-      person_id: "87022"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Boy"
       performer: "Paul Floyd"
       person_id: "87605"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Saloon Girl"
-      performer: "Rae McLean"
-      person_id: "90923"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dancer"
-      performer: "Sterling Clark"
-      person_id: "101448"
       billing: null
       start: null
       end: null
@@ -325,43 +199,8 @@ people:
       end: null
       note: null
     - character: "Dancer"
-      performer: "Ted Adkins"
-      person_id: "103161"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Sheriff"
-      performer: "Terry Violino"
-      person_id: "103590"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Singer"
-      performer: "Tom Larson"
-      person_id: "105478"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dancer"
       performer: "Vito Durante"
       person_id: "108100"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Singer"
-      performer: "Wanda Saxon"
-      person_id: "109409"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Singer"
-      performer: "Woody Hurst"
-      person_id: "112115"
       billing: null
       start: null
       end: null
@@ -446,13 +285,6 @@ people:
     - character: "Dancer; Denver Policeman"
       performer: "Don Emmons"
       person_id: "23955"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "A Boy"
-      performer: "Paul Floyd"
-      person_id: "87605"
       billing: null
       start: null
       end: null
@@ -1110,7 +942,6 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| A Boy | Paul Floyd |
 | Aloysius Tobin; Dancer; Wounded Sailor | Bill Starr |
 | Banjo | Billy Faier |
 | Boy | Paul Floyd |
@@ -1119,17 +950,11 @@ No pre-Broadway engagement recorded.
 | Burt; Singer | Tom Larson |
 | Charlie; Singer | Woody Hurst |
 | Christmas Morgan | Joe Sirola |
-| Count Feranti | Michael Davis |
 | Count Feranti; Singer; Young Waiter | Michael Davis |
 | Countess Ethanotous; Singer | Wanda Saxon |
-| Dancer | Sterling Clark |
 | Dancer | Susan May |
-| Dancer | Ted Adkins |
 | Dancer | Vito Durante |
 | Dancer | Diana Hunter |
-| Dancer | Don Emmons |
-| Dancer | Alex Stevens |
-| Dancer | Joe Pronto |
 | Dancer | Mark Ross |
 | Dancer | Barbara Gine |
 | Dancer | Nanette Rosen |
@@ -1142,53 +967,36 @@ No pre-Broadway engagement recorded.
 | Dancer; Patrick Tobin; The Baron of Auld | Bob Daley |
 | Dancer; Saloon Girl | Anna Marie Moylan |
 | Dancer; Saloon Girl | Rae McLean |
-| Duchess of Burlingame | Barbara Newman |
 | Father Flynn; Mr. Wadlington; Singer | Norman Fredericks |
-| Germaine | Lynn Gay Lorino |
 | Jenab-ashros; Male Passenger; Singer | Marvin Goodis |
 | Johnny "Leadville" Brown | Harve Presnell |
 | Johnny "Leadville" Brown | Beau Tilden |
 | Maitre D'; Professor Gardella; Singer | Dale Malone |
 | Malcolm Broderick; Singer | Barney Johnston |
-| Male Passenger | Marvin Goodis |
 | Molly Tobin | Tammy Grimes |
 | Molly Tobin | Iva Withers |
 | Monsignor Ryan | Jack Harrold |
-| Mother | Nada Rowand |
 | Mother; Singer | Nada Rowand |
-| Mr. Wadlington | Norman Fredericks |
 | Mrs. McGlone | Edith Meiser |
-| Mrs. Wadlington | Lynne Osborne |
 | Mrs. Wadlington; Singer | Lynne Osborne |
 | Page | Bobby Brownell |
-| Patrick Tobin | Bob Daley |
 | Prince DeLong | Mitchell Gregg |
 | Princess DeLong | Mony Daimes |
 | Princess DeLong | Mony Dalmes |
-| Professor Gardella | Dale Malone |
 | Roberts | Christopher Hewett |
-| Saloon Girl | Anna Marie Moylan |
-| Saloon Girl | Rae McLean |
 | Shamus Tobin | Cameron Prud'homme |
-| Sheriff | Terry Violino |
-| Singer | Tom Larson |
-| Singer | Wanda Saxon |
-| Singer | Woody Hurst |
 | Singer | Ceil Delli |
 | Singer | June Card |
 | Singer | Louis Polacek |
 | Singer | Marian Haraldson |
-| Singer | Barney Johnston |
 | Singer | Pat Finch |
 | Singer; The Grand Duchess Marie Nicholaiovna | Patricia Kelly |
-| The Grand Duchess Marie Nicholaiovna | Patricia Kelly |
 | Unnamed role | Dick O'Neill |
 | Unnamed role | James Hurst |
 | Unnamed role | Arthur Tookoyan |
 | Unnamed role | Pat Finch |
 | Unnamed role | Lois La Bonte |
 | Unnamed role | Vernon Kidd |
-| Wounded Sailor | Bill Starr |
 
 Roles are alphabetical; the source does not preserve billing order.
 

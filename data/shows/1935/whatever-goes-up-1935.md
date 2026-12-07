@@ -240,23 +240,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Claque Leader"
-      performer: "Robert Russell"
-      person_id: "94762"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Photographer"
       performer: "Russell Morrison"
       person_id: "96982"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Porter"
-      performer: "W O McWatters"
-      person_id: "108559"
       billing: null
       start: null
       end: null
@@ -429,7 +415,6 @@ No pre-Broadway engagement recorded.
 | Assistant | Harry Jackson |
 | Billingsby | William David |
 | Camera Man | George Peters |
-| Claque Leader | Robert Russell |
 | Claque Leader; Second Reporter | Robert Russell |
 | Detective | Ernest Woodward |
 | Doc Harvey | Harry Tyler |
@@ -447,7 +432,6 @@ No pre-Broadway engagement recorded.
 | Newsreel Interviewer | Peter Powers |
 | Photographer | Russell Morrison |
 | Policeman; Porter | W O McWatters |
-| Porter | W O McWatters |
 | Second Customer | Natalie Carpenter |
 | Second Detective | Gordon Hamilton |
 | Second Loafer | Philip Van Zandt |

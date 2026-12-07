@@ -30,55 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Performer"
-      performer: "Al Freeman Jr."
-      person_id: "1579"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Eduard Franz"
-      person_id: "27613"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "George Murdock"
-      person_id: "39166"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Hal England"
-      person_id: "42882"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "James Patterson"
-      person_id: "52018"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "John Randolph"
-      person_id: "58402"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Larry Gates"
-      person_id: "64701"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Lucas"
       performer: "Hal England"
       person_id: "42882"
@@ -302,13 +253,6 @@ No pre-Broadway engagement recorded.
 | Lucas | Hal England |
 | Merton | Larry Gates |
 | Metcalf | George Murdock |
-| Performer | Al Freeman Jr. |
-| Performer | Eduard Franz |
-| Performer | George Murdock |
-| Performer | Hal England |
-| Performer | James Patterson |
-| Performer | John Randolph |
-| Performer | Larry Gates |
 | Pygmalion | Sandy Kenyon |
 | Ricardo | Eduard Franz |
 

@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Mr. 11"
-      performer: "Anthony Grey"
-      person_id: "6174"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Felina"
       performer: "Beatrice Straight"
       person_id: "8895"
@@ -51,34 +44,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Quiz Master"
-      performer: "Blair Cutting"
-      person_id: "11694"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Pilot"
-      performer: "Clark Howat"
-      person_id: "18712"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Sleeping Drunk"
-      performer: "Courtney Burr"
-      person_id: "19901"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Jo Light"
-      performer: "Don Peters"
-      person_id: "24066"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Maggie"
       performer: "Dorothy Patterson"
       person_id: "25321"
@@ -89,27 +54,6 @@ people:
     - character: "Michael"
       performer: "Edmond Le Comte"
       person_id: "27259"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "First Customer"
-      performer: "Ford Rainey"
-      person_id: "34418"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Police Committee"
-      performer: "Frank Richards"
-      person_id: "35896"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Second Customer"
-      performer: "Frederic Cornell"
-      person_id: "36791"
       billing: null
       start: null
       end: null
@@ -159,27 +103,6 @@ people:
     - character: "Mrs. Mead"
       performer: "Octavia Kenmore"
       person_id: "85654"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Young Lover"
-      performer: "Penelope Sack"
-      person_id: "88759"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Max"
-      performer: "Robert Wark"
-      person_id: "94962"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "George"
-      performer: "Walter Craig"
-      person_id: "108995"
       billing: null
       start: null
       end: null
@@ -447,33 +370,22 @@ No pre-Broadway engagement recorded.
 | Brown Hat | Will Kuluva |
 | Eddie | Martin Balsam |
 | Felina | Beatrice Straight |
-| First Customer | Ford Rainey |
 | First Customer; John B. Sherman | Ford Rainey |
 | Flashy Page | John Jordan |
-| George | Walter Craig |
 | George; Mr. 10 | Walter Craig |
 | Housewife | Winifred Cushing |
 | Interviewer; Pilot | Clark Howat |
-| Jo Light | Don Peters |
 | Jo Light; Medical Examiner | Don Peters |
 | Madam Endor | Frieda Altman |
 | Maggie | Dorothy Patterson |
-| Max | Robert Wark |
 | Michael | Edmond Le Comte |
 | Miss Queen | Margaret Barker |
-| Mr. 11 | Anthony Grey |
 | Mr. 11; Pomeroy | Anthony Grey |
 | Mr. 12; Sleeping Drunk | Courtney Burr |
 | Mrs. Mead | Octavia Kenmore |
-| Pilot | Clark Howat |
-| Police Committee | Frank Richards |
 | Police Committee; Quiz Master | Blair Cutting |
 | Professor Thorstein; Second Customer | Frederic Cornell |
-| Quiz Master | Blair Cutting |
-| Second Customer | Frederic Cornell |
 | Secretary; Young Lover | Penelope Sack |
-| Sleeping Drunk | Courtney Burr |
-| Young Lover | Penelope Sack |
 
 Roles are alphabetical; the source does not preserve billing order.
 

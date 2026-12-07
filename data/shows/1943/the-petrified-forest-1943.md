@@ -135,20 +135,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Performer"
-      performer: "Wendell K Phillips"
-      person_id: "109671"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "William Forester"
-      person_id: "110619"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "A Telegrapher"
       performer: "William Marceau"
       person_id: "111121"
@@ -345,8 +331,6 @@ No pre-Broadway engagement recorded.
 | Mr. Chisholm | Robert J Lance |
 | Mrs. Chisholm | Natalie Benisch |
 | Paula | Charlotte Rogers |
-| Performer | Wendell K Phillips |
-| Performer | William Forester |
 | Performer | E G Marshall |
 | Performer | John McQuade |
 | Pyles | Slim Thompson |

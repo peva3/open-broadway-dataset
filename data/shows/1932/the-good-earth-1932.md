@@ -65,13 +65,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "A Peach Vendor"
-      performer: "Conrad Cantzen"
-      person_id: "19494"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Yi Ling"
       performer: "Donald MacMillan"
       person_id: "24313"
@@ -131,13 +124,6 @@ people:
     - character: "Wang Lung's Father"
       performer: "Henry Travers"
       person_id: "46419"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "The Rich Man"
-      performer: "Homer Barton"
-      person_id: "47173"
       billing: null
       start: null
       end: null
@@ -222,13 +208,6 @@ people:
     - character: "Wang Lung's Uncle"
       performer: "Sydney Greenstreet"
       person_id: "102541"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "A Young Speaker"
-      performer: "Vincent Sherman"
-      person_id: "107470"
       billing: null
       start: null
       end: null
@@ -422,7 +401,6 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | A Beggar | William Franklin |
 | A Doctor | Mark Schweid |
-| A Peach Vendor | Conrad Cantzen |
 | A Peach Vendor; Another Poor Man | Conrad Cantzen |
 | A Poor Man | Albert Hayes |
 | A Poor Man | Albert Hecht |
@@ -430,7 +408,6 @@ No pre-Broadway engagement recorded.
 | A Slave | Nola Napoli |
 | A Tall Beggar | Harry M Cooke |
 | A Taoist Priest | Philip Wood |
-| A Young Speaker | Vincent Sherman |
 | A Young Speaker; Stranger | Vincent Sherman |
 | Ching | Clyde Franklin |
 | Cuckoo | Marjorie Wood |
@@ -445,7 +422,6 @@ No pre-Broadway engagement recorded.
 | The Fifth Lady | Marel Foster |
 | The Fool Child | Helen Hoy |
 | The Old Lord | Harold Thomas |
-| The Rich Man | Homer Barton |
 | The Rich Man; The Gatekeeper of the House of Hwang | Homer Barton |
 | Wang Lung | Claude Rains |
 | Wang Lung's Aunt | Jessie Ralph |

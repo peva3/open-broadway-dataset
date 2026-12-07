@@ -128,13 +128,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Teets"
-      performer: "Joy Lee"
-      person_id: "60454"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Jim"
       performer: "Kenny Neal"
       person_id: "63505"
@@ -236,13 +229,6 @@ people:
     - character: "Deacon Hambo"
       performer: "Sonny Jim Gaines"
       person_id: "100562"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Julius"
-      performer: "T J Jones"
-      person_id: "102799"
       billing: null
       start: null
       end: null
@@ -813,7 +799,6 @@ No pre-Broadway engagement recorded.
 | Jesse; Julius | T J Jones |
 | Jim | Kenny Neal |
 | Joe Lindsay | Allie Woods Jr. |
-| Julius | T J Jones |
 | Katie Pitts | Theresa Merritt |
 | Lige Mosely | Reggie Montgomery |
 | Lum Boger | Paul S Eckstein |
@@ -836,7 +821,6 @@ No pre-Broadway engagement recorded.
 | Sister Lindsay | Peggy Pettitt |
 | Sister Taylor | Marilyn Coleman |
 | Sister Thomas | Fanni Green |
-| Teets | Joy Lee |
 | Teets; Zora | Joy Lee |
 | Tony Taylor | Mansoor Najee Ullah |
 | Walter Thomas | Donald Griffin |

@@ -44,13 +44,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Clancy"
-      performer: "George Wilheim"
-      person_id: "39611"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Perry Bradley"
       performer: "Gordon Nelson"
       person_id: "41329"
@@ -82,13 +75,6 @@ people:
     - character: "Betty Bradley"
       performer: "Mildred Baker"
       person_id: "79702"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "The Doctor"
-      performer: "Peter Martin"
-      person_id: "89319"
       billing: null
       start: null
       end: null
@@ -244,7 +230,6 @@ No pre-Broadway engagement recorded.
 | Betty Bradley | Mildred Baker |
 | Bill Keyes | Robert Allen |
 | Bobby Gibson | Kirk Brown Jr. |
-| Clancy | George Wilheim |
 | Clancy; Jimmie Bracken | George Wilheim |
 | Jenny Lewis | Bee Morosco |
 | Jerry Smith | Ray Rawlings |
@@ -253,7 +238,6 @@ No pre-Broadway engagement recorded.
 | Mrs. Bradley | Laura Alberta |
 | Perry Bradley | Gordon Nelson |
 | Peter Saulisbury | Hugh Banks |
-| The Doctor | Peter Martin |
 | The Doctor; Watkins | Peter Martin |
 
 Roles are alphabetical; the source does not preserve billing order.

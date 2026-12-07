@@ -37,13 +37,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Dancer"
-      performer: "Albert Popwell"
-      person_id: "2198"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "George"
       performer: "Armand Bonay"
       person_id: "6635"
@@ -61,13 +54,6 @@ people:
     - character: "Singer"
       performer: "Bette Graham"
       person_id: "10416"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Boxer"
-      performer: "Bill Richards"
-      person_id: "11253"
       billing: null
       start: null
       end: null
@@ -128,23 +114,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Dominic"
-      performer: "Edward Becker"
-      person_id: "27690"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Dancer"
       performer: "Ethelyne Dunfee"
       person_id: "32256"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dancer"
-      performer: "Harry Lee Rogers"
-      person_id: "44170"
       billing: null
       start: null
       end: null
@@ -205,13 +177,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ben"
-      performer: "Joe Ross"
-      person_id: "56496"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Kathy"
       performer: "Kathie Forman"
       person_id: "62428"
@@ -247,13 +212,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Singer"
-      performer: "Mace Barrett"
-      person_id: "71176"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Gloria"
       performer: "Mara Lynn"
       person_id: "71958"
@@ -278,13 +236,6 @@ people:
     - character: "Ann"
       performer: "Mindy Carson"
       person_id: "80225"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dancer"
-      performer: "Mitchell Nutick"
-      person_id: "81207"
       billing: null
       start: null
       end: null
@@ -338,23 +289,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Singer"
-      performer: "Robert Weinsko"
-      person_id: "94980"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Dancer"
       performer: "Shellie Farrell"
       person_id: "99726"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dancer"
-      performer: "Stan Papich"
-      person_id: "100801"
       billing: null
       start: null
       end: null
@@ -369,13 +306,6 @@ people:
     - character: "Bob"
       performer: "Steve Forrest"
       person_id: "101511"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Eddie"
-      performer: "Thomas Raskin"
-      person_id: "104723"
       billing: null
       start: null
       end: null
@@ -789,24 +719,18 @@ No pre-Broadway engagement recorded.
 | Ann | Mindy Carson |
 | Announcer; Man; Singer | Jack DeLon |
 | Artie | Jeff Roberts |
-| Ben | Joe Ross |
 | Ben; Singer | Joe Ross |
 | Bob | Steve Forrest |
-| Boxer | Bill Richards |
 | Boxer; Dancer; Referee | Bill Richards |
 | Campbell | Mark Allen |
 | Campbell | "I" Mark Allen |
-| Dancer | Stan Papich |
 | Dancer | Stanley Papich |
 | Dancer | Yvonne Othon |
 | Dancer | Bob Daley |
-| Dancer | Albert Popwell |
 | Dancer | Ethelyne Dunfee |
-| Dancer | Harry Lee Rogers |
 | Dancer | James McAnany |
 | Dancer | Jeanna Belkin |
 | Dancer | Louis Kosman |
-| Dancer | Mitchell Nutick |
 | Dancer | Nora Reho |
 | Dancer | Patsi King |
 | Dancer | Patti Karr |
@@ -818,9 +742,7 @@ No pre-Broadway engagement recorded.
 | Dancer; Trainer | Albert Popwell |
 | Danny | Tommy Halloran |
 | Dave | Jack Warden |
-| Dominic | Edward Becker |
 | Dominic; Singer | Edward Becker |
-| Eddie | Thomas Raskin |
 | Eddie | Tom Raskin |
 | Eddie; Singer | Thomas Raskin |
 | Florence | Jane Romano |
@@ -848,9 +770,7 @@ No pre-Broadway engagement recorded.
 | Singer | Dorothy Anil |
 | Singer | Dorothy Aull |
 | Singer | Jack De Lon |
-| Singer | Mace Barrett |
 | Singer | Mary Louise |
-| Singer | Robert Weinsko |
 | Two Men | Jack DeLon |
 | Two Men | Knute Sullivan |
 

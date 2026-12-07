@@ -37,20 +37,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble"
-      performer: "August Loring"
-      person_id: "7673"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Miss Marie Worthington"
-      performer: "Cyrilla Tuite"
-      person_id: "20284"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "The Marquis Imari"
       performer: "Detmar Poppen"
       person_id: "23193"
@@ -128,13 +114,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble"
-      performer: "Irene Hubert"
-      person_id: "48475"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Wun Hi"
       performer: "James T Powers"
       person_id: "52204"
@@ -145,13 +124,6 @@ people:
     - character: "Ensemble"
       performer: "June Yorkin"
       person_id: "61527"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Kathryn Curl"
-      person_id: "62606"
       billing: null
       start: null
       end: null
@@ -180,34 +152,6 @@ people:
     - character: "Ensemble"
       performer: "Mario Pichler"
       person_id: "73934"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Komurasaki"
-      performer: "Mary Moss"
-      person_id: "76132"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Mary Rysz"
-      person_id: "76236"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Milton Tully"
-      person_id: "80155"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "O Kinkoto San"
-      performer: "Olga Schumacher"
-      person_id: "85797"
       billing: null
       start: null
       end: null
@@ -257,20 +201,6 @@ people:
     - character: "Ensemble"
       performer: "Serge Ury"
       person_id: "99292"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Lieutenant Charles Baker"
-      performer: "Siegfried Langer"
-      person_id: "100202"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Lieutenant Vernon Johnson"
-      performer: "Sigmund Glukoff"
-      person_id: "100214"
       billing: null
       start: null
       end: null
@@ -570,37 +500,27 @@ No pre-Broadway engagement recorded.
 | Ensemble | Frances Baldwin |
 | Ensemble | Frances Baviello |
 | Ensemble | Frances Moore |
-| Ensemble | Irene Hubert |
 | Ensemble | June Yorkin |
-| Ensemble | Kathryn Curl |
 | Ensemble | Lloyd Ericsson |
 | Ensemble | Marie Dolan |
 | Ensemble | Mario Pichler |
-| Ensemble | Mary Rysz |
-| Ensemble | August Loring |
-| Ensemble | Milton Tully |
 | Ensemble | Otis Holwerk |
 | Ensemble | Rudy Glaisek |
 | Ensemble | Serge Ury |
 | George Grimson; Ensemble | August Loring |
 | Juliette Diamont | Ethel Clark |
-| Komurasaki | Mary Moss |
 | Komurasaki; Ensemble | Mary Moss |
 | Lady Constance Wynne | Ann Carey |
-| Lieutenant Charles Baker | Siegfried Langer |
 | Lieutenant Charles Baker; Ensemble | Siegfried Langer |
 | Lieutenant Reginald Fairfax | Roy Cropper |
-| Lieutenant Vernon Johnson | Sigmund Glukoff |
 | Lieutenant Vernon Johnson; Ensemble | Sigmund Glukoff |
 | Louie Plumpton; Ensemble | Mary Rysz |
 | Miss Ethel Hurst; Ensemble | Irene Hubert |
 | Miss Mabel Grant; Ensemble | Kathryn Curl |
-| Miss Marie Worthington | Cyrilla Tuite |
 | Miss Marie Worthington; Ensemble | Cyrilla Tuite |
 | Miss Molly Seamore | Rella Winn |
 | Nami | Theo Van Tassell |
 | O Kiku San | Dhoris Delehante |
-| O Kinkoto San | Olga Schumacher |
 | O Kinkoto San; Ensemble | Olga Schumacher |
 | O Mimosa San | Hizi Koyke |
 | Takemini | Edward Orchard |

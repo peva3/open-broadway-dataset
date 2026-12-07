@@ -142,13 +142,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Tony"
-      performer: "Patrick Garner"
-      person_id: "87180"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Earl Williams"
       performer: "Paul Stolarsky"
       person_id: "88030"
@@ -660,7 +653,6 @@ No pre-Broadway engagement recorded.
 | Schwartz | Lee Wilkof |
 | Sheriff Hartman | Richard B Shull |
 | The Mayor | Jerome Dempsey |
-| Tony | Patrick Garner |
 | Walter Burns | John Lithgow |
 | Wilson | Charles Stransky |
 | Woodenshoes Eichorn | Jack Wallace |

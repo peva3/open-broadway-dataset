@@ -86,20 +86,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Boy [Alternate]"
-      performer: "Cameron Clifford"
-      person_id: "14039"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Boy [Alternate]"
-      performer: "Matthew Schechter"
-      person_id: "76766"
-      billing: null
-      start: null
-      end: null
-      note: null
   understudies:
     - character: "Estragon; Pozzo"
       performer: "John Ahlin"
@@ -753,8 +739,6 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Boy | Cameron Clifford |
 | Boy | Matthew Schechter |
-| Boy [Alternate] | Cameron Clifford |
-| Boy [Alternate] | Matthew Schechter |
 | Estragon | John Ahlin |
 | Estragon | Nathan Lane |
 | Lucky | John Glover |

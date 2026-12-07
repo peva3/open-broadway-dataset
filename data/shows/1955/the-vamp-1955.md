@@ -122,20 +122,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "High Priest"
-      performer: "David Neuman"
-      person_id: "22097"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Singer"
-      performer: "Dick Eskeli"
-      person_id: "23464"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Dancer"
       performer: "Dom Salinaro"
       person_id: "23856"
@@ -153,13 +139,6 @@ people:
     - character: "Tyrolean Couple"
       performer: "Helen Silver"
       person_id: "45599"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Tyrolean Couples"
-      performer: "Hugh Lambert"
-      person_id: "47694"
       billing: null
       start: null
       end: null
@@ -283,13 +262,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Dancer"
-      performer: "Phyllis Dorne"
-      person_id: "90035"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Singer"
       performer: "Ralph Wayne"
       person_id: "91221"
@@ -318,13 +290,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Singer"
-      performer: "Roger Franklin"
-      person_id: "95380"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Tyrolean Couples"
       performer: "Ron Cecill"
       person_id: "95604"
@@ -342,13 +307,6 @@ people:
     - character: "Aunt Hester"
       performer: "Sandyl Cordell"
       person_id: "98567"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Muscle Man"
-      performer: "Steve Reeves"
-      person_id: "101575"
       billing: null
       start: null
       end: null
@@ -814,7 +772,6 @@ No pre-Broadway engagement recorded.
 | Dancer | Barbara Leigh |
 | Dancer | Pat Wharton |
 | Dancer | Pepe De+Chazza |
-| Dancer | Phyllis Dorne |
 | Dancer | Robert Daley |
 | Dancer | Robert Norris |
 | Dancer | Rudy Del Campo |
@@ -830,9 +787,7 @@ No pre-Broadway engagement recorded.
 | Fire Commisioner; Singer | Roger Franklin |
 | Flora Weems | Carol Channing |
 | Flora Weems | Jacqueline James |
-| High Priest | David Neuman |
 | High Priest; Snake Charmer | David Neuman |
-| Muscle Man | Steve Reeves |
 | Muscle Man; Samson | Steve Reeves |
 | Myron H. Hubbard | Jack Waldron |
 | Oliver J. Oxheart | David Atkinson |
@@ -841,19 +796,16 @@ No pre-Broadway engagement recorded.
 | Singer | Vincent McMahon |
 | Singer | William Krach |
 | Singer | Charleen Clark |
-| Singer | Dick Eskeli |
 | Singer | Donna Sanders |
 | Singer | Joyce Gladmond |
 | Singer | Kay Turner |
 | Singer | Kelley Stephens |
 | Singer | Ralph Wayne |
-| Singer | Roger Franklin |
 | Singer | Bernice Massi |
 | Singer | Stokely Gray |
 | Stark Clayton | Malcolm Lee Beggs |
 | Tyrolean Couple | Cathryn Damon |
 | Tyrolean Couple | Helen Silver |
-| Tyrolean Couples | Hugh Lambert |
 | Tyrolean Couples | Ron Cecill |
 | Uncle Garvey | Will Geer |
 | Whip Man | David Kashner |

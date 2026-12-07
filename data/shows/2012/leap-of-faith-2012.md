@@ -31,90 +31,6 @@ venues:
 people:
   cast:
     - character: "Performer"
-      performer: "Angela Grovey"
-      person_id: "4956"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Ann Sanders"
-      person_id: "5409"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Betsy Struxness"
-      person_id: "10404"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Bob Gaynor"
-      person_id: "11999"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Bryce Ryness"
-      person_id: "13336"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "CE Smith"
-      person_id: "13900"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Danny Stiles"
-      person_id: "21209"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Dennis Stowe"
-      person_id: "23085"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Dierdre Friel"
-      person_id: "23568"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Eliseo Roman"
-      person_id: "29450"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Grasan Kingsberry"
-      person_id: "41843"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Hettie Barnhill"
-      person_id: "46919"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
       performer: "Ian Paget"
       person_id: "47950"
       billing: null
@@ -164,43 +80,8 @@ people:
       end: null
       note: null
     - character: "Performer"
-      performer: "Louis Hobson"
-      person_id: "69123"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Lucia Giannetta"
-      person_id: "69757"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Lynorris Evans"
-      person_id: "70525"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
       performer: "Manoly Farrell"
       person_id: "71892"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Maurice Murphy"
-      person_id: "77203"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Michelle Duffy"
-      person_id: "79419"
       billing: null
       start: null
       end: null
@@ -208,13 +89,6 @@ people:
     - character: "Jonas Nightingale"
       performer: "Raul Esparza"
       person_id: "91447"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Roberta Wall"
-      person_id: "95085"
       billing: null
       start: null
       end: null
@@ -227,29 +101,8 @@ people:
       end: null
       note: null
     - character: "Performer"
-      performer: "Ta’Rea Campbell"
-      person_id: "103149"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Terita Redd"
-      person_id: "103479"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
       performer: "Tiffany Howard"
       person_id: "104888"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Virginia Ann Woodruff"
-      person_id: "107782"
       billing: null
       start: null
       end: null
@@ -1447,31 +1300,10 @@ No pre-Broadway engagement recorded.
 | Offstage Vocalist | Maurice Murphy |
 | Ornella | Krystal Joy Brown |
 | Ornella Sturdevant | Krystal Joy Brown |
-| Performer | Ta’Rea Campbell |
-| Performer | Terita Redd |
-| Performer | Betsy Struxness |
 | Performer | Tiffany Howard |
-| Performer | Virginia Ann Woodruff |
-| Performer | Bob Gaynor |
-| Performer | Bryce Ryness |
-| Performer | CE Smith |
-| Performer | Danny Stiles |
-| Performer | Dennis Stowe |
-| Performer | Dierdre Friel |
-| Performer | Eliseo Roman |
-| Performer | Grasan Kingsberry |
-| Performer | Hettie Barnhill |
 | Performer | Ian Paget |
-| Performer | Angela Grovey |
-| Performer | Ann Sanders |
 | Performer | Kyle Brenn |
-| Performer | Louis Hobson |
-| Performer | Lucia Giannetta |
-| Performer | Lynorris Evans |
 | Performer | Manoly Farrell |
-| Performer | Maurice Murphy |
-| Performer | Michelle Duffy |
-| Performer | Roberta Wall |
 | Sam | Kendra Kassebaum |
 | Sam Nightingale | Kendra Kassebaum |
 | Susie Raylove; Townsperson | Michelle Duffy |

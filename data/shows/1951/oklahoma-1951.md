@@ -192,13 +192,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Singer"
-      performer: "John Addis"
-      person_id: "56739"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Dancer"
       performer: "Joseph Ribeau"
       person_id: "59960"
@@ -230,13 +223,6 @@ people:
     - character: "Aunt Eller"
       performer: "Mary Marlo"
       person_id: "76060"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dancer"
-      performer: "Muriel Ives"
-      person_id: "82948"
       billing: null
       start: null
       end: null
@@ -672,7 +658,6 @@ No pre-Broadway engagement recorded.
 | Dancer | Joseph Ribeau |
 | Dancer | Josephine Andrews |
 | Dancer | Marquita Living |
-| Dancer | Muriel Ives |
 | Dancer | Nancy Milton |
 | Dancer | Patricia Brooks |
 | Dancer | Peyton Townes |
@@ -698,7 +683,6 @@ No pre-Broadway engagement recorded.
 | Singer | George Cayley |
 | Singer | James Fox |
 | Singer | Jeannine Cowles |
-| Singer | John Addis |
 | Singer | Sara Jane Wilson |
 | Singing Ensemble | Eileen Coffman |
 | Slim | John Addis |

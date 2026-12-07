@@ -51,34 +51,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Barbara Slate"
-      person_id: "8389"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Beatrice Kraft"
-      person_id: "8820"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Bonnie Evans"
-      person_id: "12411"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Carol Ohmart"
-      person_id: "14792"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Dancer"
       performer: "Devra Kline"
       person_id: "23212"
@@ -93,23 +65,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "A Peddler"
-      performer: "Earle MacVeigh"
-      person_id: "26478"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble/Other Roles"
       performer: "Erica Twiford"
       person_id: "31312"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Princess Zubbediya of Damascus"
-      performer: "Florence Lessing"
-      person_id: "34127"
       billing: null
       start: null
       end: null
@@ -128,44 +86,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Muezzin"
-      performer: "Gerald Cardoni"
-      person_id: "39855"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Second Policeman"
-      performer: "Hal Hackett"
-      person_id: "42896"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Wazir of Police"
       performer: "Henry Calvin"
       person_id: "46040"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Akbar"
-      performer: "Jack Dodds"
-      person_id: "50197"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Jack Mei Ling"
-      person_id: "50496"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Street Woman"
-      performer: "Jo Ann O'Connell"
-      person_id: "55742"
       billing: null
       start: null
       end: null
@@ -191,58 +114,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Muezzin"
-      performer: "Kirby Smith"
-      person_id: "63912"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Lila Jackson"
-      person_id: "67198"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Louis Polacek"
-      person_id: "69226"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ayah to Zubbediya"
       performer: "Lucy Andonian"
       person_id: "69995"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Singer"
-      performer: "Lynne Stuart"
-      person_id: "70518"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dervish"
-      performer: "Marc Wilder"
-      person_id: "72068"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Mario Lamm"
-      person_id: "73925"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Neile Adams"
-      person_id: "84180"
       billing: null
       start: null
       end: null
@@ -268,20 +142,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Ralph Strane"
-      person_id: "91198"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Reiko Sato"
-      person_id: "92081"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "The Caliph"
       performer: "Richard Kiley"
       person_id: "92876"
@@ -289,37 +149,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Singer"
-      performer: "Richard Oneto"
-      person_id: "93024"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Singer"
-      performer: "Richard Vine"
-      person_id: "93223"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Singer"
-      performer: "Robert Lamont"
-      person_id: "94381"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Dancer"
       performer: "Roberta Stevenson"
       person_id: "95083"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Rodolfo Silva"
-      person_id: "95326"
       billing: null
       start: null
       end: null
@@ -341,27 +173,6 @@ people:
     - character: "Wazir's Guard"
       performer: "Steve Reeves"
       person_id: "101575"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Thelma Dare"
-      person_id: "104018"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Tom Charlesworth"
-      person_id: "105331"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Truman Gaige"
-      person_id: "106273"
       billing: null
       start: null
       end: null
@@ -394,13 +205,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "The Wazir of Police"
-      performer: "Henry Calvin"
-      person_id: "46040"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Unnamed role"
       performer: "Julie Wilson"
       person_id: "61255"
@@ -411,13 +215,6 @@ people:
     - character: "Unnamed role"
       performer: "Ted Thurston"
       person_id: "103295"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Richard Oneto"
-      person_id: "93024"
       billing: null
       start: null
       end: null
@@ -481,13 +278,6 @@ people:
     - character: "Unnamed role"
       performer: "George Martin"
       person_id: "39096"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Neile Adams"
-      person_id: "84180"
       billing: null
       start: null
       end: null
@@ -565,13 +355,6 @@ people:
     - character: "The Widow Yussef; Singer"
       performer: "Barbara Slate"
       person_id: "8389"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Sandra Stahl"
-      person_id: "98514"
       billing: null
       start: null
       end: null
@@ -1325,10 +1108,8 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| A Peddler | Earle MacVeigh |
 | A Peddler; First Beggar; Prosecutor | Earle MacVeigh |
 | A Servant; Singer | Richard Vine |
-| Akbar | Jack Dodds |
 | Akbar; Dervish; Diwan Dancer | Jack Dodds |
 | Assiz; Dervish; Diwan Dancer | Marc Wilder |
 | Attendant | John Weidemann |
@@ -1343,34 +1124,16 @@ No pre-Broadway engagement recorded.
 | Dancer | Patricia Dale |
 | Dancer | Roberta Stevenson |
 | Dancer; Diwan Dancer | Neile Adams |
-| Dervish | Marc Wilder |
 | Doorman | Jack Mei Ling |
-| Ensemble/Other Roles | Thelma Dare |
-| Ensemble/Other Roles | Tom Charlesworth |
-| Ensemble/Other Roles | Truman Gaige |
-| Ensemble/Other Roles | Bonnie Evans |
-| Ensemble/Other Roles | Carol Ohmart |
 | Ensemble/Other Roles | Erica Twiford |
-| Ensemble/Other Roles | Jack Mei Ling |
 | Ensemble/Other Roles | Ania Romaine |
 | Ensemble/Other Roles | Anita Coulter |
-| Ensemble/Other Roles | Lila Jackson |
-| Ensemble/Other Roles | Louis Polacek |
-| Ensemble/Other Roles | Mario Lamm |
-| Ensemble/Other Roles | Barbara Slate |
-| Ensemble/Other Roles | Neile Adams |
-| Ensemble/Other Roles | Beatrice Kraft |
-| Ensemble/Other Roles | Ralph Strane |
-| Ensemble/Other Roles | Reiko Sato |
-| Ensemble/Other Roles | Rodolfo Silva |
 | Hajj | Alfred Drake |
 | Hassan-Ben; Second Policeman | Hal Hackett |
 | Imam of the Mosque; Singer; The Bangle Man | Richard Oneto |
 | Jawan | Truman Gaige |
 | Lalume | Joan Diener |
 | Marsinah | Doretta Morrow |
-| Muezzin | Gerald Cardoni |
-| Muezzin | Kirby Smith |
 | Muezzin; A Merchant; Singer | Kirby Smith |
 | Muezzin; Singer | Gerald Cardoni |
 | Muezzin; Singer | Louis Polacek |
@@ -1380,27 +1143,19 @@ No pre-Broadway engagement recorded.
 | Princess of Ababu | Patricia Dunn |
 | Princess of Ababu | Reiko Sato |
 | Princess Samaris of Bangalore | Beatrice Kraft |
-| Princess Zubbediya of Damascus | Florence Lessing |
 | Princess Zubbediya of Damascus; Street Dancer | Florence Lessing |
 | Public Poet, later called Hajj | Alfred Drake |
 | Second Beggar; Singer | Robert Lamont |
-| Second Policeman | Hal Hackett |
 | Singer | Erica Twiford |
 | Singer | George Yarick |
 | Singer | Anita Coulter |
-| Singer | Lynne Stuart |
-| Singer | Richard Oneto |
-| Singer | Richard Vine |
-| Singer | Robert Lamont |
 | Singer; Slave Girl | Lila Jackson |
 | Singer; Street Woman | Jo Ann O'Connell |
 | Singer; Street Woman | Lynne Stuart |
 | Slave Girl | Carol Ohmart |
 | Slave Girl | Joyce Palmer |
 | Slave Girl | Sandra Stahl |
-| Street Woman | Jo Ann O'Connell |
 | The Caliph | Richard Kiley |
-| The Wazir of Police | Henry Calvin |
 | The Widow Yussef; Singer | Barbara Slate |
 | Third Beggar | Rodolfo Silva |
 | Unnamed role | Stuart Hodes |
@@ -1415,11 +1170,8 @@ No pre-Broadway engagement recorded.
 | Unnamed role | George Martin |
 | Unnamed role | Julie Wilson |
 | Unnamed role | Arthur Hammond |
-| Unnamed role | Neile Adams |
 | Unnamed role | Prue Ward |
-| Unnamed role | Richard Oneto |
 | Unnamed role | Ronnie Field |
-| Unnamed role | Sandra Stahl |
 | Wazir of Police | Henry Calvin |
 | Wazir's Guard | Stephen Ferry |
 | Wazir's Guard | Steve Reeves |

@@ -30,20 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Messenger"
-      performer: "Alexander Cross"
-      person_id: "2602"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Waiter"
-      performer: "Allen Nourse"
-      person_id: "3799"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Spectator"
       performer: "Burton Mallory"
       person_id: "13581"
@@ -68,13 +54,6 @@ people:
     - character: "Paul Verin"
       performer: "Claude Rains"
       person_id: "18802"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Peddler"
-      performer: "Daniel Hamilton"
-      person_id: "20940"
       billing: null
       start: null
       end: null
@@ -128,13 +107,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Mimi"
-      performer: "Janet Rathbun"
-      person_id: "52931"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Adele Verin"
       performer: "Jean Arthur"
       person_id: "53420"
@@ -149,13 +121,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Market-woman"
-      performer: "Kay Miller"
-      person_id: "62866"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Baron de Montford"
       performer: "Lionel Braham"
       person_id: "67900"
@@ -166,20 +131,6 @@ people:
     - character: "Maid"
       performer: "Lucille Lortel"
       person_id: "69913"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Old Lady"
-      performer: "Marie Hunt"
-      person_id: "73523"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Sister Sophie"
-      performer: "Marjorie Dalton"
-      person_id: "74353"
       billing: null
       start: null
       end: null
@@ -205,13 +156,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Pierre"
-      performer: "Paul Wilson"
-      person_id: "88093"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Louis"
       performer: "Ray Harper"
       person_id: "91529"
@@ -222,13 +166,6 @@ people:
     - character: "Spectator"
       performer: "Ray Lawrence"
       person_id: "91562"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Danglas"
-      performer: "Richard Barrows"
-      person_id: "92499"
       billing: null
       start: null
       end: null
@@ -507,7 +444,6 @@ No pre-Broadway engagement recorded.
 | Charlot; Messenger | Alexander Cross |
 | Chonchon | Dennie Moore |
 | Curly | Carleton Young |
-| Danglas | Richard Barrows |
 | Danglas; Jean | Richard Barrows |
 | English Officer | David Hughes |
 | Fernand Demoncey | Romaine Callender |
@@ -522,30 +458,22 @@ No pre-Broadway engagement recorded.
 | Maid; Market-woman; Nichette | Kay Miller |
 | Maniac | Marshall Hale |
 | Margot | Emily Lowry |
-| Market-woman | Kay Miller |
 | Market-woman; Old Lady | Marie Hunt |
 | Market-woman; Sister Sophie | Marjorie Dalton |
-| Messenger | Alexander Cross |
 | Midinette | Tucker McGuire |
 | Midinette | Hester Holm |
 | Midinette | Rita Agostini |
-| Mimi | Janet Rathbun |
-| Old Lady | Marie Hunt |
 | Paul Verin | Claude Rains |
 | Peddler | William Boren |
-| Peddler | Daniel Hamilton |
 | Peddler | Julien Garfield |
 | Peddler | Roger Paul Craig |
 | Peddler; Station Master | Daniel Hamilton |
-| Pierre | Paul Wilson |
 | Sister Rose | Mona Moray |
-| Sister Sophie | Marjorie Dalton |
 | Soldier of the Foreign Legion | James J Coyle |
 | Spectator | Burton Mallory |
 | Spectator | Milton Owen |
 | Spectator | Ray Lawrence |
 | Spectator | Robert Neff |
-| Waiter | Allen Nourse |
 
 Roles are alphabetical; the source does not preserve billing order.
 

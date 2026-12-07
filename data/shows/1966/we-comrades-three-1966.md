@@ -114,48 +114,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Mother [Alternate]"
-      performer: "Esther Benson"
-      person_id: "31832"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Walt Whitman [Alternate]"
-      performer: "Dan Bly"
-      person_id: "20601"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Young Woman [Alternate]"
-      performer: "Olivia Cole"
-      person_id: "86013"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Young Walt [Alternate]"
-      performer: "Clayton Corzatte"
-      person_id: "18929"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Young Woman [Alternate]"
-      performer: "Jennifer Harmon"
-      person_id: "54538"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Young Woman [Alternate]"
-      performer: "Rosemary Harris"
-      person_id: "96280"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Mother"
       performer: "Helen Hayes"
       person_id: "pbp-helenhayes"
@@ -325,22 +283,16 @@ No pre-Broadway engagement recorded.
 | Mother | Esther Benson |
 | Mother | "i" Helen Hayes |
 | Mother | Helen Hayes |
-| Mother [Alternate] | Esther Benson |
 | Walt | Sydney Walker |
 | Walt | Alan Fudge |
 | Walt Whitman | Will Geer |
 | Walt Whitman | Dan Bly |
-| Walt Whitman [Alternate] | Dan Bly |
 | Young Walt | Clayton Corzatte |
 | Young Walt | Marco St John |
-| Young Walt [Alternate] | Clayton Corzatte |
 | Young Woman | Jennifer Harmon |
 | Young Woman | Olivia Cole |
 | Young Woman | Patricia Conolly |
 | Young Woman | Rosemary Harris |
-| Young Woman [Alternate] | Jennifer Harmon |
-| Young Woman [Alternate] | Olivia Cole |
-| Young Woman [Alternate] | Rosemary Harris |
 
 Roles are alphabetical; the source does not preserve billing order.
 

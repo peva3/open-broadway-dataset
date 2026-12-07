@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Teresa"
-      performer: "Adele Giglio"
-      person_id: "989"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Donna Rosa"
       performer: "Augusta Merighi"
       person_id: "7701"
@@ -237,7 +230,6 @@ No pre-Broadway engagement recorded.
 | Mr. Charles | Gino Giovanetti |
 | Pasquale; Teresa | Adele Giglio |
 | Perrelli | Nino Di Salle |
-| Teresa | Adele Giglio |
 
 Roles are alphabetical; the source does not preserve billing order.
 

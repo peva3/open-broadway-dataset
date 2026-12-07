@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Chicago News"
-      performer: "Bernice Richmond"
-      person_id: "9765"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Victor"
       performer: "Donald Gallaher"
       person_id: "24249"
@@ -75,13 +68,6 @@ people:
     - character: "The Detroit Free Press"
       performer: "George Cassellberry"
       person_id: "38501"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "A Porter"
-      performer: "George Colan"
-      person_id: "38530"
       billing: null
       start: null
       end: null
@@ -305,13 +291,11 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| A Porter | George Colan |
 | A Porter; Photographer | George Colan |
 | Another Porter | Stephen Irving |
 | Bethany | Pauline Lord |
 | Brady | George MacFarlane |
 | Chicago Herald and Examiner | Jarvis Kerr |
-| Chicago News | Bernice Richmond |
 | Chicago News; First Woman | Bernice Richmond |
 | Chicago Tribune | Jean Rich |
 | First Man | Thomas Meegan |

@@ -31,20 +31,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Dancer"
-      performer: "Arthur Partington"
-      person_id: "7227"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Barbara McCutcheon"
-      person_id: "8316"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "One of the Speedy Pair"
       performer: "Bill Bradley"
       person_id: "11050"
@@ -66,23 +52,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Miss Mysticism"
-      performer: "Carolyn Maye"
-      person_id: "15041"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Elizabeth Cooper"
       performer: "Cheryl Archer"
       person_id: "17489"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Singer"
-      performer: "David Collyer"
-      person_id: "21630"
       billing: null
       start: null
       end: null
@@ -101,58 +73,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Elizabeth Gibson"
-      person_id: "29580"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Trapeze Artist"
       performer: "Elly Ardelty"
       person_id: "30123"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Walt"
-      performer: "Evans Thornton"
-      person_id: "32750"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Soloist"
-      performer: "Faye Elizabeth Smith"
-      person_id: "33549"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Lawyer"
-      performer: "Frank Westbrook"
-      person_id: "36082"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "A Go-Getter"
-      performer: "Gene Tobin"
-      person_id: "38043"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Miss Horoscope"
-      performer: "Holly Harris"
-      person_id: "47148"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Jack Claus"
-      person_id: "50142"
       billing: null
       start: null
       end: null
@@ -171,30 +94,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Jay Lloyd"
-      person_id: "53311"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "The Magician"
       performer: "Jay Marshall"
       person_id: "53317"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Correspondent"
-      performer: "Jean Kinsella"
-      person_id: "53614"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "John Diggs"
-      person_id: "57276"
       billing: null
       start: null
       end: null
@@ -220,48 +122,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Joseph James"
-      person_id: "59694"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Josephine Lambert"
-      person_id: "60218"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Jules Racine"
-      person_id: "60884"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "A Go-Getter"
-      performer: "Larry Robbins"
-      person_id: "64783"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Tot"
-      performer: "Lenn Dale"
-      person_id: "65966"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Lily Paget"
-      person_id: "67665"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "William Taylor"
       performer: "Lyle Bettger"
       person_id: "70334"
@@ -269,37 +129,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Mariane Oliphant"
-      person_id: "73263"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Singer"
-      performer: "Marie Leidal"
-      person_id: "73569"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Will"
-      performer: "Mark Kramer"
-      person_id: "74689"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Susan Cooper"
       performer: "Nanette Fabray"
       person_id: "83635"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Child"
-      performer: "Nina Frenkin"
-      person_id: "84928"
       billing: null
       start: null
       end: null
@@ -325,27 +157,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "A Go-Getter"
-      performer: "Robert Byrn"
-      person_id: "93829"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Rosalie Alter"
-      person_id: "95939"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Hep Cat"
-      performer: "Scott Merrill"
-      person_id: "99025"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Dancer"
       performer: "Stanley Simmons"
       person_id: "100956"
@@ -356,55 +167,6 @@ people:
     - character: "Ensemble/Other Roles"
       performer: "\"ii\" Stanley Simmons"
       person_id: "100958"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Sylvia Stahlman"
-      person_id: "102726"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Tony Charmoli"
-      person_id: "105861"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Boylan"
-      performer: "Victor Clarke"
-      person_id: "107146"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Child"
-      performer: "Vincent Gugleotti"
-      person_id: "107430"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Virginia Conwell"
-      person_id: "107836"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dancer"
-      performer: "Wana Allison"
-      person_id: "109385"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "William Veasey"
-      person_id: "111639"
       billing: null
       start: null
       end: null
@@ -1063,9 +825,6 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| A Go-Getter | Gene Tobin |
-| A Go-Getter | Larry Robbins |
-| A Go-Getter | Robert Byrn |
 | A Go-Getter; Boylan; Charlie Hamilton; Interlocutor; Singer | Victor Clarke |
 | A Go-Getter; George Hamilton Beacon; Harvey; Leader; Mr. Cynic; Singer | David Thomas |
 | A Go-Getter; Hank; Singer | Robert Byrn |
@@ -1076,18 +835,12 @@ No pre-Broadway engagement recorded.
 | A Go-Getter; Singer; Will | Mark Kramer |
 | Bell Hop; Dancer; Hep Cat; One of the Flighty Pair | Scott Merrill |
 | Ben; Child; Tot | Lenn Dale |
-| Boylan | Victor Clarke |
-| Child | Vincent Gugleotti |
-| Child | Nina Frenkin |
 | Child; Dancer | Nina Frenkin |
 | Child; Tot | Vincent Gugleotti |
 | Child; Tot | Rosalie Alter |
-| Correspondent | Jean Kinsella |
 | Correspondent; Dancer; Hep Cat; One of the Flighty Pair | Jean Kinsella |
 | Dancer | Stanley Simmons |
-| Dancer | Wana Allison |
 | Dancer | Janet Gaylord |
-| Dancer | Arthur Partington |
 | Dancer; Father; Hep Cat | Jack Claus |
 | Dancer; Hep Cat | Jay Lloyd |
 | Dancer; Hep Cat | Mariane Oliphant |
@@ -1099,36 +852,17 @@ No pre-Broadway engagement recorded.
 | Elizabeth Cooper | Carol O'Donnell |
 | Elizabeth Cooper | Cheryl Archer |
 | Ensemble/Other Roles | "ii" Stanley Simmons |
-| Ensemble/Other Roles | Sylvia Stahlman |
-| Ensemble/Other Roles | Tony Charmoli |
-| Ensemble/Other Roles | Virginia Conwell |
 | Ensemble/Other Roles | Bill Bradley |
-| Ensemble/Other Roles | William Veasey |
-| Ensemble/Other Roles | Elizabeth Gibson |
-| Ensemble/Other Roles | Jack Claus |
-| Ensemble/Other Roles | Jay Lloyd |
-| Ensemble/Other Roles | John Diggs |
 | Ensemble/Other Roles | "i" Johnny Thompson |
-| Ensemble/Other Roles | Joseph James |
-| Ensemble/Other Roles | Josephine Lambert |
-| Ensemble/Other Roles | Jules Racine |
-| Ensemble/Other Roles | Lily Paget |
-| Ensemble/Other Roles | Mariane Oliphant |
-| Ensemble/Other Roles | Barbara McCutcheon |
 | Ensemble/Other Roles | Pat Hammerlee |
-| Ensemble/Other Roles | Rosalie Alter |
 | Entertainer | Virginia Conwell |
 | Girl; Singer | Josephine Lambert |
 | Girl; Singer | Marie Leidal |
 | Harvey | "ii" David Thomas |
-| Hep Cat | Scott Merrill |
 | Hobo | Johnny Thompson |
 | Johnny Cooper | Johnny Stewart |
-| Lawyer | Frank Westbrook |
 | Mary Jo; Miss Horoscope; Singer | Holly Harris |
-| Miss Horoscope | Holly Harris |
 | Miss Ideal Man; Singer | Sylvia Stahlman |
-| Miss Mysticism | Carolyn Maye |
 | Miss Mysticism; Singer | Carolyn Maye |
 | One of the Quartette | William Veasey |
 | One of the Quartette | James Young |
@@ -1136,22 +870,16 @@ No pre-Broadway engagement recorded.
 | One of the Quartette | Joseph James |
 | One of the Speedy Pair | Bill Bradley |
 | Sam Cooper | Ray Middleton |
-| Singer | David Collyer |
 | Singer | Dorothea Berthelson |
-| Singer | Marie Leidal |
 | Singer | Peggy Turnley |
 | Singer | Dorthea Berthelsen |
 | Singer; Soloist | Faye Elizabeth Smith |
 | Singer; Soloist | Lily Paget |
 | Singer; Tim; Walt | Evans Thornton |
-| Soloist | Faye Elizabeth Smith |
 | Susan Cooper | Nanette Fabray |
 | The Magician | Jay Marshall |
-| Tot | Lenn Dale |
 | Trapeze Artist | Elizabeth Gibson |
 | Trapeze Artist | Elly Ardelty |
-| Walt | Evans Thornton |
-| Will | Mark Kramer |
 | William Taylor | Lyle Bettger |
 
 Roles are alphabetical; the source does not preserve billing order.

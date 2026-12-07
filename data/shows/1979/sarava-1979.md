@@ -66,20 +66,6 @@ people:
       end: null
       note: null
     - character: "Ensemble"
-      performer: "David Kottke"
-      person_id: "21930"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Costas"
-      performer: "Doncharles Manning"
-      person_id: "24417"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
       performer: "Donna Cyrus"
       person_id: "24435"
       billing: null
@@ -101,22 +87,8 @@ people:
       end: null
       note: null
     - character: "Ensemble"
-      performer: "Gaetan Young"
-      person_id: "37491"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
       performer: "Ivson Polk"
       person_id: "49166"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Jack Neubeck"
-      person_id: "50530"
       billing: null
       start: null
       end: null
@@ -138,13 +110,6 @@ people:
     - character: "Ensemble"
       performer: "John Leslie Wolfe"
       person_id: "57980"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Casino Owner"
-      performer: "Ken Waller"
-      person_id: "63244"
       billing: null
       start: null
       end: null
@@ -222,13 +187,6 @@ people:
     - character: "Ensemble"
       performer: "Trudie Green"
       person_id: "106245"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Wilfredo Suarez"
-      person_id: "109889"
       billing: null
       start: null
       end: null
@@ -692,26 +650,20 @@ No pre-Broadway engagement recorded.
 | Antonio | Alan Abrams |
 | Arigof | Roderick Spencer Sibert |
 | Card Game Dealer; Ensemble; Senhor Baldez | Jack Neubeck |
-| Casino Owner | Ken Waller |
 | Casino Owner; Ensemble; Priest | Ken Waller |
-| Costas | Doncharles Manning |
 | Costas; Ensemble | Doncharles Manning |
 | Dionisia | Carol Jean Lewis |
 | Dona Paiva | Betty Walker |
 | Ensemble | Steve J. Ace |
 | Ensemble | Thelma Anne Nevitt |
 | Ensemble | Trudie Green |
-| Ensemble | Wilfredo Suarez |
 | Ensemble | Wynonna Smith |
 | Ensemble | Adrienne Frimet |
 | Ensemble | Brenda Garratt |
-| Ensemble | David Kottke |
 | Ensemble | Donna Cyrus |
 | Ensemble | Frank Cruz |
 | Ensemble | Freida Ann Williams |
-| Ensemble | Gaetan Young |
 | Ensemble | Ivson Polk |
-| Ensemble | Jack Neubeck |
 | Ensemble | Jane Judge |
 | Ensemble | John Leslie Wolfe |
 | Ensemble | Marlène Danielle |

@@ -65,13 +65,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "A Corporal"
-      performer: "Harry Wise"
-      person_id: "44525"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Donata"
       performer: "Helen Tilden"
       person_id: "45644"
@@ -107,30 +100,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Older Ali Brother"
-      performer: "Martin Wolfson"
-      person_id: "75392"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Messenger from Persia"
       performer: "Paul Yost"
       person_id: "88104"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "A Knight Crusader"
-      performer: "Philip Foster"
-      person_id: "89716"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ghazan, Kaan of Persia"
-      performer: "Sanford Meisner"
-      person_id: "98576"
       billing: null
       start: null
       end: null
@@ -166,13 +138,6 @@ people:
     - character: "A Moslem Priest"
       performer: "Thomas Mackay"
       person_id: "104625"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "A Buddhist Priest"
-      performer: "Vincent Sherman"
-      person_id: "107470"
       billing: null
       start: null
       end: null
@@ -364,13 +329,10 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| A Buddhist Priest | Vincent Sherman |
 | A Buddhist Priest; Christian Traveller | Vincent Sherman |
 | A Confucian Priest; A Corporal; One Ali Brother | Harry Wise |
-| A Corporal | Harry Wise |
 | A Dervish | John Henry |
 | A Dominican Monk | Walter Coy |
-| A Knight Crusader | Philip Foster |
 | A Knight Crusader; Chamberlain | Philip Foster |
 | A Mahometan Captain of Ghazan's Army | Albert Van Dekker |
 | A Mahometan Captain of Ghazan's Army; Boatswain | Albert Dekker |
@@ -382,14 +344,12 @@ No pre-Broadway engagement recorded.
 | Donata | Helen Tilden |
 | Donata's Father | John C Davis |
 | Donata's Father | John Davis |
-| Ghazan, Kaan of Persia | Sanford Meisner |
 | Ghazan, Kaan of Persia; Magian Traveller | Sanford Meisner |
 | Kublai Khan | Sydney Greenstreet |
 | Marco Polo | Earle Larimore |
 | Marco's Father | Frederick Roland |
 | Marco's Uncle | Harry Mestayer |
 | Messenger from Persia | Paul Yost |
-| Older Ali Brother | Martin Wolfson |
 | Princess Kukachin | Sylvia Field |
 | Tedaldo | Louis Veda |
 | The Prostitute | Therese Guerini |

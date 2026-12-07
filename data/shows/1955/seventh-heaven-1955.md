@@ -72,13 +72,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Dancer"
-      performer: "Bonnie Evans"
-      person_id: "12411"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Fifi"
       performer: "Chita Rivera"
       person_id: "17643"
@@ -100,23 +93,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Singer"
-      performer: "Edmund Hall"
-      person_id: "27311"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Vulmir"
       performer: "Ferdi Hoffman"
       person_id: "33661"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "French Official"
-      performer: "George Burles"
-      person_id: "38439"
       billing: null
       start: null
       end: null
@@ -142,58 +121,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Streetwalker"
-      performer: "Helena Seroy"
-      person_id: "45755"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Second French Soldier"
-      performer: "James E Wall"
-      person_id: "51458"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Singer"
-      performer: "Jeanne Schlegel"
-      person_id: "54028"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Artist"
-      performer: "Jimmy White"
-      person_id: "55719"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Fleegle (The Rat)"
       performer: "Joe Flynn"
       person_id: "56318"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Singer"
-      performer: "John Carter"
-      person_id: "57094"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Second American Solider"
-      performer: "Joseph Flynn"
-      person_id: "59594"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Singer"
-      performer: "Joy Marlene"
-      person_id: "60458"
       billing: null
       start: null
       end: null
@@ -205,37 +135,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Streetwalker"
-      performer: "Lee Theodore"
-      person_id: "65748"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Second Sailor"
-      performer: "Leo Kayworth"
-      person_id: "66096"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Father Chevillon"
       performer: "Malcolm Lee Beggs"
       person_id: "71772"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Midinette"
-      performer: "Nancy Lynch"
-      person_id: "83533"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Singer"
-      performer: "Nanette Vezina"
-      person_id: "83641"
       billing: null
       start: null
       end: null
@@ -247,37 +149,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "First Sailor"
-      performer: "Philip Cook"
-      person_id: "89692"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Dancer"
       performer: "Philip Salem"
       person_id: "89838"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Singer"
-      performer: "Ralph Quist"
-      person_id: "91153"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Singer"
-      performer: "Ralph Wayne"
-      person_id: "91221"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Singer"
-      performer: "Ray Saint Jacques"
-      person_id: "91613"
       billing: null
       start: null
       end: null
@@ -317,30 +191,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Singer"
-      performer: "Walter Brandin"
-      person_id: "108946"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Organ Grinder"
-      performer: "William Carson"
-      person_id: "110367"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Dancer"
       performer: "William Guske"
       person_id: "110720"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Singer"
-      performer: "Winifred Ainslee"
-      person_id: "111932"
       billing: null
       start: null
       end: null
@@ -821,7 +674,6 @@ No pre-Broadway engagement recorded.
 | Accordionist | Dominic Cortese |
 | Apache; Singer | Edmund Hall |
 | Apache; Singer | Ralph Wayne |
-| Artist | Jimmy White |
 | Artist; Dancer | Jimmy White |
 | Baker Boy; Second American Solider; Singer | Joseph Flynn |
 | Boule | Kurt Kasznar |
@@ -833,7 +685,6 @@ No pre-Broadway engagement recorded.
 | Collette | Patricia Hammerlee |
 | Dancer | Victor Duntiere |
 | Dancer | William Guske |
-| Dancer | Bonnie Evans |
 | Dancer | Philip Salem |
 | Dancer | Rebecca Vorno |
 | Dancer; First Sailor | Philip Cook |
@@ -848,41 +699,22 @@ No pre-Broadway engagement recorded.
 | First American Soldier; Singer; Street Cleaner | Ralph Quist |
 | First French Soldier; First Sengalese; Singer | Ray Saint Jacques |
 | First Nun; Singer | Nanette Vezina |
-| First Sailor | Philip Cook |
 | Fleegle (The Rat) | Joe Flynn |
 | Fleegle (The Rat) | Robert Clary |
 | Flower Vendor; Singer | Winifred Ainslee |
-| French Official | George Burles |
 | French Official; Singer | George Burles |
 | Gobin | David Collyer |
 | Housewife; Singer | Jeanne Schlegel |
 | Inspector | Scott Merrill |
-| Midinette | Nancy Lynch |
 | Mme. Suze | Bea Arthur |
 | Mme. Suze | Beatrice Arthur |
-| Organ Grinder | William Carson |
 | Organ Grinder; Singer | William Carson |
 | Policeman; Singer | Walter Brandin |
-| Second American Solider | Joseph Flynn |
-| Second French Soldier | James E Wall |
 | Second French Soldier; Second Sengalese; Singer | James E Wall |
 | Second Nun; Singer | Joy Marlene |
-| Second Sailor | Leo Kayworth |
 | Second Sailor; Singer | Leo Kayworth |
-| Singer | Walter Brandin |
-| Singer | Winifred Ainslee |
-| Singer | Edmund Hall |
 | Singer | Alexandra Moss |
 | Singer | Gwen Harmon |
-| Singer | Jeanne Schlegel |
-| Singer | John Carter |
-| Singer | Joy Marlene |
-| Singer | Nanette Vezina |
-| Singer | Ralph Quist |
-| Singer | Ralph Wayne |
-| Singer | Ray Saint Jacques |
-| Streetwalker | Helena Seroy |
-| Streetwalker | Lee Theodore |
 | Streetwalker | Lee Becker |
 | Vulmir | Ferdi Hoffman |
 

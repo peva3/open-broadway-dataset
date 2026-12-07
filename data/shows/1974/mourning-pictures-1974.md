@@ -38,43 +38,8 @@ people:
       end: null
       note: null
     - character: "Performer"
-      performer: "Donald Symington"
-      person_id: "24385"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
       performer: "Dorothea Joyce"
       person_id: "24809"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Kathryn Walker"
-      person_id: "62694"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Leora Dana"
-      person_id: "66575"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Leslie Ackerman"
-      person_id: "66636"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Philip Carlson"
-      person_id: "89680"
       billing: null
       start: null
       end: null
@@ -333,12 +298,7 @@ No pre-Broadway engagement recorded.
 | Maggie | Leora Dana |
 | Margaret | Kathryn Walker |
 | Performer | Donald Landon |
-| Performer | Donald Symington |
 | Performer | Dorothea Joyce |
-| Performer | Kathryn Walker |
-| Performer | Leora Dana |
-| Performer | Leslie Ackerman |
-| Performer | Philip Carlson |
 | Philip | Donald Symington |
 | Singer | Dorothea Joyce |
 

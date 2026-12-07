@@ -51,13 +51,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Singer"
-      performer: "BJ Keating"
-      person_id: "8002"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Dancer"
       performer: "Barbara Michaels"
       person_id: "8323"
@@ -79,13 +72,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Miss Winterbottom"
-      performer: "Betsy Holland"
-      person_id: "10393"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Dancer"
       performer: "Betty McMillen"
       person_id: "10733"
@@ -100,23 +86,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Fireman"
-      performer: "Bill Heyer"
-      person_id: "11153"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Singer"
       performer: "Bob Davis"
       person_id: "11971"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Vermont Villager"
-      performer: "Carol Hendricks"
-      person_id: "14738"
       billing: null
       start: null
       end: null
@@ -156,13 +128,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "An Editor"
-      performer: "Dean Campbell"
-      person_id: "22558"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Dancer"
       performer: "Don Crichton"
       person_id: "23933"
@@ -185,13 +150,6 @@ people:
       end: null
       note: null
     - character: "Dancer"
-      performer: "Eric Schepard"
-      person_id: "31245"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dancer"
       performer: "Estelle Aza"
       person_id: "31742"
       billing: null
@@ -201,13 +159,6 @@ people:
     - character: "Dancer"
       performer: "Eva Ralf"
       person_id: "32662"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dancer"
-      performer: "George Reeder"
-      person_id: "39301"
       billing: null
       start: null
       end: null
@@ -236,27 +187,6 @@ people:
     - character: "Mayor of New York"
       performer: "Jack Whiting"
       person_id: "50748"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Singer"
-      performer: "Jerry Craig"
-      person_id: "54907"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dancer"
-      performer: "Joan Morton"
-      person_id: "55989"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Committeeman"
-      performer: "John Bartis"
-      person_id: "56857"
       billing: null
       start: null
       end: null
@@ -303,13 +233,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Vermont Villager"
-      performer: "Laurel Shelby"
-      person_id: "65056"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Mr. Billings"
       performer: "Lawrence Weber"
       person_id: "65399"
@@ -320,13 +243,6 @@ people:
     - character: "Dancer"
       performer: "Lillian Donau"
       person_id: "67346"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Chorus Girl"
-      performer: "Lori Jon"
-      person_id: "68645"
       billing: null
       start: null
       end: null
@@ -348,20 +264,6 @@ people:
     - character: "Singer"
       performer: "Mary Harmon"
       person_id: "75838"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dancer"
-      performer: "Michael Spaeth"
-      person_id: "79192"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Mr. Jenkins"
-      performer: "Robert Lenn"
-      person_id: "94407"
       billing: null
       start: null
       end: null
@@ -418,13 +320,6 @@ people:
     - character: "Dancer"
       performer: "Toni Wheelis"
       person_id: "105820"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dancer"
-      performer: "Virginia Poe"
-      person_id: "107996"
       billing: null
       start: null
       end: null
@@ -983,37 +878,29 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| An Editor | Dean Campbell |
 | An Editor; Singer | Dean Campbell |
 | Bellboy; Singer | Jerry Craig |
-| Chorus Girl | Lori Jon |
 | Chorus Girl; Dancer | Virginia Poe |
 | Chorus Girl; Dancer | Lori Jon |
-| Committeeman | John Bartis |
 | Committeeman; Dancer | Michael Spaeth |
 | Committeeman; Singer | John Bartis |
 | Dancer | Beryl Towbin |
 | Dancer | Toni Wheelis |
 | Dancer | Betty McMillen |
-| Dancer | Virginia Poe |
 | Dancer | Al Craine |
 | Dancer | Chris Carter |
 | Dancer | Christopher Brown |
 | Dancer | "ii" Christopher Brown |
 | Dancer | Don Crichton |
-| Dancer | Eric Schepard |
 | Dancer | Estelle Aza |
 | Dancer | Eva Ralf |
-| Dancer | George Reeder |
 | Dancer | Gerard Leavitt |
 | Dancer | Hugh Lambert |
 | Dancer | Anna Friedland |
-| Dancer | Joan Morton |
 | Dancer | Judy Miller |
 | Dancer | Lillian Donau |
 | Dancer | Marcella Dodge |
 | Dancer | Margot Myers |
-| Dancer | Michael Spaeth |
 | Dancer | Barbara Michaels |
 | Dancer | Ronald Cecill |
 | Dancer | Ruby Herndon |
@@ -1023,16 +910,13 @@ No pre-Broadway engagement recorded.
 | Dancer; Vermont Villager | Joan Morton |
 | Dr. Downer | Thomas Mitchell |
 | Dr. Egelhofer | Ross Martin |
-| Fireman | Bill Heyer |
 | Fireman; Singer | Bill Heyer |
 | Hazel Flagg | Helen Gallagher |
 | Laura Carew | Benay Venuta |
 | Maximilian Lavian | John Pelletti |
 | Mayor of New York | Jack Whiting |
-| Miss Winterbottom | Betsy Holland |
 | Miss Winterbottom; Singer | Betsy Holland |
 | Mr. Billings | Lawrence Weber |
-| Mr. Jenkins | Robert Lenn |
 | Mr. Jenkins; Singer | Robert Lenn |
 | Oleander | Jonathan Harris |
 | Singer | Beverly McFadden |
@@ -1041,16 +925,12 @@ No pre-Broadway engagement recorded.
 | Singer | David Randall |
 | Singer | Dossie Hollingsworth |
 | Singer | Dossie Hollongsworth |
-| Singer | Jerry Craig |
 | Singer | Mary Harmon |
-| Singer | BJ Keating |
 | Singer | Sara Dillon |
 | Singer; Vermont Villager | Carol Hendricks |
 | Singer; Vermont Villager | Laurel Shelby |
 | Singer; Vermont Villager | BJ Keating |
-| Vermont Villager | Carol Hendricks |
 | Vermont Villager | Dorothy Love |
-| Vermont Villager | Laurel Shelby |
 | Vermont Villager | B J Keating |
 | Wallace Cook | John Howard |
 | Wallace Cook | "i" John Howard |

@@ -37,13 +37,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Mario"
-      performer: "Arnold Rooke"
-      person_id: "6736"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Phirous"
       performer: "Denham Lewis"
       person_id: "22927"
@@ -58,23 +51,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Andrea Michelotti"
-      performer: "Ernest Bodkin"
-      person_id: "31452"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Officer of the Inquisition"
       performer: "Fred Hall"
       person_id: "36430"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Raymond of Toulouse"
-      performer: "George Butler"
-      person_id: "38449"
       billing: null
       start: null
       end: null
@@ -89,41 +68,6 @@ people:
     - character: "Maria Zapportas"
       performer: "Helen Simon"
       person_id: "45600"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Judith"
-      performer: "Hutin Britton"
-      person_id: "47825"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "The Unknown Knight"
-      performer: "Matheson Lang"
-      person_id: "76513"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Godfrey"
-      performer: "Philip Cunningham"
-      person_id: "89694"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Du Guesclin"
-      performer: "Roland Arthur"
-      person_id: "95482"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Pietro Morelli"
-      performer: "Shayle Gardner"
-      person_id: "99601"
       billing: null
       start: null
       end: null
@@ -152,13 +96,6 @@ people:
     - character: "Councillor"
       performer: "William Walker"
       person_id: "111668"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Joanne de Beaudricourt"
-      performer: "Winifred Izard"
-      person_id: "111960"
       billing: null
       start: null
       end: null
@@ -342,33 +279,24 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Al Kazar; Godfrey | Philip Cunningham |
 | Alonzo Gastro | Alfred Dean |
-| Andrea Michelotti | Ernest Bodkin |
 | Andrea Michelotti; Issacher | Ernest Bodkin |
 | Arnoldo Zapportas | Elsie Judge |
 | Boemond; Gonzales Ferara; Pietro Morelli | Shayle Gardner |
 | Councillor | William F Walker |
 | Councillor | William Walker |
 | Councillor | George Smith |
-| Du Guesclin | Roland Arthur |
 | Du Guesclin; Man-at-Arms | Roland Arthur |
 | Gianello Battadio; Judith | Hutin Britton |
-| Godfrey | Philip Cunningham |
-| Joanne de Beaudricourt | Winifred Izard |
 | Joanne de Beaudricourt; Ollalla Quintana | Winifred Izard |
 | Juan de Texeda; Raymond of Toulouse | George Butler |
-| Judith | Hutin Britton |
 | Man-at-Arms | Walter Plinge |
 | Maria Zapportas | Helen Simon |
-| Mario | Arnold Rooke |
 | Mario; Tazzaro Zapportas | Arnold Rooke |
 | Mathathias; Matteo Battadio; Matteos Battadios; The Unknown Knight | Matheson Lang |
 | Officer of the Inquisition | Thomas Long |
 | Officer of the Inquisition | Fred Hall |
 | Phirous | Denham Lewis |
-| Pietro Morelli | Shayle Gardner |
 | Rachel | Vera Hurst |
-| Raymond of Toulouse | George Butler |
-| The Unknown Knight | Matheson Lang |
 
 Roles are alphabetical; the source does not preserve billing order.
 

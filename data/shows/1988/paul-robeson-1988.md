@@ -51,13 +51,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Paul Robeson [Alternate]"
-      performer: "Herb Downer"
-      person_id: "46487"
-      billing: null
-      start: null
-      end: null
-      note: null
   understudies:
     - character: "Paul Robeson"
       performer: "Herb Downer"
@@ -328,7 +321,6 @@ No pre-Broadway engagement recorded.
 | Lawrence Brown | Ernie Scott |
 | Paul Robeson | Herb Downer |
 | Paul Robeson | Avery Brooks |
-| Paul Robeson [Alternate] | Herb Downer |
 
 Roles are alphabetical; the source does not preserve billing order.
 

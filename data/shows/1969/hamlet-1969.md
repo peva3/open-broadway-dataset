@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Player"
-      performer: "Alan Brasington"
-      person_id: "1770"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Marcellus"
       performer: "Alan Fudge"
       person_id: "1820"
@@ -47,13 +40,6 @@ people:
     - character: "Ophelia"
       performer: "Amy Levitt"
       person_id: "4396"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Player"
-      performer: "Barry Bostwick"
-      person_id: "8512"
       billing: null
       start: null
       end: null
@@ -349,10 +335,8 @@ No pre-Broadway engagement recorded.
 | Laertes | Michael Durrell |
 | Marcellus | Alan Fudge |
 | Ophelia | Amy Levitt |
-| Player | Alan Brasington |
 | Player | Christina Pickles |
 | Player | Keene Curtis |
-| Player | Barry Bostwick |
 | Polonius | Richard Woods |
 | Rosencrantz | Peter Coffield |
 

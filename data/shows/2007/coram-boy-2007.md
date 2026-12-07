@@ -51,13 +51,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Otis Gardner"
-      performer: "Bill Camp"
-      person_id: "11069"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Meshak Gardiner"
       performer: "Brad Fleischer"
       person_id: "12563"
@@ -131,13 +124,6 @@ people:
     - character: "Choir"
       performer: "Gregory Wright"
       person_id: "42018"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Melissa"
-      performer: "Ivy Vahanian"
-      person_id: "49197"
       billing: null
       start: null
       end: null
@@ -233,13 +219,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Handel"
-      performer: "Quentin Maré"
-      person_id: "90590"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Choir"
       performer: "Renée Brna"
       person_id: "92268"
@@ -292,13 +271,6 @@ people:
     - character: "Adult Alexander Ashbrook"
       performer: "Wayne Wilcox"
       person_id: "109629"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Aaron"
-      performer: "Xanthe Elbrick"
-      person_id: "112180"
       billing: null
       start: null
       end: null
@@ -1268,7 +1240,6 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| Aaron | Xanthe Elbrick |
 | Adult Alexander Ashbrook | Wayne Alan Wilcox |
 | Adult Alexander Ashbrook | Wayne Wilcox |
 | Adult Thomas Ledbury | Dashiell Eaves |
@@ -1297,11 +1268,9 @@ No pre-Broadway engagement recorded.
 | Choir | Sean Cullen |
 | Dr. Smith; Handel | Quentin Maré |
 | Edward Ashbrook | Laura Heisler |
-| Handel | Quentin Maré |
 | Isobel Ashbrook | Karron Graves |
 | Lady Ashbrook | Christina Rouner |
 | Lord Ashbrook | David Andrew Macdonald |
-| Melissa | Ivy Vahanian |
 | Meshak Gardiner | Brad Fleischer |
 | Miss Price | Angela Lin |
 | Molly | Jolly Abraham |
@@ -1309,7 +1278,6 @@ No pre-Broadway engagement recorded.
 | Mrs. Hendry | Jacqueline Antaramian |
 | Mrs. Lynch | Jan Maxwell |
 | Mrs. Milcote | Kathleen McNenny |
-| Otis Gardner | Bill Camp |
 | Otis Gardner; Philip Gaddarn | Bill Camp |
 | Thomas Claymore | Tom Riis Farrell |
 | Toby | Uzo Aduba |

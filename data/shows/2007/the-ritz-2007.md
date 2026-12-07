@@ -51,13 +51,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Aunt Vera"
-      performer: "Angela Pietropinto"
-      person_id: "4982"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Vivian Proclo"
       performer: "Ashlie Atkinson"
       person_id: "7497"
@@ -184,13 +177,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Chuck"
-      performer: "Teddy Coluca"
-      person_id: "103334"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Michael Brick"
       performer: "Terrence Riordan"
       person_id: "103496"
@@ -201,13 +187,6 @@ people:
     - character: "Unnamed role"
       performer: "Caroline Aaron"
       person_id: "14889"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Ashlie Atkinson"
-      person_id: "7497"
       billing: null
       start: null
       end: null
@@ -876,11 +855,9 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Abe | Adam Sietz |
-| Aunt Vera | Angela Pietropinto |
 | Aunt Vera; Maurine | Angela Pietropinto |
 | Carmine Vespucci | Lenny Venito |
 | Chris | Brooks Ashmanskas |
-| Chuck | Teddy Coluca |
 | Chuck; Old Man Vespucci | Teddy Coluca |
 | Claude Perkins | Patrick Kerr |
 | Crisco | Ryan Idol |
@@ -903,7 +880,6 @@ No pre-Broadway engagement recorded.
 | Snooty Patron | Jeffrey Evan Thomas |
 | Tiger | Lucas Near Verbrugghe |
 | Unnamed role | Caroline Aaron |
-| Unnamed role | Ashlie Atkinson |
 | Vivian Proclo | Ashlie Atkinson |
 
 Roles are alphabetical; the source does not preserve billing order.

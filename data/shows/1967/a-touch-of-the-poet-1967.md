@@ -93,13 +93,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Deborah"
-      performer: "Sloane Shelton"
-      person_id: "100420"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Nicholas Gadsby"
       performer: "Herb Foster"
       person_id: "46490"
@@ -321,7 +314,6 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Cornelius Melody | Denholm Elliott |
 | Dan Roche | John Straub |
-| Deborah | Sloane Shelton |
 | Deborah (Mrs. Henry Harford) | Sloane Shelton |
 | Jamie Cregan | G Wood |
 | Mickey Maloy | Geoff Garland |

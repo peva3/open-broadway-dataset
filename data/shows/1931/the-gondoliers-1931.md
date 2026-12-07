@@ -39,13 +39,6 @@ people:
       end: null
       note: null
     - character: "Chorus of Gondoliers, Contadine, etc."
-      performer: "Belle Flower"
-      person_id: "9075"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Chorus of Gondoliers, Contadine, etc."
       performer: "Bert Melrose"
       person_id: "9895"
       billing: null
@@ -151,13 +144,6 @@ people:
       end: null
       note: null
     - character: "Chorus of Gondoliers, Contadine, etc."
-      performer: "Frances Moore"
-      person_id: "34760"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Chorus of Gondoliers, Contadine, etc."
       performer: "Frank Dowling"
       person_id: "35398"
       billing: null
@@ -234,13 +220,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Vittoria"
-      performer: "Mabel Thompson"
-      person_id: "71117"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Chorus of Gondoliers, Contadine, etc."
       performer: "Margaret Bickel"
       person_id: "72298"
@@ -269,13 +248,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Chorus"
-      performer: "Olga Schumacher"
-      person_id: "85797"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Chorus of Gondoliers, Contadine, etc."
       performer: "Patricia Clark"
       person_id: "86947"
@@ -286,13 +258,6 @@ people:
     - character: "Chorus of Gondoliers, Contadine, etc."
       performer: "Rosa Rubenstein"
       person_id: "95926"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Giulia"
-      performer: "Rosalind Shaw"
-      person_id: "95991"
       billing: null
       start: null
       end: null
@@ -524,7 +489,6 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Antonio | Bobby Fuller |
 | Casilda | Ruth Altman |
-| Chorus | Olga Schumacher |
 | Chorus of Gondoliers, Contadine, etc. | Charles Froom |
 | Chorus of Gondoliers, Contadine, etc. | Charles Maduro |
 | Chorus of Gondoliers, Contadine, etc. | Edith Artley |
@@ -535,7 +499,6 @@ No pre-Broadway engagement recorded.
 | Chorus of Gondoliers, Contadine, etc. | Flora Bell |
 | Chorus of Gondoliers, Contadine, etc. | Florence Little |
 | Chorus of Gondoliers, Contadine, etc. | Frances Baviello |
-| Chorus of Gondoliers, Contadine, etc. | Frances Moore |
 | Chorus of Gondoliers, Contadine, etc. | Frank Dowling |
 | Chorus of Gondoliers, Contadine, etc. | Frank Murray |
 | Chorus of Gondoliers, Contadine, etc. | Allan Ware |
@@ -552,7 +515,6 @@ No pre-Broadway engagement recorded.
 | Chorus of Gondoliers, Contadine, etc. | Mary Joe Matthews |
 | Chorus of Gondoliers, Contadine, etc. | Olga Schumacher |
 | Chorus of Gondoliers, Contadine, etc. | Patricia Clark |
-| Chorus of Gondoliers, Contadine, etc. | Belle Flower |
 | Chorus of Gondoliers, Contadine, etc. | Rosa Rubenstein |
 | Chorus of Gondoliers, Contadine, etc. | Rosalyn Shaw |
 | Chorus of Gondoliers, Contadine, etc. | Bert Melrose |
@@ -560,7 +522,6 @@ No pre-Broadway engagement recorded.
 | Fiametta; Chorus of Gondoliers, Contadine, etc. | Frances Moore |
 | Francesco | Sano Marco |
 | Gianetta | Dorothy Seegar |
-| Giulia | Rosalind Shaw |
 | Giulia; Chorus of Gondoliers, Contadine, etc. | Rosalind Shaw |
 | Giuseppe Palmieri | Joseph Macaulay |
 | Giuseppe Palmieri | Joseph Macauley |
@@ -570,7 +531,6 @@ No pre-Broadway engagement recorded.
 | Tessa | Cecilia Branz |
 | The Duchess of Plaza-Toro | Vera Ross |
 | The Duke of Plaza-Toro | Frank Moulan |
-| Vittoria | Mabel Thompson |
 | Vittoria; Chorus of Gondoliers, Contadine, etc. | Mabel Thompson |
 
 Roles are alphabetical; the source does not preserve billing order.

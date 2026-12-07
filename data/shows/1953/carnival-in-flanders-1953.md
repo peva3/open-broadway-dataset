@@ -93,13 +93,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "2nd Officer"
-      performer: "George Martin"
-      person_id: "39096"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Singer"
       performer: "Gloria Van Dorpe"
       person_id: "41152"
@@ -117,13 +110,6 @@ people:
     - character: "Dancer"
       performer: "Harry Day"
       person_id: "43894"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Lisa"
-      performer: "Jean Bradley"
-      person_id: "53448"
       billing: null
       start: null
       end: null
@@ -156,13 +142,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Mourning Woman"
-      performer: "Julie Marlowe"
-      person_id: "61216"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Jan Breughel"
       performer: "Kevin Scott"
       person_id: "63714"
@@ -180,13 +159,6 @@ people:
     - character: "Innkeeper"
       performer: "Lee Goodman"
       person_id: "65616"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dancer"
-      performer: "Lorna Del Maestro"
-      person_id: "68682"
       billing: null
       start: null
       end: null
@@ -222,13 +194,6 @@ people:
     - character: "Dancer"
       performer: "Michael Spaeth"
       person_id: "79192"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Singer"
-      performer: "Norman Weise"
-      person_id: "85518"
       billing: null
       start: null
       end: null
@@ -304,13 +269,6 @@ people:
       end: null
       note: null
     - character: "Dancer"
-      performer: "Sandra Devlin"
-      person_id: "98476"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dancer"
       performer: "Skeet Guenther"
       person_id: "100378"
       billing: null
@@ -320,27 +278,6 @@ people:
     - character: "Singer"
       performer: "Stokeley Gray"
       person_id: "101779"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Katherine"
-      performer: "Undine Forrest"
-      person_id: "106426"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Singer"
-      performer: "Wesley Swails"
-      person_id: "109760"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Singer"
-      performer: "William Noble"
-      person_id: "111242"
       billing: null
       start: null
       end: null
@@ -782,7 +719,6 @@ No pre-Broadway engagement recorded.
 | 1st Citizen; Singer | Wesley Swails |
 | 1st Officer | Ray Mason |
 | 2nd Citizen; Singer | Norman Weise |
-| 2nd Officer | George Martin |
 | 2nd Officer; Dancer | George Martin |
 | 3rd Officer; Dancer | Jimmy Alex |
 | Barber | Bobby Vail |
@@ -796,7 +732,6 @@ No pre-Broadway engagement recorded.
 | Dancer | Greg O'Brien |
 | Dancer | Harry Day |
 | Dancer | John Aristides |
-| Dancer | Lorna Del Maestro |
 | Dancer | Mary Alice Kubes |
 | Dancer | Michael Spaeth |
 | Dancer | Pat Ferrier |
@@ -804,25 +739,19 @@ No pre-Broadway engagement recorded.
 | Dancer | Paul Olson |
 | Dancer | Richard Reed |
 | Dancer | Ronnie Field |
-| Dancer | Sandra Devlin |
 | Dancer; Mourning Woman | Julie Marlowe |
 | Dancer; Mourning Woman | Lorna Del Maestro |
 | Dancer; Mourning Woman | Sandra Devlin |
 | First Officer | Ray Mason |
 | Innkeeper | Lee Goodman |
 | Jan Breughel | Kevin Scott |
-| Katherine | Undine Forrest |
 | Katherine; Singer | Undine Forrest |
-| Lisa | Jean Bradley |
 | Lisa; Singer | Jean Bradley |
 | Mayor | Roy Roberts |
-| Mourning Woman | Julie Marlowe |
 | Orderly; Singer | William Noble |
 | Singer | Stokeley Gray |
 | Singer | Stokey Gray |
-| Singer | Wesley Swails |
 | Singer | Bill Conlon |
-| Singer | William Noble |
 | Singer | Dick Stewart |
 | Singer | Dolores Kempner |
 | Singer | Fred Bryan |
@@ -831,7 +760,6 @@ No pre-Broadway engagement recorded.
 | Singer | Lee Barry |
 | Singer | Mara Landi |
 | Singer | Mary Stanton |
-| Singer | Norman Weise |
 | Singer | Stokely Gray |
 | Siska | Pat Stanley |
 | Tailor | Paul Reed |

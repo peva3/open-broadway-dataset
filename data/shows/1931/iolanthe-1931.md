@@ -95,13 +95,6 @@ people:
       end: null
       note: null
     - character: "Chorus of Fairies, Dukes, Marquises, Earls, Viscou"
-      performer: "Eleanor Gilmore"
-      person_id: "29053"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Chorus of Fairies, Dukes, Marquises, Earls, Viscou"
       performer: "Felix Noonan"
       person_id: "33630"
       billing: null
@@ -153,13 +146,6 @@ people:
     - character: "Celia"
       performer: "Georgina Dieter"
       person_id: "39821"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Chorus of Fairies, Dukes, Marquises, Earls, Viscou"
-      performer: "Gertrude Waldon"
-      person_id: "40387"
       billing: null
       start: null
       end: null
@@ -522,14 +508,12 @@ No pre-Broadway engagement recorded.
 | Chorus of Fairies, Dukes, Marquises, Earls, Viscou | Charlotte LaRose |
 | Chorus of Fairies, Dukes, Marquises, Earls, Viscou | Edith Artley |
 | Chorus of Fairies, Dukes, Marquises, Earls, Viscou | Edward Taylor |
-| Chorus of Fairies, Dukes, Marquises, Earls, Viscou | Eleanor Gilmore |
 | Chorus of Fairies, Dukes, Marquises, Earls, Viscou | Felix Noonan |
 | Chorus of Fairies, Dukes, Marquises, Earls, Viscou | Frances Baviello |
 | Chorus of Fairies, Dukes, Marquises, Earls, Viscou | Francis Clark |
 | Chorus of Fairies, Dukes, Marquises, Earls, Viscou | Frank Dowling |
 | Chorus of Fairies, Dukes, Marquises, Earls, Viscou | Frank Murray |
 | Chorus of Fairies, Dukes, Marquises, Earls, Viscou | Allan Ware |
-| Chorus of Fairies, Dukes, Marquises, Earls, Viscou | Gertrude Waldon |
 | Chorus of Fairies, Dukes, Marquises, Earls, Viscou | Harold Raymond |
 | Chorus of Fairies, Dukes, Marquises, Earls, Viscou | Harrison Fuller |
 | Chorus of Fairies, Dukes, Marquises, Earls, Viscou | Helen Hosp |

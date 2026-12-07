@@ -37,30 +37,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Barrett Martin"
-      person_id: "8494"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Brian Letendre"
-      person_id: "12895"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Performer"
       performer: "Cara Cooper"
       person_id: "14171"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Chad L Schiro"
-      person_id: "15771"
       billing: null
       start: null
       end: null
@@ -114,23 +93,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Justin Greer"
-      person_id: "61569"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Billie \"Veruka\" Wynette"
       performer: "Kelleia Sheerin"
       person_id: "63043"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Kimberly Dawn Neumann"
-      person_id: "63843"
       billing: null
       start: null
       end: null
@@ -142,23 +107,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Lisa Gajda"
-      person_id: "67984"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Wes"
       performer: "Marcus Chait"
       person_id: "72219"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Mark Bove"
-      person_id: "74589"
       billing: null
       start: null
       end: null
@@ -1036,14 +987,7 @@ No pre-Broadway engagement recorded.
 | Bud | "i" Greg Stone |
 | Bud | Matt Cavenaugh |
 | Candi Cane | Tera Lee Pollin |
-| Ensemble/Other Roles | Brian Letendre |
-| Ensemble/Other Roles | Chad L Schiro |
-| Ensemble/Other Roles | Justin Greer |
-| Ensemble/Other Roles | Kimberly Dawn Neumann |
-| Ensemble/Other Roles | Lisa Gajda |
-| Ensemble/Other Roles | Mark Bove |
 | Ensemble/Other Roles | Nicole Baggesen |
-| Ensemble/Other Roles | Barrett Martin |
 | J.D. Letterlaw | Justin Greer |
 | Jesse | Rozz Morehead |
 | Luke "Gator" Daniels | Chad L Schiro |

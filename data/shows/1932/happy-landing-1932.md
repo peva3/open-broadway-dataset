@@ -37,13 +37,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "News Cameraman"
-      performer: "Banfield Taylor"
-      person_id: "8097"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Bellboy"
       performer: "Boris Nicholai"
       person_id: "12498"
@@ -138,13 +131,6 @@ people:
     - character: "Miss Crawford"
       performer: "Marjorie Wood"
       person_id: "74525"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Radio Announcer"
-      performer: "Nolan Leary"
-      person_id: "85137"
       billing: null
       start: null
       end: null
@@ -376,10 +362,8 @@ No pre-Broadway engagement recorded.
 | Mr. Knobb; Radio Announcer | Nolan Leary |
 | Mr. Platt; News Cameraman | Banfield Taylor |
 | Mrs. Thomas W. Dumont | Lenore Chippendale |
-| News Cameraman | Banfield Taylor |
 | Norma Landis | Catherine Dale Owen |
 | Phyllis Blair | Margaret Sullavan |
-| Radio Announcer | Nolan Leary |
 | Reporter | Charles A Richards |
 | Reporter | Harold Bolton |
 | Reporter | Justine Jordan |

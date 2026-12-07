@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "\"Death in the Afternoon\" Performer"
-      performer: "Andre Charise"
-      person_id: "4524"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Lady of the Ensemble"
       performer: "Anne St George"
       person_id: "5919"
@@ -47,13 +40,6 @@ people:
     - character: "Roy Campbell's Continentals"
       performer: "Arnold Lenhart"
       person_id: "6716"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "\"Paree\" Performer"
-      performer: "Beatrice Lillie"
-      person_id: "8829"
       billing: null
       start: null
       end: null
@@ -93,30 +79,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Featured Performer"
-      performer: "Eddie Foy Jr."
-      person_id: "26731"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "\"The Lady With The Tap\" Performer"
-      performer: "Eleanor Powell"
-      person_id: "29134"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "The 6 Spirits of Rhythm"
       performer: "Ernest Meyers"
       person_id: "31545"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "\"Thief in the Night\" Performer"
-      performer: "Ethel Waters"
-      person_id: "32224"
       billing: null
       start: null
       end: null
@@ -131,13 +96,6 @@ people:
     - character: "Roy Campbell's Continentals"
       performer: "Fred Locke"
       person_id: "36519"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "\"Death in the Afternoon\" Performer"
-      performer: "Gene Martel"
-      person_id: "37987"
       billing: null
       start: null
       end: null
@@ -180,20 +138,6 @@ people:
     - character: "Lady of the Ensemble"
       performer: "Helene Ecklund"
       person_id: "45783"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Featured Performer"
-      performer: "Herb Williams"
-      person_id: "46506"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Featured Performer"
-      performer: "James MacColl"
-      person_id: "51846"
       billing: null
       start: null
       end: null
@@ -317,20 +261,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "\"Love is a Dancing Thing\" Performer"
-      performer: "Nina Whitney"
-      person_id: "84994"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Featured Performer"
-      performer: "Paul Haakon"
-      person_id: "87662"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Lady of the Ensemble"
       performer: "Pearl Harris"
       person_id: "88377"
@@ -355,13 +285,6 @@ people:
     - character: "Lady of the Ensemble"
       performer: "Regina Beck"
       person_id: "91982"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dr. Cook"
-      performer: "Reginald Gardiner"
-      person_id: "92040"
       billing: null
       start: null
       end: null
@@ -395,13 +318,6 @@ people:
       end: null
       note: null
     - character: "Featured Performer"
-      performer: "Sue Hastings' Marionettes"
-      person_id: "101926"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Featured Performer"
       performer: "The Eton Boys"
       person_id: "103754"
       billing: null
@@ -411,13 +327,6 @@ people:
     - character: "The 6 Spirits of Rhythm"
       performer: "Theodor Bonn"
       person_id: "104093"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Henrietta"
-      performer: "Vera Allen"
-      person_id: "106819"
       billing: null
       start: null
       end: null
@@ -432,13 +341,6 @@ people:
     - character: "The 6 Spirits of Rhythm"
       performer: "Wilbur Daniels"
       person_id: "109833"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "\"Farewell, My Lovely\" Singer"
-      performer: "Woods Miller"
-      person_id: "112109"
       billing: null
       start: null
       end: null
@@ -786,34 +688,20 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| "Death in the Afternoon" Performer | Gene Martel |
-| "Death in the Afternoon" Performer | Andre Charise |
 | "Death in the Afternoon" Performer; "Farewell, My Lovely" Performer | Gene Martel |
 | "Death in the Afternoon" Performer; "Farewell, My Lovely" Performer | Andre Charise |
 | "Death in the Afternoon" Performer; "Farewell, My Lovely" Performer; "Love is a Dancing Thing" Performer | Nina Whitney |
 | "Death in the Afternoon" Performer; "Farewell, My Lovely" Performer; "Love is a Dancing Thing" Performer | Paul Haakon |
-| "Farewell, My Lovely" Singer | Woods Miller |
 | "Got a Bran' New Suit" Performer; "Hottentot Potentate" Performer; "The Steamboad Whistle" Performer; "Thief in the Night" Performer | Ethel Waters |
 | "Got a Bran' New Suit" Performer; "The Lady With The Tap" Performer | Eleanor Powell |
-| "Love is a Dancing Thing" Performer | Nina Whitney |
 | "O Leo" Performer; "Paree" Performer; "The Toast of Vienna" Performer; Millicent Peabody; She; Sonia | Beatrice Lillie |
 | "O Leo" Performer; Otis in "Homesick Clinic"; Otis in "The Gigolo Business"; Otisovitch; The Sleeper | Herb Williams |
-| "Paree" Performer | Beatrice Lillie |
-| "The Lady With The Tap" Performer | Eleanor Powell |
-| "Thief in the Night" Performer | Ethel Waters |
 | A Man; Aide; Kameroff; Mr. Coldwater; Voice | James MacColl |
 | American Characters | Sue Hastings' Marionettes |
 | Babushka; Henrietta; The Woman; Voice; "Death in the Afternoon" Performer | Vera Allen |
 | Doubletchek; Dr. Cook; He; Rene; The Young Man; "Trains" Performer | Reginald Gardiner |
-| Dr. Cook | Reginald Gardiner |
-| Featured Performer | Sue Hastings' Marionettes |
 | Featured Performer | The Eton Boys |
-| Featured Performer | Eddie Foy Jr. |
-| Featured Performer | Herb Williams |
-| Featured Performer | James MacColl |
-| Featured Performer | Paul Haakon |
 | Featured Performer | Roy Campbell's Continentals |
-| Henrietta | Vera Allen |
 | Lady of the Ensemble | Claire Scott |
 | Lady of the Ensemble | Dee Dee Bridgewater |
 | Lady of the Ensemble | Geri Chopin |

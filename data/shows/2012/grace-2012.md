@@ -30,30 +30,9 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Performer"
-      performer: "Ed Asner"
-      person_id: "26523"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Kate Arrington"
-      person_id: "61983"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Neighbour"
       performer: "Michael Shannon"
       person_id: "79165"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Paul Rudd"
-      person_id: "87956"
       billing: null
       start: null
       end: null
@@ -552,9 +531,6 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Karl | Ed Asner |
 | Neighbour | Michael Shannon |
-| Performer | Ed Asner |
-| Performer | Kate Arrington |
-| Performer | Paul Rudd |
 | Sam | Michael Shannon |
 | Sara | Kate Arrington |
 | Steve | Paul Rudd |

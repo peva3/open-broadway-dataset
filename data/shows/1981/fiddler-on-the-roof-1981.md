@@ -52,20 +52,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble"
-      performer: "Bess Meisler"
-      person_id: "10149"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Bradford Dunaway"
-      person_id: "12597"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Villager"
       performer: "Charles Spoerri"
       person_id: "16997"
@@ -153,13 +139,6 @@ people:
     - character: "Fyedka"
       performer: "Joel Robertson"
       person_id: "56606"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Fruma-Sarah"
-      performer: "Joyce Martin"
-      person_id: "60533"
       billing: null
       start: null
       end: null
@@ -293,13 +272,6 @@ people:
     - character: "Villager"
       performer: "Stephen Wright"
       person_id: "101437"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Grandma Tzeitel"
-      performer: "Susan Sheppard"
-      person_id: "102189"
       billing: null
       start: null
       end: null
@@ -944,11 +916,9 @@ No pre-Broadway engagement recorded.
 | Bielke | Eydie Alyson |
 | Chava | Liz Larsen |
 | Constable | Paul E Hart |
-| Ensemble | Bess Meisler |
 | Ensemble | Susan Tilson |
 | Ensemble | Thomas David Scalise |
 | Ensemble | Tim Tobin |
-| Ensemble | Bradford Dunaway |
 | Ensemble | Charles Spoerri |
 | Ensemble | Elaine Manzel |
 | Ensemble | Jimmy Ferraro |
@@ -963,10 +933,8 @@ No pre-Broadway engagement recorded.
 | Ensemble; Fruma-Sarah; Sasha | Bradford Dunaway |
 | Ensemble; Shandel | Bess Meisler |
 | Ensemble; Yussel | Stephen Wright |
-| Fruma-Sarah | Joyce Martin |
 | Fyedka | Joel Robertson |
 | Golde | Maria Karnilova |
-| Grandma Tzeitel | Susan Sheppard |
 | Grandma Tzeitel; Shprintze | Susan Sheppard |
 | Hodel | Donalyn Petrucci |
 | Lazar Wolf | Paul Lipson |

@@ -37,20 +37,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Cressida's Groom"
-      performer: "Aubrey Morris"
-      person_id: "7572"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Helenus"
-      performer: "Bryan Pringle"
-      person_id: "13310"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble"
       performer: "\"ii\" Charles West"
       person_id: "17146"
@@ -545,7 +531,6 @@ No pre-Broadway engagement recorded.
 | Calchas | John Woodvine |
 | Cassandra | Margaret Courtenay |
 | Cressida | Rosemary Harris |
-| Cressida's Groom | Aubrey Morris |
 | Cressida's Groom; Greek Officer | Aubrey Morris |
 | Deiphobus | Timothy Parkes |
 | Diomedes | Donald Homer |
@@ -562,7 +547,6 @@ No pre-Broadway engagement recorded.
 | Greek Officer | Peter Needham |
 | Hector | Jack Gwillim |
 | Helen | Coral Browne |
-| Helenus | Bryan Pringle |
 | Menelaus | Edward Harvey |
 | Nestor | Job Stewart |
 | Pandarus | Paul Rogers |

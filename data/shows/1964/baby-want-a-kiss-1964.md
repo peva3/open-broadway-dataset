@@ -44,13 +44,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Barney"
-      performer: "Patrick"
-      person_id: "87137"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Emil"
       performer: "Paul Newman"
       person_id: "87872"
@@ -261,7 +254,6 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| Barney | Patrick |
 | Barney (A Dog) | Patrick |
 | Edward | James Costigan |
 | Emil | Paul Newman |

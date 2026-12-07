@@ -72,13 +72,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Tony"
-      performer: "David Gomez"
-      person_id: "21780"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Brenda"
       performer: "Elizabeth Parkinson"
       person_id: "29709"
@@ -163,13 +156,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Lead Vocals"
-      performer: "Michael Cavanaugh"
-      person_id: "78528"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble"
       performer: "Pascale Faye"
       person_id: "86753"
@@ -201,20 +187,6 @@ people:
     - character: "Ensemble"
       performer: "Scott Fowler"
       person_id: "98974"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Sergeant O'Leary"
-      performer: "Scott Wise"
-      person_id: "99089"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Lead Vocals"
-      performer: "Wade Preston"
-      person_id: "108755"
       billing: null
       start: null
       end: null
@@ -310,13 +282,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Eddie [at certain performances]"
-      performer: "William Marrie"
-      person_id: "111126"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Unnamed role"
       performer: "Ron Todorowski"
       person_id: "95701"
@@ -334,13 +299,6 @@ people:
     - character: "Unnamed role"
       performer: "Ted Banfalvi"
       person_id: "pbp-tedbanfalvi"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Judy [at certain performances]"
-      performer: "Dana Stackpole"
-      person_id: "20816"
       billing: null
       start: null
       end: null
@@ -2565,7 +2523,6 @@ No pre-Broadway engagement recorded.
 | Brenda [at certain performances]; Ensemble | Holly Ireland |
 | Eddie | William Marrie |
 | Eddie | John Selya |
-| Eddie [at certain performances] | William Marrie |
 | Ensemble | Alexander Brady |
 | Ensemble | Jill Nicklaus |
 | Ensemble | Karine Bageot |
@@ -2581,9 +2538,6 @@ No pre-Broadway engagement recorded.
 | James | Benjamin G Bowman |
 | Judy | Dana Stackpole |
 | Judy | Ashley Tuttle |
-| Judy [at certain performances] | Dana Stackpole |
-| Lead Vocals | Wade Preston |
-| Lead Vocals | Michael Cavanaugh |
 | Performer | Aliane Baquerot |
 | Performer | Andrew Allagree |
 | Performer | John J Todd |
@@ -2592,9 +2546,7 @@ No pre-Broadway engagement recorded.
 | Performer | Meg Paul |
 | Piano/Lead Vocals | Michael Cavanaugh |
 | Piano/Lead Vocals [at certain performances] | Wade Preston |
-| Sergeant O'Leary | Scott Wise |
 | Sergeant O'Leary/Drill Sergeant | Scott Wise |
-| Tony | David Gomez |
 | Tony | Keith Roberts |
 | Tony [at certain performances]; Ensemble | David Gomez |
 | Unnamed role | Stuart Capps |

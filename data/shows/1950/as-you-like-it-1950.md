@@ -108,20 +108,6 @@ people:
       end: null
       note: null
     - character: "Ensemble"
-      performer: "Jan Sherwood"
-      person_id: "52431"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Sir Oliver Martext"
-      performer: "Jay Robinson"
-      person_id: "53345"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
       performer: "John Weaver"
       person_id: "58800"
       billing: null
@@ -149,13 +135,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Shepherdess"
-      performer: "Margaret Wright"
-      person_id: "72727"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble"
       performer: "Marylin Nowell"
       person_id: "76398"
@@ -173,20 +152,6 @@ people:
     - character: "Audrey"
       performer: "Patricia Englund"
       person_id: "86974"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Richard Hepburn"
-      person_id: "92813"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dennis"
-      performer: "Robert Foster"
-      person_id: "94116"
       billing: null
       start: null
       end: null
@@ -551,17 +516,14 @@ No pre-Broadway engagement recorded.
 | Celia | Cloris Leachman |
 | Charles | Michael Everett |
 | Corin | Whitford Kane |
-| Dennis | Robert Foster |
 | Dennis; William | Robert Foster |
 | Duke | Aubrey Mather |
 | Ensemble | William Sutherland |
 | Ensemble | Charles Herndon |
 | Ensemble | Craig Timberlake |
-| Ensemble | Jan Sherwood |
 | Ensemble | John Weaver |
 | Ensemble | Kenneth Cantril |
 | Ensemble | Marylin Nowell |
-| Ensemble | Richard Hepburn |
 | Ensemble | Robert Wark |
 | Ensemble; Assistant Stage Manager | Richard Hepburn |
 | Ensemble; Lady in Waiting | Jan Sherwood |
@@ -574,10 +536,8 @@ No pre-Broadway engagement recorded.
 | Phoebe | Judy Parrish |
 | Rosalind | Katharine Hepburn |
 | Rowland | Craig Timberlake |
-| Shepherdess | Margaret Wright |
 | Shepherdess; Ensemble | Margaret Wright |
 | Silvius | Robert Quarry |
-| Sir Oliver Martext | Jay Robinson |
 | Touchstone | Bill Owen |
 
 Roles are alphabetical; the source does not preserve billing order.

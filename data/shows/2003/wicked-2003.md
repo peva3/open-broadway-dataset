@@ -72,13 +72,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Witch's Mother"
-      performer: "Cristy Candler"
-      person_id: "20056"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble"
       performer: "Derrick Williams"
       person_id: "23160"
@@ -103,13 +96,6 @@ people:
     - character: "Ensemble"
       performer: "Ioana Alfonso"
       person_id: "48317"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Jan Neuberger"
-      person_id: "52423"
       billing: null
       start: null
       end: null
@@ -178,13 +164,6 @@ people:
       end: null
       note: null
     - character: "Ensemble"
-      performer: "Manuel Herrera"
-      person_id: "71916"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
       performer: "Marcus Choi"
       person_id: "72220"
       billing: null
@@ -243,13 +222,6 @@ people:
     - character: "Ensemble"
       performer: "Rhett G George"
       person_id: "92367"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Witch's Father"
-      performer: "Sean McCourt"
-      person_id: "99152"
       billing: null
       start: null
       end: null
@@ -878,13 +850,6 @@ people:
       end: null
       note: null
     - character: "Unnamed role"
-      performer: "Carole Shelley"
-      person_id: "14880"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
       performer: "Carl Man"
       person_id: "pbp-carlman"
       billing: null
@@ -1207,13 +1172,6 @@ people:
       end: null
       note: null
     - character: "Unnamed role"
-      performer: "Cristy Candler"
-      person_id: "20056"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
       performer: "Jenny Fellner"
       person_id: "54649"
       billing: null
@@ -1461,13 +1419,6 @@ people:
     - character: "Unnamed role"
       performer: "Steven Skybell"
       person_id: "101711"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Sean McCourt"
-      person_id: "99152"
       billing: null
       start: null
       end: null
@@ -11402,14 +11353,12 @@ No pre-Broadway engagement recorded.
 | Ensemble | Andrew Palermo |
 | Ensemble | Ioana Alfonso |
 | Ensemble | Andy Pellick |
-| Ensemble | Jan Neuberger |
 | Ensemble | Kathy Deitch |
 | Ensemble | Kisha Howard |
 | Ensemble | Kristoffer Cusick |
 | Ensemble | Kristy Cates |
 | Ensemble | LJ Jellison |
 | Ensemble | Lorna Ventura |
-| Ensemble | Manuel Herrera |
 | Ensemble | Marcus Choi |
 | Ensemble | Melissa Bell Chait |
 | Ensemble | Melissa Fahn |
@@ -11443,14 +11392,12 @@ No pre-Broadway engagement recorded.
 | Unnamed role | Brittney Johnson |
 | Unnamed role | Brynn O'Malley |
 | Unnamed role | Carol Kane |
-| Unnamed role | Carole Shelley |
 | Unnamed role | Caroline Bowman |
 | Unnamed role | Chandra Lee Schwartz |
 | Unnamed role | Christian Thompson |
 | Unnamed role | Cleavant Derricks |
 | Unnamed role | Clifton Davis |
 | Unnamed role | Courtney Iventosch |
-| Unnamed role | Cristy Candler |
 | Unnamed role | Daniel Quadrino |
 | Unnamed role | David Ayers |
 | Unnamed role | David Burnham |
@@ -11537,7 +11484,6 @@ No pre-Broadway engagement recorded.
 | Unnamed role | Robin de+Jesus |
 | Unnamed role | Rondi Reed |
 | Unnamed role | Rue McClanahan |
-| Unnamed role | Sean McCourt |
 | Unnamed role | Sebastian Arcelus |
 | Unnamed role | Sheryl Lee Ralph |
 | Unnamed role | Shoshana Bean |
@@ -11601,8 +11547,6 @@ No pre-Broadway engagement recorded.
 | Unnamed role | Tiffany Haas |
 | Unnamed role | Willemijn Verkaik |
 | Unnamed role | Zachary Noah Piser |
-| Witch's Father | Sean McCourt |
-| Witch's Mother | Cristy Candler |
 
 Roles are alphabetical; the source does not preserve billing order.
 

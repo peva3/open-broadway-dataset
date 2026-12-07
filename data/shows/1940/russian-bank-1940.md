@@ -30,30 +30,9 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Tipoff"
-      performer: "Alexis Bolan"
-      person_id: "2802"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Gypsy"
       performer: "Ara Shvedova"
       person_id: "6429"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Gypsy"
-      performer: "Arcady Stoyanovsky"
-      person_id: "6436"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Gypsy"
-      performer: "Boris Belostozky"
-      person_id: "12478"
       billing: null
       start: null
       end: null
@@ -159,48 +138,6 @@ people:
     - character: "Natasha"
       performer: "Josephine Houston"
       person_id: "60200"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Cleopatra"
-      performer: "Marjorie Tas"
-      person_id: "74507"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Gypsy"
-      performer: "Michel Greben"
-      person_id: "79345"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Gypsy Man"
-      performer: "Michel Michon"
-      person_id: "79355"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Serov"
-      performer: "Mikhail Rasumny"
-      person_id: "79664"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Serova"
-      performer: "Natalie Harris"
-      person_id: "83815"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Gypsy"
-      performer: "Natasha Boleslavsky"
-      person_id: "83874"
       billing: null
       start: null
       end: null
@@ -442,19 +379,13 @@ No pre-Broadway engagement recorded.
 | Baron Osberg | Roger Plowden |
 | Butienko | James Rennie |
 | Cameron | John Adair |
-| Cleopatra | Marjorie Tas |
 | Cleopatra; Gypsy Girl | Marjorie Tas |
 | Count Malsky | Gerald Kean |
 | Grand Duke Nikita | Tonio Selwart |
-| Gypsy | Boris Belostozky |
 | Gypsy | Elena Arafelova |
 | Gypsy | Evelyn Marsh |
 | Gypsy | Gedda Petry |
 | Gypsy | Ara Shvedova |
-| Gypsy | Arcady Stoyanovsky |
-| Gypsy | Michel Greben |
-| Gypsy | Natasha Boleslavsky |
-| Gypsy Man | Michel Michon |
 | Gypsy Man; Revolutionary | Michel Michon |
 | Gypsy; Masha | Natasha Boleslavsky |
 | Gypsy; Poushnoff; Revolutionary | Arcady Stoyanovsky |
@@ -471,11 +402,8 @@ No pre-Broadway engagement recorded.
 | Petrova | Geena Goodwin |
 | Revolutionary | Ivan Triesault |
 | Schnizel; Serov; The Lame Commissar | Mikhail Rasumny |
-| Serov | Mikhail Rasumny |
-| Serova | Natalie Harris |
 | Shubina | Elena Karam |
 | Stark | Paul Belanger |
-| Tipoff | Alexis Bolan |
 | Valeria | Ernestine Stodelle |
 
 Roles are alphabetical; the source does not preserve billing order.

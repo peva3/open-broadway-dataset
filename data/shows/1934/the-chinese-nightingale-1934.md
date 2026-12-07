@@ -93,13 +93,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Second Soldier"
-      performer: "Howard Bird"
-      person_id: "47358"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Fifth Court Lady"
       performer: "Jacqueline Hoyt"
       person_id: "50962"
@@ -131,20 +124,6 @@ people:
     - character: "Physician"
       performer: "Oscar Stirling"
       person_id: "86272"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Percival Vivian"
-      person_id: "88830"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "First Soldier"
-      performer: "Richard Allen"
-      person_id: "92466"
       billing: null
       start: null
       end: null
@@ -357,7 +336,6 @@ No pre-Broadway engagement recorded.
 | Fifth Court Lady | Jacqueline Hoyt |
 | First Court Lady | Vivian Giesen |
 | First Japanese Doctor; First Soldier | Richard Allen |
-| First Soldier | Richard Allen |
 | Fourth Court Lady | Eugenia Tucker |
 | Fourth Japanese Doctor | Jane Oakley |
 | Japanese Herald | Frederick Leland |
@@ -368,11 +346,9 @@ No pre-Broadway engagement recorded.
 | Prime Minister | Cooksey Curtiss |
 | Second Court Lady | Frederica Going |
 | Second Japanese Doctor; Second Soldier | Howard Bird |
-| Second Soldier | Howard Bird |
 | Third Court Lady | Ruth Vivian |
 | Third Japanese Doctor | Jerry Sylvon |
 | Umbrella Bearer | Baruch Lumet |
-| Unnamed role | Percival Vivian |
 | Zoölogist | Percival Vivian |
 
 Roles are alphabetical; the source does not preserve billing order.

@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Newsboy in \"Times Square\""
-      performer: "Al Bloom"
-      person_id: "1544"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "\"How Do You Do It?\" Dancers"
       performer: "Albertina Rasch Dancers"
       person_id: "2326"
@@ -65,30 +58,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Fiddler"
-      performer: "Billy Marvil"
-      person_id: "11572"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dick"
-      performer: "Bob Hope"
-      person_id: "12031"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Delivery Man"
       performer: "Buddy Hertelle"
       person_id: "13424"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Medicine Man"
-      performer: "Donald Stewart"
-      person_id: "24379"
       billing: null
       start: null
       end: null
@@ -110,27 +82,6 @@ people:
     - character: "Soprano"
       performer: "Edna Pence"
       person_id: "27522"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Mr. Goldman II"
-      performer: "Eugene Howard"
-      person_id: "32365"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dancer"
-      performer: "Firley Banks"
-      person_id: "33784"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Miss Park Avenue"
-      performer: "Florence Earle"
-      person_id: "34017"
       billing: null
       start: null
       end: null
@@ -163,23 +114,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Meadows"
-      performer: "Hugh Cameron"
-      person_id: "47644"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Albertina Rasch Dancers"
       performer: "Inga Anderson"
       person_id: "48272"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Realtor"
-      performer: "J Stillman"
-      person_id: "49774"
       billing: null
       start: null
       end: null
@@ -194,13 +131,6 @@ people:
     - character: "Sandwich Man"
       performer: "Jack Ross"
       person_id: "50618"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "She"
-      performer: "Jeanne Aubert"
-      person_id: "53928"
       billing: null
       start: null
       end: null
@@ -236,20 +166,6 @@ people:
     - character: "Dancer"
       performer: "Lucille Brodin"
       person_id: "69857"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "\"Man About Yonkers\" Performer"
-      performer: "Lucille Clay Osborne"
-      person_id: "69862"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Mrs. Pincus"
-      performer: "Lulu McConnell"
-      person_id: "70209"
       billing: null
       start: null
       end: null
@@ -317,34 +233,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "\"How Do You Do It?\" Dancer"
-      performer: "P Gurney"
-      person_id: "86455"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Clark Montgomery"
-      performer: "Paul Hartman"
-      person_id: "87675"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Manager"
-      performer: "Paul Murdock"
-      person_id: "87861"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Shanahan"
-      performer: "Ralph Sanford"
-      person_id: "91172"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "\"Hillbillies\" Performer"
       performer: "Ray Halberg"
       person_id: "91526"
@@ -401,23 +289,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "First Operator"
-      performer: "Vera Marshe"
-      person_id: "106894"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Albertina Rasch Dancers"
       performer: "Vida McLain"
       person_id: "107339"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "\"Ballyhujah\" Performer"
-      performer: "Willie Howard"
-      person_id: "111763"
       billing: null
       start: null
       end: null
@@ -746,7 +620,6 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | "Ballyhoo Complaint Department" Performer; "Old Fashioned Wedding" Performer; "Talker Backer" Performer; Dick; Minsky; Second Traveller | Bob Hope |
-| "Ballyhujah" Performer | Willie Howard |
 | "Ballyhujah" Performer; "Hillbillies" Performer; "Man About Yonkers" Performer; "What Have You Got to Have?" Performer; Baritone; Mr. Pincus; Orator; Porter; Third Traveller | Willie Howard |
 | "Falling Off the Wagon" Performer | Vera Marche |
 | "Falling Off the Wagon" Performer; Newsboy in "Ballyhujah"; Senator from Kentucky; Whattaman Jones | Thomas Harty |
@@ -755,11 +628,9 @@ No pre-Broadway engagement recorded.
 | "Hillbillies" Performer; First Traveller; Mr. Goldman II; Tenor | Eugene Howard |
 | "How Do You Do It" Dancer; Entourage | P Gurney |
 | "How Do You Do It" Dancer; Realtor | J Stillman |
-| "How Do You Do It?" Dancer | P Gurney |
 | "How Do You Do It?" Dancers | Albertina Rasch Dancers |
 | "How Do You Do It?" Performer; "Riddle Me This" Performer; Bill; Medicine Man; Street Singer | Donald Stewart |
 | "Love, Nuts and Noodles" Performer | Nina Mae McKinney |
-| "Man About Yonkers" Performer | Lucille Clay Osborne |
 | "Man About Yonkers" Performer; Betty; First Operator | Vera Marshe |
 | "Man About Yonkers" Performer; D.A.R.; Entourage; Second Lady; Second Operator | Lucille Clay Osborne |
 | "Old Fashioned Wedding" Dancers | Albertina Rasch Dancers |
@@ -777,14 +648,12 @@ No pre-Broadway engagement recorded.
 | Albertina Rasch Dancers | Ruth Fischer |
 | Auctioneer; Newsboy in "Times Square" | Al Bloom |
 | Baby | Rosalind Golden |
-| Clark Montgomery | Paul Hartman |
 | Clark Montgomery; Drunk; Minister; Senator from Maine | Paul Hartman |
 | Conductor in "A Pullman Smoker"; Conductor in "Street Car"; Doorman; Mr. McGillicuddy; Politician; Senator from California; Shanahan | Ralph Sanford |
 | Contralto | Alice Carleton |
 | D.A.R. | Dorothy Van Hest |
 | D.A.R. | Gloria Glennon |
 | D.A.R. | Ruth Reiter |
-| Dancer | Firley Banks |
 | Dancer | Lucille Brodin |
 | Dancer | Marion Forbes |
 | Dancer | Marjorie Baglin |
@@ -792,33 +661,20 @@ No pre-Broadway engagement recorded.
 | Dancer | Barbara Coswell |
 | Dancer; Nurse | Firley Banks |
 | Delivery Man | Buddy Hertelle |
-| Dick | Bob Hope |
 | Entourage | Grace Hartman |
 | Entourage | P Brookes |
-| Fiddler | Billy Marvil |
 | First Lady; Mrs. Pincus | Lulu McConnell |
-| First Operator | Vera Marshe |
 | He | Milton LeRoy |
-| Manager | Paul Murdock |
 | Manager; Recruiting Officer | Paul Murdock |
-| Meadows | Hugh Cameron |
 | Meadows; Mr. Throckmorton; Senator from Texas | Hugh Cameron |
-| Medicine Man | Donald Stewart |
-| Miss Park Avenue | Florence Earle |
 | Miss Park Avenue; Mrs. Colfay | Florence Earle |
 | Movie Barker | Leon Alton |
-| Mr. Goldman II | Eugene Howard |
-| Mrs. Pincus | Lulu McConnell |
 | Newsboy in "Ballyhujah" | Tom Harty |
-| Newsboy in "Times Square" | Al Bloom |
-| Realtor | J Stillman |
 | Ronald Gable | John Peters |
 | Sandwich Man | Sid Salzer |
 | Sandwich Man | Jack Douglas |
 | Sandwich Man | Jack Ross |
 | Sandwich Man | Joe Carey |
-| Shanahan | Ralph Sanford |
-| She | Jeanne Aubert |
 | Soprano | Edna Pence |
 | Yvonne | Bernice Roberts |
 

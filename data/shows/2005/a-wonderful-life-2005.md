@@ -65,114 +65,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Performer"
-      performer: "Brian Stokes Mitchell"
-      person_id: "12956"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Cecily Kate"
-      person_id: "15681"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Christopher Windom"
-      person_id: "18178"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Chuck Cooper"
-      person_id: "18209"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Danny Vaccaro"
-      person_id: "21215"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "David Hyde Pierce"
-      person_id: "21872"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "David McKeown"
-      person_id: "22053"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Dominic Chianese"
-      person_id: "23869"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Dylan Jenet Collins"
-      person_id: "26003"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "George S Irving"
-      person_id: "39347"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Harry Bouvy"
-      person_id: "43782"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Ian Knauer"
-      person_id: "47930"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Mrs. Martini"
       performer: "Jane Houdyshell"
       person_id: "52621"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Jayne Houdyshell"
-      person_id: "53388"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Jenifer Foote"
-      person_id: "54407"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "John Wasiniak"
-      person_id: "58793"
       billing: null
       start: null
       end: null
@@ -184,58 +79,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Performer"
-      performer: "Karen Ziemba"
-      person_id: "61855"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Kelli Maguire"
-      person_id: "63059"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Leslie Anderson"
-      person_id: "66641"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Marc Kudisch"
-      person_id: "72019"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Marcy McGuigan"
-      person_id: "72242"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Mrs. Hatch"
       performer: "Marian Seldes"
       person_id: "73238"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Matthew Shepard"
-      person_id: "76771"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Meredith Akins"
-      person_id: "78229"
       billing: null
       start: null
       end: null
@@ -247,30 +93,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Performer"
-      performer: "Molly Gottlieb"
-      person_id: "81536"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Violet"
       performer: "Nancy Anderson"
       person_id: "83412"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Nili Bassman"
-      person_id: "84887"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Joseph"
-      performer: "Philip Bosco"
-      person_id: "89670"
       billing: null
       start: null
       end: null
@@ -292,34 +117,6 @@ people:
     - character: "Ensemble"
       performer: "Ryan Dietz"
       person_id: "97525"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Stacey Sipowicz"
-      person_id: "100749"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Todd Alan Johnson"
-      person_id: "105212"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Todd Michel Smith"
-      person_id: "105244"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Tolan Aman"
-      person_id: "105267"
       billing: null
       start: null
       end: null
@@ -949,18 +746,8 @@ No pre-Broadway engagement recorded.
 | Dorothy Wainwright; Ensemble | Kelli Maguire |
 | Ensemble | Beth Blankenship |
 | Ensemble | Betsy Wolfe |
-| Ensemble | Todd Michel Smith |
 | Ensemble | Bill Nolte |
-| Ensemble | Christopher Windom |
-| Ensemble | Danny Vaccaro |
-| Ensemble | Harry Bouvy |
-| Ensemble | Jenifer Foote |
-| Ensemble | Kelli Maguire |
-| Ensemble | Leslie Anderson |
-| Ensemble | Matthew Shepard |
-| Ensemble | Meredith Akins |
 | Ensemble | Barbara Folts |
-| Ensemble | Nili Bassman |
 | Ensemble | Ryan Dietz |
 | Ensemble; Harriet | Cecily Kate |
 | Ensemble; Lillian | Leslie Anderson |
@@ -971,7 +758,6 @@ No pre-Broadway engagement recorded.
 | Ernie | Todd Alan Johnson |
 | George Bailey | Brian Stokes Mitchell |
 | Harry Bailey | Michael Berresse |
-| Joseph | Philip Bosco |
 | Joseph; Minister | Philip Bosco |
 | Mary Bailey | Judy Kuhn |
 | Mary Hatch | Judy Kuhn |
@@ -983,26 +769,8 @@ No pre-Broadway engagement recorded.
 | Mrs. Hatch | Marian Seldes |
 | Mrs. Martini | Jane Houdyshell |
 | Mrs. Martini | Jayne Houdyshell |
-| Performer | Stacey Sipowicz |
 | Performer | Betsy Wolfe |
-| Performer | Todd Alan Johnson |
-| Performer | Tolan Aman |
 | Performer | Bret Shuford |
-| Performer | Brian Stokes Mitchell |
-| Performer | Cecily Kate |
-| Performer | Chuck Cooper |
-| Performer | David Hyde Pierce |
-| Performer | David McKeown |
-| Performer | Dominic Chianese |
-| Performer | Dylan Jenet Collins |
-| Performer | George S Irving |
-| Performer | Ian Knauer |
-| Performer | Jayne Houdyshell |
-| Performer | John Wasiniak |
-| Performer | Karen Ziemba |
-| Performer | Marc Kudisch |
-| Performer | Marcy McGuigan |
-| Performer | Molly Gottlieb |
 | Performer | Barbara Folts |
 | Sam Wainwright | Marc Kudisch |
 | Tom Bailey | Ronn Carroll |

@@ -31,13 +31,6 @@ venues:
 people:
   cast:
     - character: "Performer"
-      performer: "Austin Pendleton"
-      person_id: "7797"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
       performer: "Larry Block"
       person_id: "64650"
       billing: null
@@ -283,7 +276,6 @@ No pre-Broadway engagement recorded.
 | John "Wick" Blagden | Drewe Henley |
 | Malcolm Scrawdyke | Victor Henry |
 | Performer | Larry Block |
-| Performer | Austin Pendleton |
 
 Roles are alphabetical; the source does not preserve billing order.
 

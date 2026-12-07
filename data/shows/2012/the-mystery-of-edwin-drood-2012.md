@@ -32,50 +32,8 @@ venues:
 people:
   cast:
     - character: "Performer"
-      performer: "Alison Cimmet"
-      person_id: "3586"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Neville Landless"
-      performer: "Andy Karl"
-      person_id: "4877"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Rosa Bud"
-      performer: "Betsy Wolfe"
-      person_id: "10406"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Princess Puffer"
-      performer: "Chita Rivera"
-      person_id: "17643"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
       performer: "Cody Williams"
       person_id: "19255"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Eric Sciotto"
-      person_id: "31248"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Reverend Mr. Crisparkle"
-      performer: "Gregg Edelman"
-      person_id: "41933"
       billing: null
       start: null
       end: null
@@ -87,79 +45,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Helena Landless"
-      performer: "Jessie Mueller"
-      person_id: "55282"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Chairman"
-      performer: "Jim Norton"
-      person_id: "55529"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Jim Walton"
-      person_id: "55585"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Performer"
       performer: "Justin Greer"
       person_id: "61569"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Kiira Schmidt"
-      person_id: "63764"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Deputy"
-      performer: "Nicholas Barasch"
-      person_id: "84533"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Nick Corley"
-      person_id: "84657"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Bazzard"
-      performer: "Peter Benson"
-      person_id: "89024"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Durdles"
-      performer: "Robert Creighton"
-      person_id: "93932"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Shannon Lewis"
-      person_id: "99494"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Edwin Drood"
-      performer: "Stephanie J Block"
-      person_id: "101142"
       billing: null
       start: null
       end: null
@@ -1303,18 +1191,12 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| Bazzard | Peter Benson |
 | Bazzard/Mr. Phillip Bax | Peter Benson |
 | Beatrice/Miss Violet Balfour | Alison Cimmet |
-| Chairman | Jim Norton |
 | Chairman/Mr. William Cartwright | Jim Norton |
-| Deputy | Nicholas Barasch |
 | Deputy/Master Nick Cricker | Nicholas Barasch |
-| Durdles | Robert Creighton |
 | Durdles/Mr. Nick Cricker | Robert Creighton |
-| Edwin Drood | Stephanie J Block |
 | Edwin Drood/Miss Alice Nutting | Stephanie J Block |
-| Helena Landless | Jessie Mueller |
 | Helena Landless/Miss Janet Conover | Jessie Mueller |
 | John Jasper/Mr. Clive Paget | Will Chase |
 | Miss Alice Nutting's dog | Macaco |
@@ -1324,20 +1206,10 @@ No pre-Broadway engagement recorded.
 | Mr. Christopher Lyon | Kyle Coffman |
 | Mr. Harry Sayle | Spencer Plachy |
 | Mr. Montague Pruitt | Jim Walton |
-| Neville Landless | Andy Karl |
 | Neville Landless/Mr. Victor Grinstead | Andy Karl |
 | Performer | Cody Williams |
-| Performer | Eric Sciotto |
-| Performer | Alison Cimmet |
-| Performer | Jim Walton |
 | Performer | Justin Greer |
-| Performer | Kiira Schmidt |
-| Performer | Nick Corley |
-| Performer | Shannon Lewis |
-| Princess Puffer | Chita Rivera |
-| Reverend Mr. Crisparkle | Gregg Edelman |
 | Reverend Mr. Crisparkle/Mr. Cedric Moncrieffe | Gregg Edelman |
-| Rosa Bud | Betsy Wolfe |
 | Rosa Bud/Miss Deirdre Peregrine | Betsy Wolfe |
 | Stage Manager and Barkeep/Mr. James Throttle | Nick Corley |
 | The Princess Puffer/Miss Angela Prysock | Chita Rivera |

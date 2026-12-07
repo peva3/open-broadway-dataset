@@ -65,13 +65,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Brudenell"
-      performer: "David Cryer"
-      person_id: "21649"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Soldier"
       performer: "J Grant Albrecht"
       person_id: "49455"
@@ -131,13 +124,6 @@ people:
     - character: "Judith Anderson"
       performer: "Roxanne Hart"
       person_id: "96464"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Officer"
-      performer: "Russell Leib"
-      person_id: "96971"
       billing: null
       start: null
       end: null
@@ -591,7 +577,6 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Anthony Anderson | Remak Ramsay |
-| Brudenell | David Cryer |
 | Brudenell; Officer; William Dudgeon | David Cryer |
 | Christie | Adam LeFevre |
 | Essie | Marguerite Kelly |
@@ -602,7 +587,6 @@ No pre-Broadway engagement recorded.
 | Mrs. Dudgeon | Rosemary Murphy |
 | Mrs. Titus Dudgeon | Chandra Lee |
 | Mrs. William Dudgeon | Carol Goodheart |
-| Officer | Russell Leib |
 | Officer; Titus Dudgeon | Russell Leib |
 | Richard Dudgeon | Victor Garber |
 | Sergeant | Paul Ukena Jr. |

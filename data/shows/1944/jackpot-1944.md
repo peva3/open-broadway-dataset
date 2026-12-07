@@ -44,13 +44,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Peggy"
-      performer: "Althea Elder"
-      person_id: "4046"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Bill Bender"
       performer: "Ben Lackland"
       person_id: "9238"
@@ -79,23 +72,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Second Marine"
-      performer: "Bill Jones"
-      person_id: "11170"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble"
       performer: "Billie Dee"
       person_id: "11366"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Nurse"
-      performer: "Billie Worth"
-      person_id: "11441"
       billing: null
       start: null
       end: null
@@ -159,13 +138,6 @@ people:
     - character: "Ensemble"
       performer: "Edith Laumer"
       person_id: "27118"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Edith"
-      performer: "Edith Turgell"
-      person_id: "27220"
       billing: null
       start: null
       end: null
@@ -289,13 +261,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble"
-      performer: "John Hamill"
-      person_id: "57645"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Hawley"
       performer: "John Kearny"
       person_id: "57868"
@@ -390,13 +355,6 @@ people:
     - character: "Ensemble"
       performer: "Ray Cook"
       person_id: "91491"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Sniper"
-      performer: "Robert Beam"
-      person_id: "93750"
       billing: null
       start: null
       end: null
@@ -731,7 +689,6 @@ No pre-Broadway engagement recorded.
 | Billie; Nurse | Billie Worth |
 | Connie | Connie Constant |
 | Dexter De Wolf | Houston Richards |
-| Edith | Edith Turgell |
 | Edith; Ensemble | Edith Turgell |
 | Edna | Jacqueline Susann |
 | Ensemble | T C Jones |
@@ -752,7 +709,6 @@ No pre-Broadway engagement recorded.
 | Ensemble | Jack McCaffrey |
 | Ensemble | Jeanne Trybom |
 | Ensemble | Joe Wismak |
-| Ensemble | John Hamill |
 | Ensemble | Lawrence Evers |
 | Ensemble | Lorraine Todd |
 | Ensemble | Marion Harvey |
@@ -771,17 +727,13 @@ No pre-Broadway engagement recorded.
 | Monica | Drucilla Strain |
 | Mr. Dill | Morton L Stevens |
 | Nancy Parker | Mary Wickes |
-| Nurse | Billie Worth |
 | Pat | Pat Ogden |
-| Peggy | Althea Elder |
 | Peggy; Tot Patterson | Althea Elder |
 | Reporter; Second Marine; Ensemble; Vocalist | Bill Jones |
 | Sally Madison | Nanette Fabray |
-| Second Marine | Bill Jones |
 | Sergeant Naylor | Wendell Corey |
 | Sgt. Maguire | Betty Garrett |
 | Sherry | Sherry Shadburne |
-| Sniper | Robert Beam |
 | Sniper; Ensemble; Vocalist | Robert Beam |
 | Specialty Dancer | Don Liberto |
 | Specialty Dancer | Florence Lessing |

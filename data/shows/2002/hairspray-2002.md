@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Denizen of Baltimore"
-      performer: "Adam Fleming"
-      person_id: "774"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Performer"
       performer: "Brooke Tansley"
       person_id: "13077"
@@ -65,13 +58,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Denizen of Baltimore"
-      performer: "Danielle Lee Greaves"
-      person_id: "21126"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Edna Turnblad"
       performer: "David Greenspan"
       person_id: "21794"
@@ -93,13 +79,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Gilbert"
-      performer: "Eric Dysart"
-      person_id: "31146"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Performer"
       performer: "Greg Graham"
       person_id: "41883"
@@ -114,37 +93,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Denizen of Baltimore"
-      performer: "Hollie Howard"
-      person_id: "47129"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Matron"
-      performer: "Jackie Hoffman"
-      person_id: "50805"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Brenda"
       performer: "Jennifer Gambatese"
       person_id: "54525"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Denizen of Baltimore"
-      performer: "Joel Vig"
-      person_id: "56627"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Fender"
-      performer: "John Hill"
-      person_id: "57724"
       billing: null
       start: null
       end: null
@@ -166,20 +117,6 @@ people:
     - character: "Denizen of Baltimore"
       performer: "Judine Richard"
       person_id: "60661"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "One Of The Dynamites"
-      performer: "Kamilah Martin"
-      person_id: "61730"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Lou Ann"
-      performer: "Katharine Leonard"
-      person_id: "62169"
       billing: null
       start: null
       end: null
@@ -229,48 +166,6 @@ people:
     - character: "Link Larkin"
       performer: "Matthew Morrison"
       person_id: "76741"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Brad"
-      performer: "Peter Matthew Smith"
-      person_id: "89325"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Thad"
-      performer: "Rashad Naylor"
-      person_id: "91435"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Denizen of Baltimore"
-      performer: "Shayna Steele"
-      person_id: "99602"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Denizen of Baltimore"
-      performer: "Shoshana Bean"
-      person_id: "99998"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Denizen of Baltimore"
-      performer: "Todd Michel Smith"
-      person_id: "105244"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Harvey Fierstein"
-      person_id: "44564"
       billing: null
       start: null
       end: null
@@ -446,13 +341,6 @@ people:
     - character: "Unnamed role"
       performer: "Tracy Miller"
       person_id: "106081"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Jenn Gambatese"
-      person_id: "54410"
       billing: null
       start: null
       end: null
@@ -647,13 +535,6 @@ people:
       end: null
       note: null
     - character: "Unnamed role"
-      performer: "Clarke Thorell"
-      person_id: "18741"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
       performer: "Naturi Naughton-Lewis"
       person_id: "pbp-naturinaughtonlewis"
       billing: null
@@ -803,13 +684,6 @@ people:
     - character: "Denizen of Baltimore; Guard; Harriman F. Spritzer; Mr. Pinky; Principal"
       performer: "Joel Vig"
       person_id: "56627"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "TV Announcer [Recorded Voice]"
-      performer: "John Waters"
-      person_id: "58794"
       billing: null
       start: null
       end: null
@@ -4986,19 +4860,11 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Amber Von Tussle | Laura Bell Bundy |
-| Brad | Peter Matthew Smith |
 | Brad; Denizen of Baltimore | Peter Matthew Smith |
 | Brenda | Jennifer Gambatese |
 | Brenda; Denizen of Baltimore | Jenn Gambatese |
 | Corny Collins | Clarke Thorell |
-| Denizen of Baltimore | Todd Michel Smith |
-| Denizen of Baltimore | Danielle Lee Greaves |
-| Denizen of Baltimore | Hollie Howard |
-| Denizen of Baltimore | Joel Vig |
 | Denizen of Baltimore | Judine Richard |
-| Denizen of Baltimore | Adam Fleming |
-| Denizen of Baltimore | Shayna Steele |
-| Denizen of Baltimore | Shoshana Bean |
 | Denizen of Baltimore; Duane | Eric Anthony |
 | Denizen of Baltimore; Fender | John Hill |
 | Denizen of Baltimore; Gilbert | Eric Dysart |
@@ -5017,25 +4883,18 @@ No pre-Broadway engagement recorded.
 | Duane | Eric B Anthony |
 | Edna Turnblad | David Greenspan |
 | Edna Turnblad | Harvey Fierstein |
-| Fender | John Hill |
-| Gilbert | Eric Dysart |
 | Link Larkin | Matthew Morrison |
 | Little Inez | Danelle Eugenia Wilson |
-| Lou Ann | Katharine Leonard |
-| Matron | Jackie Hoffman |
 | Motormouth Maybelle | Mary Bond Davis |
 | One of The Dynamites | Judine Richárd |
-| One Of The Dynamites | Kamilah Martin |
 | Penny Pingleton | Kerry Butler |
 | Performer | Brooke Tansley |
 | Performer | Greg Graham |
 | Performer | Joshua Bergasse |
 | Seaweed J. Stubbs | Corey Reynolds |
-| Thad | Rashad Naylor |
 | Tracy Turnblad | Katy Grenfell |
 | Tracy Turnblad | Marissa Jaret Winokur |
 | TV Announcer | John Waters |
-| TV Announcer [Recorded Voice] | John Waters |
 | Unnamed role | Stephen DeRosa |
 | Unnamed role | Tracy Jai Edwards |
 | Unnamed role | Tracy Miller |
@@ -5046,17 +4905,14 @@ No pre-Broadway engagement recorded.
 | Unnamed role | Caissie Levy |
 | Unnamed role | Carly Jibson |
 | Unnamed role | Chester Gregory |
-| Unnamed role | Clarke Thorell |
 | Unnamed role | Constantine Rousouli |
 | Unnamed role | Darlene Love |
 | Unnamed role | Diana DeGarmo |
 | Unnamed role | George Wendt |
-| Unnamed role | Harvey Fierstein |
 | Unnamed role | Andrew Rannells |
 | Unnamed role | Isabel Keating |
 | Unnamed role | Aaron Tveit |
 | Unnamed role | Jenifer Lewis |
-| Unnamed role | Jenn Gambatese |
 | Unnamed role | Jere Burns |
 | Unnamed role | Jim J Bullock |
 | Unnamed role | Jonathan Dokuchitz |

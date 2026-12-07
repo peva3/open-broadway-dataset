@@ -31,20 +31,6 @@ venues:
 people:
   cast:
     - character: "Ensemble"
-      performer: "Alice Cochran"
-      person_id: "3204"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Ann Cochran"
-      person_id: "5221"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
       performer: "Anna Marie McKenney"
       person_id: "5631"
       billing: null
@@ -68,13 +54,6 @@ people:
     - character: "Ensemble"
       performer: "Bill Eckhard"
       person_id: "11115"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Harry"
-      performer: "Bob Nelson"
-      person_id: "12104"
       billing: null
       start: null
       end: null
@@ -206,13 +185,6 @@ people:
       end: null
       note: null
     - character: "Ensemble"
-      performer: "Lucile Reece"
-      person_id: "69830"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
       performer: "Mabel Martin"
       person_id: "71045"
       billing: null
@@ -250,13 +222,6 @@ people:
     - character: "Ensemble"
       performer: "Richard Sumner"
       person_id: "93183"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Milly"
-      performer: "Rosa Lee"
-      person_id: "95918"
       billing: null
       start: null
       end: null
@@ -514,16 +479,13 @@ No pre-Broadway engagement recorded.
 | Ensemble | Donald Rand |
 | Ensemble | Edith Mae Wright |
 | Ensemble | Edwin Gaillard |
-| Ensemble | Alice Cochran |
 | Ensemble | Harriett Dixon |
 | Ensemble | Hatty White |
 | Ensemble | Hermes Pan |
 | Ensemble | Hugh Saunders |
-| Ensemble | Ann Cochran |
 | Ensemble | Anna Marie McKenney |
 | Ensemble | Katherine Glading |
 | Ensemble | Lois Alexander |
-| Ensemble | Lucile Reece |
 | Ensemble | Mabel Martin |
 | Ensemble | Nanie Possiel |
 | Ensemble | Paula Sidman |
@@ -534,13 +496,11 @@ No pre-Broadway engagement recorded.
 | Ensemble; Helen | Ann Cochran |
 | Ensemble; Marjorie | Alice Cochran |
 | Ensemble; Milly | Rosa Lee |
-| Harry | Bob Nelson |
 | Jack Gaynor | Fred Santley |
 | Jack Gaynor | Frederick Santley |
 | Lewis Pollock | Donald Campbell |
 | Lorelei Lynn | Madeleine Fairbanks |
 | Marion Brooker | Virginia Smith |
-| Milly | Rosa Lee |
 | Mr. Bennett | Willard Dashiell |
 | President Dale | Joseph Clayton |
 | Siggy Sigler | Percy Helton |

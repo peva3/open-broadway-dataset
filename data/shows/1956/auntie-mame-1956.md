@@ -51,13 +51,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Osbert"
-      performer: "Cris Alexander"
-      person_id: "20036"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Doris Upson"
       performer: "Dorothy Blackburn"
       person_id: "24882"
@@ -86,13 +79,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Dr. Shurr"
-      performer: "Geoffrey Bryant"
-      person_id: "38185"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ralph Devine"
       performer: "Grant Sullivan"
       person_id: "41831"
@@ -100,23 +86,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Leading Man"
-      performer: "James Field"
-      person_id: "51509"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Brian O'Bannion"
       performer: "James Monks"
       person_id: "51927"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Patrick Dennis, as a boy"
-      performer: "Jan Handzlik"
-      person_id: "52392"
       billing: null
       start: null
       end: null
@@ -131,13 +103,6 @@ people:
     - character: "Gloria Upson"
       performer: "Joyce Lear"
       person_id: "60527"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Customer"
-      performer: "Kip McArdle"
-      person_id: "63900"
       billing: null
       start: null
       end: null
@@ -159,13 +124,6 @@ people:
     - character: "Pegeen Ryan"
       performer: "Patricia Jenkins"
       person_id: "87013"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Fred"
-      performer: "Paul Lilly"
-      person_id: "87784"
       billing: null
       start: null
       end: null
@@ -226,20 +184,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Lord Dudley"
-      performer: "Walter Riemer"
-      person_id: "109280"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Bishop ElefTharosees"
-      performer: "William Martel"
-      person_id: "111128"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ito"
       performer: "Yuki Shimoda"
       person_id: "112339"
@@ -271,13 +215,6 @@ people:
     - character: "Unnamed role"
       performer: "Peter Pell"
       person_id: "89377"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Barry Towsen"
-      person_id: "8603"
       billing: null
       start: null
       end: null
@@ -771,35 +708,27 @@ No pre-Broadway engagement recorded.
 | Assistant Stage Manager | Duane Camp |
 | Auntie Mame | Rosalind Russell |
 | Beauregard Jackson Pickett Burnside | Robert Smith |
-| Bishop ElefTharosees | William Martel |
 | Bishop ElefTharosees; Cousin Jeff; Theatre Manager | William Martel |
 | Brian O'Bannion | James Monks |
 | Butler; Fred | Paul Lilly |
 | Claude Upson | Walter Klavun |
 | Cousin Fan | Nan McFarland |
 | Cousin Moultrie | Frank Roberts |
-| Customer | Kip McArdle |
 | Customer's Son | Barry Towsen |
 | Customer; Maid | Kip McArdle |
 | Doris Upson | Dorothy Blackburn |
-| Dr. Shurr | Geoffrey Bryant |
 | Dr. Shurr; Mr. Waldo | Geoffrey Bryant |
 | Emory Macdougal | Barry Blake |
-| Fred | Paul Lilly |
 | Gloria Upson | Joyce Lear |
 | Huntsman; Mr. Loomis; Osbert | Cris Alexander |
 | Ito | Yuki Shimoda |
-| Leading Man | James Field |
 | Leading Man; Sam | James Field |
-| Lord Dudley | Walter Riemer |
 | Lord Dudley; Mr. Loomis | Walter Riemer |
 | M. Lindsay Woolsey | John O'Hare |
 | Michael Dennis; Patrick Dennis, as a boy | Jan Handzlik |
 | Mother Burnside | Ethel Cody |
 | Mr. Babcock | Robert Allen |
 | Norah Muldoon | Beulah Garrick |
-| Osbert | Cris Alexander |
-| Patrick Dennis, as a boy | Jan Handzlik |
 | Patrick Dennis, as a young man | Robert Higgins |
 | Pegeen Ryan | Patricia Jenkins |
 | Ralph Devine | Grant Sullivan |
@@ -811,7 +740,6 @@ No pre-Broadway engagement recorded.
 | Unnamed role | James Hickman |
 | Unnamed role | James Kirkwood |
 | Unnamed role | John Lee |
-| Unnamed role | Barry Towsen |
 | Unnamed role | Beatrice Lillie |
 | Unnamed role | Peter Pell |
 | Unnamed role | Sellwyn Myers |

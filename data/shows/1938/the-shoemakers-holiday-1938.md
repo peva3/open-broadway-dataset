@@ -44,13 +44,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Soldier"
-      performer: "Charles Baker"
-      person_id: "15939"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Sybil"
       performer: "Edith Barrett"
       person_id: "27003"
@@ -484,7 +477,6 @@ No pre-Broadway engagement recorded.
 | Sir Hugh Lacy | Frederic Tozere |
 | Sir Roger Oteley | John Hoysradt |
 | Soldier | Tileston Perry |
-| Soldier | Charles Baker |
 | Soldier | Frederick Ross |
 | Soldier | Frederick Thompson |
 | Soldier | George Lloyd |

@@ -150,13 +150,6 @@ people:
       end: null
       note: null
     - character: "A Servant"
-      performer: "Karen Johnston"
-      person_id: "61793"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "A Servant"
       performer: "Leafie Wilbur"
       person_id: "65481"
       billing: null
@@ -166,13 +159,6 @@ people:
     - character: "Mats' Relative"
       performer: "Leah Margulies"
       person_id: "65506"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "The Headsman"
-      performer: "Lee Kresel"
-      person_id: "65645"
       billing: null
       start: null
       end: null
@@ -208,13 +194,6 @@ people:
     - character: "Mats' Relative"
       performer: "May Bolhower"
       person_id: "77570"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "The Voice of the Mocker"
-      performer: "Mildred Loscht"
-      person_id: "79812"
       billing: null
       start: null
       end: null
@@ -455,7 +434,6 @@ No pre-Broadway engagement recorded.
 | A Bridesmaid | Lillian Walden |
 | A Bridesmaid | Adela Engel |
 | A Servant | Anne Martin |
-| A Servant | Karen Johnston |
 | A Servant | Leafie Wilbur |
 | A Servant | Masha Pankevich |
 | A Servant; The Voice of the Child in White | Karen Johnston |
@@ -481,13 +459,11 @@ No pre-Broadway engagement recorded.
 | The Grandfather | Richard Kronold |
 | The Grandmother | Jane MacDwyer |
 | The Guard | Arthur H Menkin |
-| The Headsman | Lee Kresel |
 | The Mother | Sylvia Blumberg |
 | The Mother of Kersti | Anne Gerlette |
 | The Pastor | Nikita Soussanin |
 | The Soldier | Alexander McLaughlin |
 | The Verger | Willard Duckworth |
-| The Voice of the Mocker | Mildred Loscht |
 | The Voice of the Water Spirit | Raymond Brown |
 | The Wanderer | Alexander Basset |
 

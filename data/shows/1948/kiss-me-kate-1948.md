@@ -66,13 +66,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Singing Ensemble"
-      performer: "Charles Wood"
-      person_id: "17176"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Harrison Howell"
       performer: "Denis Green"
       person_id: "22936"
@@ -90,13 +83,6 @@ people:
     - character: "Specialty Dancer"
       performer: "Eddie Sledge"
       person_id: "26821"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Gremio"
-      performer: "Edwin Clay"
-      person_id: "28457"
       billing: null
       start: null
       end: null
@@ -1359,7 +1345,6 @@ No pre-Broadway engagement recorded.
 | Dancing Ensemble | Mark Breaux |
 | First Man | Harry Clark |
 | Fred Graham / Petruchio | Alfred Drake |
-| Gremio | Edwin Clay |
 | Gremio (First Suitor) | Edwin Clay |
 | Haberdasher | John Castello |
 | Haberdasher | Marc Breaux |
@@ -1375,7 +1360,6 @@ No pre-Broadway engagement recorded.
 | Second Man | Jack Diamond |
 | Singing Ensemble | Stan Rose |
 | Singing Ensemble | Tom Bole |
-| Singing Ensemble | Charles Wood |
 | Singing Ensemble | Ethel Madsen |
 | Singing Ensemble | Florence Gault |
 | Singing Ensemble | Allan Lowell |

@@ -30,65 +30,9 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Cartagenian"
-      performer: "Becky McSpadden"
-      person_id: "8985"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Fruit vendor"
-      performer: "Carlos Gorbea"
-      person_id: "14511"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Aristocrat"
-      performer: "Carolann Page"
-      person_id: "14854"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Westphalian Soldier"
-      performer: "Chip Garnett"
-      person_id: "17633"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "1st Recruiting Officer"
-      performer: "David Horwitz"
-      person_id: "21859"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Paquette"
       performer: "Deborah St Darr"
       person_id: "22713"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Gail Boggs"
-      person_id: "37507"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Guest"
-      performer: "Jeff Keller"
-      person_id: "54188"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Westphalian Soldier"
-      performer: "Jim Corti"
-      person_id: "55464"
       billing: null
       start: null
       end: null
@@ -107,44 +51,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Cunegonde"
-      performer: "Kathryn Ritter"
-      person_id: "62684"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Cow"
-      performer: "Kelly Walters"
-      person_id: "63112"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Voltaire"
-      performer: "Lewis J Stadlen"
-      person_id: "67033"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Lynne Gannaway"
-      person_id: "70498"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Candide"
       performer: "Mark Baker"
       person_id: "74570"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Baroness Von Thunder"
-      performer: "Mary Pat Green"
-      person_id: "76363"
       billing: null
       start: null
       end: null
@@ -156,30 +65,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "2nd Recruiting Officer"
-      performer: "Peter Vogt"
-      person_id: "89458"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "1st Sheep"
-      performer: "Renee Semes"
-      person_id: "92228"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Performer"
       performer: "Rhoda Butler"
       person_id: "92373"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Servant"
-      performer: "Robert Henderson"
-      person_id: "94239"
       billing: null
       start: null
       end: null
@@ -1050,47 +938,31 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| 1st Recruiting Officer | David Horwitz |
 | 1st Recruiting Officer; Agent; Cartagenian; Eunuch; Huntsman; Priest; Sailor; Spanish Don | David Horwitz |
-| 1st Sheep | Renee Semes |
 | 1st Sheep; Cartagenian; Lady with Knitting | Renee Semes |
-| 2nd Recruiting Officer | Peter Vogt |
 | 2nd Recruiting Officer; Aristocrat; Cartagenian | Peter Vogt |
 | 2nd Sheep; Aristocrat; Cartagenian | Carolann Page |
 | Agent of the Inquisition; Cartegenian Sailor; Servant; Spanish Don | Robert Henderson |
 | Agent; Governor's Aide; Guest; Pirate; Westphalian Soldier | Chip Garnett |
-| Aristocrat | Carolann Page |
 | Aristocrat; Bulgarian Soldier; Cow; Fruit vendor; Pygmy; Sailor | Carlos Gorbea |
 | Aristocrat; Cartagenian; Houri | Becky McSpadden |
 | Aristocrat; Cunegonde; Houri; Whore | Kathryn Ritter |
 | Baron Von Thunder; Captain; Grand Inquisitor; Guest; Slave Driver | Joseph Palmieri |
-| Baroness Von Thunder | Mary Pat Green |
 | Baroness Von Thunder; Harpsichordist; Houri; Penitente; Steel Drummer | Mary Pat Green |
 | Botanist; Cartagenian; German; Guest; Judge Gomez; Man in Black; Pirate; Rich Jew | Jeff Keller |
 | Bulgarian Soldier; Cartagenian; Cow; Penitente; Sailor | Kelly Walters |
 | Candide | Mark Baker |
-| Cartagenian | Becky McSpadden |
 | Cartagenian; Houri; Penitente | Lynne Gannaway |
 | Chinese Coolie; Guest; Lion; Priest; Rosary Vendor; Sailor; Spanish Don; Westphalian Soldier | Jim Corti |
-| Cow | Kelly Walters |
-| Cunegonde | Kathryn Ritter |
 | Cunegonde | Maureen Brennan |
 | Dr. Pangloss; Governor; Host; Sage; Voltaire | Lewis J Stadlen |
-| Ensemble/Other Roles | Gail Boggs |
-| Ensemble/Other Roles | Lynne Gannaway |
-| Fruit vendor | Carlos Gorbea |
 | Grand Inquisitor | Joe Palmieri |
-| Guest | Jeff Keller |
 | Houri; Penitente; Whore | Gail Boggs |
 | Maximilian | Sam Freed |
 | Old Lady | June Gable |
 | Paquette | Deborah St Darr |
 | Performer | Rhoda Butler |
 | Servant | Robert Hendersen |
-| Servant | Robert Henderson |
-| Voltaire | Lewis J Stadlen |
-| Westphalian Soldier | Chip Garnett |
-| Westphalian Soldier | Jim Corti |
 
 Roles are alphabetical; the source does not preserve billing order.
 

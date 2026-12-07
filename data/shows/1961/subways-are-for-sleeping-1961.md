@@ -30,20 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Bill"
-      performer: "Anthony Saverino"
-      person_id: "6260"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Singer"
-      performer: "Bob Gorman"
-      person_id: "12007"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Singer"
       performer: "Bruce Payton"
       person_id: "13231"
@@ -65,30 +51,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Gus Holt"
-      performer: "Cy Young"
-      person_id: "20168"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Angela McKay"
       performer: "Dawn Nickerson"
       person_id: "22490"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Mary Tompkins"
-      performer: "Dean Taliaferro"
-      person_id: "22598"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dancer"
-      performer: "Diane Ball"
-      person_id: "23339"
       billing: null
       start: null
       end: null
@@ -103,13 +68,6 @@ people:
     - character: "Dancer"
       performer: "Gene Kelton"
       person_id: "37971"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Sleeper"
-      performer: "Gene Varrone"
-      person_id: "38047"
       billing: null
       start: null
       end: null
@@ -142,13 +100,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Drunk"
-      performer: "Jim Weiss"
-      person_id: "55589"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Singer"
       performer: "Joan Sheller"
       person_id: "56019"
@@ -163,23 +114,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "J. Edward Sykes"
-      performer: "Joe Hill"
-      person_id: "56346"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Dancer"
       performer: "Joel Craig"
       person_id: "56570"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Teenager"
-      performer: "John Sharpe"
-      person_id: "58541"
       billing: null
       start: null
       end: null
@@ -194,13 +131,6 @@ people:
     - character: "Zack Flint"
       performer: "Lawrence Pool"
       person_id: "65367"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "A Delivery Boy"
-      performer: "Michael Bennett"
-      person_id: "78460"
       billing: null
       start: null
       end: null
@@ -240,13 +170,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Lt. Pilsudski"
-      performer: "Robert Howard"
-      person_id: "94267"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Dancer"
       performer: "Ron Stratton"
       person_id: "95695"
@@ -264,13 +187,6 @@ people:
     - character: "Dancer"
       performer: "Sandra Roveta"
       person_id: "98509"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dancer"
-      performer: "Sari Clymas"
-      person_id: "98836"
       billing: null
       start: null
       end: null
@@ -866,12 +782,10 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| A Delivery Boy | Michael Bennett |
 | A Delivery Boy; Dancer; Teenager | Michael Bennett |
 | A Drunk; Dancer | Jim Weiss |
 | Angela McKay | Carol Lawrence |
 | Angela McKay | Dawn Nickerson |
-| Bill | Anthony Saverino |
 | Bill; Joe; Singer | Anthony Saverino |
 | Charlie Smith | Orson Bean |
 | Dancer | Ted Forlow |
@@ -879,7 +793,6 @@ No pre-Broadway engagement recorded.
 | Dancer | Victoria Mansfield |
 | Dancer | Wendy Nickerson |
 | Dancer | Carlos Bas |
-| Dancer | Diane Ball |
 | Dancer | Gene Kelton |
 | Dancer | Joel Craig |
 | Dancer | Larry Roquemore |
@@ -888,30 +801,23 @@ No pre-Broadway engagement recorded.
 | Dancer | Robert Evans |
 | Dancer | Ron Stratton |
 | Dancer | Sandra Roveta |
-| Dancer | Sari Clymas |
 | Dancer | Eugene Kelton |
 | Dancer; Mary Tompkins | Dean Taliaferro |
 | Dancer; Model | Diane Ball |
 | Dancer; Model | Sari Clymas |
-| Drunk | Jim Weiss |
 | Freddie; Singer; Sleeper | Bob Gorman |
-| Gus Holt | Cy Young |
 | Gus Holt; Sleeper | Cy Young |
 | Harry Shelby | Eugene R Wood |
-| J. Edward Sykes | Joe Hill |
 | J. Edward Sykes; Mr. Barney; Singer; Social Worker | Joe Hill |
 | Jack; Max Hillman; Sleeper | Gene Varrone |
 | Lancelot Zuckerman | Horase |
-| Lt. Pilsudski | Robert Howard |
 | Lt. Pilsudski; Relief Doorman; Singer; Station Guard | Robert Howard |
 | Mac; Photographer; Sleeper; Teenager | John Sharpe |
 | Martha Vail | Phyllis Newman |
-| Mary Tompkins | Dean Taliaferro |
 | Mr. Pitman | Gordon Connell |
 | Myra Blake | Grayson Hall |
 | Singer | Stokey Gray |
 | Singer | Vicki Belmonte |
-| Singer | Bob Gorman |
 | Singer | Bruce Payton |
 | Singer | Helen Baisley |
 | Singer | Jeannine Michael |
@@ -919,8 +825,6 @@ No pre-Broadway engagement recorded.
 | Singer | Joe Hill |
 | Singer | Ruth Shepard |
 | Singer | Stokely Gray |
-| Sleeper | Gene Varrone |
-| Teenager | John Sharpe |
 | Tom Bailey | Sydney Chaplin |
 | Zack Flint | Lawrence Pool |
 

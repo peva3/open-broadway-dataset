@@ -37,27 +37,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensign Cora MacRae"
-      performer: "Becca Ayers"
-      person_id: "8961"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Petty Officer Hamilton Steves"
-      performer: "Charlie Brady"
-      person_id: "17200"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Sailor Kenneth Johnson"
-      performer: "Christian Carter"
-      person_id: "17809"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Yeoman Herbert Quale"
       performer: "Christian Delcroix"
       person_id: "17815"
@@ -79,34 +58,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble"
-      performer: "Emily Morales"
-      person_id: "30753"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Garrett Long"
-      person_id: "37633"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Seabee Morton Wise"
-      performer: "Genson Blimline"
-      person_id: "38163"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "George Merrick"
-      person_id: "39129"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Performer"
       performer: "George Psomas"
       person_id: "39264"
@@ -121,44 +72,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble"
-      performer: "Helmar Augustus Cooper"
-      person_id: "45861"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Seabee Johnny Noonan"
-      performer: "Jeremy Davis"
-      person_id: "54724"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Seaman James Hayes"
-      performer: "Jerold E Solomon"
-      person_id: "54776"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensign Nellie Forbush"
       performer: "Kelli O'Hara"
       person_id: "63060"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Bloody Mary's Assistant"
-      performer: "Kimber Monroe"
-      person_id: "63834"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensign Janet MacGregor"
-      performer: "Laura Griffith"
-      person_id: "64916"
       billing: null
       start: null
       end: null
@@ -184,13 +100,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble"
-      performer: "Lisa Howard"
-      person_id: "67996"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Bloody Mary"
       performer: "Loretta Ables Sayre"
       person_id: "68580"
@@ -205,44 +114,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensign Connie Walewska"
-      performer: "Margot de+la+Barre"
-      person_id: "72900"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Bloody Mary's Assistant"
-      performer: "MaryAnn Hu"
-      person_id: "76367"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Matt Caplan"
-      person_id: "76557"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Lt. Joseph Cable, U.S.M.C."
       performer: "Matthew Morrison"
       person_id: "76741"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Seaman Tom O'Brien"
-      performer: "Mike Evariste"
-      person_id: "79589"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Nick Mayo"
-      person_id: "84690"
       billing: null
       start: null
       end: null
@@ -257,13 +131,6 @@ people:
     - character: "Emile de Becque"
       performer: "Paulo Szot"
       person_id: "88325"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Robert Lenzi"
-      person_id: "94408"
       billing: null
       start: null
       end: null
@@ -299,20 +166,6 @@ people:
     - character: "Emile De Beque"
       performer: "William Michals"
       person_id: "111181"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Seaman Thomas Hassinger"
-      performer: "Zachary James"
-      person_id: "112475"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Laura Marie Duncan"
-      person_id: "64966"
       billing: null
       start: null
       end: null
@@ -362,20 +215,6 @@ people:
     - character: "Unnamed role"
       performer: "Murphy Guyer"
       person_id: "83012"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Christian Delcroix"
-      person_id: "17815"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Matt Caplan"
-      person_id: "76557"
       billing: null
       start: null
       end: null
@@ -2643,8 +2482,6 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Bloody Mary | Loretta Ables Sayre |
-| Bloody Mary's Assistant | Kimber Monroe |
-| Bloody Mary's Assistant | MaryAnn Hu |
 | Bloody Mary's Assistant; Ensemble | Emily Morales |
 | Bloody Mary's Assistant; Ensemble | Kimber Monroe |
 | Bloody Mary's Assistant; Ensemble | MaryAnn Hu |
@@ -2652,14 +2489,6 @@ No pre-Broadway engagement recorded.
 | Cmdr. William Harbison, U.S.N. | Sean Cullen |
 | Emile de Becque | Paulo Szot |
 | Emile De Beque | William Michals |
-| Ensemble | Emily Morales |
-| Ensemble | Garrett Long |
-| Ensemble | George Merrick |
-| Ensemble | Helmar Augustus Cooper |
-| Ensemble | Lisa Howard |
-| Ensemble | Matt Caplan |
-| Ensemble | Nick Mayo |
-| Ensemble | Robert Lenzi |
 | Ensemble; Ensign Connie Walewska | Margot de+la+Barre |
 | Ensemble; Ensign Cora MacRae | Becca Ayers |
 | Ensemble; Ensign Janet MacGregor | Laura Griffith |
@@ -2678,10 +2507,7 @@ No pre-Broadway engagement recorded.
 | Ensemble; Seaman James Hayes | Jerold E Solomon |
 | Ensemble; Seaman Thomas Hassinger | Zachary James |
 | Ensemble; Seaman Tom O'Brien | Mike Evariste |
-| Ensign Connie Walewska | Margot de+la+Barre |
-| Ensign Cora MacRae | Becca Ayers |
 | Ensign Dinah Murphy | Laura Marie Duncan |
-| Ensign Janet MacGregor | Laura Griffith |
 | Ensign Nellie Forbush | Kelli O'Hara |
 | Jerome | Luka Kain |
 | Liat | Li Jun Li |
@@ -2694,22 +2520,12 @@ No pre-Broadway engagement recorded.
 | Performer | Darius Nichols |
 | Performer | George Psomas |
 | Performer | Grady McLeod Bowman |
-| Petty Officer Hamilton Steves | Charlie Brady |
 | Professor | Noah Weisberg |
-| Sailor Kenneth Johnson | Christian Carter |
-| Seabee Johnny Noonan | Jeremy Davis |
-| Seabee Morton Wise | Genson Blimline |
-| Seaman James Hayes | Jerold E Solomon |
-| Seaman Thomas Hassinger | Zachary James |
-| Seaman Tom O'Brien | Mike Evariste |
 | Stewpot | Victor W Hawks |
 | Unnamed role | William Michals |
-| Unnamed role | Christian Delcroix |
 | Unnamed role | Eric Anderson |
 | Unnamed role | Andrew Samonsky |
-| Unnamed role | Laura Marie Duncan |
 | Unnamed role | Laura Osnes |
-| Unnamed role | Matt Caplan |
 | Unnamed role | Murphy Guyer |
 | Unnamed role | David Pittsinger |
 | Yeoman Herbert Quale | Christian Delcroix |

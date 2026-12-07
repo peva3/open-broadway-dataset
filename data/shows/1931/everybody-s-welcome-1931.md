@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Buddy Hill"
-      performer: "Andrew Carr"
-      person_id: "4669"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Louella Carroll"
       performer: "Ann Pennington"
       person_id: "5385"
@@ -73,13 +66,6 @@ people:
       end: null
       note: null
     - character: "Ensemble"
-      performer: "Charles Garland"
-      person_id: "16334"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
       performer: "Charles McClelland"
       person_id: "16717"
       billing: null
@@ -107,23 +93,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Helen"
-      performer: "Edna Hedin"
-      person_id: "27448"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble"
       performer: "Edwin Murray"
       person_id: "28554"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Elsie Duffy"
-      person_id: "30326"
       billing: null
       start: null
       end: null
@@ -191,13 +163,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Kelly"
-      performer: "Jack Ross"
-      person_id: "50618"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Biny Hatfield"
       performer: "Jack Sheehan"
       person_id: "50651"
@@ -219,30 +184,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Albertina Rasch Girl"
-      performer: "Louise Hansen"
-      person_id: "69471"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Mrs. Platt"
       performer: "Lucille Osborne"
       person_id: "69933"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Mary Brooks"
-      person_id: "75629"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Trixie"
-      performer: "Naida Pahl"
-      person_id: "83328"
       billing: null
       start: null
       end: null
@@ -600,7 +544,6 @@ No pre-Broadway engagement recorded.
 | A Drunk | Thomas Harty |
 | Albertina Rasch Girl | Tesha Pearson |
 | Albertina Rasch Girl | Una Ralph |
-| Albertina Rasch Girl | Louise Hansen |
 | Albertina Rasch Girl | Beatrice Lauri |
 | Albertina Rasch Girl | Ruth Cook |
 | Albertina Rasch Girl; Premier Danseuse | Louise Hansen |
@@ -608,18 +551,15 @@ No pre-Broadway engagement recorded.
 | Ann Cathway | Ann Sothern |
 | Betty | Phoebe Wallace |
 | Biny Hatfield | Jack Sheehan |
-| Buddy Hill | Andrew Carr |
 | Buddy Hill; Specialty Dancer | Andrew Carr |
 | Dora; Ensemble | Mary Brooks |
 | Ensemble | Virginia Davis |
 | Ensemble | Carl Duart |
-| Ensemble | Charles Garland |
 | Ensemble | Charles McClelland |
 | Ensemble | Clark Leston |
 | Ensemble | Donald Gordon |
 | Ensemble | Dorothy Koster |
 | Ensemble | Edwin Murray |
-| Ensemble | Elsie Duffy |
 | Ensemble | Etna Ross |
 | Ensemble | Evan Ritter |
 | Ensemble | Gladys Carter |
@@ -627,15 +567,12 @@ No pre-Broadway engagement recorded.
 | Ensemble | Helen Hawkins |
 | Ensemble | Jack Barratt |
 | Ensemble | Jack Moore |
-| Ensemble | Mary Brooks |
 | Ensemble | Sally Lynne |
 | George Kent | Cecil Lean |
 | Gilbert Morrell | Roy Roberts |
 | Grace | Bernice Lee |
-| Helen | Edna Hedin |
 | Helen; Ensemble | Edna Hedin |
 | Jane; Ensemble | Elsie Duffy |
-| Kelly | Jack Ross |
 | Kelly; Ensemble | Jack Ross |
 | Laundryman | Spencer Barnes |
 | Louella Carroll | Ann Pennington |
@@ -646,7 +583,6 @@ No pre-Broadway engagement recorded.
 | Polly Bascom | Frances Williams |
 | Specialty Dancer | Louise Carr |
 | Steve Merrick | Oscar Shaw |
-| Trixie | Naida Pahl |
 | Trixie; Ensemble | Naida Pahl |
 
 Roles are alphabetical; the source does not preserve billing order.

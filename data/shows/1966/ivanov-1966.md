@@ -177,13 +177,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Maid; Maid"
-      performer: "Anna Minot Warren"
-      person_id: "5649"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Maid"
       performer: "Anna Minot"
       person_id: "5648"
@@ -489,7 +482,6 @@ No pre-Broadway engagement recorded.
 | Kosykh | Dillon Evans |
 | Maid | Anna Minot |
 | Maid | Anna Minot Warren |
-| Maid; Maid | Anna Minot Warren |
 | Marfusha Babakina | Helen Christie |
 | Mikhail Borkin | Ronald Radd |
 | Nikolai Ivanov | John Gielgud |

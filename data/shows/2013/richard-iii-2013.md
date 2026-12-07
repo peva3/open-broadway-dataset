@@ -65,34 +65,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Halberdier"
-      performer: "Jethro Skinner"
-      person_id: "55328"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Halberdier"
-      performer: "John Paul Connolly"
-      person_id: "58317"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Lady Anne"
-      performer: "Joseph Timms"
-      person_id: "60060"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Richmond"
-      performer: "Kurt Egyiawan"
-      person_id: "64211"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "The Lord Mayor of London"
       performer: "Liam Brennan"
       person_id: "67103"
@@ -103,13 +75,6 @@ people:
     - character: "Richard III"
       performer: "Mark Rylance"
       person_id: "74783"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Guard"
-      performer: "Matt Harrington"
-      person_id: "76586"
       billing: null
       start: null
       end: null
@@ -138,13 +103,6 @@ people:
     - character: "Queen Elizabeth"
       performer: "Samuel Barnett"
       person_id: "98301"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Scrivener"
-      performer: "Terry McGinity"
-      person_id: "103573"
       billing: null
       start: null
       end: null
@@ -718,21 +676,15 @@ No pre-Broadway engagement recorded.
 | Edward (King Edward IV) | Colin Hurley |
 | Edward, Prince of Wales | Matthew Schechter |
 | Guard | Tony Ward |
-| Guard | Matt Harrington |
-| Halberdier | Jethro Skinner |
-| Halberdier | John Paul Connolly |
 | Hastings/Tyrrell | Paul Chahidi |
 | King Edward IV/Stanley | Colin Hurley |
-| Lady Anne | Joseph Timms |
 | Lady Anne/Grey | Joseph Timms |
 | Lord Hastings | Paul Chahidi |
 | Prince Edward | Matthew Schechter |
 | Queen Elizabeth | Samuel Barnett |
 | Richard III | Mark Rylance |
-| Richmond | Kurt Egyiawan |
 | Richmond/Duchess of York | Kurt Egyiawan |
 | Rivers/Scrivener/Blunt | Terry McGinity |
-| Scrivener | Terry McGinity |
 | Servant/Officer | Bryan Paterson |
 | Sir William Brackenbury | Peter Hamilton Dyer |
 | The Lord Mayor of London | Liam Brennan |

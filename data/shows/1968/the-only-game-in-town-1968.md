@@ -37,20 +37,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Performer"
-      performer: "Leo Genn"
-      person_id: "66076"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Tammy Grimes"
-      person_id: "103021"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Thomas Lockwood"
       performer: "Leo Genn"
       person_id: "66076"
@@ -267,8 +253,6 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Fran Walker | Tammy Grimes |
 | Joe Grady | Barry Nelson |
-| Performer | Tammy Grimes |
-| Performer | Leo Genn |
 | Performer | Barry Nelson |
 | Thomas Lockwood | Leo Genn |
 

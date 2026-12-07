@@ -31,13 +31,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Ensemble"
-      performer: "Adam Grupper"
-      person_id: "783"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Colonel Pickering"
       performer: "Allan Corduner"
       person_id: "3657"
@@ -46,29 +39,8 @@ people:
       end: null
       note: null
     - character: "Ensemble"
-      performer: "Blair Ross"
-      person_id: "11698"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Cameron Adams"
-      person_id: "14034"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
       performer: "Christine Cornish Smith"
       person_id: "17906"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Christopher Faison"
-      person_id: "18067"
       billing: null
       start: null
       end: null
@@ -94,65 +66,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble"
-      performer: "Joanna Rhinehart"
-      person_id: "56101"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Joe Hart"
-      person_id: "56340"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "John Treacy Egan"
-      person_id: "58692"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Freddy Eynsford-Hill"
       performer: "Jordan Donica"
       person_id: "59252"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Justin Lee Miller"
-      person_id: "61578"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Kate Marilley"
-      person_id: "62079"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Kerstin Anderson"
-      person_id: "63569"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Keven Quillon"
-      person_id: "63578"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Lance Roberts"
-      person_id: "64562"
       billing: null
       start: null
       end: null
@@ -164,13 +80,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble"
-      performer: "Lee Zarrett"
-      person_id: "65775"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Mrs. Pearce"
       performer: "Linda Mugleston"
       person_id: "67801"
@@ -178,30 +87,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble"
-      performer: "Liz McCartney"
-      person_id: "68135"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Zoltan Karpathy"
       performer: "Manu Narayan"
       person_id: "71899"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Matt Wall"
-      person_id: "76639"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Michael Halling"
-      person_id: "78745"
       billing: null
       start: null
       end: null
@@ -228,27 +116,6 @@ people:
       end: null
       note: null
     - character: "Ensemble"
-      performer: "Paul Slade Smith"
-      person_id: "87993"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Rebecca Eichenberger"
-      person_id: "91861"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Rommel Pierre O'Choa"
-      person_id: "95587"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
       performer: "Samantha Sturm"
       person_id: "98257"
       billing: null
@@ -263,22 +130,8 @@ people:
       end: null
       note: null
     - character: "Ensemble"
-      performer: "Shereen Ahmed"
-      person_id: "99758"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
       performer: "Steven Trumon Gray"
       person_id: "101723"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "SuEllen Estey"
-      person_id: "101894"
       billing: null
       start: null
       end: null
@@ -2171,34 +2024,13 @@ No pre-Broadway engagement recorded.
 | Constable; Ensemble | Keven Quillon |
 | Eliza Doolittle | Lauren Ambrose |
 | Ensemble | Steven Trumon Gray |
-| Ensemble | SuEllen Estey |
 | Ensemble | Tony Roach |
-| Ensemble | Blair Ross |
-| Ensemble | Cameron Adams |
 | Ensemble | Christine Cornish Smith |
-| Ensemble | Christopher Faison |
 | Ensemble | Heather Botts |
-| Ensemble | Joanna Rhinehart |
-| Ensemble | Joe Hart |
-| Ensemble | John Treacy Egan |
-| Ensemble | Justin Lee Miller |
-| Ensemble | Kate Marilley |
-| Ensemble | Kerstin Anderson |
-| Ensemble | Keven Quillon |
-| Ensemble | Lance Roberts |
-| Ensemble | Lee Zarrett |
-| Ensemble | Liz McCartney |
-| Ensemble | Matt Wall |
-| Ensemble | Adam Grupper |
-| Ensemble | Michael Halling |
 | Ensemble | Michael Williams |
 | Ensemble | Minami Yusui |
-| Ensemble | Paul Slade Smith |
-| Ensemble | Rebecca Eichenberger |
-| Ensemble | Rommel Pierre O'Choa |
 | Ensemble | Samantha Sturm |
 | Ensemble | Sasha Hutchings |
-| Ensemble | Shereen Ahmed |
 | Ensemble | Christine Cornish |
 | Flower Girl; Higgins' Maid; Ensemble | Kerstin Anderson |
 | Frank, The Bartender; Ensemble | Michael Halling |

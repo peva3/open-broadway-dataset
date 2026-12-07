@@ -51,13 +51,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Page to the Duke"
-      performer: "Derek Fairman"
-      person_id: "23113"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Lady in Olivia's house"
       performer: "Elise Breton"
       person_id: "29414"
@@ -103,13 +96,6 @@ people:
     - character: "Musician"
       performer: "Harry Waller"
       person_id: "44492"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "First Officer"
-      performer: "Henry Richards"
-      person_id: "46345"
       billing: null
       start: null
       end: null
@@ -177,23 +163,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Priest"
-      performer: "Robert Lowe"
-      person_id: "94453"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Sir Toby Belch"
       performer: "Walter Kingsford"
       person_id: "109155"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Sailor"
-      performer: "William Qualey"
-      person_id: "111343"
       billing: null
       start: null
       end: null
@@ -404,7 +376,6 @@ No pre-Broadway engagement recorded.
 | Curio | Kirk Henty |
 | Fabian | Harry Sothern |
 | Feste | Lewis Martin |
-| First Officer | Henry Richards |
 | Lady in Olivia's house | Elise Breton |
 | Lady in Olivia's house | Evelyn Evans |
 | Lady in Olivia's house | Jane Traylor |
@@ -417,12 +388,9 @@ No pre-Broadway engagement recorded.
 | Musician | Marietta Bitters |
 | Olivia | Joyce Carey |
 | Orsino | Coburn Goodwin |
-| Page to the Duke | Derek Fairman |
 | Page to the Duke; Sailor | William Qualey |
 | Page to the Duke; Sailor; Second Officer | Derek Fairman |
-| Priest | Robert Lowe |
 | Priest; Sea Captain | Robert Lowe |
-| Sailor | William Qualey |
 | Sebastian | Jerry Bowman |
 | Sir Andrew Aguecheek | Arthur Hohl |
 | Sir Toby Belch | Walter Kingsford |

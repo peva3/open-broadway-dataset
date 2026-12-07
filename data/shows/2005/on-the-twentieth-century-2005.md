@@ -30,20 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Performer"
-      performer: "Andy Karl"
-      person_id: "4877"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Brad Bradley"
-      person_id: "12560"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Oliver Webb"
       performer: "Brad Oscar"
       person_id: "12580"
@@ -68,13 +54,6 @@ people:
     - character: "Ensemble"
       performer: "Charlie Schwartz"
       person_id: "17236"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Cheyenne Jackson"
-      person_id: "17582"
       billing: null
       start: null
       end: null
@@ -117,13 +96,6 @@ people:
     - character: "Conductor Flanagan"
       performer: "Craig Wells"
       person_id: "20007"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "David Josefsberg"
-      person_id: "21896"
       billing: null
       start: null
       end: null
@@ -240,13 +212,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Mildred Plotka"
-      performer: "Marin Mazzie"
-      person_id: "73897"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble"
       performer: "Mark Ledbetter"
       person_id: "74704"
@@ -327,13 +292,6 @@ people:
     - character: "Ensemble"
       performer: "Todd Buonopane"
       person_id: "105217"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Tyler Maynard"
-      person_id: "106348"
       billing: null
       start: null
       end: null
@@ -1117,20 +1075,14 @@ No pre-Broadway engagement recorded.
 | Letitia Primrose | Joanne Worley |
 | Lily Garland; Mildred Plotka | Marin Mazzie |
 | Max Jacobs | Jesse Tyler Ferguson |
-| Mildred Plotka | Marin Mazzie |
 | Oliver Webb | Brad Oscar |
 | Oscar Jaffe | Douglas Sills |
 | Oscar Jaffee | Douglas Sills |
 | Owen O'Malley | Brooks Ashmanskas |
-| Performer | Tyler Maynard |
-| Performer | Brad Bradley |
 | Performer | Bret Shuford |
-| Performer | Cheyenne Jackson |
 | Performer | Christopher Windam |
 | Performer | Craig Ramsey |
-| Performer | David Josefsberg |
 | Performer | Elise Marie |
-| Performer | Andy Karl |
 | Performer | Jermaine Rembert |
 | Performer | Kate Chapman |
 | Performer | Kim Alvarez |

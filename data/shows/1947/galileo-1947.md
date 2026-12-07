@@ -93,13 +93,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "A Scholar"
-      performer: "Frank Campanella"
-      person_id: "35276"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Priuli"
       performer: "Fred Stewart"
       person_id: "36652"
@@ -180,13 +173,6 @@ people:
     - character: "Elderly Lady"
       performer: "Mary Grace Canfield"
       person_id: "75815"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Singer"
-      performer: "Michael Citro"
-      person_id: "78538"
       billing: null
       start: null
       end: null
@@ -464,7 +450,6 @@ No pre-Broadway engagement recorded.
 | A Monk | Sidney Bassler |
 | A Monk | Leonard Bell |
 | A Monk; Senator I | Capt. Sidney Bassler |
-| A Scholar | Frank Campanella |
 | A Scholar; Senator II | Frank Campanella |
 | Andrea | Nehemiah Persoff |
 | Andrea; Singer | Michael Citro |
@@ -494,7 +479,6 @@ No pre-Broadway engagement recorded.
 | Sagredo | John Straub |
 | Sarti | Hester Sondergaard |
 | Singer | Albert Tavares |
-| Singer | Michael Citro |
 | Singer | Richard Leone |
 | Supporting Monk | Pitt Herbert |
 | Virginia | Joan McCracken |

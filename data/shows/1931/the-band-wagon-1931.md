@@ -44,34 +44,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Mr. Cadwallader"
-      performer: "Francis Pierlot"
-      person_id: "35063"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "\"(What's the Use of Being) Miserable With You\""
-      performer: "Frank Morgan"
-      person_id: "35790"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Fred Astaire"
-      person_id: "36293"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Helen Broderick"
-      person_id: "45032"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Mrs. Boule"
       performer: "Helen Carrington"
       person_id: "45055"
@@ -80,43 +52,8 @@ people:
       end: null
       note: null
     - character: "Performer"
-      performer: "Jay Wilson"
-      person_id: "53368"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
       performer: "Jean Collins"
       person_id: "53487"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "\"High and Low\""
-      performer: "John Barker"
-      person_id: "56841"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "For Good Old Nectar"
-      performer: "Philip Loeb"
-      person_id: "89777"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Miss Hutton"
-      performer: "Roberta Robinson"
-      person_id: "95081"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "\"The Beggar Waltz\""
-      performer: "Tillie Losch"
-      person_id: "104912"
       billing: null
       start: null
       end: null
@@ -360,26 +297,17 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| "(What's the Use of Being) Miserable With You" | Frank Morgan |
-| "High and Low" | John Barker |
-| "The Beggar Waltz" | Tillie Losch |
 | "The Beggar Waltz"; "The Flag" | Tillie Losch |
 | Breeze; Ivy Meredith; "(What's the Use of Being) Miserable With You"; "For Good Old Nectar"; "Hoops"; "I Love Louisa"; "Sweet Music"; "White Heat" | Adele Astaire |
 | Col. Jefferson Claghorne; Inspector Cartwright; "(What's the Use of Being) Miserable With You"; "For Good Old Nectar"; "Nanette"; "When the Rain Goes Pitter Patter" | Frank Morgan |
 | Ely Cater; Mr. Cadwallader; The Murdered Man; "For Good Old Nectar"; "Nanette" | Francis Pierlot |
 | First Policeman; Martin Carter; "For Good Old Nectar" | Jay Wilson |
-| For Good Old Nectar | Philip Loeb |
 | Jasper; Mr. Leftwich; Walker; "For Good Old Nectar"; "Nanette" | Philip Loeb |
-| Miss Hutton | Roberta Robinson |
 | Miss Hutton; "For Good Old Nectar"; "High and Low" | Roberta Robinson |
-| Mr. Cadwallader | Francis Pierlot |
 | Mr. Knipper; Mr. Wallace; "Dancing in the Dark"; "For Good Old Nectar"; "High and Low" | John Barker |
 | Mr. Prescott; Sarah; "A Nice Place to Visit"; "When the Rain Goes Pitter Patter"; "Where Can He Be?" | Helen Broderick |
 | Mrs. Boule | Helen Carrington |
 | Performer | Clifford Mollinson |
-| Performer | Fred Astaire |
-| Performer | Helen Broderick |
-| Performer | Jay Wilson |
 | Performer | Jean Collins |
 | Performer | Arthur Schwartz |
 | Simpson Cater; The Demonstrator; "For Good Old Nectar"; "Hoops"; "I Love Louisa"; "New Sun in the Sky"; "Sweet Music"; "The Beggar Waltz"; "White Heat" | Fred Astaire |

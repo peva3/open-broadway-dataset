@@ -37,20 +37,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble"
-      performer: "Aline Green"
-      person_id: "3561"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Luana"
-      performer: "Alma Ross"
-      person_id: "3969"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Herr Ludwig von Richter"
       performer: "Anthony Knilling"
       person_id: "6198"
@@ -271,13 +257,6 @@ people:
     - character: "Ensemble"
       performer: "Polly Ray"
       person_id: "90309"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Fay"
-      performer: "Rachel Chester"
-      person_id: "90833"
       billing: null
       start: null
       end: null
@@ -572,7 +551,6 @@ No pre-Broadway engagement recorded.
 | Ensemble | Edward Larkin |
 | Ensemble | Evelyn Crowell |
 | Ensemble | Frank Gagen |
-| Ensemble | Aline Green |
 | Ensemble | Frank Kimball |
 | Ensemble | Frank Losee |
 | Ensemble | Glenn McComas |
@@ -588,7 +566,6 @@ No pre-Broadway engagement recorded.
 | Ensemble | Patricia Ross |
 | Ensemble | Polly Ray |
 | Ensemble | Sherry Gale |
-| Fay | Rachel Chester |
 | Fay; Ensemble | Rachel Chester |
 | Frank Derryberry | Franker Woods |
 | Gadget | Robert Spencer |
@@ -598,7 +575,6 @@ No pre-Broadway engagement recorded.
 | Karl | Alexander Lewis |
 | Lady Delphine | Flora Le Breton |
 | Lord Oliver Witherspoon | Sydney Smith |
-| Luana | Alma Ross |
 | Luana; Moulika | Alma Ross |
 | Maria | Florence Hunter |
 | McKabe | Jock McGraw |

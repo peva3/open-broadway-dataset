@@ -37,13 +37,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Sampson"
-      performer: "Christopher Loomis"
-      person_id: "18110"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Apothecary"
       performer: "Daniel Ben Zali"
       person_id: "20865"
@@ -65,23 +58,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Gregory"
-      performer: "Dennis Lipscomb"
-      person_id: "23049"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Peter"
       performer: "Dennis Patella"
       person_id: "23067"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Cousin Capulet"
-      performer: "Erik Frederickson"
-      person_id: "31338"
       billing: null
       start: null
       end: null
@@ -114,13 +93,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Chorus"
-      performer: "Jim Broaddus"
-      person_id: "55447"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Tybalt"
       performer: "\"i\" John Rose"
       person_id: "58458"
@@ -131,13 +103,6 @@ people:
     - character: "Paris"
       performer: "John V Shea"
       person_id: "58716"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Musician"
-      performer: "K C Kelly"
-      person_id: "61644"
       billing: null
       start: null
       end: null
@@ -180,13 +145,6 @@ people:
     - character: "Romeo"
       performer: "Paul Rudd"
       person_id: "87956"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Friar John"
-      performer: "Peter Van Norden"
-      person_id: "89456"
       billing: null
       start: null
       end: null
@@ -610,15 +568,11 @@ No pre-Broadway engagement recorded.
 | Benvolio | Ray Wise |
 | Capulet | Lester Rawlins |
 | Chief Watch; Gregory | Dennis Lipscomb |
-| Chorus | Jim Broaddus |
 | Chorus; Guard; Musician | Jim Broaddus |
-| Cousin Capulet | Erik Frederickson |
 | Cousin Capulet | Erik Fredricksen |
 | Cousin Capulet; Watchman | Erik Frederickson |
 | Escalus | Richard Greene |
-| Friar John | Peter Van Norden |
 | Friar Laurence | Jack Gwillim |
-| Gregory | Dennis Lipscomb |
 | Guard; Musician | K C Kelly |
 | Juliet | Pamela Payton Wright |
 | Lady Capulet | Delphi Harrington |
@@ -627,7 +581,6 @@ No pre-Broadway engagement recorded.
 | Lady of Verona | Ruth Livingston |
 | Mercutio | David Rounds |
 | Montague | Tom Klunis |
-| Musician | K C Kelly |
 | Nurse to Juliet | Jan Miner |
 | Page to Paris | Mark Cohen |
 | Paris | John Shea |
@@ -635,7 +588,6 @@ No pre-Broadway engagement recorded.
 | Peter | Dennis Patella |
 | Romeo | Paul Rudd |
 | Rosaline | Lisa Pelikan |
-| Sampson | Christopher Loomis |
 | Sampson; Watchman | Christopher Loomis |
 | Tybalt | "i" John Rose |
 | Tybalt | Armand Assante |

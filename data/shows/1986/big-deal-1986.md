@@ -101,13 +101,6 @@ people:
       end: null
       note: null
     - character: "Dancer"
-      performer: "Candace Tovar"
-      person_id: "14124"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dancer"
       performer: "Ciscoe Bruton II"
       person_id: "18282"
       billing: null
@@ -145,13 +138,6 @@ people:
     - character: "Dancer"
       performer: "Frank Mastrocola"
       person_id: "35736"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dancin' Dan"
-      performer: "Gary Chapman"
-      person_id: "37680"
       billing: null
       start: null
       end: null
@@ -219,23 +205,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Little Willie"
-      performer: "Roumel Reaux"
-      person_id: "96435"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Dancer"
       performer: "Stephanie Pope"
       person_id: "101163"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Band Singer"
-      performer: "Valarie Pettiford"
-      person_id: "106546"
       billing: null
       start: null
       end: null
@@ -1003,14 +975,12 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | 2nd Narrator | Bruce Anthony Davis |
 | Announcer; Dancer | Candace Tovar |
-| Band Singer | Valarie Pettiford |
 | Band Singer; First Shadow; Pearl | Valarie Pettiford |
 | Charley | Cleavant Derricks |
 | Dancer | Stephanie Pope |
 | Dancer | Vince Cole |
 | Dancer | Bryant Baldwin |
 | Dancer | Cady Huffman |
-| Dancer | Candace Tovar |
 | Dancer | Ciscoe Bruton II |
 | Dancer | Diana Laurenson |
 | Dancer | Frank Mastrocola |
@@ -1019,14 +989,12 @@ No pre-Broadway engagement recorded.
 | Dancer | Kim Darwin |
 | Dancer | Lloyd Culbreath |
 | Dancer; Little Willie | Roumel Reaux |
-| Dancin' Dan | Gary Chapman |
 | Dancin' Dan; Kokomo | Gary Chapman |
 | First Narrator | Wayne Cilento |
 | Judge and Bandleader | James Stovall |
 | Judge and Bandleader | Bernard J Marsh |
 | Kokomo | Kenneth Hanson |
 | Lilly | Loretta Devine |
-| Little Willie | Roumel Reaux |
 | Little Willie (film sequence) | Emanuel MacDonald |
 | Millie (film sequence) | Mennie Nelson |
 | Otis | Alde Lewis Jr. |

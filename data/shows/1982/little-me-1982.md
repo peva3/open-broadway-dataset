@@ -30,51 +30,9 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Red Cross Nurse"
-      performer: "Andrea Green"
-      person_id: "4580"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Bebe Neuwirth"
-      person_id: "8957"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Captain"
-      performer: "Bob Freschi"
-      person_id: "11993"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Brian Quinn"
-      person_id: "12932"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "David Cahn"
-      person_id: "21589"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Frankie Polo"
       performer: "Don Correia"
       person_id: "23927"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Boom Boom Girl"
-      performer: "Gail Pennington"
-      person_id: "37532"
       billing: null
       start: null
       end: null
@@ -86,30 +44,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Announcer, Attorney, Bandleader, Preacher, German Soldier, General"
-      performer: "Gibby Brand"
-      person_id: "40419"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Charlie Drake, Greensleeves, Town Spokesman"
-      performer: "Henry Sutton"
-      person_id: "46407"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Pinchley Junior"
       performer: "James Brennan"
       person_id: "51252"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Flo Eggleston"
-      performer: "James Coco"
-      person_id: "51342"
       billing: null
       start: null
       end: null
@@ -128,13 +65,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Pharaoh I"
-      performer: "Kevin Brooks Winkler"
-      person_id: "63600"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Assistant Director, Croupier Henry Sutton; Pharaoh I"
       performer: "Kevin Winkler"
       person_id: "63729"
@@ -142,30 +72,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ms. Kepplewhite"
-      performer: "Maris Clement"
-      person_id: "74258"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Sailor II"
       performer: "Mark McGrath"
       person_id: "74724"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Mary C Holton"
-      person_id: "75640"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Belle"
-      performer: "Mary Gordon Murray"
-      person_id: "75813"
       billing: null
       start: null
       end: null
@@ -191,30 +100,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Nurse"
-      performer: "Sean Murphy"
-      person_id: "99158"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Sergeant"
-      performer: "Stephen Berger"
-      person_id: "101200"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble"
       performer: "Susan Powers"
       person_id: "102165"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Noble Junior"
-      performer: "Victor Garber"
-      person_id: "107161"
       billing: null
       start: null
       end: null
@@ -877,47 +765,31 @@ No pre-Broadway engagement recorded.
 | 1st Sailor; Bruce; Ensemble | Brian Quinn |
 | 2nd Sailor; Bert; Ensemble | Mark McGrath |
 | Amos Pinchley; Flo Eggleston; Mr. Worst; Otto Schnitzler; Prince Cherney | James Coco |
-| Announcer, Attorney, Bandleader, Preacher, German Soldier, General | Gibby Brand |
 | Announcer; Attorney; Bandleader; General; German Soldier; Preacher; Yulnick | Gibby Brand |
 | Assistant Director, Croupier Henry Sutton; Pharaoh I | Kevin Winkler |
 | Assistant Director; Charlie Drake; Croupier; Greensleeves; Town Spokesman | Henry Sutton |
 | Baby Belle; Belle | Mary Gordon Murray |
-| Belle | Mary Gordon Murray |
-| Boom Boom Girl | Gail Pennington |
 | Boom Boom Girl; Cerine; Ensemble | Gail Pennington |
 | Boom Boom Girl; Ensemble | Bebe Neuwirth |
-| Captain | Bob Freschi |
 | Captain; Ensemble; Henchmen | Bob Freschi |
-| Charlie Drake, Greensleeves, Town Spokesman | Henry Sutton |
 | Court Clerk; Doctor; Ensemble; Henchmen; Sergeant | Stephen Berger |
 | Ensemble | Susan Powers |
-| Ensemble | Brian Quinn |
-| Ensemble | David Cahn |
 | Ensemble | Gary Mendelson |
-| Ensemble | Mary C Holton |
 | Ensemble | Michael Blevins |
-| Ensemble | Bebe Neuwirth |
 | Ensemble; Ms. Kepplewhite | Maris Clement |
 | Ensemble; Nurse | Sean Murphy |
 | Ensemble; Pharaoh I | Kevin Brooks Winkler |
 | Ensemble; Ramona | Mary C Holton |
 | Ensemble; Red Cross Nurse | Andrea Green |
 | Ensemble; Steward | David Cahn |
-| Flo Eggleston | James Coco |
 | Frankie Polo | Don Correia |
 | Fred Poitrine; Noble Eggleston; Noble Junior; Val du Val | Victor Garber |
 | Miss Poitrine, Today | Jessica James |
 | Momma | Mary Small |
-| Ms. Kepplewhite | Maris Clement |
-| Noble Junior | Victor Garber |
-| Nurse | Sean Murphy |
 | Performer | John Hillner |
 | Performer | Meredith Murray |
-| Pharaoh I | Kevin Brooks Winkler |
 | Pinchley Junior | James Brennan |
-| Red Cross Nurse | Andrea Green |
 | Sailor II | Mark McGrath |
-| Sergeant | Stephen Berger |
 
 Roles are alphabetical; the source does not preserve billing order.
 

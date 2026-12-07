@@ -30,30 +30,9 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Performer"
-      performer: "Adam Perry"
-      person_id: "814"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Assistant Codunctor"
       performer: "Aron Accurso"
       person_id: "6766"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Barrett Martin"
-      person_id: "8494"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Cameron Adams"
-      person_id: "14034"
       billing: null
       start: null
       end: null
@@ -72,13 +51,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Performer"
-      performer: "Clyde Alves"
-      person_id: "19197"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Millicent Winter"
       performer: "Estelle Parsons"
       person_id: "31796"
@@ -93,13 +65,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Performer"
-      performer: "Jeffrey Schecter"
-      person_id: "54345"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Eileen Evergreen"
       performer: "Jennifer Laura Thompson"
       person_id: "54559"
@@ -110,13 +75,6 @@ people:
     - character: "Performer"
       performer: "Jennifer Smith"
       person_id: "54606"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Joey Sorge"
-      person_id: "56672"
       billing: null
       start: null
       end: null
@@ -149,13 +107,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Performer"
-      performer: "Kristen Beth Williams"
-      person_id: "64129"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Jimmy Winter"
       performer: "Matthew Broderick"
       person_id: "76668"
@@ -177,13 +128,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Performer"
-      performer: "Robert Hartwell"
-      person_id: "94223"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Jeannie Muldoon"
       performer: "Robyn Hurder"
       person_id: "95215"
@@ -191,23 +135,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Performer"
-      performer: "Samantha Sturm"
-      person_id: "98257"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Chief Barry"
       performer: "Stanley Wayne Mathis"
       person_id: "100973"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Stephanie Martignetti"
-      person_id: "101155"
       billing: null
       start: null
       end: null
@@ -248,27 +178,6 @@ people:
       end: null
       note: null
     - character: "Unnamed role"
-      performer: "Cameron Adams"
-      person_id: "14034"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Stephanie Martignetti"
-      person_id: "101155"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Estelle Parsons"
-      person_id: "31796"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
       performer: "Blythe Danner"
       person_id: "11908"
       billing: null
@@ -278,13 +187,6 @@ people:
     - character: "Duchess Estonia Dulworth"
       performer: "Judy Kaye"
       person_id: "60795"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Michael McGrath"
-      person_id: "78970"
       billing: null
       start: null
       end: null
@@ -2108,36 +2010,22 @@ No pre-Broadway engagement recorded.
 | Midge | Stephanie Martignetti |
 | Millicent Winter | Estelle Parsons |
 | Olive | Cameron Adams |
-| Performer | Stephanie Martignetti |
 | Performer | Vivian Nixon |
-| Performer | Cameron Adams |
-| Performer | Clyde Alves |
 | Performer | Jason DePinto |
-| Performer | Jeffrey Schecter |
 | Performer | Jennifer Smith |
-| Performer | Joey Sorge |
 | Performer | Kaitlyn Davidson |
 | Performer | Kimberly FaurÃ© |
-| Performer | Kristen Beth Williams |
 | Performer | Michael X Martin |
-| Performer | Adam Perry |
-| Performer | Barrett Martin |
-| Performer | Robert Hartwell |
-| Performer | Samantha Sturm |
 | Rosie | Kristen Beth Williams |
 | Senator Max Evergreen | Terry Beaver |
 | Slim | Robert Hartwell |
-| Unnamed role | Stephanie Martignetti |
 | Unnamed role | Will Chase |
 | Unnamed role | Blythe Danner |
 | Unnamed role | Brad Oscar |
-| Unnamed role | Cameron Adams |
 | Unnamed role | Conrad John Schuck |
 | Unnamed role | Erin Dilly |
-| Unnamed role | Estelle Parsons |
 | Unnamed role | Jessie Mueller |
 | Unnamed role | John Treacy Egan |
-| Unnamed role | Michael McGrath |
 | Vic | Joey Sorge |
 
 Roles are alphabetical; the source does not preserve billing order.

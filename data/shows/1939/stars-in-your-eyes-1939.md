@@ -37,30 +37,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "German Consul"
-      performer: "Ambrose Costello"
-      person_id: "4234"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Gentleman of the Ballet"
-      performer: "Anthony Albert"
-      person_id: "6113"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Lady of the Ballet"
       performer: "Audrey Reynolds"
       person_id: "7641"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Gentleman of the Ballet"
-      performer: "Basil Galahoff"
-      person_id: "8657"
       billing: null
       start: null
       end: null
@@ -79,20 +58,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Carpenter"
-      performer: "David Morris"
-      person_id: "22079"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Photographer"
-      performer: "Davis Cunningham"
-      person_id: "22461"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Babe"
       performer: "Dawn Roland"
       person_id: "22493"
@@ -100,44 +65,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "French Consul"
-      performer: "Dwight Godwin"
-      person_id: "25979"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Photographer"
-      performer: "Edward Kane"
-      person_id: "28032"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Jeanette Adair"
       performer: "Ethel Merman"
       person_id: "32134"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Italian Consul"
-      performer: "Fernando Alonso"
-      person_id: "33705"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Lady of the Ballet"
-      performer: "Frances Rands"
-      person_id: "34791"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Lady of the Ballet"
-      performer: "Gail Grant"
-      person_id: "37519"
       billing: null
       start: null
       end: null
@@ -173,13 +103,6 @@ people:
     - character: "Bill"
       performer: "Jimmy Durante"
       person_id: "55655"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Lady of the Ballet"
-      performer: "Johanne Hoven"
-      person_id: "56704"
       billing: null
       start: null
       end: null
@@ -268,13 +191,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Dancing Girl"
-      performer: "Nora Kaye"
-      person_id: "85195"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Lady of the Ballet"
       performer: "Olga Suarez"
       person_id: "85802"
@@ -338,23 +254,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Fourth Assistant Director"
-      performer: "Robert Shanley"
-      person_id: "94798"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Sixth Assistant Director"
       performer: "Roger Stearns"
       person_id: "95466"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Russian Consul"
-      performer: "Russel Protopoff"
-      person_id: "96918"
       billing: null
       start: null
       end: null
@@ -383,20 +285,6 @@ people:
     - character: "Assistant Director"
       performer: "Ted Gary"
       person_id: "103207"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Lady of the Ballet"
-      performer: "Thekla Horn"
-      person_id: "104006"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Photographer"
-      performer: "Walter Cassel"
-      person_id: "108973"
       billing: null
       start: null
       end: null
@@ -799,9 +687,7 @@ No pre-Broadway engagement recorded.
 | Bill | Jimmy Durante |
 | Cameraman | Walter Wagner |
 | Cameraman | Sandy Dietz |
-| Carpenter | David Morris |
 | Carpenter; English Consul | David Morris |
-| Dancing Girl | Nora Kaye |
 | Dancing Girl; Lady of the Ballet | Nora Kaye |
 | Darrow | Robert Ross |
 | Dawson | Richard Barbee |
@@ -809,31 +695,21 @@ No pre-Broadway engagement recorded.
 | Fifth Assistant Director | Dan Dailey |
 | Fifth Girl | Phyllis Roque |
 | First Girl; Lady of the Ballet | Gail Grant |
-| Fourth Assistant Director | Robert Shanley |
 | Fourth Assistant Director; Photographer | Robert Shanley |
 | Fourth Girl; Lady of the Ballet | Frances Rands |
-| French Consul | Dwight Godwin |
 | French Consul; Gentleman of the Ballet | Dwight Godwin |
 | Gentleman of the Ballet | George Kiddon |
 | Gentleman of the Ballet | Jerome Robbins |
-| Gentleman of the Ballet | Anthony Albert |
 | Gentleman of the Ballet | Newcombe Rice |
-| Gentleman of the Ballet | Basil Galahoff |
 | Gentleman of the Ballet | Paul Alvin |
 | Gentleman of the Ballet | Richard Reed |
 | Gentleman of the Ballet | Savva Andreieff |
-| German Consul | Ambrose Costello |
-| Italian Consul | Fernando Alonso |
 | Italian Consul; Gentleman of the Ballet | Fernando Alonso |
 | Jeanette Adair | Ethel Merman |
 | Jockey; Gentleman of the Ballet | Basil Galahoff |
 | John Blake | Richard Carlson |
-| Lady of the Ballet | Thekla Horn |
-| Lady of the Ballet | Frances Rands |
 | Lady of the Ballet | Alicia Alonso |
-| Lady of the Ballet | Gail Grant |
 | Lady of the Ballet | Jane Everett |
-| Lady of the Ballet | Johanne Hoven |
 | Lady of the Ballet | Margaret Vasilieff |
 | Lady of the Ballet | Maria De Galanta |
 | Lady of the Ballet | Maria Karniloff |
@@ -846,12 +722,8 @@ No pre-Broadway engagement recorded.
 | Lady of the Ballet; Second Girl | Thekla Horn |
 | Leading Man; Photographer | Walter Cassel |
 | Maid | Kathryn Mayfield |
-| Photographer | Walter Cassel |
-| Photographer | Davis Cunningham |
-| Photographer | Edward Kane |
 | Photographer; Second Assistant Director | Davis Cunningham |
 | Photographer; Third Assistant Director | Edward Kane |
-| Russian Consul | Russel Protopoff |
 | Russian Consul; Gentleman of the Ballet | Russel Protopoff |
 | Script Girl | Gloria Clare |
 | Sixth Assistant Director | Roger Stearns |

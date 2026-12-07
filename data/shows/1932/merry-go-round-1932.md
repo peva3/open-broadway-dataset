@@ -100,23 +100,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "May"
-      performer: "Glorian Gray"
-      person_id: "41163"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Jig Zelli"
       performer: "Harold Huber"
       person_id: "43318"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Beachley"
-      performer: "Harry Bellaver"
-      person_id: "43755"
       billing: null
       start: null
       end: null
@@ -187,13 +173,6 @@ people:
     - character: "John Zelli"
       performer: "Mel Tyler"
       person_id: "78028"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Molly"
-      performer: "Nina Melville"
-      person_id: "84953"
       billing: null
       start: null
       end: null
@@ -411,7 +390,6 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Alice | Diane Crystal |
 | Assistant District Attorney Wade | Robert H Gordon |
-| Beachley | Harry Bellaver |
 | Beachley; Butch | Harry Bellaver |
 | District Attorney Anderson | Edward Vickery |
 | Dougherty | Lawrence C O'Brien |
@@ -430,11 +408,9 @@ No pre-Broadway engagement recorded.
 | Mailman | "ii" John Bell |
 | Mailman | John Bell |
 | Marge Winters | Ruth Thomas |
-| May | Glorian Gray |
 | May; Nurse | Glorian Gray |
 | Mayor Manning | Doan Borup |
 | Mike | Jack Bennett |
-| Molly | Nina Melville |
 | Molly; Nurse | Nina Melville |
 | Nurse | Dorothy Braun |
 | Pegs Martin | Viola Frayne |

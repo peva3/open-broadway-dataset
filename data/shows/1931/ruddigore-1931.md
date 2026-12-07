@@ -38,13 +38,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Chorus of Officers, Ancestors, Professional Brides"
-      performer: "Allan Ware"
-      person_id: "3726"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Mad Margaret"
       performer: "Ann Carey"
       person_id: "5213"
@@ -80,13 +73,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ghost of Sir Lionel Murgatroyd"
-      performer: "Felix Noonan"
-      person_id: "33630"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ruth"
       performer: "Frances Baviello"
       person_id: "34543"
@@ -97,20 +83,6 @@ people:
     - character: "Zorah"
       performer: "Frances Moore"
       person_id: "34760"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ghost of Sir Gilbert Murgatroyd"
-      performer: "Francis Clark"
-      person_id: "34977"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Chorus of Officers, Ancestors, Professional Brides"
-      performer: "Frank Dowling"
-      person_id: "35398"
       billing: null
       start: null
       end: null
@@ -143,23 +115,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ghost of Sir Conrad Murgatroyd"
-      performer: "Harrison Fuller"
-      person_id: "43679"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ghost of Sir Roderic Murgatroyd"
       performer: "Herbert L Waterous"
       person_id: "46652"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ghost of Sir Rupert Murgatroyd"
-      performer: "Hobson Young"
-      person_id: "47107"
       billing: null
       start: null
       end: null
@@ -244,13 +202,6 @@ people:
     - character: "Chorus of Officers, Ancestors, Professional Brides"
       performer: "Patricia Clark"
       person_id: "86947"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Chorus of Officers, Ancestors, Professional Brides"
-      performer: "Patrick Quinton"
-      person_id: "87249"
       billing: null
       start: null
       end: null
@@ -493,9 +444,7 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Chorus of Officers, Ancestors, Professional Brides | Adele Story |
-| Chorus of Officers, Ancestors, Professional Brides | Frank Dowling |
 | Chorus of Officers, Ancestors, Professional Brides | Frank Murray |
-| Chorus of Officers, Ancestors, Professional Brides | Allan Ware |
 | Chorus of Officers, Ancestors, Professional Brides | Gertrude Waldon |
 | Chorus of Officers, Ancestors, Professional Brides | Harriet Gottlieb |
 | Chorus of Officers, Ancestors, Professional Brides | Isabel Norwood |
@@ -511,7 +460,6 @@ No pre-Broadway engagement recorded.
 | Chorus of Officers, Ancestors, Professional Brides | Marynia Apel |
 | Chorus of Officers, Ancestors, Professional Brides | Olga Schumacher |
 | Chorus of Officers, Ancestors, Professional Brides | Patricia Clark |
-| Chorus of Officers, Ancestors, Professional Brides | Patrick Quinton |
 | Chorus of Officers, Ancestors, Professional Brides | Rosa Rubenstein |
 | Chorus of Officers, Ancestors, Professional Brides | Rosalind Shaw |
 | Chorus of Officers, Ancestors, Professional Brides | Rosalyn Shaw |
@@ -519,17 +467,13 @@ No pre-Broadway engagement recorded.
 | Chorus of Officers, Ancestors, Professional Brides | Bert Melrose |
 | Chorus of Officers, Ancestors, Professional Brides | Bernard J. Lane |
 | Dame Hannah | Sarah Edwards |
-| Ghost of Sir Conrad Murgatroyd | Harrison Fuller |
 | Ghost of Sir Conrad Murgatroyd; Chorus of Officers, Ancestors, Professional Brides | Harrison Fuller |
 | Ghost of Sir Desmond Murgatroyd; Chorus of Officers, Ancestors, Professional Brides | Frank Dowling |
-| Ghost of Sir Gilbert Murgatroyd | Francis Clark |
 | Ghost of Sir Gilbert Murgatroyd; Chorus of Officers, Ancestors, Professional Brides | Francis Clark |
 | Ghost of Sir Joseph Murgatroyd; Chorus of Officers, Ancestors, Professional Brides | Allan Ware |
-| Ghost of Sir Lionel Murgatroyd | Felix Noonan |
 | Ghost of Sir Lionel Murgatroyd; Chorus of Officers, Ancestors, Professional Brides | Felix Noonan |
 | Ghost of Sir Mervyn Murgatroyd; Chorus of Officers, Ancestors, Professional Brides | Patrick Quinton |
 | Ghost of Sir Roderic Murgatroyd | Herbert L Waterous |
-| Ghost of Sir Rupert Murgatroyd | Hobson Young |
 | Ghost of Sir Rupert Murgatroyd; Chorus of Officers, Ancestors, Professional Brides | Hobson Young |
 | Mad Margaret | Ann Carey |
 | Old Adam Goodheart | Sano Marco |

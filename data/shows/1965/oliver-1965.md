@@ -275,13 +275,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Mrs. Sowerberry"
-      performer: "Sherill Price"
-      person_id: "99774"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Workhouse Boy/Fagin's Gang"
       performer: "Sonny Rocco"
       person_id: "100567"
@@ -353,50 +346,8 @@ people:
       end: null
       note: null
     - character: "Workhouse Boy / Fagin's Gang"
-      performer: "Tommy Battreall"
-      person_id: "105713"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Workhouse Boy / Fagin's Gang"
-      performer: "Anthony Endon"
-      person_id: "6165"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Workhouse Boy / Fagin's Gang"
-      performer: "Harry Gold"
-      person_id: "43993"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Workhouse Boy / Fagin's Gang"
       performer: "Greg Lange"
       person_id: "pbp-greglange"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Workhouse Boy / Fagin's Gang"
-      performer: "Bart Larsen"
-      person_id: "8619"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Workhouse Boy / Fagin's Gang"
-      performer: "Sonny Rocco"
-      person_id: "100567"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Workhouse Boy / Fagin's Gang"
-      performer: "Brett Smiley"
-      person_id: "12781"
       billing: null
       start: null
       end: null
@@ -847,7 +798,6 @@ No pre-Broadway engagement recorded.
 | Mr. Sowerberry | John Miranda |
 | Mrs. Bedwin | Dodi Protero |
 | Mrs. Corney | Dawna Shove |
-| Mrs. Sowerberry | Sherill Price |
 | Mrs. Sowerberry; Old Sally | Sherill Price |
 | Nancy | Maura K Wedge |
 | Noah Claypool | Bill Brandon |
@@ -855,16 +805,10 @@ No pre-Broadway engagement recorded.
 | Oliver Twist | Victor Stiles |
 | The Artful Dodger | George Priolo |
 | The Artful Dodger | Joey Baio |
-| Workhouse Boy / Fagin's Gang | Sonny Rocco |
-| Workhouse Boy / Fagin's Gang | Tommy Battreall |
-| Workhouse Boy / Fagin's Gang | Brett Smiley |
 | Workhouse Boy / Fagin's Gang | Christopher Month |
 | Workhouse Boy / Fagin's Gang | Eugene Endon |
-| Workhouse Boy / Fagin's Gang | Harry Gold |
 | Workhouse Boy / Fagin's Gang | Jackie Perkuhn |
-| Workhouse Boy / Fagin's Gang | Anthony Endon |
 | Workhouse Boy / Fagin's Gang | Lee Koenig |
-| Workhouse Boy / Fagin's Gang | Bart Larsen |
 | Workhouse Boy / Fagin's Gang | Paul Dwyer |
 | Workhouse Boy / Fagin's Gang | Ricky Rosenthal |
 | Workhouse Boy / Fagin's Gang | Ronnie K Douglas |

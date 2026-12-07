@@ -37,13 +37,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Performer"
-      performer: "Brian Avery"
-      person_id: "12798"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Dancer"
       performer: "Bruce Becker"
       person_id: "13125"
@@ -100,13 +93,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Performer"
-      performer: "Frank Griso"
-      person_id: "35514"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Davey Morgan"
       performer: "Gene Rupert"
       person_id: "38029"
@@ -128,23 +114,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Performer"
-      performer: "Harry Theyard"
-      person_id: "44449"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Singer"
       performer: "Henry Le Clair"
       person_id: "46232"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Ivor Emmanuel"
-      person_id: "49161"
       billing: null
       start: null
       end: null
@@ -159,13 +131,6 @@ people:
     - character: "Child"
       performer: "Janice Notaro"
       person_id: "52995"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Singer"
-      performer: "Jay Gregory"
-      person_id: "53282"
       billing: null
       start: null
       end: null
@@ -194,13 +159,6 @@ people:
     - character: "Child"
       performer: "Laura Michaels"
       person_id: "64976"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Laurence Naismith"
-      person_id: "65133"
       billing: null
       start: null
       end: null
@@ -264,13 +222,6 @@ people:
     - character: "Child"
       performer: "Paul Dwyer"
       person_id: "87573"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Peter Falzone"
-      person_id: "89136"
       billing: null
       start: null
       end: null
@@ -833,13 +784,7 @@ No pre-Broadway engagement recorded.
 | Paymaster; Singer | Jay Gregory |
 | Performer | Sterling Clark |
 | Performer | Steven Boockvor |
-| Performer | Brian Avery |
-| Performer | Frank Griso |
-| Performer | Harry Theyard |
-| Performer | Ivor Emmanuel |
-| Performer | Laurence Naismith |
 | Performer | Maggie Task |
-| Performer | Peter Falzone |
 | School Teacher; Singer | David Thomas |
 | Singer | Zona Kennedy |
 | Singer | Constance Moffit |
@@ -847,7 +792,6 @@ No pre-Broadway engagement recorded.
 | Singer | Ed Ericksen |
 | Singer | Henry Le Clair |
 | Singer | Jack Murray |
-| Singer | Jay Gregory |
 | Singer | Ann Tell |
 | Singer | Joyce O'Neil |
 | Singer | Maggie Task |

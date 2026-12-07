@@ -86,13 +86,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Performer"
-      performer: "Georgette Harvey"
-      person_id: "39675"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Peter"
       performer: "Gus Simons"
       person_id: "42217"
@@ -103,13 +96,6 @@ people:
     - character: "Policeman"
       performer: "Harold Woolf"
       person_id: "43488"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Strawberry Woman"
-      performer: "Helen Dowdy"
-      person_id: "45144"
       billing: null
       start: null
       end: null
@@ -156,30 +142,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Nelson"
-      performer: "Ray Yeates"
-      person_id: "91655"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Serena"
       performer: "Ruby Elzy"
       person_id: "96722"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Todd Duncan"
-      person_id: "105221"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Warren Coleman"
-      person_id: "109485"
       billing: null
       start: null
       end: null
@@ -427,10 +392,6 @@ No pre-Broadway engagement recorded.
 | Mingo | Ford L Buck |
 | Mingo | Ford Lee "Buck" Washington |
 | Mr. Archdale | George Lessey |
-| Nelson | Ray Yeates |
-| Performer | Todd Duncan |
-| Performer | Warren Coleman |
-| Performer | Georgette Harvey |
 | Performer | John W Bubbles |
 | Peter | Gus Simons |
 | Policeman | Burton McEvilly |
@@ -439,7 +400,6 @@ No pre-Broadway engagement recorded.
 | Robbins | Henry Davis |
 | Serena | Ruby Elzy |
 | Sportin' Life | John William "Bubbles" Sublett |
-| Strawberry Woman | Helen Dowdy |
 | Undertaker | John Garth |
 
 Roles are alphabetical; the source does not preserve billing order.

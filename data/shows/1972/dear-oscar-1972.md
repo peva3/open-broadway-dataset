@@ -37,37 +37,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Arthur"
-      performer: "Edward McPhillips"
-      person_id: "28132"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Alfred Wood"
-      performer: "Edward Penn"
-      person_id: "28202"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Al Taylor"
-      performer: "Garnett Smith"
-      person_id: "37620"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Robert Ross"
       performer: "Gary Krawford"
       person_id: "37727"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Lord de Grey"
-      performer: "Grant Walden"
-      person_id: "41835"
       billing: null
       start: null
       end: null
@@ -138,20 +110,6 @@ people:
     - character: "Oscar Wilde"
       performer: "Richard Kneeland"
       person_id: "92882"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Vicar"
-      performer: "Richard Marr"
-      person_id: "92958"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Sidney Mavor"
-      performer: "Roger Leonard"
-      person_id: "95412"
       billing: null
       start: null
       end: null
@@ -431,11 +389,8 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| Al Taylor | Garnett Smith |
 | Al Taylor; Charles Brookfield | Garnett Smith |
-| Alfred Wood | Edward Penn |
 | Alfred Wood; Charles Hawtry; Maitre d'Hotel | Edward Penn |
-| Arthur | Edward McPhillips |
 | Arthur; Theater Attendant | Edward McPhillips |
 | Atkins | Bruce Heighley |
 | Bootles | Tinker Gillespie |
@@ -451,15 +406,12 @@ No pre-Broadway engagement recorded.
 | Lady Mount-Temple | Jane Hoffman |
 | Lady Wilde | Nancy Cushman |
 | Lord Alfred Douglas | Russ Thacker |
-| Lord de Grey | Grant Walden |
 | Lord de Grey; Sir Edward Carson | Grant Walden |
 | Marquess of Queensbury | Jack Bittner |
 | Nellie | Lynn Brinker |
 | Oscar Wilde | Richard Kneeland |
 | Robert Ross | Gary Krawford |
-| Sidney Mavor | Roger Leonard |
 | Sir Edward Clark; Vicar | Richard Marr |
-| Vicar | Richard Marr |
 
 Roles are alphabetical; the source does not preserve billing order.
 

@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Mr. Seiko"
-      performer: "Alvin Lum"
-      person_id: "4103"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Okinawan/American"
       performer: "Barbara Coggin"
       person_id: "8181"
@@ -66,13 +59,6 @@ people:
       end: null
       note: null
     - character: "Okinawan/American"
-      performer: "Charlie J Rodriguez"
-      person_id: "17219"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Okinawan/American"
       performer: "Christi Curtis"
       person_id: "17803"
       billing: null
@@ -93,23 +79,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Okinawan/American"
-      performer: "David Steele"
-      person_id: "22311"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Mr. Oshira"
       performer: "\"ii\" David Thomas"
       person_id: "22339"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Okinawan/American"
-      performer: "Dennis Roth"
-      person_id: "23077"
       billing: null
       start: null
       end: null
@@ -145,27 +117,6 @@ people:
     - character: "Okinawan/American"
       performer: "JJ Jepson"
       person_id: "49931"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Stock"
-      performer: "James B Spann"
-      person_id: "51186"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Okinawan/American"
-      performer: "James Hobson"
-      person_id: "51655"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Miller"
-      performer: "Jim Weston"
-      person_id: "55591"
       billing: null
       start: null
       end: null
@@ -212,23 +163,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Okinawan/American"
-      performer: "Kirk Norman"
-      person_id: "63930"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Lady Astor"
       performer: "Astor"
       person_id: "64497"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Miss Higa Jiga"
-      performer: "Lori Tan Chinn"
-      person_id: "68655"
       billing: null
       start: null
       end: null
@@ -261,13 +198,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Okinawan/American"
-      performer: "Richard Nieves"
-      person_id: "93009"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Capt. Fisby"
       performer: "Ron Husmann"
       person_id: "95634"
@@ -282,37 +212,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Mr. Keora"
-      performer: "Sab Shimono"
-      person_id: "97731"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Old Lady"
-      performer: "Sachi Shimizu"
-      person_id: "97746"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Okinawan/American"
-      performer: "Stephen Bolster"
-      person_id: "101206"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Okinawan/American"
       performer: "Stephen Ross"
       person_id: "101390"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Okinawan/American"
-      performer: "Stuart Craig Wood"
-      person_id: "101818"
       billing: null
       start: null
       end: null
@@ -334,13 +236,6 @@ people:
     - character: "Okinawan/American"
       performer: "Tim Ramirez"
       person_id: "104988"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Daughter"
-      performer: "Tisa Chang"
-      person_id: "105164"
       billing: null
       start: null
       end: null
@@ -837,7 +732,6 @@ No pre-Broadway engagement recorded.
 | Child | June Angela |
 | Col. Wainwright Purdy III | David Burns |
 | Colombo; Okinawan/American | Charlie J Rodriguez |
-| Daughter | Tisa Chang |
 | Daughter; Okinawan/American | Tisa Chang |
 | Lady Astor | Astor |
 | Lady Astor | Lady Astor |
@@ -845,53 +739,39 @@ No pre-Broadway engagement recorded.
 | Logan; Missionary; Okinawan/American | David Steele |
 | Lotus Blossom | Eleanor Calbes |
 | Mancini; Okinawan/American | Richard Nieves |
-| Miller | Jim Weston |
 | Miller; Okinawan/American | Jim Weston |
-| Miss Higa Jiga | Lori Tan Chinn |
 | Miss Higa Jiga; Okinawan/American | Lori Tan Chinn |
 | Mr. Hokaida | Big Lee |
-| Mr. Keora | Sab Shimono |
 | Mr. Oshira | "ii" David Thomas |
 | Mr. Oshira | David Thomas |
-| Mr. Seiko | Alvin Lum |
 | Mr. Seiko; Okinawan/American | Alvin Lum |
 | O'Malley; Okinawan/American | Stephen Bolster |
-| Okinawan/American | Stephen Bolster |
 | Okinawan/American | Stephen Ross |
-| Okinawan/American | Stuart Craig Wood |
 | Okinawan/American | Susan Sigrist |
 | Okinawan/American | Sylvia Nolan |
 | Okinawan/American | Tim Ramirez |
 | Okinawan/American | Catherine Dando |
 | Okinawan/American | Charles Goeddertz |
-| Okinawan/American | Charlie J Rodriguez |
 | Okinawan/American | Christi Curtis |
-| Okinawan/American | David Steele |
-| Okinawan/American | Dennis Roth |
 | Okinawan/American | Henry Boyer |
 | Okinawan/American | J J Jepson |
 | Okinawan/American | JJ Jepson |
-| Okinawan/American | James Hobson |
 | Okinawan/American | Jo Ann Ogawa |
 | Okinawan/American | Joan Nelson |
 | Okinawan/American | Joe Milan |
 | Okinawan/American | Ken Urmston |
 | Okinawan/American | Kenneth Urmston |
-| Okinawan/American | Kirk Norman |
 | Okinawan/American | Marjory Edson |
 | Okinawan/American | Barbara Coggin |
 | Okinawan/American | Paul Charles |
-| Okinawan/American | Richard Nieves |
 | Okinawan/American | Rosalie King |
 | Okinawan/American | Sumiko |
 | Okinawan/American; Cabot | Stuart Craig Wood |
 | Okinawan/American; Old Lady | Sachi Shimizu |
 | Okinawan/American; Stock | James B Spann |
 | Okinawan/American; Swenson | James Hobson |
-| Old Lady | Sachi Shimizu |
 | Sakini | Kenneth Nelson |
 | Sgt. Gregovich | Lou Wills Jr. |
-| Stock | James B Spann |
 
 Roles are alphabetical; the source does not preserve billing order.
 

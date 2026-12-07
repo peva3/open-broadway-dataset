@@ -66,13 +66,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Busboy"
-      performer: "Joey McKneely"
-      person_id: "56662"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Headwaiter"
       performer: "Jonathan Freeman"
       person_id: "59132"
@@ -90,13 +83,6 @@ people:
     - character: "Customer"
       performer: "Kristi Lynes"
       person_id: "64148"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "5th Customer"
-      performer: "Laura Waterbury"
-      person_id: "65033"
       billing: null
       start: null
       end: null
@@ -129,13 +115,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Keller"
-      performer: "Nick Corley"
-      person_id: "84657"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble"
       performer: "Peter Boynton"
       person_id: "89042"
@@ -146,20 +125,6 @@ people:
     - character: "Ilona Ritter"
       performer: "Sally Mayes"
       person_id: "97957"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "1st Customer"
-      performer: "Tina Johnson"
-      person_id: "105130"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Trisha Gorman"
-      person_id: "106191"
       billing: null
       start: null
       end: null
@@ -1401,27 +1366,22 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| 1st Customer | Tina Johnson |
 | 1st Customer; Ensemble | Tina Johnson |
 | 2nd Customer; Ensemble | Kristi Lynes |
 | 3rd Customer; Ensemble | Trisha Gorman |
 | 4th Customer; Ensemble | Cynthia Sophiea |
-| 5th Customer | Laura Waterbury |
 | 5th Customer; Ensemble | Laura Waterbury |
 | Amalia Balash | Judy Kuhn |
 | Arpad Laszlo | Brad Kane |
-| Busboy | Joey McKneely |
 | Busboy; Ensemble | Joey McKneely |
 | Customer | Cynthia Sophiea |
 | Customer | Kristi Lynes |
-| Ensemble | Trisha Gorman |
 | Ensemble | Bill Badolato |
 | Ensemble | Peter Boynton |
 | Ensemble; Keller | Nick Corley |
 | Georg Nowack | Boyd Gaines |
 | Headwaiter | Jonathan Freeman |
 | Ilona Ritter | Sally Mayes |
-| Keller | Nick Corley |
 | Ladislav Sipos | Lee Wilkof |
 | Mr. Maraczek | Louis Zorich |
 | Performer | Mary Illes |

@@ -30,30 +30,9 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Smithers"
-      performer: "Arthur Kennedy"
-      person_id: "7110"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Witherspoon"
-      performer: "Ben Lackland"
-      person_id: "9238"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "The Right Honorable Charles Albert Clarke-Bates"
       performer: "Cecil Humphreys"
       person_id: "15591"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Mrs. Thrush"
-      performer: "Eda Heinemann"
-      person_id: "26664"
       billing: null
       start: null
       end: null
@@ -72,23 +51,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Mrs. G. Hiram Tracy"
-      performer: "Josephine Hull"
-      person_id: "60202"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "\"Hank\" Rogers"
       performer: "Kent Smith"
       person_id: "63525"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Mrs. Burlingame"
-      performer: "Lea Penman"
-      person_id: "65475"
       billing: null
       start: null
       end: null
@@ -297,20 +262,15 @@ No pre-Broadway engagement recorded.
 | McClosky; Witherspoon | Ben Lackland |
 | Miss Evadne Martine; Mrs. Burlingame | Lea Penman |
 | Mrs. August Schultz; Mrs. Thrush | Eda Heinemann |
-| Mrs. Burlingame | Lea Penman |
 | Mrs. Charles Rochester | Ethel Barrymore |
-| Mrs. G. Hiram Tracy | Josephine Hull |
 | Mrs. G. Hiram Tracy; Mrs. John Wurthering Blackett | Josephine Hull |
-| Mrs. Thrush | Eda Heinemann |
 | Ninette | Regine Valdy |
 | Photographer | John Gordon Gage |
 | Photographer | Peter Scott |
 | Photographer | Richard S Bishop |
 | Reggiani | Sidney Stone |
 | Riley; Smithers | Arthur Kennedy |
-| Smithers | Arthur Kennedy |
 | The Right Honorable Charles Albert Clarke-Bates | Cecil Humphreys |
-| Witherspoon | Ben Lackland |
 
 Roles are alphabetical; the source does not preserve billing order.
 

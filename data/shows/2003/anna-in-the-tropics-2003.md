@@ -37,13 +37,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Unnamed role"
-      performer: "David Zayas"
-      person_id: "22450"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Santiago"
       performer: "Jason Manuel Olazábal"
       person_id: "53157"
@@ -54,13 +47,6 @@ people:
     - character: "Juan Julian"
       performer: "Jimmy Smits"
       person_id: "55708"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Eliades"
-      performer: "John Ortiz"
-      person_id: "58271"
       billing: null
       start: null
       end: null
@@ -658,14 +644,12 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Cheché | David Zayas |
 | Conchita | Daphne Rubin Vega |
-| Eliades | John Ortiz |
 | Eliades; Palomo | John Ortiz |
 | Juan Julian | Jimmy Smits |
 | Marela | Vanessa Aspillaga |
 | Ofelia | Priscilla Lopez |
 | Santiago | Victor Argo |
 | Santiago | Jason Manuel Olazábal |
-| Unnamed role | David Zayas |
 
 Roles are alphabetical; the source does not preserve billing order.
 

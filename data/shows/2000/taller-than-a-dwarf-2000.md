@@ -44,13 +44,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Policeman"
-      performer: "Greg Stuhr"
-      person_id: "41915"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Mr. Miller"
       performer: "Jerry Adler"
       person_id: "54877"
@@ -131,20 +124,6 @@ people:
     - character: "Selma Miller"
       performer: "Valerie Geffner"
       person_id: "106596"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Milton [at certain performances]"
-      performer: "Marc John Jeffries"
-      person_id: "72012"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Milton [at certain performances]"
-      performer: "Dajon Matthews"
-      person_id: "20503"
       billing: null
       start: null
       end: null
@@ -576,8 +555,6 @@ No pre-Broadway engagement recorded.
 | Howard Miller | Matthew Broderick |
 | Milton | Dajon Matthews |
 | Milton | Marc John Jeffries |
-| Milton [at certain performances] | Dajon Matthews |
-| Milton [at certain performances] | Marc John Jeffries |
 | Mr. Dupar | Sam Groom |
 | Mr. Enright | Joel Rooks |
 | Mr. Enright | Micheal McShane |
@@ -586,7 +563,6 @@ No pre-Broadway engagement recorded.
 | Mrs. Miller | Joyce Van+Patten |
 | Mrs. Shawl | Marcia Jean Kurtz |
 | Mrs. Shawl | Marilyn Pasekoff |
-| Policeman | Greg Stuhr |
 | Policeman | Josh Alexander |
 | Selma Miller | Valerie Geffner |
 | Selma Miller | Parker Posey |

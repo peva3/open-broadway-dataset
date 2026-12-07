@@ -170,27 +170,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "A Young Collector"
-      performer: "Vito Christi"
-      person_id: "108099"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "A Strange Woman"
-      performer: "Ann Dere"
-      person_id: "5245"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "A Strange Man"
-      performer: "Richard Garrick"
-      person_id: "92754"
-      billing: null
-      start: null
-      end: null
-      note: null
   understudies:
     - character: "Stella Kowalski"
       performer: "Virgnia Baker"
@@ -546,9 +525,6 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| A Strange Man | Richard Garrick |
-| A Strange Woman | Ann Dere |
-| A Young Collector | Vito Christi |
 | Blanche Du Bois | Jessica Tandy |
 | Eunice Hubbell | Peg Hillias |
 | Harold Mitchell | Karl Malden |

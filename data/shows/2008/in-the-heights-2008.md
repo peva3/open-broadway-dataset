@@ -66,20 +66,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble"
-      performer: "Doreen Montalvo"
-      person_id: "24584"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Eliseo Roman"
-      person_id: "29450"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Carla"
       performer: "Janet Dacal"
       person_id: "52848"
@@ -221,13 +207,6 @@ people:
       end: null
       note: null
     - character: "Unnamed role"
-      performer: "Lin Manuel Miranda"
-      person_id: "67693"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
       performer: "Kyle Beltran"
       person_id: "64251"
       billing: null
@@ -340,13 +319,6 @@ people:
       end: null
       note: null
     - character: "Unnamed role"
-      performer: "Janet Dacal"
-      person_id: "52848"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
       performer: "Nina Lafarga"
       person_id: "84945"
       billing: null
@@ -361,22 +333,8 @@ people:
       end: null
       note: null
     - character: "Unnamed role"
-      performer: "Christopher Jackson"
-      person_id: "18098"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
       performer: "Clifton Oliver"
       person_id: "pbp-cliftonoliver"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Olga Merediz"
-      person_id: "85775"
       billing: null
       start: null
       end: null
@@ -2471,8 +2429,6 @@ No pre-Broadway engagement recorded.
 | Daniela | Andrea Burns |
 | Ensemble | Tony Chiroldes |
 | Ensemble | Afra Hines |
-| Ensemble | Doreen Montalvo |
-| Ensemble | Eliseo Roman |
 | Ensemble | Javier Muñoz |
 | Ensemble | Joshua Henry |
 | Ensemble | Krysta Rodriguez |
@@ -2493,21 +2449,17 @@ No pre-Broadway engagement recorded.
 | Sonny | Robin de+Jesus |
 | Unnamed role | Bianca Marroquin |
 | Unnamed role | Blanca Camacho |
-| Unnamed role | Christopher Jackson |
 | Unnamed role | Corbin Bleu |
 | Unnamed role | Courtney Reed |
 | Unnamed role | Danny Bolero |
-| Unnamed role | Janet Dacal |
 | Unnamed role | Javier Muñoz |
 | Unnamed role | Jon Rua |
 | Unnamed role | Justina Machado |
 | Unnamed role | Kyle Beltran |
-| Unnamed role | Lin Manuel Miranda |
 | Unnamed role | Marcy Harriell |
 | Unnamed role | Michael Balderrama |
 | Unnamed role | Nina Lafarga |
 | Unnamed role | Noah Rivera |
-| Unnamed role | Olga Merediz |
 | Unnamed role | Seth Stewart |
 | Unnamed role | Shaun Taylor Corbett |
 | Unnamed role | Arielle Jacobs |

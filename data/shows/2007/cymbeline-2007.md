@@ -44,13 +44,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "A Roman Captain"
-      performer: "Anthony Cochrane"
-      person_id: "6148"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Gentleman"
       performer: "Daniel Breaker"
       person_id: "20869"
@@ -79,23 +72,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Helen"
-      performer: "Gordana Rashovich"
-      person_id: "41233"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Arviragus"
       performer: "Gregory Wooddell"
       person_id: "42017"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Cornelius"
-      performer: "Herb Foster"
-      person_id: "46490"
       billing: null
       start: null
       end: null
@@ -180,13 +159,6 @@ people:
     - character: "Ensemble"
       performer: "Nancy Rodriguez"
       person_id: "83583"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "The Ghost of Posthumus' Brother"
-      performer: "Noshir Dalal"
-      person_id: "85559"
       billing: null
       start: null
       end: null
@@ -855,13 +827,11 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | A Dutchman | Jeff Woodman |
 | A Frenchman; A Roman Captain | Anthony Cochrane |
-| A Roman Captain | Anthony Cochrane |
 | A Spaniard; The Ghost of Posthumus' Brother | Noshir Dalal |
 | Arviragus | Gregory Wooddell |
 | Belarius | Paul O’Brien |
 | Caius Lucius | Ezra Knight |
 | Cloten | Adam Dannheisser |
-| Cornelius | Herb Foster |
 | Cornelius; The Ghost of Posthumus' Father | Herb Foster |
 | Cymbeline | John Cullum |
 | Ensemble | Jeffery M Bender |
@@ -873,7 +843,6 @@ No pre-Broadway engagement recorded.
 | Gentleman | Daniel Breaker |
 | Gentleman | Richard Topol |
 | Guiderius | David Furr |
-| Helen | Gordana Rashovich |
 | Helen; The Ghost of Posthumus' Mother | Gordana Rashovich |
 | Iachimo | Jonathan Cake |
 | Imogen | Martha Plimpton |
@@ -885,7 +854,6 @@ No pre-Broadway engagement recorded.
 | Posthumus Leonatus | Michael Cerveris |
 | Queen | Phylicia Rashad |
 | The Ghost of Posthumus' Brother | Adam Greer |
-| The Ghost of Posthumus' Brother | Noshir Dalal |
 
 Roles are alphabetical; the source does not preserve billing order.
 

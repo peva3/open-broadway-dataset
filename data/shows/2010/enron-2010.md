@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Trader"
-      performer: "Anthony Holds"
-      person_id: "6179"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Performer"
       performer: "Ben Hartley"
       person_id: "9206"
@@ -51,13 +44,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Security Guard"
-      performer: "Brandon J Dirden"
-      person_id: "12654"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Performer"
       performer: "Ellyn Marie Marsh"
       person_id: "30128"
@@ -68,41 +54,6 @@ people:
     - character: "Kenneth Lay"
       performer: "Gregory Itzin"
       person_id: "41980"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Lawyer"
-      performer: "Ian Kahn"
-      person_id: "47926"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Hewitt"
-      performer: "January LaVoy"
-      person_id: "53042"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Trader"
-      performer: "Jeff Skowron"
-      person_id: "54226"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Employee"
-      performer: "Jordan Ballard"
-      person_id: "59244"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Irene Grant"
-      performer: "Lusia Strus"
-      person_id: "70240"
       billing: null
       start: null
       end: null
@@ -128,13 +79,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Analyst"
-      performer: "Noah Weisberg"
-      person_id: "85064"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Jeffrey Skilling"
       performer: "Norbert Leo Butz"
       person_id: "85246"
@@ -142,30 +86,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Trader"
-      performer: "Rightor Doyle"
-      person_id: "93401"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Andy Fastow"
       performer: "Stephen Kunken"
       person_id: "101317"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Analyst"
-      performer: "Tom Nelis"
-      person_id: "105533"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Trader"
-      performer: "Ty Jones"
-      person_id: "106333"
       billing: null
       start: null
       end: null
@@ -226,13 +149,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Daughter [Alternate]"
-      performer: "Madisyn Shipman"
-      person_id: "71487"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Analyst; Court Officer; Trader"
       performer: "Jeff Skowron"
       person_id: "54226"
@@ -243,13 +159,6 @@ people:
     - character: "Congresswoman; Irene Grant; Sheryl Sloman"
       performer: "Lusia Strus"
       person_id: "70240"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Daughter [Alternate]"
-      performer: "Mary Stewart Sullivan"
-      person_id: "76272"
       billing: null
       start: null
       end: null
@@ -889,8 +798,6 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| Analyst | Tom Nelis |
-| Analyst | Noah Weisberg |
 | Analyst; Court Officer; Trader | Jeff Skowron |
 | Analyst; Employee; News Reporter | Jordan Ballard |
 | Analyst; Judge; Senator; Trader | Tom Nelis |
@@ -902,26 +809,15 @@ No pre-Broadway engagement recorded.
 | Congresswoman; Irene Grant; Sheryl Sloman | Lusia Strus |
 | Daughter | Madisyn Shipman |
 | Daughter | Mary Stewart Sullivan |
-| Daughter [Alternate] | Madisyn Shipman |
-| Daughter [Alternate] | Mary Stewart Sullivan |
-| Employee | Jordan Ballard |
 | Employee; Hewitt; News Reporter | January LaVoy |
-| Hewitt | January LaVoy |
-| Irene Grant | Lusia Strus |
 | Jeffrey Skilling | Norbert Leo Butz |
 | Kenneth Lay | Gregory Itzin |
-| Lawyer | Ian Kahn |
 | Lawyer; Trader | Ty Jones |
 | Lawyer; Trader | Ian Kahn |
 | Performer | Ellyn Marie Marsh |
 | Performer | Ben Hartley |
-| Security Guard | Brandon J Dirden |
 | Security Guard; Trader | Brandon J Dirden |
-| Trader | Ty Jones |
 | Trader | Brandon Dirden |
-| Trader | Jeff Skowron |
-| Trader | Anthony Holds |
-| Trader | Rightor Doyle |
 
 Roles are alphabetical; the source does not preserve billing order.
 

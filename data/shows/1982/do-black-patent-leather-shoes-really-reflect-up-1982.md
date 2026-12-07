@@ -149,13 +149,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Secretary; Sister Melanie"
-      performer: "Amy Miller"
-      person_id: "4407"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Becky Bakowski"
       performer: "Maureen Moore"
       person_id: "77080"
@@ -554,7 +547,6 @@ No pre-Broadway engagement recorded.
 | Nancy Ralansky | Karen Tamburrelli |
 | Secretary | Carol Estey |
 | Secretary/Sister Melanie | Amy Miller |
-| Secretary; Sister Melanie | Amy Miller |
 | Sister Helen | Elizabeth Hansen |
 | Sister Helen | Ilizabeth Hansen |
 | Sister Lee | Ellen Crawford |

@@ -30,20 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Sunflower"
-      performer: "Ada Dyer"
-      person_id: "672"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Yellow Brick Road"
-      performer: "Alfred L Dove"
-      person_id: "2995"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Glinda"
       performer: "Ann Duquesnay"
       person_id: "5255"
@@ -58,51 +44,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Emerald City Citizen"
-      performer: "Carla Earle"
-      person_id: "14421"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Stranger"
-      performer: "Carol Dennis"
-      person_id: "14706"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Scarecrow"
       performer: "Charles Valentino"
       person_id: "17073"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Tornado"
-      performer: "Daryl Richardson"
-      person_id: "21366"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Emerald City Citizen"
-      performer: "David Robertson"
-      person_id: "22201"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Sunflower"
-      performer: "David Weatherspoon"
-      person_id: "22408"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Emerald City Citizen"
-      performer: "Dwight Leon"
-      person_id: "25981"
       billing: null
       start: null
       end: null
@@ -117,20 +61,6 @@ people:
     - character: "Performer"
       performer: "Eugene Little"
       person_id: "32385"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Emerald City Citizen"
-      performer: "Germaine Edwards"
-      person_id: "40067"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Kalidah"
-      performer: "Gigi Hunter"
-      person_id: "40432"
       billing: null
       start: null
       end: null
@@ -156,34 +86,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Field Mouse"
-      performer: "Lawrence Hamilton"
-      person_id: "65307"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Kalidah"
-      performer: "Martial Roumain"
-      person_id: "75201"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Crow"
-      performer: "Marvin Engran"
-      person_id: "75462"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Poppy"
-      performer: "Paula Anita Brown"
-      person_id: "88112"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Aunt Em"
       performer: "Peggie Blue"
       person_id: "88462"
@@ -191,23 +93,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Kalidah"
-      performer: "Raymond C Harris"
-      person_id: "91683"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Emerald City Citizen"
       performer: "Roslyn Burrough"
       person_id: "96362"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Munchkin"
-      performer: "Sam Harkness"
-      person_id: "98101"
       billing: null
       start: null
       end: null
@@ -815,16 +703,11 @@ No pre-Broadway engagement recorded.
 | Addaperle | Juanita Fleming |
 | Aunt Em | Peggie Blue |
 | Chief of the Field Mice; Emerald City Citizen; Munchkin; Sunflower | Ada Dyer |
-| Crow | Marvin Engran |
 | Crow; Emerald City Citizen; Kalidah | Jasmine Guy |
 | Crow; Emerald City Citizen; Kalidah; Soldier Messenger | Marvin Engran |
 | Crow; Emerald City Citizen; Poppy | Paula Anita Brown |
 | Dorothy | Stephanie Mills |
 | Emerald City Citizen | Tanya Gibson |
-| Emerald City Citizen | Carla Earle |
-| Emerald City Citizen | David Robertson |
-| Emerald City Citizen | Dwight Leon |
-| Emerald City Citizen | Germaine Edwards |
 | Emerald City Citizen | Roslyn Burrough |
 | Emerald City Citizen; Field Mouse; Kalidah; Lord High Underling; Munchkin | Lawrence Hamilton |
 | Emerald City Citizen; Field Mouse; Munchkin; Stranger; Sunflower; Uncle Henry | David Weatherspoon |
@@ -841,27 +724,16 @@ No pre-Broadway engagement recorded.
 | Emerald City Citizen; Yellow Brick Road | Dwight Leon |
 | Emerald City Citizen; Yellow Brick Road | Alfred L Dove |
 | Evillene | Ella Mitchell |
-| Field Mouse | Lawrence Hamilton |
 | Glinda | Ann Duquesnay |
 | Head of the Society of Emerald City; Poppy | Sharon K Brooks |
-| Kalidah | Gigi Hunter |
-| Kalidah | Martial Roumain |
-| Kalidah | Raymond C Harris |
 | Lion | Gregg Baker |
-| Munchkin | Sam Harkness |
 | Performer | Eugene Little |
 | Performer | Sheri Moore |
-| Poppy | Paula Anita Brown |
 | Poppy | Sharon Brooks |
 | Scarecrow | Charles Valentino |
-| Stranger | Carol Dennis |
-| Sunflower | David Weatherspoon |
-| Sunflower | Ada Dyer |
 | The Wiz | Carl Hall |
 | Tinman | Howard Porter |
-| Tornado | Daryl Richardson |
 | Toto | Toto |
-| Yellow Brick Road | Alfred L Dove |
 
 Roles are alphabetical; the source does not preserve billing order.
 

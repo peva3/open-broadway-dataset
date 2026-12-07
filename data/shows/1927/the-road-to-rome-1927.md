@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Tibullus"
-      performer: "Alfred Webster"
-      person_id: "3074"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Mago"
       performer: "Barry Jones"
       person_id: "8546"
@@ -128,23 +121,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Sertorius"
-      performer: "Lionel Hogarth"
-      person_id: "67912"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Hasdrubal"
       performer: "Louis Hector"
       person_id: "69118"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Fifth Guard"
-      performer: "Peter Meade"
-      person_id: "89335"
       billing: null
       start: null
       end: null
@@ -438,7 +417,6 @@ No pre-Broadway engagement recorded.
 | Fabia | Jessie Ralph |
 | Fabius | Richie Ling |
 | Fifth Guard | Daniel Coxe |
-| Fifth Guard | Peter Meade |
 | First Guard | Clement O'Loghlen |
 | Fourth Guard | John McNulty |
 | Fourth Guard | Laurence W Adams |
@@ -453,12 +431,10 @@ No pre-Broadway engagement recorded.
 | Second Guard | Ben Lackland |
 | Sergeant | Jock McGraw |
 | Sergeant | John T McNulty |
-| Sertorius | Lionel Hogarth |
 | Sertorius; Thotmes | Lionel Hogarth |
 | Tanus; Fifth Guard | Peter Meade |
 | Third Guard | Walter A Kinsella |
 | Third Guard | Walter Kinsella |
-| Tibullus | Alfred Webster |
 | Varius | Fairfax Burgher |
 
 Roles are alphabetical; the source does not preserve billing order.

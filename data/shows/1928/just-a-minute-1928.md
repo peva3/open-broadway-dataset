@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Joe Winston"
-      performer: "Arthur Havel"
-      person_id: "7056"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Mandy"
       performer: "Billie Yarbo"
       person_id: "11442"
@@ -51,23 +44,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Stage Director"
-      performer: "Burt Harger"
-      person_id: "13551"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Tom"
       performer: "Dale Jones"
       person_id: "20524"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Announcer"
-      performer: "Dave Bender"
-      person_id: "21387"
       billing: null
       start: null
       end: null
@@ -82,13 +61,6 @@ people:
     - character: "Eddie Frisco"
       performer: "Eddie Frisco"
       person_id: "26733"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Referee"
-      performer: "Flavio Theodore"
-      person_id: "33803"
       billing: null
       start: null
       end: null
@@ -131,13 +103,6 @@ people:
     - character: "Specialty Dancers"
       performer: "Helen Howell"
       person_id: "45295"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Miss Reynolds"
-      performer: "Helen Lockhart"
-      person_id: "45377"
       billing: null
       start: null
       end: null
@@ -472,7 +437,6 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| Announcer | Dave Bender |
 | Announcer; Policeman | Dave Bender |
 | Battling Brown | Al Mario |
 | Bev Johnson | Virginia Smith |
@@ -482,20 +446,17 @@ No pre-Broadway engagement recorded.
 | Eddie Frisco | Eddie Frisco |
 | Helen | Gypsy Byrne |
 | Jerry Conklin | John Hundley |
-| Joe Winston | Arthur Havel |
 | Joe Winston; Kid Williams | Arthur Havel |
 | Kay Bolton | Brenda Bond |
 | Kid Gans | Frankie Stevens |
 | Louis Schultz | Sam Sidman |
 | Mandy | Billie Yarbo |
 | May; Miss Reynolds | Helen Lockhart |
-| Miss Reynolds | Helen Lockhart |
 | Mr. O'Brien | Tommy Havel |
 | Mrs. Callahan | Madeline Grey |
 | Orchestra | Count Berni Vici and his Symphonic Girls |
 | Patricia Callahan | Helen Patterson |
 | Pickings Club Orchestra | Peek-A-Boo Jimmie and His Band |
-| Referee | Flavio Theodore |
 | Referee; Specialty Dancers | Flavio Theodore |
 | Soubrette | Maude Russell |
 | Specialty Dancers | Thompson |
@@ -505,7 +466,6 @@ No pre-Broadway engagement recorded.
 | Specialty Dancers | 16 Russell Market Girls |
 | Specialty Dancers; Stage Director | Burt Harger |
 | Spike | George Leonard |
-| Stage Director | Burt Harger |
 | Tom | Dale Jones |
 | Waiter | Walter Brogsdale |
 

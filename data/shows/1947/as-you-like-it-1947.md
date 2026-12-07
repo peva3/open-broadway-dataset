@@ -51,13 +51,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Sir Oliver Martext"
-      performer: "David Dodimead"
-      person_id: "21673"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Touchstone"
       performer: "Donald Wolfit"
       person_id: "24408"
@@ -100,13 +93,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Charles"
-      performer: "Josef Shear"
-      person_id: "59350"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Orlando"
       performer: "Kempster Barnes"
       person_id: "63129"
@@ -138,13 +124,6 @@ people:
     - character: "Silvius"
       performer: "Richard Blythe"
       person_id: "92534"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Hymen"
-      performer: "Robert Algar"
-      person_id: "93682"
       billing: null
       start: null
       end: null
@@ -324,13 +303,11 @@ No pre-Broadway engagement recorded.
 | Amiens; Hymen | Robert Algar |
 | Audrey | Marion Marshall |
 | Celia | Penelope Chandler |
-| Charles | Josef Shear |
 | Charles; William | Josef Shear |
 | Corin | Malcolm Watson |
 | Dennis | Charles Ollington |
 | Duke | Alexander Gauge |
 | Frederick; Rowland; Sir Oliver Martext | David Dodimead |
-| Hymen | Robert Algar |
 | Jacques | John Wynyard |
 | Le Beau | Geoffrey Wilkinson |
 | Lord | George Bradford |
@@ -339,7 +316,6 @@ No pre-Broadway engagement recorded.
 | Phoebe | Ann Chalkley |
 | Rosalind | Rosalind Iden |
 | Silvius | Richard Blythe |
-| Sir Oliver Martext | David Dodimead |
 | Touchstone | Donald Wolfit |
 
 Roles are alphabetical; the source does not preserve billing order.

@@ -37,13 +37,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Singing Girl"
-      performer: "Anne Graham"
-      person_id: "5828"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Dancing Boy"
       performer: "Art Stanley"
       person_id: "6796"
@@ -833,7 +826,6 @@ No pre-Broadway engagement recorded.
 | Second Stranger | Frank DeRoss |
 | Singing Girl | Vera Dean |
 | Singing Girl | Janis Carter |
-| Singing Girl | Anne Graham |
 | Singing Girl | Marguerite Benton |
 | Skat Briggs | Pat Harrington |
 | Skat Briggs | Pat Harrington Sr. |

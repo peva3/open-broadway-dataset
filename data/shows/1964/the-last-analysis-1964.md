@@ -31,127 +31,8 @@ venues:
 people:
   cast:
     - character: "Performer"
-      performer: "Alix Elias"
-      person_id: "3626"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Ann Wedgeworth"
-      person_id: "5458"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
       performer: "Anthony Roberts"
       person_id: "6253"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Bert Conway"
-      person_id: "9835"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Charles Boaz"
-      person_id: "15988"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Edwin Bordo"
-      person_id: "28438"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "James Dukas"
-      person_id: "51430"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Leon Janney"
-      person_id: "66224"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Lucille Patton"
-      person_id: "69937"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Michael Vale"
-      person_id: "79254"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Minerva Pious"
-      person_id: "80245"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Phillip Pruneau"
-      person_id: "89930"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Sam Levene"
-      person_id: "98139"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Sully Michaels"
-      person_id: "101977"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Ted Schwartz"
-      person_id: "103274"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Tresa Hughes"
-      person_id: "106122"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Walter Williams"
-      person_id: "109368"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Will Lee"
-      person_id: "109996"
       billing: null
       start: null
       end: null
@@ -492,24 +373,7 @@ No pre-Broadway engagement recorded.
 | Madge | Lucille Patton |
 | Max | Tony Roberts |
 | Pamela | Ann Wedgeworth |
-| Performer | Sully Michaels |
-| Performer | Ted Schwartz |
-| Performer | Tresa Hughes |
-| Performer | Walter Williams |
-| Performer | Will Lee |
-| Performer | Charles Boaz |
-| Performer | Edwin Bordo |
-| Performer | Alix Elias |
-| Performer | James Dukas |
-| Performer | Ann Wedgeworth |
 | Performer | Anthony Roberts |
-| Performer | Leon Janney |
-| Performer | Lucille Patton |
-| Performer | Michael Vale |
-| Performer | Minerva Pious |
-| Performer | Phillip Pruneau |
-| Performer | Sam Levene |
-| Performer | Bert Conway |
 | Philip Bummidge | Sam Levene |
 | Second Technician | Edwin Bordo |
 | Second Technician | Ed Bordo |

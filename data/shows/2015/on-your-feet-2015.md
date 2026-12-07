@@ -65,48 +65,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble"
-      performer: "Carlos E Gonzalez"
-      person_id: "14504"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "David Baida"
-      person_id: "21515"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Doreen Montalvo"
-      person_id: "24584"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Nayib"
-      performer: "Eduardo Hernandez"
-      person_id: "27623"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Eliseo Roman"
-      person_id: "29450"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Eric Ulloa"
-      person_id: "31275"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Little Emilio"
       performer: "Felix Monge"
       person_id: "33628"
@@ -114,23 +72,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Rebecca"
-      performer: "Genny Lis Padilla"
-      person_id: "38158"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble"
       performer: "Hector Maisonet"
       person_id: "44907"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Henry Gainza"
-      person_id: "46137"
       billing: null
       start: null
       end: null
@@ -150,29 +94,8 @@ people:
       end: null
       note: null
     - character: "Ensemble"
-      performer: "Lee Zarrett"
-      person_id: "65775"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Linedy Genao"
-      person_id: "67873"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
       performer: "Liz Ramos"
       person_id: "68141"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Luis Salgado"
-      person_id: "70143"
       billing: null
       start: null
       end: null
@@ -205,23 +128,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble"
-      performer: "Nina Lafarga"
-      person_id: "84945"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Little Gloria"
       performer: "Olivia Coronel"
       person_id: "86014"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Omar Lopez Cepero"
-      person_id: "86064"
       billing: null
       start: null
       end: null
@@ -264,13 +173,6 @@ people:
     - character: "Unnamed role"
       performer: "Mauricio Martínez"
       person_id: "pbp-mauriciomartinez"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Doreen Montalvo"
-      person_id: "24584"
       billing: null
       start: null
       end: null
@@ -2281,21 +2183,10 @@ No pre-Broadway engagement recorded.
 | Ensemble | Tanairi Vasquez |
 | Ensemble | Yassmin Alers |
 | Ensemble | Brett Sturgis |
-| Ensemble | Carlos E Gonzalez |
-| Ensemble | David Baida |
-| Ensemble | Doreen Montalvo |
-| Ensemble | Eliseo Roman |
-| Ensemble | Eric Ulloa |
 | Ensemble | Hector Maisonet |
-| Ensemble | Henry Gainza |
-| Ensemble | Lee Zarrett |
-| Ensemble | Linedy Genao |
 | Ensemble | Liz Ramos |
-| Ensemble | Luis Salgado |
 | Ensemble | Marcos Santana |
 | Ensemble | Marielys Molina |
-| Ensemble | Nina Lafarga |
-| Ensemble | Omar Lopez Cepero |
 | Gloria | Ana Villafane |
 | Gloria Estefan | Ana Villafane |
 | Gloria Fajardo | Andrea Burns |
@@ -2307,7 +2198,6 @@ No pre-Broadway engagement recorded.
 | Little Gloria | Alexandria Suarez |
 | Little Gloria | Olivia Coronel |
 | Marquito; Guitarrista; Marcello; Ensemble | Henry Gainza |
-| Nayib | Eduardo Hernandez |
 | Nayib; Jeremy; Young Emilio | Eduardo Hernandez |
 | Nena; Lucia; Ensemble | Doreen Montalvo |
 | Performer | Karmine Alers |
@@ -2315,10 +2205,8 @@ No pre-Broadway engagement recorded.
 | Performer | Natalie Caruncho |
 | Phil; Ensemble | Lee Zarrett |
 | Rachel; Ensemble | Linedy Genao |
-| Rebecca | Genny Lis Padilla |
 | Rebecca; Ensemble | Genny Lis Padilla |
 | Robin; Ensemble | Nina Lafarga |
-| Unnamed role | Doreen Montalvo |
 | Unnamed role | Amaris Sanchez |
 | Unnamed role | Ektor Rivera |
 | Unnamed role | Madison Elizabeth Lagares |

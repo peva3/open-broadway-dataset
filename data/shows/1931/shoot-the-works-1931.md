@@ -51,13 +51,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Believe It or Not"
-      performer: "Bobby Gillette"
-      person_id: "12281"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Performer"
       performer: "Constance Madison"
       person_id: "19583"
@@ -100,20 +93,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Dr. Campbell"
-      performer: "Edgar Nelson"
-      person_id: "26936"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "In the Dressing Room"
-      performer: "Edward J McNamara"
-      person_id: "28006"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Performer"
       performer: "Edward Murray"
       person_id: "28162"
@@ -138,13 +117,6 @@ people:
     - character: "Performer"
       performer: "Florence Winkel"
       person_id: "34316"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "\"(I'm Just a) Doorstep Baby"
-      performer: "Frances Dewey"
-      person_id: "34595"
       billing: null
       start: null
       end: null
@@ -177,23 +149,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "\"(Just) Begging for Love\""
-      performer: "George Murphy"
-      person_id: "39167"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Performer"
       performer: "Helen Tuttle"
       person_id: "45659"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "In the Dressing Room"
-      performer: "Heywood Broun"
-      person_id: "46935"
       billing: null
       start: null
       end: null
@@ -222,13 +180,6 @@ people:
     - character: "Performer"
       performer: "J Gonzales"
       person_id: "49447"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "The Lover"
-      performer: "Jack Hazzard"
-      person_id: "50323"
       billing: null
       start: null
       end: null
@@ -303,13 +254,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "A Girl about Town"
-      performer: "Lee Brody"
-      person_id: "65575"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "\"I Want to Chisel in on Your Heart\" (reprise)"
       performer: "Lela Manors"
       person_id: "65873"
@@ -352,13 +296,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Otto K. Attelbury's Daughter"
-      performer: "Margot Riley"
-      person_id: "72891"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Performer"
       performer: "Marjorie Sohmer"
       person_id: "74497"
@@ -394,13 +331,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "The Patient"
-      performer: "Percy Helton"
-      person_id: "88862"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Performer"
       performer: "Rose Armand"
       person_id: "96045"
@@ -425,13 +355,6 @@ people:
     - character: "Performer"
       performer: "Vida Manuel"
       person_id: "107338"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Fifi"
-      performer: "Virginia Smith"
-      person_id: "108030"
       billing: null
       start: null
       end: null
@@ -890,9 +813,7 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| "(I'm Just a) Doorstep Baby | Frances Dewey |
 | "(I'm Just a) Doorstep Baby; "Chirp Chirp"; "How's Your Uncle?"; Believe It or Not | Frances Dewey |
-| "(Just) Begging for Love" | George Murphy |
 | "(Just) Begging for Love"; "Do As You Like"(Do What You Like); "I Want to Chisel in on Your Heart" | Julie Johnson |
 | "(Let's Go) Out in the Open Air" | Imogene Coca |
 | "(Let's Go) Out in the Open Air"; "My Heart's a Banjo"; Believe It or Not | Bobby Gillette |
@@ -905,22 +826,15 @@ No pre-Broadway engagement recorded.
 | "I Want to Chisel in on Your Heart" (reprise); In the Dressing Room; Man about Town; Opening | Heywood Broun |
 | "Muchacha" | Frances Nevins |
 | "Shoulders" | Taylor Gordon |
-| A Girl about Town | Lee Brody |
-| Believe It or Not | Bobby Gillette |
 | Cornelius Swaggerbilt; Mr. Coe; Believe It or Not; The Man; The Patient | Percy Helton |
-| Dr. Campbell | Edgar Nelson |
 | Dr. Campbell; Herman; A Customer; The Doctor | Edgar Nelson |
 | Dr. Fenway; "Das Lied ist aus"(Don't Ask Me Why); "Hot Moonlight" | William Oneal |
-| Fifi | Virginia Smith |
 | Fifi; You Were Perfectly Fine | Virginia Smith |
-| In the Dressing Room | Edward J McNamara |
-| In the Dressing Room | Heywood Broun |
 | In the Dressing Room; The Visitor | Edward J McNamara |
 | Miss Straight; Otto K. Attelbury's Daughter; "The First Lady of the Land"; A Girl about Town; The Wife | Lee Brody |
 | Mrs. Coe; Otto K. Attelbury's Daughter; The Nurse | Margot Riley |
 | Opening | John Boyle |
 | Opening | Johnny Boyle |
-| Otto K. Attelbury's Daughter | Margot Riley |
 | Otto K. Attelbury; Proprietor; The Lover | Jack Hazzard |
 | Performer | Tom Jordan |
 | Performer | Vida Manuel |
@@ -965,8 +879,6 @@ No pre-Broadway engagement recorded.
 | Performer | Richard Neely |
 | Performer | Rose Armand |
 | Slit-throat McGillicuddy; "(Just) Begging for Love"; "Do As You Like"(Do What You Like); "I Want to Chisel in on Your Heart" | George Murphy |
-| The Lover | Jack Hazzard |
-| The Patient | Percy Helton |
 
 Roles are alphabetical; the source does not preserve billing order.
 

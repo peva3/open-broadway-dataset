@@ -30,62 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Performer"
-      performer: "Howard Da Silva"
-      person_id: "47388"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Kay Medford"
-      person_id: "62863"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Lou Gilbert"
-      person_id: "68887"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Nancy R Pollock"
-      person_id: "83572"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Paul E Richards"
-      person_id: "87577"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Robert Pastene"
-      person_id: "94642"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Sol Frieder"
-      person_id: "100466"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Sydney Chaplin"
-      person_id: "102528"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Woody Hartman"
       performer: "Sydney Chaplin"
       person_id: "102528"
@@ -382,14 +326,6 @@ No pre-Broadway engagement recorded.
 | Madeline Hanes | Barbara Murray |
 | Mary Buckley | Kay Medford |
 | Max Hartman | Howard Da Silva |
-| Performer | Sol Frieder |
-| Performer | Sydney Chaplin |
-| Performer | Howard Da Silva |
-| Performer | Kay Medford |
-| Performer | Lou Gilbert |
-| Performer | Nancy R Pollock |
-| Performer | Paul E Richards |
-| Performer | Robert Pastene |
 | Sam Bader | Harold Gary |
 | Vera Stern | Nancy R Pollock |
 | Woody Hartman | Sydney Chaplin |

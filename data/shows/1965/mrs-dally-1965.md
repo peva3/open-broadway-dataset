@@ -30,27 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Performer"
-      performer: "Arlene Francis"
-      person_id: "6570"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Ralph Meeker"
-      person_id: "91123"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Robert Forster"
-      person_id: "94113"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Evalyn"
       performer: "Arlene Francis"
       person_id: "6570"
@@ -248,9 +227,6 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Evalyn | Arlene Francis |
 | Frankie | Robert Forster |
-| Performer | Arlene Francis |
-| Performer | Ralph Meeker |
-| Performer | Robert Forster |
 | Sam | Ralph Meeker |
 
 Roles are alphabetical; the source does not preserve billing order.

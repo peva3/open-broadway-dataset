@@ -59,13 +59,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Rosa"
-      performer: "Blanche Grady"
-      person_id: "11787"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Scapino"
       performer: "Bobby Morris"
       person_id: "12309"
@@ -122,13 +115,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Page Boy"
-      performer: "Francelia Schmidt"
-      person_id: "34520"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Killer Pepoli"
       performer: "Fred Catania"
       person_id: "36345"
@@ -153,13 +139,6 @@ people:
     - character: "First Nurse"
       performer: "Helena Le Berthon"
       person_id: "45741"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Doctor"
-      performer: "Jack Albertson"
-      person_id: "50041"
       billing: null
       start: null
       end: null
@@ -230,13 +209,6 @@ people:
     - character: "Dancer"
       performer: "Patricia Leith"
       person_id: "87034"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Captain Gordon"
-      performer: "Pittman Corry"
-      person_id: "90240"
       billing: null
       start: null
       end: null
@@ -511,7 +483,6 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Anthony Caufield | Arthur Maxwell |
 | Captain Desiri; Captain Gordon | Pittman Corry |
-| Captain Gordon | Pittman Corry |
 | Carmela | Jackson Jordan |
 | Christine | Christine Ayres |
 | Dancer | Susan Pearce |
@@ -527,7 +498,6 @@ No pre-Broadway engagement recorded.
 | Dancer | Madeleine Detry |
 | Dancer | Patricia Leith |
 | Dancer; Page Boy | Francelia Schmidt |
-| Doctor | Jack Albertson |
 | Doctor; Dr. Bartoli | Jack Albertson |
 | Dr. Gaspare | Earl McDonald |
 | Ensemble | Candace Montgomery |
@@ -541,9 +511,7 @@ No pre-Broadway engagement recorded.
 | Isabella | Martha King |
 | Killer Pepoli | Fred Catania |
 | Licetta | Sue Ryan |
-| Page Boy | Francelia Schmidt |
 | Pantaloon | Steve Mills |
-| Rosa | Blanche Grady |
 | Rosa; Third Nurse | Blanche Grady |
 | Scapino | Bobby Morris |
 | Second | Al Klein |

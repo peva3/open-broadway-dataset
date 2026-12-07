@@ -31,13 +31,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Astrid Kalmar"
-      performer: "Annie McGreevey"
-      person_id: "6063"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Back-up Singer"
       performer: "Audrey Lavine"
       person_id: "7627"
@@ -59,37 +52,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Israeli Dancer"
-      performer: "Gary Beach"
-      person_id: "37674"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Talking Picture Star"
-      performer: "Jeff Goldblum"
-      person_id: "54177"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Judy"
-      performer: "Judy Kaye"
-      person_id: "60795"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Performer"
       performer: "Maureen Moore"
       person_id: "77080"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "March of Time Announcer"
-      performer: "Philip Hoffman"
-      person_id: "89746"
       billing: null
       start: null
       end: null
@@ -582,20 +547,15 @@ No pre-Broadway engagement recorded.
 | 1st Newsboy; 2nd Newsboy; Academy Awards Singer; Alvin Burns; Benedict Rickenbacker; Bob Dylan; Bob Dylan's Spokesman; Bonny's Singing Partner; British Trades Union Leader; Bum; Busby Berkley Tenor; Chuck; Dancer; Dead End Kid; Fat German; Flower Seller; Gary; Gestapo Officer; Israeli Dancer; Johnny Bakuba; Leader of Liverpool Pop Group; Member of Big Band Vocal Group; Press Photographer; Prisoner-of-War Guard; Rabbi Kotchinsky; Rudy Vallee; Russian Singer; Sailor; Schmuel; Talking Picture Star; U.S. Immigration Officer; U.S.O. Entertainer; Waiter | Gary Beach |
 | Annie; Astrid Kalmar; Bonny Van Heysen; British Comedienne; Busby Berkley Girl; Debbie Stellman; Dolly Ralston; Fat German; French Music Hall Singer; Israeli Dancer; Jude; KGB Officer; Lin-Chi; Liverpool Pop Group Singer; Mae Feldman; Magda Gyor; Mary Cassidy; Member of Big Band Vocal Group; Russian Singer; Talking Picture Star; Tilly; U.S.O. Entertainer | Annie McGreevey |
 | Another Torch Singer; Bella; Busby Berkley Girl; Fat German; Israeli Dancer; Judy; Kim-Sung; Liverpool Pop Group Singer; Marlene; Member of Big Band Vocal Group; Mrs. Kleinberg; Mrs. Shapiro; Reverend Mother; Rusty; Salvation Army Girl; Sheila O'Toole; Talking Picture Star; Torch Singer; U.S.O. Entertainer | Judy Kaye |
-| Astrid Kalmar | Annie McGreevey |
 | Back-up Singer | Brenda Pressley |
 | Back-up Singer | Audrey Lavine |
 | Back-Up Singer | "ii" Philip Hoffman |
 | Back-up Singer; March of Time Announcer | Philip Hoffman |
 | Cop; Fat German; Moony Shapiro; Mr. Woo; Senator "Beanpole" Pickles; Timothy; U.S.O. Entertainer | Tim Jerome |
 | Fat German; French Crooner; Israeli Dancer; Jeff; Lee Pyong-Do; Liverpool Pop Group Drummer; Louis Da Rosa; Marvin; Member of Big Band Vocal Group; Mr. Shapiro; Rocco the Shoeshine Boy; Russian Singer; Street Trumpeter; Talking Picture Star; U.S.O. Entertainer | Jeff Goldblum |
-| Israeli Dancer | Gary Beach |
-| Judy | Judy Kaye |
-| March of Time Announcer | Philip Hoffman |
 | Performer | Timothy Jerome |
 | Performer | Christopher Chadman |
 | Performer | Maureen Moore |
-| Talking Picture Star | Jeff Goldblum |
 
 Roles are alphabetical; the source does not preserve billing order.
 

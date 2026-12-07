@@ -31,13 +31,6 @@ venues:
 people:
   cast:
     - character: "Reservation Resident"
-      performer: "Ann Barry"
-      person_id: "5195"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Reservation Resident"
       performer: "Barbara Webb"
       person_id: "8416"
       billing: null
@@ -51,30 +44,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Juke Box Voice"
-      performer: "Bobby Shields"
-      person_id: "12335"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "George Potter"
       performer: "Danny Meehan"
       person_id: "21193"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Reservation Resident"
-      performer: "Earl Lippy"
-      person_id: "26407"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Reservation Resident"
-      performer: "Edward Becker"
-      person_id: "27690"
       billing: null
       start: null
       end: null
@@ -191,20 +163,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Teenager"
-      performer: "Robert Karl"
-      person_id: "94329"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Reservation Resident"
-      performer: "Robert Lenn"
-      person_id: "94407"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Louis Champlain"
       performer: "Romo Vincent"
       person_id: "95591"
@@ -226,20 +184,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Reservation Resident"
-      performer: "Socrates Birsky"
-      person_id: "100446"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Reservation Resident"
-      performer: "Steve Wiland"
-      person_id: "101608"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Glenda Swenson"
       performer: "Susan Johnson"
       person_id: "102114"
@@ -254,13 +198,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Walt Stephenpierre"
-      performer: "Thomas Raskin"
-      person_id: "104723"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Reservation Resident"
       performer: "Tim Brown"
       person_id: "104924"
@@ -271,13 +208,6 @@ people:
     - character: "Reservation Resident"
       performer: "Tina Faye"
       person_id: "105126"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Medicine Man"
-      performer: "Tony Gardell"
-      person_id: "105890"
       billing: null
       start: null
       end: null
@@ -777,28 +707,21 @@ No pre-Broadway engagement recorded.
 | Hotel Proprietor; Reservation Resident | Robert Lenn |
 | Jiggs Rock Medicine | Michael Kermoyan |
 | Joe Champlain | Ralph Young |
-| Juke Box Voice | Bobby Shields |
 | Justice of the Peace; Reservation Resident | Earl Lippy |
 | Karl Kellenbach | Paul Ford |
 | Louis Champlain | Romo Vincent |
 | Marlene Standing Rattle; Reservation Resident | Ann Barry |
 | Mary Champlain | Julienne Marie |
 | Matthew Bearchaser; Medicine Man; Reservation Resident | Tony Gardell |
-| Medicine Man | Tony Gardell |
 | Mrs. Kellenbach | Vera Walton |
-| Reservation Resident | Socrates Birsky |
-| Reservation Resident | Steve Wiland |
 | Reservation Resident | Tim Brown |
 | Reservation Resident | Tina Faye |
 | Reservation Resident | Tony Rosa |
 | Reservation Resident | Yolanda Poropat |
-| Reservation Resident | Earl Lippy |
-| Reservation Resident | Edward Becker |
 | Reservation Resident | Eleanor Dian |
 | Reservation Resident | Estelle Parsons |
 | Reservation Resident | H F Green |
 | Reservation Resident | HF Green |
-| Reservation Resident | Ann Barry |
 | Reservation Resident | Jeanna Belkin |
 | Reservation Resident | Mari Arnell |
 | Reservation Resident | Marla Stevens |
@@ -807,15 +730,12 @@ No pre-Broadway engagement recorded.
 | Reservation Resident | Barbara Webb |
 | Reservation Resident | Rae McLean |
 | Reservation Resident | Ben Vargas |
-| Reservation Resident | Robert Lenn |
 | Reservation Resident | Salvador Juarez |
 | Reservation Resident | Sandra Devlin |
 | Reservation Resident; Second Stranger | Socrates Birsky |
 | Reservation Resident; State Trooper | Steve Wiland |
 | Reservation Resident; Teenager | Robert Karl |
 | Reservation Resident; Walt Stephenpierre | Thomas Raskin |
-| Teenager | Robert Karl |
-| Walt Stephenpierre | Thomas Raskin |
 
 Roles are alphabetical; the source does not preserve billing order.
 

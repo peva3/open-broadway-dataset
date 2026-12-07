@@ -51,13 +51,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Chantyman"
-      performer: "Cameron King"
-      person_id: "14045"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Capt. Adam Brant"
       performer: "Crane Wilbur"
       person_id: "20016"
@@ -75,27 +68,6 @@ people:
     - character: "Christine Mannon"
       performer: "Florence Reed"
       person_id: "34224"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Everett Hills"
-      performer: "Forrest Zimmer"
-      person_id: "34456"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Abner Small"
-      performer: "George W Callahan"
-      person_id: "39536"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Amos Ames"
-      performer: "Henry Hermsen"
-      person_id: "46182"
       billing: null
       start: null
       end: null
@@ -286,18 +258,14 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| Abner Small | George W Callahan |
 | Abner Small; Dr. Joseph Blake | George W Callahan |
-| Amos Ames | Henry Hermsen |
 | Amos Ames; Josiah Borden | Henry Hermsen |
 | Brigadier Gen. Ezra Mannon | Thurston Hall |
 | Capt. Adam Brant | Crane Wilbur |
 | Capt. Peter Niles | Eric Kalkhurst |
-| Chantyman | Cameron King |
 | Chantyman; Joe Silva | Cameron King |
 | Christine Mannon | Florence Reed |
 | Emma Borden | Beatrice Moreland |
-| Everett Hills | Forrest Zimmer |
 | Everett Hills; Ira Mackel | Forrest Zimmer |
 | Hazel Niles | Bernice Elliott |
 | Lavinia Mannon | Judith Anderson |

@@ -38,13 +38,6 @@ people:
       end: null
       note: null
     - character: "Ensemble"
-      performer: "Angela Bond"
-      person_id: "4941"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
       performer: "Bryan S Haynes"
       person_id: "13311"
       billing: null
@@ -58,23 +51,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Park Casino Trio"
-      performer: "Craig Waletzko"
-      person_id: "20004"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Sir Francis Beekman"
       performer: "David Ponting"
       person_id: "22150"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "A Steward"
-      performer: "Dick Decareau"
-      person_id: "23456"
       billing: null
       start: null
       end: null
@@ -93,20 +72,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Joe Bowerman"
-      person_id: "56246"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "John Hoshko"
-      person_id: "57751"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Lorelei Lee"
       performer: "KT Sullivan"
       person_id: "61677"
@@ -121,27 +86,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble"
-      performer: "Ken Nagy"
-      person_id: "63204"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Tango Couple"
-      performer: "Lisa Hanna"
-      person_id: "67992"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Lorinda Santos"
-      person_id: "68670"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Performer"
       performer: "Marty McDonough"
       person_id: "75425"
@@ -152,20 +96,6 @@ people:
     - character: "Performer"
       performer: "Melissa Bell"
       person_id: "78088"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Paula Grider"
-      person_id: "88134"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Tango Couple"
-      performer: "Richard Costa"
-      person_id: "92619"
       billing: null
       start: null
       end: null
@@ -706,19 +636,12 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| A Steward | Dick Decareau |
 | A Steward; Mr. Esmond, Sr. | Dick Decareau |
 | Dorothy Shaw | Karen Prunczik |
 | Dorothy Shaw | Karen Prunzik |
 | Ensemble | Wendy Roberts |
 | Ensemble | Bryan S Haynes |
-| Ensemble | Angela Bond |
-| Ensemble | Ken Nagy |
-| Ensemble | Paula Grider |
 | Ensemble/Other Roles | Wendy Roberts |
-| Ensemble/Other Roles | Joe Bowerman |
-| Ensemble/Other Roles | John Hoshko |
-| Ensemble/Other Roles | Lorinda Santos |
 | Ensemble; Frank; Park Casino Trio; Robert Lemanteur | Craig Waletzko |
 | Ensemble; George; Tango Couple | Ken Nagy |
 | Ensemble; Louis Lemanteur; Park Casino Trio | John Hoshko |
@@ -734,12 +657,9 @@ No pre-Broadway engagement recorded.
 | Lady Phyllis Beekman | Carol Swarbrick |
 | Lorelei Lee | KT Sullivan |
 | Mrs. Ella Spofford | Susan Rush |
-| Park Casino Trio | Craig Waletzko |
 | Performer | Marty McDonough |
 | Performer | Melissa Bell |
 | Sir Francis Beekman | David Ponting |
-| Tango Couple | Lisa Hanna |
-| Tango Couple | Richard Costa |
 
 Roles are alphabetical; the source does not preserve billing order.
 

@@ -51,13 +51,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Leban of Damascus"
-      performer: "Guy Spaull"
-      person_id: "42378"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Mathias"
       performer: "Hugh Rennie"
       person_id: "47727"
@@ -145,13 +138,6 @@ people:
     - character: "James"
       performer: "Philip Coolidge"
       person_id: "89693"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Eben"
-      performer: "Philip Truex"
-      person_id: "89864"
       billing: null
       start: null
       end: null
@@ -390,14 +376,12 @@ No pre-Broadway engagement recorded.
 | Daniel | Ronald Reiss |
 | Daniel (age 16); Eben | Philip Truex |
 | Disciple | Leonard Elliott |
-| Eben | Philip Truex |
 | Esther | Josephine McKim |
 | Hepziba | Eula Guy |
 | James | Philip Coolidge |
 | Joseph | Norman Stuart |
 | Joshua | Neal Berry |
 | Juda | James Harker |
-| Leban of Damascus | Guy Spaull |
 | Mary | Judith Anderson |
 | Mary Cleophas | Evelyn Varden |
 | Mary of Magdala | Margaret Webster |

@@ -30,23 +30,9 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Joanna Wilkes"
-      performer: "Alexandria Wailes"
-      person_id: "2785"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Mary Jane Wilkes"
       performer: "Catherine Brunell"
       person_id: "15319"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Alice's Daughter"
-      performer: "Christina Ellison Dunams"
-      person_id: "17859"
       billing: null
       start: null
       end: null
@@ -65,23 +51,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Voice of Hank"
-      performer: "Drew McVety"
-      person_id: "25827"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Second Man"
       performer: "George McDaniel"
       person_id: "39111"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Gina Ferrall"
-      person_id: "40584"
       billing: null
       start: null
       end: null
@@ -93,44 +65,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Voice of Alice's Daughter"
-      performer: "Gwen Stewart"
-      person_id: "42419"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Harvey Wilkes"
-      performer: "Iosif Schneiderman"
-      person_id: "48344"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ronald Robinson"
       performer: "Kevin Massey"
       person_id: "63671"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "King"
-      performer: "Lyle Kanouse"
-      person_id: "70340"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Voice of Miss Watson"
-      performer: "Melissa van+der+Schyff"
-      person_id: "78120"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Tom Sawyer"
-      performer: "Michael Arden"
-      person_id: "78420"
       billing: null
       start: null
       end: null
@@ -142,51 +79,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Sally Phelps"
-      performer: "Phyllis Frelich"
-      person_id: "90041"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Jo Harper"
-      performer: "Rod Keller"
-      person_id: "95258"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Ryan Schlect"
-      person_id: "97557"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Voice of Young Fool"
-      performer: "Scott Barnhardt"
-      person_id: "98932"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Pap"
-      performer: "Troy Kotsur"
-      person_id: "106231"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Huckleberry Finn"
       performer: "Tyrone Giordano"
       person_id: "106366"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Doctor"
-      performer: "Walter Charles"
-      person_id: "108975"
       billing: null
       start: null
       end: null
@@ -1029,18 +924,14 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| Alice's Daughter | Christina Ellison Dunams |
 | Alice's Daughter; Ensemble; Slave | Christina Ellison Dunams |
 | Alice; Ensemble; Slave; Voice of Alice's Daughter | Gwen Stewart |
 | Andy; Ben Rogers; Ensemble; Puppeteer; Ronald Robinson; Voice of Sheriff Bell; Voice of Young Fool | Scott Barnhardt |
 | Dick Simon | Ryan Schlecht |
 | Dick Simon; Ensemble; Hank; Sheriff Bell; Young Fool | Ryan Schlect |
-| Doctor | Walter Charles |
 | Doctor; Ensemble; Preacher; Voice of Duke; Voice of First Man; Voice of Judge | Walter Charles |
 | Donald Robinson; Ensemble; Jo Harper; Lafe | Rod Keller |
 | Duke; Ensemble; Pap | Troy Kotsur |
-| Ensemble | Gina Ferrall |
-| Ensemble | Ryan Schlect |
 | Ensemble; First Man; Harvey Wilkes; Judge Thatcher; Silas Phelps | Iosif Schneiderman |
 | Ensemble; Joanna Wilkes | Alexandria Wailes |
 | Ensemble; King; Pap; Voice of Silas | Lyle Kanouse |
@@ -1049,26 +940,15 @@ No pre-Broadway engagement recorded.
 | Ensemble; Second Man; Voice of Dick Simon; Voice of Hank; Voice of Harvey Wilkes | Drew McVety |
 | Ensemble; Tom Sawyer | Michael Arden |
 | Ensemble; Voice of Sally; Widow Douglas | Gina Ferrall |
-| Harvey Wilkes | Iosif Schneiderman |
 | Huckleberry Finn | Tyrone Giordano |
 | Huckleberry Finn | Guthrie Nutter |
 | Jim | Michael McElroy |
-| Jo Harper | Rod Keller |
-| Joanna Wilkes | Alexandria Wailes |
-| King | Lyle Kanouse |
 | Mark Twain | Daniel H Jenkins |
 | Mark Twain; Voice of Huck | Daniel Jenkins |
 | Mary Jane Wilkes | Catherine Brunell |
-| Pap | Troy Kotsur |
 | Ronald Robinson | Kevin Massey |
-| Sally Phelps | Phyllis Frelich |
 | Second Man | George McDaniel |
 | Slave | David Aron Damane |
-| Tom Sawyer | Michael Arden |
-| Voice of Alice's Daughter | Gwen Stewart |
-| Voice of Hank | Drew McVety |
-| Voice of Miss Watson | Melissa van+der+Schyff |
-| Voice of Young Fool | Scott Barnhardt |
 
 Roles are alphabetical; the source does not preserve billing order.
 

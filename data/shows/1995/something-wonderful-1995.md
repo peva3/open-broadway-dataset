@@ -30,20 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Performer"
-      performer: "Audra McDonald"
-      person_id: "7581"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Dorothy Stanley"
-      person_id: "25408"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Remarks"
       performer: "Garth H Drabinsky"
       person_id: "37663"
@@ -58,23 +44,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Performer"
-      performer: "Joel Blum"
-      person_id: "56565"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "\"All the Things You Are\" Performer"
       performer: "Jonathan Dokuchitz"
       person_id: "59120"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Liz Callaway"
-      person_id: "68128"
       billing: null
       start: null
       end: null
@@ -332,10 +304,6 @@ No pre-Broadway engagement recorded.
 | "Stan' Up and Fight" Performer | Michel Bell |
 | Host | Theodore S Chapin |
 | Host | Ted Chapin |
-| Performer | Dorothy Stanley |
-| Performer | Joel Blum |
-| Performer | Liz Callaway |
-| Performer | Audra McDonald |
 | Remarks | William Hammerstein |
 | Remarks | Garth H Drabinsky |
 | Remarks | Schuyler G Chapin |

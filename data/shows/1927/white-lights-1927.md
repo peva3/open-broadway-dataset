@@ -65,23 +65,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "A Maid"
-      performer: "Edna Skodak"
-      person_id: "27549"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble"
       performer: "Evelyn Shea"
       person_id: "33007"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Toodles"
-      performer: "Florence Parker"
-      person_id: "34199"
       billing: null
       start: null
       end: null
@@ -96,13 +82,6 @@ people:
     - character: "Jean Paige"
       performer: "Gertrude Lang"
       person_id: "40280"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Gordon"
-      performer: "Gordon and King"
-      person_id: "41373"
       billing: null
       start: null
       end: null
@@ -435,7 +414,6 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| A Maid | Edna Skodak |
 | A Maid; Ensemble | Edna Skodak |
 | Billy Winslow | Robert Lynn |
 | Danny Miles | Sam Ash |
@@ -449,7 +427,6 @@ No pre-Broadway engagement recorded.
 | Ensemble | Mildred Morrow |
 | Flossie Finch | Rosalie Claire |
 | George | James Howkins |
-| Gordon | Gordon and King |
 | Gordon; King | Gordon and King |
 | Head Waiter | James Barbour |
 | Head Waiter | "ii" James Barbour |
@@ -463,7 +440,6 @@ No pre-Broadway engagement recorded.
 | Syd Burke | Leo Donnelly |
 | Teddy Harlow | Tammany Young |
 | The Villain | Frank Leslie |
-| Toodles | Florence Parker |
 | Toodles; Ensemble | Florence Parker |
 | William Parson | James S Barrett |
 

@@ -79,13 +79,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Dancer"
-      performer: "Dorothy Etheridge"
-      person_id: "25067"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Bagpiper"
       performer: "Duncan MacGaskill"
       person_id: "25930"
@@ -143,13 +136,6 @@ people:
       end: null
       note: null
     - character: "Ensemble/Other Roles"
-      performer: "Jack Emrek"
-      person_id: "50227"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
       performer: "Jean Maggio"
       person_id: "53641"
       billing: null
@@ -184,13 +170,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Singer"
-      performer: "John Dorrin"
-      person_id: "57294"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble/Other Roles"
       performer: "Julia Gerace"
       person_id: "60952"
@@ -201,13 +180,6 @@ people:
     - character: "Singer"
       performer: "June Buckner"
       person_id: "61391"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Sword Dancer"
-      performer: "Keith Willis"
-      person_id: "63036"
       billing: null
       start: null
       end: null
@@ -825,7 +797,6 @@ No pre-Broadway engagement recorded.
 | Dancer | Walter Georgov |
 | Dancer | Charles McCraw |
 | Dancer | Charles McGraw |
-| Dancer | Dorothy Etheridge |
 | Dancer | Emmanuel Winston |
 | Dancer | Evelyn Taylor |
 | Dancer | Geralyn Donald |
@@ -842,7 +813,6 @@ No pre-Broadway engagement recorded.
 | Dancer; Fishmonger | Dorothy Etheridge |
 | Dancer; Sword Dancer | Keith Willis |
 | Ensemble/Other Roles | Walter Georgov |
-| Ensemble/Other Roles | Jack Emrek |
 | Ensemble/Other Roles | Jean Maggio |
 | Ensemble/Other Roles | Jennie Andrea |
 | Ensemble/Other Roles | Jim Brusock |
@@ -875,7 +845,6 @@ No pre-Broadway engagement recorded.
 | Singer | Dori Davis |
 | Singer | Jean Maggio |
 | Singer | Jennie Andrea |
-| Singer | John Dorrin |
 | Singer | Julia Gerace |
 | Singer | June Buckner |
 | Singer | Arthur Dilks |
@@ -890,7 +859,6 @@ No pre-Broadway engagement recorded.
 | Singer | Sheila Mathews |
 | Singer | Shelia Mathews |
 | Sword Dancer | Glenn Olson |
-| Sword Dancer | Keith Willis |
 | Tommy Albright | David Atkinson |
 
 Roles are alphabetical; the source does not preserve billing order.

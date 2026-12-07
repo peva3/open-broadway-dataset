@@ -31,13 +31,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Champmathieu"
-      performer: "Aaron Walpole"
-      person_id: "509"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Cosette"
       performer: "Alex Finke"
       person_id: "2483"
@@ -45,30 +38,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Innkeeper"
-      performer: "Andrew Kober"
-      person_id: "4740"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Marius"
       performer: "Andy Mientus"
       person_id: "4889"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Little Cosette"
-      performer: "Angeli Negron"
-      person_id: "5000"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Montparnasse"
-      performer: "Arbender J Robinson"
-      person_id: "6434"
       billing: null
       start: null
       end: null
@@ -101,13 +73,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Fauchelevent"
-      performer: "Chris McCarrell"
-      person_id: "17735"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Innkeeper's Wife"
       performer: "Christianne Tisdale"
       person_id: "17846"
@@ -122,13 +87,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Farmer"
-      performer: "Dennis Moench"
-      person_id: "23056"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Old Woman"
       performer: "Emily Cramer"
       person_id: "30682"
@@ -139,13 +97,6 @@ people:
     - character: "Ensemble"
       performer: "Erin Clemons"
       person_id: "31371"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Gavroche"
-      performer: "Gaten Matarazzo"
-      person_id: "37805"
       billing: null
       start: null
       end: null
@@ -171,20 +122,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Grantaire"
-      performer: "John Rapson"
-      person_id: "58406"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Gavroche"
-      performer: "Joshua Colley"
-      person_id: "60347"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Madame ThÃ©nardier"
       performer: "Keala Settle"
       person_id: "62928"
@@ -202,13 +139,6 @@ people:
     - character: "Jean Prouvaire"
       performer: "Max Quinlan"
       person_id: "77384"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Little Cosette"
-      performer: "Mckayla Twiggs"
-      person_id: "77926"
       billing: null
       start: null
       end: null
@@ -244,13 +174,6 @@ people:
     - character: "Wigmaker"
       performer: "Natalie Charle Ellis"
       person_id: "83793"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Courfeyrac"
-      performer: "Nathaniel Hackmann"
-      person_id: "83966"
       billing: null
       start: null
       end: null
@@ -333,13 +256,6 @@ people:
       end: null
       note: null
     - character: "Unnamed role"
-      performer: "Adam Monley"
-      person_id: "808"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
       performer: "Alison Luff"
       person_id: "3599"
       billing: null
@@ -384,13 +300,6 @@ people:
     - character: "Unnamed role"
       performer: "Erin Elizabeth Clemons"
       person_id: "pbp-erinelizabethclemons"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Chris McCarrell"
-      person_id: "17735"
       billing: null
       start: null
       end: null
@@ -445,13 +354,6 @@ people:
       end: null
       note: null
     - character: "Unnamed role"
-      performer: "Christianne Tisdale"
-      person_id: "17846"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
       performer: "Mark Uhre"
       person_id: "pbp-markuhre"
       billing: null
@@ -461,13 +363,6 @@ people:
     - character: "Unnamed role"
       performer: "Wallace Smith"
       person_id: "108853"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Jason Forbach"
-      person_id: "53120"
       billing: null
       start: null
       end: null
@@ -2614,13 +2509,11 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Bamatabois; Grantaire; Major Domo | John Rapson |
 | Bishop of Digne; Combeferre | Adam Monley |
-| Champmathieu | Aaron Walpole |
 | Champmathieu; Brujon; Loud Hailer | Aaron Walpole |
 | Constable; Factory Foreman; Courfeyrac | Nathaniel Hackmann |
 | Constable; Montparnasse | Arbender J Robinson |
 | Cosette | Alex Finke |
 | Cosette | Samantha Hill |
-| Courfeyrac | Nathaniel Hackmann |
 | Enjolras | Kyle Scatliffe |
 | Ensemble | Erin Clemons |
 | Ensemble | Heidi Giberson |
@@ -2634,17 +2527,11 @@ No pre-Broadway engagement recorded.
 | Factory Girl | Betsy Morgan |
 | Fantine | Caissie Levy |
 | Fantine | Montego Glover |
-| Farmer | Dennis Moench |
 | Farmer; Claquesous | Dennis Moench |
-| Fauchelevent | Chris McCarrell |
 | Fauchelevent; Joly; Laborer | Chris McCarrell |
 | Feuilly | Jason Forbach |
-| Gavroche | Gaten Matarazzo |
-| Gavroche | Joshua Colley |
 | Gavroche; Petit Gervais | Gaten Matarazzo |
 | Gavroche; Petit Gervais | Joshua Colley |
-| Grantaire | John Rapson |
-| Innkeeper | Andrew Kober |
 | Innkeeper's Wife | Christianne Tisdale |
 | Innkeeper; Babet | Andrew Kober |
 | Javert | Will Swenson |
@@ -2652,15 +2539,12 @@ No pre-Broadway engagement recorded.
 | Jean Valjean | Ramin Karimloo |
 | Lesgles | Terance Reddick |
 | Lesgles | Terance Cedric Reddick |
-| Little Cosette | Angeli Negron |
-| Little Cosette | Mckayla Twiggs |
 | Little Cosette | Mia Sinclair Jenness |
 | Little Cosette; Young Éponine | Angeli Negron |
 | Little Cosette; Young Éponine | Mckayla Twiggs |
 | Madame ThÃ©nardier | Keala Settle |
 | Madame Thénardier | Keala Settle |
 | Marius | Andy Mientus |
-| Montparnasse | Arbender J Robinson |
 | Old Woman | Emily Cramer |
 | Performer | Weston Wells Olson |
 | Performer | Cathryn Basile |
@@ -2671,15 +2555,11 @@ No pre-Broadway engagement recorded.
 | Thénardier | Cliff Saunders |
 | Unnamed role | Wallace Smith |
 | Unnamed role | Brittney Johnson |
-| Unnamed role | Chris McCarrell |
-| Unnamed role | Christianne Tisdale |
 | Unnamed role | David Rossmer |
 | Unnamed role | Alex Finke |
 | Unnamed role | Erika Henningsen |
 | Unnamed role | Alison Luff |
 | Unnamed role | Gavin Lee |
-| Unnamed role | Jason Forbach |
-| Unnamed role | Adam Monley |
 | Unnamed role | Montego Glover |
 | Unnamed role | Alfie Boe |
 | Unnamed role | Brennyn Lark |

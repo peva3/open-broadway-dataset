@@ -52,23 +52,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Lieutenant"
-      performer: "Casper Roos"
-      person_id: "15258"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "James"
       performer: "Christopher Martin"
       person_id: "18115"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Confederate Sniper"
-      performer: "David Connolly"
-      person_id: "21635"
       billing: null
       start: null
       end: null
@@ -83,13 +69,6 @@ people:
     - character: "Ensemble"
       performer: "Fernando Santos"
       person_id: "33713"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Confederate Sniper"
-      performer: "Gerhard Kruschke"
-      person_id: "40055"
       billing: null
       start: null
       end: null
@@ -111,20 +90,6 @@ people:
     - character: "Ensemble"
       performer: "Jennifer Griffin"
       person_id: "54533"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Carol"
-      performer: "Jim Bearden"
-      person_id: "55439"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Jim Selman"
-      person_id: "55553"
       billing: null
       start: null
       end: null
@@ -171,13 +136,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Tinkham"
-      performer: "Richard Liss"
-      person_id: "92923"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble"
       performer: "Robert Longo"
       person_id: "94442"
@@ -199,23 +157,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Marauder"
-      performer: "Sam Mancuso"
-      person_id: "98152"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "John"
       performer: "Stephen McIntyre"
       person_id: "101342"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Corporal"
-      performer: "Stephen Simms"
-      person_id: "101401"
       billing: null
       start: null
       end: null
@@ -695,20 +639,15 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Anne | Camilla Scott |
-| Carol | Jim Bearden |
 | Carol; Ensemble | Jim Bearden |
 | Charlie Anderson | John Cullum |
-| Confederate Sniper | David Connolly |
-| Confederate Sniper | Gerhard Kruschke |
 | Confederate Sniper; Ensemble | David Connolly |
 | Confederate Sniper; Ensemble | Gerhard Kruschke |
-| Corporal | Stephen Simms |
 | Corporal; Ensemble | Stephen Simms |
 | Ensemble | Brian Gow |
 | Ensemble | Fernando Santos |
 | Ensemble | Henry Alessan |
 | Ensemble | Jennifer Griffin |
-| Ensemble | Jim Selman |
 | Ensemble | Lesley Corne |
 | Ensemble | Mark Bernkoff |
 | Ensemble | Mark Ferguson |
@@ -724,15 +663,12 @@ No pre-Broadway engagement recorded.
 | James | Christopher Martin |
 | Jenny | Tracey Moore |
 | John | Stephen McIntyre |
-| Lieutenant | Casper Roos |
-| Marauder | Sam Mancuso |
 | Nathan | Nigel Hamer |
 | Performer | Paul Mulloy |
 | Reverend Byrd | Donald Saunders |
 | Robert | Jason Zimbler |
 | Sam | Thomas Cavanagh |
 | Sam | Tom Cavanagh |
-| Tinkham | Richard Liss |
 
 Roles are alphabetical; the source does not preserve billing order.
 

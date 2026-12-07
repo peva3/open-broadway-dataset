@@ -107,13 +107,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Sheila Maloney [Alternate]"
-      performer: "Mariclare Costello"
-      person_id: "73303"
-      billing: null
-      start: null
-      end: null
-      note: null
   understudies: []
   swings: []
   standbys: []
@@ -312,7 +305,6 @@ No pre-Broadway engagement recorded.
 | Seymour Rosenthal | Jason Robards Jr. |
 | Sheila Maloney | Mariclare Costello |
 | Sheila Maloney | Barbara Loden |
-| Sheila Maloney [Alternate] | Mariclare Costello |
 | Willard Prosper | Clinton Kimbrough |
 
 Roles are alphabetical; the source does not preserve billing order.

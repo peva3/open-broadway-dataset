@@ -142,13 +142,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "First Lady"
-      performer: "Florence Arlington"
-      person_id: "33915"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Mussolini"
       performer: "\"ii\" Frank Marino"
       person_id: "35724"
@@ -212,13 +205,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Margot"
-      performer: "Jane Farrell"
-      person_id: "52562"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "General Du Marais"
       performer: "John E Wheeler"
       person_id: "57358"
@@ -243,13 +229,6 @@ people:
     - character: "Philip"
       performer: "Kenneth Patterson"
       person_id: "63416"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Guard"
-      performer: "Kermit Miller"
-      person_id: "63556"
       billing: null
       start: null
       end: null
@@ -575,14 +554,12 @@ No pre-Broadway engagement recorded.
 | Ensemble | Mary Ackley |
 | Ensemble | Richard Ross |
 | Ensemble; Guard | Kermit Miller |
-| First Lady | Florence Arlington |
 | First Lady; Le Femme de Chambre | Florence Arlington |
 | First Reporter | Rodrick Benton |
 | General Courot | "i" George Anderson |
 | General Courot | George Anderson |
 | General Du Marais | John E Wheeler |
 | General Louis L'Oiseaux | Moroni Olsen |
-| Guard | Kermit Miller |
 | Guide | Harold De Becker |
 | Henri | Clarence Rock |
 | Italian Delegate | E J Varny |
@@ -592,7 +569,6 @@ No pre-Broadway engagement recorded.
 | Latvian Delegate | Boris Korlin |
 | Le Brun | Mortimer H Weldon |
 | Lola Valette | Louise Kirtland |
-| Margot | Jane Farrell |
 | Margot; Second Lady | Jane Farrell |
 | Mons Swartz | Albert Gloria |
 | Mussolini | Frank Marino |

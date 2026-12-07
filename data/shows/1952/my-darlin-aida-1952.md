@@ -73,29 +73,8 @@ people:
       end: null
       note: null
     - character: "Dancer"
-      performer: "Billie Allen"
-      person_id: "11336"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Singer"
-      performer: "Calvin Dash"
-      person_id: "14013"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dancer"
       performer: "Carmelita Lanza"
       person_id: "14599"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Onnie"
-      performer: "Carol Jones"
-      person_id: "14748"
       billing: null
       start: null
       end: null
@@ -110,13 +89,6 @@ people:
     - character: "Singer"
       performer: "Charles O'Neill"
       person_id: "16797"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Singer"
-      performer: "Charlotte Holloman"
-      person_id: "17315"
       billing: null
       start: null
       end: null
@@ -184,13 +156,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Singer"
-      performer: "Edward Wellman"
-      person_id: "28381"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Aida"
       performer: "Eileen Schauler"
       person_id: "28803"
@@ -219,23 +184,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Liz"
-      performer: "Fredye Marshall"
-      person_id: "37131"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Child"
       performer: "Gail Culberson"
       person_id: "37512"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Singer"
-      performer: "George Fisher"
-      person_id: "38721"
       billing: null
       start: null
       end: null
@@ -247,30 +198,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Singer"
-      performer: "Gloria Davy"
-      person_id: "41046"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Magician"
-      performer: "Gordon Hamilton"
-      person_id: "41287"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Raymond Demarest"
       performer: "Howard Jarrett"
       person_id: "47442"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Morning Star"
-      performer: "Ida Johnson"
-      person_id: "48035"
       billing: null
       start: null
       end: null
@@ -283,29 +213,8 @@ people:
       end: null
       note: null
     - character: "Dancer"
-      performer: "Jacqueline Hairston"
-      person_id: "50958"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Bettie"
-      performer: "Jane Copeland"
-      person_id: "52521"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dancer"
       performer: "Joan Kruger"
       person_id: "55950"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Singer"
-      performer: "Joanne Taylor"
-      person_id: "56142"
       billing: null
       start: null
       end: null
@@ -313,20 +222,6 @@ people:
     - character: "Dancer"
       performer: "Joe Nash"
       person_id: "56442"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Frog"
-      performer: "John Fleming"
-      person_id: "57460"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Lucy"
-      performer: "Joyce Sellinger"
-      person_id: "60557"
       billing: null
       start: null
       end: null
@@ -339,36 +234,8 @@ people:
       end: null
       note: null
     - character: "Dancer"
-      performer: "Lavinia Williams"
-      person_id: "65236"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Laurie"
-      performer: "Lola Fisher"
-      person_id: "68416"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dancer"
       performer: "Louis Johnson"
       person_id: "69140"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Aggie"
-      performer: "Martha Flynn"
-      person_id: "75080"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Singer"
-      performer: "Mary Ann Tomlinson"
-      person_id: "75555"
       billing: null
       start: null
       end: null
@@ -394,23 +261,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Singer"
-      performer: "Muriel Birckhead"
-      person_id: "82898"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Dancer"
       performer: "Nanci Darken"
       person_id: "83400"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Pork"
-      performer: "Ned Wright"
-      person_id: "84073"
       billing: null
       start: null
       end: null
@@ -450,13 +303,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Steve"
-      performer: "Robert Busch"
-      person_id: "93828"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Singer"
       performer: "Robert Price"
       person_id: "94681"
@@ -478,27 +324,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Sis"
-      performer: "Ruth Anne Fleming"
-      person_id: "97042"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dolly"
-      performer: "Ruth McVayne"
-      person_id: "97317"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Mary"
-      performer: "Ruth Schumacher"
-      person_id: "97408"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Child"
       performer: "Sharyn Kenney"
       person_id: "99568"
@@ -513,37 +338,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Bonnie"
-      performer: "Sue Dorris"
-      person_id: "101917"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Singer"
-      performer: "Theresa Green"
-      person_id: "104239"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Singer"
-      performer: "Thornton Marker"
-      person_id: "104849"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Child"
       performer: "Vincent Yearwood"
       person_id: "107484"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Howie"
-      performer: "Walter Kelvin"
-      person_id: "109148"
       billing: null
       start: null
       end: null
@@ -572,13 +369,6 @@ people:
     - character: "Raymond Demarest"
       performer: "William Olvis"
       person_id: "111269"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Yancey Hoyt"
-      performer: "William Sutherland"
-      person_id: "111560"
       billing: null
       start: null
       end: null
@@ -1122,13 +912,10 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Adam Brown | William Dillard |
-| Aggie | Martha Flynn |
 | Aggie; Singer | Martha Flynn |
 | Aida | Eileen Schauler |
 | Aida | Elaine Malbin |
-| Bettie | Jane Copeland |
 | Bettie; Singer | Jane Copeland |
-| Bonnie | Sue Dorris |
 | Bonnie; Singer | Sue Dorris |
 | Bull; Singer | Edward Wellman |
 | Child | Vincent Yearwood |
@@ -1140,7 +927,6 @@ No pre-Broadway engagement recorded.
 | Dancer | Betty Buday |
 | Dancer | Bettye Grifin |
 | Dancer | Walter Nicks |
-| Dancer | Billie Allen |
 | Dancer | Carmelita Lanza |
 | Dancer | Claude Thompson |
 | Dancer | Dody Goodman |
@@ -1149,10 +935,8 @@ No pre-Broadway engagement recorded.
 | Dancer | Eddie Heim |
 | Dancer | Erona Harris |
 | Dancer | Frank Seabolt |
-| Dancer | Jacqueline Hairston |
 | Dancer | Joan Kruger |
 | Dancer | Joe Nash |
-| Dancer | Lavinia Williams |
 | Dancer | Louis Johnson |
 | Dancer | Michelle Newton |
 | Dancer | Nanci Darken |
@@ -1162,64 +946,43 @@ No pre-Broadway engagement recorded.
 | Dancer; Magician | Gordon Hamilton |
 | Dancer; Maid; Rebecca | Billie Allen |
 | Dancer; Maid; Zeporah | Lavinia Williams |
-| Dolly | Ruth McVayne |
 | Dolly; Singer | Ruth McVayne |
-| Frog | John Fleming |
 | Frog; Singer | John Fleming |
 | General Farrow | Kenneth Schon |
 | Handy; Singer | Calvin Dash |
-| Howie | Walter Kelvin |
 | Howie; Singer | Walter Kelvin |
 | Hutch; Singer | Thornton Marker |
 | Jason | Alonzo Bosan |
 | Jessica Farrow | Bette Dubro |
 | Jessica Farrow | Dorothy Sarnoff |
-| Laurie | Lola Fisher |
 | Laurie; Singer | Lola Fisher |
 | Lilly; Singer | Charlotte Holloman |
-| Liz | Fredye Marshall |
 | Liz; Singer | Fredye Marshall |
 | Lolly | Olive Moorefield |
-| Lucy | Joyce Sellinger |
 | Lucy; Singer | Joyce Sellinger |
 | Maggie; Singer | Muriel Birckhead |
-| Magician | Gordon Hamilton |
 | Major Stanhope; Singer; Yancey Hoyt | William Sutherland |
-| Mary | Ruth Schumacher |
 | Mary; Singer | Ruth Schumacher |
 | Mayor Brad Sourby | Stanley Carlson |
-| Morning Star | Ida Johnson |
 | Morning Star; Singer | Ida Johnson |
 | Mrs. Sourby; Singer | Joanne Taylor |
 | Nellie; Singer | Mary Ann Tomlinson |
-| Onnie | Carol Jones |
 | Onnie; Singer | Carol Jones |
-| Pork | Ned Wright |
 | Pork; Singer | Ned Wright |
 | Raymond Demarest | William Olvis |
 | Raymond Demarest | Howard Jarrett |
 | Rumford | William Wilderman |
-| Singer | Theresa Green |
-| Singer | Thornton Marker |
 | Singer | William Noble |
-| Singer | Calvin Dash |
 | Singer | Casper Vecchione |
 | Singer | Charles O'Neill |
-| Singer | Charlotte Holloman |
 | Singer | Dorothy Candee |
 | Singer | Edgar F Thompson |
 | Singer | Edgar Thompson |
-| Singer | Edward Wellman |
-| Singer | George Fisher |
 | Singer | Gino Baldi |
-| Singer | Gloria Davy |
 | Singer | Jack Dabdoub |
-| Singer | Joanne Taylor |
 | Singer | Arthur Hammond |
-| Singer | Mary Ann Tomlinson |
 | Singer | Michael O'Carolan |
 | Singer | Michael Roberts |
-| Singer | Muriel Birckhead |
 | Singer | Robert Baird |
 | Singer | Benjamin Cassidy |
 | Singer | Robert Price |
@@ -1229,9 +992,6 @@ No pre-Broadway engagement recorded.
 | Singer; Steve | Robert Busch |
 | Singer; Susie | Gloria Davy |
 | Singer; Wheat | George Fisher |
-| Sis | Ruth Anne Fleming |
-| Steve | Robert Busch |
-| Yancey Hoyt | William Sutherland |
 
 Roles are alphabetical; the source does not preserve billing order.
 

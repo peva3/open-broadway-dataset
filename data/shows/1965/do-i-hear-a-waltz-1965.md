@@ -107,13 +107,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Mrs. Victoria Haslam"
-      performer: "Helon Blount"
-      person_id: "45867"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Mr. McIlhenny"
       performer: "Jack Manning"
       person_id: "50461"
@@ -201,13 +194,6 @@ people:
     - character: "Mauro"
       performer: "Mathew Loscalzo"
       person_id: "76517"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Man on bridge"
-      performer: "Michael Lamont"
-      person_id: "78873"
       billing: null
       start: null
       end: null
@@ -795,13 +781,11 @@ No pre-Broadway engagement recorded.
 | Jennifer Yaeger | Julienne Marie |
 | Leona Samish | Elizabeth Allen |
 | Leona Samish | Mitzi Welch |
-| Man on bridge | Michael Lamont |
 | Man on bridge; Singer | Michael Lamont |
 | Mauro | Christopher Votos |
 | Mauro | Mathew Loscalzo |
 | Mr. McIlhenny | Jack Manning |
 | Mrs. McIlhenny | Madeleine Sherwood |
-| Mrs. Victoria Haslam | Helon Blount |
 | Mrs. Victoria Haslam; Singer | Helon Blount |
 | Renato Di Rossi | Sergio Franchi |
 | Signora Fiora | Carol Bruce |

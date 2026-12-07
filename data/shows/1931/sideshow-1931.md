@@ -114,13 +114,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Hal"
-      performer: "Harry Larson"
-      person_id: "44160"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble"
       performer: "Henry Gently"
       person_id: "46143"
@@ -394,7 +387,6 @@ No pre-Broadway engagement recorded.
 | Ensemble | Roy Fuller |
 | First Child | Jean Zemmer |
 | First Sheik | Arthur Forshaw |
-| Hal | Harry Larson |
 | Hal; A Man | Harry Larson |
 | Larry Hogan | Kenneth Henderson |
 | Lois Baker | Jane Miller |

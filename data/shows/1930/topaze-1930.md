@@ -65,13 +65,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Butler"
-      performer: "Cornelius Vezin"
-      person_id: "19829"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Second Stenographer"
       performer: "Dauna Allen"
       person_id: "21376"
@@ -360,7 +353,6 @@ No pre-Broadway engagement recorded.
 | Bertin | James Guiname |
 | Bleriot | Eddie Wragge |
 | Blondet | Richard Offer |
-| Butler | Cornelius Vezin |
 | Castel-Bernac | Clarence Derwent |
 | Cordier | Warren McCollum |
 | Cordier | Warren McCullom |

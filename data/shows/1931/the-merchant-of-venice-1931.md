@@ -37,13 +37,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Dance of Revelers"
-      performer: "Dorothy Martin"
-      person_id: "25269"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Prince of Aragon"
       performer: "France Bendtsen"
       person_id: "34516"
@@ -303,7 +296,6 @@ No pre-Broadway engagement recorded.
 | Balthazar; Dance of Revelers | Dorothy Martin |
 | Bassanio | Pedro De Cordoba |
 | Court Clerk | John Forrest |
-| Dance of Revelers | Dorothy Martin |
 | Duke of Venice | Tyrone Power Sr. |
 | Gratiano | Hart Jenks |
 | Jessica | Virginia Stevens |

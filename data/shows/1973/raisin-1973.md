@@ -72,13 +72,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "People of the Southside"
-      performer: "Elaine Beener"
-      person_id: "28848"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ruth Younger"
       performer: "Ernestine Jackson"
       person_id: "31617"
@@ -138,13 +131,6 @@ people:
     - character: "Victim"
       performer: "Loretta Abbott"
       person_id: "68579"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "People of the Southside"
-      performer: "Marenda Perry"
-      person_id: "72257"
       billing: null
       start: null
       end: null
@@ -809,12 +795,10 @@ No pre-Broadway engagement recorded.
 | People of the Southside | Zelda Pulliam |
 | People of the Southside | Chuck Thorpe |
 | People of the Southside | Don Jay |
-| People of the Southside | Elaine Beener |
 | People of the Southside | Eugene Little |
 | People of the Southside | Glenn Brooks |
 | People of the Southside | Gloria Turner |
 | People of the Southside | Karen Burke |
-| People of the Southside | Marenda Perry |
 | People of the Southside | Marilyn Hamilton |
 | People of the Southside | Paul Carrington |
 | People of the Southside | Renee Rose |

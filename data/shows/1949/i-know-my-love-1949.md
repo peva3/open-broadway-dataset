@@ -177,23 +177,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Unnamed role"
-      performer: "Renee Orsell"
-      person_id: "92216"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Agnes"
       performer: "Lillian Kemble Cooper"
       person_id: "67430"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Mary Fickett"
-      person_id: "75764"
       billing: null
       start: null
       end: null
@@ -525,9 +511,7 @@ No pre-Broadway engagement recorded.
 | Richard Chanler | Henry Barnard |
 | Second Photographer | Sandy Campbell |
 | Thomas Chanler | Alfred Lunt |
-| Unnamed role | Mary Fickett |
 | Unnamed role | Neva Patterson |
-| Unnamed role | Renee Orsell |
 | William | William LeMassena |
 
 Roles are alphabetical; the source does not preserve billing order.

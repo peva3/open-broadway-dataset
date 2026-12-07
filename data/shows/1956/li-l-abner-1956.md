@@ -51,13 +51,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Alf Scragg"
-      performer: "Anthony Saverino"
-      person_id: "6260"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Dancer"
       performer: "Barbara Klopfer"
       person_id: "8278"
@@ -79,27 +72,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Dancer"
-      performer: "Bonnie Evans"
-      person_id: "12411"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Moonbeam McSwine"
-      performer: "Carmen Alvarez"
-      person_id: "14601"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Hairless Joe"
-      performer: "Chad Block"
-      person_id: "15763"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Mammy Yokum"
       performer: "Charlotte Rae"
       person_id: "17365"
@@ -110,13 +82,6 @@ people:
     - character: "Dancer"
       performer: "Christy Peterson"
       person_id: "18186"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Wife"
-      performer: "Deedee Wood"
-      person_id: "22781"
       billing: null
       start: null
       end: null
@@ -135,13 +100,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Crony"
-      performer: "George Reeder"
-      person_id: "39301"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Singer"
       performer: "George Ritner"
       person_id: "39317"
@@ -156,13 +114,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Singer"
-      performer: "Hope Holiday"
-      person_id: "47240"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Gen. Bulmoose"
       performer: "Howard St John"
       person_id: "47543"
@@ -173,13 +124,6 @@ people:
     - character: "Crony"
       performer: "Jack Matthew"
       person_id: "50472"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Singer"
-      performer: "James Hurst"
-      person_id: "51675"
       billing: null
       start: null
       end: null
@@ -240,20 +184,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "State Department Man"
-      performer: "Lanier Davis"
-      person_id: "64599"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dancer"
-      performer: "Lillian D'Honau"
-      person_id: "67328"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Singer"
       performer: "Louise Pearl"
       person_id: "69575"
@@ -264,13 +194,6 @@ people:
     - character: "Ensemble"
       performer: "Lucky Kargo"
       person_id: "69988"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Romeo Scragg"
-      performer: "Marc Breaux"
-      person_id: "71984"
       billing: null
       start: null
       end: null
@@ -296,30 +219,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Singer"
-      performer: "Oran Osburn"
-      person_id: "86105"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Singer"
-      performer: "Pat Creighton"
-      person_id: "86781"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Li'l Abner"
       performer: "Peter Palmer"
       person_id: "89372"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dr. Krogmeyer"
-      performer: "Ralph Linn"
-      person_id: "91110"
       billing: null
       start: null
       end: null
@@ -338,23 +240,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Government Man"
-      performer: "Richard Maitland"
-      person_id: "92944"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Dancer"
       performer: "Robert Karl"
       person_id: "94329"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Secretary"
-      performer: "Robert McClure"
-      person_id: "94517"
       billing: null
       start: null
       end: null
@@ -1091,7 +979,6 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| Alf Scragg | Anthony Saverino |
 | Alf Scragg; Singer | Anthony Saverino |
 | Appassionata Von Climax | Tina Louise |
 | Available Jones | William Lanteau |
@@ -1099,7 +986,6 @@ No pre-Broadway engagement recorded.
 | Clem Scragg; Radio Commentator; Singer | James Hurst |
 | Colonel; Crony; Dancer; Dr. Smithborn; Secretary | George Reeder |
 | Colonel; President; Secretary; Singer; State Department Man | Lanier Davis |
-| Crony | George Reeder |
 | Crony | Jack Matthew |
 | Crony; Dancer; Dr. Krogmeyer | Ralph Linn |
 | Crony; Dancer; Dr. Schleifitz; Romeo Scragg | Marc Breaux |
@@ -1108,11 +994,9 @@ No pre-Broadway engagement recorded.
 | Daisy Mae | Edith Adams |
 | Daisy Mae | Edie Adams |
 | Dancer | Tom Panko |
-| Dancer | Bonnie Evans |
 | Dancer | Christy Peterson |
 | Dancer | Grover Dale |
 | Dancer | Anthony Mordente |
-| Dancer | Lillian D'Honau |
 | Dancer | Maureen Hopkins |
 | Dancer | Barbara Klopfer |
 | Dancer | Rebecca Vorno |
@@ -1125,7 +1009,6 @@ No pre-Broadway engagement recorded.
 | Dancer; Wife | Bonnie Evans |
 | Dancer; Wife | Deedee Wood |
 | Dancer; Wife | Lillian D'Honau |
-| Dr. Krogmeyer | Ralph Linn |
 | Dr. Rasmussen T. Finsdale | Stanley Simmonds |
 | Earthquake McGoon | Bern Hoffman |
 | Ensemble | Aldo Ventura |
@@ -1137,39 +1020,28 @@ No pre-Broadway engagement recorded.
 | Evil Eye Fleagle | Al Nesor |
 | Gen. Bullmoose | Howard St John |
 | Gen. Bulmoose | Howard St John |
-| Government Man | Richard Maitland |
-| Hairless Joe | Chad Block |
 | L'il Abner | Peter Palmer |
 | Li'l Abner | Peter Palmer |
 | Mammy Yokum | Charlotte Rae |
 | Marryin' Sam | Stubby Kaye |
 | Mayor Dawgmeat; Singer | Oran Osburn |
-| Moonbeam McSwine | Carmen Alvarez |
 | Pappy Yokum | Bob Barry |
 | Pappy Yokum | Joe E Marks |
-| Romeo Scragg | Marc Breaux |
-| Secretary | Robert McClure |
 | Senator Phogbound | Ted Thurston |
 | Singer | Don Braswell |
 | Singer | George Ritner |
-| Singer | Hope Holiday |
-| Singer | James Hurst |
 | Singer | Jane House |
 | Singer | Jeanette Scovotti |
 | Singer | Joan Cherof |
 | Singer | Joyce Gladmond |
 | Singer | Louise Pearl |
 | Singer | Margaret Baxter |
-| Singer | Oran Osburn |
-| Singer | Pat Creighton |
 | Singer | "i" Robert Mcclure |
 | Singer; Wife | Hope Holiday |
 | Singer; Wife | Pat Creighton |
-| State Department Man | Lanier Davis |
 | Stupefyin' Jones | Julie Newmar |
 | Unnamed role | Wynne Miller |
 | Unnamed role | Billie Hayes |
-| Wife | Deedee Wood |
 
 Roles are alphabetical; the source does not preserve billing order.
 

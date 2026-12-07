@@ -37,20 +37,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Actress"
-      performer: "Betsy Joslyn"
-      person_id: "10395"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Waitress"
-      performer: "Carol Lurie"
-      person_id: "14773"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Prison Guard"
       performer: "David Cale Johnson"
       person_id: "21592"
@@ -72,13 +58,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ambassador"
-      performer: "David Vosburgh"
-      person_id: "22386"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Dowager"
       performer: "Diane Armistead"
       person_id: "23337"
@@ -89,20 +68,6 @@ people:
     - character: "Eric"
       performer: "Edmund Lyndeck"
       person_id: "27326"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Actor"
-      performer: "George Hearn"
-      person_id: "38879"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Musician"
-      performer: "Gordon Bovinet"
-      person_id: "41248"
       billing: null
       start: null
       end: null
@@ -142,13 +107,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Musician"
-      performer: "Larry Small"
-      person_id: "64799"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Woman in White"
       performer: "Lisa Peters"
       person_id: "68042"
@@ -156,51 +114,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Warden"
-      performer: "Michael Vita"
-      person_id: "79264"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Audition Singer"
-      performer: "Norman A Large"
-      person_id: "85351"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "The Widow"
-      performer: "Olga Talyn"
-      person_id: "85804"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Woman in Black"
       performer: "Patricia Parker"
       person_id: "87080"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Assistant Stage Manager"
-      performer: "Patti Cohenour"
-      person_id: "87339"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Waiter"
-      performer: "Paul Straney"
-      person_id: "88031"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Audition Singer"
-      performer: "Penny Orloff"
-      person_id: "88785"
       billing: null
       start: null
       end: null
@@ -817,17 +733,11 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| Actor | George Hearn |
 | Actor; Johan; Torvald | George Hearn |
-| Actress | Betsy Joslyn |
 | Actress; Nora | Betsy Joslyn |
-| Ambassador | David Vosburgh |
 | Ambassador; Audition Singer; Dr. Berg; Stage Hand | David Vosburgh |
-| Assistant Stage Manager | Patti Cohenour |
 | Assistant Stage Manager; Helga | Patti Cohenour |
 | Astrid | Barbara Lang |
-| Audition Singer | Norman A Large |
-| Audition Singer | Penny Orloff |
 | Audition Singer; Conductor; Escamillo; Gustafson; Loki; Mr. Zetterling | Norman A Large |
 | Audition Singer; Jacqueline; Selma | Penny Orloff |
 | Audition Singer; Muller; Waiter | Paul Straney |
@@ -844,18 +754,12 @@ No pre-Broadway engagement recorded.
 | Man in Black | David Evans |
 | Man in Black | "ii" David Evans |
 | Mr. Kloster; Musician | Gordon Bovinet |
-| Musician | Gordon Bovinet |
-| Musician | Larry Small |
 | Musician; Waiter | Larry Small |
 | Otto | Peter Gallagher |
 | Performer | Sisu Raiken |
 | Performer | Kevin Marcum |
 | Prison Guard | David Cale Johnson |
 | Prison Guard | John Corsaut |
-| The Widow | Olga Talyn |
-| Waiter | Paul Straney |
-| Waitress | Carol Lurie |
-| Warden | Michael Vita |
 | Woman in Black | Patricia Parker |
 | Woman in Red | Teri Gill |
 | Woman in White | Lisa Peters |

@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Recruiting Sergeant"
-      performer: "Alexander Orfaly"
-      person_id: "2683"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Minny Belle Tompkins"
       performer: "Alice Cannon"
       person_id: "3185"
@@ -58,51 +51,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Sister from the O.D.S.D.L.D."
-      performer: "Charlotte Jones"
-      person_id: "17320"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Anguish Howington, Jr."
-      performer: "Christopher Klein"
-      person_id: "18103"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Brother George"
-      performer: "Clay Johns"
-      person_id: "18903"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Private Harwood"
-      performer: "Gordon Minard"
-      person_id: "41323"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Private Goldberger"
-      performer: "James Billings"
-      person_id: "51222"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Miz Smith/French Nurse"
       performer: "June Helmen"
       person_id: "61437"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Miz Smith"
-      performer: "June Helmers"
-      person_id: "61438"
       billing: null
       start: null
       end: null
@@ -128,30 +79,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "French Major-General"
-      performer: "Norman Riggins"
-      person_id: "85479"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Mayor"
-      performer: "Paul Michael"
-      person_id: "87844"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Johnny Johnson"
       performer: "Ralph Williams"
       person_id: "91230"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Photographer"
-      performer: "Robert Lydiard"
-      person_id: "94461"
       billing: null
       start: null
       end: null
@@ -458,33 +388,23 @@ No pre-Broadway engagement recorded.
 | Aggie Tompkins; Miss Newro; Sister from the O.D.S.D.L.D. | Charlotte Jones |
 | American Commander-in-Chief; Brother Thomas; Mayor; Private Fairfax; Wounded French Soldier | Paul Michael |
 | American Priest; Brother William; Doctor; English Sergeant; French Major-General | Norman Riggins |
-| Anguish Howington, Jr. | Christopher Klein |
 | Anguish Howington, Jr.; Messenger | Christopher Klein |
 | Anguish Howington; Private Harwood | Gordon Minard |
 | Belgian Major-General; Captain; Corporal George; Dr. Frewd; Recruiting Sergeant; Wounded French Soldier | Alexander Orfaly |
 | British Commander-in-Chief; Brother George; Lieutenant; Military Policeman; Orderly; Private Jessell; Private Svenson; Wounded French Soldier | Clay Johns |
-| Brother George | Clay Johns |
 | Capt. Valentine | Norman Chase |
 | Captain Valentine | Norman Michael Chase |
 | Chief of the Allied High Command; Dr. Mahodan; Grandpa Joe; Private Goldberger; Wounded French Soldier | James Billings |
 | Dr. Mahodan's Secretary; Dr. McBray; German Priest; Private Patrick O'Day; Scottish Colonel; Wounded French Soldier | Wayne Sherwood |
 | Dr. McBray/Pvt. O'Day/Scottish Col./German Priest/Secretary | Wayne Sherwood |
-| French Major-General | Norman Riggins |
 | French Nurse; Miz Smith | June Helmers |
 | Goddess of Liberty | Nadine Lewis |
 | Johnny Johnson | Ralph Williams |
-| Mayor | Paul Michael |
 | Minny Belle Tompkins | Alice Cannon |
 | Minny Belle Tompkins | Alice Cannor |
-| Miz Smith | June Helmers |
 | Miz Smith/French Nurse | June Helmen |
-| Photographer | Robert Lydiard |
 | Photographer/Sniper | Bob Lydiard |
 | Photographer; Sniper | Robert Lydiard |
-| Private Goldberger | James Billings |
-| Private Harwood | Gordon Minard |
-| Recruiting Sergeant | Alexander Orfaly |
-| Sister from the O.D.S.D.L.D. | Charlotte Jones |
 
 Roles are alphabetical; the source does not preserve billing order.
 

@@ -86,13 +86,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Man"
-      performer: "Robert Milli"
-      person_id: "94547"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Charles Sturrock"
       performer: "Torin Thatcher"
       person_id: "106014"
@@ -349,7 +342,6 @@ No pre-Broadway engagement recorded.
 | Julie Sturrock | Joan Hotchkis |
 | Julie Sturrock | Kim Hunter |
 | Man | John D Irving |
-| Man | Robert Milli |
 | Man; Mr. Tibbit | Robert Milli |
 | The Hon. Clive Rodingham | Denholm Elliott |
 | The Hon. David Rodingham | James Donald |

@@ -52,13 +52,6 @@ people:
       end: null
       note: null
     - character: "Performer"
-      performer: "Fernanda Maschwitz"
-      person_id: "33702"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
       performer: "Jack Blackton"
       person_id: "50088"
       billing: null
@@ -583,7 +576,6 @@ No pre-Broadway engagement recorded.
 | Performer | Bonnie Schon |
 | Performer | Carol Swarbrick |
 | Performer | David Kernan |
-| Performer | Fernanda Maschwitz |
 | Performer | Jack Blackton |
 | Performer | Julie N McKenzie |
 | Performer | Millicent Martin |

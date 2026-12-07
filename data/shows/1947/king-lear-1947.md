@@ -44,13 +44,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "King of France"
-      performer: "David Dodimead"
-      person_id: "21673"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "King Lear of Britain"
       performer: "Donald Wolfit"
       person_id: "24408"
@@ -79,13 +72,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Duke of Burgundy"
-      performer: "George Bradford"
-      person_id: "38410"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Oswald"
       performer: "John Wynyard"
       person_id: "58871"
@@ -103,20 +89,6 @@ people:
     - character: "Edgar"
       performer: "Kempster Barnes"
       person_id: "63129"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Doctor"
-      performer: "Malcolm Watson"
-      person_id: "71792"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Servant to Cornwall"
-      performer: "Richard Blythe"
-      person_id: "92534"
       billing: null
       start: null
       end: null
@@ -325,9 +297,7 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Cordelia | Rosalind Iden |
 | Curan; Doctor | Malcolm Watson |
-| Doctor | Malcolm Watson |
 | Duke of Albany | Robert Algar |
-| Duke of Burgundy | George Bradford |
 | Duke of Burgundy; Tenant to Gloucester | George Bradford |
 | Duke of Cornwall | Josef Shear |
 | Earl of Gloucester | Eric Maxon |
@@ -338,11 +308,9 @@ No pre-Broadway engagement recorded.
 | Goneril | Violet Farebrother |
 | Herald; Servant to Cornwall | Richard Blythe |
 | King Lear of Britain | Donald Wolfit |
-| King of France | David Dodimead |
 | King of France; Officer | David Dodimead |
 | Oswald | John Wynyard |
 | Regan | Ann Chalkley |
-| Servant to Cornwall | Richard Blythe |
 
 Roles are alphabetical; the source does not preserve billing order.
 

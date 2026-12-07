@@ -44,13 +44,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Douglas Richardson"
-      performer: "Allan D'Sylva"
-      person_id: "3660"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble"
       performer: "Alyce Chapelle"
       person_id: "4126"
@@ -79,30 +72,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "The Nurse"
-      performer: "Betty Nylander"
-      person_id: "10758"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Betty Sundmark"
-      person_id: "10828"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Grace Carroll"
       performer: "Billie Leonard"
       person_id: "11391"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Prof. Healy"
-      performer: "Bryan Davis"
-      person_id: "13293"
       billing: null
       start: null
       end: null
@@ -268,13 +240,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Dr. Fairburn"
-      performer: "John Walsh"
-      person_id: "58778"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble"
       performer: "Jules Shear"
       person_id: "60890"
@@ -380,13 +345,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble"
-      performer: "Paula Sands"
-      person_id: "88176"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Hattie Hudson"
       performer: "Peggy Bernier"
       person_id: "88486"
@@ -467,13 +425,6 @@ people:
     - character: "Ensemble"
       performer: "Vernon Hammer"
       person_id: "107003"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Hemingway Potts"
-      performer: "Victor Etheridge"
-      person_id: "107155"
       billing: null
       start: null
       end: null
@@ -789,16 +740,13 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Bob Smith | Stanley Smith |
-| Douglas Richardson | Allan D'Sylva |
 | Douglas Richardson; Ensemble | Allan D'Sylva |
-| Dr. Fairburn | John Walsh |
 | Dr. Fairburn; Ensemble | John Walsh |
 | Eddie Brown | Oscar Grogan |
 | Ensemble | Steward Steppler |
 | Ensemble | Vernon Hammer |
 | Ensemble | Betty McNulty |
 | Ensemble | Virginia Renaud |
-| Ensemble | Betty Sundmark |
 | Ensemble | William Broder |
 | Ensemble | Agatha Johann |
 | Ensemble | Dixie Lester |
@@ -825,7 +773,6 @@ No pre-Broadway engagement recorded.
 | Ensemble | Mildred Rye |
 | Ensemble | Patricia Whitney |
 | Ensemble | Patsy Clair |
-| Ensemble | Paula Sands |
 | Ensemble | Peggy O'Day |
 | Ensemble | Ray Clarke |
 | Ensemble | Renee Vilon |
@@ -840,7 +787,6 @@ No pre-Broadway engagement recorded.
 | Hal Foster | Henry Slate |
 | Hattie Hudson | Peggy Bernier |
 | Helen Holloway | Mary Lawlor |
-| Hemingway Potts | Victor Etheridge |
 | Hemingway Potts; Ensemble | Victor Etheridge |
 | Kewpie Andrews | Hughie Clarke |
 | Lord Hemingway Potts | Oswald Yorke |
@@ -851,7 +797,6 @@ No pre-Broadway engagement recorded.
 | Merry-Makers Quartette | Jack Harcourt |
 | Nicholas Holloway | John T Dwyer |
 | Pinkie Pincus | Lou Holtz |
-| Prof. Healy | Bryan Davis |
 | Prof. Healy; Ensemble | Bryan Davis |
 | Scotty | Victor Munro |
 | Squires | J Francis Robertson |
@@ -860,7 +805,6 @@ No pre-Broadway engagement recorded.
 | The Campus Four | Archie Ford |
 | The Campus Four | Ralph Erwin |
 | The Campus Four | Robert Shafer |
-| The Nurse | Betty Nylander |
 | The Nurse; Ensemble | Betty Nylander |
 | Tommy | Tommy Miller |
 | Walter Prescott | Walter Petrie |

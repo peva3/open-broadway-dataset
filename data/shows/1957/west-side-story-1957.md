@@ -361,13 +361,6 @@ people:
       end: null
       note: null
     - character: "Unnamed role"
-      performer: "Hank Brunjes"
-      person_id: "43044"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
       performer: "Tucker Smith"
       person_id: "pbp-tuckersmith"
       billing: null
@@ -384,13 +377,6 @@ people:
     - character: "Unnamed role"
       performer: "Leila Martin"
       person_id: "65848"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "George Marcy"
-      person_id: "39089"
       billing: null
       start: null
       end: null
@@ -452,13 +438,6 @@ people:
       end: null
       note: null
     - character: "Unnamed role"
-      performer: "Al De Sio"
-      person_id: "1559"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
       performer: "Alan Johnson"
       person_id: "1852"
       billing: null
@@ -468,13 +447,6 @@ people:
     - character: "Unnamed role"
       performer: "Lenny Dale"
       person_id: "pbp-lennydale"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Eddie Roll"
-      person_id: "26810"
       billing: null
       start: null
       end: null
@@ -1603,13 +1575,9 @@ No pre-Broadway engagement recorded.
 | Unnamed role | Vince Baggetta |
 | Unnamed role | Carmen Alvarez |
 | Unnamed role | Carmine Terra |
-| Unnamed role | Al De Sio |
 | Unnamed role | Alan Johnson |
 | Unnamed role | Albert M Ottenheimer |
-| Unnamed role | Eddie Roll |
 | Unnamed role | Eliot Feld |
-| Unnamed role | George Marcy |
-| Unnamed role | Hank Brunjes |
 | Unnamed role | Leila Martin |
 | Unnamed role | Muriel Bentley |
 | Unnamed role | Devra Korwin |

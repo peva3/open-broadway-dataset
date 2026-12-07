@@ -67,13 +67,6 @@ people:
       end: null
       note: null
     - character: "Ensemble/Other Roles"
-      performer: "Clifford Fearl"
-      person_id: "19076"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
       performer: "Cynthia Meryl"
       person_id: "20221"
       billing: null
@@ -83,13 +76,6 @@ people:
     - character: "Dancing Ensemble"
       performer: "\"ii\" David Evans"
       person_id: "21714"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dancing Ensemble"
-      performer: "Debra Lyman"
-      person_id: "22736"
       billing: null
       start: null
       end: null
@@ -104,13 +90,6 @@ people:
     - character: "Mrs. Eynsford-Hill"
       performer: "Eleanor Phelps"
       person_id: "29131"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Ernie Pysher"
-      person_id: "31650"
       billing: null
       start: null
       end: null
@@ -136,20 +115,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Chauffeur"
-      performer: "Jack Karcher"
-      person_id: "50367"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Jack Starkey"
-      person_id: "50679"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble/Other Roles"
       performer: "Jeremy Blanton"
       person_id: "54712"
@@ -160,48 +125,6 @@ people:
     - character: "Freddy Eynsford-Hill"
       performer: "Jerry Lanning"
       person_id: "54962"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Harry"
-      performer: "John Clarkson"
-      person_id: "57130"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Queen of Transylvania"
-      performer: "Karen Gibson"
-      person_id: "61782"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Singing Ensemble"
-      performer: "Kevin Lane Dearinger"
-      person_id: "63661"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "First Cockney"
-      performer: "Kevin Marcum"
-      person_id: "63670"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Servant"
-      performer: "Lynn Fitzpatrick"
-      person_id: "70431"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Lady Boxington"
-      performer: "Margaretta Warwick"
-      person_id: "72742"
       billing: null
       start: null
       end: null
@@ -248,13 +171,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ambassador"
-      performer: "Richard Neilson"
-      person_id: "93004"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Dancing Ensemble"
       performer: "Rick Schneider"
       person_id: "93355"
@@ -276,58 +192,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Sonja Anderson"
-      person_id: "100550"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Sonja Stuart"
-      person_id: "100554"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Singing Ensemble"
-      performer: "Stan Page"
-      person_id: "100800"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dancing Ensemble"
-      performer: "Stan Picus"
-      person_id: "100802"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Mrs. Pearce"
       performer: "Sylvia O'Brien"
       person_id: "102701"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dancing Ensemble"
-      performer: "Timothy Smith"
-      person_id: "105104"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Servant"
-      performer: "Vickie Patik"
-      person_id: "107116"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Flunkey"
-      performer: "William James"
-      person_id: "110947"
       billing: null
       start: null
       end: null
@@ -1044,23 +911,18 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Alfred P. Doolittle | George Rose |
-| Ambassador | Richard Neilson |
 | Ambassador; Jamie | Richard Neilson |
 | Busker; Dancing Ensemble | Stan Picus |
 | Busker; Dancing Ensemble | Debra Lyman |
 | Busker; Dancing Ensemble | Ernie Pysher |
 | Butler; Second Bartender; Singing Ensemble | Clifford Fearl |
-| Chauffeur | Jack Karcher |
 | Chauffeur; Dancing Ensemble | Jack Karcher |
 | Colonel Pickering | Robert Coote |
 | Constable; Dancing Ensemble | Timothy Smith |
-| Dancing Ensemble | Stan Picus |
-| Dancing Ensemble | Timothy Smith |
 | Dancing Ensemble | Bonnie Walker |
 | Dancing Ensemble | Catherine Rice |
 | Dancing Ensemble | David Evans |
 | Dancing Ensemble | "ii" David Evans |
-| Dancing Ensemble | Debra Lyman |
 | Dancing Ensemble | Gina Ramsel |
 | Dancing Ensemble | Jeremy Blanton |
 | Dancing Ensemble | Mari McMinn |
@@ -1073,48 +935,34 @@ No pre-Broadway engagement recorded.
 | Dancing Ensemble; Flower Girl | Drusilla Ross |
 | Dancing Ensemble; Mrs. Higgins' Maid | Sonja Stuart |
 | Eliza Doolittle | Christine Andreas |
-| Ensemble/Other Roles | Sonja Anderson |
-| Ensemble/Other Roles | Sonja Stuart |
 | Ensemble/Other Roles | Bonnie Walker |
 | Ensemble/Other Roles | Catherine Rice |
-| Ensemble/Other Roles | Clifford Fearl |
 | Ensemble/Other Roles | Cynthia Meryl |
 | Ensemble/Other Roles | Dru Alexandrine |
-| Ensemble/Other Roles | Ernie Pysher |
-| Ensemble/Other Roles | Jack Starkey |
 | Ensemble/Other Roles | Jeremy Blanton |
 | Ensemble/Other Roles | Mari McMinn |
 | Ensemble/Other Roles | Richard Maxon |
 | Ensemble/Other Roles | Sally Benoit |
 | First Bartender; Footman; Servant; Singing Ensemble | Kevin Lane Dearinger |
-| First Cockney | Kevin Marcum |
 | First Cockney; Singing Ensemble | Kevin Marcum |
-| Flunkey | William James |
 | Flunkey; Singing Ensemble; Third Cockney | William James |
 | Footman; Fourth Cockney; Singing Ensemble | Stan Page |
 | Freddy Eynsford-Hill | Jerry Lanning |
-| Harry | John Clarkson |
 | Harry; Lord Boxington; Zoltan Karpathy | John Clarkson |
 | Henry Higgins | Ian Richardson |
 | Henry Higgins | Patrick Horgan |
-| Lady Boxington | Margaretta Warwick |
 | Lady Boxington; Mrs. Hopkins | Margaretta Warwick |
 | Mrs. Eynsford-Hill | Eleanor Phelps |
 | Mrs. Higgins | Brenda Forbes |
 | Mrs. Pearce | Sylvia O'Brien |
 | Performer | Nancy Dussault |
-| Queen of Transylvania | Karen Gibson |
 | Queen of Transylvania; Servant; Singing Ensemble | Karen Gibson |
 | Second Cockney; Singing Ensemble | Jack Starkey |
-| Servant | Vickie Patik |
-| Servant | Lynn Fitzpatrick |
 | Servant; Singing Ensemble | Sonja Anderson |
 | Servant; Singing Ensemble | Vickie Patik |
 | Servant; Singing Ensemble | Lynn Fitzpatrick |
-| Singing Ensemble | Stan Page |
 | Singing Ensemble | Cynthia Meryl |
 | Singing Ensemble | Alyson Bristol |
-| Singing Ensemble | Kevin Lane Dearinger |
 | Zoltan Karpathy | Ian Sullivan |
 
 Roles are alphabetical; the source does not preserve billing order.

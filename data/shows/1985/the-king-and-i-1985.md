@@ -178,13 +178,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Eliza"
-      performer: "Kathy Lee Brynner"
-      person_id: "62724"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Princesses & Princes"
       performer: "Lisa Chui"
       person_id: "67968"
@@ -251,13 +244,6 @@ people:
     - character: "Princesses & Princes"
       performer: "Michelle Nigalan"
       person_id: "79440"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Fan Dancer"
-      performer: "Patricia Weber"
-      person_id: "87121"
       billing: null
       start: null
       end: null
@@ -1139,7 +1125,6 @@ No pre-Broadway engagement recorded.
 | Angel; Fan Dancer | Patricia Weber |
 | Anna Leonowens | Mary Beth Peil |
 | Captain Orton | Burt Edwards |
-| Eliza | Kathy Lee Brynner |
 | Eliza; Lead Royal Dancer | Kathy Lee Brynner |
 | Ensemble | Stanley Earl Harrison |
 | Ensemble | Steven Tom |
@@ -1173,7 +1158,6 @@ No pre-Broadway engagement recorded.
 | Ensemble | Ron Stefan |
 | Ensemble | Jamie Chung |
 | Ensemble | Jennifer Wen |
-| Fan Dancer | Patricia Weber |
 | King Simon (ballet) | Rebecca West |
 | Lady Thiang | Irma Estel LaGuerre |
 | Little Eva (ballet) | Evelina Deocares |

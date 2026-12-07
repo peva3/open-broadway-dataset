@@ -65,13 +65,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Julia"
-      performer: "Nancy Walker"
-      person_id: "83611"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Celia Coplestone"
       performer: "Patricia Conolly"
       person_id: "86953"
@@ -276,7 +269,6 @@ No pre-Broadway engagement recorded.
 | An Unidentified Guest (later, Sir Henry Harcourt-Reilly) | Sydney Walker |
 | Celia Coplestone | Patricia Conolly |
 | Edward Chamberlayne | Brian Bedford |
-| Julia | Nancy Walker |
 | Julia (Mrs. Shuttlethwaite) | Nancy Walker |
 | Lavinia Chamberlayne | Frances Sternhagen |
 | Peter Quilpe | Ralph Williams |

@@ -49,13 +49,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Father Alexandrios"
-      performer: "Bill Carmichael"
-      person_id: "11074"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble"
       performer: "Brent Black"
       person_id: "12753"
@@ -6738,7 +6731,6 @@ No pre-Broadway engagement recorded.
 | Ensemble | Peter Matthew Smith |
 | Ensemble | Robin Baxter |
 | Ensemble; Father Alexandrios | Bill Carmichael |
-| Father Alexandrios | Bill Carmichael |
 | Harry Bright | Dean Nolen |
 | Lisa | Tonya Doran |
 | Pepper | Mark Price |

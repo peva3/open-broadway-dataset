@@ -37,13 +37,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Performer"
-      performer: "Cherene Snow"
-      person_id: "17465"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Big Daddy"
       performer: "CiarÃ¡n Hinds"
       person_id: "18248"
@@ -72,13 +65,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Performer"
-      performer: "Lance Roberts"
-      person_id: "64562"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Gooper"
       performer: "Michael Park"
       person_id: "79046"
@@ -93,23 +79,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Performer"
-      performer: "Tanya Birl"
-      person_id: "103057"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Reverend Tooker"
       performer: "Vin Knight"
       person_id: "107370"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Will Cobbs"
-      person_id: "109937"
       billing: null
       start: null
       end: null
@@ -727,11 +699,7 @@ No pre-Broadway engagement recorded.
 | Mae | Emily Bergl |
 | Maggie | Scarlett Johansson |
 | Margaret | Scarlett Johansson |
-| Performer | Tanya Birl |
-| Performer | Will Cobbs |
-| Performer | Cherene Snow |
 | Performer | Jordan Dean |
-| Performer | Lance Roberts |
 | Polly | Laurel Griggs |
 | Reverend Tooker | Vin Knight |
 | Sonny | George Porteous |

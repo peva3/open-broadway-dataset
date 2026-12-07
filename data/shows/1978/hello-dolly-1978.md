@@ -52,13 +52,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble"
-      performer: "Bill Bateman"
-      person_id: "11036"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Swing Dancer"
       performer: "Bubba Rambo"
       person_id: "13350"
@@ -69,13 +62,6 @@ people:
     - character: "Mrs. Dolly Gallagher Levi"
       performer: "Carol Channing"
       person_id: "14687"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Horse"
-      performer: "Carole Banninger"
-      person_id: "14855"
       billing: null
       start: null
       end: null
@@ -104,13 +90,6 @@ people:
     - character: "Ensemble/Other Roles"
       performer: "Deborah Moldow"
       person_id: "22704"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Debra Pigliavento"
-      person_id: "22744"
       billing: null
       start: null
       end: null
@@ -206,13 +185,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble"
-      performer: "Marilyn Hudgins"
-      person_id: "73845"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble/Other Roles"
       performer: "Mark Waldrop"
       person_id: "74833"
@@ -230,13 +202,6 @@ people:
     - character: "Ernestina"
       performer: "P J Nelson"
       person_id: "86464"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Randolph Riscol"
-      person_id: "91334"
       billing: null
       start: null
       end: null
@@ -815,12 +780,10 @@ No pre-Broadway engagement recorded.
 | Court Clerk; Ensemble | Randolph Riscol |
 | Ensemble | Theresa Rakov |
 | Ensemble | Tom Garrett |
-| Ensemble | Bill Bateman |
 | Ensemble | Charles Goeddertz |
 | Ensemble | Charlie Goeddertz |
 | Ensemble | David Evans |
 | Ensemble | Deborah Moldow |
-| Ensemble | Debra Pigliavento |
 | Ensemble | Diane Abrams |
 | Ensemble | Don Edward Detrick |
 | Ensemble | Alex MacKay |
@@ -830,10 +793,8 @@ No pre-Broadway engagement recorded.
 | Ensemble | Janyce Nyman |
 | Ensemble | JoEla Flood |
 | Ensemble | Kyle Cittadin |
-| Ensemble | Marilyn Hudgins |
 | Ensemble | Mark Waldrop |
 | Ensemble | Barbara Ann Thompson |
-| Ensemble | Randolph Riscol |
 | Ensemble | Randy Morgan |
 | Ensemble | Richard Ammon |
 | Ensemble | Richard Dodd |
@@ -856,7 +817,6 @@ No pre-Broadway engagement recorded.
 | Ermengarde | K T Baumann |
 | Ernestina | P J Nelson |
 | Horace Vandergelder | Eddie Bracken |
-| Horse | Carole Banninger |
 | Irene Molloy | Florence Lacey |
 | Minnie Fay | Alexandra Korey |
 | Minnie Fay | Alix Korey |

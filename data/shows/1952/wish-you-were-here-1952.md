@@ -415,13 +415,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "The New Girl"
-      performer: "Florence Henderson"
-      person_id: "34079"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Pinky Harris"
       performer: "Valia Valentinoff"
       person_id: "106649"
@@ -1139,7 +1132,6 @@ No pre-Broadway engagement recorded.
 | Teddy Stern | Patricia Marand |
 | The Acrobat | Steve Wiland |
 | The Girl Diver | Beverly Weston |
-| The New Girl | Florence Henderson |
 | Wilma | Rain Winslow |
 
 Roles are alphabetical; the source does not preserve billing order.

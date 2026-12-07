@@ -121,13 +121,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Queen of Hearts"
-      performer: "Karen Mason"
-      person_id: "61814"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble"
       performer: "Kate Loprest"
       person_id: "62074"
@@ -229,20 +222,6 @@ people:
     - character: "Edwina; The Queen of Hearts"
       performer: "Karen Mason"
       person_id: "61814"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "The Mad Hatter"
-      performer: "Kate Shindle"
-      person_id: "62127"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "The White Rabbit"
-      performer: "Edward Staudenmayer"
-      person_id: "28310"
       billing: null
       start: null
       end: null
@@ -1071,9 +1050,6 @@ No pre-Broadway engagement recorded.
 | Mad Hatter | Kate Shindle |
 | Morris | Danny Stiles |
 | Morris the March Hare | Danny Stiles |
-| Queen of Hearts | Karen Mason |
-| The Mad Hatter | Kate Shindle |
-| The White Rabbit | Edward Staudenmayer |
 | White Rabbit | Edward Staudenmayer |
 
 Roles are alphabetical; the source does not preserve billing order.

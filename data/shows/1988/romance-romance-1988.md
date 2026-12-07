@@ -30,20 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Monica"
-      performer: "Alison Fraser"
-      person_id: "3592"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Deborah Graham"
-      person_id: "22682"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Barb"
       performer: "Jana Robbins"
       person_id: "52445"
@@ -51,23 +37,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Lenny"
-      performer: "Robert Hoshour"
-      person_id: "94265"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Alfred Von Wilmers"
       performer: "Sal Viviano"
       person_id: "97838"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Sam"
-      performer: "Scott Bakula"
-      person_id: "98929"
       billing: null
       start: null
       end: null
@@ -723,10 +695,6 @@ No pre-Broadway engagement recorded.
 | Alfred Von Wilmers; Sam | Scott Bakula |
 | Barb | Jana Robbins |
 | Josefine Weninger; Monica | Alison Fraser |
-| Lenny | Robert Hoshour |
-| Monica | Alison Fraser |
-| Performer | Deborah Graham |
-| Sam | Scott Bakula |
 | Unnamed role | Barry Williams |
 
 Roles are alphabetical; the source does not preserve billing order.

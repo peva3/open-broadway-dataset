@@ -30,27 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Dishwasher"
-      performer: "Aaron Ramey"
-      person_id: "496"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dishwasher"
-      performer: "Aldrin Gonzalez"
-      person_id: "2376"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Alisa Klein"
-      person_id: "3576"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble/Other Roles"
       performer: "Amy Heggins"
       person_id: "4373"
@@ -72,44 +51,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Dishwasher"
-      performer: "Brandon Sean Wardell"
-      person_id: "12671"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble"
       performer: "Brandon Wardell"
       person_id: "12676"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Speed Tappist"
-      performer: "Casey Nicholaw"
-      person_id: "15244"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Catherine Brunell"
-      person_id: "15319"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "One of Muzzy's Boys"
-      performer: "Dan LoBuono"
-      person_id: "20687"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Darren Lee"
-      person_id: "21328"
       billing: null
       start: null
       end: null
@@ -135,13 +79,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Gregg Goodbrod"
-      person_id: "41935"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Mrs. Meers"
       performer: "Harriet Harris"
       person_id: "43544"
@@ -152,48 +89,6 @@ people:
     - character: "Performer"
       performer: "JP Christensen"
       person_id: "49967"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Rita"
-      performer: "Jessica Grové"
-      person_id: "55163"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "JoAnn M Hunter"
-      person_id: "55798"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "One of Muzzy's Boys"
-      performer: "John MacInnis"
-      person_id: "58035"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ethel Peas"
-      performer: "Joyce Chittick"
-      person_id: "60497"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Julie Connors"
-      person_id: "61156"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Daphne"
-      performer: "Kate Baldwin"
-      person_id: "61985"
       billing: null
       start: null
       end: null
@@ -219,23 +114,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Megan Sikora"
-      person_id: "77974"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Performer"
       performer: "Melissa Bell Chait"
       person_id: "78089"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "George Gershwin"
-      performer: "Noah Racey"
-      person_id: "85061"
       billing: null
       start: null
       end: null
@@ -275,13 +156,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble/Other Roles"
-      performer: "T+Oliver Reid"
-      person_id: "102823"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Unnamed role"
       performer: "Susan Egan"
       person_id: "102079"
@@ -299,13 +173,6 @@ people:
     - character: "Unnamed role"
       performer: "Teresa Burrell"
       person_id: "103435"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Harriet Harris"
-      person_id: "43544"
       billing: null
       start: null
       end: null
@@ -346,13 +213,6 @@ people:
       end: null
       note: null
     - character: "Unnamed role"
-      performer: "Marc Kudisch"
-      person_id: "72019"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
       performer: "Christopher Sieber"
       person_id: "18151"
       billing: null
@@ -369,13 +229,6 @@ people:
     - character: "Unnamed role"
       performer: "Richard Roland"
       person_id: "93095"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Jessica Grové"
-      person_id: "55163"
       billing: null
       start: null
       end: null
@@ -2742,29 +2595,17 @@ No pre-Broadway engagement recorded.
 | Bun Foo | Francis Jue |
 | Ching Ho | Ken Leung |
 | Cora; Ensemble; Mathilde | Catherine Brunell |
-| Daphne | Kate Baldwin |
 | Daphne; Ensemble; Lucille | Kate Baldwin |
 | Dexter; Ensemble; Officer; Speed Tappist | Casey Nicholaw |
-| Dishwasher | Brandon Sean Wardell |
-| Dishwasher | Aldrin Gonzalez |
-| Dishwasher | Aaron Ramey |
 | Dishwasher; Ensemble | Aldrin Gonzalez |
 | Dishwasher; Ensemble; Kenneth | Brandon Sean Wardell |
 | Dishwasher; Ensemble; Rodney | Aaron Ramey |
 | Dorothy Parker; Ensemble | Julie Connors |
 | Ensemble | Brandon Wardell |
-| Ensemble | Catherine Brunell |
-| Ensemble | Darren Lee |
 | Ensemble | David Eggers |
 | Ensemble | Amy Heggins |
-| Ensemble | Julie Connors |
 | Ensemble | Roxane Barlow |
-| Ensemble/Other Roles | T+Oliver Reid |
-| Ensemble/Other Roles | Alisa Klein |
-| Ensemble/Other Roles | Gregg Goodbrod |
 | Ensemble/Other Roles | Amy Heggins |
-| Ensemble/Other Roles | JoAnn M Hunter |
-| Ensemble/Other Roles | Megan Sikora |
 | Ensemble/Other Roles | Roxane Barlow |
 | Ensemble; Ethel Peas | Joyce Chittick |
 | Ensemble; George Gershwin; One of Muzzy's Boys; Speed Tappist | Noah Racey |
@@ -2776,8 +2617,6 @@ No pre-Broadway engagement recorded.
 | Ensemble; One of Muzzy's Boys | Gregg Goodbrod |
 | Ensemble; One of Muzzy's Boys | John MacInnis |
 | Ensemble; Ruth | Megan Sikora |
-| Ethel Peas | Joyce Chittick |
-| George Gershwin | Noah Racey |
 | Jimmy Smith | Gavin Creel |
 | Millie Dillmount | Sutton Foster |
 | Miss Dorothy Brown | Angela Christian |
@@ -2786,14 +2625,10 @@ No pre-Broadway engagement recorded.
 | Mrs. Meers | Harriet Harris |
 | Mrs. Meers | Sharon Scruggs |
 | Muzzy Van Hossmere | Sheryl Lee Ralph |
-| One of Muzzy's Boys | Dan LoBuono |
-| One of Muzzy's Boys | John MacInnis |
 | Performer | Susan Haefner |
 | Performer | JP Christensen |
 | Performer | Matt Lashey |
 | Performer | Melissa Bell Chait |
-| Rita | Jessica Grové |
-| Speed Tappist | Casey Nicholaw |
 | Unnamed role | Susan Egan |
 | Unnamed role | Teresa Burrell |
 | Unnamed role | Candy Buckley |
@@ -2801,12 +2636,9 @@ No pre-Broadway engagement recorded.
 | Unnamed role | Christopher Sieber |
 | Unnamed role | Delta Burke |
 | Unnamed role | Dixie Carter |
-| Unnamed role | Harriet Harris |
-| Unnamed role | Jessica Grové |
 | Unnamed role | Kevin Earley |
 | Unnamed role | Leslie Uggams |
 | Unnamed role | Liz McCartney |
-| Unnamed role | Marc Kudisch |
 | Unnamed role | Ben Davis |
 | Unnamed role | Richard Roland |
 | Unnamed role | Dave Rhee |

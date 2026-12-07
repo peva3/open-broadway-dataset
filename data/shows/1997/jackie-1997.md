@@ -30,51 +30,9 @@ venues:
   tours: []
 people:
   cast:
-    - character: "A Chorus"
-      performer: "Bill Camp"
-      person_id: "11069"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Monty"
-      performer: "Derek Smith"
-      person_id: "23130"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Pat Kennedy"
-      performer: "Gretchen Egolf"
-      person_id: "42067"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Teddy Kennedy"
       performer: "Kent Adams"
       person_id: "63518"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Marilyn Monroe"
-      performer: "Kristine Nielsen"
-      person_id: "64183"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Secret Service"
-      performer: "Linda Marie Larson"
-      person_id: "67788"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Zapruder's Secretary"
-      performer: "Lisa Emery"
-      person_id: "67980"
       billing: null
       start: null
       end: null
@@ -89,27 +47,6 @@ people:
     - character: "Jacqueline Kennedy"
       performer: "Margaret Colin"
       person_id: "72346"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Secret Service"
-      performer: "Sam Catlin"
-      person_id: "98052"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Joe Kennedy"
-      performer: "Thomas Derrah"
-      person_id: "104429"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "John Fitzgerald Kennedy"
-      performer: "Victor Slezak"
-      person_id: "107241"
       billing: null
       start: null
       end: null
@@ -724,7 +661,6 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| A Chorus | Bill Camp |
 | A Chorus; Abraham Zapruder; American, French citizens, Greeks, appliances and furniture; Black Jack Bouvier; Frank Sinatra; Jean Kennedy; John Husted; Monty; Oleg Cassini; Richard Nixon | Derek Smith |
 | A Chorus; American, French citizens, Greeks, appliances and furniture; Biff Hutchinson III; Bjorn; Bobby Kennedy; Hugh Auchincloss | Bill Camp |
 | American, French citizens, Greeks, appliances and furniture; Aristotle Onassis; Calvin; Charles Bartlett; Charles Collingwood, CBS News; Joe Kennedy; Mur Doch; Teddy Kennedy; Truman Capote; Ward Johnson | Thomas Derrah |
@@ -736,15 +672,7 @@ No pre-Broadway engagement recorded.
 | American, French citizens, Greeks, appliances and furniture; Secret Service | Linda Marie Larson |
 | Christina Onassis | Maggie Moore |
 | Jacqueline Kennedy | Margaret Colin |
-| Joe Kennedy | Thomas Derrah |
-| John Fitzgerald Kennedy | Victor Slezak |
-| Marilyn Monroe | Kristine Nielsen |
-| Monty | Derek Smith |
-| Pat Kennedy | Gretchen Egolf |
-| Secret Service | Linda Marie Larson |
-| Secret Service | Sam Catlin |
 | Teddy Kennedy | Kent Adams |
-| Zapruder's Secretary | Lisa Emery |
 
 Roles are alphabetical; the source does not preserve billing order.
 

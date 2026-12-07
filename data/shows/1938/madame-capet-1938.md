@@ -58,13 +58,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Count de la Marck"
-      performer: "Bram Nossen"
-      person_id: "12631"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Sylvia"
       performer: "Carol Evans"
       person_id: "14714"
@@ -142,20 +135,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Count de la Tour du Pin"
-      performer: "Frederic Tozere"
-      person_id: "36840"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Fouquier-Tinville"
-      performer: "George Baxter"
-      person_id: "38355"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Mirabeau"
       performer: "George Coulouris"
       person_id: "38546"
@@ -166,13 +145,6 @@ people:
     - character: "Count de Mercy"
       performer: "Harold Gould"
       person_id: "43290"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Another Guard"
-      performer: "Harvey Welch"
-      person_id: "44607"
       billing: null
       start: null
       end: null
@@ -212,44 +184,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "The Duchesse de Polignac"
-      performer: "Mary Michael"
-      person_id: "76114"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Madame Brunier"
-      performer: "Merle Maddern"
-      person_id: "78269"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Guard"
-      performer: "Nelson Welch"
-      person_id: "84407"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "A Third Court Lady"
       performer: "Phyllis Holden"
       person_id: "90054"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Count de Vaudreuil"
-      performer: "Staats Cotsworth"
-      person_id: "100737"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Another Deputy"
-      performer: "W J Hackett"
-      person_id: "108492"
       billing: null
       start: null
       end: null
@@ -264,13 +201,6 @@ people:
     - character: "Count Axel de Fersen"
       performer: "William Post"
       person_id: "111328"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Guard"
-      performer: "William Webb Sanders"
-      person_id: "111690"
       billing: null
       start: null
       end: null
@@ -557,9 +487,7 @@ No pre-Broadway engagement recorded.
 | A Third Court Lady | Phyllis Holden |
 | Another Bailiff; Another Guard; Lackey | Harvey Welch |
 | Another Court Lady; Madame Brunier | Merle Maddern |
-| Another Deputy | W J Hackett |
 | Another Deputy; Another Guard; Guard | W J Hackett |
-| Another Guard | Harvey Welch |
 | Another Lackey | Fred Rendulic |
 | Another Market Woman | Diane de Brett |
 | Augeard; Guard | Nelson Welch |
@@ -568,21 +496,14 @@ No pre-Broadway engagement recorded.
 | Bault | Craig Williams |
 | Chauveau-Lagarde; Count de Vaudreuil | Staats Cotsworth |
 | Count Axel de Fersen | William Post |
-| Count de la Marck | Bram Nossen |
-| Count de la Tour du Pin | Frederic Tozere |
 | Count de la Tour du Pin; Joseph II, Emperor of Austria | Frederic Tozere |
 | Count de Mercy | Harold Gould |
-| Count de Vaudreuil | Staats Cotsworth |
 | Fabricus; Guard; Sanson, The Executioner | William Webb Sanders |
 | Fanette | Barbara C Brown |
-| Fouquier-Tinville | George Baxter |
-| Guard | William Webb Sanders |
-| Guard | Nelson Welch |
 | Herman | José Ruben |
 | Lamorliere | Earle Mitchell |
 | Leonard | Le Roi Operti |
 | Leonard | LeRoi Operti |
-| Madame Brunier | Merle Maddern |
 | Madame de Misery | Alice John |
 | Madame Elizabeth | Marion Evensen |
 | Madame Elizabeth | Marion Evenson |
@@ -596,7 +517,6 @@ No pre-Broadway engagement recorded.
 | Simon | Louis Veda Quince |
 | Sylvia | Carol Evans |
 | The Dauphin | Warren Miller |
-| The Duchesse de Polignac | Mary Michael |
 | The Little Dauphin | Diana Donnenwirth |
 | Young Marie-Therese | Helen Renee |
 

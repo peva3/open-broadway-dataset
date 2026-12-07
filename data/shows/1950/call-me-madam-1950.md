@@ -58,13 +58,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Principal Dancer"
-      performer: "Arthur Partington"
-      person_id: "7227"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble/Other Roles"
       performer: "Barbara Heath"
       person_id: "8249"
@@ -156,13 +149,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Jeanne Bal"
-      person_id: "53930"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Singer"
       performer: "John Sheehan"
       person_id: "58544"
@@ -191,23 +177,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "A Maid"
-      performer: "Lily Paget"
-      person_id: "67665"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble/Other Roles"
       performer: "Lydia Fredericks"
       person_id: "70294"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Muriel Bentley"
-      person_id: "82896"
       billing: null
       start: null
       end: null
@@ -229,27 +201,6 @@ people:
     - character: "Ensemble/Other Roles"
       performer: "Noella Peloquin"
       person_id: "85122"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Principal Dancer"
-      performer: "Norma Kaiser"
-      person_id: "85306"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Ollie Engebretson"
-      person_id: "86035"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Supreme Court Justice"
-      performer: "Owen Coll"
-      person_id: "86396"
       billing: null
       start: null
       end: null
@@ -346,22 +297,8 @@ people:
       end: null
       note: null
     - character: "Ensemble/Other Roles"
-      performer: "Stowe Phelps"
-      person_id: "101789"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
       performer: "Tom Reider"
       person_id: "105575"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Tommy Rall"
-      person_id: "105762"
       billing: null
       start: null
       end: null
@@ -376,20 +313,6 @@ people:
     - character: "Ensemble/Other Roles"
       performer: "Virginia Le Roy"
       person_id: "107932"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "William David"
-      person_id: "110474"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "William Hail"
-      person_id: "110786"
       billing: null
       start: null
       end: null
@@ -1465,7 +1388,6 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | "Potato Bug" | Ollie Engebretson |
 | "Potato Bug" | Richard Fjellman |
-| A Maid | Lily Paget |
 | A Maid; Singer | Lily Paget |
 | Butler; Singer | William Hail |
 | Clerk | Stowe Phelps |
@@ -1490,25 +1412,18 @@ No pre-Broadway engagement recorded.
 | Dancer | Shellie Farrell |
 | Dancer; Principal Dancer | Arthur Partington |
 | Dancer; Principal Dancer | Norma Kaiser |
-| Ensemble/Other Roles | Stowe Phelps |
 | Ensemble/Other Roles | Tom Reider |
-| Ensemble/Other Roles | Tommy Rall |
 | Ensemble/Other Roles | Virginia Le Roy |
-| Ensemble/Other Roles | William David |
-| Ensemble/Other Roles | William Hail |
 | Ensemble/Other Roles | Albert Linville |
 | Ensemble/Other Roles | Estelle Gardner |
 | Ensemble/Other Roles | Fred Hearn |
 | Ensemble/Other Roles | Allan Knolls |
 | Ensemble/Other Roles | Helene Whitney |
-| Ensemble/Other Roles | Jeanne Bal |
 | Ensemble/Other Roles | Kenneth Le Roy |
 | Ensemble/Other Roles | Lydia Fredericks |
 | Ensemble/Other Roles | Barbara Heath |
-| Ensemble/Other Roles | Muriel Bentley |
 | Ensemble/Other Roles | Nathaniel Frey |
 | Ensemble/Other Roles | Noella Peloquin |
-| Ensemble/Other Roles | Ollie Engebretson |
 | Ensemble/Other Roles | Patricia Hammerlee |
 | Ensemble/Other Roles | Rae Abruzzo |
 | Ensemble/Other Roles | Ralph Linn |
@@ -1522,9 +1437,7 @@ No pre-Broadway engagement recorded.
 | Pemberton Maxwell | Alan Hewitt |
 | Princess Maria | Galina Talva |
 | Principal Dancer | Tommy Rall |
-| Principal Dancer | Arthur Partington |
 | Principal Dancer | Muriel Bentley |
-| Principal Dancer | Norma Kaiser |
 | Sebastian Sebastian | Henry Lascoe |
 | Secretary to Mrs. Adams; Singer | Jeanne Bal |
 | Senator Brockbank | Jay Velie |
@@ -1547,7 +1460,6 @@ No pre-Broadway engagement recorded.
 | Singer | Raymond Stephens |
 | Singer | Robert Penn |
 | Singer | Ruth McVayne |
-| Supreme Court Justice | Owen Coll |
 | The Secretary of State | Geoffrey Lumb |
 
 Roles are alphabetical; the source does not preserve billing order.

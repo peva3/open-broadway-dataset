@@ -30,27 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Performer"
-      performer: "Alex Dreier"
-      person_id: "2475"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Gabriel Sloyer"
-      person_id: "37448"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Jake Silbermann"
-      person_id: "51104"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Jeff"
       performer: "Jeremy Shamos"
       person_id: "54754"
@@ -68,13 +47,6 @@ people:
     - character: "Faye"
       performer: "Judith Light"
       person_id: "60713"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Lauren Blumenfeld"
-      person_id: "65061"
       billing: null
       start: null
       end: null
@@ -737,10 +709,6 @@ No pre-Broadway engagement recorded.
 | Jeff | Jeremy Shamos |
 | Julie | Jessica Hecht |
 | Mort | Mark Blum |
-| Performer | Alex Dreier |
-| Performer | Gabriel Sloyer |
-| Performer | Jake Silbermann |
-| Performer | Lauren Blumenfeld |
 | Scotty/Tim | Jake Silbermann |
 | Shelley | Lauren Blumenfeld |
 | Timmy | Alex Dreier |

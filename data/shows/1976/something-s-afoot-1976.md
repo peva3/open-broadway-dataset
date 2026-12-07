@@ -44,13 +44,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Performer"
-      performer: "Gary Beach"
-      person_id: "37674"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Col. Gillweather"
       performer: "Gary Gage"
       person_id: "37697"
@@ -61,13 +54,6 @@ people:
     - character: "Dr. Grayburn"
       performer: "Jack Schmidt"
       person_id: "50636"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Liz Sheridan"
-      person_id: "68144"
       billing: null
       start: null
       end: null
@@ -107,23 +93,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Performer"
-      performer: "Sel Vitella"
-      person_id: "99215"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Miss Tweed"
       performer: "Tessie O'Shea"
       person_id: "103614"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Willard Beckham"
-      person_id: "110079"
       billing: null
       start: null
       end: null
@@ -519,10 +491,6 @@ No pre-Broadway engagement recorded.
 | Miss Tweed | Tessie O'Shea |
 | Miss Tweed | Lu Leonard |
 | Nigel Rancour | Gary Beach |
-| Performer | Willard Beckham |
-| Performer | Gary Beach |
-| Performer | Liz Sheridan |
-| Performer | Sel Vitella |
 
 Roles are alphabetical; the source does not preserve billing order.
 

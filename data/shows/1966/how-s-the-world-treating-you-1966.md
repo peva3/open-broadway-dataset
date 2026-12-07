@@ -31,50 +31,8 @@ venues:
 people:
   cast:
     - character: "Performer"
-      performer: "Denise Huot"
-      person_id: "22968"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "James Bolam"
-      person_id: "51230"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "John Tillinger"
-      person_id: "58682"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
       performer: "Margaret Braidwood"
       person_id: "72310"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Margaret Linn"
-      person_id: "72530"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Patricia Routledge"
-      person_id: "87108"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Peter Bayliss"
-      person_id: "89017"
       billing: null
       start: null
       end: null
@@ -345,13 +303,7 @@ No pre-Broadway engagement recorded.
 | Mr. Cross; Mr. Scace; The Colonel | Peter Bayliss |
 | Nell; Rover; Violet | Patricia Routledge |
 | Performer | Veronica Castang |
-| Performer | Denise Huot |
-| Performer | James Bolam |
-| Performer | John Tillinger |
 | Performer | Margaret Braidwood |
-| Performer | Margaret Linn |
-| Performer | Patricia Routledge |
-| Performer | Peter Bayliss |
 | Performer | Russell Horton |
 
 Roles are alphabetical; the source does not preserve billing order.

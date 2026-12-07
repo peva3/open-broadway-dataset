@@ -170,13 +170,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Sgt. Day"
-      performer: "Larry Johns"
-      person_id: "64730"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Colonel Tompkins"
       performer: "Lee Malbourne"
       person_id: "65661"
@@ -496,7 +489,6 @@ No pre-Broadway engagement recorded.
 | Michael O'Laughlin | Bill Reynolds |
 | Reverdy Johnson | Kent Smith |
 | Samuel Arnold; Sgt. Day | Larry Johns |
-| Sgt. Day | Larry Johns |
 | Soldier | Clyde Cook |
 | Soldier | Michael Roane |
 | Special Provost Marshal | Thomas Daly |

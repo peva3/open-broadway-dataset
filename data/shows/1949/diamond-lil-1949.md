@@ -380,13 +380,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "cop"
-      performer: "F Ben Miller"
-      person_id: "33140"
-      billing: null
-      start: null
-      end: null
-      note: null
   understudies: []
   swings: []
   standbys: []
@@ -560,7 +553,6 @@ No pre-Broadway engagement recorded.
 | Charlie | Peter Chan |
 | Chick Clark | Jeff Morrow |
 | Cop | F Ben Miller |
-| cop | F Ben Miller |
 | Diamond Lil | Mae West |
 | Doheny | Ralph Chambers |
 | Ensemble | William H Miller |

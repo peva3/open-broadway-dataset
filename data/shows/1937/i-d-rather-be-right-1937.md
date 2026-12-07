@@ -30,23 +30,9 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Performer"
-      performer: "Al Atkins"
-      person_id: "1533"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Phil Barker"
       performer: "Austin Marshall"
       person_id: "7790"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dancing Girl"
-      performer: "Austra Neiman"
-      person_id: "7812"
       billing: null
       start: null
       end: null
@@ -93,44 +79,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Performer"
-      performer: "Charles McLoughlin"
-      person_id: "16731"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dancing Girl"
-      performer: "Clarise Sitomer"
-      person_id: "18696"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "David Allman"
-      person_id: "21490"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dancing Boy"
-      performer: "Donald C Carter"
-      person_id: "24191"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Dancing Girl"
       performer: "Dorothy Waller"
       person_id: "25467"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Best Man"
-      performer: "Edward Harrington"
-      person_id: "27953"
       billing: null
       start: null
       end: null
@@ -159,20 +110,6 @@ people:
     - character: "Sistie"
       performer: "Evelyn Mills"
       person_id: "32956"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Florenz Ames"
-      person_id: "34329"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dancing Boy"
-      performer: "Fred Nay"
-      person_id: "36568"
       billing: null
       start: null
       end: null
@@ -219,13 +156,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "The Minstrel"
-      performer: "Jack Barnes"
-      person_id: "50063"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Singing Boy"
       performer: "Jack Kearney"
       person_id: "50371"
@@ -240,23 +170,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Performer"
-      performer: "Jack Mills"
-      person_id: "50506"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Acrobat"
       performer: "Jack Reynolds"
       person_id: "50598"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "A Photographer"
-      performer: "Jack Whitney"
-      person_id: "50750"
       billing: null
       start: null
       end: null
@@ -271,13 +187,6 @@ people:
     - character: "Dancing Boy"
       performer: "Jay Hunter"
       person_id: "53290"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dancing Girl"
-      performer: "Jeanette Bradley"
-      person_id: "53861"
       billing: null
       start: null
       end: null
@@ -324,23 +233,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Singing Boy"
-      performer: "Joseph Granville"
-      person_id: "59627"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Tony"
       performer: "Joseph Macaulay"
       person_id: "59801"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Joy Hodges"
-      person_id: "60450"
       billing: null
       start: null
       end: null
@@ -366,23 +261,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Dancing Girl"
-      performer: "Lili Mann"
-      person_id: "67225"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Singing Girl"
       performer: "Linda Kellogg"
       person_id: "67774"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Son's Girl"
-      performer: "Margaret Sande"
-      person_id: "72639"
       billing: null
       start: null
       end: null
@@ -408,13 +289,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Dancing Boy"
-      performer: "Martin Fair"
-      person_id: "75248"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Singing Girl"
       performer: "Mary Jane Walsh"
       person_id: "75910"
@@ -436,13 +310,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Performer"
-      performer: "Paul Parks"
-      person_id: "87896"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "President's Secretary"
       performer: "Ralph Glover"
       person_id: "91069"
@@ -460,13 +327,6 @@ people:
     - character: "Dancing Boy"
       performer: "Robert Howard"
       person_id: "94267"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Robert Less"
-      person_id: "94414"
       billing: null
       start: null
       end: null
@@ -500,13 +360,6 @@ people:
       end: null
       note: null
     - character: "Dancing Girl"
-      performer: "Tina Rigat"
-      person_id: "105145"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dancing Girl"
       performer: "Velma Lord"
       person_id: "106790"
       billing: null
@@ -516,13 +369,6 @@ people:
     - character: "Singing Girl"
       performer: "Virginia Berger"
       person_id: "107795"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Buzzie"
-      performer: "Warren Mills"
-      person_id: "109535"
       billing: null
       start: null
       end: null
@@ -905,7 +751,6 @@ No pre-Broadway engagement recorded.
 | A Butler | "i" Joseph Allen |
 | A Butler | Joseph Allen |
 | A Flower Girl; Dancing Girl | Clarise Sitomer |
-| A Photographer | Jack Whitney |
 | A Photographer; Ringmaster | Jack Whitney |
 | A Seal (American Couple) | Don Carter |
 | A Seal; Dancing Boy | Donald C Carter |
@@ -914,29 +759,19 @@ No pre-Broadway engagement recorded.
 | Another Mother; Dancing Girl | Tina Rigat |
 | Another Mother; Singing Boy | Joseph Granville |
 | Bareback Rider; Dancing Girl | Austra Neiman |
-| Best Man | Edward Harrington |
 | Best Man; Dancing Boy | Edward Harrington |
-| Buzzie | Warren Mills |
 | Buzzie; The Son | Warren Mills |
 | Clown; Dancing Boy | Martin Fair |
-| Dancing Boy | Donald C Carter |
-| Dancing Boy | Fred Nay |
 | Dancing Boy | Jay Hunter |
-| Dancing Boy | Martin Fair |
 | Dancing Boy | Beau Tilden |
 | Dancing Boy | Robert Howard |
-| Dancing Girl | Tina Rigat |
 | Dancing Girl | Velma Lord |
 | Dancing Girl | Betty Schlaffer |
-| Dancing Girl | Clarise Sitomer |
 | Dancing Girl | Dorothy Waller |
 | Dancing Girl | Eleanor De Witt |
 | Dancing Girl | Georgette Lampsi |
-| Dancing Girl | Jeanette Bradley |
 | Dancing Girl | Jeanette Lee |
 | Dancing Girl | Kate Frederic |
-| Dancing Girl | Lili Mann |
-| Dancing Girl | Austra Neiman |
 | Dancing Girl | Patsy Schenk |
 | Dancing Girl | Ruth Gormley |
 | Dancing Girl | Kate Fredric |
@@ -944,15 +779,7 @@ No pre-Broadway engagement recorded.
 | James B. Maxwell | Florenz Ames |
 | Joe | Joe Verdi |
 | Peggy Jones | Joy Hodges |
-| Performer | Al Atkins |
-| Performer | Charles McLoughlin |
-| Performer | David Allman |
-| Performer | Florenz Ames |
-| Performer | Jack Mills |
-| Performer | Joy Hodges |
 | Performer | Kate Friedlich |
-| Performer | Paul Parks |
-| Performer | Robert Less |
 | Phil Barker | Austin Marshall |
 | President's Secretary | Ralph Glover |
 | Singing Boy | William Marel |
@@ -963,7 +790,6 @@ No pre-Broadway engagement recorded.
 | Singing Boy | Jack Leslie |
 | Singing Boy | John Fulco |
 | Singing Boy | John McQuade |
-| Singing Boy | Joseph Granville |
 | Singing Boy | Len Frank |
 | Singing Boy | Norman Van Emburgh |
 | Singing Girl | Virginia Berger |
@@ -978,12 +804,10 @@ No pre-Broadway engagement recorded.
 | Singing Girl | Ruth Clayton |
 | Sistie | Evelyn Mills |
 | Social Service Messenger; The Boy; The Son, grown up | George Tapps |
-| Son's Girl | Margaret Sande |
 | Son's Girl; The Girl | Margaret Sande |
 | The Attorney-General | Robert Less |
 | The Chief Justice | John Cherry |
 | The Father; Dancing Boy | Fred Nay |
-| The Minstrel | Jack Barnes |
 | The Minstrel; Dancing Boy | Jack Barnes |
 | The Mother | Irene McBride |
 | The Nurse; Dancing Girl | Jeanette Bradley |

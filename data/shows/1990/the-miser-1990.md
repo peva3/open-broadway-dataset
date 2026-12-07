@@ -37,13 +37,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Officer's Assistant"
-      performer: "Bill Buell"
-      person_id: "11058"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Frosine"
       performer: "Carole Shelley"
       person_id: "14880"
@@ -559,7 +552,6 @@ No pre-Broadway engagement recorded.
 | Maitre Jacques | John Christopher Jones |
 | Maitre Simon; Officer's Assistant | Bill Buell |
 | Marianne | Tracy Sallows |
-| Officer's Assistant | Bill Buell |
 | Officer's Assistant | John Tyrrell |
 | Police Officer | Tom Brennan |
 | Valere | Christian Baskous |

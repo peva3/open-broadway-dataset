@@ -114,13 +114,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Matron"
-      performer: "Helen Bennett"
-      person_id: "45003"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Trainee"
       performer: "Ila Marie Wilson"
       person_id: "48118"
@@ -131,13 +124,6 @@ people:
     - character: "Photographer"
       performer: "JC McCord"
       person_id: "49876"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Caswell"
-      performer: "Jack Albertson"
-      person_id: "50041"
       billing: null
       start: null
       end: null
@@ -163,13 +149,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Youssouf"
-      performer: "Joey Faye"
-      person_id: "56655"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Emir"
       performer: "John Hoysradt"
       person_id: "57760"
@@ -184,30 +163,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Paula"
-      performer: "Lee Joyce"
-      person_id: "65636"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Girl"
       performer: "Louise Jarvis"
       person_id: "69499"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Trainee"
-      performer: "Marge Ellis"
-      person_id: "72751"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dulcy Robot"
-      performer: "Margie Jackson"
-      person_id: "72826"
       billing: null
       start: null
       end: null
@@ -222,13 +180,6 @@ people:
     - character: "Carol O'Carroll"
       performer: "Mary Jane Walsh"
       person_id: "75910"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Trainee"
-      performer: "Mary McDonnell"
-      person_id: "76085"
       billing: null
       start: null
       end: null
@@ -320,13 +271,6 @@ people:
     - character: "Trainee"
       performer: "Susan Scott"
       person_id: "102185"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Photographer"
-      performer: "Tom Powers"
-      person_id: "105570"
       billing: null
       start: null
       end: null
@@ -611,11 +555,9 @@ No pre-Broadway engagement recorded.
 | Abdul | Sid Stone |
 | Beatrice | Beatrice Kraft |
 | Carol O'Carroll | Mary Jane Walsh |
-| Caswell | Jack Albertson |
 | Caswell; Emir | Jack Albertson |
 | Clerk | Sheila Bond |
 | Doris; Trainee | Mary McDonnell |
-| Dulcy Robot | Margie Jackson |
 | Dulcy Robot; Trainee | Margie Jackson |
 | Emir | John Hoysradt |
 | Emir | John Hoyt |
@@ -623,14 +565,11 @@ No pre-Broadway engagement recorded.
 | Girl | Eleanor Hall |
 | Girl | Louise Jarvis |
 | Marcia Mason Moore | Patricia Morison |
-| Matron | Helen Bennett |
 | Matron; Receptionist | Helen Bennett |
 | Merchant; Photographer | Tom Powers |
 | Mimi McSlump | Jayne Manners |
 | Nij O'Carroll | Pittman Corry |
-| Paula | Lee Joyce |
 | Paula; Trainee | Lee Joyce |
-| Photographer | Tom Powers |
 | Photographer | William Lundy |
 | Photographer | Forrest Bonshire |
 | Photographer | JC McCord |
@@ -650,16 +589,13 @@ No pre-Broadway engagement recorded.
 | Trainee | Grace Crystal |
 | Trainee | Hazel Roy |
 | Trainee | Ila Marie Wilson |
-| Trainee | Marge Ellis |
 | Trainee | Mari Lynn |
-| Trainee | Mary McDonnell |
 | Trainee | Muriel Bruenig |
 | Trainee | Barbara Neal |
 | Trainee | Natalie Wynn |
 | Trainee | Olga Suarez |
 | Trainee | Patricia Welles |
 | Tubaga | Anita Alvarez |
-| Youssouf | Joey Faye |
 | Youssouf; Citizen | Joey Faye |
 | Zarah | Milada Mladova |
 

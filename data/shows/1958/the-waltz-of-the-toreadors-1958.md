@@ -51,13 +51,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Unnamed role"
-      performer: "Lili Darvas"
-      person_id: "67220"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Sidonia"
       performer: "Martha Orrick"
       person_id: "75143"
@@ -68,13 +61,6 @@ people:
     - character: "Estelle"
       performer: "Mary Grace Canfield"
       person_id: "75815"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Melvyn Douglas"
-      person_id: "78186"
       billing: null
       start: null
       end: null
@@ -332,8 +318,6 @@ No pre-Broadway engagement recorded.
 | Mme. St. Pé | Lili Darvas |
 | New Maid | Patricia Fay |
 | Sidonia | Martha Orrick |
-| Unnamed role | Lili Darvas |
-| Unnamed role | Melvyn Douglas |
 
 Roles are alphabetical; the source does not preserve billing order.
 

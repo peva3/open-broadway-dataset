@@ -44,13 +44,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Lieut. Tierney"
-      performer: "Charles P Mather"
-      person_id: "16815"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Rocky Morse"
       performer: "Chester Morris"
       person_id: "17558"
@@ -68,13 +61,6 @@ people:
     - character: "Pedestrian No. 2"
       performer: "Cleve Delland"
       person_id: "19008"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Henry"
-      performer: "Clifton Self"
-      person_id: "19135"
       billing: null
       start: null
       end: null
@@ -429,14 +415,12 @@ No pre-Broadway engagement recorded.
 | Eugene Fenmore | James Rennie |
 | Fluffy Girl | Marie Cole |
 | Frank Smiley | Gustav Yorke |
-| Henry | Clifton Self |
 | Henry; Officer | Clifton Self |
 | Hortense | Barbara Barondess |
 | Inspector McGuinness | Elwood F Bostwick |
 | Inspector McGuinness | E.F. Bostwick |
 | Jimmy | Walter Powers |
 | Ken | Phillip M Sheridan |
-| Lieut. Tierney | Charles P Mather |
 | Lieut. Tierney; Man | Charles P Mather |
 | Manager of Club | William Boulias |
 | Marjorie Grey | Katharine Francis |

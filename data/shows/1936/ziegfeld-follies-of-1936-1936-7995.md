@@ -317,13 +317,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "\"Sentimental Weather\" Singer/Dancer"
-      performer: "June Preisser"
-      person_id: "61489"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ziegfeld Follies Dancing Girl"
       performer: "Jyll Egger"
       person_id: "61633"
@@ -439,13 +432,6 @@ people:
     - character: "Ben Yost's Varsity Eight"
       performer: "Sidney Greene"
       person_id: "100103"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Juggler"
-      performer: "Stan Kavanagh"
-      person_id: "100794"
       billing: null
       start: null
       end: null
@@ -1579,7 +1565,6 @@ No pre-Broadway engagement recorded.
 | "Isle in the West Indies" Drummer | J Sastere |
 | "Midnight Blue" Dancer | Alex Fisher |
 | "Night Flight" Dancer; The Ballerina; The Dancer | Harriet Hoctor |
-| "Sentimental Weather" Singer/Dancer | June Preisser |
 | "You Don't Love Right" Singer | Cass Daley |
 | A Figure in Black; A Shadow; Boy Dancer | Gene Ashley |
 | A Figure in Black; Boy Dancer | Edward Browne |
@@ -1624,7 +1609,6 @@ No pre-Broadway engagement recorded.
 | Girl; Ziegfeld Follies Dancing Girl | Jean Moorhead |
 | Joan Crawford; Girl in the Mirror; Ziegfeld Follies Show Girl | Jane Moxon |
 | John D. Littlefeller; Major Bones; Monty Shaeffer; Evangelist; Producer | Hugh O'Connell |
-| Juggler | Stan Kavanagh |
 | Juggler; Performer | Stan Kavanagh |
 | Lady De Vere; Miss Gherkin; Mrs. Higgins; "Dancing to Our Score" Performer; "I Can't Get Started With You" Singer; "The Economic Situation" Singer | Eve Arden |
 | Messenger Boy | Marvin Lawler |

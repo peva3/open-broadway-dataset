@@ -51,13 +51,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Dancing Girl"
-      performer: "Doris Dowling"
-      person_id: "24659"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Princess"
       performer: "Eunice Healey"
       person_id: "32544"
@@ -124,13 +117,6 @@ people:
     - character: "Mamita"
       performer: "Juanita Juarez"
       person_id: "60622"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Drummer"
-      performer: "Leonard Sues"
-      person_id: "66463"
       billing: null
       start: null
       end: null
@@ -386,11 +372,9 @@ No pre-Broadway engagement recorded.
 | Buster da Costa | Romo Vincent |
 | Damon Dillingham | Jack Whiting |
 | Damon Dillingham's Band; Drummer | Leonard Sues |
-| Dancing Girl | Doris Dowling |
 | Don Domingo | Averell Harris |
 | Doorman | James C Lane |
 | Doorman | James Lane |
-| Drummer | Leonard Sues |
 | First Detective | Brian Connaught |
 | Hotel Manager | Cliff Dunstan |
 | Hotel Manager | Clifford Dunstan |

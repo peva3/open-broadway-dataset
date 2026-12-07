@@ -114,13 +114,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Sister Mary"
-      performer: "Elsa Shelley"
-      person_id: "30270"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Sister Theresa"
       performer: "Florence Foxhall"
       person_id: "34042"
@@ -430,7 +423,6 @@ No pre-Broadway engagement recorded.
 | Sister Agnes | Charlotte Granville |
 | Sister Gertrude | Helen Steele |
 | Sister Louise | Ann Sherman |
-| Sister Mary | Elsa Shelley |
 | Sister Theresa | Florence Foxhall |
 | Sister Veronica | Mary Moore |
 | The Reverend Mother Superior | Hilda Spong |

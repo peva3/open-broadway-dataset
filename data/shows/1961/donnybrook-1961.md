@@ -114,13 +114,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Tim O'Connell"
-      performer: "Darrell J Askey"
-      person_id: "21315"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Dancer"
       performer: "\"ii\" David Lober"
       person_id: "22001"
@@ -142,23 +135,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "An Irish Boy"
-      performer: "Eddie Erickson"
-      person_id: "26725"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Mikeen Flynn"
       performer: "Eddie Foy"
       person_id: "26730"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Singer"
-      performer: "George Harwell"
-      person_id: "38873"
       billing: null
       start: null
       end: null
@@ -250,13 +229,6 @@ people:
     - character: "Dancer"
       performer: "Larry Fuller"
       person_id: "64698"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dancing Ensemble"
-      performer: "Marissa Mason"
-      person_id: "74280"
       billing: null
       start: null
       end: null
@@ -723,7 +695,6 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| An Irish Boy | Eddie Erickson |
 | An Irish Boy; Singer | Eddie Erickson |
 | Birdie Monyhan | Grace Carney |
 | Dancer | Suanne Shirley |
@@ -747,7 +718,6 @@ No pre-Broadway engagement recorded.
 | Dancing Ensemble | John Aristides |
 | Dancing Ensemble | Judy Dunford |
 | Dancing Ensemble | Keith Stewart |
-| Dancing Ensemble | Marissa Mason |
 | Dancing Ensemble | Robert Evans |
 | Ellen Roe Danaher | Joan Fagan |
 | Father Finucane | Charles C Welch |
@@ -768,7 +738,6 @@ No pre-Broadway engagement recorded.
 | Singer | Charles Rule |
 | Singer | Charlotte Frazier |
 | Singer | Dee Harless |
-| Singer | George Harwell |
 | Singer | Georgia Creighton |
 | Singer | Georgia Kennedy |
 | Singer | John Ford |
@@ -783,7 +752,6 @@ No pre-Broadway engagement recorded.
 | Singing Ensemble | Georgia Creighton |
 | Singing Ensemble | Maudeen Sullivan |
 | Singing Ensemble | Nancy Foster |
-| Tim O'Connell | Darrell J Askey |
 | Will Danaher | Philip Bosco |
 | Willie O'Bantie | Bruce MacKay |
 

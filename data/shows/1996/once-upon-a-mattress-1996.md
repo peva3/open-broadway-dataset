@@ -31,27 +31,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Ensemble"
-      performer: "Ann Brown"
-      person_id: "5203"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Other Player"
-      performer: "Arte Phillips"
-      person_id: "6805"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Princess (Prologue)"
-      performer: "Bob Walton"
-      person_id: "12175"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Prince Dauntless"
       performer: "David Aaron Baker"
       person_id: "21471"
@@ -59,23 +38,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Prince (Prologue)"
-      performer: "David Elder"
-      person_id: "21698"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Jester"
       performer: "David Hibbard"
       person_id: "21844"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Queen"
-      performer: "David Jennings"
-      person_id: "21888"
       billing: null
       start: null
       end: null
@@ -104,13 +69,6 @@ people:
     - character: "Ensemble"
       performer: "Jason Opsahl"
       person_id: "53167"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Jennifer Smith"
-      person_id: "54606"
       billing: null
       start: null
       end: null
@@ -150,23 +108,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Other Player"
-      performer: "Nick Cokas"
-      person_id: "84654"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Performer"
       performer: "Pamela Gold"
       person_id: "86635"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Pascale Faye"
-      person_id: "86753"
       billing: null
       start: null
       end: null
@@ -181,13 +125,6 @@ people:
     - character: "Ensemble"
       performer: "Sebastian LaCause"
       person_id: "99191"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Maitre 'd"
-      performer: "Stephen Reed"
-      person_id: "101385"
       billing: null
       start: null
       end: null
@@ -1199,34 +1136,25 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Ensemble | Thursday Farrar |
 | Ensemble | Tina Ou |
-| Ensemble | Ann Brown |
 | Ensemble | Janet Metz |
 | Ensemble | Jason Opsahl |
-| Ensemble | Jennifer Smith |
 | Ensemble | Maria Calabrese |
-| Ensemble | Pascale Faye |
 | Ensemble | Sebastian LaCause |
 | Ensemble | Aixa M. Rosario Medina |
 | Ensemble; The Nightingale of Samarkand | Ann Brown |
 | Jester | David Hibbard |
 | Lady Larken | Jane Krakowski |
-| Maitre 'd | Stephen Reed |
 | Maitre 'd; Other Player; Ensemble | Stephen Reed |
 | Master Merton | Tom Alan Robbins |
 | Minstrel | Lawrence Clayton |
-| Other Player | Arte Phillips |
-| Other Player | Nick Cokas |
 | Other Player; Ensemble | Nick Cokas |
 | Performer | Thomas Titone |
 | Performer | Pamela Gold |
-| Prince (Prologue) | David Elder |
 | Prince (Prologue); Ensemble | David Elder |
 | Prince Dauntless | David Aaron Baker |
 | Princess #12; Ensemble | Jennifer Smith |
-| Princess (Prologue) | Bob Walton |
 | Princess (Prologue); Royal Quizmaster; Ensemble | Bob Walton |
 | Princess Winnifred | Sarah Jessica Parker |
-| Queen | David Jennings |
 | Queen (Prologue); Ensemble | David Jennings |
 | Sir Harry | Lewis Cleale |
 | The King Sextimus | Heath Lamberts |

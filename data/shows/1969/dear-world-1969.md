@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Countess Aurelia"
-      performer: "Angela Lansbury"
-      person_id: "4963"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "The Flowergirl"
       performer: "Barbara Blair"
       person_id: "8142"
@@ -54,13 +47,6 @@ people:
     - character: "Constance"
       performer: "Camila Ashland"
       person_id: "14056"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Constance"
-      performer: "Carmen Mathews"
-      person_id: "14632"
       billing: null
       start: null
       end: null
@@ -131,13 +117,6 @@ people:
     - character: "Person of Paris"
       performer: "Jane Coleman"
       person_id: "52512"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Gabrielle"
-      performer: "Jane Connell"
-      person_id: "52516"
       billing: null
       start: null
       end: null
@@ -320,13 +299,6 @@ people:
     - character: "The Chairman of The Board"
       performer: "William Larsen"
       person_id: "111041"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Board Member"
-      performer: "Zale Kessler"
-      person_id: "112506"
       billing: null
       start: null
       end: null
@@ -898,18 +870,14 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| Board Member | Zale Kessler |
 | Board Member | Charles Karel |
 | Board Member | Charles Welch |
 | Board Member | Clifford Fearl |
 | Board Member; Policeman | Zale Kessler |
 | Constance | Camila Ashland |
-| Constance | Carmen Mathews |
 | Constance, the Madwoman of the Flea Market | Carmen Mathews |
-| Countess Aurelia | Angela Lansbury |
 | Countess Aurelia | M'el Dowd |
 | Countess Aurelia, the Madwoman of Chaillot | Angela Lansbury |
-| Gabrielle | Jane Connell |
 | Gabrielle, the Madwoman of Montmartre | Jane Connell |
 | Julian | Kurt Peterson |
 | Nina | Merrill Leighton |

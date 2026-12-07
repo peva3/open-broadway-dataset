@@ -44,13 +44,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Performer"
-      performer: "Ann Johnson"
-      person_id: "5310"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble"
       performer: "August Loring"
       person_id: "7673"
@@ -66,22 +59,8 @@ people:
       end: null
       note: null
     - character: "Ensemble"
-      performer: "Buck Williams"
-      person_id: "13362"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
       performer: "Deborah Ledger"
       person_id: "22695"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Detmar Poppen"
-      person_id: "23193"
       billing: null
       start: null
       end: null
@@ -117,13 +96,6 @@ people:
     - character: "Ensemble"
       performer: "Ethel Sheridan"
       person_id: "32191"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Eulalie Young"
-      person_id: "32528"
       billing: null
       start: null
       end: null
@@ -255,27 +227,6 @@ people:
       end: null
       note: null
     - character: "Ensemble"
-      performer: "Paul Graham"
-      person_id: "87646"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Robert Capron"
-      person_id: "93849"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Roy Cropper"
-      person_id: "96504"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
       performer: "Rudy Glaisek"
       person_id: "96819"
       billing: null
@@ -285,20 +236,6 @@ people:
     - character: "Ensemble"
       performer: "Siegfried Langer"
       person_id: "100202"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Theo Van Tassell"
-      person_id: "104090"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Tom Collins"
-      person_id: "105336"
       billing: null
       start: null
       end: null
@@ -550,10 +487,8 @@ No pre-Broadway engagement recorded.
 | Adah | Ann Carey |
 | Captain Richard Warrington | Roy Cropper |
 | Ensemble | Siegfried Langer |
-| Ensemble | Theo Van Tassell |
 | Ensemble | Vera Mueller |
 | Ensemble | Winifred McClary |
-| Ensemble | Buck Williams |
 | Ensemble | Deborah Ledger |
 | Ensemble | Dhenise Delehente |
 | Ensemble | Doris Colman |
@@ -574,7 +509,6 @@ No pre-Broadway engagement recorded.
 | Ensemble | Muriel Day |
 | Ensemble | Olga Schumacher |
 | Ensemble | Otis Holwerk |
-| Ensemble | Paul Graham |
 | Ensemble | Bella Girard |
 | Ensemble | Rudy Glaisek |
 | Ensemble; Night Watchman | Buck Williams |
@@ -587,13 +521,7 @@ No pre-Broadway engagement recorded.
 | Lizette | Eulalie Young |
 | Marietta D'Altena | Ilse Marvenga |
 | Nanette; Ensemble | Theo Van Tassell |
-| Performer | Tom Collins |
-| Performer | Detmar Poppen |
-| Performer | Eulalie Young |
 | Performer | "i" James Murray |
-| Performer | Ann Johnson |
-| Performer | Robert Capron |
-| Performer | Roy Cropper |
 | Rudolfo | James Murray |
 | Silas Slick | Robert Capron |
 | Sir Harry Blake | Leslie McCloud |

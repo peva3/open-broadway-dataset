@@ -58,13 +58,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Cardinal Zambelli"
-      performer: "Dino Terranova"
-      person_id: "23619"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Gilbert Folliot"
       performer: "Earl Montgomery"
       person_id: "26418"
@@ -93,13 +86,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Second Monk from Hastings"
-      performer: "James Frawley"
-      person_id: "51530"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Gwendolen"
       performer: "Joanna Merlin"
       person_id: "56093"
@@ -121,13 +107,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "First English Baron"
-      performer: "Louis Zorich"
-      person_id: "69312"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "The Queen"
       performer: "Margaret Hall"
       person_id: "72445"
@@ -145,27 +124,6 @@ people:
     - character: "Second Servant"
       performer: "Marshall Breeden"
       person_id: "74975"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Third English Baron"
-      performer: "Mel Berger"
-      person_id: "78000"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "A Saxon Peasant"
-      performer: "Nat Burns"
-      person_id: "83706"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "The Duke of Arundel"
-      performer: "Nicolas Coster"
-      person_id: "84758"
       billing: null
       start: null
       end: null
@@ -194,34 +152,6 @@ people:
     - character: "Gwendolen"
       performer: "Rose Ostro"
       person_id: "96201"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "The Archbishop of Canterbury"
-      performer: "Sydney Walker"
-      person_id: "102585"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "A Monk"
-      performer: "Tom Leith"
-      person_id: "105484"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "The Bishop of York"
-      performer: "Victor Thorley"
-      person_id: "107252"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "First French Baron"
-      performer: "Will Hussung"
-      person_id: "109982"
       billing: null
       start: null
       end: null
@@ -648,19 +578,14 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | A French Girl | Edith Lebok |
 | A French Priest; Cardinal Zambelli | Dino Terranova |
-| A Monk | Tom Leith |
 | A Monk; His Son | Tom Leith |
 | A Priest; Second French Baron; The Archbishop of Canterbury | Sydney Walker |
-| A Saxon Peasant | Nat Burns |
 | A Saxon Peasant; The Pope | Nat Burns |
 | A Servant | Al Rand |
 | A Soldier; The Duke of Arundel | Nicolas Coster |
 | A Young Footsoldier; Henry's Younger Son | Christopher Culkin |
 | A Young Monk | Brian Crowe |
 | An Old Footsoldier; First English Baron | Louis Zorich |
-| Cardinal Zambelli | Dino Terranova |
-| First English Baron | Louis Zorich |
-| First French Baron | Will Hussung |
 | First French Baron; The Bishop of Oxford; William of Corbeil | Will Hussung |
 | First Monk from Hastings; Third English Baron | Mel Berger |
 | Fourth English Baron | Ferdi Hoffman |
@@ -675,15 +600,10 @@ No pre-Broadway engagement recorded.
 | Louis | Robert Eckles |
 | Second English Baron | Ronald Weyand |
 | Second English Baron; Second Monk from Hastings | James Frawley |
-| Second Monk from Hastings | James Frawley |
 | Second Servant | Marshall Breeden |
-| The Archbishop of Canterbury | Sydney Walker |
-| The Bishop of York | Victor Thorley |
 | The Bishop of York; The Provost Marshall | Victor Thorley |
-| The Duke of Arundel | Nicolas Coster |
 | The Queen | Margaret Hall |
 | The Queen Mother | Marie Powers |
-| Third English Baron | Mel Berger |
 | Thomas Becket | Arthur Kennedy |
 
 Roles are alphabetical; the source does not preserve billing order.

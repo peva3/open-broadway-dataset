@@ -44,20 +44,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Poet"
-      performer: "Jennifer Coolidge"
-      person_id: "54510"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Poet"
-      performer: "Jeremy Shamos"
-      person_id: "54754"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Reidun Nordsletten"
       performer: "Lusia Strus"
       person_id: "70240"
@@ -604,8 +590,6 @@ No pre-Broadway engagement recorded.
 | Frank Asli; Poet | Jeremy Shamos |
 | Gunn; Johanne; Poet; Reidun Nordsletten | Jennifer Coolidge |
 | Kjell Bjarne | Brendan Fraser |
-| Poet | Jennifer Coolidge |
-| Poet | Jeremy Shamos |
 | Reidun Nordsletten | Lusia Strus |
 
 Roles are alphabetical; the source does not preserve billing order.

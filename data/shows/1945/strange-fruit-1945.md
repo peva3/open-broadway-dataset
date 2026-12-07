@@ -51,13 +51,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Little Miss Nobody"
-      performer: "Doris Block"
-      person_id: "24625"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Bess Anderson"
       performer: "Dorothy Carter"
       person_id: "24925"
@@ -459,7 +452,6 @@ No pre-Broadway engagement recorded.
 | Henry McIntosh | Earle C. Jones |
 | Jackie | Juan Jose Hernandez |
 | Laura Deen | Charlotte Keane |
-| Little Miss Nobody | Doris Block |
 | Mamie McIntosh | Edna Thomas |
 | Miss Belle | Esther Smith |
 | Miss Sadie | Mary Fletcher |

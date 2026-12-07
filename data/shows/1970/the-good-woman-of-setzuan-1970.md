@@ -107,13 +107,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Priest"
-      performer: "Jack Harold"
-      person_id: "50309"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Townsperson"
       performer: "James Cook"
       person_id: "51354"
@@ -138,13 +131,6 @@ people:
     - character: "Wang"
       performer: "Lou Gilbert"
       person_id: "68887"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Gentleman"
-      performer: "Luis Avalos"
-      person_id: "70118"
       billing: null
       start: null
       end: null
@@ -529,7 +515,6 @@ No pre-Broadway engagement recorded.
 | Child | Rebecca Symonds |
 | Child | Rico Williams |
 | First God | Philip Bosco |
-| Gentleman | Luis Avalos |
 | Gentleman; Waiter | Luis Avalos |
 | Grandfather | Herb Foster |
 | Grandfather | Herbert Foster |
@@ -545,7 +530,6 @@ No pre-Broadway engagement recorded.
 | Old Prostitute | Florence Tarlow |
 | Old Whore | Florence Tarlow |
 | Policeman | Joseph Mascolo |
-| Priest | Jack Harold |
 | Priest; Gentleman | Jack Harold |
 | Second God | Sydney Walker |
 | Shen Te | Colleen Dewhurst |

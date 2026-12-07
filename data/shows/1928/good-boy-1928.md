@@ -72,13 +72,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Trevor"
-      performer: "Austin Clark"
-      person_id: "7777"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Betty Summers"
       performer: "Barbara Newberry"
       person_id: "8340"
@@ -110,13 +103,6 @@ people:
     - character: "Chorus"
       performer: "Billie Cortez"
       person_id: "11358"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Chorus"
-      performer: "Bob Abbott"
-      person_id: "11914"
       billing: null
       start: null
       end: null
@@ -247,23 +233,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Elevator Boy"
-      performer: "Gordon Merrit"
-      person_id: "41320"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Chorus"
       performer: "Grace La Rue"
       person_id: "41591"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "A Grafter"
-      performer: "Gus Quinlan"
-      person_id: "42205"
       billing: null
       start: null
       end: null
@@ -278,20 +250,6 @@ people:
     - character: "Chorus"
       performer: "Helene McGlynn"
       person_id: "45812"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Gob"
-      performer: "Henry Corsell"
-      person_id: "46061"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Chorus"
-      performer: "Howard Raymond"
-      person_id: "47516"
       billing: null
       start: null
       end: null
@@ -318,22 +276,8 @@ people:
       end: null
       note: null
     - character: "Chorus"
-      performer: "Jean Unger"
-      person_id: "53785"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Chorus"
       performer: "Jeanne Fayal"
       person_id: "53971"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ticket Speculator"
-      performer: "Joseph Ames"
-      person_id: "59386"
       billing: null
       start: null
       end: null
@@ -369,13 +313,6 @@ people:
     - character: "Chorus"
       performer: "Louise Allen"
       person_id: "69337"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Theatregoer's Girl Friend"
-      performer: "Louise Blakeley"
-      person_id: "69362"
       billing: null
       start: null
       end: null
@@ -429,20 +366,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Pawnbroker"
-      performer: "Morris Tepper"
-      person_id: "81889"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Landlady"
-      performer: "Muriel Greel"
-      person_id: "82935"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Chorus"
       performer: "Muriel Griswold"
       person_id: "82938"
@@ -453,13 +376,6 @@ people:
     - character: "Chorus"
       performer: "Ned Lynn"
       person_id: "84050"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Chorus"
-      performer: "Neil Stone"
-      person_id: "84169"
       billing: null
       start: null
       end: null
@@ -523,20 +439,6 @@ people:
     - character: "Chorus"
       performer: "Sylvia Collinson"
       person_id: "102625"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "First Bellboy"
-      performer: "Tom Martin"
-      person_id: "105502"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Chorus"
-      performer: "Virginia Case"
-      person_id: "107826"
       billing: null
       start: null
       end: null
@@ -866,7 +768,6 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | "New York" | Ariel Millars |
 | A Frail; Chorus | Jean Unger |
-| A Grafter | Gus Quinlan |
 | A Grafter; Chorus | Gus Quinlan |
 | A.A. Stone | Lester Bernard |
 | Betty Summers | Barbara Newberry |
@@ -875,11 +776,9 @@ No pre-Broadway engagement recorded.
 | Chorus | Beryl Golden |
 | Chorus | Sylvia Collinson |
 | Chorus | Betty Croke |
-| Chorus | Virginia Case |
 | Chorus | Betty Wright |
 | Chorus | Billie Cortez |
 | Chorus | Billy Cortez |
-| Chorus | Bob Abbott |
 | Chorus | Bobby Gorman |
 | Chorus | Boo Phelps |
 | Chorus | Buddie Haines |
@@ -896,10 +795,8 @@ No pre-Broadway engagement recorded.
 | Chorus | Grace La Rue |
 | Chorus | Grace Larue |
 | Chorus | Helene McGlynn |
-| Chorus | Howard Raymond |
 | Chorus | Irene Carroll |
 | Chorus | Jack Irwin |
-| Chorus | Jean Unger |
 | Chorus | Jeanne Fayal |
 | Chorus | Kay Wolf |
 | Chorus | Lillian Burke |
@@ -914,7 +811,6 @@ No pre-Broadway engagement recorded.
 | Chorus | Mildred Lorrain |
 | Chorus | Muriel Griswold |
 | Chorus | Ned Lynn |
-| Chorus | Neil Stone |
 | Chorus | Olive Kenyon |
 | Chorus | Peggy Driscoll |
 | Chorus | Rosemary Farmer |
@@ -922,17 +818,13 @@ No pre-Broadway engagement recorded.
 | Chorus | Ruth Mason |
 | Cicero Meakin | Charles Butterworth |
 | Dago | Will Withe |
-| Elevator Boy | Gordon Merrit |
 | Elevator Boy; Chorus | Gordon Merrit |
 | Elvira Hobbs | Evelyn Bennett |
-| First Bellboy | Tom Martin |
 | First Bellboy; Chorus | Tom Martin |
-| Gob | Henry Corsell |
 | Gob; Chorus | Henry Corsell |
 | Hotel Clerk | Jack O'Hare |
 | Jimmie | Borrah Minevitch |
 | Justice of the Peace; Ticket Speculator | Joseph Ames |
-| Landlady | Muriel Greel |
 | Landlady; Chorus | Muriel Greel |
 | License Clerk; Chorus | Bob Abbott |
 | Ma Meakin | Effie Shannon |
@@ -942,7 +834,6 @@ No pre-Broadway engagement recorded.
 | Old Lady | Elsie Percival |
 | Pa Meakin | Sam Hearn |
 | Pansy McManus | Helen Kane |
-| Pawnbroker | Morris Tepper |
 | Pawnbroker; Chorus | Morris Tepper |
 | Policeman | Dick Neely |
 | Policeman; Chorus | Richard Neely |
@@ -950,10 +841,7 @@ No pre-Broadway engagement recorded.
 | Street Cleaner; Chorus | Howard Raymond |
 | Theatre Treasurer | William Metz |
 | Theatregoer | Phil Daly |
-| Theatregoer's Girl Friend | Louise Blakeley |
 | Theatregoer's Girl Friend; Chorus | Louise Blakeley |
-| Ticket Speculator | Joseph Ames |
-| Trevor | Austin Clark |
 | Trevor; Chorus | Austin Clark |
 | Unnamed role | Roy Sedley |
 | Walter Meakin | Eddie Buzzell |

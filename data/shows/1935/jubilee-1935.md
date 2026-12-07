@@ -37,13 +37,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble"
-      performer: "Albert Amato"
-      person_id: "1999"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "The Pages"
       performer: "Alice Fitzsimmons"
       person_id: "3264"
@@ -89,13 +82,6 @@ people:
     - character: "The Satellites (Boys)"
       performer: "Castle Williams"
       person_id: "15288"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Cabinet Minister"
-      performer: "Charles Brokaw"
-      person_id: "16011"
       billing: null
       start: null
       end: null
@@ -439,13 +425,6 @@ people:
     - character: "The Satellites (Girls)"
       performer: "Kay Sloan"
       person_id: "62882"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Newsboy"
-      performer: "Leo Chalzel"
-      person_id: "66048"
       billing: null
       start: null
       end: null
@@ -1236,7 +1215,6 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | A Sandwich Man; Cabinet Minister | Charles Brokaw |
 | Announcer; Ensemble | Albert Amato |
-| Cabinet Minister | Charles Brokaw |
 | Cabinet Minister; Keeper of Zoo; Newsboy | Leo Chalzel |
 | Charles Rausmiller (Mowgli) | Mark Plant |
 | Ensemble | Sid Salzer |
@@ -1255,7 +1233,6 @@ No pre-Broadway engagement recorded.
 | Ensemble | Bob Schultz |
 | Ensemble | Bruce Barclay |
 | Ensemble | Buddy Hertelle |
-| Ensemble | Albert Amato |
 | Ensemble | David Preston |
 | Ensemble | Denise Denning |
 | Ensemble | Donald Brown |
@@ -1313,7 +1290,6 @@ No pre-Broadway engagement recorded.
 | Lord Wyndham | Richie Ling |
 | Master of Ceremonies; Ensemble | Harold Murray |
 | Mrs. Watkins | Jane Evans |
-| Newsboy | Leo Chalzel |
 | Prince James | Charles Walters |
 | Prince Peter | Montgomery Clift |
 | Prince Rudolph | Jackie Kelk |

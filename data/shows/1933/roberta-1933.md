@@ -493,13 +493,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Mannequin"
-      performer: "Virginia Whitmore"
-      person_id: "108076"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ladislaw"
       performer: "William Hain"
       person_id: "110787"
@@ -535,13 +528,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "The Bartender"
-      performer: "William Torpey"
-      person_id: "111612"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "The Flower Girl; Mannequin"
       performer: "Virginia Whitmore"
       person_id: "108076"
@@ -552,13 +538,6 @@ people:
     - character: "Member of Alpha Beta Pi"
       performer: "Bob Barrett"
       person_id: "11926"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "The Singer at Cafe Russe"
-      performer: "George Djimos"
-      person_id: "38615"
       billing: null
       start: null
       end: null
@@ -884,7 +863,6 @@ No pre-Broadway engagement recorded.
 | M. Leroux | Ed Jerome |
 | M. Leroux | Edwin Jerome |
 | Mannequin | Tania Sania |
-| Mannequin | Virginia Whitmore |
 | Mannequin | Catherine Laughlin |
 | Mannequin | Claire Waring |
 | Mannequin | Clara Waring |
@@ -924,11 +902,9 @@ No pre-Broadway engagement recorded.
 | Singer at Cafe Russe | George Djimos |
 | Sophie Teale | Helen Gray |
 | Stephanie | Tamara |
-| The Bartender | William Torpey |
 | The Buyer | Gretchen Sherman |
 | The Flower Girl; Mannequin | Virginia Whitmore |
 | The Proprietor of Cafe Russe | Stanislaw Sarmatoff |
-| The Singer at Cafe Russe | George Djimos |
 
 Roles are alphabetical; the source does not preserve billing order.
 

@@ -44,27 +44,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Premier Danseur"
-      performer: "André Eglevsky"
-      person_id: "4839"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Premier Danseuse"
-      performer: "Annabelle Lyon"
-      person_id: "5756"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "2nd Admirer"
-      performer: "Anthony Albert"
-      person_id: "6113"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble"
       performer: "Arthur Frederix"
       person_id: "7001"
@@ -72,23 +51,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble"
-      performer: "Basil Galahoff"
-      person_id: "8657"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Second Assistant Dressmaker"
       performer: "Beverly Kirk"
       person_id: "10942"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Charlotte Sumner"
-      person_id: "17384"
       billing: null
       start: null
       end: null
@@ -145,20 +110,6 @@ people:
     - character: "Managing Editor"
       performer: "Edward Kane"
       person_id: "28032"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Fernando Alonso"
-      person_id: "33705"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Sub-Editor"
-      performer: "Frederick Schweppe"
-      person_id: "37045"
       billing: null
       start: null
       end: null
@@ -247,20 +198,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Stenographer"
-      performer: "Joan Mann"
-      person_id: "55969"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Waiter"
-      performer: "John Young"
-      person_id: "58878"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Prologue"
       performer: "Joseph Macaulay"
       person_id: "59801"
@@ -278,20 +215,6 @@ people:
     - character: "Waitress"
       performer: "June Forrest"
       person_id: "61424"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Maid"
-      performer: "Katherine Mayfield"
-      person_id: "62334"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Premier Danseuse"
-      performer: "Leda Anchutina"
-      person_id: "65536"
       billing: null
       start: null
       end: null
@@ -320,13 +243,6 @@ people:
     - character: "Ensemble"
       performer: "Mary McDonnell"
       person_id: "76085"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Muriel Gratton"
-      person_id: "82933"
       billing: null
       start: null
       end: null
@@ -387,13 +303,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "3rd Admirer"
-      performer: "Russel Protopoff"
-      person_id: "96918"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Pierre de Moreau"
       performer: "Shepperd Strudwick"
       person_id: "99756"
@@ -422,13 +331,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Butler"
-      performer: "Walter Cassel"
-      person_id: "108973"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Bill Adams"
       performer: "William Chambers"
       person_id: "110378"
@@ -439,13 +341,6 @@ people:
     - character: "A Doctor"
       performer: "William Fariss"
       person_id: "110594"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Jailer"
-      performer: "William Mende"
-      person_id: "111170"
       billing: null
       start: null
       end: null
@@ -772,9 +667,7 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | 1st Admirer; Ensemble; Office Boy | Basil Galahoff |
-| 2nd Admirer | Anthony Albert |
 | 2nd Admirer; Ensemble; Office Boy | Anthony Albert |
-| 3rd Admirer | Russel Protopoff |
 | 3rd Admirer; Ensemble | Russel Protopoff |
 | A Caretaker; Waiter | John Young |
 | A Countess | Doris Moore |
@@ -782,7 +675,6 @@ No pre-Broadway engagement recorded.
 | A Duchess | Isabel Girard |
 | A Minister; Sub-Editor | Frederick Schweppe |
 | Bill Adams | William Chambers |
-| Butler | Walter Cassel |
 | Butler; Major Domo | Walter Cassel |
 | Decazes | Gage Clarke |
 | Eliza Bowen | Norma Terris |
@@ -790,12 +682,10 @@ No pre-Broadway engagement recorded.
 | Ensemble | Tania Clell |
 | Ensemble | Vera Volkenau |
 | Ensemble | Yvonne Patterson |
-| Ensemble | Charlotte Sumner |
 | Ensemble | Albia Kavan |
 | Ensemble | Doris Jane Solly |
 | Ensemble | Dorothy Denton |
 | Ensemble | Edward Hedges |
-| Ensemble | Fernando Alonso |
 | Ensemble | Alicia Alonso |
 | Ensemble | Hermione Darrell |
 | Ensemble | Holly Howard |
@@ -807,11 +697,9 @@ No pre-Broadway engagement recorded.
 | Ensemble | Arthur Frederix |
 | Ensemble | Margaret Vasilieff |
 | Ensemble | Mary McDonnell |
-| Ensemble | Muriel Gratton |
 | Ensemble | Newcombe Rice |
 | Ensemble | Nora Kaye |
 | Ensemble | Olga Suarez |
-| Ensemble | Basil Galahoff |
 | Ensemble | Paul Godkin |
 | Ensemble | Richard Reed |
 | Ensemble; Office Boy | Fernando Alonso |
@@ -822,30 +710,22 @@ No pre-Broadway engagement recorded.
 | Floorwalker; Premier Danseur | André Eglevsky |
 | Freelove Clark | Helen Ford |
 | Housekeeper | Christine Johnson |
-| Jailer | William Mende |
 | Jailer; Organ Grinder | William Mende |
 | Jonathan | Robert Shanley |
 | Louis XVIII | Robert Greig |
 | Madame Colette | Irene Bordoni |
 | Maid | Dorothy Kirsten |
-| Maid | Katherine Mayfield |
 | Managing Editor | Edward Kane |
 | Marquise | Grace Panvini |
 | Nicky Clark | Edward Craven |
 | Pierre de Moreau | Shepperd Strudwick |
 | Poor Girl; Premier Danseuse | Leda Anchutina |
-| Premier Danseur | André Eglevsky |
-| Premier Danseuse | Annabelle Lyon |
-| Premier Danseuse | Leda Anchutina |
 | Premier Danseuse; Rich Boy | Annabelle Lyon |
 | Prologue | Joseph Macaulay |
 | Rene Lorraine | Jules Epailly |
 | Second Assistant Dressmaker | Beverly Kirk |
 | Stenographer | Hortense Kahrklin |
-| Stenographer | Joan Mann |
 | Stephen Jumel | Tullio Carminati |
-| Sub-Editor | Frederick Schweppe |
-| Waiter | John Young |
 | Waitress | June Forrest |
 
 Roles are alphabetical; the source does not preserve billing order.

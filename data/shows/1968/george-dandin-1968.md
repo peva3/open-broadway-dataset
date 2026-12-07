@@ -37,13 +37,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Unnamed role"
-      performer: "Danièle Lebrun"
-      person_id: "21137"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Servant"
       performer: "Ferna Claude"
       person_id: "33694"
@@ -279,7 +272,6 @@ No pre-Broadway engagement recorded.
 | Lubin | Pierre Meyrand |
 | Mme. de Sottenville | Isabelle Sadoyan |
 | Servant | Ferna Claude |
-| Unnamed role | Danièle Lebrun |
 | Valet | Julien Mallier |
 | Valet | René Morard |
 

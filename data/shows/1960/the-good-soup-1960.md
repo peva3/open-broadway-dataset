@@ -30,20 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "The Chambermaid"
-      performer: "Barbara Lou Mattes"
-      person_id: "8299"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "The Fourth Patron"
-      performer: "Bill Becker"
-      person_id: "11037"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Jacquot"
       performer: "Charles Robinson"
       person_id: "16905"
@@ -58,65 +44,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Madame Thonnard"
-      performer: "Dorothy Whitney"
-      person_id: "25487"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Joseph"
-      performer: "Ernest Truex"
-      person_id: "31597"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "The Other Man"
-      performer: "George S Irving"
-      person_id: "39347"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Mauricette"
-      performer: "Hilda Brawner"
-      person_id: "46973"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Armand"
-      performer: "John Myhers"
-      person_id: "58217"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "The Croupier"
       performer: "Jules Munshin"
       person_id: "60879"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Lecasse"
-      performer: "Lou Antonio"
-      person_id: "68867"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Armand's Mother"
-      performer: "Mildred Natwick"
-      person_id: "79839"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Mollard"
-      performer: "Morgan Sterne"
-      person_id: "81812"
       billing: null
       start: null
       end: null
@@ -145,13 +75,6 @@ people:
     - character: "Odilon"
       performer: "Sam Levene"
       person_id: "98139"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Irma"
-      performer: "Sasha Von Scherler"
-      person_id: "98856"
       billing: null
       start: null
       end: null
@@ -434,34 +357,23 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Angele; Armand's Mother; Marie-Paule's Mother | Mildred Natwick |
-| Armand | John Myhers |
-| Armand's Mother | Mildred Natwick |
 | Armand; The First Patron | John Myhers |
 | Berthe; Mauricette; Minouche | Hilda Brawner |
 | Ernest; The Customer; The Fourth Patron; The House Painter | Bill Becker |
-| Irma | Sasha Von Scherler |
 | Irma; Madame Desvaux | Sasha Von Scherler |
 | Jacquot | Charles Robinson |
 | Jeannine | Nicola Lubitsch |
-| Joseph | Ernest Truex |
 | Joseph; Monsieur Gaston | Ernest Truex |
-| Lecasse | Lou Antonio |
 | Lecasse; The Shady One; The Third Patron | Lou Antonio |
 | Madame Roger; Madame Thonnard | Dorothy Whitney |
-| Madame Thonnard | Dorothy Whitney |
 | Marie-Paule I | Ruth Gordon |
 | Marie-Paule II | Diane Cilento |
-| Mauricette | Hilda Brawner |
-| Mollard | Morgan Sterne |
 | Mollard; Roger; The Second Patron | Morgan Sterne |
 | Monsieur Alphonse; Raymond; The Doorman; The Other Man; The Tough | George S Irving |
 | Odilon | Sam Levene |
 | The Barman; The Second Tough | Pat Harrington Sr. |
-| The Chambermaid | Barbara Lou Mattes |
 | The Chambermaid; The Skater | Barbara Lou Mattes |
 | The Croupier | Jules Munshin |
-| The Fourth Patron | Bill Becker |
-| The Other Man | George S Irving |
 | The Second Tough | Pat Harrington |
 | Unnamed role | Zero Mostel |
 

@@ -142,13 +142,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Al"
-      performer: "Michael Stuhlbarg"
-      person_id: "79217"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Sylvia"
       performer: "Nora Mae Lyng"
       person_id: "85203"
@@ -555,7 +548,6 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| Al | Michael Stuhlbarg |
 | Al; Radio Announcer | Michael Stuhlbarg |
 | Audrey Trowbridge | Julie Hagerty |
 | Charlie | Jerry Stiller |

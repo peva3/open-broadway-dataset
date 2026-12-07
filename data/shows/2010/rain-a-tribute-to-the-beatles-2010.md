@@ -30,48 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Performer"
-      performer: "Chris Smallwood"
-      person_id: "17773"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "David Leon"
-      person_id: "21981"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Douglas Cox"
-      person_id: "25653"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Graham Alexander"
-      person_id: "41762"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Jim Irizarry"
-      person_id: "55497"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Jimmy Pou"
-      person_id: "55693"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "George Harrison"
       performer: "Joe Bithorn"
       person_id: "56239"
@@ -79,37 +37,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Performer"
-      performer: "Joe Bologna"
-      person_id: "56243"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Paul McCartney"
       performer: "Joey Curatolo"
       person_id: "56652"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Mac Ruffing"
-      person_id: "71165"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Mark Beyer"
-      person_id: "74585"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Mark Lewis"
-      person_id: "74707"
       billing: null
       start: null
       end: null
@@ -124,13 +54,6 @@ people:
     - character: "John Lennon"
       performer: "Steve Landes"
       person_id: "101537"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Tom Teeley"
-      person_id: "105635"
       billing: null
       start: null
       end: null
@@ -695,17 +618,6 @@ No pre-Broadway engagement recorded.
 | Keyboard, Percussion [Alternate] | Mark Lewis |
 | Keyboard/Percussion | Mark Beyer |
 | Paul McCartney | Joey Curatolo |
-| Performer | Tom Teeley |
-| Performer | Chris Smallwood |
-| Performer | David Leon |
-| Performer | Douglas Cox |
-| Performer | Graham Alexander |
-| Performer | Jim Irizarry |
-| Performer | Jimmy Pou |
-| Performer | Joe Bologna |
-| Performer | Mac Ruffing |
-| Performer | Mark Beyer |
-| Performer | Mark Lewis |
 | Ringo Starr | Ralph Castelli |
 | Vocals, Bass, Piano, Guitar | Joey Curatolo |
 | Vocals, Bass, Piano, Guitar [Alternate] | Graham Alexander |

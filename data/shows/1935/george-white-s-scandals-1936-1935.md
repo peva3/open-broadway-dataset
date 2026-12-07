@@ -30,37 +30,9 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Pedestrian"
-      performer: "Alice Carleton"
-      person_id: "3188"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Cabaret Girl"
-      performer: "Alma Saunders"
-      person_id: "3971"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Show Girls"
-      performer: "Ann Budick"
-      person_id: "5206"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "The George White Girls"
       performer: "Ann Collins"
       person_id: "5222"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Southern Belle"
-      performer: "Ann Laxton"
-      person_id: "5325"
       billing: null
       start: null
       end: null
@@ -75,20 +47,6 @@ people:
     - character: "The George White Girls"
       performer: "Bee Allen"
       person_id: "8991"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Taxi Driver"
-      performer: "Bert Foth"
-      person_id: "9852"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Professor Von Kluck"
-      performer: "Bert Lahr"
-      person_id: "9880"
       billing: null
       start: null
       end: null
@@ -110,20 +68,6 @@ people:
     - character: "The George White Girls"
       performer: "Charlotte Mount"
       person_id: "17354"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Nurse in \"Mind Over Matter'"
-      performer: "Claire McQuillen"
-      person_id: "18389"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "\"The Buxom Mrs. Bascom\" Performer"
-      performer: "Cliff Edwards"
-      person_id: "19030"
       billing: null
       start: null
       end: null
@@ -163,20 +107,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "\"Rigoletto\" Assistant"
-      performer: "Edna Page"
-      person_id: "27519"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "The George White Girls"
-      performer: "Eleanor Lovett"
-      person_id: "29103"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "The George White Girls"
       performer: "Eleanor Low"
       person_id: "29104"
@@ -194,34 +124,6 @@ people:
     - character: "The George White Girls"
       performer: "Ernette DuVal"
       person_id: "31634"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Southern Belle"
-      performer: "Ernette Muesseler"
-      person_id: "31635"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Wife in \"A Slight Case of Murder\""
-      performer: "Estelle Jayne"
-      person_id: "31775"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "\"Rigoletto\" Performer"
-      performer: "Eugene Howard"
-      person_id: "32365"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Show Girls"
-      performer: "Fay Long"
-      person_id: "33519"
       billing: null
       start: null
       end: null
@@ -247,27 +149,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Doorman"
-      performer: "Frank Leonard"
-      person_id: "35676"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Reefer Girl"
-      performer: "Grace Gillern"
-      person_id: "41519"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "\"I'm the Fellow Who Loves You\" Performer"
-      performer: "Gracie Barrie"
-      person_id: "41741"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Performer"
       performer: "Gus Raymond"
       person_id: "42206"
@@ -278,13 +159,6 @@ people:
     - character: "Lord Tottingham"
       performer: "Hal Forde"
       person_id: "42885"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Southern Colonel"
-      performer: "Harold Willard"
-      person_id: "43479"
       billing: null
       start: null
       end: null
@@ -310,20 +184,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Mamie Simple McPherson"
-      performer: "Helene Miller"
-      person_id: "45814"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Reporter"
-      performer: "James Langford"
-      person_id: "51781"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Pedestrian"
       performer: "\"i\" Jane Cooper"
       person_id: "52520"
@@ -334,27 +194,6 @@ people:
     - character: "The George White Girls"
       performer: "Jane Oliver"
       person_id: "52712"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Reefer Girl"
-      performer: "Jean Gale"
-      person_id: "53562"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "The George White Girls"
-      performer: "Jean Mills"
-      person_id: "53674"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "The George White Girls"
-      performer: "Jesse Reed"
-      person_id: "55128"
       billing: null
       start: null
       end: null
@@ -376,20 +215,6 @@ people:
     - character: "The George White Girls"
       performer: "June Tempest"
       person_id: "61512"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Reefer Girl"
-      performer: "Laura Shevlin"
-      person_id: "65009"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "\"Cigarette\" Performer"
-      performer: "Lois Eckhart"
-      person_id: "68316"
       billing: null
       start: null
       end: null
@@ -436,20 +261,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Show Girls"
-      performer: "Nancy Lewis"
-      person_id: "83530"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Show Girls"
-      performer: "Patsy Ruth"
-      person_id: "87320"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "The George White Girls"
       performer: "Paula Manners"
       person_id: "88159"
@@ -460,20 +271,6 @@ people:
     - character: "The George White Girls"
       performer: "Paulette Gwynne"
       person_id: "88206"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Reefer Girl"
-      performer: "Peggy Bady"
-      person_id: "88479"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Plumber"
-      performer: "Peggy Moseley"
-      person_id: "88639"
       billing: null
       start: null
       end: null
@@ -492,20 +289,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Cabaret Girl"
-      performer: "Renee Johnson"
-      person_id: "92201"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "\"I've Got to Get Hot\" Announcer"
-      performer: "Richard Lane"
-      person_id: "92903"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "The George White Girls"
       performer: "Roslyn Shaw"
       person_id: "96372"
@@ -516,20 +299,6 @@ people:
     - character: "Pedestrian"
       performer: "\"ii\" Roy Williams"
       person_id: "96651"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "\"Anything Can Happen\" Announcer"
-      performer: "Rudy Vallee"
-      person_id: "96831"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "The George White Girls"
-      performer: "Rusty Anderson"
-      person_id: "97015"
       billing: null
       start: null
       end: null
@@ -565,34 +334,6 @@ people:
     - character: "Guard"
       performer: "Vance Elliott"
       person_id: "106697"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Show Girls"
-      performer: "Vera Devine"
-      person_id: "106849"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Southern Belle"
-      performer: "Verna Long"
-      person_id: "106973"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "5 and 10 Salesgirl"
-      performer: "Vivian Porter"
-      person_id: "108198"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Professor"
-      performer: "Willie Howard"
-      person_id: "111763"
       billing: null
       start: null
       end: null
@@ -1115,37 +856,26 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| "Anything Can Happen" Announcer | Rudy Vallee |
 | "Anything Can Happen" Announcer; "I'm the Fellow Who Loves You" Performer; "May I Have My Gloves" Performer; "The (Daring Young) Man on the Flying Trapeze" Performer; A Fellow from Maine; Brother Sublime | Rudy Vallee |
-| "Cigarette" Performer | Lois Eckhart |
 | "I'm the Fellow Who Loves You" Performer | The Apollo Quartete |
-| "I'm the Fellow Who Loves You" Performer | Gracie Barrie |
 | "I'm the Fellow Who Loves You" Performer; "May I Have My Gloves" Performer; Plumber; The George White Girls | Peggy Moseley |
-| "I've Got to Get Hot" Announcer | Richard Lane |
-| "Rigoletto" Assistant | Edna Page |
 | "Rigoletto" Assistant; Pedestrian | Alice Carleton |
-| "Rigoletto" Performer | Eugene Howard |
 | "Selassie and His Army" Performer | Sam, Ted & Ray |
 | "Selassie and His Army" Performer | Sam, Ted &amp; Ray |
-| "The Buxom Mrs. Bascom" Performer | Cliff Edwards |
 | "Truckin' in My Tails" Performer; Pedestrian | Jane Cooper |
 | "Tune In on the World's First Television Broadcast" Performe; Southern Belle | Verna Long |
 | "Tune In on the World's First Television Broadcast" Performe; Southern Belle | Ann Laxton |
-| 5 and 10 Salesgirl | Vivian Porter |
 | 5 and 10 Salesgirl; The George White Girls | Vivian Porter |
 | A White Wing; Reefer Girl; The George White Girls | Laura Shevlin |
 | Abie; Henry; Ukelele Ike; "The Buxom Mrs. Bascom" Performer | Cliff Edwards |
 | Al Jolson; McGee; Mussolini; "I'm the Fellow Who Loves You" Performer; "Rigoletto" Performer; Client; Professor | Willie Howard |
 | Ambrose; De Leon; Lord Marleybone; Mr. N.B. Cee; Professor Von Kluck; "I'm the Fellow Who Loves You" Performer; "The Buxom Mrs. Bascom" Performer | Bert Lahr |
-| Cabaret Girl | Alma Saunders |
-| Cabaret Girl | Renee Johnson |
 | Cabaret Girl; The George White Girls | Eleanor Lovett |
 | Cabaret Girl; The George White Girls | Alma Saunders |
 | Cabaret Girl; The George White Girls | Jesse Reed |
 | Cabaret Girl; The George White Girls | Renee Johnson |
 | Cabaret Girl; The George White Girls | Rusty Anderson |
 | Catherine; Mrs. N.B. Cee; Mrs. Vandermuts; Wife in "A Slight Case of Murder"; Wife in "Mind Over Matter" | Estelle Jayne |
-| Doorman | Frank Leonard |
 | Doorman; Reporter | Frank Leonard |
 | Guard | Vance Elliott |
 | Josephine; Mamie Simple McPherson; Pedestrian; The George White Girls | Helene Miller |
@@ -1154,10 +884,7 @@ No pre-Broadway engagement recorded.
 | Lord Tottingham | Hal Forde |
 | Lord Tottingham; Follower; Psychoanalyst; Radio Announcer; Senator; Southern Colonel; Warden | Hal Ford |
 | Mae West; "Anything Can Happen" Performer; "I'm the Fellow Who Loves You" Performer; "I've Got to Get Hot" Performer; A Harlem Girl | Gracie Barrie |
-| Mamie Simple McPherson | Helene Miller |
 | Napoleon; "Rigoletto" Performer; Lawyer | Eugene Howard |
-| Nurse in "Mind Over Matter' | Claire McQuillen |
-| Pedestrian | Alice Carleton |
 | Pedestrian | "i" Jane Cooper |
 | Pedestrian | "ii" Roy Williams |
 | Pedestrian; Reporter | James Langford |
@@ -1171,33 +898,15 @@ No pre-Broadway engagement recorded.
 | Performer | Gus Raymond |
 | Performer | Jimmy Shea |
 | Pied Piper | Edgar Battler |
-| Plumber | Peggy Moseley |
 | Pride; Cabaret Girl; Nurse in "Mind Over Matter'; Stenographer in "A Slight Case of Murder"; Stenographer in "Boondoggling"; The George White Girls | Claire McQuillen |
-| Professor | Willie Howard |
-| Professor Von Kluck | Bert Lahr |
-| Reefer Girl | Grace Gillern |
-| Reefer Girl | Jean Gale |
-| Reefer Girl | Laura Shevlin |
-| Reefer Girl | Peggy Bady |
 | Reefer Girl; The George White Girls | Grace Gillern |
 | Reefer Girl; The George White Girls | Jean Mills |
 | Reefer Girl; The George White Girls | Peggy Bady |
-| Reporter | James Langford |
-| Show Girls | Vera Devine |
-| Show Girls | Fay Long |
 | Show Girls | Florette DuElk |
-| Show Girls | Ann Budick |
-| Show Girls | Nancy Lewis |
-| Show Girls | Patsy Ruth |
 | Show Girls; Southern Belle | Ernette Muesseler |
 | Show Girls; Southern Belle | Patsy Ruth |
-| Southern Belle | Verna Long |
-| Southern Belle | Ernette Muesseler |
-| Southern Belle | Ann Laxton |
 | Southern Belle; Pedestrian; Show Girls | Vera Devine |
-| Southern Colonel | Harold Willard |
 | Stanford; "Anything Can Happen" Announcer; "I've Got to Get Hot" Announcer; Announcer in "Boondoggling"; Announcer in "The French Lesson"; Butler; Policy Man | Richard Lane |
-| Taxi Driver | Bert Foth |
 | Taxi Driver; The George White Girls | Bert Foth |
 | The George White Girls | Betty Hall |
 | The George White Girls | Betty Shaw |
@@ -1206,7 +915,6 @@ No pre-Broadway engagement recorded.
 | The George White Girls | Dorothea Jackson |
 | The George White Girls | Dorothy Reed |
 | The George White Girls | Edna Jans |
-| The George White Girls | Eleanor Lovett |
 | The George White Girls | Eleanor Low |
 | The George White Girls | Eleanor Witt |
 | The George White Girls | Ernette DuVal |
@@ -1217,8 +925,6 @@ No pre-Broadway engagement recorded.
 | The George White Girls | Helen Saty |
 | The George White Girls | Ann Collins |
 | The George White Girls | Jane Oliver |
-| The George White Girls | Jean Mills |
-| The George White Girls | Jesse Reed |
 | The George White Girls | Josephine Carr |
 | The George White Girls | June Tempest |
 | The George White Girls | Louise Arthur |
@@ -1234,10 +940,8 @@ No pre-Broadway engagement recorded.
 | The George White Girls | Polly Sturgis |
 | The George White Girls | Prudence Hayes |
 | The George White Girls | Roslyn Shaw |
-| The George White Girls | Rusty Anderson |
 | The George White Girls | Sally Weant |
 | Trusty; "Cigarette" Performer; Southern Colonel | Harold Willard |
-| Wife in "A Slight Case of Murder" | Estelle Jayne |
 
 Roles are alphabetical; the source does not preserve billing order.
 

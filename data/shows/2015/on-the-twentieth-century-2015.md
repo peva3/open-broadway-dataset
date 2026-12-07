@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Performer"
-      performer: "Analisa Leaming"
-      person_id: "4477"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Bruce Granit"
       performer: "Andy Karl"
       person_id: "4877"
@@ -45,92 +38,8 @@ people:
       end: null
       note: null
     - character: "Performer"
-      performer: "Andy Taylor"
-      person_id: "4909"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Bahiyah Hibah"
-      person_id: "8076"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Ben Crawford"
-      person_id: "9160"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Drew King"
-      person_id: "25823"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Erica Mansfield"
-      person_id: "31305"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "James Moye"
-      person_id: "51948"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
       performer: "Jenifer Foote"
       person_id: "54407"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Jim Walton"
-      person_id: "55585"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Justin Bowen"
-      person_id: "61560"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Kevin Ligon"
-      person_id: "63663"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Lily Garland"
-      performer: "Kristin Chenoweth"
-      person_id: "64152"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Linda Mugleston"
-      person_id: "67801"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Mamie Parris"
-      person_id: "71837"
       billing: null
       start: null
       end: null
@@ -156,13 +65,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Performer"
-      performer: "Paula Leggett Chase"
-      person_id: "88150"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Oscar Jaffe"
       performer: "Peter Gallagher"
       person_id: "89164"
@@ -171,29 +73,8 @@ people:
       end: null
       note: null
     - character: "Performer"
-      performer: "Phillip Attmore"
-      person_id: "89895"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
       performer: "Preston Truman Boyd"
       person_id: "90393"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Richard Riaz Yoder"
-      person_id: "93083"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Rick Faugno"
-      person_id: "93319"
       billing: null
       start: null
       end: null
@@ -1523,31 +1404,14 @@ No pre-Broadway engagement recorded.
 | Imelda Thornton; Actor, Passenger, Ensemble | Paula Leggett Chase |
 | Letitia Peabody Primrose | Mary Louise Wilson |
 | Letitia Primrose | Mary Louise Wilson |
-| Lily Garland | Kristin Chenoweth |
 | Max Jacobs; Actor, Passenger, Ensemble | James Moye |
 | Mildred Plotka/Lily Garland | Kristin Chenoweth |
 | Oliver Webb | Mark Linn Baker |
 | Oscar Jaffe | Peter Gallagher |
 | Oscar Jaffee | Peter Gallagher |
 | Owen O'Malley | Michael McGrath |
-| Performer | Drew King |
-| Performer | Erica Mansfield |
-| Performer | Analisa Leaming |
-| Performer | Andy Taylor |
-| Performer | James Moye |
 | Performer | Jenifer Foote |
-| Performer | Jim Walton |
-| Performer | Justin Bowen |
-| Performer | Kevin Ligon |
-| Performer | Linda Mugleston |
-| Performer | Mamie Parris |
-| Performer | Bahiyah Hibah |
-| Performer | Paula Leggett Chase |
-| Performer | Phillip Attmore |
 | Performer | Preston Truman Boyd |
-| Performer | Ben Crawford |
-| Performer | Richard Riaz Yoder |
-| Performer | Rick Faugno |
 | Porter; Actor, Passenger, Ensemble | Drew King |
 | Porter; Actor, Passenger, Ensemble | Phillip Attmore |
 | Porter; Actor, Passenger, Ensemble | Richard Riaz Yoder |

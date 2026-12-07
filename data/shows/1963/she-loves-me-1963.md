@@ -66,13 +66,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Caroler"
-      performer: "Gino Conforti"
-      person_id: "40640"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Steven Kodaly"
       performer: "Jack Cassidy"
       person_id: "50132"
@@ -87,13 +80,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "5th Customer"
-      performer: "Jety Herlick"
-      person_id: "55333"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Caroler"
       performer: "Jo Wilder"
       person_id: "55791"
@@ -104,13 +90,6 @@ people:
     - character: "Couple"
       performer: "Joe Ross"
       person_id: "56496"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Magda"
-      performer: "Judy West"
-      person_id: "60822"
       billing: null
       start: null
       end: null
@@ -634,13 +613,11 @@ No pre-Broadway engagement recorded.
 | 2nd Customer; One of a couple | Peg Murray |
 | 3rd Customer | Trude Adams |
 | 4th Customer; Magda; Window Shopper | Judy West |
-| 5th Customer | Jety Herlick |
 | 5th Customer; Nurse; Window Shopper | Jety Herlick |
 | 6th Customer; Stefanie | Victoria Mansfield |
 | Amalia Balash | Barbara Cook |
 | Arpad Laszlo | Ralph Williams |
 | Busboy | Al De Sio |
-| Caroler | Gino Conforti |
 | Caroler | Jo Wilder |
 | Caroler; Mr. Keller; Violinist | Gino Conforti |
 | Caroler; One of a couple | Joe Ross |
@@ -654,7 +631,6 @@ No pre-Broadway engagement recorded.
 | Headwaiter | Wood Romoff |
 | Ilona Ritter | Barbara Baxley |
 | Ladislav Sipos | Nathaniel Frey |
-| Magda | Judy West |
 | Mr. Maraczek | Ludwig Donath |
 | Paul | Les Martin |
 | Steven Kodaly | Jack Cassidy |

@@ -93,13 +93,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Dr. Porzowsky"
-      performer: "Joseph King"
-      person_id: "59727"
-      billing: null
-      start: null
-      end: null
-      note: null
   understudies: []
   swings: []
   standbys: []
@@ -224,7 +217,6 @@ No pre-Broadway engagement recorded.
 | Butler | Louis Milner |
 | Comrade Crown | Harry Tebbutt |
 | Della | Kathleen Costa |
-| Dr. Porzowsky | Joseph King |
 | Eleazur | Claude Tonsick |
 | Josiah Amon | Kirk Brown Jr. |
 | Mira | Ruth Guion |

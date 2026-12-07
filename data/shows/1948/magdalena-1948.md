@@ -37,23 +37,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Servant"
-      performer: "Arthur Veiga"
-      person_id: "7360"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Singer"
       performer: "Audrey Guard"
       person_id: "7615"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Singer"
-      performer: "Betty Brusher"
-      person_id: "10512"
       billing: null
       start: null
       end: null
@@ -82,13 +68,6 @@ people:
     - character: "Doctor Lopez"
       performer: "Carl Milletaire"
       person_id: "14343"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Singer"
-      performer: "Christine Matsios"
-      person_id: "17948"
       billing: null
       start: null
       end: null
@@ -254,23 +233,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Danseuse"
-      performer: "Lorraine Miller"
-      person_id: "68749"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Singer"
       performer: "Lucy Andonian"
       person_id: "69995"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Bailadora"
-      performer: "Marie Groscup"
-      person_id: "73496"
       billing: null
       start: null
       end: null
@@ -306,13 +271,6 @@ people:
     - character: "Dancer"
       performer: "Matt Mattox"
       person_id: "76606"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Soldier"
-      performer: "Maurice Monte"
-      person_id: "77200"
       billing: null
       start: null
       end: null
@@ -394,13 +352,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Servant"
-      performer: "Ralph Graves"
-      person_id: "91070"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Dancer"
       performer: "Ralph Smith"
       person_id: "91184"
@@ -422,13 +373,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Servant"
-      performer: "Robert Meser"
-      person_id: "94537"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Dancer"
       performer: "Robert Thompson"
       person_id: "94894"
@@ -446,13 +390,6 @@ people:
     - character: "Singer"
       performer: "Ross Lynch"
       person_id: "96404"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Major Domo"
-      performer: "Roy Raymond"
-      person_id: "96611"
       billing: null
       start: null
       end: null
@@ -858,7 +795,6 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| Bailadora | Marie Groscup |
 | Bailadora; Dancer | Marie Groscup |
 | Chanteuse | Betty Huff |
 | Chico | Patricia Kirkland |
@@ -885,21 +821,16 @@ No pre-Broadway engagement recorded.
 | Dancer | Rita Charise |
 | Dancer | Robert Thompson |
 | Dancer; Danseuse | Lorraine Miller |
-| Danseuse | Lorraine Miller |
 | Doctor Lopez | Carl Milletaire |
 | General Carabana | Hugo Haas |
 | Juan | Leonard Morganthaler |
 | Major Blanco | Ferdinand Hilt |
-| Major Domo | Roy Raymond |
 | Major Domo; Singer | Roy Raymond |
 | Manuel | Peter Fields |
 | Maria | Dorothy Sarnoff |
 | Padre Josef | Gerhard Pechner |
 | Pedro | John Raitt |
 | Ramon | Henry Reese |
-| Servant | Arthur Veiga |
-| Servant | Ralph Graves |
-| Servant | Robert Meser |
 | Servant; Soldier | Arthur Veiga |
 | Servant; Soldier | Maurice Monte |
 | Servant; Soldier | Ralph Graves |
@@ -908,12 +839,10 @@ No pre-Broadway engagement recorded.
 | Singer | Stanley Roseman |
 | Singer | Stephen Esail |
 | Singer | Theresa Piper |
-| Singer | Betty Brusher |
 | Singer | Tommy Gleason |
 | Singer | Betty Flannagan |
 | Singer | Trudy DeLuz |
 | Singer | Vera Ford |
-| Singer | Christine Matsios |
 | Singer | Gwenn LaKind |
 | Singer | Jean Bishop |
 | Singer | Jeanne Eisen |
@@ -933,7 +862,6 @@ No pre-Broadway engagement recorded.
 | Singer | Robert Hudson |
 | Singer | Ross Lynch |
 | Singer | John King |
-| Soldier | Maurice Monte |
 | Solis | Melva Niles |
 | Teresa | Irra Petina |
 | The Old One | Gene Curtsinger |

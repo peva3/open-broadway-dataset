@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Ferdy"
-      performer: "Alex Nee"
-      person_id: "2526"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ghost of Christmas Past"
       performer: "Andrea Martin"
       person_id: "4593"
@@ -145,27 +138,6 @@ people:
     - character: "Tiny Tim"
       performer: "Sebastian Ortiz"
       person_id: "99192"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ghost of Christmas Present; Mrs. Fezziwig"
-      performer: "LaChanze"
-      person_id: "64465"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "George; Young Ebenezer"
-      performer: "Dan Piering"
-      person_id: "20724"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Father; Marley"
-      performer: "Chris Hoch"
-      person_id: "17717"
       billing: null
       start: null
       end: null
@@ -874,16 +846,12 @@ No pre-Broadway engagement recorded.
 | Bob Cratchit | Dashiell Eaves |
 | Ebenezer Scrooge | Campbell Scott |
 | Father/Marley | Chris Hoch |
-| Father; Marley | Chris Hoch |
-| Ferdy | Alex Nee |
 | Ferdy; Nicholas | Alex Nee |
 | Fezziwig | Evan Harrington |
 | Fred | Brandon Gill |
 | George | Matthew Labanca |
-| George; Young Ebenezer | Dan Piering |
 | Ghost of Christmas Past | Andrea Martin |
 | Ghost of Christmas Present/Mrs. Fezziwig | LaChanze |
-| Ghost of Christmas Present; Mrs. Fezziwig | LaChanze |
 | Jess | Hannah Elless |
 | Little Fan | Rachel Prather |
 | Mrs. Cratchit | Erica Dorfler |

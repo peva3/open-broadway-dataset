@@ -44,13 +44,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Gracia Queseda"
-      performer: "Dion Allen"
-      person_id: "23622"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Rochus Lieberman, S.J."
       performer: "Earl Montgomery"
       person_id: "26418"
@@ -382,7 +375,6 @@ No pre-Broadway engagement recorded.
 | Father Claussner, S.J.; Gracia Queseda | Dion Allen |
 | Father Reinegg, S.J. | Joseph Dooley |
 | Father Torres, S.J. | Ray Rizzo |
-| Gracia Queseda | Dion Allen |
 | Jose Bustillos | John Marley |
 | Ladislaus Oros, S.J. | Wesley Addy |
 | Lorenzo Querini | Philip Bourneuf |

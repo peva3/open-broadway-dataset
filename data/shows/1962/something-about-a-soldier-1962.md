@@ -31,13 +31,6 @@ venues:
 people:
   cast:
     - character: "Performer"
-      performer: "Alan Mixon"
-      person_id: "1884"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
       performer: "Anthony Roberts"
       person_id: "6253"
       billing: null
@@ -45,22 +38,8 @@ people:
       end: null
       note: null
     - character: "Performer"
-      performer: "Ken Kercheval"
-      person_id: "63176"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
       performer: "Kevin McCarthy"
       person_id: "63676"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Ralph Meeker"
-      person_id: "91123"
       billing: null
       start: null
       end: null
@@ -374,11 +353,8 @@ No pre-Broadway engagement recorded.
 | Intelligence Officer | Alan Mixon |
 | Jacob | Salvatore Mineo |
 | Joleen Davis | Gretchen Walther |
-| Performer | Alan Mixon |
 | Performer | Anthony Roberts |
-| Performer | Ken Kercheval |
 | Performer | Kevin McCarthy |
-| Performer | Ralph Meeker |
 | Performer | Sal Mineo |
 | Pop Davis | Robert Donley |
 | Toat | Ralph Meeker |

@@ -282,27 +282,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Performer; Performer"
-      performer: "Hal Anthony"
-      person_id: "42857"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer; Performer"
-      performer: "Marion Bailey"
-      person_id: "73953"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer; Performer"
-      performer: "Gracie Barrie"
-      person_id: "41741"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Performer"
       performer: "Paul Bartels"
       person_id: "87447"
@@ -313,13 +292,6 @@ people:
     - character: "Performer"
       performer: "Barbara Bernard"
       person_id: "8140"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer; Performer"
-      performer: "Matthew Bocchino"
-      person_id: "76663"
       billing: null
       start: null
       end: null
@@ -380,13 +352,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Performer; Performer"
-      performer: "Eleanor Dawn"
-      person_id: "29013"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Performer"
       performer: "Vera Deane"
       person_id: "106847"
@@ -415,44 +380,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Performer; Performer"
-      performer: "Harold Gary"
-      person_id: "43284"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer; Performer"
-      performer: "Ted Gary"
-      person_id: "103207"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer; Performer"
-      performer: "Luella Gear"
-      person_id: "70101"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Performer"
       performer: "Lois Gerard"
       person_id: "68326"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer; Performer"
-      performer: "Phillip Gordon"
-      person_id: "89912"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer; Performer"
-      performer: "Harry Hale"
-      person_id: "44022"
       billing: null
       start: null
       end: null
@@ -464,20 +394,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Performer; Performer"
-      performer: "Wilma Horner"
-      person_id: "111848"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer; Performer"
-      performer: "Willie Howard"
-      person_id: "111763"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Performer"
       performer: "William Howell"
       person_id: "110881"
@@ -485,37 +401,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Performer; Performer"
-      performer: "Betty Kean"
-      person_id: "10672"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer; Performer"
-      performer: "Stapleton Kent"
-      person_id: "100991"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer; Performer"
-      performer: "Philip King"
-      person_id: "89760"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Performer"
       performer: "Richard Kollmar"
       person_id: "92886"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer; Performer"
-      performer: "Bobby Lane"
-      person_id: "12300"
       billing: null
       start: null
       end: null
@@ -569,23 +457,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Performer; Performer"
-      performer: "Frances O'Day"
-      person_id: "34778"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Performer"
       performer: "Roberta Ogg"
       person_id: "95074"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer; Performer"
-      performer: "Dale Priest"
-      person_id: "20538"
       billing: null
       start: null
       end: null
@@ -604,27 +478,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Performer; Performer"
-      performer: "Irene Reilly"
-      person_id: "48536"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer; Performer"
-      performer: "Helenita Riordan"
-      person_id: "45848"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer; Performer"
-      performer: "David Rollins"
-      person_id: "22207"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Performer"
       performer: "Luba Rostova"
       person_id: "69723"
@@ -639,30 +492,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Performer; Performer"
-      performer: "Jean Stanton"
-      person_id: "53757"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer; Performer"
-      performer: "Edna Ward"
-      person_id: "27574"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Performer"
       performer: "Marion Warnes"
       person_id: "74233"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer; Performer"
-      performer: "Frances Williams"
-      person_id: "34878"
       billing: null
       start: null
       end: null
@@ -1051,30 +883,6 @@ No pre-Broadway engagement recorded.
 | Performer | Robert Evans |
 | Performer | Roberta Ogg |
 | Performer | Ruth Neslie |
-| Performer; Performer | Stapleton Kent |
-| Performer; Performer | Ted Gary |
-| Performer; Performer | Betty Kean |
-| Performer; Performer | Willie Howard |
-| Performer; Performer | Wilma Horner |
-| Performer; Performer | Bobby Lane |
-| Performer; Performer | Dale Priest |
-| Performer; Performer | David Rollins |
-| Performer; Performer | Edna Ward |
-| Performer; Performer | Eleanor Dawn |
-| Performer; Performer | Frances O'Day |
-| Performer; Performer | Frances Williams |
-| Performer; Performer | Gracie Barrie |
-| Performer; Performer | Hal Anthony |
-| Performer; Performer | Harold Gary |
-| Performer; Performer | Harry Hale |
-| Performer; Performer | Helenita Riordan |
-| Performer; Performer | Irene Reilly |
-| Performer; Performer | Jean Stanton |
-| Performer; Performer | Luella Gear |
-| Performer; Performer | Marion Bailey |
-| Performer; Performer | Matthew Bocchino |
-| Performer; Performer | Philip King |
-| Performer; Performer | Phillip Gordon |
 | Performer; Performer | Remi Martell |
 
 Roles are alphabetical; the source does not preserve billing order.

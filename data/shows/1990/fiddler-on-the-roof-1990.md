@@ -38,44 +38,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Russian Dancer"
-      performer: "Brian Arsenault"
-      person_id: "12796"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Brian Henry"
-      person_id: "12872"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Performer"
       performer: "Chris Jamison"
       person_id: "17721"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Bottle Dancer"
-      performer: "Craig Gahnz"
-      person_id: "19965"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "David Enriquez"
-      person_id: "21708"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "David Masters"
-      person_id: "22045"
       billing: null
       start: null
       end: null
@@ -108,20 +73,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble"
-      performer: "Jeri Sager"
-      person_id: "54769"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Jerry Jarrett"
-      person_id: "54951"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Rabbi"
       performer: "Jerry Matz"
       person_id: "54983"
@@ -139,27 +90,6 @@ people:
     - character: "Bielke"
       performer: "Judy Dodd"
       person_id: "60775"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Shprintze"
-      performer: "Kathy St George"
-      person_id: "62736"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Keith Keen"
-      person_id: "62990"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Bottle Dancer"
-      performer: "Kenneth M Daigle"
-      person_id: "63394"
       billing: null
       start: null
       end: null
@@ -199,13 +129,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble"
-      performer: "Michael Berresse"
-      person_id: "78466"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Nachum"
       performer: "Michael J Farina"
       person_id: "78789"
@@ -213,23 +136,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Mike O'Carroll"
-      person_id: "79627"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Performer"
       performer: "Newton Cole"
       person_id: "84499"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Panchali Null"
-      person_id: "86703"
       billing: null
       start: null
       end: null
@@ -1241,8 +1150,6 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Avram | Jerry Jarrett |
 | Bielke | Judy Dodd |
-| Bottle Dancer | Craig Gahnz |
-| Bottle Dancer | Kenneth M Daigle |
 | Bottle Dancer; Ensemble | Craig Gahnz |
 | Bottle Dancer; Ensemble | David Enriquez |
 | Bottle Dancer; Ensemble | Keith Keen |
@@ -1252,24 +1159,15 @@ No pre-Broadway engagement recorded.
 | Ensemble | Stacey Lynn Brass |
 | Ensemble | Beth Thompson |
 | Ensemble | Todd Heughens |
-| Ensemble | Brian Henry |
-| Ensemble | Jeri Sager |
 | Ensemble | Joanne Borts |
 | Ensemble | Lisa Cartmell |
 | Ensemble | Lou Williford |
 | Ensemble | Marty Ross |
-| Ensemble | Michael Berresse |
 | Ensemble/Other Roles | Stacey Lynn Brass |
 | Ensemble/Other Roles | Beth Thompson |
-| Ensemble/Other Roles | David Enriquez |
-| Ensemble/Other Roles | David Masters |
-| Ensemble/Other Roles | Jerry Jarrett |
 | Ensemble/Other Roles | Joanne Borts |
-| Ensemble/Other Roles | Keith Keen |
 | Ensemble/Other Roles | Lisa Cartmell |
 | Ensemble/Other Roles | Marty Ross |
-| Ensemble/Other Roles | Mike O'Carroll |
-| Ensemble/Other Roles | Panchali Null |
 | Ensemble; Fruma-Sarah | Jeri Sager |
 | Ensemble; Russian Dancer | Brian Arsenault |
 | Ensemble; Russian Dancer | Brian Henry |
@@ -1288,8 +1186,6 @@ No pre-Broadway engagement recorded.
 | Performer | Chris Jamison |
 | Performer | Newton Cole |
 | Rabbi | Jerry Matz |
-| Russian Dancer | Brian Arsenault |
-| Shprintze | Kathy St George |
 | Tevye | Chaim Topol |
 | Tevye (the Dairyman) | Topol |
 | The Fiddler | Stephen Wright |

@@ -58,13 +58,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Tim Timko"
-      performer: "Jeremy Shamos"
-      person_id: "54754"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Rachel"
       performer: "Mary Louise Parker"
       person_id: "76018"
@@ -75,27 +68,6 @@ people:
     - character: "Lloyd"
       performer: "Michael O'Keefe"
       person_id: "79024"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Woman Patient"
-      performer: "Olga Merediz"
-      person_id: "85775"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Sue"
-      performer: "Rosie Perez"
-      person_id: "96336"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Tom"
-      performer: "Thomas Sadoski"
-      person_id: "104737"
       billing: null
       start: null
       end: null
@@ -699,12 +671,8 @@ No pre-Broadway engagement recorded.
 | Rachel | Jennifer Mudge |
 | Rachel | Mary Louise Parker |
 | Roy; Talk Show Host; Tim Timko | Jeremy Shamos |
-| Sue | Rosie Perez |
-| Tim Timko | Jeremy Shamos |
-| Tom | Thomas Sadoski |
 | Tom Jr. | Curtis Mark Williams |
 | Unnamed role | Carson Elrod |
-| Woman Patient | Olga Merediz |
 
 Roles are alphabetical; the source does not preserve billing order.
 

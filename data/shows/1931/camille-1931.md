@@ -192,13 +192,6 @@ people:
       end: null
       note: null
     - character: "Guest"
-      performer: "Richard Waring"
-      person_id: "93241"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Guest"
       performer: "Robert F Ross"
       person_id: "94079"
       billing: null
@@ -371,7 +364,6 @@ No pre-Broadway engagement recorded.
 | Guest | Arnold Moss |
 | Guest | Morris Morrison |
 | Guest | Peter Railey |
-| Guest | Richard Waring |
 | Guest | Robert F Ross |
 | Guest; Servant | Richard Waring |
 | Gustave | Jacob F Ross |

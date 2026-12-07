@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Performer"
-      performer: "Allison Case"
-      person_id: "3861"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Male Standby"
       performer: "Bart Shatto"
       person_id: "8622"
@@ -44,107 +37,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Performer"
-      performer: "Connie Ray"
-      person_id: "19467"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Dale Soules"
-      person_id: "20543"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "David Larsen"
-      person_id: "21961"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Hunter Foster"
-      person_id: "47803"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Jacob Ming Trent"
-      person_id: "50890"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Jay Armstrong Johnson"
-      person_id: "53235"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Jim Newman"
-      person_id: "55527"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Jon Rua"
-      person_id: "59062"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Kathleen Elizabeth Monteleone"
-      person_id: "62473"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Keala Settle"
-      person_id: "62928"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Keith Carradine"
-      person_id: "62967"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Greg"
       performer: "Kristoffer Cusick"
       person_id: "64186"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Mary Gordon Murray"
-      person_id: "75813"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Scott Wakefield"
-      person_id: "99077"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "William Youmans"
-      person_id: "111739"
       billing: null
       start: null
       end: null
@@ -1178,21 +1073,6 @@ No pre-Broadway engagement recorded.
 | Male Standby | Bart Shatto |
 | Mike Ferris | Jim Newman |
 | Norma Valverde | Keala Settle |
-| Performer | William Youmans |
-| Performer | Connie Ray |
-| Performer | Dale Soules |
-| Performer | David Larsen |
-| Performer | Allison Case |
-| Performer | Hunter Foster |
-| Performer | Jacob Ming Trent |
-| Performer | Jay Armstrong Johnson |
-| Performer | Jim Newman |
-| Performer | Jon Rua |
-| Performer | Kathleen Elizabeth Monteleone |
-| Performer | Keala Settle |
-| Performer | Keith Carradine |
-| Performer | Mary Gordon Murray |
-| Performer | Scott Wakefield |
 | Ronald McCowan | Jacob Ming Trent |
 | Virginia Drew | Mary Gordon Murray |
 

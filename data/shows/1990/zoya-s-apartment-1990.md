@@ -114,13 +114,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Third Stranger"
-      performer: "Kevin Crawford"
-      person_id: "63622"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Alla Vadimovna"
       performer: "Lauri Landry"
       person_id: "65167"
@@ -487,7 +480,6 @@ No pre-Broadway engagement recorded.
 | Tailor; Third Stranger | Kevin Crawford |
 | The Dead Body of Ivan Vasilyevich | Joe Palmieri |
 | The Dead Body of Ivan Vasilyevich | Joseph Palmieri |
-| Third Stranger | Kevin Crawford |
 | Zoya Denisovna Peltz | Linda Thorson |
 
 Roles are alphabetical; the source does not preserve billing order.

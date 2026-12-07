@@ -38,13 +38,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Dancing Ensemble"
-      performer: "Brian Bullard"
-      person_id: "12810"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ali Hakim"
       performer: "Bruce Adler"
       person_id: "13115"
@@ -94,13 +87,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Dancer"
-      performer: "Ilene Strickler"
-      person_id: "48135"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Swing Dancer"
       performer: "Jerry Ziaja"
       person_id: "55058"
@@ -111,13 +97,6 @@ people:
     - character: "Singing Ensemble"
       performer: "Jessica Molaskey"
       person_id: "55184"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Singer"
-      performer: "Joel T Myers"
-      person_id: "56622"
       billing: null
       start: null
       end: null
@@ -136,30 +115,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Dancer"
-      performer: "Kevin Ryan"
-      person_id: "63710"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dancing Ensemble"
-      performer: "Kristina Koebel"
-      person_id: "64174"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Curly"
       performer: "Laurence Guittard"
       person_id: "65120"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Laurey's Friend"
-      performer: "Leslie Morris"
-      person_id: "66736"
       billing: null
       start: null
       end: null
@@ -171,23 +129,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Dancer"
-      performer: "Louise Hickey"
-      person_id: "69479"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Singer"
       performer: "M Lynne Wieneke"
       person_id: "70732"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Laurey's Friend"
-      performer: "Martha Traverse"
-      person_id: "75174"
       billing: null
       start: null
       end: null
@@ -206,13 +150,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Dancer"
-      performer: "Michael Page"
-      person_id: "79043"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Singer"
       performer: "Nick Holley"
       person_id: "84669"
@@ -220,79 +157,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Singing Ensemble"
-      performer: "Nick Jolley"
-      person_id: "84674"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dancing Ensemble"
-      performer: "Patti Ross"
-      person_id: "87365"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Singing Ensemble"
-      performer: "Philip Rash"
-      person_id: "89822"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dancer"
-      performer: "Phillip Candler"
-      person_id: "89902"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Singer"
-      performer: "Robert Ray"
-      person_id: "94708"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dancer"
-      performer: "Robert Sullivan"
-      person_id: "94859"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ali Hakim"
       performer: "Robertson Carricart"
       person_id: "95109"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Singer"
-      performer: "Stephen Crain"
-      person_id: "101232"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dancer"
-      performer: "Susan Whelan"
-      person_id: "102221"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Singing Ensemble"
-      performer: "Sydney Anderson"
-      person_id: "102509"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Laurey's Friend"
-      performer: "Tonda Hannum"
-      person_id: "105782"
       billing: null
       start: null
       end: null
@@ -1066,17 +933,7 @@ No pre-Broadway engagement recorded.
 | Cowboy; Singing Ensemble | Joel T Myers |
 | Curly | Laurence Guittard |
 | Curly (in the Ballet) | "ii" David Evans |
-| Dancer | Susan Whelan |
-| Dancer | Ilene Strickler |
-| Dancer | Kevin Ryan |
-| Dancer | Louise Hickey |
-| Dancer | Michael Page |
-| Dancer | Phillip Candler |
-| Dancer | Robert Sullivan |
-| Dancing Ensemble | Brian Bullard |
 | Dancing Ensemble | Eric Aaron |
-| Dancing Ensemble | Kristina Koebel |
-| Dancing Ensemble | Patti Ross |
 | Dancing Ensemble; Dream Child | Judy Epstein |
 | Dancing Ensemble; Dream Curley | David Evans |
 | Dancing Ensemble; Dream Jud | Anthony Santiago |
@@ -1092,22 +949,13 @@ No pre-Broadway engagement recorded.
 | Jud (in the Ballet) | Anthony Santiago |
 | Jud Fry | Martin Vidnovic |
 | Laurey | Christine Andreas |
-| Laurey's Friend | Tonda Hannum |
-| Laurey's Friend | Leslie Morris |
-| Laurey's Friend | Martha Traverse |
 | Laurey's Friend; Singing Ensemble | Sydney Anderson |
-| Singer | Stephen Crain |
-| Singer | Joel T Myers |
 | Singer | M Lynne Wieneke |
 | Singer | Nick Holley |
-| Singer | Robert Ray |
-| Singing Ensemble | Sydney Anderson |
 | Singing Ensemble | Jessica Molaskey |
 | Singing Ensemble | John Kildahl |
 | Singing Ensemble | Lorraine Foreman |
 | Singing Ensemble | M Lynne Wieneke |
-| Singing Ensemble | Nick Jolley |
-| Singing Ensemble | Philip Rash |
 | Singing Ensemble; Slim | Stephen Crain |
 | Swing Dancer | Gina Martin |
 | Swing Dancer | Jerry Ziaja |

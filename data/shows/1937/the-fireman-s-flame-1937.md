@@ -51,13 +51,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Bowery B'hoy"
-      performer: "Bruce Gordon"
-      person_id: "13173"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Fire Belles"
       performer: "Christie Gillespie"
       person_id: "17848"
@@ -65,23 +58,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Mrs. Howard"
-      performer: "Cynthia Rogers"
-      person_id: "20232"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Fire Belles"
       performer: "Eleanora Dixon"
       person_id: "29209"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Red Heart and Blue Bird Volunteers"
-      performer: "George Stinchfeld"
-      person_id: "39446"
       billing: null
       start: null
       end: null
@@ -107,13 +86,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Mayor Wickham"
-      performer: "Howard Fischer"
-      person_id: "47406"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Nozzle"
       performer: "Isham Keith"
       person_id: "49025"
@@ -131,20 +103,6 @@ people:
     - character: "Fire Belles"
       performer: "Jo Ann Lee"
       person_id: "55741"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Fire Belles"
-      performer: "Julia Hartwell"
-      person_id: "60962"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Policeman"
-      performer: "Lee Burke"
-      person_id: "65579"
       billing: null
       start: null
       end: null
@@ -429,7 +387,6 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Adolphus Vanderpool | Philip Bourneuf |
 | Bedlington | Sellwyn Myers |
-| Bowery B'hoy | Bruce Gordon |
 | Bowery B'hoy; Red Heart and Blue Bird Volunteers | Bruce Gordon |
 | Daphne Vanderpool; Mrs. Howard | Cynthia Rogers |
 | Fire Belles | Christie Gillespie |
@@ -437,21 +394,16 @@ No pre-Broadway engagement recorded.
 | Fire Belles | Honey Sinclaire |
 | Fire Belles | Anna Erskine |
 | Fire Belles | Jo Ann Lee |
-| Fire Belles | Julia Hartwell |
 | Fire Belles | Margaret Ballentine |
 | Fire Belles; Miss Cabot | Julia Hartwell |
 | Harry Howard | Ben Cutler |
 | Jenny | Rose Lieder |
-| Mayor Wickham | Howard Fischer |
 | Mayor Wickham; Red Heart and Blue Bird Volunteers | Howard Fischer |
 | Miss Snodgrass; Fire Belles | Anna Crouse |
 | Moze | Harry Meehan |
-| Mrs. Howard | Cynthia Rogers |
 | Napoleon Markham | Alan Handley |
 | Nozzle | Isham Keith |
-| Policeman | Lee Burke |
 | Policeman; Red Heart and Blue Bird Volunteers | Lee Burke |
-| Red Heart and Blue Bird Volunteers | George Stinchfeld |
 | Red Heart and Blue Bird Volunteers | James Hayes |
 | Red Heart and Blue Bird Volunteers | Remington Olmstead |
 | Red Heart and Blue Bird Volunteers | Sellwyn Myer |

@@ -37,13 +37,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Daniel Pingree (1650)"
-      performer: "Douglass Montgomery"
-      person_id: "25771"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Beth Harkness"
       performer: "Edith Van Cleve"
       person_id: "27222"
@@ -54,41 +47,6 @@ people:
     - character: "Murdock"
       performer: "Erskine Sanford"
       person_id: "31685"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "An Indian"
-      performer: "Frank Verigun"
-      person_id: "36043"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Gail Pingree"
-      performer: "Gale Sondergaard"
-      person_id: "37550"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Celia"
-      performer: "Gertrude Flynn"
-      person_id: "40230"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Abbie Pingree"
-      performer: "Helen Westley"
-      person_id: "45693"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Mrs. Schuyler Hamilton"
-      performer: "Josephine Hull"
-      person_id: "60202"
       billing: null
       start: null
       end: null
@@ -159,20 +117,6 @@ people:
     - character: "Lindley P. Carver"
       performer: "Spencer Barnes"
       person_id: "100670"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Eddie Thayer"
-      performer: "Stanley Ridges"
-      person_id: "100942"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Luke Pingree"
-      performer: "Wilton Graff"
-      person_id: "111907"
       billing: null
       start: null
       end: null
@@ -371,28 +315,20 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| Abbie Pingree | Helen Westley |
 | Amarylils; Celia | Gertrude Flynn |
-| An Indian | Frank Verigun |
 | An Indian; Harry | Frank Verigun |
 | Beth Harkness | Edith Van Cleve |
-| Celia | Gertrude Flynn |
-| Daniel Pingree (1650) | Douglass Montgomery |
 | Daniel Pingree (1650); Daniel Pingree (1933) | Douglass Montgomery |
 | Daniel Pingree (1849); Eddie Thayer | Stanley Ridges |
-| Eddie Thayer | Stanley Ridges |
 | Ezekial Bell | Claude Rains |
-| Gail Pingree | Gale Sondergaard |
 | Gail Pingree; Lydia Kimball | Gale Sondergaard |
 | Henri | Sanford Meisner |
 | Jake Schwarz | Samuel Goldenberg |
 | Julius Stern | Lester Alden |
 | Lincoln Park; Luke Pingree | Wilton Graff |
 | Lindley P. Carver | Spencer Barnes |
-| Luke Pingree | Wilton Graff |
 | Martha; Mrs. Schuyler Hamilton | Josephine Hull |
 | Mrs. Harry Tsezhin | Mary Jeffery |
-| Mrs. Schuyler Hamilton | Josephine Hull |
 | Murdock | Erskine Sanford |
 | Richard Biddle | Philip Barber |
 | Roger Pingree | Lee Baker |

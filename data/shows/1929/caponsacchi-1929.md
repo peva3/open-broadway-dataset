@@ -65,13 +65,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Salvatore"
-      performer: "Edward Ross"
-      person_id: "28259"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Archbishop of Arezzo"
       performer: "Edwin Cushman"
       person_id: "28462"
@@ -152,13 +145,6 @@ people:
     - character: "Pope Innocent XII"
       performer: "Moffat Johnston"
       person_id: "81463"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Guard at Castelnuovo"
-      performer: "Robert C Schnitzer"
-      person_id: "93837"
       billing: null
       start: null
       end: null
@@ -401,7 +387,6 @@ No pre-Broadway engagement recorded.
 | Giotti; Guard at Castelnuovo | Robert C Schnitzer |
 | Governor of Arezzo | C Norman Hammond |
 | Guard at Castelnuovo | Eric Wetherly |
-| Guard at Castelnuovo | Robert C Schnitzer |
 | Guido Franceschini | Ernest Rowan |
 | Innkeeper at Castelnuovo | S Thomas Gomez |
 | Innkeeper's Servant | LeRoi Operti |
@@ -418,7 +403,6 @@ No pre-Broadway engagement recorded.
 | Pompilia | Ingeborg Torrup |
 | Pope Innocent XII | William Sauter |
 | Pope Innocent XII | Moffat Johnston |
-| Salvatore | Edward Ross |
 | Scalchi | Gordon Hart |
 | Tommati | Gage Bennett |
 | Venturini | Louis Polan |

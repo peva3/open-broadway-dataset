@@ -37,13 +37,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Reporter"
-      performer: "Adrian Aguilar"
-      person_id: "1150"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Rocky Balboa"
       performer: "Andy Karl"
       person_id: "4877"
@@ -79,27 +72,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Miles Jergens"
-      performer: "David Andrew Macdonald"
-      person_id: "21496"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Gazzo"
-      performer: "Eric Anderson"
-      person_id: "31100"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Sugar Jackson"
-      performer: "James Brown III"
-      person_id: "51260"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Gloria"
       performer: "Jennifer Mudge"
       person_id: "54573"
@@ -107,44 +79,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Joanne"
-      performer: "Jenny Lee Stern"
-      person_id: "54662"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Buddy"
-      performer: "John Schiappa"
-      person_id: "58513"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Newscaster"
       performer: "Jonathan Walker"
       person_id: "59214"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Mike"
-      performer: "Kevin Del+Aguila"
-      person_id: "63629"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Shirley"
-      performer: "Kristin Piro"
-      person_id: "64166"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Kid Rizzo"
-      performer: "Luis Salgado"
-      person_id: "70143"
       billing: null
       start: null
       end: null
@@ -163,44 +100,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Angie"
-      performer: "Michelle Aravena"
-      person_id: "79408"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Wysocki"
-      performer: "Ned Eisenberg"
-      person_id: "84039"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dipper Riley"
-      performer: "Okieriete Onaodowan"
-      person_id: "85691"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Rocky Marciano"
-      performer: "Sam J Cahn"
-      person_id: "98112"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Performer"
       performer: "Samantha Shafer"
       person_id: "98255"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Apollo Girl"
-      performer: "Sasha Hutchings"
-      person_id: "98853"
       billing: null
       start: null
       end: null
@@ -212,30 +114,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Linda McKenna"
-      performer: "Vasthy Mompoint"
-      person_id: "106747"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Boxer"
-      performer: "Vince Oddo"
-      person_id: "107384"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Performer"
       performer: "Vincent Corazza"
       person_id: "107405"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Apollo's Manager"
-      performer: "Wallace Smith"
-      person_id: "108853"
       billing: null
       start: null
       end: null
@@ -1704,32 +1585,20 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Adrian | Margo Seibert |
-| Angie | Michelle Aravena |
 | Angie; Ensemble | Michelle Aravena |
 | Apollo Creed | Terence Archie |
-| Apollo Girl | Sasha Hutchings |
 | Apollo Girl; Ensemble | Sasha Hutchings |
-| Apollo's Manager | Wallace Smith |
 | Apollo's Manager; Fight Promoter; Disc Jockey | Wallace Smith |
-| Boxer | Vince Oddo |
 | Boxer; Ensemble | Vince Oddo |
-| Buddy | John Schiappa |
 | Buddy; Jimmy Michaels | John Schiappa |
-| Dipper Riley | Okieriete Onaodowan |
 | Dipper Riley; Apollo's Cornerman | Okieriete Onaodowan |
-| Gazzo | Eric Anderson |
 | Gazzo; Rocky's Cornerman; Tommy Crosetti | Eric Anderson |
 | Gloria | Jennifer Mudge |
-| Joanne | Jenny Lee Stern |
 | Joanne; Ensemble | Jenny Lee Stern |
-| Kid Rizzo | Luis Salgado |
 | Kid Rizzo; Boxer; Rocky's Cornerman | Luis Salgado |
-| Linda McKenna | Vasthy Mompoint |
 | Linda McKenna; Apollo Girl | Vasthy Mompoint |
 | Mickey | Dakin Matthews |
-| Mike | Kevin Del+Aguila |
 | Mike; Watchman; Jack; Doctor | Kevin Del+Aguila |
-| Miles Jergens | David Andrew Macdonald |
 | Miles Jergens; Ensemble | David Andrew Macdonald |
 | Newscaster | Jonathan Walker |
 | Paulie | Danny Mastrogiorgio |
@@ -1739,17 +1608,12 @@ No pre-Broadway engagement recorded.
 | Performer | Mark Zimmerman |
 | Performer | Samantha Shafer |
 | Red Brady | Adam Perry |
-| Reporter | Adrian Aguilar |
 | Reporter; Boxer | Adrian Aguilar |
 | Rocky Balboa | Andy Karl |
-| Rocky Marciano | Sam J Cahn |
 | Rocky Marciano; Boxer; Referee | Sam J Cahn |
-| Shirley | Kristin Piro |
 | Shirley; Apollo Girl | Kristin Piro |
 | Spider Rico; Boxer; Boom Operator | Adam Perry |
-| Sugar Jackson | James Brown III |
 | Sugar Jackson; Boxer; Cameraman | James Brown III |
-| Wysocki | Ned Eisenberg |
 | Wysocki; Announcer; Bob Dunphy | Ned Eisenberg |
 
 Roles are alphabetical; the source does not preserve billing order.

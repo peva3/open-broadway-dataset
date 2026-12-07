@@ -44,13 +44,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Performer"
-      performer: "Clifford Newdahl"
-      person_id: "19100"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Chorus"
       performer: "Dorothy Drum"
       person_id: "25044"
@@ -100,13 +93,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Performer"
-      performer: "Harry Rabke"
-      person_id: "44330"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Dancer"
       performer: "Herta Rittell"
       person_id: "46903"
@@ -114,23 +100,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Performer"
-      performer: "Howard Samples"
-      person_id: "47528"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Dancer"
       performer: "Inez Goetz"
       person_id: "48251"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "John Charles Gilbert"
-      person_id: "57112"
       billing: null
       start: null
       end: null
@@ -149,13 +121,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Performer"
-      performer: "Joseph Wilkins"
-      person_id: "60106"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Greta"
       performer: "Marice Christie"
       person_id: "73302"
@@ -166,27 +131,6 @@ people:
     - character: "Chorus"
       performer: "Marie Craigin"
       person_id: "73398"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Marie Starner"
-      person_id: "73705"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Mary Wilkins"
-      person_id: "76338"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Maurice Tyler"
-      person_id: "77243"
       billing: null
       start: null
       end: null
@@ -208,13 +152,6 @@ people:
     - character: "Chorus"
       performer: "Peggy Scevioure"
       person_id: "88680"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Robert Lee Allen"
-      person_id: "94402"
       billing: null
       start: null
       end: null
@@ -536,15 +473,6 @@ No pre-Broadway engagement recorded.
 | Mrs. Kranz | Evelyn Reide |
 | Novotny | Robert E O'Connor |
 | Novotny | Robert O'Connor |
-| Performer | Clifford Newdahl |
-| Performer | Harry Rabke |
-| Performer | Howard Samples |
-| Performer | John Charles Gilbert |
-| Performer | Joseph Wilkins |
-| Performer | Marie Starner |
-| Performer | Mary Wilkins |
-| Performer | Maurice Tyler |
-| Performer | Robert Lee Allen |
 | Vogel | Joseph Wilkins |
 | Von Schwind | Joseph Toner |
 

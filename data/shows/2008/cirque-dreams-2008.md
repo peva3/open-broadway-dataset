@@ -30,23 +30,9 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Monkey Manipulator"
-      performer: "Alexander Tolstikov"
-      person_id: "2715"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Balancing Giraffe"
       performer: "Anatoliy Yeniy"
       person_id: "4493"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Aerial Bird"
-      performer: "Buyankhishig Ganbaatar"
-      person_id: "13612"
       billing: null
       start: null
       end: null
@@ -65,23 +51,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Contorting Lizard"
-      performer: "Erdenesuvd Ganbaatar"
-      person_id: "31091"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Jungleboy"
       performer: "Glenn Rogers"
       person_id: "40991"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Iryna Dmytruk"
-      person_id: "48846"
       billing: null
       start: null
       end: null
@@ -107,27 +79,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Unicorn"
-      performer: "Judah Frank"
-      person_id: "60642"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Emu"
-      performer: "Konstantin Serov"
-      person_id: "64101"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Bee"
-      performer: "Lauren Diblasi"
-      person_id: "65065"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Percushroomist"
       performer: "\"ii\" Lee Miller"
       person_id: "65677"
@@ -142,30 +93,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble"
-      performer: "Naomi Sampson"
-      person_id: "83686"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Monkey Foot Manipulator"
       performer: "Nataliya Egorova"
       person_id: "83867"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Contorting Lizard"
-      performer: "Odgerel Oyunbaatar"
-      person_id: "85676"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Jungle King"
-      performer: "Pavel Pozdnyakov"
-      person_id: "88334"
       billing: null
       start: null
       end: null
@@ -177,20 +107,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Butterflyer"
-      performer: "Sergey Parshin"
-      person_id: "99312"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Jungle King"
-      performer: "Serguei Slavski"
-      person_id: "99321"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Blackbird Hairialist"
       performer: "Stefka Iordanova"
       person_id: "101025"
@@ -198,23 +114,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Contorting Lizard"
-      performer: "Uranmandakh Amarsanaa"
-      person_id: "106448"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Vine Swinger"
       performer: "Vitalii Lykov"
       person_id: "108097"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Balancing Giraffe"
-      performer: "Vladimir Dovgan"
-      person_id: "108260"
       billing: null
       start: null
       end: null
@@ -705,46 +607,32 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Adventurer | Marcello Balestracci |
-| Aerial Bird | Buyankhishig Ganbaatar |
 | Aerial Bird; Contorting Lizard | Uranmandakh Amarsanaa |
 | Aerial Bird; Contorting Lizard | Buyankhishig Ganbaatar |
 | Aerial Bird; Contorting Lizard | Erdenesuvd Ganbaatar |
 | Aerial Bird; Contorting Lizard | Odgerel Oyunbaatar |
-| Balancing Giraffe | Vladimir Dovgan |
 | Balancing Giraffe | Anatoliy Yeniy |
 | Balancing Giraffe; Snake Roller | Vladimir Dovgan |
-| Bee | Lauren Diblasi |
 | Bee; Ensemble | Iryna Dmytruk |
 | Bee; Ensemble | Lauren Diblasi |
 | Blackbird Hairialist | Stefka Iordanova |
-| Butterflyer | Sergey Parshin |
 | Butterflyer; Ensemble | Naomi Sampson |
 | Butterflyer; Jungle King | Sergey Parshin |
-| Contorting Lizard | Uranmandakh Amarsanaa |
-| Contorting Lizard | Erdenesuvd Ganbaatar |
-| Contorting Lizard | Odgerel Oyunbaatar |
-| Emu | Konstantin Serov |
 | Emu; Ensemble | Konstantin Serov |
-| Ensemble | Iryna Dmytruk |
-| Ensemble | Naomi Sampson |
 | Ensemble; Jungle King | Pavel Pozdnyakov |
 | Ensemble; Unicorn | Judah Frank |
 | Frog Juggler | Ruslan Dmytruk |
-| Jungle King | Pavel Pozdnyakov |
-| Jungle King | Serguei Slavski |
 | Jungle King; Monkey Manipulator | Alexander Tolstikov |
 | Jungle King; Monkey Manipulator | Serguei Slavski |
 | Jungleboy | Zachary Carroll |
 | Jungleboy | Glenn Rogers |
 | Monkey Foot Manipulator | Nataliya Egorova |
-| Monkey Manipulator | Alexander Tolstikov |
 | Mother Nature | Jill Diane |
 | Percushroomist | Lee Miller |
 | Percushroomist | "ii" Lee Miller |
 | Soultree Violinist | Jared Burnett |
 | Trapeze Owl | Carly Sheridan |
 | Trapeze Owl | Ivan Dotsenko |
-| Unicorn | Judah Frank |
 | Vine Swinger | Vitalii Lykov |
 | Vine Swinger | Denys Kucher |
 

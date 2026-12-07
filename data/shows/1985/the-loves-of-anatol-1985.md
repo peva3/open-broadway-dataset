@@ -37,51 +37,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Flieder"
-      performer: "Daniel Southern"
-      person_id: "21064"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Baron Diebl"
-      performer: "Kurt Johnson"
-      person_id: "64220"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Johann"
-      performer: "Louis Turenne"
-      person_id: "69291"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Franz"
       performer: "Mark Fotopoulos"
       person_id: "74632"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Emilie"
-      performer: "Mary Joan Negro"
-      person_id: "76362"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ilona"
-      performer: "Michael Learned"
-      person_id: "78885"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "The Lady in Black"
-      performer: "Pamela Sousa"
-      person_id: "86686"
       billing: null
       start: null
       end: null
@@ -100,23 +58,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Franz"
-      performer: "Reed Jones"
-      person_id: "91948"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Anatol"
       performer: "Stephen Collins"
       person_id: "101227"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Annie"
-      performer: "Valerie Mahaffey"
-      person_id: "106613"
       billing: null
       start: null
       end: null
@@ -508,26 +452,18 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Anatol | Stephen Collins |
 | Annette; Annie | Valerie Mahaffey |
-| Annie | Valerie Mahaffey |
 | Annie | Cora Leah Doyle |
-| Baron Diebl | Kurt Johnson |
 | Baron Diebl; Gentleman | Kurt Johnson |
 | Bianca; The Lady in Black | Pamela Sousa |
 | Cora; Emilie | Mary Joan Negro |
-| Emilie | Mary Joan Negro |
-| Flieder | Daniel Southern |
 | Flieder; Gentleman | Daniel Southern |
 | Franz | Mark Fotopoulos |
-| Franz | Reed Jones |
 | Franz; The Young Gentleman | Reed Jones |
 | Gabrielle | Wendy Radford |
 | Gabrielle; Ilona | Michael Learned |
 | Gentleman; Johann | Louis Turenne |
-| Ilona | Michael Learned |
-| Johann | Louis Turenne |
 | Max | Philip Bosco |
 | Solo Vocalist | Patricia Brooks |
-| The Lady in Black | Pamela Sousa |
 
 Roles are alphabetical; the source does not preserve billing order.
 

@@ -31,20 +31,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Ensemble/Other Roles"
-      performer: "Alexander Orfaly"
-      person_id: "2683"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Charles Mayer"
-      person_id: "16711"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Hodel"
       performer: "Christopher Callen"
       person_id: "18034"
@@ -59,13 +45,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble/Other Roles"
-      performer: "David Horwitz"
-      person_id: "21859"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Nachum"
       performer: "David Masters"
       person_id: "22045"
@@ -73,44 +52,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Debra Timmons"
-      person_id: "22747"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Don Tull"
-      person_id: "24127"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Yussel"
-      performer: "Duane Bodin"
-      person_id: "25856"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Tzeitel"
       performer: "Elizabeth Hale"
       person_id: "29589"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Glen McClaskey"
-      person_id: "40929"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Hope Katcher"
-      person_id: "47242"
       billing: null
       start: null
       end: null
@@ -136,30 +80,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Rivka"
-      performer: "Joyce Martin"
-      person_id: "60533"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Mordcha"
       performer: "Leon Spelman"
       person_id: "66277"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Sima"
-      performer: "Lynn Archer"
-      person_id: "70403"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Shloime"
-      performer: "Matthew Inge"
-      person_id: "76712"
       billing: null
       start: null
       end: null
@@ -174,13 +97,6 @@ people:
     - character: "Avram"
       performer: "Merrill Plaskow II"
       person_id: "78290"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Bottle Dancer"
-      performer: "Myron Curtis"
-      person_id: "83156"
       billing: null
       start: null
       end: null
@@ -213,20 +129,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Rick Friesen"
-      person_id: "93322"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Robert L Hultman"
-      person_id: "94367"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Yente"
       performer: "Ruth Jaroslow"
       person_id: "97237"
@@ -237,13 +139,6 @@ people:
     - character: "The Fiddler"
       performer: "Sammy Bayes"
       person_id: "98269"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Shelley Wolf"
-      person_id: "99725"
       billing: null
       start: null
       end: null
@@ -262,23 +157,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Label"
-      performer: "Tog Richards"
-      person_id: "105261"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "The Fiddler"
       performer: "Vito Durante"
       person_id: "108100"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Wallace Munro"
-      person_id: "108844"
       billing: null
       start: null
       end: null
@@ -834,7 +715,6 @@ No pre-Broadway engagement recorded.
 | Bascha | Shelley Wolf |
 | Bielke | Tiffany Bogart |
 | Bluma | Debra Timmons |
-| Bottle Dancer | Myron Curtis |
 | Bottle Dancer; Duvidel; Sasha | Wallace Munro |
 | Bottle Dancer; Hershel | Myron Curtis |
 | Bottle Dancer; Label | Tog Richards |
@@ -842,24 +722,12 @@ No pre-Broadway engagement recorded.
 | Chaim | Glen McClaskey |
 | Chava | Nancy Tompkins |
 | Constable | Alexander Orfaly |
-| Ensemble/Other Roles | Wallace Munro |
-| Ensemble/Other Roles | Charles Mayer |
-| Ensemble/Other Roles | David Horwitz |
-| Ensemble/Other Roles | Debra Timmons |
-| Ensemble/Other Roles | Don Tull |
-| Ensemble/Other Roles | Alexander Orfaly |
-| Ensemble/Other Roles | Glen McClaskey |
-| Ensemble/Other Roles | Hope Katcher |
-| Ensemble/Other Roles | Rick Friesen |
-| Ensemble/Other Roles | Robert L Hultman |
-| Ensemble/Other Roles | Shelley Wolf |
 | Fredel | Hope Katcher |
 | Fruma-Sarah; Rivka | Joyce Martin |
 | Fyedka | Rick Friesen |
 | Golde | Thelma Lee |
 | Grandma Tzeitel; Yussel | Duane Bodin |
 | Hodel | Christopher Callen |
-| Label | Tog Richards |
 | Lazar Wolf | Paul Lipson |
 | Mendel | Paul A Corman |
 | Mirala | Maureen Sadusk |
@@ -868,12 +736,9 @@ No pre-Broadway engagement recorded.
 | Nachum | David Masters |
 | Perchik | Jeff Keller |
 | Rabbi | Charles Mayer |
-| Rivka | Joyce Martin |
 | Schmeril | David Horwitz |
 | Shandel | Jeanne Grant |
-| Shloime | Matthew Inge |
 | Shprintze | Davia Sacks |
-| Sima | Lynn Archer |
 | Sima; Surcha | Lynn Archer |
 | Tevye | Zero Mostel |
 | The Fiddler | Vito Durante |
@@ -883,7 +748,6 @@ No pre-Broadway engagement recorded.
 | Yakov | Patrick Quinn |
 | Yente | Ruth Jaroslow |
 | Yitzuk | Don Tull |
-| Yussel | Duane Bodin |
 
 Roles are alphabetical; the source does not preserve billing order.
 

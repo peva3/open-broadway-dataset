@@ -44,13 +44,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Joachim"
-      performer: "André Garner"
-      person_id: "4840"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Dante Keyes"
       performer: "Anthony Crivello"
       person_id: "6152"
@@ -87,22 +80,8 @@ people:
       end: null
       note: null
     - character: "Ensemble"
-      performer: "Donna Dunmire"
-      person_id: "24441"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
       performer: "Franz C Alderfer"
       person_id: "36244"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Olivia Parker"
-      performer: "Janet Metz"
-      person_id: "52918"
       billing: null
       start: null
       end: null
@@ -114,13 +93,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble"
-      performer: "Jim Weaver"
-      person_id: "55587"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Child"
       performer: "Joshua Walter"
       person_id: "60379"
@@ -128,23 +100,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Beatrice"
-      performer: "Joy Lynn Matthews"
-      person_id: "60456"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Jean L'Adrese"
       performer: "Keith Lee Grant"
       person_id: "62996"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Kim Huber"
-      person_id: "63799"
       billing: null
       start: null
       end: null
@@ -159,20 +117,6 @@ people:
     - character: "Duchess"
       performer: "Kirn Huber"
       person_id: "63937"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Lovette George"
-      person_id: "69684"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "McMahon"
-      performer: "Mark Lotito"
-      person_id: "74713"
       billing: null
       start: null
       end: null
@@ -192,29 +136,8 @@ people:
       end: null
       note: null
     - character: "Ensemble"
-      performer: "Michael Babin"
-      person_id: "78434"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Leary"
-      performer: "Michael McCormick"
-      person_id: "78958"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
       performer: "Monique Midgette"
       person_id: "81679"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Bartender"
-      performer: "Peter Samuel"
-      person_id: "89412"
       billing: null
       start: null
       end: null
@@ -257,13 +180,6 @@ people:
     - character: "Child"
       performer: "Zachary Thornton"
       person_id: "112486"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Marie Christine L'Adrese [Alternate]"
-      performer: "Sherry Boone"
-      person_id: "99812"
       billing: null
       start: null
       end: null
@@ -1170,9 +1086,7 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Bar Patron; Ensemble | Michael Babin |
-| Bartender | Peter Samuel |
 | Bartender; Ensemble; Esau Parker | Peter Samuel |
-| Beatrice | Joy Lynn Matthews |
 | Beatrice; Ensemble | Joy Lynn Matthews |
 | Celeste; Ensemble | Lovette George |
 | Chaka (drums) | David Pleasant |
@@ -1183,13 +1097,8 @@ No pre-Broadway engagement recorded.
 | Duchess | Kirn Huber |
 | Duchess; Ensemble; Grace Parker | Kim Huber |
 | Ensemble | Brent Black |
-| Ensemble | Donna Dunmire |
 | Ensemble | Franz C Alderfer |
 | Ensemble | Ana Maria Andricain |
-| Ensemble | Jim Weaver |
-| Ensemble | Kim Huber |
-| Ensemble | Lovette George |
-| Ensemble | Michael Babin |
 | Ensemble | Monique L Midgette |
 | Ensemble | Monique Midgette |
 | Ensemble | Rosena M. Hill |
@@ -1202,16 +1111,11 @@ No pre-Broadway engagement recorded.
 | Ensemble; Ozelia | Rosena M Hill+Jackson |
 | Gates | Shawn Elliott |
 | Jean L'Adrese | Keith Lee Grant |
-| Joachim | André Garner |
-| Leary | Michael McCormick |
 | Lisette | Kimberly JaJuan |
 | Magdalena | Mary Testa |
 | Marie Christine L'Adrese | Audra McDonald |
 | Marie Christine L'Adrese | Sherry Boone |
-| Marie Christine L'Adrese [Alternate] | Sherry Boone |
 | Marie Christine's Mother | Vivian Reed |
-| McMahon | Mark Lotito |
-| Olivia Parker | Janet Metz |
 | Paris L'Adrese | Darius de Haas |
 | Prisoner #1 | Jennifer Leigh Warren |
 | Prisoner #2 | Andrea Frierson |

@@ -30,23 +30,9 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Reformatory Boy"
-      performer: "Barney Qhobosheane"
-      person_id: "8473"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Choir"
       performer: "Betty Mthombeni"
       person_id: "10746"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Court Attendant"
-      performer: "Caiphus Semenya"
-      person_id: "13965"
       billing: null
       start: null
       end: null
@@ -58,20 +44,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Reformatory Boy"
-      performer: "Douglas Xaba"
-      person_id: "25768"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Choir"
-      performer: "Ernest Mohlomi"
-      person_id: "31549"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Spike Moletsane"
       performer: "Ferdinand Mafata"
       person_id: "33669"
@@ -79,30 +51,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Court Attendant"
-      performer: "Gideon Manana"
-      person_id: "40425"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Choir"
-      performer: "Herbert Manana"
-      person_id: "46665"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Walter"
       performer: "Joe Ngoetjana"
       person_id: "56447"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Reformatory Boy"
-      performer: "John Sithebe"
-      person_id: "58564"
       billing: null
       start: null
       end: null
@@ -142,20 +93,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Choir"
-      performer: "Osborne Ferdinand"
-      person_id: "86195"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Reformatory Boy"
-      performer: "Paul Makgoba"
-      person_id: "87806"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ha'penny"
       performer: "Philemon Hou"
       person_id: "89642"
@@ -173,20 +110,6 @@ people:
     - character: "Elizabeth"
       performer: "Ruth Nkonyeni"
       person_id: "97344"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Johannes Mofoking"
-      performer: "Sidney Motha"
-      person_id: "100137"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Chief Attendant"
-      performer: "Victor Shange"
-      person_id: "107237"
       billing: null
       start: null
       end: null
@@ -468,38 +391,27 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| Chief Attendant | Victor Shange |
 | Chief Attendant; Reformatory Boy | Victor Shange |
 | Chief Counsellor; Choir; Reformatory Boy | Paul Makgoba |
 | Choir | Betty Mthombeni |
 | Choir | Virginia Mablane |
-| Choir | Ernest Mohlomi |
-| Choir | Herbert Manana |
 | Choir | Margaret Mcingane |
 | Choir | Maria Khule |
-| Choir | Osborne Ferdinand |
 | Choir; Court Attendant; Reformatory Boy | Caiphus Semenya |
 | Choir; Court Attendant; Reformatory Boy | Gideon Manana |
 | Choir; Reformatory Boy | Ernest Mohlomi |
 | Choir; Reformatory Boy | Herbert Manana |
 | Choir; Reformatory Boy | Osborne Ferdinand |
-| Court Attendant | Caiphus Semenya |
-| Court Attendant | Gideon Manana |
 | Court Attendant; Reformatory Boy | John Sithebe |
 | Court Attendant; Reformatory Boy | Barney Qhobosheane |
 | Elizabeth | Ruth Nkonyeni |
 | Ha'penny | Philemon Hou |
 | Imbongi; Reformatory Boy | Douglas Xaba |
-| Johannes Mofoking | Sidney Motha |
 | Johannes Mofoking; Reformatory Boy | Sidney Motha |
 | Mr. Mabaso | Lionel Ngakane |
 | Mr. Makatini | Obed Dira |
 | Mrs. Makatini | Phyllis Mqomo |
 | Principal | Michael Goodliffe |
-| Reformatory Boy | Douglas Xaba |
-| Reformatory Boy | John Sithebe |
-| Reformatory Boy | Barney Qhobosheane |
-| Reformatory Boy | Paul Makgoba |
 | Sangoma | Vinah Bendile |
 | Spike Moletsane | Ferdinand Mafata |
 | Sponono | Cocky Tlhotlhalemaje |

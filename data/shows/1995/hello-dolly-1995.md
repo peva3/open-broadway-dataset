@@ -38,13 +38,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble"
-      performer: "Bill Bateman"
-      person_id: "11036"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble/Other Roles"
       performer: "Bruce Blanchard"
       person_id: "13129"
@@ -101,23 +94,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble"
-      performer: "Elizabeth Green"
-      person_id: "29585"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Irene Molloy"
       performer: "Florence Lacey"
       person_id: "34118"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Halden Michaels"
-      person_id: "42954"
       billing: null
       start: null
       end: null
@@ -178,13 +157,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Julian Brightman"
-      person_id: "61057"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Swing Dancer"
       performer: "Kevin M Burrows"
       person_id: "63666"
@@ -234,13 +206,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Horse"
-      performer: "Michele Tibbitts"
-      person_id: "79399"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble/Other Roles"
       performer: "Milica Govich"
       person_id: "79950"
@@ -279,13 +244,6 @@ people:
     - character: "Ensemble"
       performer: "Roger Preston Smith"
       person_id: "95447"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Horse"
-      performer: "Sharon Moore"
-      person_id: "99539"
       billing: null
       start: null
       end: null
@@ -1163,13 +1121,11 @@ No pre-Broadway engagement recorded.
 | Court Clerk; Ensemble | Halden Michaels |
 | Ensemble | Simone Gee |
 | Ensemble | Stephen Bourneuf |
-| Ensemble | Bill Bateman |
 | Ensemble | Bruce Blanchard |
 | Ensemble | Clarence M Sheridan |
 | Ensemble | Dan LoBuono |
 | Ensemble | Desta Barbieri |
 | Ensemble | Donald Ives |
-| Ensemble | Elizabeth Green |
 | Ensemble | Jason Gillman |
 | Ensemble | Jennifer Joan Joy |
 | Ensemble | Jim Madden |
@@ -1192,11 +1148,9 @@ No pre-Broadway engagement recorded.
 | Ensemble/Other Roles | Bruce Blanchard |
 | Ensemble/Other Roles | Clarence M Sheridan |
 | Ensemble/Other Roles | Desta Barbieri |
-| Ensemble/Other Roles | Halden Michaels |
 | Ensemble/Other Roles | Holly Cruikshank |
 | Ensemble/Other Roles | Jason Gillman |
 | Ensemble/Other Roles | John Bantay |
-| Ensemble/Other Roles | Julian Brightman |
 | Ensemble/Other Roles | Kimberly Bellmann |
 | Ensemble/Other Roles | Mary Setrakian |
 | Ensemble/Other Roles | Milica Govich |
@@ -1208,8 +1162,6 @@ No pre-Broadway engagement recorded.
 | Ermengarde | Christine DeVito |
 | Ernestina | Monica M Wemitt |
 | Horace Vandergelder | Jay Garner |
-| Horse | Michele Tibbitts |
-| Horse | Sharon Moore |
 | Irene Molloy | Florence Lacey |
 | Minnie Fay | Lori Ann Mahl |
 | Mrs. Dolly Gallagher Levi | Carol Channing |

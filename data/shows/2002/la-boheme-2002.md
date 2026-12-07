@@ -31,13 +31,6 @@ venues:
 people:
   cast:
     - character: "Ensemble/Other Roles"
-      performer: "Adam Grupper"
-      person_id: "783"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
       performer: "Adam Hunter"
       person_id: "787"
       billing: null
@@ -103,13 +96,6 @@ people:
     - character: "Ensemble/Other Roles"
       performer: "Christine Arand"
       person_id: "17887"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Parpignol"
-      performer: "Dan Entriken"
-      person_id: "20639"
       billing: null
       start: null
       end: null
@@ -194,13 +180,6 @@ people:
     - character: "Ensemble/Other Roles"
       performer: "Gilles Chiasson"
       person_id: "40550"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Graham Fandrei"
-      person_id: "41773"
       billing: null
       start: null
       end: null
@@ -478,27 +457,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Marcello [Alternate]"
-      performer: "Eugene Brancoveanu"
-      person_id: "32320"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Musetta [Alternate]"
-      performer: "Jessica Comeau"
-      person_id: "55155"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Marcello [Alternate]"
-      performer: "Ben Davis"
-      person_id: "9164"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Parpignol; Ensemble"
       performer: "Dan Entriken"
       person_id: "20639"
@@ -506,51 +464,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Rodolfo [Alternate]"
-      performer: "Jesús Garcia"
-      person_id: "55324"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Benoit; Ensemble"
       performer: "Adam Grupper"
       person_id: "783"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Mimi [Alternate]"
-      performer: "Lisa Hopkins"
-      person_id: "67995"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Mimi [Alternate]"
-      performer: "Wei Huang"
-      person_id: "109643"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Rodolfo [Alternate]"
-      performer: "David Miller"
-      person_id: "22066"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Mimi [Alternate]"
-      performer: "Ekaterina Solovyeva"
-      person_id: "28836"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Musetta [Alternate]"
-      performer: "Chloë Wright"
-      person_id: "17653"
       billing: null
       start: null
       end: null
@@ -1847,7 +1763,6 @@ No pre-Broadway engagement recorded.
 | Ensemble/Other Roles | Enrique Abdala |
 | Ensemble/Other Roles | Evangelia Costantakos |
 | Ensemble/Other Roles | Gilles Chiasson |
-| Ensemble/Other Roles | Graham Fandrei |
 | Ensemble/Other Roles | Jamet Pittman |
 | Ensemble/Other Roles | Janinah Burnett |
 | Ensemble/Other Roles | Jennifer Goode Cooper |
@@ -1860,7 +1775,6 @@ No pre-Broadway engagement recorded.
 | Ensemble/Other Roles | Mark T Swanhart |
 | Ensemble/Other Roles | Mark Womack |
 | Ensemble/Other Roles | Martín Solá |
-| Ensemble/Other Roles | Adam Grupper |
 | Ensemble/Other Roles | Michael Cone |
 | Ensemble/Other Roles | Adam Hunter |
 | Ensemble/Other Roles | Morgan Moody |
@@ -1873,25 +1787,15 @@ No pre-Broadway engagement recorded.
 | Ensemble/Other Roles | Sean David Cooper |
 | Marcello | Eugene Brancoveanu |
 | Marcello | Ben Davis |
-| Marcello [Alternate] | Eugene Brancoveanu |
-| Marcello [Alternate] | Ben Davis |
 | Mimi | Wei Huang |
 | Mimi | Ekaterina Solovyeva |
 | Mimi | Lisa Hopkins |
-| Mimi [Alternate] | Wei Huang |
-| Mimi [Alternate] | Ekaterina Solovyeva |
-| Mimi [Alternate] | Lisa Hopkins |
 | Musetta | Chloë Wright |
 | Musetta | Jessica Comeau |
-| Musetta [Alternate] | Chloë Wright |
-| Musetta [Alternate] | Jessica Comeau |
-| Parpignol | Dan Entriken |
 | Parpignol; Ensemble | Dan Entriken |
 | Rodolfo | David Miller |
 | Rodolfo | Alfred Boe |
 | Rodolfo | Jesús Garcia |
-| Rodolfo [Alternate] | David Miller |
-| Rodolfo [Alternate] | Jesús Garcia |
 | Rodolfo [Alternate] | Alfie Boe |
 | Schaunard | Daniel Okulitch |
 | Sergeant; Ensemble | Graham Fandrei |

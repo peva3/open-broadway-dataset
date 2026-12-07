@@ -193,13 +193,6 @@ people:
       end: null
       note: null
     - character: "Singing Girl"
-      performer: "Leone Newmann"
-      person_id: "66487"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Singing Girl"
       performer: "Marie Valot"
       person_id: "73735"
       billing: null
@@ -216,20 +209,6 @@ people:
     - character: "Willie Ainley"
       performer: "Marissa+Yochelson+ Nick Long"
       person_id: "74285"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Arabella"
-      performer: "Martha Mason"
-      person_id: "75126"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Jeremiah Wayne"
-      performer: "Michael Bartlett"
-      person_id: "78451"
       billing: null
       start: null
       end: null
@@ -525,7 +504,6 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| Arabella | Martha Mason |
 | Arabella; Betty Fallow | Martha Mason |
 | Boy | Frank Barron |
 | Boy | Irving Pichler |
@@ -551,7 +529,6 @@ No pre-Broadway engagement recorded.
 | Dancing Girl | Peggy Schenck |
 | Dr. Owen Harding | Charles Winninger |
 | Ellen | Marion Ballou |
-| Jeremiah Wayne | Michael Bartlett |
 | Jeremiah Wayne; Kenneth | Michael Bartlett |
 | John Carteret | Reginald Owen |
 | Kathleen; Moonyeen | Natalie Hall |
@@ -566,7 +543,6 @@ No pre-Broadway engagement recorded.
 | Singing Girl | Estelle Malin |
 | Singing Girl | Anna Worth |
 | Singing Girl | Kay Adams |
-| Singing Girl | Leone Newmann |
 | Singing Girl | Marie Valot |
 | Singing Girl | Mildred Gethins |
 | Willie Ainley | Marissa+Yochelson+ Nick Long |

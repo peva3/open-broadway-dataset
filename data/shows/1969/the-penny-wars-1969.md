@@ -30,62 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Performer"
-      performer: "Ben Kapen"
-      person_id: "9228"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "George Voskovec"
-      person_id: "39529"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Jeffrey Hamilton"
-      person_id: "54297"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "John Gerstad"
-      person_id: "57545"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Kim Hunter"
-      person_id: "63800"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Kristoffer Tabori"
-      person_id: "64189"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Lou Tiano"
-      person_id: "68940"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Rita Karin"
-      person_id: "93492"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Dalesandro"
       performer: "Joseph Alfasa"
       person_id: "59383"
@@ -491,14 +435,6 @@ No pre-Broadway engagement recorded.
 | Mrs. Mintz | Lois Holmes |
 | Mrs. Pitkin | Martha Galphin |
 | Mrs. Swerdlov | Rita Karin |
-| Performer | George Voskovec |
-| Performer | Jeffrey Hamilton |
-| Performer | John Gerstad |
-| Performer | Kim Hunter |
-| Performer | Kristoffer Tabori |
-| Performer | Lou Tiano |
-| Performer | Ben Kapen |
-| Performer | Rita Karin |
 | Reverend Sickles | John Gerstad |
 | Richie Davis | Mel Winkler |
 | Ross Bishop | Jeffrey Hamilton |

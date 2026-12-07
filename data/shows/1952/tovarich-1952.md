@@ -30,20 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Billposter"
-      performer: "Arny Freeman"
-      person_id: "6764"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Louise"
-      performer: "Edna Preston"
-      person_id: "27529"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Madame Van Hemert"
       performer: "Elizabeth Dillon"
       person_id: "29543"
@@ -305,7 +291,6 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| Billposter | Arny Freeman |
 | Billposter; Martelleau | Arny Freeman |
 | Charles Dupont | Romney Brent |
 | Chauffourier-Debieff | Raymond Bramley |
@@ -316,7 +301,6 @@ No pre-Broadway engagement recorded.
 | Georges Dupont | Peter Brandon |
 | Grand Duchess Tatiana Petrovna | Uta Hagen |
 | Helene Dupont | Pat Crowley |
-| Louise | Edna Preston |
 | Louise (the Cook) | Edna Preston |
 | Madame Chauffourier-Dubieff | Julia Adler |
 | Madame Van Hemert | Elizabeth Dillon |

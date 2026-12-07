@@ -86,13 +86,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "T Stedman Harder"
-      performer: "Billy Carter"
-      person_id: "11478"
-      billing: null
-      start: null
-      end: null
-      note: null
   understudies:
     - character: "Josie Hogan"
       performer: "Kati Brazda"
@@ -633,7 +626,6 @@ No pre-Broadway engagement recorded.
 | Mike Hogan | Eugene O'Hare |
 | Mike Hogan | Nick Westrate |
 | Phil Hogan | Colm Meaney |
-| T Stedman Harder | Billy Carter |
 | T. Stedman Harder | Billy Carter |
 
 Roles are alphabetical; the source does not preserve billing order.

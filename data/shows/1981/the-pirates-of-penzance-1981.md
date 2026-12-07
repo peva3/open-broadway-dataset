@@ -304,20 +304,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Major General Stanley"
-      performer: "George Rose"
-      person_id: "39328"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Joe Pichette"
-      person_id: "56468"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Unnamed role"
       performer: "George S Irving"
       person_id: "39347"
@@ -354,13 +340,6 @@ people:
       end: null
       note: null
     - character: "Unnamed role"
-      performer: "Daniel Marcus"
-      person_id: "20997"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
       performer: "Louis Valenzi"
       person_id: "pbp-louisvalenzi"
       billing: null
@@ -370,13 +349,6 @@ people:
     - character: "Edith"
       performer: "Alix Korey"
       person_id: "3629"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Nancy Heikin"
-      person_id: "83498"
       billing: null
       start: null
       end: null
@@ -1925,7 +1897,6 @@ No pre-Broadway engagement recorded.
 | Kate | Marcie Shaw |
 | Mabel | Karla DeVito |
 | Mabel | Linda Ronstadt |
-| Major General Stanley | George Rose |
 | Major-General Stanley | George Rose |
 | Major-General Stanley's Daughter | Bonnie Simmons |
 | Major-General Stanley's Daughter | Maria Guida |
@@ -1954,17 +1925,14 @@ No pre-Broadway engagement recorded.
 | Samuel | Stephen Hanan |
 | The Pirate King | Kevin Kline |
 | The Sergeant of Police | Tony Azito |
-| Unnamed role | Daniel Marcus |
 | Unnamed role | David Garrison |
 | Unnamed role | Gary Sandy |
 | Unnamed role | George S Irving |
 | Unnamed role | Jim Belushi |
-| Unnamed role | Joe Pichette |
 | Unnamed role | Karla DeVito |
 | Unnamed role | Kaye Ballard |
 | Unnamed role | Marsha Bagwell |
 | Unnamed role | Maureen McGovern |
-| Unnamed role | Nancy Heikin |
 | Unnamed role | Patrick Cassidy |
 | Unnamed role | Robby Benson |
 | Unnamed role | Louis Valenzi |

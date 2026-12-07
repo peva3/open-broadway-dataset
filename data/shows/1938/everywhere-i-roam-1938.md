@@ -58,20 +58,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Danish Girl"
-      performer: "Camilla Hull"
-      person_id: "14067"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Train Guard"
-      performer: "Charles S Clarke"
-      person_id: "16928"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "The Man"
       performer: "Dean Jagger"
       person_id: "22574"
@@ -93,34 +79,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Mayor"
-      performer: "Earl Weatherford"
-      person_id: "26452"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Senator"
-      performer: "Erik Walz"
-      person_id: "31352"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Newsboy"
-      performer: "Frank Maxwell"
-      person_id: "35740"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Pupil"
-      performer: "Frank Westbrook"
-      person_id: "36082"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Jim, Jr."
       performer: "Fred Lawrence"
       person_id: "36512"
@@ -135,23 +93,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Second Celebrator"
-      performer: "James F Burrell"
-      person_id: "51486"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Jay, Jr."
       performer: "Jay Owen Jr."
       person_id: "53331"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Lady"
-      performer: "Joan Wetmore"
-      person_id: "56059"
       billing: null
       start: null
       end: null
@@ -163,23 +107,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Danish Boy"
-      performer: "John Dickens"
-      person_id: "57273"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Train Guard"
       performer: "Jon Urban"
       person_id: "59069"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Norwegian Boy"
-      performer: "Judson Hall"
-      person_id: "60751"
       billing: null
       start: null
       end: null
@@ -194,13 +124,6 @@ people:
     - character: "The Wife"
       performer: "Katherine Emery"
       person_id: "62246"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Map"
-      performer: "Kathleen Slagle"
-      person_id: "62554"
       billing: null
       start: null
       end: null
@@ -247,44 +170,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Barrel Roller"
-      performer: "Phil Brown"
-      person_id: "89553"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Little Boy"
-      performer: "Royce Blackburn"
-      person_id: "90544"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Swedish Boy"
       performer: "Richard Bortin"
       person_id: "92544"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "First Celebrator"
-      performer: "Robert Breen"
-      person_id: "93794"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Accountant"
-      performer: "Robert Collins"
-      person_id: "93899"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Joseph"
-      performer: "Robert H Harvey"
-      person_id: "94189"
       billing: null
       start: null
       end: null
@@ -306,20 +194,6 @@ people:
     - character: "Schoolmistress"
       performer: "Vera Deane"
       person_id: "106847"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Newsboy"
-      performer: "William Howell"
-      person_id: "110881"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Newsboy"
-      performer: "William Matons"
-      person_id: "111133"
       billing: null
       start: null
       end: null
@@ -626,9 +500,7 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| Accountant | Robert Collins |
 | Accountant; Clinton; Train Guard | Robert Collins |
-| Barrel Roller | Phil Brown |
 | Barrel Roller; Decorator; Newsboy | William Howell |
 | Barrel Roller; Direct Action Man; Martyr; Newsboy; Process Server | Frank Maxwell |
 | Barrel Roller; First Celebrator; Martyr; Newsboy; Senator | Robert Breen |
@@ -636,12 +508,9 @@ No pre-Broadway engagement recorded.
 | Barrel Roller; Newsboy | William Matons |
 | Buttermilk Man; Joseph | Robert H Harvey |
 | Cyrus McCormick | Robert Porterfield |
-| Danish Boy | John Dickens |
 | Danish Boy; Lawyer | John Dickens |
-| Danish Girl | Camilla Hull |
 | Danish Girl; Gloria | Camilla Hull |
 | Doctor; Mayor; Merchant; Travel Agent | Earl Weatherford |
-| First Celebrator | Robert Breen |
 | Fourth Celebrator | Anne Francis |
 | Gentleman; Senator | Erik Walz |
 | Jacob | Bill Benner |
@@ -652,40 +521,27 @@ No pre-Broadway engagement recorded.
 | Jim, Jr. | Fred Lawrence |
 | Joe, Jr. | John Arthur Kennedy |
 | Joe, Jr. | Arthur Kennedy |
-| Joseph | Robert H Harvey |
-| Lady | Joan Wetmore |
 | Lady; Lecturer | Joan Wetmore |
 | Lawyer | Lawrence Siegle |
 | Lawyer; Martyr; Newsboy; Second Celebrator | James F Burrell |
 | Lawyer; Sandman; Train Guard | Charles S Clarke |
-| Little Boy | Royce Blackburn |
 | Little Man; Martyr; Pupil | Frank Westbrook |
-| Map | Kathleen Slagle |
 | Map; Pupil | Kathleen Slagle |
 | Martyr | Peggy Ann Holmes |
-| Mayor | Earl Weatherford |
-| Newsboy | William Howell |
-| Newsboy | William Matons |
-| Newsboy | Frank Maxwell |
-| Norwegian Boy | Judson Hall |
 | Norwegian Boy; Perry | Judson Hall |
 | Norwegian Girl | Hannah Lee Childs |
 | Nurse | Annamary Dickey |
 | Pete | Tony Kraber |
 | Prudence | May Grimes |
 | Pupil | Dorothy Littlejohn |
-| Pupil | Frank Westbrook |
 | Samuel | Ormond Lydon |
 | Schoolmistress | Vera Deane |
-| Second Celebrator | James F Burrell |
-| Senator | Erik Walz |
 | Swedish Boy | Richard Bortin |
 | Swedish Girl | Kalita Humphreys |
 | The Man | Dean Jagger |
 | The Wife | Katherine Emery |
 | Third Celebrator | Dorothy Johnson |
 | Train Announcer | Meredith Johnston |
-| Train Guard | Charles S Clarke |
 | Train Guard | Jon Urban |
 
 Roles are alphabetical; the source does not preserve billing order.

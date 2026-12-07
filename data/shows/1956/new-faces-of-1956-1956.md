@@ -37,30 +37,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Singer, \"Hurry\""
-      performer: "Amru Sani"
-      person_id: "4326"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Performer"
       performer: "Amuri Sani"
       person_id: "4328"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Singer, \"And He Flipped\""
-      performer: "Ann Henry"
-      person_id: "5294"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "George"
-      performer: "Bill McCutcheon"
-      person_id: "11204"
       billing: null
       start: null
       end: null
@@ -79,41 +58,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Dreamer's Dream"
-      performer: "Billie Hayes"
-      person_id: "11377"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Aristocrat"
-      performer: "Bob Shaver"
-      person_id: "12146"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Pony"
-      performer: "Dana Sosa"
-      person_id: "20815"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Member of the Graduating Class"
-      performer: "Franca Baldwin"
-      person_id: "34510"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Inga Swenson"
-      person_id: "48277"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Performer"
       performer: "Jack Parker"
       person_id: "50549"
@@ -128,51 +72,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Harem Houris"
-      performer: "Jane Connell"
-      person_id: "52516"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Overseer"
-      performer: "Jimmy Sisco"
-      person_id: "55703"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Singer, \"Talent\""
       performer: "John Laverty"
       person_id: "57957"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Father in \"Girls 'n' Girls 'n' Girls\""
-      performer: "John Reardon"
-      person_id: "58413"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Broken Kimona"
-      performer: "Johnny Haymer"
-      person_id: "58937"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Roger"
-      performer: "Johnny Laverty"
-      person_id: "58945"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Introduction to \"The Pioneer\""
-      performer: "Maggie Smith"
-      person_id: "71652"
       billing: null
       start: null
       end: null
@@ -191,13 +93,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Dreamer's Dream"
-      performer: "Rod Strong"
-      person_id: "95271"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Performer"
       performer: "Ruth Tarson"
       person_id: "97437"
@@ -212,13 +107,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Urchin"
-      performer: "Suzanne Bernard"
-      person_id: "102303"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Introduction to \"Powers Below\""
       performer: "T C Jones"
       person_id: "102758"
@@ -227,29 +115,8 @@ people:
       end: null
       note: null
     - character: "Performer"
-      performer: "TC Jones"
-      person_id: "102875"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dreamer's Dream"
-      performer: "Tiger Haynes"
-      person_id: "104897"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
       performer: "Tom Roland"
       person_id: "105586"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Mrs. Carruthers"
-      performer: "Virginia Martin"
-      person_id: "107955"
       billing: null
       start: null
       end: null
@@ -791,53 +658,34 @@ No pre-Broadway engagement recorded.
 | 2nd Sanitation Man; Aristocrat; Chorus Boy; Dreamer's Dream; Entr'Acte Singer, "I Could Love Him"; Father in "Steady Edna"; Johnny; Member of the Graduating Class; Messenger; Roger; Tony Taps; Tourist | Johnny Laverty |
 | Adolescent; Aristocrat; Caller; Chorus Boy; Class Valedictorian; Junk Man; Kowalski; Tourist; United States | Bob Shaver |
 | Announcer; Aristocrat; Bamboo Brother; Father in "Girls 'n' Girls 'n' Girls"; Husband; Man; Native Man; Production Singer; Singer, "Tell Her"; U.S.S.R. | John Reardon |
-| Aristocrat | Bob Shaver |
 | Aristocrat; Bartender; Chorus Boy; Dancer, "Tell Her"; Dreamer's Dream; Entr'Acte Singer, "Blues"; Father Doll; Flower Vendor; Ice Cream Vendor; Mahoney; Member of the Graduating Class; Overseer | Jimmy Sisco |
 | Ava; Dreamer's Dream; Gamin; Harem Houris; Member of the Graduating Class; Pony; Tourist; Townsperson; Urchin | Suzanne Bernard |
 | Bamboo Brother; Doc; Dreamer's Dream; George; Great Britain; Lover; Manny; Principal in "Boy Most Likely to Succeed"; Principal in "Twenty Years in the Blackboard Jungle"; The Boy Friend | Bill McCutcheon |
 | Brazil; Dreamer's Dream; Femme du Monde; Hairy Hilda; Introduction to "Steady Edna"; Marilyn; Miss Bird Cage; Mother Doll; Mrs. Carruthers; Singer, "Talent"; Zelda | Virginia Martin |
-| Broken Kimona | Johnny Haymer |
 | Broken Kimona; Dreamer; Dreamer's Dream; Eric; Italy; M.C.; Moe; Roue; Singer, "The Greatest Invention"; Singer, "The Pioneer"; Superintendent; Violinist | Johnny Haymer |
 | Dancer, "Tell Her"; Dreamer's Dream; Entr'Acte Singer, "Don't Wait"; Girl Monitor; Grace; Harem Houris; Lola; Member of the Graduating Class; Pony; Princess Doll; Townsperson | Franca Baldwin |
 | Daughter; Helen Hunt; Hope Diamond; Introduction to "Entr'Acte"; Introduction to "Isn't She Lovely"; Introduction to "Powers Below"; Introduction to "Twenty Years in the Blackboard Jungle"; Introduction to the Opening; Moth of Desire | TC Jones |
-| Dreamer's Dream | Tiger Haynes |
-| Dreamer's Dream | Billie Hayes |
-| Dreamer's Dream | Rod Strong |
 | Dreamer's Dream; Entr'Acte Singer, "Girls 'n Girls"; Girl Doll; Girl in "Don't Wait 'Til it's too Late..."; Harem Houris; Member of the Graduating Class; Native Woman; Patty Potts; Pony; Townsperson | Dana Sosa |
 | Dreamer's Dream; Filly; Singer, "And He Flipped"; Singer, "Scratch My Back" | Ann Henry |
 | Dreamer's Dream; Levine; Singer, "Scratch My Back"; Singer, "The Washingtons Are Doin' Okay"; Water Color | Tiger Haynes |
 | Dreamer's Dream; Pony; Singer, "I Could Love Him"; Singer, "The Greatest Invention"; Sweeper Doll; Teacher; Townsperson | Billie Hayes |
 | Edna; Harem Houris; Miss Hat; Mme. Interpreter; Old Lady; Singer, "April in Fairbanks"; Singer, "Rouge"; Wife | Jane Connell |
-| Father in "Girls 'n' Girls 'n' Girls" | John Reardon |
 | France; Harem Houris; Harriet; Introduction to "A Canful of Trash"; Introduction to "The Broken Kimona"; Introduction to "The Pioneer"; Miss Orange; Nurse; Pura; Steffany; Tourist; Woman | Maggie Smith |
-| George | Bill McCutcheon |
-| Harem Houris | Jane Connell |
 | Harem Houris; Jeune Fille; Miss Blue Fish; Mother; Singer, "Boy Most Likely To Succeed"; Soprano; Tina; Wife | Inga Swenson |
 | India; Mrs. Mustapha; Singer, "Hurry" | Amru Sani |
 | Introduction to "Powers Below" | T C Jones |
-| Introduction to "The Pioneer" | Maggie Smith |
-| Member of the Graduating Class | Franca Baldwin |
-| Mrs. Carruthers | Virginia Martin |
-| Overseer | Jimmy Sisco |
-| Performer | TC Jones |
 | Performer | Tom Roland |
 | Performer | Bill Mullikin |
 | Performer | Bill O'Brien |
 | Performer | Alice Nunn |
 | Performer | Amuri Sani |
-| Performer | Inga Swenson |
 | Performer | Jack Parker |
 | Performer | Jack Payne |
 | Performer | Patti Williams |
 | Performer | Paula Lloyd |
 | Performer | Ruth Tarson |
 | Performer | Shellie Farrell |
-| Pony | Dana Sosa |
-| Roger | Johnny Laverty |
-| Singer, "And He Flipped" | Ann Henry |
-| Singer, "Hurry" | Amru Sani |
 | Singer, "Talent" | John Laverty |
-| Urchin | Suzanne Bernard |
 
 Roles are alphabetical; the source does not preserve billing order.
 

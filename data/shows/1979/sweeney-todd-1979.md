@@ -192,13 +192,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Member of The Company"
-      performer: "Robert Ousley"
-      person_id: "94627"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Johanna"
       performer: "Sarah Rice"
       person_id: "98789"
@@ -248,142 +241,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Unnamed role"
-      performer: "Cris Groenendaal"
-      person_id: "20037"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Betsy Joslyn"
-      person_id: "10395"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Member of the Company"
-      performer: "Duane Bodin"
-      person_id: "25856"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Member of the Company"
-      performer: "Walter Charles"
-      person_id: "108975"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Member of the Company"
-      performer: "Carole Doscher"
-      person_id: "14865"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Member of the Company"
-      performer: "Nancy Eaton"
-      person_id: "83470"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Member of the Company"
-      performer: "Mary Pat Green"
-      person_id: "76363"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Member of the Company"
-      performer: "Cris Groenendaal"
-      person_id: "20037"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Member of the Company"
-      performer: "Skip Harris"
-      person_id: "100382"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Member of the Company"
-      performer: "Marthe Ihde"
-      person_id: "75190"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Member of the Company"
-      performer: "Betsy Joslyn"
-      person_id: "10395"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Member of the Company"
-      performer: "Nancy Killmer"
-      person_id: "83515"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Member of the Company"
-      performer: "Frank Kopyc"
-      person_id: "35644"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Member of the Company"
-      performer: "Spain Logue"
-      person_id: "100657"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Member of the Company"
-      performer: "Craig Lucas"
-      person_id: "19977"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Member of the Company"
-      performer: "Pamela McLernon"
-      person_id: "86660"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Member of the Company"
-      performer: "Duane Morris"
-      person_id: "25867"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Jonas Fogg; Member of the Company"
       performer: "Robert Ousley"
       person_id: "94627"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Member of the Company"
-      performer: "Richard Warren Pugh"
-      person_id: "93244"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Member of the Company"
-      performer: "Maggie Task"
-      person_id: "71653"
       billing: null
       start: null
       end: null
@@ -1351,40 +1211,22 @@ No pre-Broadway engagement recorded.
 | Jonas Fogg; Member of the Company | Robert Ousley |
 | Judge Turpin | Edmund Lyndeck |
 | Member of The Company | Skip Harris |
-| Member of the Company | Skip Harris |
 | Member of The Company | Spain Logue |
-| Member of the Company | Spain Logue |
 | Member of The Company | Betsy Joslyn |
-| Member of the Company | Betsy Joslyn |
 | Member of The Company | Walter Charles |
-| Member of the Company | Walter Charles |
 | Member of The Company | Carole Doscher |
-| Member of the Company | Carole Doscher |
 | Member of The Company | Craig Lucas |
-| Member of the Company | Craig Lucas |
 | Member of The Company | Cris Groenendaal |
-| Member of the Company | Cris Groenendaal |
 | Member of The Company | Duane Bodin |
-| Member of the Company | Duane Bodin |
 | Member of The Company | Duane Morris |
-| Member of the Company | Duane Morris |
 | Member of The Company | Frank Kopyc |
-| Member of the Company | Frank Kopyc |
 | Member of The Company | Maggie Task |
-| Member of the Company | Maggie Task |
 | Member of The Company | Marthe Ihde |
-| Member of the Company | Marthe Ihde |
 | Member of The Company | Mary Pat Green |
-| Member of the Company | Mary Pat Green |
 | Member of The Company | Nancy Eaton |
-| Member of the Company | Nancy Eaton |
 | Member of The Company | Nancy Killmer |
-| Member of the Company | Nancy Killmer |
 | Member of The Company | Pamela McLernon |
-| Member of the Company | Pamela McLernon |
 | Member of The Company | Richard Warren Pugh |
-| Member of the Company | Richard Warren Pugh |
-| Member of The Company | Robert Ousley |
 | Mrs. Lovett | Angela Lansbury |
 | Performer | Heather B Withers |
 | Performer | Robert Hendersen |
@@ -1392,8 +1234,6 @@ No pre-Broadway engagement recorded.
 | Sweeney Todd | Len Cariou |
 | The Beadle | Jack Eric Williams |
 | Tobias Ragg | Ken Jennings |
-| Unnamed role | Betsy Joslyn |
-| Unnamed role | Cris Groenendaal |
 | Unnamed role | Dorothy Loudon |
 | Unnamed role | George Hearn |
 

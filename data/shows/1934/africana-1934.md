@@ -163,13 +163,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Men Singing Ensemble"
-      performer: "EA Jackson"
-      person_id: "26262"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Rahmo"
       performer: "EW Barber"
       person_id: "26322"
@@ -212,13 +205,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ju-ju Stomper"
-      performer: "Emma Moorehead"
-      person_id: "30880"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ju-Ju Stamper"
       performer: "Ena Brown"
       person_id: "31003"
@@ -250,13 +236,6 @@ people:
     - character: "Girl Singing Ensemble"
       performer: "Ethel Owen"
       person_id: "32151"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Tanganya (Ritual Dancer)"
-      performer: "Ethel Williams"
-      person_id: "32235"
       billing: null
       start: null
       end: null
@@ -331,20 +310,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Moca (African Jumper)"
-      performer: "Isaac Baker"
-      person_id: "48849"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Banjo (Witch Woman)"
-      performer: "Ismay Andrews"
-      person_id: "49039"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Court Crier"
       performer: "Ivan Lewis"
       person_id: "49119"
@@ -362,13 +327,6 @@ people:
     - character: "Court Guard"
       performer: "James Cooper"
       person_id: "51358"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Leoni (Officer of the Foreign Legion)"
-      performer: "Jerry Sylvon"
-      person_id: "55036"
       billing: null
       start: null
       end: null
@@ -425,13 +383,6 @@ people:
     - character: "Men Singing Ensemble"
       performer: "Leon Threadgill"
       person_id: "66280"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Jubo"
-      performer: "Leonard Sturrup"
-      person_id: "66462"
       billing: null
       start: null
       end: null
@@ -499,13 +450,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Kunka"
-      performer: "Mulford Lee"
-      person_id: "82871"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Mens' Singing Ensemble"
       performer: "Mulforo Lee"
       person_id: "82873"
@@ -548,23 +492,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Bastaboo (Witch Doctor)"
-      performer: "Richard Webb"
-      person_id: "93248"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Men Singing Ensemble"
       performer: "Robert Price"
       person_id: "94681"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Siloka (African Jumper)"
-      performer: "Rooney Branch"
-      person_id: "95888"
       billing: null
       start: null
       end: null
@@ -576,23 +506,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ju-ju Stomper"
-      performer: "Ruby Cole"
-      person_id: "96716"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Corinna"
       performer: "Sally Ellis"
       person_id: "97916"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Petion (Officer of the Foreign Legion)"
-      performer: "Sy Altman"
-      person_id: "102443"
       billing: null
       start: null
       end: null
@@ -628,13 +544,6 @@ people:
     - character: "Prince Sayonga"
       performer: "Walter Richardson"
       person_id: "109279"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Roko"
-      performer: "Walter Roper"
-      person_id: "109288"
       billing: null
       start: null
       end: null
@@ -1096,9 +1005,7 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Alvarez | Charles Ware |
 | Banjo | Ismay Andrews |
-| Banjo (Witch Woman) | Ismay Andrews |
 | Bastaboo | Richard Webb |
-| Bastaboo (Witch Doctor) | Richard Webb |
 | Bayla | Joseph Nealy |
 | Colonel Henri Petain | Howard Gould |
 | Congi | Olivette Miller |
@@ -1143,7 +1050,6 @@ No pre-Broadway engagement recorded.
 | Ju-ju Stomper | Capitola Taylor |
 | Ju-ju Stomper | Elmina Padgett |
 | Ju-ju Stomper | Emily Malloy |
-| Ju-ju Stomper | Emma Moorehead |
 | Ju-ju Stomper | Ena Brown |
 | Ju-ju Stomper | Ernestine Robinson |
 | Ju-ju Stomper | Evelyn Brevard |
@@ -1157,24 +1063,19 @@ No pre-Broadway engagement recorded.
 | Ju-ju Stomper | Mildred Kelly |
 | Ju-ju Stomper | Nancy Hunt |
 | Ju-ju Stomper | Beatrice Lewis |
-| Ju-ju Stomper | Ruby Cole |
 | Ju-ju Stomper; Sanja | Margaret Clinton |
 | Ju-ju Stomper; Trema | Emma Moorehead |
-| Jubo | Leonard Sturrup |
 | Jubo; Luka | Leonard Sturrup |
 | King Yafouba | Jack Carr |
 | King Yafouoba | Jack Carr |
 | Kini | Douglas Martin |
-| Kunka | Mulford Lee |
 | Kunka; Men Singing Ensemble | Mulford Lee |
 | Lemo; Men Singing Ensemble | EA Jackson |
 | Leoni | Jerry Sylvon |
-| Leoni (Officer of the Foreign Legion) | Jerry Sylvon |
 | Men Singing Ensemble | Thomas Bolden |
 | Men Singing Ensemble | William Waters |
 | Men Singing Ensemble | Cashious Hall |
 | Men Singing Ensemble | Charles Ford |
-| Men Singing Ensemble | EA Jackson |
 | Men Singing Ensemble | Ed Perkins |
 | Men Singing Ensemble | Ernest Brown |
 | Men Singing Ensemble | Fred Lane |
@@ -1201,10 +1102,8 @@ No pre-Broadway engagement recorded.
 | Mme. Adrienne Petain | Nita Gale |
 | Mme. Adrienne Retain | Nita Gale |
 | Moca | Isaac Baker |
-| Moca (African Jumper) | Isaac Baker |
 | Nuba | Alexander Adderly |
 | Petion | Sy Altman |
-| Petion (Officer of the Foreign Legion) | Sy Altman |
 | Poungla | Earl Carter |
 | Prince Sayonga | Walter Richardson |
 | Princess Yasogi | Heshla Tamayana |
@@ -1212,13 +1111,10 @@ No pre-Broadway engagement recorded.
 | Rahmo | EW Barber |
 | Rahmo (Witch Doctor) | E W Barber |
 | Rastus | Dan C Michaels |
-| Roko | Walter Roper |
 | Rufus | Joseph Byrd |
 | Siloka | Rooney Branch |
-| Siloka (African Jumper) | Rooney Branch |
 | Sonny | Leo Bailey |
 | Tanganya | Ethel Williams |
-| Tanganya (Ritual Dancer) | Ethel Williams |
 | Wamba | Gretchen Branch |
 | Zebo | Ernest Adderly |
 

@@ -51,13 +51,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Countess D'Agoult"
-      performer: "Charlotte Woodruff"
-      person_id: "17400"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Dubusson"
       performer: "DeWolf Hopper"
       person_id: "22552"
@@ -124,13 +117,6 @@ people:
     - character: "Mlle. Taglioni"
       performer: "Eva Mascagno"
       person_id: "32642"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Frank Horn"
-      person_id: "35576"
       billing: null
       start: null
       end: null
@@ -219,13 +205,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Louison"
-      performer: "Melba Alter"
-      person_id: "78054"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Madame George Sand"
       performer: "Odette Myrtil"
       person_id: "85672"
@@ -240,23 +219,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Marquise De Mours"
-      performer: "Phyllis Newkirk"
-      person_id: "90087"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble"
       performer: "Steven McNulty"
       person_id: "101687"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Vernon Rudolph"
-      person_id: "107017"
       billing: null
       start: null
       end: null
@@ -540,12 +505,10 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Balzac | Franklin Van Horn |
 | Catherine | Louise Beaudet |
-| Countess D'Agoult | Charlotte Woodruff |
 | Countess D'Agoult; One of Trio | Charlotte Woodruff |
 | Delphine Potocka | Grace Brinkley |
 | Dubusson | DeWolf Hopper |
 | Ensemble | Steven McNulty |
-| Ensemble | Vernon Rudolph |
 | Ensemble | Vivian Lynn |
 | Ensemble | Wallace Magill |
 | Ensemble | William Demarest |
@@ -558,7 +521,6 @@ No pre-Broadway engagement recorded.
 | Ensemble | Edna Starck |
 | Ensemble | Edwin Drake |
 | Ensemble | Eliz Fergusson |
-| Ensemble | Frank Horn |
 | Ensemble | Frank Weiner |
 | Ensemble | Helen Bishop |
 | Ensemble | Helen Page |
@@ -573,11 +535,9 @@ No pre-Broadway engagement recorded.
 | Giacomo Meyerbeer | Charles Croker King |
 | Heinrich Heine | Ernest Lawford |
 | Juanita | Juanita |
-| Louison | Melba Alter |
 | Louison; One of Trio | Melba Alter |
 | Luselle | Allan Rogers |
 | Madame George Sand | Odette Myrtil |
-| Marquise De Mours | Phyllis Newkirk |
 | Marquise De Mours; One of Trio | Phyllis Newkirk |
 | Mlle. Taglioni | Eva Mascagno |
 | Paco | Paco |

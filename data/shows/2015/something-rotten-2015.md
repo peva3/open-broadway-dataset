@@ -31,13 +31,6 @@ venues:
 people:
   cast:
     - character: "Ensemble"
-      performer: "Aaron Kaburick"
-      person_id: "485"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
       performer: "Aleks Pevec"
       person_id: "2420"
       billing: null
@@ -47,13 +40,6 @@ people:
     - character: "Ensemble"
       performer: "Angie Schworer"
       person_id: "5039"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Austin Lesch"
-      person_id: "7787"
       billing: null
       start: null
       end: null
@@ -72,13 +58,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble"
-      performer: "Brian Shepard"
-      person_id: "12951"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Nick Bottom"
       performer: "Brian d'Arcy James"
       person_id: "12974"
@@ -89,13 +68,6 @@ people:
     - character: "Brother Jeremiah"
       performer: "Brooks Ashmanskas"
       person_id: "13086"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Bud Weber"
-      person_id: "13391"
       billing: null
       start: null
       end: null
@@ -121,13 +93,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble"
-      performer: "David Hibbard"
-      person_id: "21844"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Performer"
       performer: "Elizabeth Earley"
       person_id: "29552"
@@ -138,13 +103,6 @@ people:
     - character: "Ensemble"
       performer: "Eric Giancola"
       person_id: "31155"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Eric Sciotto"
-      person_id: "31248"
       billing: null
       start: null
       end: null
@@ -205,34 +163,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Minstrel"
-      performer: "Michael James Scott"
-      person_id: "78809"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Lord Clapham"
-      performer: "Peter Bartlett"
-      person_id: "89015"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Ryan VanDenBoom"
-      person_id: "97568"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Stacey Todd Holt"
-      person_id: "100750"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Unnamed role"
       performer: "Rob McClure"
       person_id: "93611"
@@ -257,13 +187,6 @@ people:
     - character: "Unnamed role"
       performer: "Adam Pascal"
       person_id: "811"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Eric Sciotto"
-      person_id: "31248"
       billing: null
       start: null
       end: null
@@ -2287,27 +2210,17 @@ No pre-Broadway engagement recorded.
 | Backup Boy; Ensemble | Aleksandr Ivan Pevec |
 | Bea | Heidi Blickenstaff |
 | Brother Jeremiah | Brooks Ashmanskas |
-| Ensemble | Stacey Todd Holt |
 | Ensemble | Beth Johnson Nicely |
-| Ensemble | Brian Shepard |
-| Ensemble | Bud Weber |
 | Ensemble | Chelsea Morgan Stock |
 | Ensemble | Courtney Iventosch |
-| Ensemble | David Hibbard |
 | Ensemble | Aleks Pevec |
 | Ensemble | Eric Giancola |
-| Ensemble | Eric Sciotto |
-| Ensemble | Aaron Kaburick |
 | Ensemble | Angie Schworer |
 | Ensemble | Jenny Hill |
 | Ensemble | Linda Griffin |
 | Ensemble | Marisha Wallace |
-| Ensemble | Austin Lesch |
-| Ensemble | Ryan VanDenBoom |
 | Francis Flute; Eyepatch Man; Chef Trio; Ensemble | David Hibbard |
-| Lord Clapham | Peter Bartlett |
 | Lord Clapham; Master of the Justice | Peter Bartlett |
-| Minstrel | Michael James Scott |
 | Minstrel; Snug; Chef Trio; Ensemble | Michael James Scott |
 | Nick Bottom | Brian d'Arcy James |
 | Nigel Bottom | John Cariani |
@@ -2325,7 +2238,6 @@ No pre-Broadway engagement recorded.
 | Unnamed role | Catherine Brunell |
 | Unnamed role | David Beach |
 | Unnamed role | Edward Hibbert |
-| Unnamed role | Eric Sciotto |
 | Unnamed role | Andre Ward |
 | Unnamed role | Josh Grisetti |
 | Unnamed role | Adam Pascal |

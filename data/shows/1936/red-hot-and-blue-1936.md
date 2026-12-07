@@ -178,13 +178,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Senator O'Shaughnessy"
-      performer: "Forrest Orr"
-      person_id: "34444"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Guest"
       performer: "Frances Stewart"
       person_id: "34834"
@@ -202,13 +195,6 @@ people:
     - character: "Expressman"
       performer: "Geoffrey Errett"
       person_id: "38192"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Girl"
-      performer: "Gloria Clare"
-      person_id: "41039"
       billing: null
       start: null
       end: null
@@ -297,13 +283,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Reporter"
-      performer: "Karl Kohrs"
-      person_id: "61905"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Kay"
       performer: "Kay Picture"
       person_id: "62875"
@@ -370,13 +349,6 @@ people:
     - character: "Guest"
       performer: "Nancy Lee"
       person_id: "83526"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Sergeant-at-Arms"
-      performer: "Norman Lind"
-      person_id: "85438"
       billing: null
       start: null
       end: null
@@ -472,13 +444,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "\"Nails\" O'Reilly Duquesne"
-      performer: "Ethel Merman"
-      person_id: "32134"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "First Marine"
       performer: "Frank Archer"
       person_id: "35181"
@@ -486,23 +451,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "\"Ratface\" Dugan"
-      performer: "Bill Benner"
-      person_id: "11039"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "First Expressman; Reporter"
       performer: "Geoffrey Errett"
       person_id: "38192"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "\"Fingers\""
-      performer: "Paul Hartman"
-      person_id: "87675"
       billing: null
       start: null
       end: null
@@ -531,13 +482,6 @@ people:
     - character: "Deputy Warden Mulligan; Senator Musilovitch"
       performer: "Lew Parker"
       person_id: "66967"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Senator Del Grasso; Decorator"
-      performer: "Houston Richards"
-      person_id: "47340"
       billing: null
       start: null
       end: null
@@ -727,12 +671,9 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| "Fingers" | Paul Hartman |
 | "Flap-Ears" Metelli | Leo Schippers |
 | "Louie the Louse" | Bernard Jannsen |
-| "Nails" O'Reilly Duquesne | Ethel Merman |
 | "Policy" Pinkle | Jimmy Durante |
-| "Ratface" Dugan | Bill Benner |
 | "Sure-Thing" Simpson | Prentiss Davis |
 | Anne Westcott | Dorothy Vernon |
 | Betty | Betty Allen |
@@ -751,7 +692,6 @@ No pre-Broadway engagement recorded.
 | Fingers | Paul Hartman |
 | First Expressman; Reporter | Geoffrey Errett |
 | First Marine | Frank Archer |
-| Girl | Gloria Clare |
 | Girl; Guest | Gloria Clare |
 | Grace | Grace Hartman |
 | Guest | Stella Bailey |
@@ -787,17 +727,13 @@ No pre-Broadway engagement recorded.
 | Ratface Dugan | Bill Benner |
 | Reporter | Bill Houston |
 | Reporter | Eleanor Wallace |
-| Reporter | Karl Kohrs |
 | Reporter | Arnita Wallace |
 | Second Expressman; Reporter | Karl Kohrs |
 | Second Marine | Bruce Covert |
 | Senator Del Grasso/Decorator | Houston Richards |
-| Senator Del Grasso; Decorator | Houston Richards |
 | Senator Malvinsky | Robert Leonard |
 | Senator Malvinsky | "i" Robert Leonard |
-| Senator O'Shaughnessy | Forrest Orr |
 | Senator O'Shaughnessy; Warden of Larks Nest Prison | Forrest Orr |
-| Sergeant-at-Arms | Norman Lind |
 | Sergeant-at-Arms; Reporter | Norman Lind |
 | Sonny Hadley | Thurston Crane |
 | The Wallace Sisters | Eleanor Wallace |

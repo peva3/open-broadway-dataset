@@ -30,23 +30,9 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Kuroko"
-      performer: "Adam Dannheisser"
-      person_id: "767"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ariel"
       performer: "Aunjanue Ellis"
       person_id: "7753"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Kuroko"
-      performer: "Avery Glymph"
-      person_id: "7829"
       billing: null
       start: null
       end: null
@@ -68,13 +54,6 @@ people:
     - character: "Sebastian"
       performer: "Graham Winton"
       person_id: "41791"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ceres"
-      performer: "Hilary Chaplain"
-      person_id: "46951"
       billing: null
       start: null
       end: null
@@ -110,13 +89,6 @@ people:
     - character: "Kuroko"
       performer: "Michelle M Robinson"
       person_id: "79429"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Kuroko"
-      performer: "Midori Nakamura"
-      person_id: "79522"
       billing: null
       start: null
       end: null
@@ -173,13 +145,6 @@ people:
     - character: "Prospero"
       performer: "Patrick Stewart"
       person_id: "100354"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Juno"
-      performer: "Sybyl Walker"
-      person_id: "102495"
       billing: null
       start: null
       end: null
@@ -819,20 +784,15 @@ No pre-Broadway engagement recorded.
 | Ariel | Aunjanue Ellis |
 | Boatswain; Kuroko | Adam Dannheisser |
 | Caliban | Teagle F Bougere |
-| Ceres | Hilary Chaplain |
 | Ceres; Kuroko | Hilary Chaplain |
 | Ferdinand | Paul Whitthorne |
 | Gonzalo | MacIntyre Dixon |
 | Iris; Kuroko | Midori Nakamura |
-| Juno | Sybyl Walker |
 | Juno; Kuroko | Sybyl Walker |
 | Kuroko | David Costabile |
 | Kuroko | Marin Hinkle |
-| Kuroko | Adam Dannheisser |
-| Kuroko | Avery Glymph |
 | Kuroko | Michael McGuigan |
 | Kuroko | Michelle M Robinson |
-| Kuroko | Midori Nakamura |
 | Kuroko | Rainn Wilson |
 | Kuroko | Seamas L O'Brien |
 | Kuroko; Shipmaster | Avery Glymph |

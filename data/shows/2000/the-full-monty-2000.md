@@ -212,13 +212,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Nathan Lukowski [Alternate]"
-      performer: "Nicholas Cutro"
-      person_id: "84551"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Unnamed role"
       performer: "Connor Paolo"
       person_id: "pbp-connorpaolo"
@@ -236,13 +229,6 @@ people:
     - character: "Unnamed role"
       performer: "Aaron Nutter"
       person_id: "pbp-aaronnutter"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Jay Douglas"
-      person_id: "53265"
       billing: null
       start: null
       end: null
@@ -271,13 +257,6 @@ people:
     - character: "Unnamed role"
       performer: "Larry Marshall"
       person_id: "64748"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Nathan Lukowski [Alternate]"
-      performer: "Thomas Michael Fiss"
-      person_id: "104655"
       billing: null
       start: null
       end: null
@@ -1942,8 +1921,6 @@ No pre-Broadway engagement recorded.
 | Molly MacGregor | Patti Perkins |
 | Nathan Lukowski | Thomas Michael Fiss |
 | Nathan Lukowski | Nicholas Cutro |
-| Nathan Lukowski [Alternate] | Thomas Michael Fiss |
-| Nathan Lukowski [Alternate] | Nicholas Cutro |
 | Noah "Horse" T. Simmons | Andre De Shields |
 | Pam Lukowski | Lisa Datz |
 | Performer | Sue Anne Morrow |
@@ -1962,7 +1939,6 @@ No pre-Broadway engagement recorded.
 | Unnamed role | Danny Gurwin |
 | Unnamed role | Andrea Burns |
 | Unnamed role | Jane Connell |
-| Unnamed role | Jay Douglas |
 | Unnamed role | Larry Marshall |
 | Unnamed role | Aaron Nutter |
 | Unnamed role | Carol Linnea Johnson |

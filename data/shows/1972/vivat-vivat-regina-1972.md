@@ -37,13 +37,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "One of the Courtiers, Lairds, Clerks, Servants, etc."
-      performer: "Brian Sturdivant"
-      person_id: "12958"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Mary Queen of Scots"
       performer: "Claire Bloom"
       person_id: "18322"
@@ -51,23 +44,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Catherine de Medici"
-      performer: "Diana Kirkwood"
-      person_id: "23288"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "de Quadra"
       performer: "Dillon Evans"
       person_id: "23581"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Lord Mor"
-      performer: "Don McHenry"
-      person_id: "24041"
       billing: null
       start: null
       end: null
@@ -86,30 +65,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Pope"
-      performer: "Gaetano Bongiovanni"
-      person_id: "37492"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ruthven"
-      performer: "Ian Sullivan"
-      person_id: "47960"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Second Court Lady"
       performer: "Jane Singer"
       person_id: "52758"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Cardinal of Lorraine"
-      performer: "John Devlin"
-      person_id: "57267"
       billing: null
       start: null
       end: null
@@ -142,13 +100,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ormiston"
-      performer: "Norman Allen"
-      person_id: "85353"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Lord Darnley"
       performer: "Peter Coffield"
       person_id: "89071"
@@ -163,20 +114,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Prisoner"
-      performer: "Ralph Drischell"
-      person_id: "91046"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Bagpiper"
-      performer: "Randy Levey"
-      person_id: "91379"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Robert Dudley"
       performer: "Robert Elston"
       person_id: "94053"
@@ -184,23 +121,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Brewer"
-      performer: "Stephen Macht"
-      person_id: "101332"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Lord Morton"
       performer: "\"i\" Stephen Scott"
       person_id: "101398"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "One of the Courtiers, Lairds, Clerks, Servants, etc."
-      performer: "Theodore Tenley"
-      person_id: "104204"
       billing: null
       start: null
       end: null
@@ -625,14 +548,10 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| Bagpiper | Randy Levey |
 | Bagpiper; Jailer; One of the Courtiers, Lairds, Clerks, Servants, etc. | Randy Levey |
 | Bishop of Durham; Lord Mor | Don McHenry |
-| Brewer | Stephen Macht |
 | Brewer; Jailer; One of the Courtiers, Lairds, Clerks, Servants, etc. | Stephen Macht |
-| Cardinal of Lorraine | John Devlin |
 | Cardinal of Lorraine; Sir Francis Walsingham | John Devlin |
-| Catherine de Medici | Diana Kirkwood |
 | Catherine de Medici; First Court Lady | Diana Kirkwood |
 | Claud Nau | Ralph Clanton |
 | Cleric | John Handy |
@@ -646,20 +565,13 @@ No pre-Broadway engagement recorded.
 | Lindsey | Joseph Hill |
 | Lord Bothwell | Lee Richardson |
 | Lord Darnley | Peter Coffield |
-| Lord Mor | Don McHenry |
 | Lord Morton | "i" Stephen Scott |
 | Lord Morton | Stephen Scott |
 | Mary Queen of Scots | Claire Bloom |
-| One of the Courtiers, Lairds, Clerks, Servants, etc. | Theodore Tenley |
-| One of the Courtiers, Lairds, Clerks, Servants, etc. | Brian Sturdivant |
 | One of the Courtiers, Lairds, Clerks, Servants, etc.; Philip II | Brian Sturdivant |
 | One of the Courtiers, Lairds, Clerks, Servants, etc.; Ruthven | Ian Sullivan |
-| Ormiston | Norman Allen |
-| Pope | Gaetano Bongiovanni |
-| Prisoner | Ralph Drischell |
 | Prisoner; Tala | Ralph Drischell |
 | Robert Dudley | Robert Elston |
-| Ruthven | Ian Sullivan |
 | Second Court Lady | Jane Singer |
 | William Cecil | Douglas Rain |
 

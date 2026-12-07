@@ -143,20 +143,6 @@ people:
       end: null
       note: null
     - character: "Performer"
-      performer: "Rebecca Tapia"
-      person_id: "91903"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Ricky Rojas"
-      person_id: "93384"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
       performer: "Robin Windsor"
       person_id: "95196"
       billing: null
@@ -1034,8 +1020,6 @@ No pre-Broadway engagement recorded.
 | Performer | Patrick Helm |
 | Performer | Peta Murgatroyd |
 | Performer | Rebecca Sugden |
-| Performer | Rebecca Tapia |
-| Performer | Ricky Rojas |
 | Performer | Robin Windsor |
 | Performer | Sarah Hives |
 | Performer | Sarah Soriano |

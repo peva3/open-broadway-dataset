@@ -30,27 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Performer"
-      performer: "Darren Criss"
-      person_id: "21321"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Laurence Fishburne"
-      person_id: "65116"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Sam Rockwell"
-      person_id: "98180"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Donny"
       performer: "Laurence Fishburne"
       person_id: "65116"
@@ -589,9 +568,6 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Bobby | Darren Criss |
 | Donny | Laurence Fishburne |
-| Performer | Darren Criss |
-| Performer | Laurence Fishburne |
-| Performer | Sam Rockwell |
 | Teach | Sam Rockwell |
 
 Roles are alphabetical; the source does not preserve billing order.

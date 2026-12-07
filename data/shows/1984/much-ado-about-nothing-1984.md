@@ -212,20 +212,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Boy [Alternate]"
-      performer: "Amy Chang"
-      person_id: "4346"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Boy [Alternate]"
-      performer: "Samuel Schieffelin Nordberg"
-      person_id: "98416"
-      billing: null
-      start: null
-      end: null
-      note: null
   understudies:
     - character: "Signior Benedick of Padua"
       performer: "John Bowe"
@@ -955,8 +941,6 @@ No pre-Broadway engagement recorded.
 | Borachio | Geoffrey Freshwater |
 | Boy | Amy Chang |
 | Boy | Samuel Schieffelin Nordberg |
-| Boy [Alternate] | Amy Chang |
-| Boy [Alternate] | Samuel Schieffelin Nordberg |
 | Conrade | John Bowe |
 | Count Claudio of Florence | Christopher Bowen |
 | Dogberry | Christopher Benjamin |

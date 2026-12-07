@@ -31,37 +31,9 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Frederic"
-      performer: "Carlton Bentley"
-      person_id: "14559"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Isabel"
-      performer: "Ellen Merrill"
-      person_id: "29978"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Major-General Stanley"
       performer: "Frank Kierman"
       person_id: "35634"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Mabel"
-      performer: "Janet Webb"
-      person_id: "52963"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Kate"
-      performer: "Kathryn Lewis"
-      person_id: "62652"
       billing: null
       start: null
       end: null
@@ -104,13 +76,6 @@ people:
     - character: "Chorus; Ruth"
       performer: "Anne Dawson"
       person_id: "pbp-annedawson"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Major General Stanley"
-      performer: "Frank Kierman"
-      person_id: "35634"
       billing: null
       start: null
       end: null
@@ -598,11 +563,6 @@ No pre-Broadway engagement recorded.
 | Chorus; Ruth | Anne Dawson |
 | Chorus; Samuel | Sidney Morton |
 | Edith | Miriam Bentley |
-| Frederic | Carlton Bentley |
-| Isabel | Ellen Merrill |
-| Kate | Kathryn Lewis |
-| Mabel | Janet Webb |
-| Major General Stanley | Frank Kierman |
 | Major-General Stanley | Frank Kierman |
 | Samuel | "i" Robert Morton |
 | The Pirate King | Walter Tibbetts |

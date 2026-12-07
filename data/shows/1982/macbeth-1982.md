@@ -51,13 +51,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Gentlewoman"
-      performer: "Elaine Bromka"
-      person_id: "28852"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Angus"
       performer: "Gregory Mortensen"
       person_id: "41994"
@@ -131,13 +124,6 @@ people:
     - character: "Fleance"
       performer: "\"ii\" Peter James"
       person_id: "89246"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Doctor"
-      performer: "Peter McRobbie"
-      person_id: "89334"
       billing: null
       start: null
       end: null
@@ -575,7 +561,6 @@ No pre-Broadway engagement recorded.
 | Banquo | John Henry Cox |
 | Captain | Richard Jamieson |
 | Cream-faced Loon | Neal Jones |
-| Doctor | Peter McRobbie |
 | Doctor; Second Murderer | Peter McRobbie |
 | Donalbain | Mark Herrier |
 | Duncan | Tom McDermott |
@@ -583,7 +568,6 @@ No pre-Broadway engagement recorded.
 | First Witch; Gentlewoman | Elaine Bromka |
 | Fleance | "ii" Peter James |
 | Fleance | Peter James |
-| Gentlewoman | Elaine Bromka |
 | Lady Macbeth | Andrea Weber |
 | Lady Macduff | Joyce Fideor |
 | Lennox | Peter Phillips |

@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Ensemble"
-      performer: "Abe Sylvia"
-      person_id: "574"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Performer"
       performer: "Adrienne Gibbons"
       person_id: "1221"
@@ -65,13 +58,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble"
-      performer: "Bryn Dowling"
-      person_id: "13338"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ulla"
       performer: "Cady Huffman"
       person_id: "13959"
@@ -82,13 +68,6 @@ people:
     - character: "Performer"
       performer: "Christina Marie Norrup"
       person_id: "17868"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Lead Tenor"
-      performer: "Eric Gunhus"
-      person_id: "31157"
       billing: null
       start: null
       end: null
@@ -114,20 +93,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble"
-      performer: "Jeffry Denman"
-      person_id: "54374"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Usherette"
-      performer: "Jennifer Smith"
-      person_id: "54606"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Performer"
       performer: "Jim Borstelmann"
       person_id: "55444"
@@ -135,30 +100,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Kiss-me Feel-me"
-      performer: "Kathy Fitzgerald"
-      person_id: "62717"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble"
       performer: "Kimberly Hester"
       person_id: "63852"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Madeleine Doherty"
-      person_id: "71250"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "O'Riley"
-      performer: "Matt Loehr"
-      person_id: "76600"
       billing: null
       start: null
       end: null
@@ -180,20 +124,6 @@ people:
     - character: "Max Bialystock"
       performer: "Nathan Lane"
       person_id: "83930"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Judge"
-      performer: "Peter Marinos"
-      person_id: "89315"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Mr. Marks"
-      performer: "Ray Wills"
-      person_id: "91650"
       billing: null
       start: null
       end: null
@@ -262,13 +192,6 @@ people:
       end: null
       note: null
     - character: "Unnamed role"
-      performer: "Brad Oscar"
-      person_id: "12580"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
       performer: "Henry Goodman"
       person_id: "46151"
       billing: null
@@ -285,13 +208,6 @@ people:
     - character: "Unnamed role"
       performer: "Hunter Foster"
       person_id: "47803"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Roger Bart"
-      person_id: "95350"
       billing: null
       start: null
       end: null
@@ -341,13 +257,6 @@ people:
     - character: "Unnamed role"
       performer: "Jonathan Freeman"
       person_id: "59132"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Gary Beach"
-      person_id: "37674"
       billing: null
       start: null
       end: null
@@ -3971,17 +3880,13 @@ No pre-Broadway engagement recorded.
 | Carmen Ghia | Roger Bart |
 | Donald Dinsmore; Ensemble; Guard; Scott | Jeffry Denman |
 | Ensemble | Tracy Terstriep |
-| Ensemble | Bryn Dowling |
 | Ensemble | Ida Gilliams |
 | Ensemble | Angie L Schworer |
 | Ensemble | Angie Schworer |
-| Ensemble | Jeffry Denman |
-| Ensemble | Abe Sylvia |
 | Ensemble | Kimberly Hester |
 | Ensemble | Naomi Kakuk |
 | Ensemble/Other Roles | Tracy Terstriep |
 | Ensemble/Other Roles | Ida Gilliams |
-| Ensemble/Other Roles | Madeleine Doherty |
 | Ensemble/Other Roles | Naomi Kakuk |
 | Ensemble/Other Roles | Robert H Fowler |
 | Ensemble; Foreman of Jury; Kiss-me Feel-me; Shirley | Kathy Fitzgerald |
@@ -3993,14 +3898,9 @@ No pre-Broadway engagement recorded.
 | Ensemble; O'Riley | Matt Loehr |
 | Ensemble; Usherette | Bryn Dowling |
 | Franz Liebkind | Brad Oscar |
-| Judge | Peter Marinos |
-| Kiss-me Feel-me | Kathy Fitzgerald |
-| Lead Tenor | Eric Gunhus |
 | Leo Bloom | Matthew Broderick |
 | Max Bialystock | Nathan Lane |
-| Mr. Marks | Ray Wills |
 | O'Houlihan | Robert Fowler |
-| O'Riley | Matt Loehr |
 | Performer | Adrienne Gibbons |
 | Performer | Brad Musgrove |
 | Performer | Christina Marie Norrup |
@@ -4012,13 +3912,11 @@ No pre-Broadway engagement recorded.
 | Unnamed role | Tony Danza |
 | Unnamed role | Bill Nolte |
 | Unnamed role | Brad Musgrove |
-| Unnamed role | Brad Oscar |
 | Unnamed role | Brooks Ashmanskas |
 | Unnamed role | Christina Marie Norrup |
 | Unnamed role | Alan Ruck |
 | Unnamed role | Don Stephenson |
 | Unnamed role | Fred Applegate |
-| Unnamed role | Gary Beach |
 | Unnamed role | Henry Goodman |
 | Unnamed role | Hunter Foster |
 | Unnamed role | Angie Schworer |
@@ -4033,13 +3931,11 @@ No pre-Broadway engagement recorded.
 | Unnamed role | Mel Brooks |
 | Unnamed role | Peter Samuel |
 | Unnamed role | Richard Kind |
-| Unnamed role | Roger Bart |
 | Unnamed role | Sam Harris |
 | Unnamed role | John Boag |
 | Unnamed role | Lisa Rothauser |
 | Unnamed role | Pamela Dayton |
 | Unnamed role | Sarah Cornell |
-| Usherette | Jennifer Smith |
 
 Roles are alphabetical; the source does not preserve billing order.
 

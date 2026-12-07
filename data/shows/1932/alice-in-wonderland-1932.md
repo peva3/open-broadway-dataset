@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Shrill Voice"
-      performer: "Adelaide Finch"
-      person_id: "893"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Gentle Voice"
       performer: "Agnes McCarthy"
       person_id: "1349"
@@ -72,13 +65,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Knave of Hearts"
-      performer: "David Turk"
-      person_id: "22364"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "March Hare"
       performer: "Donald Cameron"
       person_id: "24197"
@@ -93,23 +79,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Beetle Voice"
-      performer: "Florida Friebus"
-      person_id: "34345"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "King of Hearts"
       performer: "Harold Moulton"
       person_id: "43381"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "White Knight"
-      performer: "Howard Da Silva"
-      person_id: "47388"
       billing: null
       start: null
       end: null
@@ -131,13 +103,6 @@ people:
     - character: "Alice"
       performer: "Josephine Hutchinson"
       person_id: "60205"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Tweedledum"
-      performer: "Landon Herrick"
-      person_id: "64569"
       billing: null
       start: null
       end: null
@@ -170,34 +135,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Mouse"
-      performer: "Nelson Welch"
-      person_id: "84407"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Goat"
-      performer: "Richard Waring"
-      person_id: "93241"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Man in White Paper"
-      performer: "Robert F Ross"
-      person_id: "94079"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Train Guard"
-      performer: "Robert H Gordon"
-      person_id: "94187"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Singer"
       performer: "Ruth Wilton"
       person_id: "97489"
@@ -205,23 +142,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Caterpillar"
-      performer: "Sayre Crawley"
-      person_id: "98901"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Fish Footman"
       performer: "Tonio Selwart"
       person_id: "105827"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Humpty Dumpty"
-      performer: "Walter Beck"
-      person_id: "108930"
       billing: null
       start: null
       end: null
@@ -512,9 +435,7 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Alice | Josephine Hutchinson |
 | Back of Horse | William S Phillips |
-| Beetle Voice | Florida Friebus |
 | Beetle Voice; Cheshire Cat | Florida Friebus |
-| Caterpillar | Sayre Crawley |
 | Caterpillar; Old Frog | Sayre Crawley |
 | Cook; White Knight | Howard Da Silva |
 | Crab; Tweedledum | Landon Herrick |
@@ -528,29 +449,20 @@ No pre-Broadway engagement recorded.
 | Frog Footman; Front of Horse; Man in White Paper | Robert F Ross |
 | Gentle Voice | Agnes McCarthy |
 | Gnat Voice | Mary Sarton |
-| Goat | Richard Waring |
 | Goat; White Rabbit | Richard Waring |
 | Gryphon; Mouse | Nelson Welch |
 | Hoarse Voice; Knave of Hearts | David Turk |
-| Humpty Dumpty | Walter Beck |
 | Humpty Dumpty; Lory | Walter Beck |
 | King of Hearts | Harold Moulton |
-| Knave of Hearts | David Turk |
-| Man in White Paper | Robert F Ross |
 | March Hare | Donald Cameron |
 | Mock Turtle | Lester Scharff |
-| Mouse | Nelson Welch |
 | Queen of Hearts | Joseph Schildkraut |
 | Red Queen | Leona Roberts |
 | Seven of Spades | Whitner Bissell |
 | Sheep | Margaret Love |
-| Shrill Voice | Adelaide Finch |
 | Shrill Voice; Singer | Adelaide Finch |
 | Singer | Ruth Wilton |
-| Train Guard | Robert H Gordon |
-| Tweedledum | Landon Herrick |
 | Two of Spades | David Marks |
-| White Knight | Howard Da Silva |
 | White Queen | Eva Le Gallienne |
 | White Queen | Eva LeGallienne |
 

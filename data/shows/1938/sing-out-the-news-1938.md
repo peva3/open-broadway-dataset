@@ -30,51 +30,9 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Iceman"
-      performer: "Add Bates"
-      person_id: "843"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Second Boy in \"One of These Fine Days\""
-      performer: "Allen Tinney"
-      person_id: "3824"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Class of 1938"
-      performer: "B Norris"
-      person_id: "7959"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Man's Children"
       performer: "Ben Holmes"
       person_id: "9215"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Mussolini"
-      performer: "Ben Ross"
-      person_id: "9283"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Guest"
-      performer: "Ben Wailes"
-      person_id: "9330"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Colleague"
-      performer: "Bernard Pearce"
-      person_id: "9664"
       billing: null
       start: null
       end: null
@@ -93,20 +51,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "\"My Heart is Unemployed\" Dancer"
-      performer: "Burton Pierce"
-      person_id: "13583"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Guest"
-      performer: "Carrington Lewis"
-      person_id: "15152"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Minstrels"
       performer: "Cecil Jackson"
       person_id: "15592"
@@ -114,44 +58,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "A Writer"
-      performer: "Charles Lawrence"
-      person_id: "16627"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Cameraman"
-      performer: "Chick Gagnon"
-      person_id: "17599"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Mayor's Secretary"
-      performer: "Christina Lind"
-      person_id: "17867"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Guest"
-      performer: "Clarence Wheeler"
-      person_id: "18663"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Minstrels"
       performer: "Daisy Bernier"
       person_id: "20438"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Peace"
-      performer: "Dorothy Fox"
-      person_id: "25086"
       billing: null
       start: null
       end: null
@@ -177,13 +86,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Passerby in \"One of These Fine Days\""
-      performer: "Elizabeth Dozier"
-      person_id: "29546"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Twins"
       performer: "Elizabeth McDowell"
       person_id: "29674"
@@ -191,30 +93,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Quartette"
-      performer: "Elmaurice Miller"
-      person_id: "30140"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Guest"
-      performer: "Emmet Matthews"
-      person_id: "30947"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Twins"
       performer: "Estelle McDowell"
       person_id: "31790"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Guest"
-      performer: "Ethel Brown"
-      person_id: "31954"
       billing: null
       start: null
       end: null
@@ -233,30 +114,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Class of 1938"
-      performer: "Fred Nay"
-      person_id: "36568"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Deacon"
-      performer: "George Jones Jr."
-      person_id: "38943"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Minstrels"
       performer: "Georgia Jarvis"
       person_id: "39728"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "A Girl"
-      performer: "Ginger Manners"
-      person_id: "40617"
       billing: null
       start: null
       end: null
@@ -268,44 +128,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Drunk"
-      performer: "Gus Jones"
-      person_id: "42190"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Guest"
       performer: "Harry Lewis"
       person_id: "44180"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "The Belle"
-      performer: "Hazel Scott"
-      person_id: "44806"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Drunk's Wife"
-      performer: "Henrietta Lovelace"
-      person_id: "45949"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Guest"
-      performer: "Herbert Sumpter"
-      person_id: "46735"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Robert Morley"
-      performer: "Hiram Sherman"
-      person_id: "47087"
       billing: null
       start: null
       end: null
@@ -320,13 +145,6 @@ people:
     - character: "Minstrels"
       performer: "Howard Woodford"
       person_id: "47572"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "The Jones Family"
-      performer: "Jackie Petty"
-      person_id: "50829"
       billing: null
       start: null
       end: null
@@ -352,23 +170,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "First Boy"
-      performer: "Jimmy Lydon"
-      person_id: "55676"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Minstrels"
       performer: "Joel Friend"
       person_id: "56578"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Second Couple"
-      performer: "Joey Faye"
-      person_id: "56655"
       billing: null
       start: null
       end: null
@@ -380,30 +184,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Photographer"
-      performer: "John Benton"
-      person_id: "56894"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "\"Time-The Present\" Performer"
-      performer: "June Allyson"
-      person_id: "61375"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Minstrels"
       performer: "Kathryn Lazell"
       person_id: "62650"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Chester"
-      performer: "Leslie Litomy"
-      person_id: "66720"
       billing: null
       start: null
       end: null
@@ -443,13 +226,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Class of 1938"
-      performer: "Madelyn White"
-      person_id: "71394"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Passerby in \"One of These Fine Days\""
       performer: "Mae Williamson"
       person_id: "71599"
@@ -457,30 +233,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "\"Entre Nous\" Performer"
-      performer: "Mary Jane Walsh"
-      person_id: "75910"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Guest"
       performer: "Maud Williamson"
       person_id: "76927"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Guest"
-      performer: "Maude Simmons"
-      person_id: "77020"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Tyrone Power"
-      performer: "Michael Loring"
-      person_id: "78914"
       billing: null
       start: null
       end: null
@@ -499,86 +254,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Another Neighbor"
-      performer: "Musa Williams"
-      person_id: "83086"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Quartette"
-      performer: "Ortho Gaines"
-      person_id: "86178"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Groucho Marx"
-      performer: "Philip Loeb"
-      person_id: "89777"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Second Policeman"
-      performer: "Ranolds Dupler"
-      person_id: "91400"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Guest"
-      performer: "Ray Harrison"
-      person_id: "91530"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Jim in \"One of These Fine Days\""
-      performer: "Rex Ingram"
-      person_id: "92325"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Man with Baby Carriage"
-      performer: "Richard Huey"
-      person_id: "92834"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "\"Time-The Present\" Performer"
-      performer: "Rosalind Gordon"
-      person_id: "95978"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Gambling Woman"
-      performer: "Sadie McGill"
-      person_id: "97783"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Man's Wife"
-      performer: "Sally Ellis"
-      person_id: "97916"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Man's Children"
       performer: "Shirley Macy"
       person_id: "99934"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Jim's Wife"
-      performer: "Sibol Cain"
-      person_id: "100014"
       billing: null
       start: null
       end: null
@@ -598,13 +276,6 @@ people:
       end: null
       note: null
     - character: "Minstrels"
-      performer: "The Virginians"
-      person_id: "103950"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Minstrels"
       performer: "Thelma Lee"
       person_id: "104041"
       billing: null
@@ -618,37 +289,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Quartette"
-      performer: "Traverse Crawford"
-      person_id: "106098"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Man's Children"
       performer: "Wanda Macy"
       person_id: "109404"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Guest"
-      performer: "Warren Coleman"
-      person_id: "109485"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Hitler"
-      performer: "Will Geer"
-      person_id: "109957"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "First Boy"
-      performer: "William Tinney"
-      person_id: "111604"
       billing: null
       start: null
       end: null
@@ -1006,13 +649,6 @@ people:
     - character: "Guest; Quartette"
       performer: "Elmaurice Miller"
       person_id: "30140"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "\"Time- The Present\" Performer"
-      performer: "Tomas Mitchell"
-      person_id: "105690"
       billing: null
       start: null
       end: null
@@ -1375,9 +1011,7 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| "Entre Nous" Performer | Mary Jane Walsh |
 | "Entre Nous" Performer; "My Heart is Unemployed" Performer; "Tell Me, Pretty Maiden" Performer; "Time-The Present" Performer; Lucille; Norma; President's Messenger; Third Couple | Mary Jane Walsh |
-| "My Heart is Unemployed" Dancer | Burton Pierce |
 | "My Heart is Unemployed" Dancer; Diplomat | Burton Pierce |
 | "My Heart is Unemployed" Dancer; Peace | Dorothy Fox |
 | "My Heart is Unemployed" Performer; "Time-The Present" Performer; Daladier; The Boy; Third Couple; Tom; Tyrone Power; Ways and Means Committee | Michael Loring |
@@ -1385,15 +1019,12 @@ No pre-Broadway engagement recorded.
 | "Tell Me, Pretty Maiden" Performer | The Florodora Girls |
 | "Tell Me, Pretty Maiden" Performer | Boys of Today |
 | "Tell Me, Pretty Maiden" Performer; Angels; Minstrels; Policemen in "Up, Fiorello!" | The Virginians |
-| "Time- The Present" Performer | Tomas Mitchell |
 | "Time-The Present" Performer | Tomas Mitchell |
 | "Time-The Present" Performer | Bruce Barclay |
 | "Time-The Present" Performer | Bruce Rogers |
 | "Time-The Present" Performer | Edward Galloway |
 | "Time-The Present" Performer | Edwin Smith |
 | "Time-The Present" Performer | Howard Warriner |
-| "Time-The Present" Performer | June Allyson |
-| "Time-The Present" Performer | Rosalind Gordon |
 | "Time-The Present" Performer; A Girl; Janet; Minstrel; Professor; Second Couple | Ginger Manners |
 | "Time-The Present" Performer; Class of 1938; Debutante; Minstrel | Eleanor Eberle |
 | "Time-The Present" Performer; Class of 1938; Minstrel | Georgia Jarvis |
@@ -1409,21 +1040,13 @@ No pre-Broadway engagement recorded.
 | "Time-The Present" Performer; Policeman in "One of These Fine Days"; Second Policeman | Ranolds Dupler |
 | "Time-The Present" Performer; Second Plain Clothes Man | John Barry |
 | "Yip Ahoy, or Adrift on the Old Prairie" Performer; Ed; Gentleman from Virginia; Groucho Marx; L.B.; Mayor LaGuardia; Third Tycoon; Uncle Sam | Philip Loeb |
-| A Girl | Ginger Manners |
-| A Writer | Charles Lawrence |
 | A Writer; Benes; Fourth Tycoon; Mac; Plain Clothes Man; Secretary; Slot Machine Man; Ways and Means Committee | Charles Lawrence |
-| Another Neighbor | Musa Williams |
 | Another Neighbor; Guest | Musa Williams |
 | Another Writer; Charlie; Chester; Chico Marx; First Couple; Magistrate; Second Tycoon; Stalin; Ways and Means Committee | Leslie Litomy |
 | Assistant to Van Dyke; First Policeman; Mussolini | Ben Ross |
 | Bartender; Guest | Warren Coleman |
-| Cameraman | Chick Gagnon |
 | Cameraman; Class of 1938; Minstrel | Chick Gagnon |
-| Chester | Leslie Litomy |
-| Class of 1938 | Fred Nay |
-| Class of 1938 | Madelyn White |
 | Class of 1938 | Michael Moore |
-| Class of 1938 | B Norris |
 | Class of 1938; Colleague; Minstrel | Fred Nay |
 | Class of 1938; Colleague; Minstrel | Joel Friend |
 | Class of 1938; Colleague; Minstrel | Bernard Pearce |
@@ -1432,39 +1055,22 @@ No pre-Broadway engagement recorded.
 | Class of 1938; Minstrel | Howard Woodford |
 | Class of 1938; Minstrel | B Norris |
 | Class of 1938; Minstrel; Photographer | John Benton |
-| Colleague | Bernard Pearce |
 | Dandy | Louie Williams |
-| Deacon | George Jones Jr. |
 | Deacon; Guest | George Jones Jr. |
-| Drunk | Gus Jones |
 | Drunk's Daughter; Passerby in "One of These Fine Days"; The Jones Family | Jackie Petty |
-| Drunk's Wife | Henrietta Lovelace |
 | Drunk's Wife; The Jones Family | Henrietta Lovelace |
 | Drunk; Guest | Gus Jones |
 | Father; First Tycoon; Hitler; Jim in "I Married a Republican"; Mr. Speaker; W.S. Van Dyke | Will Geer |
-| First Boy | William Tinney |
-| First Boy | Jimmy Lydon |
 | First Boy; Guest | William Tinney |
 | First Boy; Newsboy | Jimmy Lydon |
 | First Gangster; Guest | Emmet Matthews |
 | Fortune Teller; Guest | Maude Simmons |
-| Gambling Woman | Sadie McGill |
 | Gambling Woman; Guest | Sadie McGill |
 | Girl; Guest | Ethel Brown |
-| Groucho Marx | Philip Loeb |
-| Guest | Warren Coleman |
-| Guest | Carrington Lewis |
-| Guest | Clarence Wheeler |
-| Guest | Emmet Matthews |
-| Guest | Ethel Brown |
 | Guest | Harry Lewis |
-| Guest | Herbert Sumpter |
 | Guest | James Lillard |
 | Guest | Lucille Williams |
 | Guest | Maud Williamson |
-| Guest | Maude Simmons |
-| Guest | Ray Harrison |
-| Guest | Ben Wailes |
 | Guest; Iceman | Add Bates |
 | Guest; Jim's Wife | Sibol Cain |
 | Guest; Kid | Ray Harrison |
@@ -1483,19 +1089,11 @@ No pre-Broadway engagement recorded.
 | Guest; The Belle | Hazel Scott |
 | Guest; Trumpet Player | Clarence Wheeler |
 | Harpo Marx; Hirohito; Junior; Meyerowitz; Pete; Second Couple; Ways and Means Committee | Joey Faye |
-| Hitler | Will Geer |
-| Iceman | Add Bates |
-| Jim in "One of These Fine Days" | Rex Ingram |
 | Jim in "One of These Fine Days"; Mr. Jones | Rex Ingram |
-| Jim's Wife | Sibol Cain |
-| Man with Baby Carriage | Richard Huey |
 | Man's Children | Wanda Macy |
 | Man's Children | Ben Holmes |
 | Man's Children | Shirley Macy |
-| Man's Wife | Sally Ellis |
-| Mayor's Secretary | Christina Lind |
 | Minstrel | Cecil Jackson |
-| Minstrels | The Virginians |
 | Minstrels | Thelma Lee |
 | Minstrels | Cecil Jackson |
 | Minstrels | Daisy Bernier |
@@ -1508,34 +1106,20 @@ No pre-Broadway engagement recorded.
 | Minstrels | Kathryn Lazell |
 | Minstrels | Miriam Franklin |
 | Mrs. Rittenhouse | Ethel Remey |
-| Mussolini | Ben Ross |
 | Neighbor; The Jones Family | Lillyan Brown |
 | Passerby in "One of These Fine Days" | Sonny Timmons |
-| Passerby in "One of These Fine Days" | Elizabeth Dozier |
 | Passerby in "One of These Fine Days" | Grant Timmons |
 | Passerby in "One of These Fine Days" | Lucille Wilson |
 | Passerby in "One of These Fine Days" | Mae Williamson |
-| Peace | Dorothy Fox |
 | Performer | The Florodora Girls |
 | Performer | Jean Peters |
 | Performer | Lewis and Van |
-| Photographer | John Benton |
-| Quartette | Traverse Crawford |
-| Quartette | Elmaurice Miller |
-| Quartette | Ortho Gaines |
-| Robert Morley | Hiram Sherman |
-| Second Boy in "One of These Fine Days" | Allen Tinney |
-| Second Couple | Joey Faye |
 | Second Plain Clothes Man | "ii" John Barry |
-| Second Policeman | Ranolds Dupler |
-| The Belle | Hazel Scott |
-| The Jones Family | Jackie Petty |
 | The Jones Family | Lillyn Brown |
 | Twin | Elizabeth McDowell |
 | Twin | Estelle McDowell |
 | Twins | Elizabeth McDowell |
 | Twins | Estelle McDowell |
-| Tyrone Power | Michael Loring |
 
 Roles are alphabetical; the source does not preserve billing order.
 

@@ -79,13 +79,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Cap'n Joshua Penny"
-      performer: "Porter Fennelly"
-      person_id: "90346"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Doctor Bill"
       performer: "Walter W Shuttleworth"
       person_id: "109349"
@@ -236,7 +229,6 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Annabel Jones | Lois Ross |
 | Cap'n Ezra Tuttle | Alfred Hickman |
-| Cap'n Joshua Penny | Porter Fennelly |
 | Cap'n Joshua Penny; Gersham Smith | Porter Fennelly |
 | Doctor Bill | Walter W Shuttleworth |
 | Frank Smith | William Johnstone |

@@ -79,13 +79,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Lyman Sanderson M.D."
-      performer: "Morgan Spector"
-      person_id: "81811"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "E.J. Lofgren"
       performer: "Peter Benson"
       person_id: "89024"
@@ -568,7 +561,6 @@ No pre-Broadway engagement recorded.
 | E.J. Lofgren | Peter Benson |
 | Elwood P. Dowd | Jim Parsons |
 | Judge Omar Gaffney | Larry Bryggman |
-| Lyman Sanderson M.D. | Morgan Spector |
 | Lyman Sanderson, M.D. | Morgan Spector |
 | Mrs. Ethel Chauvenet | Angela Paton |
 | Myrtle Mae Simmons | Tracee Chimo |

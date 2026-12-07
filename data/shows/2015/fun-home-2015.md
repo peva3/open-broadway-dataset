@@ -65,13 +65,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Pete"
-      performer: "Joel Perez"
-      person_id: "56599"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Helen Bechdel"
       performer: "Judy Kuhn"
       person_id: "60797"
@@ -1676,7 +1669,6 @@ No pre-Broadway engagement recorded.
 | John | Zell Steele Morrow |
 | John Bechdel | Zell Steele Morrow |
 | Medium Alison | Emily Skeggs |
-| Pete | Joel Perez |
 | Roy, Mark, Pete, Bobby, Jeremy | Marrick Smith |
 | Roy; Mark; Pete; Bobby Jeremy | Joel Perez |
 | Small Alison | Sydney Lucas |

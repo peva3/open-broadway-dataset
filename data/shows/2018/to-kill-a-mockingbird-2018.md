@@ -65,13 +65,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Mr. Cunningham"
-      performer: "Danny Wolohan"
-      person_id: "21218"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble"
       performer: "David Manis"
       person_id: "22029"
@@ -121,23 +114,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Mr. Roscoe"
-      performer: "Jeff Still"
-      person_id: "54229"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Calpurnia"
       performer: "LaTanya Richardson+Jackson"
       person_id: "64474"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dill's Mother"
-      performer: "Liv Rooth"
-      person_id: "68116"
       billing: null
       start: null
       end: null
@@ -283,13 +262,6 @@ people:
       end: null
       note: null
     - character: "Unnamed role"
-      performer: "Neal Huff"
-      person_id: "84013"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
       performer: "Michael Braugher"
       person_id: "pbp-michaelbraugher"
       billing: null
@@ -348,13 +320,6 @@ people:
     - character: "Unnamed role"
       performer: "Russell Harvard"
       person_id: "96958"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Mrs. Henry Dubose"
-      performer: "Phyllis Somerville"
-      person_id: "90112"
       billing: null
       start: null
       end: null
@@ -1839,7 +1804,6 @@ No pre-Broadway engagement recorded.
 | Calpurnia | LaTanya Richardson+Jackson |
 | Dill | Gideon Glick |
 | Dill Harris | Gideon Glick |
-| Dill's Mother | Liv Rooth |
 | Ensemble | Ted Koch |
 | Ensemble | David Manis |
 | Ensemble | Doron JePaul Mitchell |
@@ -1855,12 +1819,9 @@ No pre-Broadway engagement recorded.
 | Link Deas | Neal Huff |
 | Mayella Ewell | Erin Wilhelmi |
 | Miss Stephanie; Dill's Mother | Liv Rooth |
-| Mr. Cunningham | Danny Wolohan |
 | Mr. Cunningham; Boo Radley | Danny Wolohan |
-| Mr. Roscoe | Jeff Still |
 | Mr. Roscoe; Dr. Reynolds | Jeff Still |
 | Mrs. Henry DuBose | Phyllis Somerville |
-| Mrs. Henry Dubose | Phyllis Somerville |
 | Scout | Celia Keenan Bolger |
 | Scout Finch | Celia Keenan Bolger |
 | Sheriff Heck Tate | Danny McCarthy |
@@ -1877,7 +1838,6 @@ No pre-Broadway engagement recorded.
 | Unnamed role | Lisa Gay Hamilton |
 | Unnamed role | Manoel Felciano |
 | Unnamed role | Baize Buzan |
-| Unnamed role | Neal Huff |
 | Unnamed role | Nina Grollman |
 | Unnamed role | Noah Robbins |
 | Unnamed role | Patricia Conolly |

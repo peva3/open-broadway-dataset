@@ -37,13 +37,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble"
-      performer: "Charity Angel Dawson"
-      person_id: "15826"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ogie"
       performer: "Christopher Fitzgerald"
       person_id: "18069"
@@ -208,13 +201,6 @@ people:
     - character: "Unnamed role"
       performer: "Maia Nkenge Wilson"
       person_id: "71680"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Charity Angel Dawson"
-      person_id: "15826"
       billing: null
       start: null
       end: null
@@ -2722,7 +2708,6 @@ No pre-Broadway engagement recorded.
 | Earl | Nick Cordero |
 | Ensemble | Stephanie Torns |
 | Ensemble | Aisha Jackson |
-| Ensemble | Charity Angel Dawson |
 | Ensemble | Max Kumangai |
 | Ensemble | Molly Hager |
 | Ensemble | Ragan Pharris |
@@ -2743,7 +2728,6 @@ No pre-Broadway engagement recorded.
 | Unnamed role | Will Swenson |
 | Unnamed role | Bill Nolte |
 | Unnamed role | Caitlin Houlahan |
-| Unnamed role | Charity Angel Dawson |
 | Unnamed role | David Josefsberg |
 | Unnamed role | Alex Wyse |
 | Unnamed role | Erich Bergen |

@@ -205,37 +205,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Carmen [Alternate]"
-      performer: "Inez Matthews"
-      person_id: "48256"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Carmen [Alternate]"
-      performer: "Muriel Smith"
-      person_id: "82993"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Cindy Lou [Alternate]"
-      performer: "Carlotta Franzell"
-      person_id: "14549"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Dink"
       performer: "Ford Lee \"Buck\" Washington"
       person_id: "pbp-fordleebuckwashington"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Cindy Lou [Alternate]"
-      performer: "Elton J Warren"
-      person_id: "30467"
       billing: null
       start: null
       end: null
@@ -470,12 +442,8 @@ No pre-Broadway engagement recorded.
 | Card Player | Sibol Cain |
 | Carmen | Inez Matthews |
 | Carmen | Muriel Smith |
-| Carmen [Alternate] | Inez Matthews |
-| Carmen [Alternate] | Muriel Smith |
 | Cindy Lou | Carlotta Franzell |
 | Cindy Lou | Elton J Warren |
-| Cindy Lou [Alternate] | Carlotta Franzell |
-| Cindy Lou [Alternate] | Elton J Warren |
 | Corporal Morrell | Robert Clarke |
 | Dancing Girl | Ruth Crumpton |
 | Dink | Ford L Buck |

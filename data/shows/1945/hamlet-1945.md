@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Ensemble"
-      performer: "Alan Dreeben"
-      person_id: "1803"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Player Prologue"
       performer: "Alan Masters"
       person_id: "1877"
@@ -135,13 +128,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Francisco"
-      performer: "John Bryant"
-      person_id: "56983"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Fortinbras"
       performer: "Leon Shaw"
       person_id: "66274"
@@ -180,13 +166,6 @@ people:
     - character: "Ensemble"
       performer: "Nan McFarland"
       person_id: "83369"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Player King"
-      performer: "Nelson Leigh"
-      person_id: "84395"
       billing: null
       start: null
       end: null
@@ -236,13 +215,6 @@ people:
     - character: "Horatio"
       performer: "Walter Coy"
       person_id: "108994"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Bernardo"
-      performer: "William Weber"
-      person_id: "111691"
       billing: null
       start: null
       end: null
@@ -539,12 +511,10 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| Bernardo | William Weber |
 | Bernardo; Ensemble | William Weber |
 | Claudius | Thomas Gomez |
 | Ensemble | Bill Levitt |
 | Ensemble | Charles Goff |
-| Ensemble | Alan Dreeben |
 | Ensemble | Frank Rooney |
 | Ensemble | Jane Flynn |
 | Ensemble | Janet Slausen |
@@ -557,7 +527,6 @@ No pre-Broadway engagement recorded.
 | Ensemble; Francisco | John Bryant |
 | Ensemble; Player Villian | Alan Dreeben |
 | Fortinbras | Leon Shaw |
-| Francisco | John Bryant |
 | Gertrude | Lili Darvas |
 | Ghost | Victor Thorley |
 | Guildenstern | Booth Colman |
@@ -569,7 +538,6 @@ No pre-Broadway engagement recorded.
 | Ophelia | Frances Reid |
 | Osric | Morton Da Costa |
 | Osric | Morton DaCosta |
-| Player King | Nelson Leigh |
 | Player Prologue | Alan Masters |
 | Player Queen | Blanche Collins |
 | Polonius | Thomas Chalmers |

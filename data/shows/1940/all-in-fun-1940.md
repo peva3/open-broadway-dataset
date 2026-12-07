@@ -30,65 +30,9 @@ venues:
   tours: []
 people:
   cast:
-    - character: "\"April in Harrisburg\" Dancer"
-      performer: "Anita Alvarez"
-      person_id: "5076"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Anna Marie Barrie"
-      person_id: "5629"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Betty Hull"
-      person_id: "10647"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Specialty Dancer"
       performer: "Beverly Whitney"
       person_id: "10976"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "\"My Memories Started With You\" Singer"
-      performer: "Bill Johnson"
-      person_id: "11169"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "\"Just Strolling\" Singer/Dancer"
-      performer: "Bill Robinson"
-      person_id: "11255"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "\"My Memories Started With You\" Singer"
-      performer: "Bob Herring"
-      person_id: "12027"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "\"My Memories Started With You\" Singer"
-      performer: "Bob Ogelsby"
-      person_id: "12109"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Candido Botelho"
-      person_id: "14136"
       billing: null
       start: null
       end: null
@@ -100,163 +44,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Performer"
-      performer: "Christopher Curtis"
-      person_id: "18052"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Bert"
-      performer: "David Morris"
-      person_id: "22079"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "David Preston"
-      person_id: "22156"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "\"How Did It Get So Late So Early?\" Dancer"
-      performer: "Don Loper"
-      person_id: "24026"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Specialty Dancer"
-      performer: "Dorothy Dennis"
-      person_id: "25012"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "\"Love And I\" Dancer"
-      performer: "Dorothy Speicher"
-      person_id: "25405"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Specialty Dancer"
       performer: "Dorothy Whitney"
       person_id: "25487"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "\"How Did It Get So Late So Early?\" Singer"
-      performer: "Ed Platt"
-      person_id: "26613"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Eleanor Fairchild"
-      person_id: "29034"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Brakeman"
-      performer: "Frank Milton"
-      person_id: "35778"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dance Ensemble"
-      performer: "Fred Deming"
-      person_id: "36378"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "\"It's All In Fun\" Dancer"
-      performer: "Gertrude Nicols"
-      person_id: "40329"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "\"It's All In Fun\" Dancer"
-      performer: "Henry Dick"
-      person_id: "46088"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "\"Love And I\" Dancer"
-      performer: "Hugh Ellsworth"
-      person_id: "47658"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Nymph"
-      performer: "Imogene Coca"
-      person_id: "48186"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "\"April in Harrisburg\" Dancer"
-      performer: "Jack Whitney"
-      person_id: "50750"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dance Ensemble"
-      performer: "Jane Fears"
-      person_id: "52563"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dance Ensemble"
-      performer: "Jane Johnstone"
-      person_id: "52634"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Don Carlos"
-      performer: "Kirk Alyn"
-      person_id: "63919"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "\"Love And I\" Singer"
-      performer: "Marie Nash"
-      person_id: "73622"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "\"How Did It Get So Late So Early?\" Dancer"
-      performer: "Maxine Barrat"
-      person_id: "77466"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "\"My Memories Started With You\" Dancer"
-      performer: "Mildred Law"
-      person_id: "79803"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Other Nymph"
-      performer: "Miriam Seabold"
-      person_id: "80441"
       billing: null
       start: null
       end: null
@@ -268,107 +58,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Dance Ensemble"
-      performer: "Natalie Wynn"
-      person_id: "83864"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Specialty Dancer"
-      performer: "Orpha Dickey"
-      person_id: "86164"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "\"Neurosis Peddler\" Performer"
-      performer: "Paul Gerrits"
-      person_id: "87635"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Peggy Littlejohn"
-      person_id: "88611"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Pert Kelton"
-      person_id: "88957"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Man of a Chord"
-      performer: "Peter Holliday"
-      person_id: "89227"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Puk Paaris"
-      person_id: "90476"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Headwaiter"
-      performer: "Ray Long"
-      person_id: "91571"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Counterman"
-      performer: "Red Marshall"
-      person_id: "91929"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Roberta Ramon"
-      person_id: "95079"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dance Ensemble"
-      performer: "Theresa Mason"
-      person_id: "104249"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "\"It's a Big, Wide, Wonderful World\" Singer"
-      performer: "Walter Cassel"
-      person_id: "108973"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "\"Macumba\" Dancer"
-      performer: "William Archibald"
-      person_id: "110185"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Performer"
       performer: "William Archibold"
       person_id: "110186"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "\"Macumba\" Singer"
-      performer: "Wynn Murray"
-      person_id: "112162"
       billing: null
       start: null
       end: null
@@ -980,29 +672,21 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| "April in Harrisburg" Dancer | Jack Whitney |
-| "April in Harrisburg" Dancer | Anita Alvarez |
 | "April in Harrisburg" Dancer; "It's All In Fun" Dancer; "Love And I" Dancer; "Machine Age" Dancer; Dance Ensemble | David Preston |
 | "April in Harrisburg" Dancer; "It's All In Fun" Dancer; "Love And I" Dancer; "Machine Age" Dancer; Specialty Dancer | Jack Whitney |
 | "April in Harrisburg" Dancer; "Just Strolling" Singer/Dancer; "Where Can I Go From You?" Singer; "Young Man With A Reefer" Dancer | Bill Robinson |
 | "April in Harrisburg" Dancer; "Macumba" Dancer; "That Man and Woman Thing" Dancer | Anita Alvarez |
 | "April in Harrisburg" Singer; "How Did It Get So Late So Early?" Singer; "Love And I" Singer; Bride | Marie Nash |
 | "Brazil" Singer | Candido Botelho |
-| "How Did It Get So Late So Early?" Dancer | Don Loper |
-| "How Did It Get So Late So Early?" Dancer | Maxine Barrat |
 | "How Did It Get So Late So Early?" Dancer; "Love And I" Dancer | Don Loper |
 | "How Did It Get So Late So Early?" Dancer; "Love And I" Dancer | Maxine Barrat |
-| "How Did It Get So Late So Early?" Singer | Ed Platt |
 | "How Did It Get So Late So Early?" Singer; "It's All In Fun" Singer; "My Memories Started With You" Singer; "Where Can I Go From You?" Singer; Groom | Bill Johnson |
 | "How Did It Get So Late So Early?" Singer; "My Memories Started With You" Singer; Man of a Chord | Bob Herring |
 | "How Did It Get So Late So Early?" Singer; "My Memories Started With You" Singer; Man of a Chord | Bob Ogelsby |
 | "How Did It Get So Late So Early?" Singer; "My Memories Started With You" Singer; Man of a Chord | Ed Platt |
 | "How Did It Get So Late So Early?" Singer; "My Memories Started With You" Singer; Man of a Chord | Peter Holliday |
-| "It's a Big, Wide, Wonderful World" Singer | Walter Cassel |
 | "It's a Big, Wide, Wonderful World" Singer; "Love And I" Singer | Walter Cassel |
 | "It's a Big, Wide, Wonderful World" Singer; "Macumba" Singer; "Quittin' Time" Singer; "Where Can I Go From You?" Singer; "Where's The Boy I Saved For A Rainy Day?" Singer | Wynn Murray |
-| "It's All In Fun" Dancer | Gertrude Nicols |
-| "It's All In Fun" Dancer | Henry Dick |
 | "It's All In Fun" Dancer; "Love And I" Dancer; "Machine Age" Dancer; Dance Ensemble | Hugh Ellsworth |
 | "It's All In Fun" Dancer; "Love And I" Dancer; "My Memories Started With You" Dancer; Dance Ensemble | Fred Deming |
 | "It's All In Fun" Dancer; "Love And I" Dancer; Cigarette Girl; Dance Ensemble | Natalie Wynn |
@@ -1021,57 +705,21 @@ No pre-Broadway engagement recorded.
 | "It's All In Fun" Dancer; Dance Ensemble; Other Nymph | Eleanor Fairchild |
 | "It's All In Fun" Singer | Christopher Curtis |
 | "It's All In Fun" Singer; Specialty Dancer | Christopher Curtis |
-| "Just Strolling" Singer/Dancer | Bill Robinson |
-| "Love And I" Dancer | Dorothy Speicher |
-| "Love And I" Dancer | Hugh Ellsworth |
 | "Love And I" Dancer; "Machine Age" Dancer; Announcer; Don Carlos; Specialty Dancer; The Groom | Kirk Alyn |
-| "Love And I" Singer | Marie Nash |
 | "Machine Age" Dancer; Esther; Mrs. Burton; Nymph; The Derelict | Imogene Coca |
-| "Macumba" Dancer | William Archibald |
 | "Macumba" Dancer; "That Man and Woman Thing" Dancer; "That Man and Woman Thing" Singer; Faun | William Archibald |
-| "Macumba" Singer | Wynn Murray |
 | "Manhattan Transfer" Announcer; "Neurosis Peddler" Performer | Paul Gerrits |
-| "My Memories Started With You" Dancer | Mildred Law |
-| "My Memories Started With You" Singer | Bill Johnson |
-| "My Memories Started With You" Singer | Bob Herring |
-| "My Memories Started With You" Singer | Bob Ogelsby |
 | "My Memories Started With You" Singer; Specialty Dancer; The Bride | Dorothy Dennis |
-| "Neurosis Peddler" Performer | Paul Gerrits |
-| Bert | David Morris |
 | Bert; Conductor; Dr. Killjoy; Mr. Jones; Waiter | David Morris |
-| Brakeman | Frank Milton |
 | Brakeman; Dance Ensemble; Patient; Professor Mazotto | Frank Milton |
-| Counterman | Red Marshall |
 | Counterman; Passenger; Ralph; Sufferer; The Samaritan | Red Marshall |
-| Dance Ensemble | Theresa Mason |
-| Dance Ensemble | Fred Deming |
-| Dance Ensemble | Jane Fears |
-| Dance Ensemble | Jane Johnstone |
-| Dance Ensemble | Natalie Wynn |
 | Dance Ensemble; The Apparition | Theresa Mason |
-| Don Carlos | Kirk Alyn |
 | Dorothy Tom-Tom; Flower Girl; French Girl; Jen; Mrs. Jones | Pert Kelton |
-| Headwaiter | Ray Long |
-| Man of a Chord | Peter Holliday |
 | Miss Pindicle; Nurse; Photographer; Specialty Dancer | Orpha Dickey |
-| Nymph | Imogene Coca |
-| Other Nymph | Miriam Seabold |
-| Performer | Betty Hull |
 | Performer | William Archibold |
-| Performer | Candido Botelho |
-| Performer | Christopher Curtis |
-| Performer | David Preston |
-| Performer | Eleanor Fairchild |
-| Performer | Anna Marie Barrie |
-| Performer | Peggy Littlejohn |
-| Performer | Pert Kelton |
-| Performer | Puk Paaris |
-| Performer | Roberta Ramon |
 | Specialty Dancer | Beverly Whitney |
-| Specialty Dancer | Dorothy Dennis |
 | Specialty Dancer | Dorothy Whitney |
 | Specialty Dancer | Nancy Noel |
-| Specialty Dancer | Orpha Dickey |
 | Specialty Dancer | Puk Paaris |
 
 Roles are alphabetical; the source does not preserve billing order.

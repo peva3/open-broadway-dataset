@@ -65,13 +65,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "George Osaka (The Alley Gang)"
-      performer: "Conrad Yama"
-      person_id: "19516"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Dancer"
       performer: "Doria Avila"
       person_id: "24594"
@@ -135,13 +128,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Joe The Muzzler (The Alley Gang)"
-      performer: "Jack Wakefield"
-      person_id: "50722"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Singer"
       performer: "Jacque Dean"
       person_id: "50914"
@@ -201,13 +187,6 @@ people:
     - character: "Singer"
       performer: "Marilyn Feder"
       person_id: "73831"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dancer"
-      performer: "Marty Allen"
-      person_id: "75407"
       billing: null
       start: null
       end: null
@@ -278,13 +257,6 @@ people:
     - character: "Stan The Shpieler"
       performer: "Richard Kiley"
       person_id: "92876"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ma Maloney (The Alley Gang)"
-      performer: "Rosetta LeNoire"
-      person_id: "96322"
       billing: null
       start: null
       end: null
@@ -830,7 +802,6 @@ No pre-Broadway engagement recorded.
 | Dancer | Gary Hubler |
 | Dancer | John Sharpe |
 | Dancer | June Eve Story |
-| Dancer | Marty Allen |
 | Dancer | Mary Ehara |
 | Dancer | Nancy Lynch |
 | Dancer | Patti Ann Watson |
@@ -841,14 +812,11 @@ No pre-Broadway engagement recorded.
 | Dancer; Lifeguard | Marty Allen |
 | Garside | Buddy Hackett |
 | George Osaka | Conrad Yama |
-| George Osaka (The Alley Gang) | Conrad Yama |
 | Gimlet | Al Nesor |
 | Jeannie | Karen Morrow |
 | Jimmy | Nathaniel Jones |
 | Joe The Muzzler | Jack Wakefield |
-| Joe The Muzzler (The Alley Gang) | Jack Wakefield |
 | Ma Maloney | Rosetta LeNoire |
-| Ma Maloney (The Alley Gang) | Rosetta LeNoire |
 | Morocco | Morocco |
 | Officer Millhauser | Ted Thurston |
 | Singer | Eugene Edwards |

@@ -135,13 +135,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Featured Performer"
-      performer: "Jimmy Mathews"
-      person_id: "55680"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "A Member of the Gaiety Quartet"
       performer: "Jonathan Aronson"
       person_id: "59092"
@@ -184,23 +177,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Featured Performer"
-      performer: "Mickey Rooney"
-      person_id: "79498"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble: A Sugar Baby"
       performer: "Patti Watson"
       person_id: "87368"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Featured Performer"
-      performer: "Peter Leeds"
-      person_id: "89294"
       billing: null
       start: null
       end: null
@@ -219,30 +198,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Featured Performer"
-      performer: "Scot Stewart"
-      person_id: "98922"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Featured Performer"
-      performer: "Sid Stone"
-      person_id: "100046"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble: A Sugar Baby"
       performer: "Terpsie Toon"
       person_id: "103481"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Featured Performer"
-      performer: "Tom Boyd"
-      person_id: "105304"
       billing: null
       start: null
       end: null
@@ -1645,13 +1603,7 @@ No pre-Broadway engagement recorded.
 | Ensemble: A Sugar Baby | Patti Watson |
 | Ensemble: A Sugar Baby | Robin Manus |
 | Ensemble: A Sugar Baby | Rose Scudder |
-| Featured Performer | Sid Stone |
-| Featured Performer | Tom Boyd |
 | Featured Performer | Bob Williams |
-| Featured Performer | Jimmy Mathews |
-| Featured Performer | Mickey Rooney |
-| Featured Performer | Peter Leeds |
-| Featured Performer | Scot Stewart |
 | Jack | Jack Fletcher |
 | Jillian | Ann Jillian |
 | Jimmy | Jimmy Mathews |

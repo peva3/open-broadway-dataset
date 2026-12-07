@@ -31,20 +31,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Derelict/Skid Row Occupant"
-      performer: "Anthony Asbury"
-      person_id: "6119"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Audrey II (Manipulation)"
-      performer: "Bill Remington"
-      person_id: "11250"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ronette"
       performer: "Carla J Hargrove"
       person_id: "14428"
@@ -69,13 +55,6 @@ people:
     - character: "Prologue Voice"
       performer: "Don Morrow"
       person_id: "24050"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Derelict, Skid Row Occupant"
-      performer: "Douglas Sills"
-      person_id: "25745"
       billing: null
       start: null
       end: null
@@ -108,30 +87,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Derelict/Skid Row Occupant"
-      performer: "Martin P Robinson"
-      person_id: "75331"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Audrey II (Manipulation)"
-      performer: "Matt Vogel"
-      person_id: "76638"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "The Voice of Audrey II"
       performer: "Michael James Leslie"
       person_id: "78807"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Derelict, Skid Row Occupant"
-      performer: "Michael Leon Wooley"
-      person_id: "79315"
       billing: null
       start: null
       end: null
@@ -1386,20 +1344,14 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Audrey | Jessica Snow Wilson |
 | Audrey | Kerry Butler |
-| Audrey II (Manipulation) | Bill Remington |
-| Audrey II (Manipulation) | Matt Vogel |
 | Audrey II (Manipulation); Derelict, Skid Row Occupant | Bill Remington |
 | Audrey II (Manipulation); Derelict, Skid Row Occupant | Anthony Asbury |
 | Audrey II (Manipulation); Derelict, Skid Row Occupant | Martin P Robinson |
 | Audrey II (Manipulation); Derelict, Skid Row Occupant | Matt Vogel |
 | Chiffon | DeQuina Moore |
 | Crystal | Trisha Jeffrey |
-| Derelict, Skid Row Occupant | Douglas Sills |
-| Derelict, Skid Row Occupant | Michael Leon Wooley |
 | Derelict, Skid Row Occupant; Orin, Bernstein, Luce, Snip and Everyone Else | Douglas Sills |
 | Derelict, Skid Row Occupant; The Voice of Audrey II | Michael Leon Wooley |
-| Derelict/Skid Row Occupant | Anthony Asbury |
-| Derelict/Skid Row Occupant | Martin P Robinson |
 | Mushnik | Ray DeMattis |
 | Mushnik | Rob Bartlett |
 | Orin | Jonathan Rayson |

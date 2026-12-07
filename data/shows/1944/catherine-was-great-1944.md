@@ -219,13 +219,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Alexis Orloff"
-      performer: "Hubert Long"
-      person_id: "47614"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Soldier"
       performer: "Jack Burke"
       person_id: "50109"
@@ -236,13 +229,6 @@ people:
     - character: "Guard"
       performer: "Jerry Lucas"
       person_id: "54971"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Prince Potemkin"
-      performer: "Joel Ashley"
-      person_id: "56563"
       billing: null
       start: null
       end: null
@@ -366,13 +352,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Greg"
-      performer: "Philip Huston"
-      person_id: "89749"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Guard"
       performer: "Ramond Stenzi"
       person_id: "91262"
@@ -411,13 +390,6 @@ people:
     - character: "Mike"
       performer: "Robert Strauss"
       person_id: "94857"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Chamberlain"
-      performer: "Victor Finney"
-      person_id: "107156"
       billing: null
       start: null
       end: null
@@ -707,7 +679,6 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Admiral Semechkin | William H Malone |
 | Admiral Semechkin | William Malone |
-| Alexis Orloff | Hubert Long |
 | Alexis Orloff; Jim | Hubert Long |
 | Ambassador Choiseul | Owen Coll |
 | Ambassador Murad Pasha | Don De Leo |
@@ -716,7 +687,6 @@ No pre-Broadway engagement recorded.
 | Captain Dronsky | Philip Cary Jones |
 | Captain Dronsky | Phillip C Jones |
 | Catherine II | Mae West |
-| Chamberlain | Victor Finney |
 | Chamberlain | Michael Spreder |
 | Chamberlain; Semyonev | Victor Finney |
 | Chechkofski | Dayton Lummis |
@@ -735,7 +705,6 @@ No pre-Broadway engagement recorded.
 | Count Panin | Charles K Gerard |
 | English Ambassador | Henry Vincent |
 | Florian | Ray Bourbon |
-| Greg | Philip Huston |
 | Greg; Gregory Orloff | Philip Huston |
 | Guard | Eden Burrows |
 | Guard | "i" George Anderson |
@@ -758,7 +727,6 @@ No pre-Broadway engagement recorded.
 | Mike | Robert Strauss |
 | Page Boy | Buddy Millard |
 | Page Boy | Dickie Millard |
-| Prince Potemkin | Joel Ashley |
 | Pugacheff | Bern Hoffman |
 | Pugacheff | Bernard Hoffman |
 | Roy | Mischa Tonken |

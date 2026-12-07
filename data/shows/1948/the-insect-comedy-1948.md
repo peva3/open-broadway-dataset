@@ -37,13 +37,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Young Butterfly"
-      performer: "Annabelle Lyon"
-      person_id: "5756"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Wood Cutter"
       performer: "Arthur Newman"
       person_id: "7203"
@@ -51,37 +44,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Wounded Man"
-      performer: "Bert Whitley"
-      person_id: "9935"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Young Butterfly"
-      performer: "Betty Low"
-      person_id: "10710"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "1st Snail"
       performer: "Bobby Busch"
       person_id: "12254"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Bond Salesman"
-      performer: "Chevi Colton"
-      person_id: "17579"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Young Butterfly"
-      performer: "Claire Hale"
-      person_id: "18354"
       billing: null
       start: null
       end: null
@@ -100,20 +65,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Young Butterfly"
-      performer: "Jane White"
-      person_id: "52803"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Felix"
-      performer: "José Ferrer"
-      person_id: "60417"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "War Worker"
       performer: "Joyce Hill"
       person_id: "60519"
@@ -124,13 +75,6 @@ people:
     - character: "Blind Ant"
       performer: "Leonardo Cimino"
       person_id: "66476"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "2nd Snail"
-      performer: "Mack Busch"
-      person_id: "71182"
       billing: null
       start: null
       end: null
@@ -163,30 +107,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Telegrapher"
-      performer: "Ray Walston"
-      person_id: "91647"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Clythia"
       performer: "Rita Gam"
       person_id: "93474"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "2nd Engineer"
-      performer: "Robert Carroll"
-      person_id: "93858"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "The Professor"
-      performer: "Robinson Stone"
-      person_id: "95208"
       billing: null
       start: null
       end: null
@@ -208,20 +131,6 @@ people:
     - character: "Another Ant"
       performer: "Ted Allegretti"
       person_id: "103164"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Quartermaster"
-      performer: "Thomas Poston"
-      person_id: "104709"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Victor"
-      performer: "Tom Avera"
-      person_id: "105283"
       billing: null
       start: null
       end: null
@@ -492,10 +401,8 @@ No pre-Broadway engagement recorded.
 | 1st Moth; Young Butterfly | Jane White |
 | 1st Snail | Bobby Busch |
 | 1st Snail; Another Male Beetle | Robert Busch |
-| 2nd Engineer | Robert Carroll |
 | 2nd Engineer; Ichneumon Fly | Robert Carroll |
 | 2nd Moth; Young Butterfly | Betty Low |
-| 2nd Snail | Mack Busch |
 | 2nd Snail; Another Messenger | Mack Busch |
 | 3rd Moth; Young Butterfly | Claire Hale |
 | 4th Moth; Female Cricket; Young Butterfly | Annabelle Lyon |
@@ -503,11 +410,9 @@ No pre-Broadway engagement recorded.
 | An Ant | Sidney Walters |
 | Another Ant | Ted Allegretti |
 | Blind Ant | Leonardo Cimino |
-| Bond Salesman | Chevi Colton |
 | Bond Salesman; Ichneumon Fly's Larva | Chevi Colton |
 | Chrysalis | Mildred Joanne Smith |
 | Clythia | Rita Gam |
-| Felix | José Ferrer |
 | Felix; Yellow Commander | José Ferrer |
 | Female Beetle | Paula Laurence |
 | Inventor; The Professor | Robinson Stone |
@@ -517,19 +422,10 @@ No pre-Broadway engagement recorded.
 | Male Cricket; Telegrapher | Ray Walston |
 | Otakar; Quartermaster | Thomas Poston |
 | Parasite; Wounded Man | Bert Whitley |
-| Quartermaster | Thomas Poston |
-| Telegrapher | Ray Walston |
-| The Professor | Robinson Stone |
 | The Vagrant | George Coulouris |
-| Victor | Tom Avera |
 | War Worker | Joyce Hill |
 | Woman | Nan McFarland |
 | Wood Cutter | Arthur Newman |
-| Wounded Man | Bert Whitley |
-| Young Butterfly | Betty Low |
-| Young Butterfly | Claire Hale |
-| Young Butterfly | Jane White |
-| Young Butterfly | Annabelle Lyon |
 
 Roles are alphabetical; the source does not preserve billing order.
 

@@ -30,55 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Aides"
-      performer: "Agnes Kane"
-      person_id: "1329"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "The North"
-      performer: "Alfred Latell"
-      person_id: "3000"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Columbia"
-      performer: "Alice Dudley"
-      person_id: "3233"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Pvt. Sweeney"
-      performer: "Alice Tyrell"
-      person_id: "3483"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Bandager"
-      performer: "Betsy Ross"
-      person_id: "10403"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dolores"
-      performer: "Bubbles Mandl"
-      person_id: "13352"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dancing Girl"
-      performer: "Carolyn Ayers"
-      person_id: "14979"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Papa"
       performer: "Charles Butterworth"
       person_id: "16030"
@@ -100,30 +51,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Dancing Girl"
-      performer: "Cookey Kley"
-      person_id: "19663"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Singing Girl"
       performer: "Cornelia Kilbourn"
       person_id: "19804"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "6th Draftee"
-      performer: "Danny Daniels"
-      person_id: "21155"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Little Girl"
-      performer: "Dixie Ross"
-      person_id: "23667"
       billing: null
       start: null
       end: null
@@ -135,37 +65,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Richard"
-      performer: "Don Richards"
-      person_id: "24084"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Captain Brandywine"
       performer: "Don Weissmuller"
       person_id: "24138"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dancing Girl"
-      performer: "Dorothy Griffin"
-      person_id: "25116"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dancing Girl"
-      performer: "Elizabeth Ryan"
-      person_id: "29740"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "F.B.I. Man"
-      performer: "Gibbs Penrose"
-      person_id: "40418"
       billing: null
       start: null
       end: null
@@ -184,44 +86,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "5th Draftee"
-      performer: "Harry Rogue"
-      person_id: "44348"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Chinese Laundryman"
-      performer: "Jack Lambert"
-      person_id: "50401"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Dancing Boy"
       performer: "Jack Riley"
       person_id: "50605"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Janie"
-      performer: "Janie New"
-      person_id: "53016"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Jean"
-      performer: "Jean Arthur"
-      person_id: "53420"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Singing Girl"
-      performer: "Jean Darling"
-      person_id: "53505"
       billing: null
       start: null
       end: null
@@ -240,13 +107,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Mr. Moto"
-      performer: "Joe E Marks"
-      person_id: "56309"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Dancing Boy"
       performer: "Joe Viggiano"
       person_id: "56532"
@@ -257,34 +117,6 @@ people:
     - character: "Singing Girl"
       performer: "Johanna Gillman"
       person_id: "56692"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "1st Officer"
-      performer: "John McCauley"
-      person_id: "58096"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Susy Phillips"
-      performer: "Julie Colt"
-      person_id: "61155"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dancing Girl"
-      performer: "June Kim"
-      person_id: "61447"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Tommy"
-      performer: "June Preisser"
-      person_id: "61489"
       billing: null
       start: null
       end: null
@@ -317,23 +149,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "The Southwest"
-      performer: "Luella Gear"
-      person_id: "70101"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Hilda"
       performer: "Margaret Ryan"
       person_id: "72635"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Pvt. Hamilton"
-      performer: "Marian Sumetz"
-      person_id: "73247"
       billing: null
       start: null
       end: null
@@ -352,37 +170,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "The North"
-      performer: "Mary Healy"
-      person_id: "75854"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "\"On Leave For Love\" Singer/Dancer"
-      performer: "Melissa Mason"
-      person_id: "78106"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dr. Heart"
-      performer: "Milton Watson"
-      person_id: "80158"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Dancing Girl"
       performer: "Nina Starkey"
       person_id: "84981"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Wilma"
-      performer: "Olga Novosel"
-      person_id: "85785"
       billing: null
       start: null
       end: null
@@ -402,13 +192,6 @@ people:
       end: null
       note: null
     - character: "Rhythmaire"
-      performer: "Robert Bay"
-      person_id: "93748"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Rhythmaire"
       performer: "\"ii\" Robert Shaw"
       person_id: "94804"
       billing: null
@@ -422,20 +205,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Bandager"
-      performer: "Vicki Ross"
-      person_id: "107109"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Rhythmaire"
-      performer: "Victor Griffin"
-      person_id: "107166"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Dancing Boy"
       performer: "Vincent Carbone"
       person_id: "107397"
@@ -443,37 +212,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "\"On Leave For Love\" Singer/Dancer"
-      performer: "Whitner Bissell"
-      person_id: "109799"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "The South"
-      performer: "Willard Woolsey"
-      person_id: "110138"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Dancing Boy"
       performer: "William O'Shay"
       person_id: "111259"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "2nd Examiner"
-      performer: "William Sharon"
-      person_id: "111484"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "3rd Examiner"
-      performer: "Willis Claire"
-      person_id: "111797"
       billing: null
       start: null
       end: null
@@ -1058,32 +799,22 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| "On Leave For Love" Singer/Dancer | Whitner Bissell |
-| "On Leave For Love" Singer/Dancer | Melissa Mason |
 | "On Leave For Love" Singer/Dancer; 1st Draftee; Australian Announcer; Lowell Cabot, U.S.N. | Whitner Bissell |
 | "On Leave For Love" Singer/Dancer; 3rd Draftee; Benny the Gut, U.S.N.; Chinese Laundryman | Jack Lambert |
 | "On Leave For Love" Singer/Dancer; Priscilla; The West | Melissa Mason |
 | "We're Still on the Map" Singer; Dr. Heart; The North | Milton Watson |
 | "We're Still on the Map" Singer; Sherry; Sherry Brandywine; The North | Mary Healy |
 | 1st Examiner; 1st Officer; Radio Voice; Sergeant; The North | John McCauley |
-| 1st Officer | John McCauley |
 | 2nd Draftee; Chinese Laundryman; F.B.I. Man; The South | Gibbs Penrose |
-| 2nd Examiner | William Sharon |
 | 2nd Examiner; 3rd Officer | William Sharon |
 | 2nd Officer; 3rd Examiner; American Announcer | Willis Claire |
-| 3rd Examiner | Willis Claire |
 | 4th Draftee; Mr. Moto | Joe E Marks |
-| 5th Draftee | Harry Rogue |
 | 5th Draftee; Dancing Boy | Harry Rogue |
-| 6th Draftee | Danny Daniels |
 | 6th Draftee; Dancing Boy | Danny Daniels |
-| Aides | Agnes Kane |
 | Aides; Singing Girl | Agnes Kane |
 | Aides; Singing Girl | Jean Darling |
 | Alvin York Brandywine; Dancer | Hal LeRoy |
 | Aunt Carrie Brandywine; Columbia; Nurse | Alice Dudley |
-| Bandager | Betsy Ross |
-| Bandager | Vicki Ross |
 | Bandager; Little Girl | Betsy Ross |
 | Bandager; Little Girl | Vicki Ross |
 | Bandager; Little Girl | Dixie Ross |
@@ -1091,8 +822,6 @@ No pre-Broadway engagement recorded.
 | Captain Brandywine | Don Weissmuller |
 | Captain Brandywine; Rhythmaire | Donald Weissmuller |
 | Carolyn; Dancing Girl | Carolyn Ayers |
-| Chinese Laundryman | Jack Lambert |
-| Columbia | Alice Dudley |
 | Coordinator; Richard | Don Richards |
 | Dancer | Hal Le Roy |
 | Dancer; Tommy | June Preisser |
@@ -1103,14 +832,9 @@ No pre-Broadway engagement recorded.
 | Dancing Boy | Jim Barron |
 | Dancing Boy | Joe Viggiano |
 | Dancing Boy | Leonard Adriance |
-| Dancing Girl | Carolyn Ayers |
 | Dancing Girl | Claire Loring |
-| Dancing Girl | Cookey Kley |
 | Dancing Girl | Dolores Milan |
-| Dancing Girl | Dorothy Griffin |
-| Dancing Girl | Elizabeth Ryan |
 | Dancing Girl | Jeanette Owens |
-| Dancing Girl | June Kim |
 | Dancing Girl | Kay Coulter |
 | Dancing Girl | Kay Lewis |
 | Dancing Girl | Marie Wilson |
@@ -1125,46 +849,26 @@ No pre-Broadway engagement recorded.
 | Dancing Girl; Marianne; Pvt. Simpson | Dorothy Griffin |
 | Dancing Girl; Myrtle; Olga | Mary Alice Bingham |
 | Dancing Girl; Pvt. Vanderhoff | Cookey Kley |
-| Dolores | Bubbles Mandl |
-| Dr. Heart | Milton Watson |
 | F.B.I. Man | Stanley Jessup |
-| F.B.I. Man | Gibbs Penrose |
 | F.B.I. Man | Lew Eckles |
 | General Brandywine; Rhythmaire | Robert Bay |
 | Hilda | Margaret Ryan |
 | Ickety Ticketyboo | Richard Brasno |
 | Ickety Ticketyboo; The Southwest | Richard Shaver |
-| Janie | Janie New |
-| Jean | Jean Arthur |
 | Lieutenant Brandywine; Rhythmaire | Robert Shaw |
-| Little Girl | Dixie Ross |
 | Mama; Sergeant Brandywine; The Southwest | Luella Gear |
-| Mr. Moto | Joe E Marks |
 | Olga | Mary Alice Bigham |
 | Papa | Charles Butterworth |
 | Private Brandywine; Rhythmaire | Victor Griffin |
-| Pvt. Hamilton | Marian Sumetz |
 | Pvt. Hamilton; Singing Girl | Marian Sumetz |
-| Pvt. Sweeney | Alice Tyrell |
 | Pvt. Sweeney; Singing Girl | Alice Tyrell |
-| Rhythmaire | Victor Griffin |
-| Rhythmaire | Robert Bay |
 | Rhythmaire | "ii" Robert Shaw |
-| Richard | Don Richards |
 | Sad Eyes; The North; Ticketyboo | Alfred Latell |
 | Singing Girl | Cornelia Kilbourn |
-| Singing Girl | Jean Darling |
 | Singing Girl | Johanna Gillman |
 | Singing Girl; Susy Phillips | Julie Colt |
 | Singing Girl; Wilma | Olga Novosel |
-| Susy Phillips | Julie Colt |
 | Teddy Roosevelt Brandywine | Gower Champion |
-| The North | Alfred Latell |
-| The North | Mary Healy |
-| The South | Willard Woolsey |
-| The Southwest | Luella Gear |
-| Tommy | June Preisser |
-| Wilma | Olga Novosel |
 
 Roles are alphabetical; the source does not preserve billing order.
 

@@ -72,20 +72,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Unnamed role"
-      performer: "Mildred Natwick"
-      person_id: "79839"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Ralph Richardson"
-      person_id: "91161"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Estelle"
       performer: "Sudie Bond"
       person_id: "101898"
@@ -460,8 +446,6 @@ No pre-Broadway engagement recorded.
 | Mme. St. Pé | Mildred Natwick |
 | New Maid | Helen Seamon |
 | Sidonia | Mary Grace Canfield |
-| Unnamed role | Mildred Natwick |
-| Unnamed role | Ralph Richardson |
 
 Roles are alphabetical; the source does not preserve billing order.
 

@@ -65,13 +65,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Announcer"
-      performer: "Earl George"
-      person_id: "26382"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Miss E. Muse"
       performer: "Eileen Lear"
       person_id: "28770"
@@ -107,13 +100,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Mr. Tremayne"
-      performer: "Frank Silvera"
-      person_id: "35959"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Telegraph Boy"
       performer: "Fred Kareman"
       person_id: "36488"
@@ -138,13 +124,6 @@ people:
     - character: "Gladys"
       performer: "Heller Halliday"
       person_id: "45858"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Fred Bailey"
-      performer: "Howard Fischer"
-      person_id: "47406"
       billing: null
       start: null
       end: null
@@ -184,13 +163,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Bingo Caller"
-      performer: "Maud Scheerer"
-      person_id: "76913"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Drum Majorette"
       performer: "Norma Veney"
       person_id: "85343"
@@ -222,13 +194,6 @@ people:
     - character: "Ensemble"
       performer: "Tom Geroghty"
       person_id: "105401"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ivy"
-      performer: "Vinie Burrows"
-      person_id: "107505"
       billing: null
       start: null
       end: null
@@ -506,10 +471,8 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| Announcer | Earl George |
 | Announcer; Broadcast Official | Earl George |
 | Ass't Broadcast Official | Frank Hamilton |
-| Bingo Caller | Maud Scheerer |
 | Bingo Caller; Hester; Miss M. Muse | Maud Scheerer |
 | Chair Pusher; Judge; Mr. Tremayne | Frank Silvera |
 | Dinosaur; Ivy | Vinie Burrows |
@@ -525,18 +488,15 @@ No pre-Broadway engagement recorded.
 | Ensemble | Richard O'Neil |
 | Ensemble | Emily Cobb |
 | Fortune Teller | Florence Reed |
-| Fred Bailey | Howard Fischer |
 | Fred Bailey; Homer | Howard Fischer |
 | Gladys | Heller Halliday |
 | Henry | Don Murray |
-| Ivy | Vinie Burrows |
 | Lifeguard | Charles Boaz |
 | Mammoth | Patricia Taffe |
 | Miss E. Muse | Eileen Lear |
 | Miss T. Muse | Frances Sternhagen |
 | Mr. Antrobus | George Abbott |
 | Mr. Fitzpatrick | Paul Morrison |
-| Mr. Tremayne | Frank Silvera |
 | Mrs. Antrobus | "i" Helen Hayes |
 | Mrs. Antrobus | Helen Hayes |
 | Professor | Jonathan Anderson |

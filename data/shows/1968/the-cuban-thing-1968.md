@@ -30,69 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Performer"
-      performer: "Conrad Bain"
-      person_id: "19492"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Harold Scott"
-      person_id: "43423"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Jane White"
-      person_id: "52803"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Jenny Egan"
-      person_id: "54648"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Maria Tucci"
-      person_id: "73163"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Michael Wager"
-      person_id: "79270"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Raul Julia"
-      person_id: "91450"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Rip Torn"
-      person_id: "93428"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Rose Gregorio"
-      person_id: "96120"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Appleby"
       performer: "Conrad Bain"
       person_id: "19492"
@@ -390,15 +327,6 @@ No pre-Broadway engagement recorded.
 | Mamma | Jenny Egan |
 | O'Hara | Harry Packwood |
 | Paco | Robert Fields |
-| Performer | Conrad Bain |
-| Performer | Harold Scott |
-| Performer | Jane White |
-| Performer | Jenny Egan |
-| Performer | Maria Tucci |
-| Performer | Michael Wager |
-| Performer | Raul Julia |
-| Performer | Rip Torn |
-| Performer | Rose Gregorio |
 | Ray | Richard Steele-Reed |
 | Roberto | Rip Torn |
 | The Guard Angel | Henry Proach |

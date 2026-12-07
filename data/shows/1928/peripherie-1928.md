@@ -51,13 +51,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "A Shoemaker"
-      performer: "Erich Schilling"
-      person_id: "31324"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Police Inspector"
       performer: "Hans Moser"
       person_id: "43116"
@@ -244,7 +237,6 @@ No pre-Broadway engagement recorded.
 | A Barkeeper | Arthur Laubert |
 | A Gentleman | Arnold Korff |
 | A Judge | Vladimir Sokoloff |
-| A Shoemaker | Erich Schilling |
 | A Shoemaker; Policeman; Waiter | Erich Schilling |
 | A Young Man | Harald Kreutzberg |
 | Anna | Dagny Servaes |

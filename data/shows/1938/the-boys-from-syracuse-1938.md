@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Ensemble/Other Roles"
-      performer: "Alice Craig"
-      person_id: "3213"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Dancer"
       performer: "Anna Mae Tesslo"
       person_id: "5622"
@@ -121,13 +114,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Dancer"
-      performer: "Claire Wolf"
-      person_id: "18435"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Tailor/Merchant of Ephesus"
       performer: "Clifford Dunstan"
       person_id: "19072"
@@ -156,13 +142,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Singer"
-      performer: "Dolores Anderson"
-      person_id: "23787"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Antipholus of Syracuse"
       performer: "Eddie Albert"
       person_id: "26683"
@@ -184,13 +163,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Florine Callahan"
-      person_id: "34352"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Dancing Policeman"
       performer: "George Church"
       person_id: "38515"
@@ -201,13 +173,6 @@ people:
     - character: "Singer"
       performer: "Grace Albert"
       person_id: "41391"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Mask"
-      performer: "Harry Peterson"
-      person_id: "44299"
       billing: null
       start: null
       end: null
@@ -229,13 +194,6 @@ people:
     - character: "Dancer"
       performer: "Jack Malis"
       person_id: "50457"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Another Policeman"
-      performer: "James Wilkinson"
-      person_id: "52304"
       billing: null
       start: null
       end: null
@@ -481,13 +439,6 @@ people:
     - character: "Dancer; Third Maid"
       performer: "Alice Craig"
       person_id: "3213"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Merchant of Ephesus; Tailor"
-      performer: "Clifford Dunstan"
-      person_id: "19072"
       billing: null
       start: null
       end: null
@@ -853,7 +804,6 @@ No pre-Broadway engagement recorded.
 | Aegon | John O'Shaughnessy |
 | Angelo | John Clarke |
 | Angelo | "i" John Clarke |
-| Another Policeman | James Wilkinson |
 | Another Policeman; Singer | James Wilkinson |
 | Antipholus of Ephesus | Ronald Graham |
 | Antipholus of Syracuse | Eddie Albert |
@@ -866,7 +816,6 @@ No pre-Broadway engagement recorded.
 | Dancer | Vivien Moore |
 | Dancer | Buddy Douglas |
 | Dancer | Claire Harvey |
-| Dancer | Claire Wolf |
 | Dancer | Connie Leslie |
 | Dancer | Dan Karry |
 | Dancer | Davenie Watson |
@@ -895,8 +844,6 @@ No pre-Broadway engagement recorded.
 | Duke of Ephesus | Carroll Ashburn |
 | Ensemble/Other Roles | Sidney Gordon |
 | Ensemble/Other Roles | Dan Karry |
-| Ensemble/Other Roles | Alice Craig |
-| Ensemble/Other Roles | Florine Callahan |
 | Ensemble/Other Roles | Herbert Wood |
 | Ensemble/Other Roles | Joseph Scandur |
 | Ensemble/Other Roles | Lee Tannen |
@@ -910,13 +857,10 @@ No pre-Broadway engagement recorded.
 | Ensemble/Other Roles | Ruth Gormly |
 | Luce | Wynn Murray |
 | Luciana | Marcy Wescott |
-| Mask | Harry Peterson |
 | Mask | Robert Sidney |
-| Merchant of Ephesus; Tailor | Clifford Dunstan |
 | Merchant of Syracuse | Byron Shores |
 | Secretary to Courtezan | Heidi Vosseler |
 | Seeress | Florence Fair |
-| Singer | Dolores Anderson |
 | Singer | Grace Albert |
 | Singer | Herbert Wood |
 | Singer | Joseph Granville |

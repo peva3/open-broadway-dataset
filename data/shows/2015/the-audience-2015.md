@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Detective"
-      performer: "Anthony Cochrane"
-      person_id: "6148"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Winston Churchill"
       performer: "Dakin Matthews"
       person_id: "20504"
@@ -79,13 +72,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Queen's Secretary"
-      performer: "Henny Russell"
-      person_id: "45887"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Footman"
       performer: "Jason Loughlin"
       person_id: "53154"
@@ -107,13 +93,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Private Secretary"
-      performer: "Michael Rudko"
-      person_id: "79133"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Harold Wilson"
       performer: "Richard McCabe"
       person_id: "92971"
@@ -128,23 +107,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "David Cameron"
-      performer: "Rufus Wright"
-      person_id: "96854"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Young Elizabeth"
       performer: "Sadie Sink"
       person_id: "97794"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Detective"
-      performer: "Tony Ward"
-      person_id: "105988"
       billing: null
       start: null
       end: null
@@ -901,10 +866,7 @@ No pre-Broadway engagement recorded.
 | Anthony Eden | Michael Elwyn |
 | Bobo MacDonald | Tracy Sallows |
 | Cecil Beaton; Bishop; Detective | Anthony Cochrane |
-| David Cameron | Rufus Wright |
 | David Cameron; Tony Blair | Rufus Wright |
-| Detective | Tony Ward |
-| Detective | Anthony Cochrane |
 | Equerry | Geoffrey Beevers |
 | Footman | Graydon Long |
 | Footman | Jason Loughlin |
@@ -913,10 +875,8 @@ No pre-Broadway engagement recorded.
 | James Callaghan; Bishop; Camera Loader; Policeman; Detective | Tony Ward |
 | John Major | Dylan Baker |
 | Margaret Thatcher | Judith Ivey |
-| Private Secretary | Michael Rudko |
 | Private Secretary; Archbishop | Michael Rudko |
 | Queen Elizabeth II | Helen Mirren |
-| Queen's Secretary | Henny Russell |
 | Queen's Secretary; Mistress of the Robes | Henny Russell |
 | The Queen's Equerry | Geoffrey Beevers |
 | Winston Churchill | Dakin Matthews |

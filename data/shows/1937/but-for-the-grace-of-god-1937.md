@@ -58,13 +58,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Rusek"
-      performer: "Clem Willenchik"
-      person_id: "18956"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "First Woman"
       performer: "Dorothy Scott"
       person_id: "25385"
@@ -194,13 +187,6 @@ people:
     - character: "Bosco"
       performer: "PA Xantho"
       person_id: "86501"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Bert"
-      performer: "Phil Sheridan"
-      person_id: "89627"
       billing: null
       start: null
       end: null
@@ -431,7 +417,6 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| Bert | Phil Sheridan |
 | Bert; Steve | Phil Sheridan |
 | Bertha | Harriet Caron |
 | Bosco | PA Xantho |
@@ -455,7 +440,6 @@ No pre-Broadway engagement recorded.
 | Petey | Joey Brown |
 | Ralphey | Melbourne Ford |
 | Rosey | Gilda Oakleaf |
-| Rusek | Clem Willenchik |
 | Second Woman | Blossom MacDonald |
 | Sharkey | Edgerton Paul |
 | Snowball | Theodore McKnight |

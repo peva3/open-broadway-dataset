@@ -86,13 +86,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "A Maid"
-      performer: "Dorothy Fletcher"
-      person_id: "25076"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Feodor Pavlovitch Karamazov"
       performer: "Dudley Digges"
       person_id: "25879"
@@ -378,7 +371,6 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| A Maid | Dorothy Fletcher |
 | A Maid; Stepanide | Dorothy Fletcher |
 | Agrafena Alexandrovna Svetlov | Lynn Fontanne |
 | Aliocha Feodorovitch Karamazov | Morris Carnovsky |

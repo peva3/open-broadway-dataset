@@ -37,13 +37,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Terrence/Terry"
-      performer: "John Cullum"
-      person_id: "57195"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Judge/Amy"
       performer: "Larry Pine"
       person_id: "64772"
@@ -65,30 +58,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Michael/Gloria"
-      performer: "Nick Westrate"
-      person_id: "84725"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "George/Valentina"
       performer: "Patrick Page"
       person_id: "87246"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Isadore/Charlotte"
-      performer: "Reed Birney"
-      person_id: "91940"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Albert/Bessie"
-      performer: "Tom McGowan"
-      person_id: "105508"
       billing: null
       start: null
       end: null
@@ -110,13 +82,6 @@ people:
     - character: "Bessie"
       performer: "Tom McGowan"
       person_id: "105508"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "The Judge/Amy"
-      performer: "Larry Pine"
-      person_id: "64772"
       billing: null
       start: null
       end: null
@@ -748,20 +713,15 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| Albert/Bessie | Tom McGowan |
 | Bessie | Tom McGowan |
 | Charlotte | Reed Birney |
 | Eleanor | Lisa Emery |
 | George/Valentina | Patrick Page |
 | Gloria | Nick Westrate |
-| Isadore/Charlotte | Reed Birney |
 | Jonathon/Miranda | Gabriel Ebert |
 | Judge/Amy | Larry Pine |
-| Michael/Gloria | Nick Westrate |
 | Rita | Mare Winningham |
-| Terrence/Terry | John Cullum |
 | Terry | John Cullum |
-| The Judge/Amy | Larry Pine |
 
 Roles are alphabetical; the source does not preserve billing order.
 

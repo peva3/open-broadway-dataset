@@ -79,13 +79,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Francis X. Nella"
-      performer: "Robert Emhardt"
-      person_id: "94055"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Rosenthal"
       performer: "Sam Schwartz"
       person_id: "98194"
@@ -298,7 +291,6 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Aubrey McKittridge | James Millhollin |
 | Aunt Hettie | Peggy Wood |
-| Francis X. Nella | Robert Emhardt |
 | Francis X. Nella; Winthrop Allen | Robert Emhardt |
 | Johnson | William Bush |
 | Mimsy | Imogene Coca |

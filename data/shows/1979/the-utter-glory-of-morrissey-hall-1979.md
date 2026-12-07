@@ -44,23 +44,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Performer"
-      performer: "Becky McSpadden"
-      person_id: "8985"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Angela"
       performer: "Bonnie Hellman"
       person_id: "12422"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Celeste Holm"
-      person_id: "15706"
       billing: null
       start: null
       end: null
@@ -82,13 +68,6 @@ people:
     - character: "Vickers"
       performer: "Gina Franz"
       person_id: "40585"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Jill P Rose"
-      person_id: "55401"
       billing: null
       start: null
       end: null
@@ -135,37 +114,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Performer"
-      performer: "Lauren Shub"
-      person_id: "65095"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Laurie Franks"
-      person_id: "65184"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Marilyn Caskey"
-      person_id: "73815"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Helen"
       performer: "Mary Garripoli"
       person_id: "75799"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Mary Saunders"
-      person_id: "76241"
       billing: null
       start: null
       end: null
@@ -177,23 +128,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Performer"
-      performer: "Polly Pen"
-      person_id: "90302"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Mr. Osgood"
       performer: "Robert Lanchester"
       person_id: "94383"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Taina Elg"
-      person_id: "102938"
       billing: null
       start: null
       end: null
@@ -647,16 +584,7 @@ No pre-Broadway engagement recorded.
 | Mr. Osgood | Robert Lanchester |
 | Mr. Weyburn | John Wardwell |
 | Mrs. Delmonde | Taina Elg |
-| Performer | Taina Elg |
-| Performer | Celeste Holm |
-| Performer | Jill P Rose |
 | Performer | John Gallogy |
-| Performer | Lauren Shub |
-| Performer | Laurie Franks |
-| Performer | Marilyn Caskey |
-| Performer | Mary Saunders |
-| Performer | Becky McSpadden |
-| Performer | Polly Pen |
 | Richard Tidewell | Willard Beckham |
 | Teresa Winkle | Laurie Franks |
 | Vickers | Gina Franz |

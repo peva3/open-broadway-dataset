@@ -44,27 +44,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Unnamed role"
-      performer: "Alicia Townsend"
-      person_id: "3543"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Byron Mitchell"
-      person_id: "13647"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Donald Moffat"
-      person_id: "24336"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Mace-Bearer"
       performer: "Felix Deebank"
       person_id: "33607"
@@ -89,20 +68,6 @@ people:
     - character: "Joseph"
       performer: "Jonathan Anderson"
       person_id: "59090"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Ken Edward Ruta"
-      person_id: "63154"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Key Meersman"
-      person_id: "63736"
       billing: null
       start: null
       end: null
@@ -138,13 +103,6 @@ people:
     - character: "Servant"
       performer: "Theodore Tenley"
       person_id: "104204"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Virginia Robinson"
-      person_id: "108008"
       billing: null
       start: null
       end: null
@@ -460,12 +418,6 @@ No pre-Broadway engagement recorded.
 | Mr. Justice Blanchard | Alan MacNaughtan |
 | Paola | Vivien Leigh |
 | Servant | Theodore Tenley |
-| Unnamed role | Virginia Robinson |
-| Unnamed role | Byron Mitchell |
-| Unnamed role | Donald Moffat |
-| Unnamed role | Alicia Townsend |
-| Unnamed role | Ken Edward Ruta |
-| Unnamed role | Key Meersman |
 
 Roles are alphabetical; the source does not preserve billing order.
 

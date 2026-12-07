@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Dr. Brien"
-      performer: "Angus Cairns"
-      person_id: "5049"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Constanzia"
       performer: "Antonia Rey"
       person_id: "6344"
@@ -89,13 +82,6 @@ people:
     - character: "Mary Ann"
       performer: "Holly Peters"
       person_id: "47157"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Rev. Henning"
-      performer: "James Karen"
-      person_id: "51733"
       billing: null
       start: null
       end: null
@@ -352,7 +338,6 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Constanzia | Antonia Rey |
-| Dr. Brien | Angus Cairns |
 | Dr. Brien; Voice from Cave | Angus Cairns |
 | Job Dispenser; Rev. Henning | James Karen |
 | Mary Ann | Holly Peters |
@@ -360,7 +345,6 @@ No pre-Broadway engagement recorded.
 | Nelson Longhurst | Henderson Forsythe |
 | Neusom | Norman Matlock |
 | Other Man in Alley | Lenard Norris |
-| Rev. Henning | James Karen |
 | Roger Porter | Clifton Davis |
 | Victor Bard | Tom Aldredge |
 | Vivian Whitney | Constance Towers |

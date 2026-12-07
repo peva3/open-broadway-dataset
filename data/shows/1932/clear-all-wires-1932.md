@@ -44,13 +44,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Porter"
-      performer: "Alexander Lapteff"
-      person_id: "2651"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Cogan"
       performer: "Alexander Markoff"
       person_id: "2665"
@@ -394,7 +387,6 @@ No pre-Broadway engagement recorded.
 | Nurse | Nina Dolgova |
 | Peasant | Peter Lopoukin |
 | Pettingwaite | Charles Romano |
-| Porter | Alexander Lapteff |
 | Porter; Volchok | Alexander Lapteff |
 | Prince Tomofsky | Eugene Sigaloff |
 | Professor Sverdin | John Hamsa |

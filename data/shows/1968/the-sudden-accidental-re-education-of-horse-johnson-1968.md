@@ -30,27 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Performer"
-      performer: "Jack Klugman"
-      person_id: "50388"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Jill Clayburgh"
-      person_id: "55374"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Kathleen Maguire"
-      person_id: "62514"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Bud"
       performer: "William Bogert"
       person_id: "110270"
@@ -270,9 +249,6 @@ No pre-Broadway engagement recorded.
 | Dolly | Jill Clayburgh |
 | Herman Slovaski | Fred Kareman |
 | Horse Johnson | Jack Klugman |
-| Performer | Jack Klugman |
-| Performer | Jill Clayburgh |
-| Performer | Kathleen Maguire |
 
 Roles are alphabetical; the source does not preserve billing order.
 

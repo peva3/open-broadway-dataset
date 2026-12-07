@@ -51,13 +51,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Adam"
-      performer: "Darrell Barnett"
-      person_id: "21312"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble"
       performer: "Daryl Richardson"
       person_id: "21366"
@@ -68,27 +61,6 @@ people:
     - character: "Judge Paul Barniere"
       performer: "David Brooks"
       person_id: "21565"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Model"
-      performer: "Deborah Carlson"
-      person_id: "22669"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Patron"
-      performer: "Dennis Batutis"
-      person_id: "23001"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Donna King"
-      person_id: "24454"
       billing: null
       start: null
       end: null
@@ -114,20 +86,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Photographer"
-      performer: "James Dunne"
-      person_id: "51434"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Snake"
-      performer: "James Horvath"
-      person_id: "51664"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Snake"
       performer: "Jeanmaire"
       person_id: "53922"
@@ -135,37 +93,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Bailiff"
-      performer: "Joe Cusanelli"
-      person_id: "56282"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Policeman"
-      performer: "John Dolf"
-      person_id: "57287"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Policeman"
-      performer: "John Remme"
-      person_id: "58426"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Bailiff/Tabac Waiter/Chief Justice"
       performer: "Joseph Cusanelli"
       person_id: "59519"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Kevin McCready"
-      person_id: "63679"
       billing: null
       start: null
       end: null
@@ -233,23 +163,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Patron"
-      performer: "Nealey Gilbert"
-      person_id: "84023"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble"
       performer: "Pam Cecil"
       person_id: "86593"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Eve"
-      performer: "Pamela Sousa"
-      person_id: "86686"
       billing: null
       start: null
       end: null
@@ -264,13 +180,6 @@ people:
     - character: "Ensemble"
       performer: "Rosemary Rado"
       person_id: "96300"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "The Snake"
-      performer: "Steven LaChance"
-      person_id: "101671"
       billing: null
       start: null
       end: null
@@ -873,10 +782,8 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| Adam | Darrell Barnett |
 | Adam; Ensemble | Darrell Barnett |
 | Apache Leader | Luigi Bonino |
-| Bailiff | Joe Cusanelli |
 | Bailiff/Tabac Waiter/Chief Justice | Joseph Cusanelli |
 | Bailiff; Chief Justice; Tabac Waiter | Joe Cusanelli |
 | Boris Adzinidzinadze | Avery Schreiber |
@@ -885,11 +792,9 @@ No pre-Broadway engagement recorded.
 | Court President; Monarchist; Prosecutor | Thomas Batten |
 | Ensemble | Brenda Holmes |
 | Ensemble | Daryl Richardson |
-| Ensemble | Donna King |
 | Ensemble | Edyie Fleming |
 | Ensemble | Gail Pennington |
 | Ensemble | Gregory Schanuel |
-| Ensemble | Kevin McCready |
 | Ensemble | Linda Haberman |
 | Ensemble | Linda Von Germer |
 | Ensemble | Manette LaChance |
@@ -908,7 +813,6 @@ No pre-Broadway engagement recorded.
 | Ensemble; The Snake | James Horvath |
 | Etienne | Tommy Breslin |
 | Etienne; Policeman | Tom Breslin |
-| Eve | Pamela Sousa |
 | Hercule | Michael Dantuono |
 | Hilaire Jussac | Swen Swenson |
 | Jailer; Policeman; Second Waiter | John Remme |
@@ -916,17 +820,9 @@ No pre-Broadway engagement recorded.
 | Judge Paul Barniere | David Brooks |
 | Judge Paul Barriere | David Brooks |
 | La Mome Pistache; The Snake | Zizi Jeanmaire |
-| Model | Deborah Carlson |
-| Patron | Dennis Batutis |
-| Patron | Nealey Gilbert |
 | Performer | Bob Renny |
 | Performer | Kim Noor |
-| Photographer | James Dunne |
-| Policeman | John Dolf |
-| Policeman | John Remme |
-| Snake | James Horvath |
 | Snake | Jeanmaire |
-| The Snake | Steven LaChance |
 | Theophile | Mitchell Greenberg |
 
 Roles are alphabetical; the source does not preserve billing order.

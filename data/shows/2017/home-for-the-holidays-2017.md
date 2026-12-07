@@ -45,13 +45,6 @@ people:
       end: null
       note: null
     - character: "Performer"
-      performer: "Danny Aiello"
-      person_id: "21141"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
       performer: "Evynne Hollens"
       person_id: "33099"
       billing: null
@@ -387,7 +380,6 @@ No pre-Broadway engagement recorded.
 | Hosted by | Kaitlyn Bristowe |
 | Performer | Bianca Ryan |
 | Performer | Candice Glover |
-| Performer | Danny Aiello |
 | Performer | Evynne Hollens |
 | Performer | Josh Kaufman |
 | Performer | Peter Hollens |

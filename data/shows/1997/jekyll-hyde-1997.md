@@ -38,34 +38,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Mental Patient"
-      performer: "Bill E Dietrich"
-      person_id: "11112"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Whore"
-      performer: "Bonnie Schon"
-      person_id: "12446"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Second Gentleman"
-      performer: "Brad Oscar"
-      person_id: "12580"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Jack"
-      performer: "Charles E Wallace"
-      person_id: "16238"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Emma Carew"
       performer: "Christiane Noll"
       person_id: "17843"
@@ -80,44 +52,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "A Maitre d'Hotel"
-      performer: "David Chaney"
-      person_id: "21612"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ned"
-      performer: "David Koch"
-      person_id: "21925"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Lord G"
-      performer: "Donald Grody"
-      person_id: "24257"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Alice"
       performer: "Emily Scott Skinner"
       person_id: "30779"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Lady Beaconsfield"
-      performer: "Emily Zacharias"
-      person_id: "30813"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Attendant"
-      performer: "Frank Mastrone"
-      person_id: "35737"
       billing: null
       start: null
       end: null
@@ -136,20 +73,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "A Young Girl"
-      performer: "Jodi Stevens"
-      person_id: "56194"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Mike"
-      performer: "John Treacy Egan"
-      person_id: "58692"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Kate"
       performer: "Leah Hocking"
       person_id: "65494"
@@ -160,20 +83,6 @@ people:
     - character: "Boy Soprano"
       performer: "Linda Eder"
       person_id: "67738"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Lord Savage"
-      performer: "Martin Van Treuren"
-      person_id: "75383"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Policeman"
-      performer: "Michael Ingram"
-      person_id: "78783"
       billing: null
       start: null
       end: null
@@ -202,20 +111,6 @@ people:
     - character: "Performer"
       performer: "Rebecca Spencer"
       person_id: "91899"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Edward Hyde"
-      performer: "Robert Cuccioli"
-      person_id: "93937"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Edward Hyde"
-      performer: "Robert Evan"
-      person_id: "94069"
       billing: null
       start: null
       end: null
@@ -255,13 +150,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Unnamed role"
-      performer: "Robert Evan"
-      person_id: "94069"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Lucy"
       performer: "Linda Eder"
       person_id: "67738"
@@ -272,13 +160,6 @@ people:
     - character: "Unnamed role"
       performer: "Coleen Sexton"
       person_id: "pbp-coleensexton"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Leah Hocking"
-      person_id: "65494"
       billing: null
       start: null
       end: null
@@ -2329,16 +2210,13 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | A Doorman; A Tough; Attendant; Curate; Jack; Under Footman | Charles E Wallace |
-| A Maitre d'Hotel | David Chaney |
 | A Maitre d'Hotel; An Old Man; Davie; Manservant at Sir Danvers'; Mr. Bissett; Priest at wedding | David Chaney |
 | A Newsboy; A Tough; Bill; Choir Boy; Groom; Mental Patient | Bill E Dietrich |
 | A Priest; Albert; Attendant; First Gentleman | Frank Mastrone |
 | A Tough; Mental Patient; Ned | David Koch |
-| A Young Girl | Jodi Stevens |
 | A Young Girl; Bet; Bridesmaid; Housemaid; Nurse | Jodi Stevens |
 | Alice | Emily Scott Skinner |
 | Alice | Emily Skinner |
-| Attendant | Frank Mastrone |
 | Barrow Boy | Geoffrey Blaisdell |
 | Barrow Boy; Bishop of Basingstoke; Bishop of Bathingstoke; Policeman; Sir Douglas | Michael Ingram |
 | Barrow Boy; Right Honourable Archibald Proops; Second Gentleman; Sir Peter | Brad Oscar |
@@ -2347,43 +2225,29 @@ No pre-Broadway engagement recorded.
 | Doctor; Lord G; Poole | Donald Grody |
 | Dr. Henry Jekyll [Alternate]; Edward Hyde [Alternate] | Robert Evan |
 | Dr. Henry Jekyll; Edward Hyde | Robert Cuccioli |
-| Edward Hyde | Robert Cuccioli |
-| Edward Hyde | Robert Evan |
 | Emma Carew | Christiane Noll |
 | Glossop | Geoffrey Blaisdell |
 | Groom; Mike | John Treacy Egan |
 | Guinevere; Lady Beaconsfield | Emily Zacharias |
-| Jack | Charles E Wallace |
 | John Utterson | George Merritt |
 | Kate | Leah Hocking |
-| Lady Beaconsfield | Emily Zacharias |
-| Lord G | Donald Grody |
-| Lord Savage | Martin Van Treuren |
 | Lord Savage; The Spider | Martin Van Treuren |
 | Lucy | Linda Eder |
-| Mental Patient | Bill E Dietrich |
-| Mike | John Treacy Egan |
 | Molly | Molly Scott Pesce |
 | Mr. Simon Stride | Raymond Jaramillo McLeod |
-| Ned | David Koch |
 | Performer | Paul Hadobas |
 | Performer | Rebecca Spencer |
-| Policeman | Michael Ingram |
 | Polly; Whore | Bonnie Schon |
-| Second Gentleman | Brad Oscar |
 | Sir Danvers Carew | Barrie Ingham |
 | Unnamed role | Anastasia Barzee |
 | Unnamed role | Joseph Mahowald |
-| Unnamed role | Leah Hocking |
 | Unnamed role | Luba Mason |
-| Unnamed role | Robert Evan |
 | Unnamed role | Andrea Rivette |
 | Unnamed role | Coleen Sexton |
 | Unnamed role | David Hasselhoff |
 | Unnamed role | Jack Wagner |
 | Unnamed role | Sebastian Bach |
 | Utterson | George Robert Merritt |
-| Whore | Bonnie Schon |
 
 Roles are alphabetical; the source does not preserve billing order.
 

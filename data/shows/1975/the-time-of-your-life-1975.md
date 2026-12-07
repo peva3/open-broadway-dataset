@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Drunkard"
-      performer: "Anderson Matthews"
-      person_id: "4508"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Nick"
       performer: "Benjamin Hendrickson"
       person_id: "9404"
@@ -79,13 +72,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Killer's sidekick"
-      performer: "Glynis Bell"
-      person_id: "41177"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Blick"
       performer: "J W Harper"
       person_id: "49804"
@@ -110,13 +96,6 @@ people:
     - character: "Society Lady"
       performer: "Mary Joan Negro"
       person_id: "76362"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Drunkard"
-      performer: "Michael Tolaydo"
-      person_id: "79234"
       billing: null
       start: null
       end: null
@@ -508,8 +487,6 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Arab | Richard Ooms |
 | Blick | J W Harper |
-| Drunkard | Anderson Matthews |
-| Drunkard | Michael Tolaydo |
 | Drunkard; Sailor | Anderson Matthews |
 | Drunkard; Willie | Michael Tolaydo |
 | Dudley | Robert Bacigalupi |
@@ -517,7 +494,6 @@ No pre-Broadway engagement recorded.
 | Harry | Brooks Baldwin |
 | Joe | Nicolas Surovy |
 | Killer | Cynthia Dickason |
-| Killer's sidekick | Glynis Bell |
 | Killer's sidekick; Lorene | Glynis Bell |
 | Kit Carson | David Schramm |
 | Kitty Duval | Patti LuPone |

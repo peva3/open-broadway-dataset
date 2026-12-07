@@ -30,20 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Ariel"
-      performer: "Anne Dudek"
-      person_id: "5806"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Claire"
-      performer: "Beth Dixon"
-      person_id: "10290"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Adam"
       performer: "Bruce Norris"
       person_id: "13226"
@@ -86,20 +72,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Woman in snow"
-      performer: "Jody Gelb"
-      person_id: "56203"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Winifred Hill"
-      performer: "Mary Schmidtberger"
-      person_id: "76243"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Guy Halperin"
       performer: "Michael Winters"
       person_id: "79300"
@@ -114,13 +86,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Jason Elmore"
-      performer: "Reg Flowers"
-      person_id: "91965"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Henry Dennett"
       performer: "Ron Rifkin"
       person_id: "95681"
@@ -131,13 +96,6 @@ people:
     - character: "Henry Dennett"
       performer: "Ross Bickell"
       person_id: "96384"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Duncan Hyde-Berk"
-      performer: "Tom Riis Farrell"
-      person_id: "105581"
       billing: null
       start: null
       end: null
@@ -596,26 +554,20 @@ No pre-Broadway engagement recorded.
 | Adam | Bruce Norris |
 | Adam | Bryan T Donovan |
 | Anne; Winifred Hill | Mary Schmidtberger |
-| Ariel | Anne Dudek |
 | Ariel; Bookstore patron | Anne Dudek |
 | Bookstore patron; Clifford Pike; Stevens | Daniel Jenkins |
-| Claire | Beth Dixon |
 | Claire; Salome Blackwood | Beth Dixon |
 | Clifford Pike | Daniel H Jenkins |
-| Duncan Hyde-Berk | Tom Riis Farrell |
 | Duncan Hyde-Berk; Leibowitz | Tom Riis Farrell |
 | Guy Halperin | Michael Winters |
 | Henry Dennett | Ron Rifkin |
 | Henry Dennett | Ross Bickell |
-| Jason Elmore | Reg Flowers |
 | Jason Elmore; Peter | Reg Flowers |
 | Jessica | Ilana Levine |
 | Jessica | Mollie Stickney |
 | Maurice Montesor | Daniel Davis |
 | Miranda Cortland-Sparks; Woman in snow | Jody Gelb |
 | Winifred Hill | Jacqueline Antaramian |
-| Winifred Hill | Mary Schmidtberger |
-| Woman in snow | Jody Gelb |
 
 Roles are alphabetical; the source does not preserve billing order.
 

@@ -38,13 +38,6 @@ people:
       end: null
       note: null
     - character: "Ensemble"
-      performer: "Brian Jay"
-      person_id: "12882"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
       performer: "Carol Lee Meadows"
       person_id: "14763"
       billing: null
@@ -82,13 +75,6 @@ people:
     - character: "Tootie Smith"
       performer: "Courtney Peldon"
       person_id: "19913"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Clinton A. Badger"
-      performer: "Craig A Meyer"
-      person_id: "19948"
       billing: null
       start: null
       end: null
@@ -142,20 +128,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Dr. Bond"
-      performer: "Gordon Stanley"
-      person_id: "41355"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Douglas Moore"
-      performer: "Gregg Whitney"
-      person_id: "41941"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble"
       performer: "H David Gunderman"
       person_id: "42564"
@@ -177,13 +149,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Motorman"
-      performer: "Jim Semmelman"
-      person_id: "55554"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble"
       performer: "Joanne McHugh"
       person_id: "56137"
@@ -201,13 +166,6 @@ people:
     - character: "Ensemble"
       performer: "K Craig Innes"
       person_id: "61647"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Karen Culliver"
-      person_id: "61769"
       billing: null
       start: null
       end: null
@@ -262,13 +220,6 @@ people:
       end: null
       note: null
     - character: "Ensemble"
-      performer: "Naomi Naughton"
-      person_id: "83678"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
       performer: "Naomi Reddin"
       person_id: "83683"
       billing: null
@@ -313,13 +264,6 @@ people:
     - character: "Ensemble"
       performer: "Sean Frank Sullivan"
       person_id: "99130"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Shauna Hicks"
-      person_id: "99579"
       billing: null
       start: null
       end: null
@@ -1464,14 +1408,10 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Agnes Smith | Rachael Graham |
 | Broadway debut Ensemble | Christopher Lee Michaels |
-| Clinton A. Badger | Craig A Meyer |
 | Clinton A. Badger; Ensemble | Craig A Meyer |
-| Douglas Moore | Gregg Whitney |
 | Douglas Moore; Ensemble | Gregg Whitney |
-| Dr. Bond | Gordon Stanley |
 | Dr. Bond; Ensemble | Gordon Stanley |
 | Ensemble | Victoria Lynn Burton |
-| Ensemble | Brian Jay |
 | Ensemble | Carol Lee Meadows |
 | Ensemble | Carol Schuberg |
 | Ensemble | Christina Pawl |
@@ -1486,19 +1426,16 @@ No pre-Broadway engagement recorded.
 | Ensemble | Jay Brian Winnick |
 | Ensemble | Joanne McHugh |
 | Ensemble | K Craig Innes |
-| Ensemble | Karen Culliver |
 | Ensemble | Ken Shepski |
 | Ensemble | Kevin Backstrom |
 | Ensemble | Kyle Whyte |
 | Ensemble | Lee Wilson |
 | Ensemble | Nancy Lemenager |
-| Ensemble | Naomi Naughton |
 | Ensemble | Naomi Reddin |
 | Ensemble | Rachel Jones |
 | Ensemble | Rachelle Ottley |
 | Ensemble | Ron Morgan |
 | Ensemble | Sean Frank Sullivan |
-| Ensemble | Shauna Hicks |
 | Ensemble | Christopher M. Russo |
 | Ensemble; Esther Smith | Rachel Bay Jones |
 | Ensemble; Eve Finley | Shauna Hicks |
@@ -1511,7 +1448,6 @@ No pre-Broadway engagement recorded.
 | John Truitt | Jason Workman |
 | Katie | Betty Garrett |
 | Lon Smith | Michael O'Steen |
-| Motorman | Jim Semmelman |
 | Mr. Alonzo Smith | George Hearn |
 | Mrs. Smith | "US" Charlotte Moore |
 | Mrs. Smith | Charlotte Moore |

@@ -30,20 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "A Pupil"
-      performer: "Anna Stroppini"
-      person_id: "5709"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "A Femme Fatale"
-      performer: "Brigitte Peynaud"
-      person_id: "13004"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Swing (general understudy)"
       performer: "C K Alexander"
       person_id: "13772"
@@ -66,29 +52,8 @@ people:
       end: null
       note: null
     - character: "Performer"
-      performer: "Colette Brosset"
-      person_id: "19284"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
       performer: "Edmond Varrato"
       person_id: "27266"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "A Pupil"
-      performer: "Francoise Dally"
-      person_id: "35149"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "A Ballet Moderne Dancer"
-      performer: "Genevieve Coulombel"
-      person_id: "38089"
       billing: null
       start: null
       end: null
@@ -96,55 +61,6 @@ people:
     - character: "Performer"
       performer: "Genevieve Zanetti"
       person_id: "38144"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Mobile Squad"
-      performer: "Henri Pennec"
-      person_id: "45917"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "A Victim"
-      performer: "Jacques Legras"
-      person_id: "51027"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "The Ventriloquist"
-      performer: "Jean Lefevre"
-      person_id: "53627"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Jill Hougham"
-      person_id: "55385"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "A Passer-by"
-      performer: "Mary Reynolds"
-      person_id: "76207"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "The Major Domo"
-      performer: "Michael Kent"
-      person_id: "78846"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "The Explorer"
-      performer: "Michel Modo"
-      person_id: "79356"
       billing: null
       start: null
       end: null
@@ -164,71 +80,8 @@ people:
       end: null
       note: null
     - character: "Performer"
-      performer: "Nancy Baron"
-      person_id: "83421"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "The Witch Girl"
-      performer: "Nicole Parent"
-      person_id: "84791"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Pamela Austin"
-      person_id: "86608"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "A Clown"
-      performer: "Pierre Olaf"
-      person_id: "90181"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Adam"
-      performer: "Robert Dhéry"
-      person_id: "93983"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "The Passenger"
-      performer: "Roger Caccia"
-      person_id: "95361"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "The Father"
-      performer: "Ross Parker"
-      person_id: "96413"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "The Dugudu Dancers"
-      person_id: "103743"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
       performer: "Croquettes"
       person_id: "103902"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "The High Priestess"
-      performer: "Yvonne Constant"
-      person_id: "112399"
       billing: null
       start: null
       end: null
@@ -243,13 +96,6 @@ people:
     - character: "Unnamed role"
       performer: "Robert Clary"
       person_id: "93886"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Michel Modo"
-      person_id: "79356"
       billing: null
       start: null
       end: null
@@ -425,13 +271,6 @@ people:
     - character: "A Workman; Amsterdam; Johnny Walker; The Tie Vendor; The Ventriloquist"
       performer: "Jean Lefevre"
       person_id: "53627"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Pierre Olaf"
-      person_id: "90181"
       billing: null
       start: null
       end: null
@@ -972,14 +811,11 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | "Freres Jacques" performer; Mobile Squad; The Bystander; The Explorer; The Spahi | Michel Modo |
-| A Ballet Moderne Dancer | Genevieve Coulombel |
 | A Ballet Moderne Dancer; A Pupil | Francoise Dally |
 | A Ballet Moderne Dancer; A Pupil; The Princess | Genevieve Coulombel |
 | A Butcher; Général Grosfut; The Boss; The Father; The Husband; The Late Diner | Ross Parker |
-| A Clown | Pierre Olaf |
 | A Clown; A Femme Fatale; Acrobatie; Eve; Mademoiselle Colette; Queen of the Strip-Tease; Speakerine | Colette Brosset |
 | A Clown; Buster Brown; Master Percy Smith; Mobile Squad; The Daughter's Lover; The Lover; The Prince | Pierre Olaf |
-| A Femme Fatale | Brigitte Peynaud |
 | A Femme Fatale; A Lover; A Lover; Air Hostess; The High Priestess; The Secretary; The Wife | Yvonne Constant |
 | A Femme Fatale; A Passer-by; Dancer; Miss Innocent; The Bird Lover | Mary Reynolds |
 | A Femme Fatale; A Pupil | Jill Hougham |
@@ -988,50 +824,30 @@ No pre-Broadway engagement recorded.
 | A Filing Clerk; A Pickpocket; A Victim; Mobile Squad; Mr. Spratts; The Gendarme; The Serpent | Jacques Legras |
 | A Filing Clerk; A Pickpocket; The Maitre d'Hotel; The Mother; The Passenger | Roger Caccia |
 | A Lover | Nadine Gorbatcheff |
-| A Passer-by | Mary Reynolds |
 | A Policeman; A Workman; Mobile Squad; The Attaché; The Curé; The Elevator Attendant | Henri Pennec |
 | A Pupil | Claude Perrin |
-| A Pupil | Francoise Dally |
-| A Pupil | Anna Stroppini |
 | A Pupil | Mona Pivar |
 | A Pupil; Perfomer | Anna Stroppini |
-| A Victim | Jacques Legras |
 | A Victim; Adam; Announcer; Monsieur Robert; The Waiter | Robert Dhéry |
 | A Workman; Amsterdam; Johnny Walker; The Tie Vendor; The Ventriloquist | Jean Lefevre |
-| Adam | Robert Dhéry |
 | Agent de Police; Florestan; Rider to the Sea; The Major Domo | Michael Kent |
 | Light Soprano; Madame de Mortemouille; The Schoolmistress; Véronique | Pamela Austin |
-| Mobile Squad | Henri Pennec |
 | Perfomer | The Dugudu Dancers |
 | Perfomer | Nancy Baron |
 | Perfomer | The Corps de Ballet |
 | Perfomer | The Ladies Athenian Choir |
 | Perfomer | The Royal Croquettes |
-| Performer | The Dugudu Dancers |
 | Performer | Croquettes |
-| Performer | Colette Brosset |
 | Performer | Edmond Varrato |
 | Performer | Genevieve Zanetti |
-| Performer | Jill Hougham |
-| Performer | Nancy Baron |
-| Performer | Pamela Austin |
 | Swing (general understudy) | C K Alexander |
-| The Explorer | Michel Modo |
-| The Father | Ross Parker |
-| The High Priestess | Yvonne Constant |
-| The Major Domo | Michael Kent |
-| The Passenger | Roger Caccia |
 | The Spirit of The Night | Coka Brossecola |
-| The Ventriloquist | Jean Lefevre |
-| The Witch Girl | Nicole Parent |
 | Unnamed role | Bette Graham |
 | Unnamed role | Clifford Fearl |
 | Unnamed role | Edmond Varrato |
 | Unnamed role | Joan Fagan |
 | Unnamed role | Liliane Montevecchi |
 | Unnamed role | Mary Ann Niles |
-| Unnamed role | Michel Modo |
-| Unnamed role | Pierre Olaf |
 | Unnamed role | Ben Janney |
 | Unnamed role | Robert Clary |
 | Unnamed role | Sandra Roveta |

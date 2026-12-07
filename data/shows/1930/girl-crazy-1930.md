@@ -459,13 +459,6 @@ people:
       end: null
       note: null
     - character: "Ensemble"
-      performer: "Starr West Jones"
-      person_id: "101004"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
       performer: "Thomasine Haye"
       person_id: "104830"
       billing: null
@@ -793,7 +786,6 @@ No pre-Broadway engagement recorded.
 | Danny Churchill | Allen Kearns |
 | Eagle Rock | Rivers |
 | Eagle Rock | Chief Rivers |
-| Ensemble | Starr West Jones |
 | Ensemble | Thomasine Haye |
 | Ensemble | Betty Morton |
 | Ensemble | Virginia Kay |

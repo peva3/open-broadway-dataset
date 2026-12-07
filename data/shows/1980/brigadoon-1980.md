@@ -37,13 +37,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Singer"
-      performer: "Betsy Craig"
-      person_id: "10383"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Dancer"
       performer: "Bill Badolato"
       person_id: "11029"
@@ -250,13 +243,6 @@ people:
     - character: "Fiona MacLaren"
       performer: "Meg Bussert"
       person_id: "77939"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Singer"
-      performer: "Michael Cone"
-      person_id: "78545"
       billing: null
       start: null
       end: null
@@ -998,7 +984,6 @@ No pre-Broadway engagement recorded.
 | Meg Brockie | Elaine Hausman |
 | Mr. Lundie | Frank Hamilton |
 | Sandy Dean; Singer | Michael Cone |
-| Singer | Betsy Craig |
 | Singer | Cheryl Russell |
 | Singer | Diane Pennington |
 | Singer | Joseph Kolinski |
@@ -1006,7 +991,6 @@ No pre-Broadway engagement recorded.
 | Singer | Larry Hansen |
 | Singer | Linda Hohenfeld |
 | Singer | Linda Wonneberger |
-| Singer | Michael Cone |
 | Singer | Michael Hayward Jones |
 | Swing Dancer/Singer | Suzi Winson |
 | Swing Dancer/Singer | Randal Harris |

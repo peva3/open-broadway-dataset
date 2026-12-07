@@ -107,13 +107,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Unnamed role"
-      performer: "Ken Renard"
-      person_id: "63220"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ruby Keefer"
       performer: "Lulu King"
       person_id: "70203"
@@ -335,7 +328,6 @@ No pre-Broadway engagement recorded.
 | Señor Gomez | Ken Renard |
 | Spud Newton | Milton Williams |
 | Texas Patton | Reginald Fenderson |
-| Unnamed role | Ken Renard |
 
 Roles are alphabetical; the source does not preserve billing order.
 

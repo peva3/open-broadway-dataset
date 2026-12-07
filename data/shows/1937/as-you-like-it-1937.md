@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Amiens"
-      performer: "Alan Handley"
-      person_id: "1836"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Celia"
       performer: "Anne Revere"
       person_id: "5901"
@@ -82,13 +75,6 @@ people:
     - character: "Corin"
       performer: "Jabez Gray"
       person_id: "50030"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Jaques de Boys"
-      performer: "Jack Lydman"
-      person_id: "50437"
       billing: null
       start: null
       end: null
@@ -321,7 +307,6 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Adam | Norman Budd |
-| Amiens | Alan Handley |
 | Amiens; Frederick; William | Alan Handley |
 | Audrey | Helen Wynn |
 | Celia | Anne Revere |
@@ -331,7 +316,6 @@ No pre-Broadway engagement recorded.
 | Ensemble | Barbara Townsend |
 | Jacques | Frederic Tozere |
 | Jacques | Frederick Tozere |
-| Jaques de Boys | Jack Lydman |
 | Jaques de Boys; Le Beau | Jack Lydman |
 | Oliver | Staats Cotsworth |
 | Orlando | Shepperd Strudwick |

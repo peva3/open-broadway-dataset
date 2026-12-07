@@ -45,30 +45,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Joanne"
-      performer: "Adriane Lenox"
-      person_id: "1188"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "One of \"Les Style\""
-      performer: "Aisha de+Haas"
-      person_id: "1514"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "One of \"The Sweethearts\""
       performer: "Alice Ripley"
       person_id: "3444"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "One of \"The Five Tuxedoes\""
-      performer: "André Garner"
-      person_id: "4840"
       billing: null
       start: null
       end: null
@@ -94,13 +73,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "One of \"Little Albert and the Tru-Tones\""
-      performer: "Bernard Dotson"
-      person_id: "9582"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "James Thunder Early"
       performer: "Billy Porter"
       person_id: "11600"
@@ -118,13 +90,6 @@ people:
     - character: "Film Executive"
       performer: "Brad Oscar"
       person_id: "12580"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "One of \"Les Style\""
-      performer: "Brandi Chavonne Massey"
-      person_id: "12641"
       billing: null
       start: null
       end: null
@@ -174,13 +139,6 @@ people:
     - character: "Ensemble"
       performer: "Denis Jones"
       person_id: "22941"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "One of \"Little Albert and the Tru-Tones\""
-      performer: "Dennis Stowe"
-      person_id: "23085"
       billing: null
       start: null
       end: null
@@ -248,13 +206,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Dwight"
-      performer: "John Bolton"
-      person_id: "56925"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble"
       performer: "Kate Chapman"
       person_id: "62007"
@@ -265,13 +216,6 @@ people:
     - character: "One of \"The Stepp Sisters\""
       performer: "Kyra DaCosta"
       person_id: "64291"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Mr. Morgan"
-      performer: "Lee Summers"
-      person_id: "65744"
       billing: null
       start: null
       end: null
@@ -388,13 +332,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "One of \"The Five Tuxedoes\""
-      performer: "Tomé Cousin"
-      person_id: "105780"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble"
       performer: "Virginia Woodruf"
       person_id: "108080"
@@ -440,13 +377,6 @@ people:
     - character: "One of \"Little Albert and the Tru-Tones\"; One of \"The Five Tuxedoes\""
       performer: "André Garner"
       person_id: "4840"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Announcer; Announcer"
-      performer: "E Lynn Harris"
-      person_id: "26161"
       billing: null
       start: null
       end: null
@@ -967,13 +897,11 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Announcer | E Lynn Harris |
-| Announcer; Announcer | E Lynn Harris |
 | C.C. White | Darius de Haas |
 | Charlene; One of "Les Style" | Aisha de+Haas |
 | Curtis Taylor, Jr. | Norm Lewis |
 | Dave | Paul Castree |
 | Deena Jones | Audra McDonald |
-| Dwight | John Bolton |
 | Dwight; TV Stage Manager | John Bolton |
 | Effie Melody White | Lillias White |
 | Ensemble | Steve Geary |
@@ -1006,26 +934,18 @@ No pre-Broadway engagement recorded.
 | Frank | Eric Woodall |
 | James Thunder Early | Billy Porter |
 | Jerry | Brian Stokes Mitchell |
-| Joanne | Adriane Lenox |
 | Joanne; One of "Les Style" | Adriane Lenox |
 | Lorrell Robinson | Heather Headley |
 | Marty | James Stovall |
 | Michelle Morris | Tamara Tunie |
-| Mr. Morgan | Lee Summers |
 | Mr. Morgan; The M.C. | Lee Summers |
-| One of "Les Style" | Brandi Chavonne Massey |
-| One of "Les Style" | Aisha de+Haas |
 | One of "Les Style" | Montego Glover |
-| One of "Little Albert and the Tru-Tones" | Dennis Stowe |
 | One of "Little Albert and the Tru-Tones" | Richard Waits |
-| One of "Little Albert and the Tru-Tones" | Bernard Dotson |
 | One of "Little Albert and the Tru-Tones"; One of "The Five Tuxedoes" | Tomé Cousin |
 | One of "Little Albert and the Tru-Tones"; One of "The Five Tuxedoes" | Dennis Stowe |
 | One of "Little Albert and the Tru-Tones"; One of "The Five Tuxedoes" | André Garner |
 | One of "Little Albert and the Tru-Tones"; One of "The Five Tuxedoes" | Bernard Dotson |
 | One of "Little Albert and the Tru-Tones"; One of "The Five Tuxedoes" | Richard E. Waits |
-| One of "The Five Tuxedoes" | Tomé Cousin |
-| One of "The Five Tuxedoes" | André Garner |
 | One of "The Stepp Sisters" | Deidre Goodwin |
 | One of "The Stepp Sisters" | Kyra DaCosta |
 | One of "The Stepp Sisters" | Rosa Curry |

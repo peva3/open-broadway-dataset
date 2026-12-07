@@ -93,13 +93,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Kiss-Me-Quick"
-      performer: "Bobbi Tremain"
-      person_id: "12201"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Chorus"
       performer: "Bobbie Sheehan"
       person_id: "12229"
@@ -674,7 +667,6 @@ No pre-Broadway engagement recorded.
 | Ensemble | Mimi Ruskin |
 | Ensemble | Natalie Dunhan |
 | Francis | John Brooke |
-| Kiss-Me-Quick | Bobbi Tremain |
 | Kiss-Me-Quick; Specialty | Bobbi Tremain |
 | Nikki | Fay Wray |
 | Shepard Lambert | Douglass Montgomery |

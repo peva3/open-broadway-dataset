@@ -121,13 +121,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Field Hand"
-      performer: "Every Hayes"
-      person_id: "33085"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Singer"
       performer: "Frances Salisbury"
       person_id: "34814"
@@ -177,13 +170,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Dancer"
-      performer: "Lonnie McNeil"
-      person_id: "68491"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Lutiebelle"
       performer: "Patti Jo"
       person_id: "87351"
@@ -205,13 +191,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Swing Dancer"
-      performer: "Reggie Jackson"
-      person_id: "91971"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Purlie"
       performer: "Robert Guillaume"
       person_id: "94181"
@@ -229,20 +208,6 @@ people:
     - character: "Gitlow"
       performer: "Sherman Hemsley"
       person_id: "99790"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Singer"
-      performer: "Shirley Monroe"
-      person_id: "99936"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Singer"
-      performer: "Ted Ross"
-      person_id: "103269"
       billing: null
       start: null
       end: null
@@ -625,13 +590,11 @@ No pre-Broadway engagement recorded.
 | Dancer | Andre Peck |
 | Dancer | Karen E McDonald |
 | Dancer | Linda Griffin |
-| Dancer | Lonnie McNeil |
 | Dancer | Raphael Gilbert |
 | Dancer | Robert Martin |
 | Dancer; Field Hand | Every Hayes |
 | Dancer; Field Hand | Lonnie McNeil |
 | Dancer; Swing Dancer | Reggie Jackson |
-| Field Hand | Every Hayes |
 | Field Hand; Singer | Ted Ross |
 | Gitlow | Sherman Hemsley |
 | Idella | Helen Martin |
@@ -641,7 +604,6 @@ No pre-Broadway engagement recorded.
 | Ol' Cap'n | Art Wallace |
 | Purlie | Ra Joe Darby |
 | Purlie | Robert Guillaume |
-| Singer | Ted Ross |
 | Singer | Ursuline Kairson |
 | Singer | Vanessa Shaw |
 | Singer | Beverly G Robnett |
@@ -651,8 +613,6 @@ No pre-Broadway engagement recorded.
 | Singer | Frances Salisbury |
 | Singer | Joe Williams |
 | Singer | Barbara Joy |
-| Singer | Shirley Monroe |
-| Swing Dancer | Reggie Jackson |
 
 Roles are alphabetical; the source does not preserve billing order.
 

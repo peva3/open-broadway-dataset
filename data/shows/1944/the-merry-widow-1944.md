@@ -59,23 +59,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Margot"
-      performer: "Alice Borbus"
-      person_id: "3161"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ballet"
       performer: "Alice Tisen"
       person_id: "3480"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Lo-Lo"
-      performer: "Annette Norman"
-      person_id: "5997"
       billing: null
       start: null
       end: null
@@ -118,13 +104,6 @@ people:
     - character: "Ensemble"
       performer: "Colin Harvey"
       person_id: "19319"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Connie Clark"
-      person_id: "19436"
       billing: null
       start: null
       end: null
@@ -213,13 +192,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "The King"
-      performer: "John Harrold"
-      person_id: "57665"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble"
       performer: "Jon Carlson"
       person_id: "59014"
@@ -290,13 +262,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Frou-Frou"
-      performer: "Mary Broussard"
-      person_id: "75631"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble"
       performer: "Mary Rankin"
       person_id: "76196"
@@ -353,23 +318,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Jou-Jou"
-      performer: "Teddi Sanders"
-      person_id: "103320"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ballet"
       performer: "Terry Townes"
       person_id: "103589"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Guest"
-      performer: "Ward Richard"
-      person_id: "109440"
       billing: null
       start: null
       end: null
@@ -676,7 +627,6 @@ No pre-Broadway engagement recorded.
 | Do-Do | Babs Heath |
 | Ensemble | Stanton Barrett |
 | Ensemble | Colin Harvey |
-| Ensemble | Connie Clark |
 | Ensemble | Doris Parker |
 | Ensemble | Dorothy Ramsay |
 | Ensemble | Alfred D Morgan |
@@ -695,15 +645,10 @@ No pre-Broadway engagement recorded.
 | Ensemble | Beatrice Gordon |
 | Ensemble; Guest | Ward Richard |
 | Ensemble; Guest | Connie Clark |
-| Frou-Frou | Mary Broussard |
 | Gaston; The King | John Harrold |
 | General Bardini | Gordon Dilworth |
-| Guest | Ward Richard |
 | Jolodon | Nils Landin |
-| Jou-Jou | Teddi Sanders |
 | Khadja | Alfred Porter |
-| Lo-Lo | Annette Norman |
-| Margot | Alice Borbus |
 | Natalie | Xenia Bank |
 | Nish | Norman Budd |
 | Nova Kovich | Alan Vaughan |
@@ -711,7 +656,6 @@ No pre-Broadway engagement recorded.
 | Popoff | Karl Farkas |
 | Prince Danilo | Jan Kiepura |
 | Sonia | Marta Eggerth |
-| The King | John Harrold |
 
 Roles are alphabetical; the source does not preserve billing order.
 

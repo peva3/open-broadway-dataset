@@ -30,30 +30,9 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Prioress"
-      performer: "Ann Gardner"
-      person_id: "5273"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Bert Michaels"
-      person_id: "9897"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Village Girl"
       performer: "Betsy Dickerson"
       person_id: "10385"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "John"
-      performer: "Bruce Hyde"
-      person_id: "13191"
       billing: null
       start: null
       end: null
@@ -72,27 +51,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Nicholas"
-      performer: "Ed Evanko"
-      person_id: "26557"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Edwin Steffe"
-      person_id: "28582"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Miller's Wife"
-      performer: "Evelyn Page"
-      person_id: "32971"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Performer"
       performer: "Garbett Smith"
       person_id: "37578"
@@ -100,142 +58,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Pardoner"
-      performer: "Garnett Smith"
-      person_id: "37620"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Courtier"
-      performer: "Gene Myers"
-      person_id: "37998"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Steward"
-      performer: "George Rose"
-      person_id: "39328"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Wife of Bath"
-      performer: "Hermione Baddeley"
-      person_id: "46873"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Workman"
-      performer: "Jack Fletcher"
-      person_id: "50243"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Village Girl"
-      performer: "Joyce Maret"
-      person_id: "60532"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Court Lady"
-      performer: "Karen Kristin"
-      person_id: "61799"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Leon Shaw"
-      person_id: "66274"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Village Girl"
-      performer: "Marianne Selbert"
-      person_id: "73290"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Martyn Green"
-      person_id: "75436"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Parishioner"
-      performer: "Mary Jo Catlett"
-      person_id: "75922"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Court Lady"
-      performer: "Patricia Michaels"
-      person_id: "87055"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Knight"
-      performer: "Reid Shelton"
-      person_id: "92080"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Executioner"
       performer: "Roger Franklin"
       person_id: "95380"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Attendant"
-      performer: "Ron Schwinn"
-      person_id: "95685"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Gervase"
-      performer: "Roy Cooper"
-      person_id: "96503"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Molly"
-      performer: "Sandy Duncan"
-      person_id: "98539"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Parishioner"
-      performer: "Suzan Sidney"
-      person_id: "102291"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Workman"
-      performer: "Terry Eno"
-      person_id: "103534"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Attendant"
-      performer: "Tod Miller"
-      person_id: "105208"
       billing: null
       start: null
       end: null
@@ -369,13 +194,6 @@ people:
     - character: "Duenna; Miller's Wife; Nun"
       performer: "Evelyn Page"
       person_id: "32971"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Mary Jo Catlett"
-      person_id: "75922"
       billing: null
       start: null
       end: null
@@ -947,8 +765,6 @@ No pre-Broadway engagement recorded.
 | Absalon; Clerk of Oxford; John; Young Knight | Bruce Hyde |
 | Alan; Damian; Nicholas; Squire | Ed Evanko |
 | Alison; May; Molly; The Sweetheart | Sandy Duncan |
-| Attendant | Tod Miller |
-| Attendant | Ron Schwinn |
 | Attendant; Courtier; Page; Workman | Tod Miller |
 | Attendant; Courtier; Robin; Workman | Terry Eno |
 | Attendant; Courtier; Workman | Gene Myers |
@@ -961,48 +777,24 @@ No pre-Broadway engagement recorded.
 | Chaucer; Justinus | Martyn Green |
 | Cook | "ii" David Thomas |
 | Cook; Workman | David Thomas |
-| Court Lady | Karen Kristin |
-| Court Lady | Patricia Michaels |
-| Courtier | Gene Myers |
 | Duenna; Miller's Wife; Nun | Evelyn Page |
 | Executioner | Roger Franklin |
 | Friar | Dick Ensslen |
 | Friar | Richard Ensslen |
-| Gervase | Roy Cooper |
 | Gervase; Miller; Pluto | Roy Cooper |
 | Host | Edwin Steffe |
 | Housewife; Parishioner; Village Girl | Mary Jo Catlett |
 | January; Steward; The Carpenter | George Rose |
-| John | Bruce Hyde |
 | King; Knight | Reid Shelton |
-| Knight | Reid Shelton |
 | Merchant | Leon Shaw |
-| Miller's Wife | Evelyn Page |
-| Molly | Sandy Duncan |
-| Nicholas | Ed Evanko |
 | Old Woman; Wife of Bath | Hermione Baddeley |
-| Pardoner | Garnett Smith |
 | Pardoner; Placebo; Priest | Garnett Smith |
-| Parishioner | Suzan Sidney |
-| Parishioner | Mary Jo Catlett |
 | Parishioner; Village Girl | Suzan Sidney |
-| Performer | Edwin Steffe |
 | Performer | Garbett Smith |
-| Performer | Leon Shaw |
-| Performer | Martyn Green |
-| Performer | Bert Michaels |
-| Prioress | Ann Gardner |
 | Prioress; Proserpina; Queen | Ann Gardner |
-| Steward | George Rose |
 | Summoner | Bert Michaels |
 | Unnamed role | Eleanor Bergquist |
-| Unnamed role | Mary Jo Catlett |
 | Village Girl | Betsy Dickerson |
-| Village Girl | Joyce Maret |
-| Village Girl | Marianne Selbert |
-| Wife of Bath | Hermione Baddeley |
-| Workman | Terry Eno |
-| Workman | Jack Fletcher |
 
 Roles are alphabetical; the source does not preserve billing order.
 

@@ -170,13 +170,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Organ Grinder"
-      performer: "Kenneth Owen"
-      person_id: "63411"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Clara Manning"
       performer: "Lilias MacLellan"
       person_id: "67250"
@@ -187,13 +180,6 @@ people:
     - character: "Mildred Wincor"
       performer: "Lillian Withington"
       person_id: "67592"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Maid"
-      performer: "Louise Holden"
-      person_id: "69485"
       billing: null
       start: null
       end: null
@@ -222,13 +208,6 @@ people:
     - character: "Vincent Peters"
       performer: "Paul Reed"
       person_id: "87933"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Mayor A. Oakey Hall"
-      performer: "Rowan Tudor"
-      person_id: "96440"
       billing: null
       start: null
       end: null
@@ -512,12 +491,9 @@ No pre-Broadway engagement recorded.
 | Joe Stewart | Jack Stanton |
 | John Matthews | Earle MacVeigh |
 | Lotta Stevens | June MacLaren |
-| Maid | Louise Holden |
-| Mayor A. Oakey Hall | Rowan Tudor |
 | Mildred Wincor | Lillian Withington |
 | Newsboy | Hobart Streiford |
 | Organ Grinder | Edward Pate |
-| Organ Grinder | Kenneth Owen |
 | Organ Grinder; The Gnome | Kenneth Owen |
 | Peter Sweeney | Harry Meehan |
 | Porter | John Thorne |

@@ -38,13 +38,6 @@ people:
       end: null
       note: null
     - character: "Performer"
-      performer: "Don Novello"
-      person_id: "24055"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
       performer: "Gilda Radner"
       person_id: "40534"
       billing: null
@@ -413,7 +406,6 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Father Guido Sarducci | Don Novello |
-| Performer | Don Novello |
 | Performer | Gilda Radner |
 | Performer | Nils Nichols |
 | Performer | Paul Shaffer |

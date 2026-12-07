@@ -107,13 +107,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ann Welch"
-      performer: "Vivienne Benesch"
-      person_id: "108239"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ann Welch (Philip's wife)"
       performer: "Vivienne Benesch"
       person_id: "108239"
@@ -499,7 +492,6 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| Ann Welch | Vivienne Benesch |
 | Ann Welch | Kate Hampton |
 | Ann Welch (Philip's wife) | Vivienne Benesch |
 | Frederick Page | David Conrad |

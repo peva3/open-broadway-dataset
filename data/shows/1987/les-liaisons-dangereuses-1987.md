@@ -44,13 +44,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Unnamed role"
-      performer: "Beatie Edney"
-      person_id: "8726"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Madame de Volanges"
       performer: "Cissy Collins"
       person_id: "18296"
@@ -93,23 +86,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Unnamed role"
-      performer: "Lucy Aston"
-      person_id: "69997"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Harpsichord"
       performer: "Michael Dansicker"
       person_id: "78581"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Suzanne Burden"
-      person_id: "102310"
       billing: null
       start: null
       end: null
@@ -857,9 +836,6 @@ No pre-Broadway engagement recorded.
 | Madame de Volanges | Cissy Collins |
 | Madame de Volanges | Kristin Milward |
 | Major-domo | Barry Heins |
-| Unnamed role | Suzanne Burden |
-| Unnamed role | Lucy Aston |
-| Unnamed role | Beatie Edney |
 
 Roles are alphabetical; the source does not preserve billing order.
 

@@ -177,13 +177,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Jim Taylor"
-      performer: "Robert Toms"
-      person_id: "94902"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Burton Hall"
       performer: "Thomas Irwin"
       person_id: "104546"
@@ -371,7 +364,6 @@ No pre-Broadway engagement recorded.
 | Donald Bliss | Wells Richardson |
 | Douglas Stratton | Donald Dillaway |
 | Gladys Tucker | Muriel Robinson |
-| Jim Taylor | Robert Toms |
 | Jim Taylor; Guard | Robert Toms |
 | John Holmes | Frederick Earle |
 | Julie Sutherland | Anne Tarnoff |

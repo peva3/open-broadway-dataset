@@ -32,29 +32,8 @@ venues:
 people:
   cast:
     - character: "Ensemble/Other Roles"
-      performer: "Andy Pellick"
-      person_id: "4893"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Herbert"
-      performer: "Asa Somers"
-      person_id: "7449"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
       performer: "Ashley Amber Haase"
       person_id: "7464"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Brendan King"
-      person_id: "12742"
       billing: null
       start: null
       end: null
@@ -87,27 +66,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Nadja"
-      performer: "E Alyssa Claar"
-      person_id: "26033"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dream Vampire"
-      performer: "Edgar Godineaux"
-      person_id: "26904"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Villager, Vampire and Creature of the Night"
-      performer: "Erin Leigh Peck"
-      person_id: "31381"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Villager, Vampire and Creature of the Night"
       performer: "Heather McFadden"
       person_id: "44880"
@@ -122,37 +80,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Jennie Ford"
-      person_id: "54457"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Villager, Vampire and Creature of the Night"
-      performer: "Jennifer Savelli"
-      person_id: "54601"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Jenny Lynn Suckling"
-      person_id: "54682"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Villager, Vampire and Creature of the Night"
       performer: "Jocelyn Dowling"
       person_id: "56166"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dream Alfred"
-      performer: "Jonathan Sharp"
-      person_id: "59196"
       billing: null
       start: null
       end: null
@@ -209,13 +139,6 @@ people:
     - character: "Alfred"
       performer: "Max von Essen"
       person_id: "77447"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Count von Krolock"
-      performer: "Michael Crawford"
-      person_id: "78553"
       billing: null
       start: null
       end: null
@@ -307,13 +230,6 @@ people:
     - character: "Herbert; Villager, Vampire and Creature of the Night"
       performer: "Asa Somers"
       person_id: "7449"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Doug Storm"
-      person_id: "25613"
       billing: null
       start: null
       end: null
@@ -1404,25 +1320,16 @@ No pre-Broadway engagement recorded.
 | Alfred | Max von Essen |
 | Boris | Mark Price |
 | Chagal | Ron Orbach |
-| Count von Krolock | Michael Crawford |
 | Count von Krolock | Robert Evan |
 | Count von Krolock; Madame von Krolock | Michael Crawford |
-| Dream Alfred | Jonathan Sharp |
 | Dream Alfred; Villager, Vampire and Creature of the Night | Jonathan Sharp |
 | Dream Sarah; Villager, Vampire and Creature of the Night | Jennifer Savelli |
-| Dream Vampire | Edgar Godineaux |
 | Dream Vampire; Villager, Vampire and Creature of the Night | Edgar Godineaux |
-| Ensemble/Other Roles | Brendan King |
-| Ensemble/Other Roles | Andy Pellick |
-| Ensemble/Other Roles | Jennie Ford |
-| Ensemble/Other Roles | Jenny Lynn Suckling |
 | Ensemble/Other Roles | Ashley Amber Haase |
-| Herbert | Asa Somers |
 | Herbert; Villager, Vampire and Creature of the Night | Asa Somers |
 | Madam von Krolock | Dame Edith Shorthouse |
 | Madam von Krolok | Edith Shorthouse |
 | Magda | Leah Hocking |
-| Nadja | E Alyssa Claar |
 | Nadja; Villager, Vampire and Creature of the Night | E Alyssa Claar |
 | Performer | Timothy Warmen |
 | Performer | Kerrin Hubbard |
@@ -1431,7 +1338,6 @@ No pre-Broadway engagement recorded.
 | Professor Abronsius | René Auberjonois |
 | Rebecca | Liz McCartney |
 | Sarah | Mandy Gonzalez |
-| Unnamed role | Doug Storm |
 | Vampire and Creature of the Night | Raymond McLeod |
 | Villager, Vampire and Creature of the Night | Soara Joye Ross |
 | Villager, Vampire and Creature of the Night | Solange Sandy |
@@ -1440,12 +1346,10 @@ No pre-Broadway engagement recorded.
 | Villager, Vampire and Creature of the Night | David Benoit |
 | Villager, Vampire and Creature of the Night | Derric Harris |
 | Villager, Vampire and Creature of the Night | Doug Storm |
-| Villager, Vampire and Creature of the Night | Erin Leigh Peck |
 | Villager, Vampire and Creature of the Night | Heather McFadden |
 | Villager, Vampire and Creature of the Night | Andy Pellick |
 | Villager, Vampire and Creature of the Night | Jason Wooten |
 | Villager, Vampire and Creature of the Night | Jennie Ford |
-| Villager, Vampire and Creature of the Night | Jennifer Savelli |
 | Villager, Vampire and Creature of the Night | Jenny Lynn Suckling |
 | Villager, Vampire and Creature of the Night | Jocelyn Dowling |
 | Villager, Vampire and Creature of the Night | Larry Keigwin |

@@ -30,55 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Performer"
-      performer: "Alexander Clark Jr."
-      person_id: "2598"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Charles Ruggles"
-      person_id: "16921"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Conrad Nagel"
-      person_id: "19504"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Gavin MacLeod"
-      person_id: "37813"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Joseph Campanella"
-      person_id: "59465"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Lee Grant"
-      person_id: "65619"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Peter Graves"
-      person_id: "89186"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Richard Kohner"
       performer: "Dana Andrews"
       person_id: "pbp-danaandrews"
@@ -377,13 +328,6 @@ No pre-Broadway engagement recorded.
 | Jordan | Joseph Sullivan |
 | Lt. Endicott | Robert Kenneally |
 | Lt. Whitmore; Shore Patrolman | Thomas Ruisinger |
-| Performer | Charles Ruggles |
-| Performer | Conrad Nagel |
-| Performer | Alexander Clark Jr. |
-| Performer | Gavin MacLeod |
-| Performer | Joseph Campanella |
-| Performer | Lee Grant |
-| Performer | Peter Graves |
 | Richard Kohner | Dana Andrews |
 | Rose Collins | Lee Grant |
 | Senator Norris Wrightson | Charles Ruggles |

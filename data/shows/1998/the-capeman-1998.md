@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Children's Choir"
-      performer: "Amanda A Vacharat"
-      person_id: "4166"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Mrs. Young"
       performer: "Cass Morgan"
       person_id: "15264"
@@ -72,44 +65,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Salvi Agrón (age 7)"
-      performer: "Evan Jay Newman"
-      person_id: "32711"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Frank Negrón"
-      person_id: "35805"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Performer"
       performer: "Jason Martinez"
       person_id: "53159"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "John Jellison"
-      person_id: "57838"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "John Lathan"
-      person_id: "57952"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "José Joaquín García"
-      person_id: "60419"
       billing: null
       start: null
       end: null
@@ -121,37 +79,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Children's Choir"
-      performer: "Khalid Rivera"
-      person_id: "63742"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Doo-Wop Group"
-      performer: "Kia Joy Goodwin"
-      person_id: "63754"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Performer"
       performer: "Lada Boder"
       person_id: "64488"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Mrs. Krzesinski"
-      performer: "Luba Mason"
-      person_id: "69721"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Marc Anthony"
-      person_id: "71976"
       billing: null
       start: null
       end: null
@@ -180,27 +110,6 @@ people:
     - character: "Aurea Agrón (age 17-43)"
       performer: "Michelle Marie Rios"
       person_id: "79431"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Michelle Ríos"
-      person_id: "79449"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Milton Cardona"
-      person_id: "80059"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Myrna Lynn Gomila"
-      person_id: "83150"
       billing: null
       start: null
       end: null
@@ -240,20 +149,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble"
-      performer: "Ray Rodríguez Rosa"
-      person_id: "91608"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Raymond Rodriguez"
-      person_id: "91789"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Tony Hernandez"
       performer: "Renoly Santiago"
       person_id: "92253"
@@ -268,30 +163,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble"
-      performer: "Roger Mazzeo"
-      person_id: "95422"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Salvador Agrón (age 36-42)"
       performer: "Ruben Blades"
       person_id: "96696"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Sara Ramirez"
-      person_id: "98657"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Sebastian Perez"
-      person_id: "99193"
       billing: null
       start: null
       end: null
@@ -304,29 +178,8 @@ people:
       end: null
       note: null
     - character: "Ensemble"
-      performer: "Stephen Lee Anderson"
-      person_id: "101322"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Children's Choir"
-      performer: "Tara Ann Villanueva"
-      person_id: "103076"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
       performer: "Tony Chiroldes"
       person_id: "105862"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Doo-Wop Group"
-      performer: "Yassmin Alers"
-      person_id: "112245"
       billing: null
       start: null
       end: null
@@ -1522,44 +1375,27 @@ No pre-Broadway engagement recorded.
 | Babu Charlie Cruz; Ensemble | Lugo |
 | Bernadette | Sophia Salguero |
 | Carlos Apache | Julio Monge |
-| Children's Choir | Tara Ann Villanueva |
-| Children's Choir | Amanda A Vacharat |
-| Children's Choir | Khalid Rivera |
 | Children's Choir; Ensemble | Amanda A Vacharat |
 | Children's Choir; Ensemble | Khalid Rivera |
 | Children's Choir; Ensemble | Sebastian Perez |
 | Children's Choir; Ensemble; Salvi Agrón (age 7) | Evan Jay Newman |
 | Cookie | Élan |
 | Cookie; Ensemble | Élan Luz Rivera |
-| Doo-Wop Group | Yassmin Alers |
-| Doo-Wop Group | Kia Joy Goodwin |
 | Doo-Wop Group; Ensemble | Yassmin Alers |
 | Doo-Wop Group; Ensemble | Frank Negrón |
 | Doo-Wop Group; Ensemble | Kia Joy Goodwin |
 | Doo-Wop Group; Ensemble | Milton Cardona |
 | Doo-Wop Group; Ensemble | Myrna Lynn Gomila |
 | Doo-Wop Group; Ensemble | Roger Mazzeo |
-| Ensemble | Stephen Lee Anderson |
 | Ensemble | Tony Chiroldes |
 | Ensemble | Claudette Sierra |
 | Ensemble | Claudia Montiel |
 | Ensemble | Elise Hernández |
-| Ensemble | Frank Negrón |
-| Ensemble | John Jellison |
-| Ensemble | John Lathan |
-| Ensemble | José Joaquín García |
 | Ensemble | Marisol Morales |
 | Ensemble | Mark Price |
-| Ensemble | Milton Cardona |
-| Ensemble | Myrna Lynn Gomila |
 | Ensemble | Ramón Saldaña |
-| Ensemble | Ray Rodríguez Rosa |
-| Ensemble | Raymond Rodriguez |
 | Ensemble | René Ceballos |
 | Ensemble | René M Ceballos |
-| Ensemble | Roger Mazzeo |
-| Ensemble | Sara Ramirez |
-| Ensemble | Sebastian Perez |
 | Ensemble; Frenchy Cordero | Ray Rodríguez Rosa |
 | Ensemble; Luis | José Joaquín García |
 | Ensemble; Mrs. Krzesinski | Luba Mason |
@@ -1568,7 +1404,6 @@ No pre-Broadway engagement recorded.
 | Ensemble; Wahzinak | Sara Ramirez |
 | Esmeralda Agrón | Ednita Nazario |
 | Lazarus | Nestor Sanchez |
-| Mrs. Krzesinski | Luba Mason |
 | Mrs. Young | Cass Morgan |
 | Performer | Jason Martinez |
 | Performer | Lada Boder |
@@ -1577,11 +1412,8 @@ No pre-Broadway engagement recorded.
 | Sal Agrón (age 16-20) | Marc Anthony |
 | Sal Agrón (age 16-20) | "ii" Marc Anthony |
 | Salvador Agrón (age 36-42) | Ruben Blades |
-| Salvi Agrón (age 7) | Evan Jay Newman |
 | Santero; Doo-Wop Group; Ensemble | Ray De La Paz |
 | Tony Hernandez | Renoly Santiago |
-| Unnamed role | Marc Anthony |
-| Unnamed role | Michelle Ríos |
 | Yolanda | Natascia A Díaz |
 | Yolanda | Natascia Diaz |
 

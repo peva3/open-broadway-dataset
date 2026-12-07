@@ -93,13 +93,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Mr. Fairlie's Servant"
-      performer: "John Dewar"
-      person_id: "57268"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Corn Dolly Girl"
       performer: "Justis Bolding"
       person_id: "61626"
@@ -159,13 +152,6 @@ people:
     - character: "Nurse"
       performer: "Patty Goble"
       person_id: "87390"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Con Man"
-      performer: "Richard Todd Adams"
-      person_id: "93200"
       billing: null
       start: null
       end: null
@@ -1211,7 +1197,6 @@ No pre-Broadway engagement recorded.
 | A Village Girl; Ensemble | Justis Bolding |
 | Anne Catherick | Courtney Glass |
 | Anne Catherick | Angela Christian |
-| Con Man | Richard Todd Adams |
 | Corn Dolly Girl | Justis Bolding |
 | Count Fosco | Michael Ball |
 | Ensemble | Courtney Glass |
@@ -1229,7 +1214,6 @@ No pre-Broadway engagement recorded.
 | Laura Fairlie | Jill Paice |
 | Marian Halcombe | Maria Friedman |
 | Mr. Fairlie | Walter Charles |
-| Mr. Fairlie's Servant | John Dewar |
 | Nurse | Patty Goble |
 | Performer | Laura Dekkers |
 | Performer | Leah Horowitz |

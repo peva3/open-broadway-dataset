@@ -86,13 +86,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Performer"
-      performer: "David Poleri"
-      person_id: "22148"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Michele"
       performer: "Davis Cunningham"
       person_id: "22461"
@@ -128,23 +121,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "A Nun"
-      performer: "Dorothy Krebill"
-      person_id: "25210"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Neighbors, Friends, Policemen, Etc..."
       performer: "Elaine Galante"
       person_id: "28871"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "An Old Woman"
-      performer: "Elizabeth Carron"
-      person_id: "29516"
       billing: null
       start: null
       end: null
@@ -191,13 +170,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Performer"
-      performer: "Gloria Lane"
-      person_id: "41092"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Neighbors, Friends, Policemen, Etc..."
       performer: "Jeanne Grant"
       person_id: "53979"
@@ -206,22 +178,8 @@ people:
       end: null
       note: null
     - character: "Neighbors, Friends, Policemen, Etc..."
-      performer: "John Reardon"
-      person_id: "58413"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Neighbors, Friends, Policemen, Etc..."
       performer: "Joyce Duskin"
       person_id: "60503"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Keith Kaldenberg"
-      person_id: "62989"
       billing: null
       start: null
       end: null
@@ -243,20 +201,6 @@ people:
     - character: "Neighbors, Friends, Policemen, Etc..."
       performer: "Lorraine Bridges"
       person_id: "68715"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Lucy Becque"
-      person_id: "70000"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Maria Di Gerlando"
-      person_id: "73079"
       billing: null
       start: null
       end: null
@@ -303,13 +247,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "A Young Man"
-      performer: "Richard Cassilly"
-      person_id: "92586"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Neighbors, Friends, Policemen, Etc..."
       performer: "Rico Froelich"
       person_id: "93390"
@@ -317,23 +254,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "A Young Priest"
-      performer: "Robert Barry"
-      person_id: "93745"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Neighbors, Friends, Policemen, Etc..."
       performer: "Robert Watts"
       person_id: "94971"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Bartender"
-      performer: "Russell Goodwin"
-      person_id: "96950"
       billing: null
       start: null
       end: null
@@ -765,18 +688,13 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| A Nun | Dorothy Krebill |
 | A Nun; Neighbors, Friends, Policemen, Etc... | Dorothy Krebill |
-| A Young Man | Richard Cassilly |
 | A Young Man; Neighbors, Friends, Policemen, Etc... | Richard Cassilly |
-| A Young Priest | Robert Barry |
 | A Young Priest; Neighbors, Friends, Policemen, Etc... | Robert Barry |
-| An Old Woman | Elizabeth Carron |
 | An Old Woman; Neighbors, Friends, Policemen, Etc... | Elizabeth Carron |
 | Annina | Virginia Copeland |
 | Annina | Gabrielle Ruggiero |
 | Assunta | Catherine Akos |
-| Bartender | Russell Goodwin |
 | Bartender; Neighbors, Friends, Policemen, Etc... | Russell Goodwin |
 | Carmela | Maria Di Gerlando |
 | Concettina | Lucy Becque |
@@ -806,7 +724,6 @@ No pre-Broadway engagement recorded.
 | Neighbors, Friends, Policemen, Etc... | Fred Jones |
 | Neighbors, Friends, Policemen, Etc... | Gary Gordon |
 | Neighbors, Friends, Policemen, Etc... | Jeanne Grant |
-| Neighbors, Friends, Policemen, Etc... | John Reardon |
 | Neighbors, Friends, Policemen, Etc... | Joyce Duskin |
 | Neighbors, Friends, Policemen, Etc... | Leslie MacLennan |
 | Neighbors, Friends, Policemen, Etc... | Lorraine Bridges |
@@ -818,12 +735,7 @@ No pre-Broadway engagement recorded.
 | Neighbors, Friends, Policemen, Etc... | Rico Froelich |
 | Neighbors, Friends, Policemen, Etc... | Robert Watts |
 | Neighbors, Friends, Policemen, Etc...; Second Guest | John Reardon |
-| Performer | David Poleri |
-| Performer | Gloria Lane |
-| Performer | Keith Kaldenberg |
 | Performer | Leon Lishner |
-| Performer | Lucy Becque |
-| Performer | Maria Di Gerlando |
 | Salvatore | David Aiken |
 
 Roles are alphabetical; the source does not preserve billing order.

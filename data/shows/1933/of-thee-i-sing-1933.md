@@ -387,13 +387,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "The Chief Justice"
-      performer: "Ralph Riggs"
-      person_id: "91162"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble"
       performer: "Ray Clarke"
       person_id: "91483"
@@ -826,7 +819,6 @@ No pre-Broadway engagement recorded.
 | Senate Clerk | Martin Leroy |
 | Senator Carver Jones | Edward H Robins |
 | Senator Robert E. Lyons | George E Mack |
-| The Chief Justice | Ralph Riggs |
 | The Dave Allman Band | Sidney Tropp |
 | The Dave Allman Band | Walter Hinger |
 | The Dave Allman Band | Dave Allman |

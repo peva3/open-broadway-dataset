@@ -108,13 +108,6 @@ people:
       end: null
       note: null
     - character: "Ensemble"
-      performer: "Fred Kuhnly"
-      person_id: "36506"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
       performer: "Gene Stern"
       person_id: "38040"
       billing: null
@@ -138,13 +131,6 @@ people:
     - character: "Margaret Howard"
       performer: "Irene Hilda"
       person_id: "48467"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "A Police Sergeant"
-      performer: "James Phillips"
-      person_id: "52028"
       billing: null
       start: null
       end: null
@@ -243,13 +229,6 @@ people:
     - character: "Lawrence Farnham"
       performer: "Richard Worth"
       person_id: "93273"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Robert Douglas"
-      person_id: "93994"
       billing: null
       start: null
       end: null
@@ -534,7 +513,6 @@ No pre-Broadway engagement recorded.
 | "Happy" Johnny Hicks | Red Marshall |
 | A Guide; A Police Sergeant; Ensemble | James Phillips |
 | A Patient; Ensemble | Robert Douglas |
-| A Police Sergeant | James Phillips |
 | An Attendant; Ensemble | Fred Kuhnly |
 | Ballerina | Ray McGregor |
 | Ensemble | Terry Saunders |
@@ -546,7 +524,6 @@ No pre-Broadway engagement recorded.
 | Ensemble | Dot Sloane |
 | Ensemble | Alfred Weber |
 | Ensemble | Fanette Stalle |
-| Ensemble | Fred Kuhnly |
 | Ensemble | Gene Stern |
 | Ensemble | Helen Zurad |
 | Ensemble | Andrew Thurston |
@@ -560,7 +537,6 @@ No pre-Broadway engagement recorded.
 | Ensemble | Peggy Lynn |
 | Ensemble | Ray Cook |
 | Ensemble | Rhoda Gerard |
-| Ensemble | Robert Douglas |
 | Ensemble | Ruth Mitchell |
 | Ensemble | Sheila Herman |
 | Hjalmar Swenson | Clarence Nordstrom |

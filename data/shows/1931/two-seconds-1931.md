@@ -93,13 +93,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Justice of Peace"
-      performer: "J Gordon Kelly"
-      person_id: "49450"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Warden"
       performer: "James Marr"
       person_id: "51867"
@@ -135,13 +128,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "1st Reporter"
-      performer: "Paul Stewart"
-      person_id: "88028"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "A Bookie"
       performer: "Phil M Sheridan"
       person_id: "89597"
@@ -159,13 +145,6 @@ people:
     - character: "Lizzie"
       performer: "Rhea Martin"
       person_id: "92357"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "1st Detective"
-      performer: "Victor Morgan"
-      person_id: "107211"
       billing: null
       start: null
       end: null
@@ -357,10 +336,8 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| 1st Detective | Victor Morgan |
 | 1st Detective; 2nd Reporter | Victor Morgan |
 | 1st Girl | Katherine McHugh |
-| 1st Reporter | Paul Stewart |
 | 1st Reporter; 2nd Detective | Paul Stewart |
 | 2nd Girl | Ann Williams |
 | A Bookie | Phil M Sheridan |
@@ -374,7 +351,6 @@ No pre-Broadway engagement recorded.
 | District Attorney | William Green |
 | Doctor Walton; Justice of Peace | J Gordon Kelly |
 | John Allen | Edward Pawley |
-| Justice of Peace | J Gordon Kelly |
 | Lizzie | Rhea Martin |
 | Minister | Joe Graham |
 | Minister | Joseph Graham |

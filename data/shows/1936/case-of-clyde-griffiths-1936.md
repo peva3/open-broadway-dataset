@@ -58,13 +58,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Working Girl"
-      performer: "Dorothy Patten"
-      person_id: "25320"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Working Man"
       performer: "Elia Kazan"
       person_id: "29305"
@@ -121,13 +114,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Bella Griffiths"
-      performer: "Kay Laughlin"
-      person_id: "62845"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "District Attorney"
       performer: "Lewis Leverett"
       person_id: "67038"
@@ -163,13 +149,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Working Girl"
-      performer: "Paula Miller"
-      person_id: "88162"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Roberta Alden"
       performer: "Phoebe Brand"
       person_id: "89957"
@@ -191,23 +170,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Working Girl"
-      performer: "Ruth Nelson"
-      person_id: "97338"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Wiggham"
       performer: "Sanford Meisner"
       person_id: "98576"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Mrs. Samuel Griffiths"
-      performer: "Virginia Stevens"
-      person_id: "108036"
       billing: null
       start: null
       end: null
@@ -445,7 +410,6 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| Bella Griffiths | Kay Laughlin |
 | Bella Griffiths; Working Girl | Kay Laughlin |
 | Clyde Griffiths | Alexander Kirkland |
 | District Attorney | Lewis Leverett |
@@ -455,7 +419,6 @@ No pre-Broadway engagement recorded.
 | Josiah Babs | Gerrit Kraber |
 | Mrs. Alden; Working Girl | Ruth Nelson |
 | Mrs. Asa Griffiths; Working Girl | Dorothy Patten |
-| Mrs. Samuel Griffiths | Virginia Stevens |
 | Mrs. Samuel Griffiths; Working Girl | Virginia Stevens |
 | Orrin Short | Robert Lewis |
 | Orrin Short | Bob Lewis |
@@ -471,12 +434,9 @@ No pre-Broadway engagement recorded.
 | Speaker | Morris Carnovsky |
 | Titus Alden | Art Smith |
 | Wiggham | Sanford Meisner |
-| Working Girl | Dorothy Patten |
 | Working Girl | Eunice Stoddard |
 | Working Girl | Helen Walpole |
 | Working Girl | Illah Lange |
-| Working Girl | Paula Miller |
-| Working Girl | Ruth Nelson |
 | Working Man | William Challee |
 | Working Man | Elia Kazan |
 | Working Man | Grover Burgess |

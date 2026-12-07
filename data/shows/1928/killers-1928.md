@@ -121,13 +121,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Stearns"
-      performer: "Frank A Howson"
-      person_id: "35156"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Arthur Harrington"
       performer: "George Clarkson"
       person_id: "38519"
@@ -194,13 +187,6 @@ people:
     - character: "Warden"
       performer: "Jerry Ryan"
       person_id: "55015"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Warden"
-      performer: "Jethro Warner"
-      person_id: "55329"
       billing: null
       start: null
       end: null
@@ -436,11 +422,9 @@ No pre-Broadway engagement recorded.
 | Pete | Harold Vermilyea |
 | Phillpots | Conway Washburne |
 | Slant | George J Williams |
-| Stearns | Frank A Howson |
 | Todd | HR Chase |
 | Vandergriff | William B Calhoun |
 | Warden | Jerry Ryan |
-| Warden | Jethro Warner |
 | Watts | Joseph Prosser |
 | Wheterall | Donald Thompson |
 | Williams | Alan Allyn |

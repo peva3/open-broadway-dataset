@@ -430,13 +430,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Singer"
-      performer: "Walter Rinner"
-      person_id: "109282"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Corp. Burns"
       performer: "William Callahan"
       person_id: "110348"
@@ -461,13 +454,6 @@ people:
     - character: "Dancer"
       performer: "William Weber"
       person_id: "111691"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Lois and Lucille"
-      performer: "The Barnes Twins"
-      person_id: "103677"
       billing: null
       start: null
       end: null
@@ -503,13 +489,6 @@ people:
     - character: "Unnamed role"
       performer: "Milton Watson"
       person_id: "80158"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Betty Bruce"
-      person_id: "10510"
       billing: null
       start: null
       end: null
@@ -1027,7 +1006,6 @@ No pre-Broadway engagement recorded.
 | Dancer | Ruth Godfrey |
 | Harry Hart | Allen Jenkins |
 | Lois & Lucille | The Barnes Twins |
-| Lois and Lucille | The Barnes Twins |
 | Lt. Col. S.D. Grubbs | Jack Hartley |
 | Mary-Frances | Betty Garrett |
 | Melanie Walker | Frances Mercer |
@@ -1038,7 +1016,6 @@ No pre-Broadway engagement recorded.
 | Roger Calhoun | Jed Prouty |
 | Sgt. Carter | Remi Martell |
 | Sgt. Laddie Green | Stuart Langley |
-| Singer | Walter Rinner |
 | Singer | Bruce Lord |
 | Singer | Buddy Irving |
 | Singer | Alan Fleming |
@@ -1051,7 +1028,6 @@ No pre-Broadway engagement recorded.
 | Singer | Paul Mario |
 | Singer | Richard Harvey |
 | Staff Sgt. Rocky Fulton | Bill Johnson |
-| Unnamed role | Betty Bruce |
 | Unnamed role | Charles Howard |
 | Unnamed role | Frank Hyers |
 | Unnamed role | Mavis Mims |

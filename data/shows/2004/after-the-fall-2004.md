@@ -51,13 +51,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Lucas"
-      performer: "Chris Bowers"
-      person_id: "17680"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Quentin's Father"
       performer: "Dan Ziskie"
       person_id: "20775"
@@ -138,13 +131,6 @@ people:
     - character: "Secretary"
       performer: "Roxanna Hope Radja"
       person_id: "96461"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Man in the Park"
-      performer: "Baylen Thomas"
-      person_id: "8704"
       billing: null
       start: null
       end: null
@@ -704,10 +690,8 @@ No pre-Broadway engagement recorded.
 | Holga | Vivienne Benesch |
 | Lou | Mark Nelson |
 | Louise | Jessica Hecht |
-| Lucas | Chris Bowers |
 | Maggie | Carla Gugino |
 | Man in the park | Baylen Thomas |
-| Man in the Park | Baylen Thomas |
 | Mickey | Jonathan Walker |
 | Nurse | Lisa Louttit |
 | Quentin | Peter Krause |

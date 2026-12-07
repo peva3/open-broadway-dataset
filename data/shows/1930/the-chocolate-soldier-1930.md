@@ -30,23 +30,9 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Performer"
-      performer: "Alice MacKenzie"
-      person_id: "3367"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Lieutenant Bumerli"
       performer: "Charles Purcell"
       person_id: "16861"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Frances Baviello"
-      person_id: "34543"
       billing: null
       start: null
       end: null
@@ -61,20 +47,6 @@ people:
     - character: "Major Alexius Spiridoff"
       performer: "Roy Cropper"
       person_id: "96504"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Vera Ross"
-      person_id: "106927"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Vivian Hart"
-      person_id: "108158"
       billing: null
       start: null
       end: null
@@ -552,10 +524,6 @@ No pre-Broadway engagement recorded.
 | Major Alexius Spiridoff | Roy Cropper |
 | Mascha | Vivian Hart |
 | Nadina Popoff | Alice MacKenzie |
-| Performer | Vera Ross |
-| Performer | Vivian Hart |
-| Performer | Alice MacKenzie |
-| Performer | Frances Baviello |
 | Performer | John Dunsmure |
 | Stephen | Wee Griffin |
 

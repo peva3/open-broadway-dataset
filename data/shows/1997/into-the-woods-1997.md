@@ -58,13 +58,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Cinderella's Prince"
-      performer: "Chuck Wagner"
-      person_id: "18234"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Little Red Riding Hood"
       performer: "Danielle Ferland"
       person_id: "21117"
@@ -135,23 +128,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Grandmother"
-      performer: "Merle Louise"
-      person_id: "78268"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Rapunzel"
       performer: "Pamela Winslow Kashani"
       person_id: "86696"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Mysterious Man"
-      performer: "Tom Aldredge"
-      person_id: "105275"
       billing: null
       start: null
       end: null
@@ -468,16 +447,13 @@ No pre-Broadway engagement recorded.
 | Cinderella | Kim Crosby |
 | Cinderella's Father | Edmund Lyndeck |
 | Cinderella's Mother; Giant; Grandmother | Merle Louise |
-| Cinderella's Prince | Chuck Wagner |
 | Cinderella's Prince; Wolf | Chuck Wagner |
 | Cinderella's Stepmother | Joy Franz |
 | Florinda | Kay McClelland |
-| Grandmother | Merle Louise |
 | Jack | Ben Wright |
 | Jack's Mother | Barbara Bryne |
 | Little Red Riding Hood | Danielle Ferland |
 | Lucinda | Lauren Mitchell |
-| Mysterious Man | Tom Aldredge |
 | Mysterious Man; Narrator | Tom Aldredge |
 | Rapunzel | Pamela Winslow Kashani |
 | Rapunzel | Pamela Winslow |

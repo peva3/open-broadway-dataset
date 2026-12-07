@@ -37,13 +37,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble"
-      performer: "Apolyna Stoskus"
-      person_id: "6413"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Mother"
       performer: "Beatrice Hegt"
       person_id: "8800"
@@ -310,30 +303,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Barker"
-      performer: "Roland Partridge"
-      person_id: "95511"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Roy Nichols"
-      person_id: "96593"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Princess"
       performer: "Ruby Mercer"
       person_id: "96743"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Willard Young"
-      person_id: "110139"
       billing: null
       start: null
       end: null
@@ -774,16 +746,13 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| Barker | Roland Partridge |
 | Barker; Ensemble | Roland Partridge |
 | Butcher | Mordecai Bauman |
 | Butcher; Ensemble | Roy Nichols |
 | Cow | George Newton |
 | Cow | Roderic Cross |
-| Ensemble | Willard Young |
 | Ensemble | Cricket Wooten |
 | Ensemble | Janice Kraushaar |
-| Ensemble | Apolyna Stoskus |
 | Ensemble | Antoine |
 | Ensemble | Chapelle |
 | Ensemble | Couchman |
@@ -811,7 +780,6 @@ No pre-Broadway engagement recorded.
 | Ensemble | Pratt |
 | Ensemble | Weisecup |
 | Ensemble | Worthington |
-| Ensemble | Roy Nichols |
 | Ensemble | Miss Antoine |
 | Ensemble | Miss Chapelle |
 | Ensemble | Miss Couchman |

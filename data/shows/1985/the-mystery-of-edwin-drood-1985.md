@@ -45,30 +45,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Horace / Mr. Brian Pankhurst"
-      performer: "Charles Goff"
-      person_id: "16358"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Princess Puffer/Angela Prysock"
       performer: "Cleo Laine"
       person_id: "18994"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Beatrice / Miss Florence Gill"
-      performer: "Donna Murphy"
-      person_id: "24471"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Servant / Miss Gwendolen Pynn"
-      performer: "Francine Landes"
-      person_id: "34946"
       billing: null
       start: null
       end: null
@@ -80,23 +59,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Mayor Thomas Sapsea/Your Chairman, Mr. William Cartwright"
-      performer: "George Rose"
-      person_id: "39328"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Dick Datchery"
       performer: "George Spelvin"
       person_id: "39424"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Citizen of Cloisterham"
-      performer: "Herndon Lackey"
-      person_id: "46885"
       billing: null
       start: null
       end: null
@@ -143,13 +108,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Citizen of Cloisterham"
-      performer: "Karen Giombetti"
-      person_id: "61783"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Performer"
       performer: "Laurent Giroux"
       person_id: "65152"
@@ -164,30 +122,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Shade of Jasper / Mr. Harry Sayle"
-      performer: "Nicholas Gunn"
-      person_id: "84572"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Rosa Bud / Miss Deirdre Peregrine"
       performer: "Patti Cohenour"
       person_id: "87339"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Harold / Mr. James Throttle"
-      performer: "Peter McRobbie"
-      person_id: "89334"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Citizen of Cloisterham"
-      performer: "Rob Marshall"
-      person_id: "93609"
       billing: null
       start: null
       end: null
@@ -206,23 +143,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Citizen of Cloisterham"
-      performer: "Susan Goodman"
-      person_id: "102096"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Edwin Drood / Miss Alice Nutting"
       performer: "Betty Buckley"
       person_id: "10514"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Donna Murphy"
-      person_id: "24471"
       billing: null
       start: null
       end: null
@@ -279,13 +202,6 @@ people:
     - character: "Unnamed role"
       performer: "Tony Azito"
       person_id: "105837"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Deputy / Master Nick Cricker; Statue / Master Nick Cricker"
-      performer: "Stephen Glavin"
-      person_id: "101277"
       billing: null
       start: null
       end: null
@@ -2042,12 +1958,7 @@ No pre-Broadway engagement recorded.
 | Alice/Isabel Yearsley | Judy Kuhn |
 | Bazzard / Mr. Phillip Bax; Servant / Mr. Philip Bax | Joe Grifasi |
 | Bazzard/Philip Bax | Joe Grifasi |
-| Beatrice / Miss Florence Gill | Donna Murphy |
 | Beatrice / Miss Florence Gill; Citizen of Cloisterham; Succubae / Miss Florence Gill | Donna Murphy |
-| Citizen of Cloisterham | Susan Goodman |
-| Citizen of Cloisterham | Herndon Lackey |
-| Citizen of Cloisterham | Karen Giombetti |
-| Citizen of Cloisterham | Rob Marshall |
 | Citizen of Cloisterham; Client of the Princess Puffer / Mr. Alan Eliot; Julian / Mr. Alan Eliot | Herndon Lackey |
 | Citizen of Cloisterham; Client of the Princess Puffer / Mr. Christopher Lyon | Rob Marshall |
 | Citizen of Cloisterham; Harold / Mr. James Throttle | Peter McRobbie |
@@ -2057,7 +1968,6 @@ No pre-Broadway engagement recorded.
 | Citizen of Cloisterham; Shade of Drood / Mr. Montague Pruitt | Brad Miskell |
 | Citizen of Cloisterham; Shade of Jasper / Mr. Harry Sayle | Nicholas Gunn |
 | Citizen of Cloisterham; Succubae / Miss Sarah Cook | Karen Giombetti |
-| Deputy / Master Nick Cricker; Statue / Master Nick Cricker | Stephen Glavin |
 | Deputy, Statue/Master Nick Cricker | Stephen Glavin |
 | Dick Datchery | George Spelvin |
 | Durdles / Mr. Nick Cricker | Jerome Dempsey |
@@ -2065,22 +1975,17 @@ No pre-Broadway engagement recorded.
 | Durdles/Nick Cricker | Jerome Dempsey |
 | Edwin Drood / Miss Alice Nutting | Betty Buckley |
 | Edwin Drood/Alice Nutting | Betty Buckley |
-| Harold / Mr. James Throttle | Peter McRobbie |
 | Helena Landless / Miss Janet Conover | Jana Schneider |
 | Helena Landless/Janet Conover | Jana Schneider |
-| Horace / Mr. Brian Pankhurst | Charles Goff |
 | John Jasper / Mr. Clive Paget | Howard McGillin |
 | Mayor Thomas Sapsea / Mr. William Cartwright, Your Chairman | George Rose |
-| Mayor Thomas Sapsea/Your Chairman, Mr. William Cartwright | George Rose |
 | Neville Landless / Mr. Victor Grinstead | John Herrera |
 | Performer | Laurent Giroux |
 | Performer | Michele Pigliavento |
 | Princess Puffer/Angela Prysock | Cleo Laine |
 | Rev. Mr. Crisparkle/Cedric Moncrieffe | George N Martin |
 | Rosa Bud / Miss Deirdre Peregrine | Patti Cohenour |
-| Servant / Miss Gwendolen Pynn | Francine Landes |
 | Shade of Drood/Montague Pruitt | Brad Miskell |
-| Shade of Jasper / Mr. Harry Sayle | Nicholas Gunn |
 | The Princess Puffer / Miss Angela Prysock | Cleo Laine |
 | The Reverend Mr. Crisparkle / Mr. Cedric Moncrieffe | George N Martin |
 | Unnamed role | Steve Clemente |
@@ -2091,7 +1996,6 @@ No pre-Broadway engagement recorded.
 | Unnamed role | Catherine Ulissey |
 | Unnamed role | Christina Saffran |
 | Unnamed role | David Cromwell |
-| Unnamed role | Donna Murphy |
 | Unnamed role | Alison Fraser |
 | Unnamed role | Joe Pichette |
 | Unnamed role | Karen Culliver |

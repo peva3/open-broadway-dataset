@@ -240,13 +240,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Lieutenant (JG) Roberts"
-      performer: "Henry Fonda"
-      person_id: "46122"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Unnamed role"
       performer: "Larry Blyden"
       person_id: "64651"
@@ -1056,7 +1049,6 @@ No pre-Broadway engagement recorded.
 | Gerhart | Fred Barton |
 | Insigna | Harvey Lembeck |
 | Lieutenant (jg) Roberts | Henry Fonda |
-| Lieutenant (JG) Roberts | Henry Fonda |
 | Lieutenant Ann Girard | Jocelyn Brando |
 | Lindstrom | Karl Lukas |
 | Mannion | Ralph Meeker |

@@ -30,30 +30,9 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Antonio"
-      performer: "Bill Weston"
-      person_id: "11318"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Virginia Karger"
       performer: "Carroll Baker"
       person_id: "15157"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Calvin C. Lundquist"
-      performer: "Chad Block"
-      person_id: "15763"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Miss Ort"
-      performer: "Donna Sanders"
-      person_id: "24479"
       billing: null
       start: null
       end: null
@@ -65,27 +44,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "The Indian Delegate"
-      performer: "Leo Bloom"
-      person_id: "66039"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Miss Richter"
-      performer: "Marcia Levant"
-      person_id: "72166"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "A Photographer"
-      performer: "Nancy Van+Rijn"
-      person_id: "83608"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Blake Tremaine"
       performer: "Otto Hulett"
       person_id: "86355"
@@ -93,37 +51,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "The Indian Delegate's Press Representative"
-      performer: "Patti Karr"
-      person_id: "87352"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Benny"
-      performer: "Peter Levin"
-      person_id: "89296"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Mr. Fellowes"
-      performer: "Richard Roat"
-      person_id: "93089"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Arthur Murchison"
       performer: "Rufus Smith"
       person_id: "96853"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Sam Dill"
-      performer: "Shanton Granger"
-      person_id: "99501"
       billing: null
       start: null
       end: null
@@ -145,13 +75,6 @@ people:
     - character: "Herbert H. Lundquist"
       performer: "Van Johnson"
       person_id: "106678"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Mr. Rand"
-      performer: "Warren Lyons"
-      person_id: "109525"
       billing: null
       start: null
       end: null
@@ -512,15 +435,11 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| A Photographer | Nancy Van+Rijn |
 | A Photographer; Drina Lang | Nancy Van+Rijn |
-| Antonio | Bill Weston |
 | Antonio; Jim Sibley | Bill Weston |
 | Arthur Murchison | Rufus Smith |
-| Benny | Peter Levin |
 | Benny; Seymour Riker | Peter Levin |
 | Blake Tremaine | Otto Hulett |
-| Calvin C. Lundquist | Chad Block |
 | Calvin C. Lundquist; The Indian Delegate's Aide | Chad Block |
 | Henry; Mr. Maghakian; The Indian Delegate | Leo Bloom |
 | Herbert H. Lundquist | Van Johnson |
@@ -529,16 +448,9 @@ No pre-Broadway engagement recorded.
 | Mara Ricci; Miss Richter | Marcia Levant |
 | Marty Reud; Mr. Fellowes | Richard Roat |
 | Mike Amidon | Steve Roland |
-| Miss Ort | Donna Sanders |
-| Miss Richter | Marcia Levant |
-| Mr. Fellowes | Richard Roat |
-| Mr. Rand | Warren Lyons |
 | Mr. Rand; Rex Ewing | Warren Lyons |
-| Sam Dill | Shanton Granger |
 | Sam Dill; The Columnist | Shanton Granger |
 | Sue Stewart | True Ellison |
-| The Indian Delegate | Leo Bloom |
-| The Indian Delegate's Press Representative | Patti Karr |
 | Tod Ranger | John Law |
 | Virginia Karger | Carroll Baker |
 

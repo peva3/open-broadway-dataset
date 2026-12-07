@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Sergeant-At-Arms"
-      performer: "Alan Ansara"
-      person_id: "1748"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Tom Stark"
       performer: "Allen Nourse"
       person_id: "3799"
@@ -79,13 +72,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "A Guard"
-      performer: "Ernest Stone"
-      person_id: "31587"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Warren Curtis"
       performer: "James Daly"
       person_id: "51389"
@@ -110,13 +96,6 @@ people:
     - character: "Judge Ballantine"
       performer: "Joseph Warren"
       person_id: "60087"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Inspector Matthews"
-      performer: "Leslie Litomy"
-      person_id: "66720"
       billing: null
       start: null
       end: null
@@ -152,13 +131,6 @@ people:
     - character: "Charles Sherman"
       performer: "Rufus Smith"
       person_id: "96853"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "A Court Clerk"
-      performer: "Stuart Germain"
-      person_id: "101829"
       billing: null
       start: null
       end: null
@@ -409,10 +381,8 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| A Court Clerk | Stuart Germain |
 | A Court Clerk; Al Tuttle | Stuart Germain |
 | A Guard | Walter P Brown |
-| A Guard | Ernest Stone |
 | A Guard; Samuel Carter | Ernest Stone |
 | A Secretary; Assistant Warden; Sergeant-At-Arms | Alan Ansara |
 | Adam Schuylar | Wilson Brooks |
@@ -426,13 +396,11 @@ No pre-Broadway engagement recorded.
 | Flint | Luther James |
 | George Schreiber | Charles Baxter |
 | Giovanni Bertelli | Paul Stevens |
-| Inspector Matthews | Leslie Litomy |
 | Inspector Matthews; The Warden | Leslie Litomy |
 | Judge Ballantine | Joseph Warren |
 | Miss Evans | Lynn Brinker |
 | Nicola Sacco | Dolph Sweet |
 | Rosa Sacco | Tresa Hughes |
-| Sergeant-At-Arms | Alan Ansara |
 | The Governor | Barnard Hughes |
 | Tom Stark | Allen Nourse |
 | Warren Curtis | James Daly |

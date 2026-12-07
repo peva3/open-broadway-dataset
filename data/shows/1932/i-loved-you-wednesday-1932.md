@@ -44,13 +44,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Joe"
-      performer: "Edward La Roche"
-      person_id: "28061"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Victoria Meredith"
       performer: "Frances Fuller"
       person_id: "34634"
@@ -333,7 +326,6 @@ No pre-Broadway engagement recorded.
 | Gene | Ken Harvey |
 | Jardinier; Joe | Edward La Roche |
 | Jennifer | Mary Alice Collins |
-| Joe | Edward La Roche |
 | Nicholas | Guy Hamilton |
 | Peggy; Renee | Anna Lubow |
 | Philip Fletcher | Henry O'Neill |

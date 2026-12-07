@@ -219,13 +219,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "The Fat Player"
-      performer: "Eugene King"
-      person_id: "32373"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble"
       performer: "Florence DeBarde"
       person_id: "34003"
@@ -339,13 +332,6 @@ people:
       end: null
       note: null
     - character: "Ensemble"
-      performer: "John Cardini"
-      person_id: "57075"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
       performer: "John Fulco"
       person_id: "57499"
       billing: null
@@ -355,13 +341,6 @@ people:
     - character: "Lieutenant Trusham"
       performer: "John Mealey"
       person_id: "58138"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Tall Player"
-      performer: "John Zak"
-      person_id: "58880"
       billing: null
       start: null
       end: null
@@ -535,13 +514,6 @@ people:
       end: null
       note: null
     - character: "Ensemble"
-      performer: "Paula Lind"
-      person_id: "88152"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
       performer: "Pauline Chandler"
       person_id: "88231"
       billing: null
@@ -663,13 +635,6 @@ people:
     - character: "Ensemble"
       performer: "Walter Franklyn"
       person_id: "109064"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "The Landlord"
-      performer: "Walter Munroe"
-      person_id: "109217"
       billing: null
       start: null
       end: null
@@ -968,7 +933,6 @@ No pre-Broadway engagement recorded.
 | Ensemble | Herman Holt |
 | Ensemble | Anna Heindl |
 | Ensemble | Joel Hamilton |
-| Ensemble | John Cardini |
 | Ensemble | John Fulco |
 | Ensemble | Joseph Scandur |
 | Ensemble | Lelia Laney |
@@ -993,7 +957,6 @@ No pre-Broadway engagement recorded.
 | Ensemble | Orville Race |
 | Ensemble | Basil Prock |
 | Ensemble | Basil Rallis |
-| Ensemble | Paula Lind |
 | Ensemble | Pauline Chandler |
 | Ensemble | Raymond O'Toole |
 | Ensemble | Richard Cody |
@@ -1016,17 +979,14 @@ No pre-Broadway engagement recorded.
 | Lord Sedgemouth | Frank Fenton |
 | Mrs. Oldmixon | Jean Newcombe |
 | Sir George Mayhew | Henry Vincent |
-| Tall Player | John Zak |
 | The Bishop; The Landlord | Walter Munroe |
 | The Captain of the Soleil d'Or | Hugo Baldi |
 | The Cook | Jules Epailly |
 | The Dancer | Helen Grenelle |
 | The Drummer Boy | Wilson Angel |
 | The Duchess of Tyrconnel | Doris Rich |
-| The Fat Player | Eugene King |
 | The Ham | Charles Homer |
 | The Lady Benedetta Mount-Michael | Lucy Monroe |
-| The Landlord | Walter Munroe |
 | The Landlord | George Shields |
 | The Landlord's Daughter | Merle Stevens |
 

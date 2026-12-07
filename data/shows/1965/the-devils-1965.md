@@ -122,13 +122,6 @@ people:
       end: null
       note: null
     - character: "Ensemble"
-      performer: "Eugene R Wood"
-      person_id: "32423"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
       performer: "Frank Rowley"
       person_id: "35914"
       billing: null
@@ -194,13 +187,6 @@ people:
     - character: "De Laubardemont"
       performer: "John Colicos"
       person_id: "57148"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Clerk"
-      performer: "John Milligan"
-      person_id: "58167"
       billing: null
       start: null
       end: null
@@ -784,7 +770,6 @@ No pre-Broadway engagement recorded.
 | A Sewerman | James Coco |
 | Adam | Mark Gordon |
 | Bontemps | Alan Mixon |
-| Clerk | John Milligan |
 | De La Rochepozay | Shepperd Strudwick |
 | De Laubardemont | John Colicos |
 | Ensemble | Susan Carr |
@@ -794,7 +779,6 @@ No pre-Broadway engagement recorded.
 | Ensemble | Diane Deckard |
 | Ensemble | Eleanor Bruno |
 | Ensemble | Eric Bruno |
-| Ensemble | Eugene R Wood |
 | Ensemble | Frank Rowley |
 | Ensemble | George Morse |
 | Ensemble | "i" Harry Clark |

@@ -72,13 +72,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Bartender"
-      performer: "David Vosburgh"
-      person_id: "22386"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble"
       performer: "Ed Brazo"
       person_id: "26536"
@@ -96,20 +89,6 @@ people:
     - character: "Richard Miller"
       performer: "Gary Landon Wright"
       person_id: "37729"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Wint"
-      performer: "Joel Whittaker"
-      person_id: "56632"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "The Salesman"
-      performer: "John Witham"
-      person_id: "58852"
       billing: null
       start: null
       end: null
@@ -173,13 +152,6 @@ people:
     - character: "Ensemble/Other Roles"
       performer: "Richard Dodd"
       person_id: "92666"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "David Macomber"
-      performer: "Richard Korthaze"
-      person_id: "92889"
       billing: null
       start: null
       end: null
@@ -661,10 +633,8 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Arthur Miller | Stephen McDonough |
-| Bartender | David Vosburgh |
 | Bartender; Ensemble | David Vosburgh |
 | Belle | Nikki Sahagen |
-| David Macomber | Richard Korthaze |
 | David Macomber; Ensemble | Richard Korthaze |
 | Ensemble | Betty Winsett |
 | Ensemble | Blake Atherton |
@@ -691,8 +661,6 @@ No pre-Broadway engagement recorded.
 | Sid Davis | Kurt Knudson |
 | Swing Dancer | Erik Geier |
 | Swing Dancer | Kimberly Campbell |
-| The Salesman | John Witham |
-| Wint | Joel Whittaker |
 
 Roles are alphabetical; the source does not preserve billing order.
 

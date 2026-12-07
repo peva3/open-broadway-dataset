@@ -58,13 +58,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Strawberry Woman"
-      performer: "Catherine Ayers"
-      person_id: "15308"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Chorus"
       performer: "Charles Coleman"
       person_id: "16100"
@@ -110,13 +103,6 @@ people:
     - character: "Chorus"
       performer: "Douglas Rice"
       person_id: "25737"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Crab Man"
-      performer: "Edward Lee Tyler"
-      person_id: "28077"
       billing: null
       start: null
       end: null
@@ -192,13 +178,6 @@ people:
       end: null
       note: null
     - character: "Chorus"
-      performer: "Jerry Laws"
-      person_id: "54963"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Chorus"
       performer: "John Diggs"
       person_id: "57276"
       billing: null
@@ -229,13 +208,6 @@ people:
     - character: "Chorus"
       performer: "Louisa Howard"
       person_id: "69323"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Annie"
-      performer: "Musa Williams"
-      person_id: "83086"
       billing: null
       start: null
       end: null
@@ -313,13 +285,6 @@ people:
     - character: "Crown"
       performer: "Warren Coleman"
       person_id: "109485"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Jim"
-      performer: "William C Smith"
-      person_id: "110339"
       billing: null
       start: null
       end: null
@@ -560,7 +525,6 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| Annie | Musa Williams |
 | Annie; Chorus | Musa Williams |
 | Bess | Etta Moten |
 | Chorus | Thomas Tucker |
@@ -576,7 +540,6 @@ No pre-Broadway engagement recorded.
 | Chorus | Eulabel Riley |
 | Chorus | Gladys Goode |
 | Chorus | Harold Desverney |
-| Chorus | Jerry Laws |
 | Chorus | John Diggs |
 | Chorus | Annabelle Ross |
 | Chorus | Kenneth Tucker |
@@ -590,13 +553,11 @@ No pre-Broadway engagement recorded.
 | Chorus | Sadie McGill |
 | Clara | Harriet Jackson |
 | Coroner | Don Darcy |
-| Crab Man | Edward Lee Tyler |
 | Crab Man; Chorus | Edward Lee Tyler |
 | Crown | Warren Coleman |
 | Detective | Richard Bowler |
 | Frazier | Charles Welch |
 | Jake | Edward Matthews |
-| Jim | William C Smith |
 | Jim; Chorus | William C Smith |
 | Lily; Strawberry Woman | Catherine Ayers |
 | Maria | Georgette Harvey |
@@ -609,7 +570,6 @@ No pre-Broadway engagement recorded.
 | Serena | Alma Hubbard |
 | Serena | Alma L Hubbard |
 | Sportin' Life | Avon Long |
-| Strawberry Woman | Catherine Ayers |
 | Undertaker | Coyal McMahon |
 
 Roles are alphabetical; the source does not preserve billing order.

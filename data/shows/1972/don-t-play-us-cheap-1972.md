@@ -44,13 +44,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Mr. Johnson"
-      performer: "Frank Carey"
-      person_id: "35282"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Mr. Washington"
       performer: "\"Oopee\" Geo. Mccurn"
       person_id: "38165"
@@ -96,13 +89,6 @@ people:
     - character: "Mrs. Bowser"
       performer: "Mabel King"
       person_id: "71030"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Harold Johnson"
-      performer: "Nate Barnett"
-      person_id: "83883"
       billing: null
       start: null
       end: null
@@ -391,11 +377,9 @@ No pre-Broadway engagement recorded.
 | Cockroach; Mr. Johnson | Frank Carey |
 | David | Avon Long |
 | Earnestine | Rhetta Hughes |
-| Harold Johnson | Nate Barnett |
 | Harold Johnson; Rat | Nate Barnett |
 | Miss Maybell | Esther Rolle |
 | Mr. Bowser | Robert Dunn |
-| Mr. Johnson | Frank Carey |
 | Mr. Percy | Thomas Anderson |
 | Mr. Washington | "Oopee" Geo. Mccurn |
 | Mr. Washington | "Oopee" George Mccurn |

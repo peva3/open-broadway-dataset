@@ -51,13 +51,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Performer"
-      performer: "Linda Hopkins"
-      person_id: "67764"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Man"
       performer: "Thomas M Pollard"
       person_id: "104621"
@@ -390,7 +383,6 @@ No pre-Broadway engagement recorded.
 | Bessie Smith | Linda Hopkins |
 | Man | Thomas M Pollard |
 | Man | Lester Wilson |
-| Performer | Linda Hopkins |
 | Unnamed role | Thomas M Pollard |
 | Woman | Alfre Woodard |
 | Woman | Gerri Dean |

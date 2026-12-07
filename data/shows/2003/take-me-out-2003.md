@@ -58,23 +58,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Rodriguez"
-      performer: "Gene Gabriel"
-      person_id: "37941"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Takeshi Kawabata"
       performer: "James Yaegashi"
       person_id: "52314"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "William R. Danziger"
-      performer: "Joe Lisi"
-      person_id: "56384"
       billing: null
       start: null
       end: null
@@ -138,13 +124,6 @@ people:
     - character: "Kippy Sunderstrom"
       performer: "Paul Sparks"
       person_id: "88008"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Martinez"
-      performer: "Robert Jiménez"
-      person_id: "94311"
       billing: null
       start: null
       end: null
@@ -1140,12 +1119,10 @@ No pre-Broadway engagement recorded.
 | Jason Chenier | Kohl Sudduth |
 | Kippy Sunderstrom | Neal Huff |
 | Kippy Sunderstrom | Paul Sparks |
-| Martinez | Robert Jiménez |
 | Martinez | Robert M Jiménez |
 | Martinez/Policeman | Robert Jiménez |
 | Mason Marzac | Denis O'Hare |
 | Mason Marzac | Nat De+Wolf |
-| Rodriguez | Gene Gabriel |
 | Rodriguez | Jonno Roberts |
 | Rodriguez/Policeman | Gene Gabriel |
 | Shane Mungitt | Frederick Weller |
@@ -1154,7 +1131,6 @@ No pre-Broadway engagement recorded.
 | Takeshi Kawabata | Musashi Alexander |
 | Toddy Koovitz | David Eigenberg |
 | Unnamed role | Myk Watford |
-| William R. Danziger | Joe Lisi |
 | William R. Danziger | John Schiappa |
 
 Roles are alphabetical; the source does not preserve billing order.

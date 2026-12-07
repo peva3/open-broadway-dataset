@@ -65,13 +65,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Robwell"
-      performer: "Casper Roos"
-      person_id: "15258"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Sidebark"
       performer: "Ci Herzog"
       person_id: "18244"
@@ -100,13 +93,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Cop"
-      performer: "Doug Spingler"
-      person_id: "25611"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble"
       performer: "Elaine Manzel"
       person_id: "28905"
@@ -114,51 +100,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble"
-      performer: "Evelyn Taylor"
-      person_id: "33016"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Milton Marx (Gummo)"
       performer: "Gary Raucher"
       person_id: "37756"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Gene Ross"
-      person_id: "38028"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "George Bunt"
-      person_id: "38434"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Leonard Marx"
-      performer: "Irwin Pearl"
-      person_id: "48837"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Murdock"
-      performer: "Jacqueline Britt"
-      person_id: "50930"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Harpist"
-      performer: "Jean Bruno"
-      person_id: "53453"
       billing: null
       start: null
       end: null
@@ -177,27 +121,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Julie Marx"
-      performer: "Lewis J Stadlen"
-      person_id: "67033"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Lynne Gannaway"
-      person_id: "70498"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Miss White House"
-      performer: "Marjory Edson"
-      person_id: "74532"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Hochmeister"
       performer: "Merwin Goldsmith"
       person_id: "78323"
@@ -212,20 +135,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Maxie"
-      performer: "Richard B Shull"
-      person_id: "92483"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Robert LuPone"
-      person_id: "94456"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "E.F. Albee"
       performer: "Roland Winters"
       person_id: "95528"
@@ -233,23 +142,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble"
-      performer: "Ronn Hansen"
-      person_id: "95842"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Minnie Marx"
       performer: "Shelley Winters"
       person_id: "99724"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Stephen Reinhardt"
-      person_id: "101386"
       billing: null
       start: null
       end: null
@@ -264,13 +159,6 @@ people:
     - character: "Ensemble"
       performer: "Toodie Witmer"
       person_id: "106000"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Miss Eiffel Tower"
-      performer: "Vicki Frederick"
-      person_id: "107097"
       billing: null
       start: null
       end: null
@@ -883,10 +771,8 @@ No pre-Broadway engagement recorded.
 | Adolph Marx (Harpo) | Daniel Fortus |
 | Al Shean | Mort Marshall |
 | Cindy; Ensemble; Miss White House | Marjory Edson |
-| Cop | Doug Spingler |
 | Cop; Ensemble | Doug Spingler |
 | E.F. Albee | Roland Winters |
-| Ensemble | Stephen Reinhardt |
 | Ensemble | Toodie Witmer |
 | Ensemble | Toodie Wittmer |
 | Ensemble | William W Sean |
@@ -895,38 +781,24 @@ No pre-Broadway engagement recorded.
 | Ensemble | Deede Darnell |
 | Ensemble | Dennis Cole |
 | Ensemble | Elaine Manzel |
-| Ensemble | Evelyn Taylor |
-| Ensemble | Gene Ross |
-| Ensemble | George Bunt |
 | Ensemble | Joan B Duffin |
-| Ensemble | Lynne Gannaway |
 | Ensemble | Barbara Monte Britton |
-| Ensemble | Robert LuPone |
-| Ensemble | Ronn Hansen |
 | Ensemble; Miss Eiffel Tower | Vicki Frederick |
 | Ensemble; Miss Taj Mahal | Lynne Gannaway |
 | Ensemble; Sidebark | Ronn Hansen |
 | Ensemble; Telegraph Boy | Stephen Reinhardt |
 | Ensemble; Theater Manager | Gene Ross |
-| Harpist | Jean Bruno |
 | Herbie Marx (Zeppo) | Alvin Kupperman |
 | Hochmeister | Merwin Goldsmith |
-| Julie Marx | Lewis J Stadlen |
 | Julie Marx (Groucho) | Lewis J Stadlen |
-| Leonard Marx | Irwin Pearl |
 | Leonard Marx (Chico) | Irwin Pearl |
-| Maxie | Richard B Shull |
 | Maxie; Sandow, The Great | Richard B Shull |
 | Milton Marx (Gummo) | Gary Raucher |
 | Minnie Marx | Thelma Lee |
 | Minnie Marx | Shelley Winters |
-| Miss Eiffel Tower | Vicki Frederick |
-| Miss White House | Marjory Edson |
 | Mrs. Flanagan; Ensemble; Harpist | Jean Bruno |
 | Mrs. Krupnik; Murdock; Ensemble | Jacqueline Britt |
 | Mrs. McNish | Julie Kurnitz |
-| Murdock | Jacqueline Britt |
-| Robwell | Casper Roos |
 | Robwell; Ensemble | Casper Roos |
 | Sam (Frenchie) Marx | Arny Freeman |
 | Sidebark | Ci Herzog |

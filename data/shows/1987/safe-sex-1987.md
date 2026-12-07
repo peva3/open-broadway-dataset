@@ -65,13 +65,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Jake"
-      performer: "John Wesley Shipp"
-      person_id: "58816"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Marion"
       performer: "Megan McTavish"
       person_id: "77966"
@@ -428,7 +421,6 @@ No pre-Broadway engagement recorded.
 | Arthur | Harvey Fierstein |
 | Arthur "On Tidy Endings"; Ghee "Safe Sex" | Harvey Fierstein |
 | Ghee | Stephen Bogardus |
-| Jake | John Wesley Shipp |
 | Jake "Manny and Jake"; Mead "Safe Sex" | John Wesley Shipp |
 | Jimmy | Christopher Unger |
 | Jimmy | Ricky Addison Reed |

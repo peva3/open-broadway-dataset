@@ -87,13 +87,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ballet"
-      performer: "Bobbie Howell"
-      person_id: "12215"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Dancer"
       performer: "Chris Volkoff"
       person_id: "17779"
@@ -104,13 +97,6 @@ people:
     - character: "Ballet"
       performer: "David Adhar"
       person_id: "21477"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Other Roles"
-      performer: "David Wayne"
-      person_id: "22407"
       billing: null
       start: null
       end: null
@@ -178,13 +164,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Other Roles"
-      performer: "Gene Barry"
-      person_id: "37898"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Lacky"
       performer: "George Buzante"
       person_id: "38451"
@@ -241,23 +220,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Guest"
-      performer: "Josephine Griffin"
-      person_id: "60189"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ballet"
       performer: "June Graham"
       person_id: "61429"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Head Waiter"
-      performer: "Karl Farkas"
-      person_id: "61889"
       billing: null
       start: null
       end: null
@@ -279,13 +244,6 @@ people:
     - character: "Chorus"
       performer: "Marie Fox"
       person_id: "73463"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Chorus"
-      performer: "Mark Farrington"
-      person_id: "74625"
       billing: null
       start: null
       end: null
@@ -398,13 +356,6 @@ people:
     - character: "Ballet"
       performer: "Stanley Zompakos"
       person_id: "100987"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Lo-Lo"
-      performer: "Wana Allison"
-      person_id: "109385"
       billing: null
       start: null
       end: null
@@ -659,7 +610,6 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Ballet | Stanley Zompakos |
 | Ballet | Zoya Leporska |
-| Ballet | Bobbie Howell |
 | Ballet | Alan Banks |
 | Ballet | David Adhar |
 | Ballet | Frank Moncion |
@@ -684,7 +634,6 @@ No pre-Broadway engagement recorded.
 | Chorus | John Harrold |
 | Chorus | Arline Carmen |
 | Chorus | Marie Fox |
-| Chorus | Mark Farrington |
 | Chorus | Marya Woczeska |
 | Chorus | Nathaniel Sprinzena |
 | Chorus | Nicholas Torzs |
@@ -699,24 +648,19 @@ No pre-Broadway engagement recorded.
 | Do-Do; Ballet | Barbara Heath |
 | Frou-Frou; Ballet | Bobbie Howell |
 | General Bardini | Ralph Dumke |
-| Guest | Josephine Griffin |
 | Guest; Chorus | Josephine Griffin |
 | Guest; Chorus | Mark Farrington |
-| Head Waiter | Karl Farkas |
 | Head Waiter; The King | Karl Farkas |
 | Jolodon | Robert Field |
 | Khadja | Arnold Spector |
 | Lacky | Eddie Dane |
 | Lacky | George Buzante |
 | Lacky | Morgan Kendall |
-| Lo-Lo | Wana Allison |
 | Lo-Lo; Ballet | Wana Allison |
 | Natalie | Ruth Matteson |
 | Nish | David Wayne |
 | Nova Kovich | Gene Barry |
 | Olga | Etheleyne Holt |
-| Other Roles | David Wayne |
-| Other Roles | Gene Barry |
 | Popoff | Melville Cooper |
 | Prince Danilo | Jan Kiepura |
 | Sonia | Marta Eggerth |

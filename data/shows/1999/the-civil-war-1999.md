@@ -45,13 +45,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Mrs. Bixby"
-      performer: "Beth Leavel"
-      person_id: "10312"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Harriet Jackson"
       performer: "Capathia Jenkins"
       person_id: "14157"
@@ -87,13 +80,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Voice of President Lincoln"
-      performer: "David M Lutken"
-      person_id: "22016"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Pit Singer"
       performer: "David Michael Felty"
       person_id: "22062"
@@ -111,13 +97,6 @@ people:
     - character: "Corporal William McEwen"
       performer: "Gilles Chiasson"
       person_id: "40550"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Nurse"
-      performer: "Hope Harris"
-      person_id: "47238"
       billing: null
       start: null
       end: null
@@ -1393,9 +1372,7 @@ No pre-Broadway engagement recorded.
 | Harriet Jackson | Capathia Jenkins |
 | Liza Hughes | Cassandra White |
 | Mabel; Mrs. Bixby | Beth Leavel |
-| Mrs. Bixby | Beth Leavel |
 | Mrs. Bixby | Kristine Fraelich |
-| Nurse | Hope Harris |
 | Nurse; Pit Singer; Violet | Hope Harris |
 | Performer | Chris Roberts |
 | Pit Singer | David Michael Felty |
@@ -1416,7 +1393,6 @@ No pre-Broadway engagement recorded.
 | Sergeant Virgil Franklin | Dave Clemmons |
 | Sgt. Byron Richardson | Reed |
 | Sgt. Patrick Anderson | Rod Weber |
-| Voice of President Lincoln | David M Lutken |
 
 Roles are alphabetical; the source does not preserve billing order.
 

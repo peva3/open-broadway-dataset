@@ -37,30 +37,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "\"Tickets, Please!\" Performer"
-      performer: "Bill Norvas"
-      person_id: "11227"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "\"Darn It, Baby, That's Love\" Performer"
       performer: "Dee Arlen"
       person_id: "22761"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "\"The Plot Is Always The Same\" Thespian"
-      performer: "Dorothy Jarnac"
-      person_id: "25167"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "\"Roller Derby\" Perfomer"
-      performer: "Grace Hartman"
-      person_id: "41549"
       billing: null
       start: null
       end: null
@@ -72,44 +51,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Artist"
-      performer: "Jack Albertson"
-      person_id: "50041"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "\"Symbol of Fire\" Dancer"
       performer: "Larry Kert"
       person_id: "64733"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "\"The Plot Is Always The Same\" Thespian"
-      performer: "Midge Parker"
-      person_id: "79515"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "\"The Moment I Looked Into Your Eyes\" Performer"
-      performer: "Mildred Hughes"
-      person_id: "79783"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "\"The Ballet Isn't Ballet Any More\" Performer"
-      performer: "Patricia Bright"
-      person_id: "86933"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "\"Prologue\" Performer"
-      performer: "Paul Hartman"
-      person_id: "87675"
       billing: null
       start: null
       end: null
@@ -128,37 +72,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "\"A Senate Investigation\" Performer"
-      performer: "Roger Price"
-      person_id: "95448"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "\"Symbol of Fire\" Dancer"
       performer: "Ronnie Edwards"
       person_id: "95857"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "\"Symbol of Fire\" Singer"
-      performer: "Stuart Wade"
-      person_id: "101877"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "\"Les Ballets\" Performer"
-      performer: "The Upstarts"
-      person_id: "103947"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "\"Restless\" Dancer"
-      performer: "Tommy Wonder"
-      person_id: "105778"
       billing: null
       start: null
       end: null
@@ -705,7 +621,6 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| "A Senate Investigation" Performer | Roger Price |
 | "A Senate Investigation" Performer; "Back at the Palace" Performer; "Les Ballets" Performer; "Maha the Great" Performer; "Mister Proggle" Performer; "Prologue" Performer; "Roller Derby" Perfomer; "Symbol of Fire" Dancer; "The Plot Is Always The Same" Thespian | Paul Hartman |
 | "A Senate Investigation" Performer; "Back at the Palace" Performer; "Maha the Great" Performer; "Roller Derby" Perfomer; "Spring Has Come" Performer; "The Plot Is Always The Same" Thespian; "You Can't Take It With You" Performer; Artist | Jack Albertson |
 | "A Senate Investigation" Performer; "Les Ballets" Performer | Roger Price |
@@ -713,25 +628,14 @@ No pre-Broadway engagement recorded.
 | "A Senate Investigation" Performer; "Spring Has Come" Performer; "The Ballet Isn't Ballet Any More" Performer; "The Plot Is Always The Same" Thespian; "Tough On Love" Performer; "You Can't Take It With You" Performer | Patricia Bright |
 | "Darn It, Baby, That's Love" Performer | Dee Arlen |
 | "Darn It, Baby, That's Love" Performer; "Les Ballets" Performer; "Maha Roger" Performer; "Maha the Great" Performer; "Spring Has Come" Performer; "Symbol of Fire" Dancer; "The Plot Is Always The Same" Thespian; "Tickets, Please!" Performer | Bill Norvas |
-| "Les Ballets" Performer | The Upstarts |
 | "Les Ballets" Performer; "Maha Roger" Performer; "Maha the Great" Performer; "Spring Has Come" Performer; "The Plot Is Always The Same" Thespian; "Tickets, Please!" Performer | The Upstarts |
 | "Maha the Great" Performer; "Prologue" Performer; "The Moment I Looked Into Your Eyes" Performer; "The Plot Is Always The Same" Thespian | Mildred Hughes |
-| "Prologue" Performer | Paul Hartman |
-| "Restless" Dancer | Tommy Wonder |
 | "Restless" Dancer; "Spring Has Come" Performer; "Symbol of Fire" Dancer; "The Plot Is Always The Same" Thespian; Good Humor Man | Tommy Wonder |
 | "Restless" Singer; "The Plot Is Always The Same" Thespian | Midge Parker |
-| "Roller Derby" Perfomer | Grace Hartman |
 | "Spring Has Come" Performer; "The Plot Is Always The Same" Thespian; "Washington Square" Dancer | Dorothy Jarnac |
 | "Symbol of Fire" Dancer | Larry Kert |
 | "Symbol of Fire" Dancer | Ronnie Edwards |
-| "Symbol of Fire" Singer | Stuart Wade |
 | "Symbol of Fire" Singer; "The Moment I Looked Into Your Eyes" Performer; "The Plot Is Always The Same" Thespian; "Washington Square" Singer | Stuart Wade |
-| "The Ballet Isn't Ballet Any More" Performer | Patricia Bright |
-| "The Moment I Looked Into Your Eyes" Performer | Mildred Hughes |
-| "The Plot Is Always The Same" Thespian | Dorothy Jarnac |
-| "The Plot Is Always The Same" Thespian | Midge Parker |
-| "Tickets, Please!" Performer | Bill Norvas |
-| Artist | Jack Albertson |
 | Performer | Beverly Tassoni |
 | Performer | J Lloyd |
 | Performer | Perry Bruskin |

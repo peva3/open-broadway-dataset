@@ -37,30 +37,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Miss Kreplinski"
-      performer: "Ashley Amber"
-      person_id: "7463"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Karl Kubelik"
-      performer: "Brian O'Brien"
-      person_id: "12922"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Mr. Dobitch"
       performer: "Brooks Ashmanskas"
       person_id: "13086"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ginger"
-      performer: "Cameron Adams"
-      person_id: "14034"
       billing: null
       start: null
       end: null
@@ -107,13 +86,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Orchestra Voice"
-      performer: "Kristen Beth Williams"
-      person_id: "64129"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Fran Kubelik"
       performer: "Kristin Chenoweth"
       person_id: "64152"
@@ -135,13 +107,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Vivien"
-      performer: "Mayumi Miguel"
-      person_id: "77873"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Miss Polanski"
       performer: "Megan Sikora"
       person_id: "77974"
@@ -156,30 +121,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Barbara"
-      performer: "Nikki Renee Daniels"
-      person_id: "84849"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Mike Kirkeby"
       performer: "Peter Benson"
       person_id: "89024"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Night Watchman"
-      performer: "Ryan Watkinson"
-      person_id: "97572"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Kathy"
-      performer: "Sarah Jane Everman"
-      person_id: "98742"
       billing: null
       start: null
       end: null
@@ -1579,7 +1523,6 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| Barbara | Nikki Renee Daniels |
 | Barbara; Orchestra Voice | Nikki Renee Daniels |
 | Chuck Baxter | Sean Hayes |
 | Company Doctor; Karl Kubelik | Brian O'Brien |
@@ -1587,18 +1530,14 @@ No pre-Broadway engagement recorded.
 | Eddie Roth | Keith Kühl |
 | Eugene | Adam Perry |
 | Fran Kubelik | Kristin Chenoweth |
-| Ginger | Cameron Adams |
 | Ginger; Lum Ding Hostess; Miss Della Hoya | Cameron Adams |
 | Helen Sheldrake; Miss Kreplinski | Ashley Amber |
 | J.D. Sheldrake | Tony Goldwyn |
 | Jesse Vanderhof | Ken Land |
-| Karl Kubelik | Brian O'Brien |
-| Kathy | Sarah Jane Everman |
 | Kathy; Orchestra Voice | Sarah Jane Everman |
 | Lum Ding Waiter | Matt Loehr |
 | Marge MacDougall | Katie Finneran |
 | Mike Kirkeby | Peter Benson |
-| Miss Kreplinski | Ashley Amber |
 | Miss Olson | Helen Anker |
 | Miss Polanski | Megan Sikora |
 | Miss Polansky; Nurse; Sylvia Gilhooley | Megan Sikora |
@@ -1606,9 +1545,7 @@ No pre-Broadway engagement recorded.
 | Mr. Dobitch | Brooks Ashmanskas |
 | Mr. Eichelberger | Sean Martin Hingston |
 | New Young Executive; Night Watchman | Ryan Watkinson |
-| Night Watchman | Ryan Watkinson |
 | Orchestra Voice | Chelsea Krombach |
-| Orchestra Voice | Kristen Beth Williams |
 | Patsy; Orchestra Voice | Kristen Beth Williams |
 | Performer | Wendi Bergamini |
 | Performer | Matt Wall |
@@ -1616,7 +1553,6 @@ No pre-Broadway engagement recorded.
 | Performer | Sarah O'Gleby |
 | Sharon; Orchestra Voice | Chelsea Packard |
 | Unnamed role | Molly Shannon |
-| Vivien | Mayumi Miguel |
 
 Roles are alphabetical; the source does not preserve billing order.
 

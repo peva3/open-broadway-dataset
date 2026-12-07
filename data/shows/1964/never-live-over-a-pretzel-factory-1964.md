@@ -142,13 +142,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Bartender"
-      performer: "Robert Jepson"
-      person_id: "94309"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Rhonda"
       performer: "Sally Ackerman"
       person_id: "97876"
@@ -405,7 +398,6 @@ No pre-Broadway engagement recorded.
 | Attendant | Richard Higgs |
 | Attendant; Bartender | Robert Jepson |
 | Aunt Martha | Kitty Barling |
-| Bartender | Robert Jepson |
 | Bel Air Bonnie | Lorna Thayer |
 | Benny | Marc Marno |
 | Carlotta | Charlene Ryan |

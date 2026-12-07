@@ -30,20 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Performer"
-      performer: "Benedict MacQuarrie"
-      person_id: "9361"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Bill Butler"
-      person_id: "11062"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Duke of Norfolk"
       performer: "Charles Summers"
       person_id: "17024"
@@ -54,13 +40,6 @@ people:
     - character: "Richard, Son of Edward IV"
       performer: "Charles Taylor"
       person_id: "17042"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Dehl Berti"
-      person_id: "22793"
       billing: null
       start: null
       end: null
@@ -79,44 +58,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Performer"
-      performer: "G Wood"
-      person_id: "37394"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Second Murderer"
-      performer: "Jack Bittner"
-      person_id: "50085"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Jack Fletcher"
-      person_id: "50243"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "James Arenton"
-      person_id: "51162"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Sir Richard Ratcliff"
       performer: "Jay Barney"
       person_id: "53239"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Queen Elizabeth"
-      performer: "Jessie Royce Landis"
-      person_id: "55297"
       billing: null
       start: null
       end: null
@@ -131,13 +75,6 @@ people:
     - character: "Child of Clarence"
       performer: "John Glennon"
       person_id: "57565"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "John Straub"
-      person_id: "58619"
       billing: null
       start: null
       end: null
@@ -163,20 +100,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "First Murderer"
-      performer: "Martin Kingsley"
-      person_id: "75290"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Lady Anne"
-      performer: "Maureen Stapleton"
-      person_id: "77092"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Edward (King Edward IV)"
       performer: "Norman Roland"
       person_id: "85482"
@@ -191,13 +114,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Performer"
-      performer: "Peter Harris"
-      person_id: "89211"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Lord Rivers"
       performer: "Philip Huston"
       person_id: "89749"
@@ -205,44 +121,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Performer"
-      performer: "Robert Lansing"
-      person_id: "94387"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Robinson Stone"
-      person_id: "95208"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Sandy Campbell"
-      person_id: "98533"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "George (Duke of Clarence)"
       performer: "Staats Cotsworth"
       person_id: "100737"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Stanley Carlson"
-      person_id: "100851"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Tom Tryon"
-      person_id: "105652"
       billing: null
       start: null
       end: null
@@ -257,20 +138,6 @@ people:
     - character: "Dutchess of York"
       performer: "Viola Roache"
       person_id: "107596"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Wallace Widdecombe"
-      person_id: "108855"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Will Davis"
-      person_id: "109943"
       billing: null
       start: null
       end: null
@@ -823,12 +690,10 @@ No pre-Broadway engagement recorded.
 | Edward, Prince of Wales | John Connoughton |
 | First Citizen; Citizens, Soldiers, Monks, Priests, Nobles, etc. | Stanley Carlson |
 | First Messenger | Peter Harris |
-| First Murderer | Martin Kingsley |
 | First Murderer; CItizens, Soldiers, Monks, Priests, Nobles, etc. | Martin Kingsley |
 | George (Duke of Clarence) | Staats Cotsworth |
 | George, Duke of Clarence | Staats Cotsworth |
 | Henry, Earl of Richmond | Douglass Watson |
-| Lady Anne | Maureen Stapleton |
 | Lady Anne (Daughter-in-law of Henry VI) | Maureen Stapleton |
 | Lord Grey; Citizens, Soldiers, Monks, Priests, Nobles, etc. | Bert Whitley |
 | Lord Hastings | William Post |
@@ -836,22 +701,6 @@ No pre-Broadway engagement recorded.
 | Lord Rivers | Philip Huston |
 | Lord Stanley | John Straub |
 | Marquis of Dorset | Robert Lansing |
-| Performer | Stanley Carlson |
-| Performer | Tom Tryon |
-| Performer | Wallace Widdecombe |
-| Performer | Will Davis |
-| Performer | Bill Butler |
-| Performer | Dehl Berti |
-| Performer | G Wood |
-| Performer | Jack Fletcher |
-| Performer | James Arenton |
-| Performer | John Straub |
-| Performer | Peter Harris |
-| Performer | Benedict MacQuarrie |
-| Performer | Robert Lansing |
-| Performer | Robinson Stone |
-| Performer | Sandy Campbell |
-| Queen Elizabeth | Jessie Royce Landis |
 | Queen Elizabeth (Wife of Edward IV) | Jessie Royce Landis |
 | Queen Margaret | Florence Reed |
 | Richard III | José Ferrer |
@@ -860,7 +709,6 @@ No pre-Broadway engagement recorded.
 | Richard, Son of Edward IV | Charles Taylor |
 | Second Citizen; CItizens, Soldiers, Monks, Priests, Nobles, etc. | Jack Fletcher |
 | Second Messenger | Richard Cowdery |
-| Second Murderer | Jack Bittner |
 | Second Murderer; Citizens, Soldiers, Monks, Priests, Nobles, etc. | Jack Bittner |
 | Sir James Blunt; A Scrivener; Citizens, Soldiers, Monks, Priests, Nobles, etc. | Bill Butler |
 | Sir James Tyrell | Kendall Clark |

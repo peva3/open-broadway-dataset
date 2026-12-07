@@ -30,37 +30,9 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Performer"
-      performer: "Al Baron"
-      person_id: "1535"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Al Gordon's Dogs"
-      person_id: "1588"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dancing Ensemble"
-      performer: "Anthony Albert"
-      person_id: "6113"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Singing Ensemble"
       performer: "Armonce Wilkins"
       person_id: "6668"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Arthur Kay"
-      person_id: "7105"
       billing: null
       start: null
       end: null
@@ -114,13 +86,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Daniel"
-      performer: "Charles Senna"
-      person_id: "16972"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Singing Ensemble"
       performer: "Constance Carr"
       person_id: "19537"
@@ -152,13 +117,6 @@ people:
     - character: "Dancing Ensemble"
       performer: "Dorothy Bird"
       person_id: "24881"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Ed Wynn"
-      person_id: "26649"
       billing: null
       start: null
       end: null
@@ -212,13 +170,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "First Tough"
-      performer: "Franklyn Fox"
-      person_id: "36218"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Gracie"
       performer: "Gracie Reilly"
       person_id: "41744"
@@ -254,13 +205,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Performer"
-      performer: "Jack Whiting"
-      person_id: "50748"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Dancing Ensemble"
       performer: "Jo Raskin"
       person_id: "55775"
@@ -289,20 +233,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Performer"
-      performer: "June Clyde"
-      person_id: "61397"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Leo Chalzel"
-      person_id: "66048"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Specialty Act"
       performer: "Leon Polinsky"
       person_id: "66258"
@@ -313,13 +243,6 @@ people:
     - character: "Dancing Ensemble"
       performer: "Louise de Forrest"
       person_id: "69669"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Marcel Rousseau"
-      person_id: "72090"
       billing: null
       start: null
       end: null
@@ -373,13 +296,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Department Head"
-      performer: "Mickey Moore"
-      person_id: "79495"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Principal Dancer"
       performer: "Paul Haakon"
       person_id: "87662"
@@ -408,23 +324,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "A Spy"
-      performer: "Ralph Blane"
-      person_id: "91008"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Dancing Ensemble"
       performer: "Rita Horgan"
       person_id: "93486"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Robert Shafer"
-      person_id: "94797"
       billing: null
       start: null
       end: null
@@ -439,13 +341,6 @@ people:
     - character: "Principal Dancer"
       performer: "Ruthanna Boris"
       person_id: "97503"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dancing Ensemble"
-      performer: "Sid Salzer"
-      person_id: "100041"
       billing: null
       start: null
       end: null
@@ -481,13 +376,6 @@ people:
     - character: "Singing Ensemble"
       performer: "Virginia Vonne"
       person_id: "108059"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Vivian Vance"
-      person_id: "108214"
       billing: null
       start: null
       end: null
@@ -896,7 +784,6 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| A Spy | Ralph Blane |
 | A Spy; Singing Ensemble | Ralph Blane |
 | Admiral Sir Basil Entwhistle; First Tough | Franklyn Fox |
 | Annabel Lewis | June Clyde |
@@ -905,7 +792,6 @@ No pre-Broadway engagement recorded.
 | Breezy Cunningham | Roy Roberts |
 | Chuckles | Ed Wynn |
 | Comrade Popikoff | Don Popikoff |
-| Dancing Ensemble | Sid Salzer |
 | Dancing Ensemble | Virginia Smith |
 | Dancing Ensemble | William Hawley |
 | Dancing Ensemble | Bill Pillick |
@@ -919,7 +805,6 @@ No pre-Broadway engagement recorded.
 | Dancing Ensemble | Jo Raskin |
 | Dancing Ensemble | Joanna Allen |
 | Dancing Ensemble | Joel Friend |
-| Dancing Ensemble | Anthony Albert |
 | Dancing Ensemble | Louise de Forrest |
 | Dancing Ensemble | Margorie Baglin |
 | Dancing Ensemble | Marie Vanneman |
@@ -934,10 +819,7 @@ No pre-Broadway engagement recorded.
 | Dancing Ensemble; Department Head | Sid Salzer |
 | Dancing Ensemble; Department Head | Anthony Albert |
 | Dancing Ensemble; Department Head | Mickey Moore |
-| Daniel | Charles Senna |
 | Daniel; Generalissimo Di Gregorio | Charles Senna |
-| Department Head | Mickey Moore |
-| First Tough | Franklyn Fox |
 | Gracie | Gracie Reilly |
 | Herr Zingaroff; The Mayor | Leo Chalzel |
 | Little Girl | Carol Louise Wanderman |
@@ -945,18 +827,8 @@ No pre-Broadway engagement recorded.
 | Marechal DuVal | Marcel Rousseau |
 | Marshall Dinkelspiel; The Voice of Conscience | Arthur Kay |
 | Mr. Harriman | Will Ferry |
-| Performer | Vivian Vance |
-| Performer | Al Baron |
-| Performer | Al Gordon's Dogs |
 | Performer | Detmar Poppen |
-| Performer | Ed Wynn |
 | Performer | Five Reillys |
-| Performer | Jack Whiting |
-| Performer | June Clyde |
-| Performer | Leo Chalzel |
-| Performer | Arthur Kay |
-| Performer | Marcel Rousseau |
-| Performer | Robert Shafer |
 | Principal Dancer | Paul Haakon |
 | Principal Dancer | Ruthanna Boris |
 | Producer | Messrs Shubert |

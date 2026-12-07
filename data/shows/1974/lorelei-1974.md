@@ -30,37 +30,9 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Ensemble"
-      performer: "Aniko Farrell"
-      person_id: "5068"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "George"
-      performer: "Bob Daley"
-      person_id: "11970"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Robert Lemanteur"
       performer: "Bob Fitch"
       person_id: "11987"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Brandon Maggart"
-      person_id: "12662"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Lobster"
-      performer: "Brenda Holmes"
-      person_id: "12718"
       billing: null
       start: null
       end: null
@@ -72,13 +44,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Dessert"
-      performer: "Carol Channing"
-      person_id: "14687"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Mr. Esmond"
       performer: "David Neuman"
       person_id: "22097"
@@ -86,23 +51,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Performer"
-      performer: "Dody Goodman"
-      person_id: "23706"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble"
       performer: "Don Swanson"
       person_id: "24117"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Gina Ramsel"
-      person_id: "40599"
       billing: null
       start: null
       end: null
@@ -117,13 +68,6 @@ people:
     - character: "Louis Lemanteur"
       performer: "Ian Tucker"
       person_id: "47963"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Ian Tucker"
-      person_id: "47964"
       billing: null
       start: null
       end: null
@@ -145,13 +89,6 @@ people:
     - character: "Ensemble"
       performer: "Jeff Richards"
       person_id: "54216"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Zizi"
-      performer: "JoEla Flood"
-      person_id: "55802"
       billing: null
       start: null
       end: null
@@ -184,37 +121,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Bridesmaid"
-      performer: "Linda McClure"
-      person_id: "67794"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble"
       performer: "Marian Haraldson"
       person_id: "73208"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Salade"
-      performer: "Marie Halton"
-      person_id: "73501"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Peter Palmer"
-      person_id: "89372"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Bartender"
-      performer: "Raymond Cox"
-      person_id: "91690"
       billing: null
       start: null
       end: null
@@ -226,37 +135,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Performer"
-      performer: "Robert Fitch"
-      person_id: "94102"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Robert Riker"
-      person_id: "94736"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble"
       performer: "Roxanna White"
       person_id: "96462"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Simone Duval"
-      performer: "Sherrill Harper"
-      person_id: "99809"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Steve Short"
-      person_id: "101593"
       billing: null
       start: null
       end: null
@@ -268,23 +149,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Performer"
-      performer: "Tamara Long"
-      person_id: "102991"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble"
       performer: "Wayne Mattson"
       person_id: "109610"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Maitre D'"
-      performer: "Willard Beckham"
-      person_id: "110079"
       billing: null
       start: null
       end: null
@@ -982,31 +849,24 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Announcer; Bartender; Ensemble; Pierre | Raymond Cox |
-| Bartender | Raymond Cox |
-| Bridesmaid | Linda McClure |
 | Bridesmaid; Caviar; Ensemble | Linda McClure |
 | Bridesmaid; Ensemble; Pheasant | Aniko Farrell |
 | Bridesmaid; Ensemble; Salade | Marie Halton |
 | Bridesmaid; Ensemble; Simone Duval | Sherrill Harper |
 | Charles; Ensemble; Master of Ceremonies | Robert Riker |
-| Dessert | Carol Channing |
 | Dessert; Lorelei Lee | Carol Channing |
 | Dorothy Shaw | Tamara Long |
 | Engineer; Ensemble; George | Bob Daley |
-| Ensemble | Steve Short |
 | Ensemble | Susan Ohman |
 | Ensemble | Wayne Mattson |
 | Ensemble | Don Swanson |
-| Ensemble | Gina Ramsel |
 | Ensemble | Gregg Harlan |
-| Ensemble | Aniko Farrell |
 | Ensemble | Jeff Richards |
 | Ensemble | Jonathan Miele |
 | Ensemble | Linda Lee MacArthur |
 | Ensemble | Marian Haraldson |
 | Ensemble | Richard Schneider |
 | Ensemble | Rick Schneider |
-| Ensemble | Robert Riker |
 | Ensemble | Roxanna White |
 | Ensemble; Fifi | Gina Ramsel |
 | Ensemble; Frank; Gendarme | Steve Short |
@@ -1015,29 +875,17 @@ No pre-Broadway engagement recorded.
 | Ensemble; Maitre D' | Willard Beckham |
 | Ensemble; Robert Lemanteur | Robert Fitch |
 | Ensemble; Zizi | JoEla Flood |
-| George | Bob Daley |
 | Gus Esmond | Peter Palmer |
 | Henry Spofford | Lee Roy Reams |
 | Josephus Gage | Brandon Maggart |
 | Lady Phyllis Beekman | Jean Bruno |
-| Lobster | Brenda Holmes |
 | Lord Francis Beekman | Jack Fletcher |
 | Louis Lemanteur | Ian Tucker |
-| Maitre D' | Willard Beckham |
 | Mr. Esmond | David Neuman |
 | Mrs. Ella Spofford | Dody Goodman |
-| Performer | Tamara Long |
-| Performer | Brandon Maggart |
 | Performer | Brooks Morton |
-| Performer | Dody Goodman |
-| Performer | Ian Tucker |
 | Performer | John Mineo |
-| Performer | Peter Palmer |
-| Performer | Robert Fitch |
 | Robert Lemanteur | Bob Fitch |
-| Salade | Marie Halton |
-| Simone Duval | Sherrill Harper |
-| Zizi | JoEla Flood |
 
 Roles are alphabetical; the source does not preserve billing order.
 

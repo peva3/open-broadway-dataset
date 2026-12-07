@@ -72,23 +72,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "One of the Voices"
-      performer: "Douglass Montgomery"
-      person_id: "25771"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Mephistopheles"
       performer: "Dudley Digges"
       person_id: "25879"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "A Young Peasant"
-      performer: "Edward Hogan"
-      person_id: "27976"
       billing: null
       start: null
       end: null
@@ -163,13 +149,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Altmeyer"
-      performer: "Herbert Biberman"
-      person_id: "46530"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "One of the Voices"
       performer: "Herbert J Biberman"
       person_id: "46633"
@@ -205,13 +184,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Voice of the Earth Spirit"
-      performer: "Martin Wolfson"
-      person_id: "75392"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble"
       performer: "Mary Ellen Vorse"
       person_id: "75745"
@@ -243,13 +215,6 @@ people:
     - character: "Ensemble"
       performer: "Nettie Kittridge"
       person_id: "84448"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Voice of the Ignis Fatuus"
-      performer: "Rita Vale"
-      person_id: "93549"
       billing: null
       start: null
       end: null
@@ -461,8 +426,6 @@ No pre-Broadway engagement recorded.
 | A Student | William Challee |
 | A Young Peasant | William T Hayes |
 | A Young Peasant | William T Hays |
-| A Young Peasant | Edward Hogan |
-| Altmeyer | Herbert Biberman |
 | Altmeyer; One of the Voices | Herbert Biberman |
 | Brander; Voice of the Earth Spirit; One of the Voices | Martin Wolfson |
 | Elizabeth | Anna Kostant |
@@ -491,15 +454,12 @@ No pre-Broadway engagement recorded.
 | Margaret | Helen Chandler |
 | Martha | Helen Westley |
 | Mephistopheles | Dudley Digges |
-| One of the Voices | Douglass Montgomery |
 | One of the Voices | Herbert J Biberman |
 | One of the Voices | Maurice Cass |
 | She-Ape | Christine Putnam |
 | Siebel | Stanley G Wood |
 | The Witch | Gale Sondergaard |
 | Valentine; One of the Voices | Douglass Montgomery |
-| Voice of the Earth Spirit | Martin Wolfson |
-| Voice of the Ignis Fatuus | Rita Vale |
 | Wagner | Walter Vonnegut |
 
 Roles are alphabetical; the source does not preserve billing order.

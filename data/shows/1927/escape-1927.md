@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "The Man in Plus Fours"
-      performer: "Alan Trotter"
-      person_id: "1946"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "The Parson"
       performer: "Austin Trevor"
       person_id: "7804"
@@ -47,20 +40,6 @@ people:
     - character: "The Maid"
       performer: "Cyrena Smith"
       person_id: "20248"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "The Plain Clothes Man"
-      performer: "Edgar B Kent"
-      person_id: "26876"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "The Other Policeman"
-      performer: "F Cecil Butler"
-      person_id: "33159"
       billing: null
       start: null
       end: null
@@ -89,13 +68,6 @@ people:
     - character: "The Shopkeeper"
       performer: "J P Wilson"
       person_id: "49675"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "The Farmer"
-      performer: "Laurence Hanray"
-      person_id: "65122"
       billing: null
       start: null
       end: null
@@ -131,13 +103,6 @@ people:
     - character: "SIster of Shopkeeper"
       performer: "Ruth Vivian"
       person_id: "97464"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "The Captain"
-      performer: "St Clair Bayfield"
-      person_id: "100724"
       billing: null
       start: null
       end: null
@@ -325,19 +290,14 @@ No pre-Broadway engagement recorded.
 | Miss Grace | Lois Heatherley |
 | SIster of Shopkeeper | Ruth Vivian |
 | The Bellringer; The Man in Plus Fours | Alan Trotter |
-| The Captain | St Clair Bayfield |
 | The Captain; The Laborer | St Clair Bayfield |
 | The Dartmoor Constable; The Other Warder; The Plain Clothes Man | Edgar B Kent |
-| The Farmer | Laurence Hanray |
 | The Farmer; The Fellow Convict; The Old Gentleman | Laurence Hanray |
 | The Girl of the Town | Henrietta Goodwin |
 | The Little Girl | Geraldine Kay |
 | The Maid | Cyrena Smith |
-| The Man in Plus Fours | Alan Trotter |
 | The Other Laborer; The Other Policeman | F Cecil Butler |
-| The Other Policeman | F Cecil Butler |
 | The Parson | Austin Trevor |
-| The Plain Clothes Man | Edgar B Kent |
 | The Policeman; The Warder | A. B. I. Imeson |
 | The Shingled Lady | Frieda Inescort |
 | The Shopkeeper | J P Wilson |

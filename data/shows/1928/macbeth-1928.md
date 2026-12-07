@@ -100,13 +100,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Young Seyward"
-      performer: "Burford Hampden"
-      person_id: "13489"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble"
       performer: "Carl Lange"
       person_id: "14324"
@@ -131,13 +124,6 @@ people:
     - character: "Ensemble"
       performer: "Dana Suesse"
       person_id: "20818"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Siward"
-      performer: "Douglas Ross"
-      person_id: "25741"
       billing: null
       start: null
       end: null
@@ -180,13 +166,6 @@ people:
     - character: "Ensemble"
       performer: "Evelyn Ball"
       person_id: "32804"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Second Apparition"
-      performer: "Evelyn Ross"
-      person_id: "32994"
       billing: null
       start: null
       end: null
@@ -247,13 +226,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Fleance"
-      performer: "Gloria Kelly"
-      person_id: "41087"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Seton"
       performer: "Harold Hartsell"
       person_id: "43303"
@@ -289,13 +261,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "First Witch"
-      performer: "Leonard Mudie"
-      person_id: "66423"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Old Man"
       performer: "Leopold Lane"
       person_id: "66565"
@@ -320,13 +285,6 @@ people:
     - character: "Third Apparition"
       performer: "Mary Rose"
       person_id: "76228"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Moliclare Oliphant"
-      person_id: "81484"
       billing: null
       start: null
       end: null
@@ -411,13 +369,6 @@ people:
     - character: "Ensemble"
       performer: "Tod Nurmi"
       person_id: "105209"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Tom Rutherfurd"
-      person_id: "105595"
       billing: null
       start: null
       end: null
@@ -667,7 +618,6 @@ No pre-Broadway engagement recorded.
 | Donalbain; Ensemble | Moliclare Oliphant |
 | Duncan; Siward | Douglas Ross |
 | Ensemble | Tod Nurmi |
-| Ensemble | Tom Rutherfurd |
 | Ensemble | Tully Millet |
 | Ensemble | Virginia Murray |
 | Ensemble | Carl Lange |
@@ -689,7 +639,6 @@ No pre-Broadway engagement recorded.
 | Ensemble | Larry Powell |
 | Ensemble | Marjorie Manning |
 | Ensemble | Baker Wynne |
-| Ensemble | Moliclare Oliphant |
 | Ensemble | Myer Berman |
 | Ensemble | Nancy Kelly |
 | Ensemble | Nina Chilton |
@@ -701,9 +650,7 @@ No pre-Broadway engagement recorded.
 | First Apparition | Clayton Fielding |
 | First Messenger; Ensemble | Tom Rutherfurd |
 | First Murderer | Bernard Savage |
-| First Witch | Leonard Mudie |
 | First Witch; Lennox | Leonard Mudie |
-| Fleance | Gloria Kelly |
 | Fleance; Third Apparition | Gloria Kelly |
 | Gentlewoman | Olive Oliver |
 | Lady Macbeth | Florence Reed |
@@ -716,17 +663,14 @@ No pre-Broadway engagement recorded.
 | Porter | Percival Vivian |
 | Ross | William Probert Carleton |
 | Scottish Doctor | Stephen Parker |
-| Second Apparition | Evelyn Ross |
 | Second Apparition; Singer | Evelyn Ross |
 | Second Messenger | Frank Raymond |
 | Second Murderer | Harold Thomas |
 | Second Witch | Gerald Lindgard |
 | Seton | Harold Hartsell |
-| Siward | Douglas Ross |
 | Third Apparition | Mary Rose |
 | Third Witch | Arthur Barry |
 | Unnamed role | Tom Manning |
-| Young Seyward | Burford Hampden |
 | Young Seyward; Malcolm | Burford Hampden |
 
 Roles are alphabetical; the source does not preserve billing order.

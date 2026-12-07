@@ -226,13 +226,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Townsperson"
-      performer: "James Martindale"
-      person_id: "51871"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Heavenly Friend"
       performer: "Jay Velie"
       person_id: "53364"
@@ -275,13 +268,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Arminy Livermore"
-      performer: "Marilyn Bladd"
-      person_id: "73811"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Dancer"
       performer: "Mark Ward"
       person_id: "74834"
@@ -292,13 +278,6 @@ people:
     - character: "Dancer"
       performer: "Mark West"
       person_id: "74838"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "June Girl"
-      performer: "Mavis Ray"
-      person_id: "77282"
       billing: null
       start: null
       end: null
@@ -324,13 +303,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Carnival Boy"
-      performer: "Robert Pagent"
-      person_id: "94634"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Townsperson"
       performer: "Roland Miles"
       person_id: "95509"
@@ -352,13 +324,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "1st Policeman"
-      performer: "Russell Goodwin"
-      person_id: "96950"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Townsperson"
       performer: "Sheila Mathews"
       person_id: "99645"
@@ -369,13 +334,6 @@ people:
     - character: "David Bascombe"
       performer: "Stanley Carlson"
       person_id: "100851"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Townsperson"
-      performer: "William W Reynolds"
-      person_id: "111654"
       billing: null
       start: null
       end: null
@@ -636,16 +594,13 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| 1st Policeman | Russell Goodwin |
 | 1st Policeman; Principal; Townsperson | Russell Goodwin |
 | 2nd Policeman; Townsperson | William W Reynolds |
-| Arminy Livermore | Marilyn Bladd |
 | Arminy Livermore; Townsperson | Marilyn Bladd |
 | Billy Bigelow | "ii" Chris Robinson |
 | Billy Bigelow | Chris Robinson |
 | Boatswain; Carnival Boy | Robert Pagent |
 | Captain | Boris Aplon |
-| Carnival Boy | Robert Pagent |
 | Carrie Pipperidge | Barbara Cook |
 | Dancer | Dick Rogers |
 | Dancer | Don Little |
@@ -672,13 +627,11 @@ No pre-Broadway engagement recorded.
 | Heavenly Friend | Jay Velie |
 | Jigger Craigin | John Conte |
 | Julie Jordan | Jo Sullivan |
-| June Girl | Mavis Ray |
 | Louise | Bambi Linn |
 | Mrs. Mullin | Winifred Heidt |
 | Nettie Fowler | Jean Handzlik |
 | Starkeeper | Daniel Reed |
 | Townsperson | Adele Newton |
-| Townsperson | William W Reynolds |
 | Townsperson | Charles Kuestner |
 | Townsperson | Christopher Snell |
 | Townsperson | Claudia Crawford |
@@ -687,7 +640,6 @@ No pre-Broadway engagement recorded.
 | Townsperson | Ellen Gleason |
 | Townsperson | Gloria Sacks |
 | Townsperson | Greta Thormsen |
-| Townsperson | James Martindale |
 | Townsperson | Joseph Tanner |
 | Townsperson | Lila Caputo |
 | Townsperson | Barbara Ford |

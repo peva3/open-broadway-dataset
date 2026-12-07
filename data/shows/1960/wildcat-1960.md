@@ -37,13 +37,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Luke"
-      performer: "Anthony Saverino"
-      person_id: "6260"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Dancer"
       performer: "Barbara Beck"
       person_id: "8130"
@@ -54,13 +47,6 @@ people:
     - character: "Corky"
       performer: "Bill Linton"
       person_id: "11193"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dancer"
-      performer: "Bill Richards"
-      person_id: "11253"
       billing: null
       start: null
       end: null
@@ -170,13 +156,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Barney"
-      performer: "Ken Ayers"
-      person_id: "63134"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Singer"
       performer: "Lee Green"
       person_id: "65620"
@@ -194,13 +173,6 @@ people:
     - character: "Wildcat Jackson"
       performer: "Lucille Ball"
       person_id: "69844"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Inez"
-      performer: "Marsha Wagner"
-      person_id: "74961"
       billing: null
       start: null
       end: null
@@ -271,13 +243,6 @@ people:
     - character: "Singer"
       performer: "Virginia Oswald"
       person_id: "107986"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Blonde"
-      performer: "Wendy Nickerson"
-      person_id: "109702"
       billing: null
       start: null
       end: null
@@ -705,16 +670,13 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| Barney | Ken Ayers |
 | Barney; Singer | Ken Ayers |
-| Blonde | Wendy Nickerson |
 | Blonde; Dancer | Wendy Nickerson |
 | Cisco | Al Lanti |
 | Corky | William Linton |
 | Corky | Bill Linton |
 | Countess Emily O'Brien | Edith King |
 | Dancer | Valerie Harper |
-| Dancer | Bill Richards |
 | Dancer | Adriane Rogers |
 | Dancer | Frank Pietri |
 | Dancer | Gerald Teijelo |
@@ -730,10 +692,8 @@ No pre-Broadway engagement recorded.
 | Dancer; Inez | Marsha Wagner |
 | Dancer; Postman | Bill Richards |
 | Hank | Clifford David |
-| Inez | Marsha Wagner |
 | Jane Jackson | Paula Stewart |
 | Joe Dynamite | Keith Andes |
-| Luke | Anthony Saverino |
 | Luke; Singer | Anthony Saverino |
 | Matt | Charles Braswell |
 | Miguel | H F Green |

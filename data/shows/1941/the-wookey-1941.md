@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "First Boy"
-      performer: "Allen Shaw"
-      person_id: "3815"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Mr. Archibald"
       performer: "Byron Russell"
       person_id: "13654"
@@ -82,13 +75,6 @@ people:
     - character: "Ernie Wookey"
       performer: "George Sturgeon"
       person_id: "39450"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Subaltern"
-      performer: "Gilbert Russell"
-      person_id: "40500"
       billing: null
       start: null
       end: null
@@ -409,7 +395,6 @@ No pre-Broadway engagement recorded.
 | Cousin Hector | Victor Beecroft |
 | Dr. Lewishohn | Everett Ripley |
 | Ernie Wookey | George Sturgeon |
-| First Boy | Allen Shaw |
 | First Boy; German Radio Announcer; Messenger | Allen Shaw |
 | First Girl | Grace Collins |
 | First-Aid Man | Harry Sothern |
@@ -423,7 +408,6 @@ No pre-Broadway engagement recorded.
 | Rory McSwiggin | Horace McNally |
 | Second Boy; Subaltern | Gilbert Russell |
 | Second Girl | Cora Smith |
-| Subaltern | Gilbert Russell |
 | The Curate | Sean Dillon |
 | The Vack Lady | Olive Reeves Smith |
 | Third Boy | John Moore |

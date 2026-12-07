@@ -44,20 +44,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Gorilla"
-      performer: "Andrea Goss"
-      person_id: "4579"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Herman"
-      performer: "Benjamin Eakeley"
-      person_id: "9387"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Clifford Bradshaw"
       performer: "Bill Heck"
       person_id: "11150"
@@ -107,23 +93,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble"
-      performer: "Jane Pfitsch"
-      person_id: "52718"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Texas"
       performer: "Jessica Pariseau"
       person_id: "55190"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Lulu"
-      performer: "Kaleigh Cronin"
-      person_id: "61712"
       billing: null
       start: null
       end: null
@@ -138,13 +110,6 @@ people:
     - character: "Helga"
       performer: "Kristin Olness"
       person_id: "64165"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Bobby"
-      performer: "Leeds Hill"
-      person_id: "65776"
       billing: null
       start: null
       end: null
@@ -1440,13 +1405,11 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| Bobby | Leeds Hill |
 | Bobby; Two Ladies Dancer | Leeds Hill |
 | Boy Soprano (recording) | Alex Bowen |
 | Clifford Bradshaw | Bill Heck |
 | Emcee | Alan Cumming |
 | Ensemble | Will Carlyon |
-| Ensemble | Jane Pfitsch |
 | Ernst Ludwig | Aaron Krohn |
 | Fraulein Kost | Gayle Rankin |
 | Fraulein Kost | Hani Furstenberg |
@@ -1454,14 +1417,11 @@ No pre-Broadway engagement recorded.
 | Frenchie; Gorilla | Andrea Goss |
 | Fräulein Kost; Fritzie | Gayle Rankin |
 | Fräulein Schneider | Linda Emond |
-| Gorilla | Andrea Goss |
 | Hans | Evan Siegel |
 | Hans; Rudy | Evan D. Siegel |
 | Helga | Kristin Olness |
-| Herman | Benjamin Eakeley |
 | Herman; Customs Officer; Max | Benjamin Eakeley |
 | Herr Schultz | Danny Burstein |
-| Lulu | Kaleigh Cronin |
 | Lulu; Two Ladies Dancer | Kaleigh Cronin |
 | Performer | Caleb Damschroder |
 | Performer | Kelly Paredes |

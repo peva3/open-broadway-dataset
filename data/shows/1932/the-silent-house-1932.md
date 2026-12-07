@@ -79,13 +79,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Unnamed role"
-      performer: "Louis Tanno"
-      person_id: "69281"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "H'wang"
       performer: "Raymond O'Brien"
       person_id: "91772"
@@ -268,7 +261,6 @@ No pre-Broadway engagement recorded.
 | Philip Barty | Stephen Ker Appleby |
 | Señor Leon Peroda | Louis Tanno |
 | T'mala | Jane Bramley |
-| Unnamed role | Louis Tanno |
 
 Roles are alphabetical; the source does not preserve billing order.
 

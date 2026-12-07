@@ -93,13 +93,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Jake Apperson"
-      performer: "Lionel Ferrend"
-      person_id: "67905"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Pete"
       performer: "Lionel Stander"
       person_id: "67936"
@@ -110,13 +103,6 @@ people:
     - character: "Nell"
       performer: "Nellie Gray"
       person_id: "84292"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Gil"
-      performer: "Samuel Schneider"
-      person_id: "98417"
       billing: null
       start: null
       end: null
@@ -257,9 +243,7 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | A Voice | Doris E Troutman |
 | District Attorney | Edmund Forde |
-| Gil | Samuel Schneider |
 | Gil; One Lung | Samuel Schneider |
-| Jake Apperson | Lionel Ferrend |
 | Jake Apperson; The Bailiff | Lionel Ferrend |
 | Jerry | Douglas B Krantzor |
 | Jerry | Douglas Krantzor |

@@ -59,13 +59,6 @@ people:
       end: null
       note: null
     - character: "Singing Ensemble"
-      performer: "Betty Fadden"
-      person_id: "10581"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Singing Ensemble"
       performer: "Betty Galavan"
       person_id: "10598"
       billing: null
@@ -80,13 +73,6 @@ people:
       end: null
       note: null
     - character: "Singing Ensemble"
-      performer: "Calvin Swihart"
-      person_id: "14025"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Singing Ensemble"
       performer: "Carol Johnston"
       person_id: "14747"
       billing: null
@@ -96,13 +82,6 @@ people:
     - character: "Gaston"
       performer: "Charles Collins"
       person_id: "16101"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Singing Ensemble"
-      performer: "Charlotte Christman"
-      person_id: "17278"
       billing: null
       start: null
       end: null
@@ -124,13 +103,6 @@ people:
     - character: "Girl of the Ballet"
       performer: "Donna Birock"
       person_id: "24431"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Girl of the Ballet"
-      performer: "Dorothy Bauer"
-      person_id: "24859"
       billing: null
       start: null
       end: null
@@ -166,13 +138,6 @@ people:
     - character: "Singing Ensemble"
       performer: "Eleanor Winter"
       person_id: "29201"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Singing Ensemble"
-      performer: "Elton Howard"
-      person_id: "30466"
       billing: null
       start: null
       end: null
@@ -213,13 +178,6 @@ people:
       end: null
       note: null
     - character: "Singing Ensemble"
-      performer: "Hope O'Brady"
-      person_id: "47252"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Singing Ensemble"
       performer: "Jack Garland"
       person_id: "50262"
       billing: null
@@ -247,13 +205,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Yvette"
-      performer: "Joan Johnston"
-      person_id: "55940"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Girl of the Ballet"
       performer: "June Fitzpatrick"
       person_id: "61422"
@@ -268,13 +219,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Bill-Poster"
-      performer: "Leland Ledford"
-      person_id: "65887"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Singing Ensemble"
       performer: "Lloyd R Bell"
       person_id: "68258"
@@ -282,23 +226,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Lena"
-      performer: "Lois Potter"
-      person_id: "68374"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Singing Ensemble"
       performer: "Lynn Alden"
       person_id: "70401"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Singing Ensemble"
-      performer: "Mardi Bayne"
-      person_id: "72247"
       billing: null
       start: null
       end: null
@@ -317,37 +247,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Performer"
-      performer: "Michael O'Shea"
-      person_id: "79027"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Girl of the Ballet"
-      performer: "Mildred Ann Mauldin"
-      person_id: "79699"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Suzette"
-      performer: "Nony Franklin"
-      person_id: "85168"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Madame La Fleur"
       performer: "Odette Myrtil"
       person_id: "85672"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ballet Soloist"
-      performer: "Patricia Sims"
-      person_id: "87114"
       billing: null
       start: null
       end: null
@@ -362,13 +264,6 @@ people:
     - character: "Singing Ensemble"
       performer: "Pete Civello"
       person_id: "88968"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Singing Ensemble"
-      performer: "Phyllis Bateman"
-      person_id: "90007"
       billing: null
       start: null
       end: null
@@ -390,13 +285,6 @@ people:
     - character: "Singing Ensemble"
       performer: "Tom Decker"
       person_id: "105351"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ballet Soloist"
-      performer: "Wally Mohr"
-      person_id: "108879"
       billing: null
       start: null
       end: null
@@ -821,14 +709,11 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | A Sailor | Thomas Spengler |
 | A Sailor; Singing Ensemble | Calvin Swihart |
-| Ballet Soloist | Wally Mohr |
-| Ballet Soloist | Patricia Sims |
 | Ballet Soloist; Girl of the Ballet | Dorothy Bauer |
 | Ballet Soloist; Girl of the Ballet | Mildred Ann Mauldin |
 | Ballet Soloist; Girl of the Ballet | Patricia Sims |
 | Ballet Soloist; Singing Ensemble | Wally Mohr |
 | Ballet Soloist; Singing Ensemble | Elton Howard |
-| Bill-Poster | Leland Ledford |
 | Bill-Poster | Tom Halligan |
 | Bill-Poster; Singing Ensemble | Leland Ledford |
 | Con Kidder; Performer | Michael O'Shea |
@@ -840,14 +725,12 @@ No pre-Broadway engagement recorded.
 | Gaston | Charles Collins |
 | Georgette; Singing Ensemble | Phyllis Bateman |
 | Girl of the Ballet | Donna Birock |
-| Girl of the Ballet | Dorothy Bauer |
 | Girl of the Ballet | Elaine Corbett |
 | Girl of the Ballet | Gloria DeWerd |
 | Girl of the Ballet | Jackie Lindberg |
 | Girl of the Ballet | Jacqueline Ellis |
 | Girl of the Ballet | Joan Hansen |
 | Girl of the Ballet | June Fitzpatrick |
-| Girl of the Ballet | Mildred Ann Mauldin |
 | Girl of the Ballet | Barbara Hallstone |
 | Girl of the Ballet | Barbara Penland |
 | Girl of the Ballet | Shirley Glickman |
@@ -858,44 +741,33 @@ No pre-Broadway engagement recorded.
 | Juliana | Martha Errolle |
 | Juliana | Lorna Byron |
 | Kid Conner | Eddie Foy Jr. |
-| Lena | Lois Potter |
 | Lena; Singing Ensemble | Lois Potter |
 | Lucette | Patricia Gardner |
 | Lucette; Singing Ensemble | Charlotte Christman |
 | Madame La Fleur | Odette Myrtil |
 | Nanette; Singing Ensemble | Jacqueline Ellis |
 | Pennyfeather | Billy Griffith |
-| Performer | Michael O'Shea |
 | Singing Ensemble | Betty Bursher |
 | Singing Ensemble | Tom Decker |
-| Singing Ensemble | Betty Fadden |
 | Singing Ensemble | Betty Galavan |
-| Singing Ensemble | Calvin Swihart |
 | Singing Ensemble | Carol Johnston |
-| Singing Ensemble | Charlotte Christman |
 | Singing Ensemble | David Lee |
 | Singing Ensemble | "ii" David Lee |
 | Singing Ensemble | Eleanor Winter |
-| Singing Ensemble | Elton Howard |
-| Singing Ensemble | Hope O'Brady |
 | Singing Ensemble | Jack Garland |
 | Singing Ensemble | John Michael King |
 | Singing Ensemble | Kenneth Davies |
 | Singing Ensemble | Lloyd R Bell |
 | Singing Ensemble | Lynn Alden |
-| Singing Ensemble | Mardi Bayne |
 | Singing Ensemble | Michael King |
 | Singing Ensemble | Patsy Tongstrom |
 | Singing Ensemble | Pete Civello |
-| Singing Ensemble | Phyllis Bateman |
-| Suzette | Nony Franklin |
 | Suzette; Singing Ensemble | Nony Franklin |
 | The Govenor | Edward Dew |
 | The Governor | Edward Dew |
 | Tina | Dorothy Stone |
 | Town Crier | Erle Waltman |
 | Willem | Hal Price |
-| Yvette | Joan Johnston |
 | Yvette; Singing Ensemble | Joan Johnston |
 
 Roles are alphabetical; the source does not preserve billing order.

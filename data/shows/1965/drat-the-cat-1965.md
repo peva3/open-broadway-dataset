@@ -31,13 +31,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Minister"
-      performer: "Al Lanti"
-      person_id: "1623"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Mayor"
       performer: "Alfred Spindleman"
       person_id: "3058"
@@ -115,13 +108,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Van Guilder's Butler"
-      performer: "Harry Naughton"
-      person_id: "44266"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Patrolman"
       performer: "Ian Garry"
       person_id: "47916"
@@ -167,13 +153,6 @@ people:
     - character: "Patrolman"
       performer: "Larry Moss"
       person_id: "64760"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Patrolman"
-      performer: "Leo Bloom"
-      person_id: "66039"
       billing: null
       start: null
       end: null
@@ -631,7 +610,6 @@ No pre-Broadway engagement recorded.
 | Mayor | Alfred Spindleman |
 | Mayor | Alfred Spindelman |
 | Mayor's Wife | Marian Haraldson |
-| Minister | Al Lanti |
 | Minister; Patrolman | Al Lanti |
 | Patrolman | William Lutz |
 | Patrolman | Bill Starr |
@@ -640,14 +618,12 @@ No pre-Broadway engagement recorded.
 | Patrolman | Ian Garry |
 | Patrolman | James Powers |
 | Patrolman | Larry Moss |
-| Patrolman | Leo Bloom |
 | Patrolman | Barney Johnston |
 | Patrolman | Ralph Farnworth |
 | Patrolman | Ron Paré |
 | Patrolman; Van Guilder's Butler | Harry Naughton |
 | Pincer | Charles Durning |
 | Roger "Bulldog" Purefoy; Judge; Patrolman | David Gold |
-| Van Guilder's Butler | Harry Naughton |
 
 Roles are alphabetical; the source does not preserve billing order.
 

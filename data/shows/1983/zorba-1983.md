@@ -31,13 +31,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Marika"
-      performer: "Angelina Fiordellisi"
-      person_id: "5010"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Zorba"
       performer: "Anthony Quinn"
       person_id: "6244"
@@ -101,20 +94,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "French Admiral"
-      performer: "John Mineo"
-      person_id: "58173"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Cafe Whore"
-      performer: "Karen Giombetti"
-      person_id: "61783"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Madame Hortense"
       performer: "Lila Kedrova"
       person_id: "67200"
@@ -129,20 +108,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Sophia"
-      performer: "Pamela Trevisani"
-      person_id: "86690"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Despo"
-      performer: "Panchali Null"
-      person_id: "86703"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Priest/English Admiral"
       performer: "Paul Straney"
       person_id: "88031"
@@ -150,37 +115,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Monk"
-      performer: "Peter Kevoian"
-      person_id: "89268"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Marinakos"
-      performer: "Peter Marinos"
-      person_id: "89315"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Constable"
       performer: "Raphael LaManna"
       person_id: "91418"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Italian Admiral"
-      performer: "Richard Warren Pugh"
-      person_id: "93244"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Marsalias"
-      performer: "Rob Marshall"
-      person_id: "93609"
       billing: null
       start: null
       end: null
@@ -195,13 +132,6 @@ people:
     - character: "Katina"
       performer: "Susan Terry"
       person_id: "102207"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Athena"
-      performer: "Suzanne Costallos"
-      person_id: "102327"
       billing: null
       start: null
       end: null
@@ -237,13 +167,6 @@ people:
     - character: "Athena; Crow"
       performer: "Suzanne Costallos"
       person_id: "102327"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Konstandi; Russian Admiral; Turkish Dancer"
-      performer: "Frank DeSal"
-      person_id: "35375"
       billing: null
       start: null
       end: null
@@ -307,13 +230,6 @@ people:
     - character: "The Woman"
       performer: "Debbie Gravitte"
       person_id: "22632"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "English Admiral; Priest"
-      performer: "Paul Straney"
-      person_id: "88031"
       billing: null
       start: null
       end: null
@@ -1071,42 +987,30 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Anagnosti | Tim Flavin |
-| Athena | Suzanne Costallos |
 | Athena; Crow | Suzanne Costallos |
-| Cafe Whore | Karen Giombetti |
 | Cafe Whore; Maria | Karen Giombetti |
 | Constable | Raphael LaManna |
 | Crow; Despo | Panchali Null |
 | Crow; Marika | Angelina Fiordellisi |
 | Crow; Sophia | Pamela Trevisani |
-| Despo | Panchali Null |
-| English Admiral; Priest | Paul Straney |
-| French Admiral | John Mineo |
 | French Admiral; Monk; Thanassai | John Mineo |
-| Italian Admiral | Richard Warren Pugh |
 | Italian Admiral; Yorgo | Richard Warren Pugh |
 | Katapolis; Monk | Peter Kevoian |
 | Katina | Susan Terry |
 | Konstandi/Russian Admiral/Turkish Dancer | Frank DeSal |
-| Konstandi; Russian Admiral; Turkish Dancer | Frank DeSal |
 | Madame Hortense | Lila Kedrova |
 | Manolakas | Michael Dantuono |
-| Marika | Angelina Fiordellisi |
-| Marinakos | Peter Marinos |
 | Marinakos; Monk | Peter Marinos |
-| Marsalias | Rob Marshall |
 | Marsalias; Monk | Rob Marshall |
 | Mavrodani | Charles Karel |
 | Mavrodani | James Lockhart |
 | Mimiko | Aurelio Padron |
-| Monk | Peter Kevoian |
 | Niko | Robert Westenberg |
 | Nikos | Robert Westenberg |
 | Pavli | Thomas David Scalise |
 | Performer | Danielle R Striker |
 | Performer | Jim Litten |
 | Priest/English Admiral | Paul Straney |
-| Sophia | Pamela Trevisani |
 | The Widow | Taro Meyer |
 | The Woman | Debbie Gravitte |
 | The Woman | Debbie Shapiro |

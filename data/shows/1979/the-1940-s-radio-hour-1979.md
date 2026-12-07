@@ -128,13 +128,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Darla"
-      performer: "Jo Speros"
-      person_id: "55779"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Neal Tilden"
       performer: "Joe Grifasi"
       person_id: "56336"
@@ -784,7 +777,6 @@ No pre-Broadway engagement recorded.
 | Clifton A. Feddington | Josef Sommer |
 | Connie Miller | Kathy Andrini |
 | Custis Jones | Billy Butler |
-| Darla | Jo Speros |
 | Darla, WOV Page | Jo Speros |
 | Fess "Snookie" Davenport | Rick Centalonza |
 | Fritz Canigliaro | Joe Petrizzo |

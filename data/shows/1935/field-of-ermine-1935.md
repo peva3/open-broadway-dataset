@@ -142,13 +142,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Unnamed role"
-      performer: "Leonard Penn"
-      person_id: "66433"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Maria Antonia"
       performer: "Mary Mason"
       person_id: "76070"
@@ -317,7 +310,6 @@ No pre-Broadway engagement recorded.
 | Porter | Harmanus Van Wie |
 | Santiago Solana | Courtney White |
 | The Duke of Santa Olalla | St Clair Bayfield |
-| Unnamed role | Leonard Penn |
 
 Roles are alphabetical; the source does not preserve billing order.
 

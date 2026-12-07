@@ -58,13 +58,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Performer"
-      performer: "Nathan Lane"
-      person_id: "83930"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Gary"
       performer: "Stephen DeRosa"
       person_id: "101242"
@@ -765,7 +758,6 @@ No pre-Broadway engagement recorded.
 | Gary | Stephen DeRosa |
 | Gary | Nathan Lane |
 | Janice | Kristine Nielsen |
-| Performer | Nathan Lane |
 
 Roles are alphabetical; the source does not preserve billing order.
 

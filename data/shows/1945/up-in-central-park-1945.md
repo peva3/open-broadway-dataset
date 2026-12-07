@@ -51,13 +51,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "A Laborer"
-      performer: "Bruce Lord"
-      person_id: "13208"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Timothy Moore"
       performer: "Charles Irwin"
       person_id: "16505"
@@ -65,30 +58,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Singing Boy"
-      performer: "Charles Wood"
-      person_id: "17176"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Daniel"
-      performer: "Daniel Nagrin"
-      person_id: "21019"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Lotta Stevens"
       performer: "Delma Byron"
       person_id: "22877"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Elaine Barry"
-      person_id: "28846"
       billing: null
       start: null
       end: null
@@ -142,13 +114,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Headwaiter"
-      performer: "John Quigg"
-      person_id: "58373"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Newsboy"
       performer: "Kenneth Casey"
       person_id: "63309"
@@ -156,30 +121,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Mildred Wincor"
-      performer: "Lydia Fredericks"
-      person_id: "70294"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Dancer"
       performer: "Margaret Gibson"
       person_id: "72432"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Singing Girl"
-      performer: "Martha Burnett"
-      person_id: "75051"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Maureen Cannon"
-      person_id: "77061"
       billing: null
       start: null
       end: null
@@ -275,13 +219,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Arthur Finch"
-      performer: "Wally Coyle"
-      person_id: "108870"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Danny O'Cahane"
       performer: "Walter Burke"
       person_id: "108960"
@@ -299,20 +236,6 @@ people:
     - character: "James Fisk, Jr."
       performer: "Watson White"
       person_id: "109571"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Wilbur Evans"
-      person_id: "109838"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Organ Grinder"
-      performer: "William Nuss"
-      person_id: "111251"
       billing: null
       start: null
       end: null
@@ -865,10 +788,8 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| A Laborer | Bruce Lord |
 | A Laborer; Singing Boy | Bruce Lord |
 | Andrew Munroe | Robert Field |
-| Arthur Finch | Wally Coyle |
 | Arthur Finch; Dancer | Wally Coyle |
 | Bagpipe Player | James McFadden |
 | Bagpipe Player | Isobel Glasgow |
@@ -895,7 +816,6 @@ No pre-Broadway engagement recorded.
 | Dancer | Saul Bolasni |
 | Dancer; Daniel | Daniel Nagrin |
 | Dancer; Page Boy | Henri Capri |
-| Daniel | Daniel Nagrin |
 | Danny O'Cahane | Walter Burke |
 | Ellen Lawrence | Elaine Barry |
 | Fanny Morris | Kay Griffith |
@@ -903,23 +823,17 @@ No pre-Broadway engagement recorded.
 | Fourth Child | Mary Alice Evans |
 | George Jones | Guy Standing Jr. |
 | Governess | Louise Holden |
-| Headwaiter | John Quigg |
 | Headwaiter; William Dutton | John Quigg |
 | James Fisk, Jr. | Watson White |
 | Joe Stewart | Fred Barry |
 | John Matthews | Wilbur Evans |
 | Lotta Stevens | Delma Byron |
 | Mayor A. Oakey Hall | Rowan Tudor |
-| Mildred Wincor | Lydia Fredericks |
 | Mildred Wincor; Singing Girl | Lydia Fredericks |
 | Newsboy | Teddy Casey |
 | Newsboy | Kenneth Casey |
-| Organ Grinder | William Nuss |
 | Organ Grinder; Singing Boy | William Nuss |
 | Organ Grinder; Singing Boy | Charles Wood |
-| Performer | Wilbur Evans |
-| Performer | Elaine Barry |
-| Performer | Maureen Cannon |
 | Peter Sweeney | Harry Meehan |
 | Porter; Singing Boy | Harry Matlock |
 | Richard Connolly | George C Lane |
@@ -929,7 +843,6 @@ No pre-Broadway engagement recorded.
 | Second Child | Joan Lally |
 | Singing Boy | Stanley Turner |
 | Singing Boy | William Sydenstricker |
-| Singing Boy | Charles Wood |
 | Singing Boy | Jerome Cardinale |
 | Singing Boy | Kenneth Renner |
 | Singing Boy | Rudy Rudisill |
@@ -939,7 +852,6 @@ No pre-Broadway engagement recorded.
 | Singing Boy | Phil Lowry |
 | Singing Boy | Sidney Paul |
 | Singing Girl | Lillian Horn |
-| Singing Girl | Martha Burnett |
 | Singing Girl | Mildred Jocelyn |
 | Singing Girl | Rose Marie Patane |
 | Singing Girl | Beatrice Lind |

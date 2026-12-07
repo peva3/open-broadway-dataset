@@ -163,13 +163,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Policeman"
-      performer: "Michael X Martin"
-      person_id: "79304"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Walter Burns"
       performer: "Nathan Lane"
       person_id: "83930"
@@ -229,13 +222,6 @@ people:
     - character: "Tony; Policeman"
       performer: "Michael X Martin"
       person_id: "79304"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "A Sailor"
-      performer: "Drew McVety"
-      person_id: "25827"
       billing: null
       start: null
       end: null
@@ -990,7 +976,6 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | A Boy Scout | Richard Gallagher |
-| A Sailor | Drew McVety |
 | Bensinger | Jefferson Mays |
 | Carl | Tony Ward |
 | Diamond Louie | Danny Mastrogiorgio |
@@ -1008,7 +993,6 @@ No pre-Broadway engagement recorded.
 | Peggy Grant | Halley Feiffer |
 | Performer | Caroline Hewitt |
 | Performer | Pippa Pearthree |
-| Policeman | Michael X Martin |
 | Sailor | Drew McVety |
 | Schwartz | David Pittu |
 | Second Policeman | Jonathan Spivey |

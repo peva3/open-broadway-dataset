@@ -37,23 +37,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Potty"
-      performer: "Billy M Greene"
-      person_id: "11567"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Cleaning Woman"
       performer: "Georgia Simmons"
       person_id: "39754"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Italian Girl"
-      performer: "Isabel Bishop"
-      person_id: "48875"
       billing: null
       start: null
       end: null
@@ -65,37 +51,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Bellhop"
-      performer: "James Holden"
-      person_id: "51656"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "J.P. Collins"
-      performer: "Keene Crockett"
-      person_id: "62942"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Technician 4th Grade"
-      performer: "Norman Budd"
-      person_id: "85366"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Photographer"
       performer: "Philip McEneny"
       person_id: "89791"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Politician"
-      performer: "Robert P Lieb"
-      person_id: "94631"
       billing: null
       start: null
       end: null
@@ -107,23 +65,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Politician"
-      performer: "Rudy Bond"
-      person_id: "96815"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Dan"
       performer: "Walter Coy"
       person_id: "108994"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Company Clerk"
-      performer: "William Munroe"
-      person_id: "111215"
       billing: null
       start: null
       end: null
@@ -339,25 +283,17 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Alex | Anne Burr |
 | Bartender; Politician | Rudy Bond |
-| Bellhop | James Holden |
 | Bellhop; Corporal; Pvt. Sumian | James Holden |
 | Cleaning Woman | Georgia Simmons |
 | Colonel Basil; Politician | Robert P Lieb |
-| Company Clerk | William Munroe |
 | Company Clerk; Reporter | William Munroe |
 | Dan | Walter Coy |
 | Ethel; Italian Girl | Isabel Bishop |
-| Italian Girl | Isabel Bishop |
-| J.P. Collins | Keene Crockett |
 | J.P. Collins; Politician | Keene Crockett |
 | Lee | Jack Manning |
 | Photographer | Philip McEneny |
 | Photographer; Technician 4th Grade | Norman Budd |
-| Politician | Robert P Lieb |
-| Politician | Rudy Bond |
 | Politician; Potty; Workman | Billy M Greene |
-| Potty | Billy M Greene |
-| Technician 4th Grade | Norman Budd |
 | Vignati | Raymond |
 | Vignati | Royal Raymond |
 

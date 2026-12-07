@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "The Star's Friend"
-      performer: "Beatrice Lillie"
-      person_id: "8829"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Pianists"
       performer: "Eadie and Rack"
       person_id: "26333"
@@ -44,30 +37,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "The Maid"
-      performer: "Florence Bray"
-      person_id: "33948"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Singer"
       performer: "John Philip"
       person_id: "58337"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "The Father"
-      performer: "Reginald Gardiner"
-      person_id: "92040"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Mrs. Barrowdale"
-      performer: "Xenia Bank"
-      person_id: "112187"
       billing: null
       start: null
       end: null
@@ -282,16 +254,12 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| Mrs. Barrowdale | Xenia Bank |
 | Mrs. Barrowdale; The Star | Xenia Bank |
 | Mrs. Mason; The Maid | Florence Bray |
 | Pianists | Eadie and Rack |
 | Singer | John Philip |
 | Solo Performer; Sybil; The Son; The Star's Friend | Beatrice Lillie |
 | Solo Performer; The Father | Reginald Gardiner |
-| The Father | Reginald Gardiner |
-| The Maid | Florence Bray |
-| The Star's Friend | Beatrice Lillie |
 
 Roles are alphabetical; the source does not preserve billing order.
 

@@ -37,44 +37,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Convict"
-      performer: "Bruce Kirkpatrick"
-      person_id: "13199"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Convict"
-      performer: "Chico Andrade"
-      person_id: "17604"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Bert \"Boss\" Whalen"
       performer: "Corin Redgrave"
       person_id: "19761"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Guard"
-      performer: "Daniel Freedom Stewart"
-      person_id: "20924"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Oliver Armsted"
-      performer: "Dion Graham"
-      person_id: "23625"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Jim Allison"
-      performer: "Finbar Lynch"
-      person_id: "33763"
       billing: null
       start: null
       end: null
@@ -114,13 +79,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Jeremy Trout"
-      performer: "Mark Dexter"
-      person_id: "74615"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Voice of the Lorelei"
       performer: "Mark Heenehan"
       person_id: "74660"
@@ -128,23 +86,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Jack Bristol"
-      performer: "Matthew Floyd Miller"
-      person_id: "76691"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Butch O'Fallon"
       performer: "Michael Pemberton"
       person_id: "79057"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Reverend Hooker"
-      performer: "Noble Shropshire"
-      person_id: "85069"
       billing: null
       start: null
       end: null
@@ -163,13 +107,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Mrs. Bristol"
-      performer: "Sandra Searles Dickinson"
-      person_id: "98512"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Eva Crane"
       performer: "Sherri Parker Lee"
       person_id: "99806"
@@ -180,13 +117,6 @@ people:
     - character: "Mrs. Bristol"
       performer: "Tina Benko"
       person_id: "105120"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Tom"
-      performer: "Tom Hodgkins"
-      person_id: "105443"
       billing: null
       start: null
       end: null
@@ -1074,32 +1004,22 @@ No pre-Broadway engagement recorded.
 | Butch O'Fallon | Michael Pemberton |
 | Chaplain; Convict; Guard; Tom; Trooper | Tom Hodgkins |
 | Chick; Convict; Guard; Trooper | Bruce Kirkpatrick |
-| Convict | Bruce Kirkpatrick |
-| Convict | Chico Andrade |
 | Convict | Gregory Simmons |
 | Convict; Guard; Jack Bristol (Sailor Jack); Trooper | Matthew Floyd Miller |
 | Convict; Guard; Krause; Trooper | Daniel Freedom Stewart |
 | Convict; Guard; Mex; Trooper | Chico Andrade |
 | Eva Crane | Sherri Parker Lee |
 | Goldie; Mrs. Bristol | Sandra Searles Dickinson |
-| Guard | Daniel Freedom Stewart |
-| Jack Bristol | Matthew Floyd Miller |
-| Jeremy Trout | Mark Dexter |
 | Jeremy Trout (Swifty) | Mark Dexter |
-| Jim Allison | Finbar Lynch |
 | Jim Allison (Canary Jim) | Finbar Lynch |
 | Joe | Alex Giannini |
 | Krause | Philip Anthony |
 | McBurney | JP Linton |
 | Mrs. Bristol | Tina Benko |
-| Mrs. Bristol | Sandra Searles Dickinson |
-| Oliver Armsted | Dion Graham |
 | Oliver Armsted (Ollie) | Dion Graham |
-| Reverend Hooker | Noble Shropshire |
 | Schultz | Richard Ziman |
 | Shapiro | Joel Leffert |
 | The Queen | Jude Akuwudike |
-| Tom | Tom Hodgkins |
 | Voice of the Lorelei | Mark Heenehan |
 
 Roles are alphabetical; the source does not preserve billing order.

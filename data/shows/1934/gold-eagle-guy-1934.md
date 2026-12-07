@@ -44,44 +44,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Wallin"
-      performer: "Art Smith"
-      person_id: "6795"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Burns"
-      performer: "Clifford Odets"
-      person_id: "19101"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Another Miner"
-      performer: "David Kortchmar"
-      person_id: "21927"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Girl of the \"Mantic\""
-      performer: "Dorothy Patten"
-      person_id: "25320"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Polyziodes"
       performer: "Elia Kazan"
       person_id: "29305"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Girl of the \"Mantic\""
-      performer: "Eunice Stoddard"
-      person_id: "32557"
       billing: null
       start: null
       end: null
@@ -93,51 +58,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Girl of the \"Mantic\""
-      performer: "Florence Cooper"
-      person_id: "33985"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Mrs. Kummer"
-      performer: "Frances Williams"
-      person_id: "34878"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Tony Sorrenson"
-      performer: "Gerrit Kraber"
-      person_id: "40092"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Mrs. Halstead"
-      performer: "Helen Carrm"
-      person_id: "45056"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "A.D.T. Boy"
-      performer: "Herbert Ratner"
-      person_id: "46696"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Guy Button"
       performer: "J Edward Bromberg"
       person_id: "49387"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Girl of the \"Mantic\""
-      performer: "Joan Madison"
-      person_id: "55968"
       billing: null
       start: null
       end: null
@@ -156,20 +79,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Captain Roberts"
-      performer: "Lewis Leverett"
-      person_id: "67038"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Tang Sin"
-      performer: "Luther Adler"
-      person_id: "70244"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Jessie Sargent"
       performer: "Margaret Barker"
       person_id: "72287"
@@ -180,20 +89,6 @@ people:
     - character: "Will Parrott"
       performer: "Morris Carnovsky"
       person_id: "81845"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Mrs. Nass"
-      performer: "Paula Miller"
-      person_id: "88162"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Girl of the \"Mantic\""
-      performer: "Phoebe Brand"
-      person_id: "89957"
       billing: null
       start: null
       end: null
@@ -212,27 +107,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "A Deserter"
-      performer: "Russell Collins"
-      person_id: "96932"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Miss Richards"
-      performer: "Ruth Nelson"
-      person_id: "97338"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Guy, Jr. (Act 3)"
-      performer: "Sanford Meisner"
-      person_id: "98576"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Adah Menken"
       performer: "Stella Adler"
       person_id: "101030"
@@ -243,13 +117,6 @@ people:
     - character: "Adam Keane"
       performer: "Walter Coy"
       person_id: "108994"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Pearly"
-      performer: "William Challee"
-      person_id: "110375"
       billing: null
       start: null
       end: null
@@ -570,27 +437,17 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| A Deserter | Russell Collins |
 | A Deserter; Ed Walker | Russell Collins |
 | A Miner; André; Captain Roberts | Lewis Leverett |
-| A.D.T. Boy | Herbert Ratner |
 | A.D.T. Boy; Bartender; Jacobs | Herbert Ratner |
 | Adah Menken | Stella Adler |
 | Adam Keane | Walter Coy |
 | Ah Kee; Pearly | William Challee |
-| Another Miner | David Kortchmar |
 | Another Miner; Rev. Brown | David Kortchmar |
-| Burns | Clifford Odets |
 | Burns; Jolais | Clifford Odets |
-| Captain Roberts | Lewis Leverett |
 | Elizabeth Jolais; Girl of the "Mantic" | Phoebe Brand |
 | Emperor Norton; Tang Sin | Luther Adler |
-| Girl of the "Mantic" | Dorothy Patten |
-| Girl of the "Mantic" | Eunice Stoddard |
 | Girl of the "Mantic" | Evelyn Geller |
-| Girl of the "Mantic" | Florence Cooper |
-| Girl of the "Mantic" | Joan Madison |
-| Girl of the "Mantic" | Phoebe Brand |
 | Girl of the "Mantic"; Miss Richards; Mrs. McElvay | Ruth Nelson |
 | Girl of the "Mantic"; Miss Simmonds | Dorothy Patten |
 | Girl of the "Mantic"; Mrs. DaSilva | Florence Cooper |
@@ -602,7 +459,6 @@ No pre-Broadway engagement recorded.
 | Gus; Okajima | Robert Lewis |
 | Guy Button | J Edward Bromberg |
 | Guy, Jr. (Act 2) | John Jordan |
-| Guy, Jr. (Act 3) | Sanford Meisner |
 | Guy, Jr. (Act 3); Ortega | Sanford Meisner |
 | Jessie Sargent | Margaret Barker |
 | Joe; Tony Sorrenson | Gerrit Kraber |
@@ -613,17 +469,9 @@ No pre-Broadway engagement recorded.
 | MacNaurty | Alan Baxter |
 | Macondray | Roman Bohnen |
 | Merg; Wallin | Art Smith |
-| Miss Richards | Ruth Nelson |
 | Mrs. Guadalla; Mrs. Kummer | Frances Williams |
-| Mrs. Halstead | Helen Carrm |
-| Mrs. Kummer | Frances Williams |
-| Mrs. Nass | Paula Miller |
 | Okajima | Robert Lewis |
-| Pearly | William Challee |
 | Polyziodes | Elia Kazan |
-| Tang Sin | Luther Adler |
-| Tony Sorrenson | Gerrit Kraber |
-| Wallin | Art Smith |
 | Will Parrott | Morris Carnovsky |
 
 Roles are alphabetical; the source does not preserve billing order.

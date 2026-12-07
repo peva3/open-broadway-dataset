@@ -37,13 +37,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Another Nurse"
-      performer: "Barbara Benedict"
-      person_id: "8135"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Tanya Savelov"
       performer: "Barbara Bulgakova"
       person_id: "8160"
@@ -254,7 +247,6 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Alexander Fedorovitch | Gage Clarke |
 | Alexey Savelov | Bruce Elmore |
-| Another Nurse | Barbara Benedict |
 | Darya; Another Nurse | Barbara Benedict |
 | Dr. Anton Kerjan | Leo Bulgakov |
 | Dr. Ivan Petrov | Harold Johnsrud |

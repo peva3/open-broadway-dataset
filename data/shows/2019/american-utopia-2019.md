@@ -31,85 +31,8 @@ venues:
 people:
   cast:
     - character: "Performer"
-      performer: "Angie Swan"
-      person_id: "5040"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Bobby Wooten III"
-      person_id: "12353"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Chris Giarmo"
-      person_id: "17710"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Daniel Freedman"
-      person_id: "20923"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
       performer: "David Byrne"
       person_id: "21579"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Gustavo Di Dalva"
-      person_id: "42293"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Jacquelene Acevedo"
-      person_id: "50917"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Karl Mansfield"
-      person_id: "61917"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Mauro Refosco"
-      person_id: "77271"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Stephane San Juan"
-      person_id: "101114"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Tendayi Kuumba"
-      person_id: "103398"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Tim Keiper"
-      person_id: "104960"
       billing: null
       start: null
       end: null
@@ -667,18 +590,7 @@ No pre-Broadway engagement recorded.
 | Percussionist | Gustavo Di Dalva |
 | Percussionist | Jacquelene Acevedo |
 | Percussionist | Mauro Refosco |
-| Performer | Stephane San Juan |
-| Performer | Tendayi Kuumba |
-| Performer | Tim Keiper |
-| Performer | Bobby Wooten III |
-| Performer | Chris Giarmo |
-| Performer | Daniel Freedman |
 | Performer | David Byrne |
-| Performer | Gustavo Di Dalva |
-| Performer | Angie Swan |
-| Performer | Jacquelene Acevedo |
-| Performer | Karl Mansfield |
-| Performer | Mauro Refosco |
 | Vocals | Tendayi Kuumba |
 | Vocals | Chris Giarmo |
 

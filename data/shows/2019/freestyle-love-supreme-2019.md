@@ -31,43 +31,8 @@ venues:
 people:
   cast:
     - character: "Performer"
-      performer: "Andrew Bancroft"
-      person_id: "4642"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Anthony Veneziale"
-      person_id: "6276"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Arthur Lewis"
-      person_id: "7145"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Bill Sherman"
-      person_id: "11274"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
       performer: "\"Shockwave\" Chris Sullivan"
       person_id: "17666"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Utkarsh Ambudkar"
-      person_id: "106478"
       billing: null
       start: null
       end: null
@@ -677,12 +642,7 @@ No pre-Broadway engagement recorded.
 | AKA UTK the INC. | Utkarsh Ambudkar |
 | AKA Wayne Brady [cameo at certain unannounced performances] | Wayne Brady |
 | AKA Young Nees | Aneesa Folds |
-| Performer | Utkarsh Ambudkar |
-| Performer | Bill Sherman |
 | Performer | "Shockwave" Chris Sullivan |
-| Performer | Andrew Bancroft |
-| Performer | Anthony Veneziale |
-| Performer | Arthur Lewis |
 
 Roles are alphabetical; the source does not preserve billing order.
 

@@ -114,13 +114,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Purna"
-      performer: "Evelyn Goodrich"
-      person_id: "32886"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Noble"
       performer: "Forrest Gains"
       person_id: "34437"
@@ -163,13 +156,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Another Astrologer"
-      performer: "Gordon Hart"
-      person_id: "41290"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Nautch Girl"
       performer: "Harriet Ingersoll"
       person_id: "43556"
@@ -194,13 +180,6 @@ people:
     - character: "A Hermit"
       performer: "Jan Lindermann"
       person_id: "52409"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Merchant"
-      performer: "Joseph Milton"
-      person_id: "59857"
       billing: null
       start: null
       end: null
@@ -236,13 +215,6 @@ people:
     - character: "A Hillman"
       performer: "M D'Arcy"
       person_id: "70545"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Queen Maya"
-      performer: "Mabel Moore"
-      person_id: "71054"
       billing: null
       start: null
       end: null
@@ -306,13 +278,6 @@ people:
     - character: "Siddartha, Prince of the Sakyas"
       performer: "Walter Hampden"
       person_id: "109095"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Mohanna"
-      performer: "William Sauter"
-      person_id: "111455"
       billing: null
       start: null
       end: null
@@ -521,7 +486,6 @@ No pre-Broadway engagement recorded.
 | An Old Leper | S Thomas Gomez |
 | An Outcaste Woman | Kate Mayhew |
 | Ananda | Charles Quigley |
-| Another Astrologer | Gordon Hart |
 | Asita; Mohanna | William Sauter |
 | Assaji; An Old Leper | Thomas Gomez |
 | Bhadya | Franklin Salisbury |
@@ -536,9 +500,7 @@ No pre-Broadway engagement recorded.
 | Kisogatami | Anna Lubow |
 | Kondanna | Dallas Anderson |
 | Merchant | George Cotton |
-| Merchant | Joseph Milton |
 | Merchant | Robert C Schnitzer |
-| Mohanna | William Sauter |
 | Nautch Girl | Sri Ragini |
 | Nautch Girl | Harriet Ingersoll |
 | Nautch Girl | Isabel S Hill |
@@ -549,9 +511,7 @@ No pre-Broadway engagement recorded.
 | Ormuzd | Le Roi Operti |
 | Ormuzd | LeRoi Operti |
 | Prajapati | Judith Lowry |
-| Purna | Evelyn Goodrich |
 | Purna; Radha | Evelyn Goodrich |
-| Queen Maya | Mabel Moore |
 | Queen Maya; Sujata | Mabel Moore |
 | Rahula | Freddie Stange |
 | Shivamangala | C Norman Hammond |

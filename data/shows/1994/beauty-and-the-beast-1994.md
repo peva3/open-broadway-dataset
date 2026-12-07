@@ -45,23 +45,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Barbara Marineau"
-      person_id: "8309"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Mrs. Potts"
       performer: "Beth Fowler"
       person_id: "10295"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Bill Nabel"
-      person_id: "11220"
       billing: null
       start: null
       end: null
@@ -94,13 +80,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble/Other Roles"
-      performer: "David Elder"
-      person_id: "21698"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Prologue Narrator"
       performer: "David Ogden Stiers"
       person_id: "22112"
@@ -111,13 +90,6 @@ people:
     - character: "Madame de la Grande Bouche"
       performer: "Eleanor Glockner"
       person_id: "29054"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Elmore James"
-      person_id: "30179"
       billing: null
       start: null
       end: null
@@ -137,22 +109,8 @@ people:
       end: null
       note: null
     - character: "Townsperson, Enchanted Object"
-      performer: "Gordon Stanley"
-      person_id: "41355"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Townsperson, Enchanted Object"
       performer: "Gregory Garrison"
       person_id: "41969"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Townsperson, Enchanted Object"
-      performer: "Harrison Beal"
-      person_id: "43667"
       billing: null
       start: null
       end: null
@@ -192,13 +150,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Joanne McHugh"
-      person_id: "56137"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Townsperson, Enchanted Object"
       performer: "Kate Dowe"
       person_id: "62022"
@@ -220,37 +171,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Townsperson, Enchanted Object"
-      performer: "Linda Talcott"
-      person_id: "67828"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Silly Girl"
       performer: "Linda Talcott Lee"
       person_id: "67829"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Merwin Foard"
-      person_id: "78322"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Michael Demby Cain"
-      person_id: "79314"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Silly Girl"
-      performer: "Paige Price"
-      person_id: "86570"
       billing: null
       start: null
       end: null
@@ -265,20 +188,6 @@ people:
     - character: "Ensemble/Other Roles"
       performer: "Robert H Fowler"
       person_id: "94186"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Roxane Barlow"
-      person_id: "96457"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Sarah Solie"
-      person_id: "98803"
       billing: null
       start: null
       end: null
@@ -314,20 +223,6 @@ people:
     - character: "Maurice"
       performer: "Tom Bosley"
       person_id: "105302"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Vince Pesce"
-      person_id: "107385"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Enchantress"
-      performer: "Wendy Oliver"
-      person_id: "109703"
       billing: null
       start: null
       end: null
@@ -424,13 +319,6 @@ people:
       end: null
       note: null
     - character: "Unnamed role"
-      performer: "Kim Huber"
-      person_id: "63799"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
       performer: "Brooke Tansley"
       person_id: "13077"
       billing: null
@@ -503,13 +391,6 @@ people:
     - character: "Unnamed role"
       performer: "Bryan Batt"
       person_id: "13289"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Rob Lorey"
-      person_id: "93604"
       billing: null
       start: null
       end: null
@@ -655,22 +536,8 @@ people:
       end: null
       note: null
     - character: "Unnamed role"
-      performer: "Beth Fowler"
-      person_id: "10295"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
       performer: "Cass Morgan"
       person_id: "15264"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Barbara Marineau"
-      person_id: "8309"
       billing: null
       start: null
       end: null
@@ -879,13 +746,6 @@ people:
       end: null
       note: null
     - character: "Unnamed role"
-      performer: "Sarah Solie"
-      person_id: "98803"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
       performer: "Ricky Ashley"
       person_id: "93377"
       billing: null
@@ -1047,13 +907,6 @@ people:
       end: null
       note: null
     - character: "Unnamed role"
-      performer: "Harrison Beal"
-      person_id: "43667"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
       performer: "Jamie Torcellini"
       person_id: "52365"
       billing: null
@@ -1091,13 +944,6 @@ people:
     - character: "Unnamed role"
       performer: "Skip Harris"
       person_id: "100382"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Prologue Narrator [Recorded voice only]"
-      performer: "David Ogden Stiers"
-      person_id: "22112"
       billing: null
       start: null
       end: null
@@ -6790,21 +6636,11 @@ No pre-Broadway engagement recorded.
 | Bookseller; Monsieur D'Arque; Townsperson, Enchanted Object | Gordon Stanley |
 | Chip | Brian Press |
 | Cogsworth | Heath Lamberts |
-| Enchantress | Wendy Oliver |
 | Enchantress; Townsperson, Enchanted Object | Wendy Oliver |
-| Ensemble/Other Roles | Vince Pesce |
-| Ensemble/Other Roles | Bill Nabel |
-| Ensemble/Other Roles | David Elder |
-| Ensemble/Other Roles | Elmore James |
 | Ensemble/Other Roles | Glenn Rainey |
 | Ensemble/Other Roles | "i" Jack Hayes |
 | Ensemble/Other Roles | Jennifer Hampton |
-| Ensemble/Other Roles | Joanne McHugh |
-| Ensemble/Other Roles | Merwin Foard |
-| Ensemble/Other Roles | Michael Demby Cain |
-| Ensemble/Other Roles | Barbara Marineau |
 | Ensemble/Other Roles | Robert H Fowler |
-| Ensemble/Other Roles | Roxane Barlow |
 | Gaston | Burke Moses |
 | Lefou | Kenny Raskin |
 | Lumiere | Gary Beach |
@@ -6813,11 +6649,8 @@ No pre-Broadway engagement recorded.
 | Mrs. Potts | Beth Fowler |
 | Performer | Dan Mojica |
 | Performer | Alisa Klein |
-| Performer | Sarah Solie |
 | Prologue Narrator | David Ogden Stiers |
-| Prologue Narrator [Recorded voice only] | David Ogden Stiers |
 | Silly Girl | Linda Talcott Lee |
-| Silly Girl | Paige Price |
 | Silly Girl; Townsperson, Enchanted Object | Linda Talcott |
 | Silly Girl; Townsperson, Enchanted Object | Paige Price |
 | Silly Girl; Townsperson, Enchanted Object | Sarah Solie |
@@ -6826,9 +6659,7 @@ No pre-Broadway engagement recorded.
 | Townsperson, Enchanted Object | Bill Nabel |
 | Townsperson, Enchanted Object | David Elder |
 | Townsperson, Enchanted Object | Elmore James |
-| Townsperson, Enchanted Object | Gordon Stanley |
 | Townsperson, Enchanted Object | Gregory Garrison |
-| Townsperson, Enchanted Object | Harrison Beal |
 | Townsperson, Enchanted Object | Jack Hayes |
 | Townsperson, Enchanted Object | Joan Barber |
 | Townsperson, Enchanted Object | Joan Susswein Barber |
@@ -6836,7 +6667,6 @@ No pre-Broadway engagement recorded.
 | Townsperson, Enchanted Object | Anna McNeely |
 | Townsperson, Enchanted Object | Kate Dowe |
 | Townsperson, Enchanted Object | Kim Huber |
-| Townsperson, Enchanted Object | Linda Talcott |
 | Townsperson, Enchanted Object | Merwin Foard |
 | Townsperson, Enchanted Object | Michael Demby Cain |
 | Townsperson, Enchanted Object | Barbara Marineau |
@@ -6848,7 +6678,6 @@ No pre-Broadway engagement recorded.
 | Unnamed role | Stephen R Buntrock |
 | Unnamed role | Steven Blanchard |
 | Unnamed role | Stuart Marland |
-| Unnamed role | Beth Fowler |
 | Unnamed role | William Michals |
 | Unnamed role | William Ullrich |
 | Unnamed role | Brad Aspel |
@@ -6872,7 +6701,6 @@ No pre-Broadway engagement recorded.
 | Unnamed role | Gina Ferrall |
 | Unnamed role | Glenn Rainey |
 | Unnamed role | Amanda Watkins |
-| Unnamed role | Harrison Beal |
 | Unnamed role | Andrea McArdle |
 | Unnamed role | Andrew Keenan Bolger |
 | Unnamed role | JB Adams |
@@ -6893,7 +6721,6 @@ No pre-Broadway engagement recorded.
 | Unnamed role | Jonathan Freeman |
 | Unnamed role | Judith Moore |
 | Unnamed role | Kerry Butler |
-| Unnamed role | Kim Huber |
 | Unnamed role | Kurt Knudson |
 | Unnamed role | Lauren Goler |
 | Unnamed role | Lee Roy Reams |
@@ -6907,7 +6734,6 @@ No pre-Broadway engagement recorded.
 | Unnamed role | Megan McGinnis |
 | Unnamed role | Meredith Inglesby |
 | Unnamed role | Michelle Schumacher |
-| Unnamed role | Barbara Marineau |
 | Unnamed role | Pam Klinger |
 | Unnamed role | Patrick Page |
 | Unnamed role | Patrick Quinn |
@@ -6915,8 +6741,6 @@ No pre-Broadway engagement recorded.
 | Unnamed role | Peter Bartlett |
 | Unnamed role | Peter Flynn |
 | Unnamed role | Ricky Ashley |
-| Unnamed role | Rob Lorey |
-| Unnamed role | Sarah Solie |
 | Unnamed role | Sarah Uriarte Berry |
 | Unnamed role | Anneliese Van Der Pol |
 | Unnamed role | Ann Mandrella |

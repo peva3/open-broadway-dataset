@@ -163,13 +163,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Performer"
-      performer: "Paul Sparer"
-      person_id: "88007"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Sgt. Potter"
       performer: "Richard X Slattery"
       person_id: "93277"
@@ -201,13 +194,6 @@ people:
     - character: "General Rivers' Aide"
       performer: "Taugh O'Faillon"
       person_id: "103126"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Thomas Carlin"
-      person_id: "104386"
       billing: null
       start: null
       end: null
@@ -442,8 +428,6 @@ No pre-Broadway engagement recorded.
 | Kroy | Roberts Blossom |
 | Law Officer | Douglas Gordon |
 | Lt. Farley | Thomas Carlin |
-| Performer | Thomas Carlin |
-| Performer | Paul Sparer |
 | Prosecuting Captain | Paul Sparer |
 | Richards | Paul B Price |
 | Ridzinski | Dustin Hoffman |

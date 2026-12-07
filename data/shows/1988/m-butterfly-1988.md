@@ -58,20 +58,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Judge"
-      performer: "George N Martin"
-      person_id: "39171"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Consul Sharpless"
-      performer: "John Getz"
-      person_id: "57546"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Rene Gallimard"
       performer: "John Lithgow"
       person_id: "57989"
@@ -89,20 +75,6 @@ people:
     - character: "Renee"
       performer: "Kathryn Layng"
       person_id: "62649"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Woman at Party"
-      performer: "Lindsay Frost"
-      person_id: "67853"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Comrade Chin"
-      performer: "Lori Tan Chinn"
-      person_id: "68655"
       billing: null
       start: null
       end: null
@@ -173,13 +145,6 @@ people:
     - character: "Judge; M. Toulon; Man #1"
       performer: "George N Martin"
       person_id: "39171"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Alec Mapa"
-      person_id: "2394"
       billing: null
       start: null
       end: null
@@ -1446,14 +1411,11 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| Comrade Chin | Lori Tan Chinn |
 | Comrade Chin; Shu Fang; Suzuki | Lori Tan Chinn |
-| Consul Sharpless | John Getz |
 | Consul Sharpless; Man #2; Marc | John Getz |
 | Girl in Magazine; Renee; Woman at Party | Lindsay Frost |
 | Helga | Kathleen Chalfant |
 | Helga | Rose Gregorio |
-| Judge | George N Martin |
 | Judge; M. Toulon; Man #1 | George N Martin |
 | Kurogo | Chris Odo |
 | Kurogo | Alec Mapa |
@@ -1465,14 +1427,12 @@ No pre-Broadway engagement recorded.
 | Song Liling | BD Wong |
 | Unnamed role | Tony Randall |
 | Unnamed role | David Dukes |
-| Unnamed role | Alec Mapa |
 | Unnamed role | Ann Harada |
 | Unnamed role | John Rubinstein |
 | Unnamed role | Kathryn Layng |
 | Unnamed role | Pamela Payton Wright |
 | Unnamed role | Richard Poe |
 | Woman at Party | Elizabeth Hess |
-| Woman at Party | Lindsay Frost |
 
 Roles are alphabetical; the source does not preserve billing order.
 

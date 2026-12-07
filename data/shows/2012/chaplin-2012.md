@@ -80,13 +80,6 @@ people:
       end: null
       note: null
     - character: "Ensemble"
-      performer: "Hayley Podschun"
-      person_id: "44689"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
       performer: "Ian Liberto"
       person_id: "47932"
       billing: null
@@ -124,13 +117,6 @@ people:
     - character: "Ensemble"
       performer: "Lisa Gajda"
       person_id: "67984"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "McGranery"
-      performer: "Michael McCormick"
-      person_id: "78958"
       billing: null
       start: null
       end: null
@@ -180,13 +166,6 @@ people:
     - character: "Sydney Chaplin"
       performer: "Wayne Alan Wilcox"
       person_id: "109585"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "William Ryall"
-      person_id: "111426"
       billing: null
       start: null
       end: null
@@ -1352,12 +1331,10 @@ No pre-Broadway engagement recorded.
 | Boy/Usher | Ethan Khusidman |
 | Charlie Chaplin | Rob McClure |
 | Ensemble | Timothy Hughes |
-| Ensemble | William Ryall |
 | Ensemble | Emilee Dupree |
 | Ensemble | Emily Tyra |
 | Ensemble | Eric Santagata |
 | Ensemble | Ethan Paul Khusidman |
-| Ensemble | Hayley Podschun |
 | Ensemble | Ian Liberto |
 | Ensemble | Justin Bowen |
 | Ensemble | Leslie Donna Flesner |
@@ -1374,7 +1351,6 @@ No pre-Broadway engagement recorded.
 | Jackie | Zachary Unger |
 | Joan Barry; Ensemble | Emilee Dupré |
 | Mack Sennett, Charlie Chaplin Sr., McGranery | Michael McCormick |
-| McGranery | Michael McCormick |
 | Mildred Harris; Ensemble | Hayley Podschun |
 | Oona O'Neill | Erin Mackey |
 | Sydney Chaplin | Wayne Alan Wilcox |

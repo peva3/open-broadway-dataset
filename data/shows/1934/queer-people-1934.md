@@ -93,13 +93,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "A Policeman"
-      performer: "Frank Allworth"
-      person_id: "35173"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Mandu"
       performer: "Frank De Sylva"
       person_id: "35370"
@@ -452,7 +445,6 @@ No pre-Broadway engagement recorded.
 | A Hotel Porter | Walter Kevan |
 | A Policeman | W W Shuttleworth |
 | A Policeman | Walter W Shuttleworth |
-| A Policeman | Frank Allworth |
 | A Policeman; Edward Worth | Frank Allworth |
 | Albert Blynn | William Roselle |
 | Bartender | Wesley Givens |

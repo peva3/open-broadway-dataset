@@ -30,41 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Debralee Davis (Contestant: Eureka)"
-      performer: "Andrea Leigh Smith"
-      person_id: "4589"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Freddy (Kid)"
-      performer: "Andrew Cassese"
-      person_id: "4671"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Robin Gibson (Contestant: Antelope Valley)"
-      performer: "Anne Marie Bobby"
-      person_id: "5863"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Maria Gonzales (Contestant: Salinas)"
-      performer: "Cheryl Ann Rossi"
-      person_id: "17523"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Connie-Sue Whipple (Contestant: Visalia)"
-      performer: "Cindy Oakes"
-      person_id: "18266"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Heidi Anderson"
       performer: "Deanna D Wells"
       person_id: "22611"
@@ -82,13 +47,6 @@ people:
     - character: "Gina Minelli"
       performer: "Donna Marie Elio"
       person_id: "24462"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Big Bob Freelander (Adult)"
-      performer: "Jeff McCarthy"
-      person_id: "54203"
       billing: null
       start: null
       end: null
@@ -135,20 +93,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Volunteer"
-      performer: "Laura Gardner"
-      person_id: "64908"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Valerie Sherman (Contestant: Sacramento)"
-      performer: "Lauren Goler"
-      person_id: "65070"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Performer"
       performer: "Linda Hess"
       person_id: "67760"
@@ -163,20 +107,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Brenda DiCarlo Freelander (Adult)"
-      performer: "Marsha Waterbury"
-      person_id: "74962"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Joanne Marshall"
-      performer: "Mia Malm"
-      person_id: "78378"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Performer"
       performer: "Michael Bologna"
       person_id: "78480"
@@ -184,23 +114,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Tommy French (Adult)"
-      performer: "Michael O'Gorman"
-      person_id: "79022"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Cookie Wilson"
       performer: "Nikki Rene"
       person_id: "84848"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dana Simpson (Contestant: Sausalito)"
-      performer: "Renée Veneziale"
-      person_id: "92274"
       billing: null
       start: null
       end: null
@@ -236,20 +152,6 @@ people:
     - character: "Little Bob Freelander"
       performer: "Tommy Daggett"
       person_id: "105719"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Linda Lee (Contestant: San Francisco)"
-      performer: "Valerie Lau Kee"
-      person_id: "106605"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Sandra-Kay Macaffee (Contestant: Bakersfield)"
-      performer: "Veanne Cox"
-      person_id: "106769"
       billing: null
       start: null
       end: null
@@ -942,34 +844,25 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Big Bob Freelander | Jeff McCarthy |
-| Big Bob Freelander (Adult) | Jeff McCarthy |
 | Brenda DiCarlo Freelander | Marsha Waterbury |
-| Brenda DiCarlo Freelander (Adult) | Marsha Waterbury |
 | Carol | Ruth Williamson |
 | Connie-Sue Whipple | Cindy Oakes |
-| Connie-Sue Whipple (Contestant: Visalia) | Cindy Oakes |
 | Cookie Wilson | Nikki Rene |
 | Dale Wilson-Shears | Richard Woods |
 | Dana Simpson | Renée Veneziale |
-| Dana Simpson (Contestant: Sausalito) | Renée Veneziale |
 | Debralee Davis | Andrea Leigh Smith |
-| Debralee Davis (Contestant: Eureka) | Andrea Leigh Smith |
 | Doria Hudson | Jodi Benson |
 | Freddy | Andrew Cassese |
-| Freddy (Kid) | Andrew Cassese |
 | Gina Minelli | Donna Marie Elio |
 | Gina Minelli | Donna Marie Asbury |
 | Heidi Anderson | Deanna D Wells |
-| Joanne Marshall | Mia Malm |
 | Joanne Marshall; Kate Gardner | Mia Malm |
 | Judge; Photographer; Volunteer | KC Wilson |
 | Judge; Robin's mom; Volunteer | Laura Gardner |
 | Kimberly Lyons | Julie Tussey |
 | Linda Lee | Valerie Lau Kee |
-| Linda Lee (Contestant: San Francisco) | Valerie Lau Kee |
 | Little Bob Freelander | Tommy Daggett |
 | Maria Gonzales | Cheryl Ann Rossi |
-| Maria Gonzales (Contestant: Salinas) | Cheryl Ann Rossi |
 | Patti-Lynn Bird | Marianna Allen |
 | Patti-Lynn Bird (Contestant: El Centro) | Mana Allen |
 | Performer | Susan Dow |
@@ -979,18 +872,13 @@ No pre-Broadway engagement recorded.
 | Performer | Michael Bologna |
 | Photographer (Adult) | KC Wilson |
 | Robin Gibson | Anne Marie Bobby |
-| Robin Gibson (Contestant: Antelope Valley) | Anne Marie Bobby |
 | Sandra-Kay Macaffee | Veanne Cox |
-| Sandra-Kay Macaffee (Contestant: Bakersfield) | Veanne Cox |
 | Shawn Christianson | Tia Riebling |
 | Ted Farley | Dick Patterson |
 | Tommy French | Michael O'Gorman |
-| Tommy French (Adult) | Michael O'Gorman |
 | Tony | Jeffrey Wilkins |
 | Valerie Sherman | Lauren Goler |
-| Valerie Sherman (Contestant: Sacramento) | Lauren Goler |
 | Volunteer | K C Wilson |
-| Volunteer | Laura Gardner |
 
 Roles are alphabetical; the source does not preserve billing order.
 

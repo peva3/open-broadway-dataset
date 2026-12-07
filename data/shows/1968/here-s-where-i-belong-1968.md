@@ -37,20 +37,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Eva"
-      performer: "Aniko Morgan"
-      person_id: "5069"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Barbara Webb"
-      person_id: "8416"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Mrs. Bacon"
       performer: "Bette Henritze"
       person_id: "10418"
@@ -100,23 +86,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Performer"
-      performer: "Dena Dietrich"
-      person_id: "22920"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble"
       performer: "Donald Norris"
       person_id: "24339"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Dorothy D Lister"
-      person_id: "24977"
       billing: null
       start: null
       end: null
@@ -136,27 +108,6 @@ people:
       end: null
       note: null
     - character: "Ensemble"
-      performer: "Graciela Daniele"
-      person_id: "41747"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Heather MacRae"
-      person_id: "44875"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "James Coco"
-      person_id: "51342"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
       performer: "Jane Laughlin"
       person_id: "52651"
       billing: null
@@ -170,13 +121,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Juana"
-      performer: "Joetta Cherry"
-      person_id: "56639"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble"
       performer: "John Dickerson"
       person_id: "57274"
@@ -185,22 +129,8 @@ people:
       end: null
       note: null
     - character: "Ensemble"
-      performer: "John Johann"
-      person_id: "57843"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
       performer: "John William Gardner"
       person_id: "58838"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Joseph Nelson"
-      person_id: "59883"
       billing: null
       start: null
       end: null
@@ -229,13 +159,6 @@ people:
     - character: "Ensemble"
       performer: "Larry Devon"
       person_id: "64680"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Lee Wilson"
-      person_id: "65769"
       billing: null
       start: null
       end: null
@@ -271,34 +194,6 @@ people:
     - character: "Ensemble"
       performer: "Ray Kirchner"
       person_id: "91555"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Richard Marr"
-      person_id: "92958"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Scott Jarvis"
-      person_id: "99001"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Newspaper Man"
-      performer: "Taylor Reed"
-      person_id: "103142"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "School Child"
-      performer: "Tod Miller"
-      person_id: "105208"
       billing: null
       start: null
       end: null
@@ -742,22 +637,16 @@ No pre-Broadway engagement recorded.
 | Ensemble | Donald Norris |
 | Ensemble | Elisa De Marko |
 | Ensemble | Gene Gavin |
-| Ensemble | Graciela Daniele |
 | Ensemble | Andy Love |
 | Ensemble | Jane Laughlin |
 | Ensemble | Joan Nelson |
 | Ensemble | John Dickerson |
-| Ensemble | John Johann |
 | Ensemble | John William Gardner |
-| Ensemble | Joseph Nelson |
 | Ensemble | Joy Serio |
 | Ensemble | Joyce McDonald |
 | Ensemble | Larry Devon |
-| Ensemble | Lee Wilson |
 | Ensemble | Michele Simmons |
-| Ensemble | Barbara Webb |
 | Ensemble | Ray Kirchner |
-| Ensemble | Richard Marr |
 | Ensemble | David Thomas |
 | Ensemble; Eva | Aniko Morgan |
 | Ensemble; Faith | Graciela Daniele |
@@ -769,22 +658,13 @@ No pre-Broadway engagement recorded.
 | Ensemble; School Child | Tod Miller |
 | Ensemble; School Child | Lee Wilson |
 | Ensemble; Will Hamilton | Richard Marr |
-| Eva | Aniko Morgan |
-| Juana | Joetta Cherry |
 | Kate | Nancy Wickwire |
 | Lee | James Coco |
 | Mrs. Bacon | Bette Henritze |
 | Mrs. Heink | Patricia Kelly |
 | Mrs. Tripp | Dena Dietrich |
-| Newspaper Man | Taylor Reed |
 | Performer | Bud Fleming |
-| Performer | Dena Dietrich |
-| Performer | Dorothy D Lister |
-| Performer | Heather MacRae |
-| Performer | James Coco |
-| Performer | Scott Jarvis |
 | Rabbit Holman | Scott Jarvis |
-| School Child | Tod Miller |
 | Will Hamilton | Casper Roos |
 
 Roles are alphabetical; the source does not preserve billing order.

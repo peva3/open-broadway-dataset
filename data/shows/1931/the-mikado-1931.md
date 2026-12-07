@@ -38,13 +38,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Chorus of School Girls, Nobles, Guards and Coolies"
-      performer: "Allan Ware"
-      person_id: "3726"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Pish-Tush"
       performer: "Allen Waterous"
       person_id: "3830"
@@ -81,13 +74,6 @@ people:
       end: null
       note: null
     - character: "Chorus of School Girls, Nobles, Guards and Coolies"
-      performer: "Frances Moore"
-      person_id: "34760"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Chorus of School Girls, Nobles, Guards and Coolies"
       performer: "Francis Clark"
       person_id: "34977"
       billing: null
@@ -101,23 +87,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "The Mikado's Bodyguard"
-      performer: "Frank Murray"
-      person_id: "35797"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Chorus of School Girls, Nobles, Guards and Coolies"
       performer: "Gertrude Waldon"
       person_id: "40387"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Chorus of School Girls, Nobles, Guards and Coolies"
-      performer: "Harriet Gottlieb"
-      person_id: "43535"
       billing: null
       start: null
       end: null
@@ -150,23 +122,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Lady of the Mikado's Suite"
-      performer: "Isabel Norwood"
-      person_id: "48928"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Chorus of School Girls, Nobles, Guards and Coolies"
       performer: "John Cardini"
       person_id: "57075"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Lady of the Mikado's Suite"
-      performer: "Katherine Calle"
-      person_id: "62219"
       billing: null
       start: null
       end: null
@@ -193,22 +151,8 @@ people:
       end: null
       note: null
     - character: "Chorus of School Girls, Nobles, Guards and Coolies"
-      performer: "Marie Kelley"
-      person_id: "73540"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Chorus of School Girls, Nobles, Guards and Coolies"
       performer: "Mary Harper"
       person_id: "75839"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Lady of the Mikado's Suite"
-      performer: "Marynia Apel"
-      person_id: "76408"
       billing: null
       start: null
       end: null
@@ -230,13 +174,6 @@ people:
     - character: "Chorus of School Girls, Nobles, Guards and Coolies"
       performer: "Patrick Quinton"
       person_id: "87249"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "The Mikado's Bodyguard"
-      performer: "Richard Scharff"
-      person_id: "93124"
       billing: null
       start: null
       end: null
@@ -482,16 +419,12 @@ No pre-Broadway engagement recorded.
 | Chorus of School Girls, Nobles, Guards and Coolies | Adele Story |
 | Chorus of School Girls, Nobles, Guards and Coolies | Felix Noonan |
 | Chorus of School Girls, Nobles, Guards and Coolies | Frances Baviello |
-| Chorus of School Girls, Nobles, Guards and Coolies | Frances Moore |
 | Chorus of School Girls, Nobles, Guards and Coolies | Francis Clark |
-| Chorus of School Girls, Nobles, Guards and Coolies | Allan Ware |
 | Chorus of School Girls, Nobles, Guards and Coolies | Gertrude Waldon |
-| Chorus of School Girls, Nobles, Guards and Coolies | Harriet Gottlieb |
 | Chorus of School Girls, Nobles, Guards and Coolies | Harrison Fuller |
 | Chorus of School Girls, Nobles, Guards and Coolies | John Cardini |
 | Chorus of School Girls, Nobles, Guards and Coolies | Lillian Koniver |
 | Chorus of School Girls, Nobles, Guards and Coolies | Mabel Thompson |
-| Chorus of School Girls, Nobles, Guards and Coolies | Marie Kelley |
 | Chorus of School Girls, Nobles, Guards and Coolies | Mary Harper |
 | Chorus of School Girls, Nobles, Guards and Coolies | Olga Schumacher |
 | Chorus of School Girls, Nobles, Guards and Coolies | Patricia Clark |
@@ -512,9 +445,6 @@ No pre-Broadway engagement recorded.
 | Chorus of School Girls, Nobles, Guards and Coolies; The Mikado's Bodyguard | Richard Scharff |
 | Katisha | Vera Ross |
 | Ko-Ko | Frank Moulan |
-| Lady of the Mikado's Suite | Isabel Norwood |
-| Lady of the Mikado's Suite | Katherine Calle |
-| Lady of the Mikado's Suite | Marynia Apel |
 | Nanki-Poo | Howard Marsh |
 | Peep-Bo | Margaret Bickel |
 | Pish-Tush | William C Gordon |
@@ -522,8 +452,6 @@ No pre-Broadway engagement recorded.
 | Pitti-Sing | Ethel Clark |
 | Pooh-Bah | Herbert Waterous |
 | The Mikado of Japan | William Danforth |
-| The Mikado's Bodyguard | Frank Murray |
-| The Mikado's Bodyguard | Richard Scharff |
 | Yum-Yum | Hizi Koyke |
 
 Roles are alphabetical; the source does not preserve billing order.

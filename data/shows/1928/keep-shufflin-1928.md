@@ -143,13 +143,6 @@ people:
       end: null
       note: null
     - character: "Ensemble"
-      performer: "George Battles"
-      person_id: "38354"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
       performer: "Gertrude Gaines"
       person_id: "40234"
       billing: null
@@ -187,20 +180,6 @@ people:
     - character: "Ensemble"
       performer: "Hazel Coles"
       person_id: "44731"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Hazel"
-      performer: "Hazel Sheppard"
-      person_id: "44810"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Joseph"
-      performer: "Herman Listerino"
-      person_id: "46814"
       billing: null
       start: null
       end: null
@@ -306,13 +285,6 @@ people:
     - character: "Ensemble"
       performer: "Marie Buschell"
       person_id: "73371"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Marie Dove"
-      person_id: "73429"
       billing: null
       start: null
       end: null
@@ -661,7 +633,6 @@ No pre-Broadway engagement recorded.
 | Ensemble | Edwin Alexander |
 | Ensemble | Ethel Moses |
 | Ensemble | Evelyn Irving |
-| Ensemble | George Battles |
 | Ensemble | Gertrude Gaines |
 | Ensemble | Gladyce Bronson |
 | Ensemble | Gussie Williams |
@@ -674,7 +645,6 @@ No pre-Broadway engagement recorded.
 | Ensemble | Lloyd Mitchell |
 | Ensemble | Madeline Odlum |
 | Ensemble | Marie Buschell |
-| Ensemble | Marie Dove |
 | Ensemble | Marion Ford |
 | Ensemble | Marion L Tyler |
 | Ensemble | Mineola Phillips |
@@ -687,11 +657,9 @@ No pre-Broadway engagement recorded.
 | Ensemble | Shirley Abbey |
 | Evelyn | Evelyn Keyes |
 | Grit | Gretta Anderson |
-| Hazel | Hazel Sheppard |
 | Hazel; Ensemble | Hazel Sheppard |
 | Henry; Ensemble | George Battles |
 | Honey | Honey Brown |
-| Joseph | Herman Listerino |
 | Joseph; Ensemble | Herman Listerino |
 | Marie; Ensemble | Marie Dove |
 | Maude | Maude Russell |

@@ -506,13 +506,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ginger"
-      performer: "Virginia Mayo"
-      person_id: "107959"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ginger; Girl with \"Banjo Eyes\""
       performer: "Virginia Mayo"
       person_id: "107959"
@@ -914,7 +907,6 @@ No pre-Broadway engagement recorded.
 | Dancing Trio | Lynn, Royce, and Vanya |
 | Erwin Trowbridge | Eddie Cantor |
 | Frankie | Ray Mayer |
-| Ginger | Virginia Mayo |
 | Ginger; Girl with "Banjo Eyes" | Virginia Mayo |
 | Harry, the Bartender | Richard Rober |
 | Mabel | Audrey Christie |

@@ -30,30 +30,9 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Ensemble"
-      performer: "Carlos Lopez"
-      person_id: "14517"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Guy"
       performer: "Cory English"
       person_id: "19854"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "David Elder"
-      person_id: "21698"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Doll"
-      performer: "Denise Faye"
-      person_id: "22962"
       billing: null
       start: null
       end: null
@@ -86,13 +65,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble"
-      performer: "Greta Martin"
-      person_id: "42047"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Big Jule"
       performer: "Herschel Sparber"
       person_id: "46894"
@@ -110,13 +82,6 @@ people:
     - character: "Nathan Detroit"
       performer: "Jeff Brooks"
       person_id: "54148"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "JoAnn M Hunter"
-      person_id: "55798"
       billing: null
       start: null
       end: null
@@ -142,13 +107,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble"
-      performer: "Kenneth Kantor"
-      person_id: "63371"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Performer"
       performer: "Larry Cahn"
       person_id: "64661"
@@ -156,37 +114,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Guy"
-      performer: "Leslie Feagan"
-      person_id: "66682"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble"
       performer: "Lloyd Culbreath"
       person_id: "68225"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Mark Esposito"
-      person_id: "74624"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Michael Goz"
-      person_id: "78720"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Nancy Lemenager"
-      person_id: "83527"
       billing: null
       start: null
       end: null
@@ -271,13 +201,6 @@ people:
     - character: "Performer"
       performer: "Susan Misner"
       person_id: "102150"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Timothy Shew"
-      person_id: "105103"
       billing: null
       start: null
       end: null
@@ -415,20 +338,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Unnamed role"
-      performer: "Tina Marie DeLeone"
-      person_id: "105137"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "JoAnn M Hunter"
-      person_id: "55798"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Calvin; Guy"
       performer: "Leslie Feagan"
       person_id: "66682"
@@ -486,22 +395,8 @@ people:
       end: null
       note: null
     - character: "Unnamed role"
-      performer: "Timothy Shew"
-      person_id: "105103"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
       performer: "Dale Hensley"
       person_id: "20521"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Scott Wise"
-      person_id: "99089"
       billing: null
       start: null
       end: null
@@ -516,13 +411,6 @@ people:
     - character: "Unnamed role"
       performer: "Ron Holgate"
       person_id: "95631"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Michael Goz"
-      person_id: "78720"
       billing: null
       start: null
       end: null
@@ -2689,22 +2577,12 @@ No pre-Broadway engagement recorded.
 | Big Jule | Herschel Sparber |
 | Calvin; Guy | Leslie Feagan |
 | Doll | Tina Marie DeLeone |
-| Doll | Denise Faye |
 | Doll | Greta Martin |
 | Doll | Nancy Lemenager |
 | Doll | Pascale Faye |
 | Doll; Havana Dance Specialty | JoAnn M Hunter |
 | Drunk | Robert Michael Baker |
-| Ensemble | Timothy Shew |
-| Ensemble | Carlos Lopez |
-| Ensemble | David Elder |
-| Ensemble | Greta Martin |
-| Ensemble | JoAnn M Hunter |
-| Ensemble | Kenneth Kantor |
 | Ensemble | Lloyd Culbreath |
-| Ensemble | Mark Esposito |
-| Ensemble | Michael Goz |
-| Ensemble | Nancy Lemenager |
 | Ensemble | Pascale Faye Williams |
 | Ensemble | Randy André Davis |
 | General Matilda B. Cartwright | Ruth Williamson |
@@ -2713,7 +2591,6 @@ No pre-Broadway engagement recorded.
 | Guy | David Elder |
 | Guy | Gary Chryst |
 | Guy | John MacInnis |
-| Guy | Leslie Feagan |
 | Guy | Mark Esposito |
 | Guy | R F Daley |
 | Guy | Randy A Davis |
@@ -2737,8 +2614,6 @@ No pre-Broadway engagement recorded.
 | Sky Masterson | Peter Gallagher |
 | Unnamed role | Stephen Mendillo |
 | Unnamed role | Susan Rush |
-| Unnamed role | Timothy Shew |
-| Unnamed role | Tina Marie DeLeone |
 | Unnamed role | Tom Wopat |
 | Unnamed role | Bob Amaral |
 | Unnamed role | Burke Moses |
@@ -2748,7 +2623,6 @@ No pre-Broadway engagement recorded.
 | Unnamed role | Heather Lee |
 | Unnamed role | Jeff Brooks |
 | Unnamed role | Jennifer Allen |
-| Unnamed role | JoAnn M Hunter |
 | Unnamed role | Jonathan Hadary |
 | Unnamed role | Kim Crosby |
 | Unnamed role | Larry Cahn |
@@ -2757,9 +2631,7 @@ No pre-Broadway engagement recorded.
 | Unnamed role | Louisa Flaningam |
 | Unnamed role | Martin Vidnovic |
 | Unnamed role | Adam Grupper |
-| Unnamed role | Michael Goz |
 | Unnamed role | Ron Holgate |
-| Unnamed role | Scott Wise |
 | Unnamed role | Jamie Farr |
 | Unnamed role | Michael Brian |
 | Waiter | Kenneth Kantor |

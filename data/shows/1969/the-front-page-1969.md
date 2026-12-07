@@ -206,13 +206,6 @@ people:
       end: null
       note: null
     - character: "Unnamed role"
-      performer: "James Flavin"
-      person_id: "51518"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
       performer: "Jan Sterling"
       person_id: "52432"
       billing: null
@@ -222,13 +215,6 @@ people:
     - character: "Unnamed role"
       performer: "Robert Alda"
       person_id: "93680"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Conrad Janis"
-      person_id: "19498"
       billing: null
       start: null
       end: null
@@ -283,13 +269,6 @@ people:
       end: null
       note: null
     - character: "Unnamed role"
-      performer: "Will Gregory"
-      person_id: "109963"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
       performer: "Joseph George"
       person_id: "59614"
       billing: null
@@ -299,13 +278,6 @@ people:
     - character: "Unnamed role"
       performer: "Bob Larkin"
       person_id: "12065"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Patrick Desmond"
-      person_id: "87169"
       billing: null
       start: null
       end: null
@@ -327,13 +299,6 @@ people:
     - character: "Unnamed role"
       performer: "Kendall March"
       person_id: "63259"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Ed Riley"
-      person_id: "26624"
       billing: null
       start: null
       end: null
@@ -644,21 +609,16 @@ No pre-Broadway engagement recorded.
 | Sheriff Hartman | Charles White |
 | The Mayor | John McGiver |
 | Tony | Patrick Desmond |
-| Unnamed role | Will Gregory |
 | Unnamed role | Bob Larkin |
 | Unnamed role | Butterfly McQueen |
-| Unnamed role | Conrad Janis |
 | Unnamed role | Dody Goodman |
-| Unnamed role | Ed Riley |
 | Unnamed role | Jack Collard |
-| Unnamed role | James Flavin |
 | Unnamed role | Jan Sterling |
 | Unnamed role | Jesse White |
 | Unnamed role | Joseph George |
 | Unnamed role | Jules Munshin |
 | Unnamed role | Kendall March |
 | Unnamed role | Molly Picon |
-| Unnamed role | Patrick Desmond |
 | Unnamed role | Paul Ford |
 | Unnamed role | Robert Alda |
 | Unnamed role | Robert Riesel |

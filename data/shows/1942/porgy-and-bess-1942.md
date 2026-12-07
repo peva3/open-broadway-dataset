@@ -86,13 +86,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Strawberry Woman"
-      performer: "Helen Dowdy"
-      person_id: "45144"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Robbins"
       performer: "Henry Davis"
       person_id: "46076"
@@ -543,7 +536,6 @@ No pre-Broadway engagement recorded.
 | Robbins | Henry Davis |
 | Serena | Ruby Elzy |
 | Sportin' Life | Avon Long |
-| Strawberry Woman | Helen Dowdy |
 | Undertaker | John Garth |
 | Unnamed role | Etta Moten |
 | Unnamed role | John Demmigar |

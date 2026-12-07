@@ -135,20 +135,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ed"
-      performer: "Richard Hunter"
-      person_id: "92838"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Red"
-      performer: "Roger Blankenship"
-      person_id: "95355"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "A Derelict"
       performer: "Thomas Fisher"
       person_id: "104469"
@@ -338,7 +324,6 @@ No pre-Broadway engagement recorded.
 | Buck | Jazzbo Williams |
 | Cutler | Joseph Curtin |
 | Dot | Olive Deering |
-| Ed | Richard Hunter |
 | Ed; A Frightened Boy | Richard Hunter |
 | Fletch | Whitford Kane |
 | Happy | Happy Robinson |
@@ -349,7 +334,6 @@ No pre-Broadway engagement recorded.
 | Pat | Lewis Luke |
 | Peg-Leg | Charles Niemeyer |
 | Purdy | Emerson Treacy |
-| Red | Roger Blankenship |
 | Red; Steve Rapson | Roger Blankenship |
 | Rusty | J Richard Jones |
 | Skin | Charles Henry |

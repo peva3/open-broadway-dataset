@@ -121,13 +121,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Man of The Inquisition"
-      performer: "Jonathan Fox"
-      person_id: "59131"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Maria"
       performer: "Marceline Decker"
       person_id: "72103"
@@ -138,13 +131,6 @@ people:
     - character: "Antonia"
       performer: "Mimi Turque"
       person_id: "80197"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Man of The Inquisition"
-      performer: "Phill Lipman"
-      person_id: "89894"
       billing: null
       start: null
       end: null
@@ -346,13 +332,6 @@ people:
       end: null
       note: null
     - character: "Unnamed role"
-      performer: "Robert Rounseville"
-      person_id: "94758"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
       performer: "Leo Bloom"
       person_id: "66039"
       billing: null
@@ -404,13 +383,6 @@ people:
     - character: "Unnamed role"
       performer: "Rita Metzger"
       person_id: "93509"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Eleanore Knapp"
-      person_id: "29225"
       billing: null
       start: null
       end: null
@@ -542,13 +514,6 @@ people:
       end: null
       note: null
     - character: "Guard; Man of The Inquisition"
-      performer: "Ray Dash"
-      person_id: "91497"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Guard; Man of The Inquisition"
       performer: "Jonathan Fox"
       person_id: "59131"
       billing: null
@@ -556,22 +521,8 @@ people:
       end: null
       note: null
     - character: "Guard; Man of The Inquisition"
-      performer: "Dwight Frye"
-      person_id: "25977"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Guard; Man of The Inquisition"
       performer: "Phill Lipman"
       person_id: "89894"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Guard; Man of The Inquisition"
-      performer: "Roger Morden"
-      person_id: "95433"
       billing: null
       start: null
       end: null
@@ -1250,15 +1201,10 @@ No pre-Broadway engagement recorded.
 | Guard/Man of the Inquisition | Dwight Frye |
 | Guard/Man of the Inquisition | Ray Dash |
 | Guard/Man of the Inquisition | Roger Morden |
-| Guard; Man of The Inquisition | Dwight Frye |
 | Guard; Man of The Inquisition | Jonathan Fox |
 | Guard; Man of The Inquisition | Phill Lipman |
-| Guard; Man of The Inquisition | Ray Dash |
-| Guard; Man of The Inquisition | Roger Morden |
 | Jose | Eddie Roll |
 | Juan | John Aristides |
-| Man of The Inquisition | Jonathan Fox |
-| Man of The Inquisition | Phill Lipman |
 | Maria | Marceline Decker |
 | Paco | Anthony De Vecchi |
 | Pedro | Shev Rodgers |
@@ -1283,7 +1229,6 @@ No pre-Broadway engagement recorded.
 | Unnamed role | Dianne Barton |
 | Unnamed role | Don Bonnell |
 | Unnamed role | Edmond Varrato |
-| Unnamed role | Eleanore Knapp |
 | Unnamed role | Hal Holbrook |
 | Unnamed role | Hechter Ubarry |
 | Unnamed role | Howard Girven |
@@ -1300,7 +1245,6 @@ No pre-Broadway engagement recorded.
 | Unnamed role | Maura K Wedge |
 | Unnamed role | Rita Metzger |
 | Unnamed role | Robert Rayow |
-| Unnamed role | Robert Rounseville |
 | Unnamed role | Robert Wright |
 | Unnamed role | Rudy Tronto |
 | Unnamed role | Bernice Massi |

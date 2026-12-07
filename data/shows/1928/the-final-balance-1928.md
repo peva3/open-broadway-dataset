@@ -121,13 +121,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Fourth Agent"
-      performer: "Samuel S Bonnell"
-      person_id: "98412"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "The Cousin"
       performer: "Virginia Dale"
       person_id: "107844"
@@ -271,7 +264,6 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | A Laborer | Lionel Jay Stander |
 | First Agent | Edward Gruber |
-| Fourth Agent | Samuel S Bonnell |
 | Fourth Agent; The Minister | Samuel S Bonnell |
 | Second Agent | Lee Winter |
 | The Cousin | Virginia Dale |

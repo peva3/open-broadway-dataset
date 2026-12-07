@@ -184,13 +184,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "David Simon"
-      performer: "Ned Glass"
-      person_id: "84041"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "George Simon"
       performer: "Paul Muni"
       person_id: "87860"
@@ -504,7 +497,6 @@ No pre-Broadway engagement recorded.
 | Charles McFadden | J Hammond Dailey |
 | Cora Simon | Louise Prussing |
 | Cora Simon | Mary Servoss |
-| David Simon | Ned Glass |
 | David Simon; A Postman | Ned Glass |
 | Dorothy Dwight | June Cox |
 | Francis Clark Baird | Elmer Brown |

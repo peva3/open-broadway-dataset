@@ -93,13 +93,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Little Rio Dancer/New Yorker"
-      performer: "JJ Jepson"
-      person_id: "49931"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Carole"
       performer: "Jackie Lowe"
       person_id: "50818"
@@ -135,30 +128,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Little Rio Dancer/New Yorker"
-      performer: "Karen Curlee"
-      person_id: "61770"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Little Rio Dancer and New Yorker"
       performer: "Karen E Fraction"
       person_id: "61775"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Mona"
-      performer: "Karen Paskow"
-      person_id: "61824"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Little Rio Dancer/New Yorker"
-      performer: "Ken Prescott"
-      person_id: "63216"
       billing: null
       start: null
       end: null
@@ -198,30 +170,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Little Rio Dancer/New Yorker"
-      performer: "Mayme Paul"
-      person_id: "77858"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Little Rio Dancer and New Yorker"
-      performer: "Michael Blevins"
-      person_id: "78474"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Little Rio Dancer and New Yorker"
       performer: "Oliver Woodall"
       person_id: "86003"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Little Rio Dancer/New Yorker"
-      performer: "Rick Emery"
-      person_id: "93318"
       billing: null
       start: null
       end: null
@@ -1440,18 +1391,11 @@ No pre-Broadway engagement recorded.
 | Little Rio Dancer and New Yorker | Kevin Berdini |
 | Little Rio Dancer and New Yorker | Leah Bass |
 | Little Rio Dancer and New Yorker | Mayme Paul |
-| Little Rio Dancer and New Yorker | Michael Blevins |
 | Little Rio Dancer and New Yorker | Oliver Woodall |
 | Little Rio Dancer and New Yorker | Rick Emery |
 | Little Rio Dancer and New Yorker | Rodney Alan McGuire |
 | Little Rio Dancer and New Yorker; Mona | Karen Paskow |
 | Little Rio Dancer and New Yorker; Winslow | Michael Blevins |
-| Little Rio Dancer/New Yorker | JJ Jepson |
-| Little Rio Dancer/New Yorker | Karen Curlee |
-| Little Rio Dancer/New Yorker | Ken Prescott |
-| Little Rio Dancer/New Yorker | Mayme Paul |
-| Little Rio Dancer/New Yorker | Rick Emery |
-| Mona | Karen Paskow |
 | Performer | Linda Von Germer |
 | Performer | Lloyd Culbreath |
 | Unnamed role | Eugene Fleming |

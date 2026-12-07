@@ -79,27 +79,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "A Buddhist Priest"
-      performer: "Eugene Gevsont"
-      person_id: "32358"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "A Moslem Priest"
-      performer: "Felix Jacoves"
-      person_id: "33622"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Chorus"
-      performer: "George Cotton"
-      person_id: "38545"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Chorus"
       performer: "George Lester"
       person_id: "39034"
@@ -150,13 +129,6 @@ people:
       end: null
       note: null
     - character: "Chorus"
-      performer: "John Henry"
-      person_id: "57698"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Chorus"
       performer: "John Mitchell"
       person_id: "58176"
       billing: null
@@ -173,13 +145,6 @@ people:
     - character: "Chorus"
       performer: "Leonard Perry"
       person_id: "66434"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "A Taoist Priest"
-      performer: "Louis Veda"
-      person_id: "69296"
       billing: null
       start: null
       end: null
@@ -201,13 +166,6 @@ people:
     - character: "Kukachin"
       performer: "Margalo Gillmore"
       person_id: "72266"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "A Confucian Priest"
-      performer: "Mark Schweid"
-      person_id: "74796"
       billing: null
       start: null
       end: null
@@ -254,13 +212,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Tedaldo"
-      performer: "Morris Carnovsky"
-      person_id: "81845"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Chorus"
       performer: "Nadine Miles"
       person_id: "83310"
@@ -275,30 +226,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Christian Traveller"
-      performer: "Philip Leigh"
-      person_id: "89771"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "A Papal Courier"
-      performer: "Sanford Meisner"
-      person_id: "98576"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Chorus"
       performer: "Vincent Sherman"
       person_id: "107470"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Boatswain"
-      performer: "William Edmonson"
-      person_id: "110559"
       billing: null
       start: null
       end: null
@@ -324,13 +254,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Unnamed role"
-      performer: "Philip Leigh"
-      person_id: "89771"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "A Corporal; Boatswain; Chorus"
       performer: "William Edmonson"
       person_id: "110559"
@@ -341,13 +264,6 @@ people:
     - character: "Unnamed role"
       performer: "HH McCollum"
       person_id: "42799"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Albert Dekker"
-      person_id: "2062"
       billing: null
       start: null
       end: null
@@ -615,34 +531,26 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| A Buddhist Priest | Eugene Gevsont |
 | A Buddhist Priest; Chorus | Eugene Gevsont |
 | A Buddhist Priest; Christian Traveller | Philip Leigh |
-| A Confucian Priest | Mark Schweid |
 | A Confucian Priest; Magian Traveller; Older Ali Brother | Mark Schweid |
 | A Corporal; Boatswain; Chorus | William Edmonson |
 | A Dervish; An Indian Snake Charmer; Chorus | John Henry |
 | A Dominican Monk; A Mahometan Captain of Ghazan's Army; Emissary from Kublai | Albert Dekker |
 | A Knight Crusader; Chorus | George Cotton |
 | A Mahometan Captain of Ghazan's Army | Albert Van Dekker |
-| A Moslem Priest | Felix Jacoves |
 | A Moslem Priest; Chorus | Felix Jacoves |
-| A Papal Courier | Sanford Meisner |
 | A Papal Courier; Messenger from Persia; Chorus | Sanford Meisner |
-| A Taoist Priest | Louis Veda |
 | A Taoist Priest; Buddhist Traveller; One Ali Brother; Chorus | Louis Veda |
-| Boatswain | William Edmonson |
 | Chorus | Beryl Wright |
 | Chorus | Vincent Sherman |
 | Chorus | Billie Ruddell |
 | Chorus | Bruce Logan |
-| Chorus | George Cotton |
 | Chorus | George Lester |
 | Chorus | Graham Dale |
 | Chorus | Harry Wise |
 | Chorus | Jerome Mellquist |
 | Chorus | John Franklin |
-| Chorus | John Henry |
 | Chorus | John Mitchell |
 | Chorus | Lawrence Mendenhall |
 | Chorus | Leonard Perry |
@@ -653,7 +561,6 @@ No pre-Broadway engagement recorded.
 | Chorus | Mary Bell |
 | Chorus | Max Leavitt |
 | Chorus | Nadine Miles |
-| Christian Traveller | Philip Leigh |
 | Chu-Yin | Dudley Digges |
 | Donata | Natalie Browning |
 | Ghazan, Kaan of Persia; Tedaldo | Morris Carnovsky |
@@ -664,13 +571,10 @@ No pre-Broadway engagement recorded.
 | Nicolo | Henry Travers |
 | Paulo Loredano | John C Davis |
 | Paulo Loredano; Chorus | John Davis |
-| Tedaldo | Morris Carnovsky |
 | The Prostitute | Mary Blair |
 | Unnamed role | Charles Romano |
-| Unnamed role | Albert Dekker |
 | Unnamed role | HH McCollum |
 | Unnamed role | Baliol Holloway |
-| Unnamed role | Philip Leigh |
 | Unnamed role | Robert Barrat |
 
 Roles are alphabetical; the source does not preserve billing order.

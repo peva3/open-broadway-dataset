@@ -254,13 +254,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Fritz"
-      performer: "Jay Fassett"
-      person_id: "53269"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Lieut. Ranlagh"
       performer: "John D Seymour"
       person_id: "57218"
@@ -569,7 +562,6 @@ No pre-Broadway engagement recorded.
 | Duchess of Buccleugh | Ida Mulle |
 | Duchess of Richmond | Helen Freeman |
 | Fifine | Nedda Harrigan |
-| Fritz | Jay Fassett |
 | Fritz; Major Blenkinsop | Jay Fassett |
 | General Tufto | A G Andrews |
 | General Tufto | Albert G Andrews |

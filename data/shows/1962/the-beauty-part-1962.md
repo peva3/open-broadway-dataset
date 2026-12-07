@@ -30,62 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Grace Fingerhead"
-      performer: "Alice Ghostley"
-      person_id: "3278"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Joe Gourielli"
-      performer: "Arnold Soboloff"
-      person_id: "6744"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Poteat"
-      performer: "Bernie West"
-      person_id: "9801"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Hyacinth Beddoes Laffoon"
-      performer: "Bert Lahr"
-      person_id: "9880"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Mrs. Younghusband"
-      performer: "Charlotte Rae"
-      person_id: "17365"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Mike Mulroy"
-      performer: "David Doyle"
-      person_id: "21680"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Sherry Quicklime"
-      performer: "Fiddle Viracola"
-      person_id: "33742"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Fish-Market Boy"
-      performer: "Gil Gardner"
-      person_id: "40438"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Goddard Quagmeyer"
       performer: "Joseph Leon"
       person_id: "59762"
@@ -138,13 +82,6 @@ people:
     - character: "Rukeyser"
       performer: "Wallace Acton"
       person_id: "108807"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Bailiff"
-      performer: "William LeMassena"
-      person_id: "111054"
       billing: null
       start: null
       end: null
@@ -581,31 +518,22 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | April Munkhood | Patricia Englund |
-| Bailiff | William LeMassena |
 | Bailiff; Boris Pickwick; Emmett Stagg; Hagedorn; Hennepin | William LeMassena |
 | Bunce; Curtis Fingerhead; Hanratty; Maurice Blount; Mike Mulroy; Wagnerian | David Doyle |
 | Camera Man | Maurice Brenner |
 | Chenille Schreiber; Court Stenographer; Sherry Quicklime | Fiddle Viracola |
 | Elmo; Fish-Market Boy; Policeman; Secretary; Van Lennep | Gil Gardner |
-| Fish-Market Boy | Gil Gardner |
 | Gloria Krumgold; Mrs. Lafcadio Mifflin; Mrs. Younghusband; Rowena Inchcape | Charlotte Rae |
 | Goddard Quagmeyer | Joseph Leon |
-| Grace Fingerhead | Alice Ghostley |
 | Grace Fingerhead | Patricia Ripley |
 | Grace Fingerhead; Kitty Entrail; Octavia Weatherwax | Alice Ghostley |
 | Harry Hubris; Hyacinth Beddoes Laffoon; Judge Herman J. Rinderbrust; Milo Leotard Allardyce DuPlessis Weatherwax; Nelson Smedley | Bert Lahr |
-| Hyacinth Beddoes Laffoon | Bert Lahr |
-| Joe Gourielli | Arnold Soboloff |
 | Joe Gourielli; Rukeyser; Vernon Equinox; Vishnu | Arnold Soboloff |
 | Lance Weatherwax | Larry Hagman |
-| Mike Mulroy | David Doyle |
-| Mrs. Younghusband | Charlotte Rae |
-| Poteat | Bernie West |
 | Poteat; Sam Fussfeld; Seymour Krumgold; Wormser | Bernie West |
 | Rob Roy Fruitwell | Sean Garrison |
 | Roxanna DeVilbiss | Marie Wallace |
 | Rukeyser | Wallace Acton |
-| Sherry Quicklime | Fiddle Viracola |
 
 Roles are alphabetical; the source does not preserve billing order.
 

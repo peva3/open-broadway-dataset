@@ -30,41 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Performer"
-      performer: "Clifton James"
-      person_id: "19130"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Horst Buchholz"
-      person_id: "47317"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Hugh Griffith"
-      person_id: "47670"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Irene Dailey"
-      person_id: "48422"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Lou Antonio"
-      person_id: "68867"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Andri"
       performer: "Horst Buchholz"
       person_id: "47317"
@@ -480,11 +445,6 @@ No pre-Broadway engagement recorded.
 | Ensemble | Robert Foley |
 | Ensemble | Vincent Romeo |
 | Ensemble; The Sacristan | William Fort |
-| Performer | Clifton James |
-| Performer | Horst Buchholz |
-| Performer | Hugh Griffith |
-| Performer | Irene Dailey |
-| Performer | Lou Antonio |
 | The Apprentice | Robert F. Lyons |
 | The Carpenter | Clifton James |
 | The Doctor | Edward Atienza |

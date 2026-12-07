@@ -65,13 +65,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "A Commissary Sergeant"
-      performer: "Kenneth Utt"
-      person_id: "89528"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Major Cartwright"
       performer: "Pitt Herbert"
       person_id: "89530"
@@ -393,7 +386,6 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| A Commissary Sergeant | Kenneth Utt |
 | A Commissary Sergeant | Pfc. Kenneth Utt |
 | Aristides Agramonte | Grant Richards |
 | Aristides Agramonte (Member of the American Yellow Fever Commission in ) | Pvt. Grant Richards |

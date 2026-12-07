@@ -345,13 +345,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Molly Morse"
-      performer: "Norma Byrne"
-      person_id: "85274"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble"
       performer: "Rita Martin"
       person_id: "93505"
@@ -678,7 +671,6 @@ No pre-Broadway engagement recorded.
 | Kay Jones | Julia Sanderson |
 | Larry Potter | Fred Harper |
 | Mae | Helen Arden |
-| Molly Morse | Norma Byrne |
 | Molly Morse; Ensemble | Norma Byrne |
 | Peggy | May Wynn |
 | Phyllis Ruxton | Edith Cardell |

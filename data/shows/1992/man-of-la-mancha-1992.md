@@ -37,13 +37,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Guard"
-      performer: "Chet D'Elia"
-      person_id: "17570"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Governor"
       performer: "Chev Rodgers"
       person_id: "17578"
@@ -79,30 +72,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Paco"
-      performer: "Hechter Ubarry"
-      person_id: "44897"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Dr. Carrasco"
       performer: "Ian Sullivan"
       person_id: "47960"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Juan"
-      performer: "Jean Paul Richard"
-      person_id: "53839"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Fermina"
-      performer: "Joan Susswein Barber"
-      person_id: "56034"
       billing: null
       start: null
       end: null
@@ -783,19 +755,15 @@ No pre-Broadway engagement recorded.
 | Captain of the Inquisition | Jon Vandertholen |
 | Don Quixote (Cervantes) | Raul Julia |
 | Dr. Carrasco | Ian Sullivan |
-| Fermina | Joan Susswein Barber |
 | Fermina; Moorish Dancer | Joan Susswein Barber |
 | Governor | Chev Rodgers |
 | Governor; Pedro | Shev Rodgers |
-| Guard | Chet D'Elia |
 | Guard | Darryl Ferrera |
 | Guard; Jorge | Chet D'Elia |
 | Jose | Bill Santora |
-| Juan | Jean Paul Richard |
 | Juan; The Horse | Jean Paul Richard |
 | Manuel | Luis Perez |
 | Maria | Tanny McDonald |
-| Paco | Hechter Ubarry |
 | Paco; The Mule | Hechter Ubarry |
 | Performer | Rick Manning |
 | Sancho Panza | Tony Martinez |

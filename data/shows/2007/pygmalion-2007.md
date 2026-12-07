@@ -66,13 +66,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Bystander"
-      performer: "Doug Stender"
-      person_id: "25612"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Mrs. Higgins"
       performer: "Helen Carey"
       person_id: "45052"
@@ -663,7 +656,6 @@ No pre-Broadway engagement recorded.
 | Alfred Doolittle | Jay O Sanders |
 | Bystander | Brad Heikes |
 | Bystander | Curtis Shumaker |
-| Bystander | Doug Stender |
 | Bystander | Jennifer Armour |
 | Bystander | Jonathan Fielding |
 | Bystander | Robin Moseley |

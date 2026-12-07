@@ -86,13 +86,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "American Statesman"
-      performer: "Jonathan Harris"
-      person_id: "59147"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "The Singer"
       performer: "Mario Berini"
       person_id: "73916"
@@ -345,7 +338,6 @@ No pre-Broadway engagement recorded.
 | 2nd English Statesman | Jefferson Coates |
 | 2nd Soldier; American Statesman | Jonathan Harris |
 | 3rd Soldier | Harold Gary |
-| American Statesman | Jonathan Harris |
 | David | Marlon Brando |
 | David the King | William Allyn |
 | French Statesman | Frederick Rudin |

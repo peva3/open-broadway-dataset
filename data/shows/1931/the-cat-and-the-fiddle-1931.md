@@ -44,13 +44,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble"
-      performer: "Dorothy Lane"
-      person_id: "25218"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Alexander Sheridan"
       performer: "Eddie Foy Jr."
       person_id: "26731"
@@ -61,13 +54,6 @@ people:
     - character: "Maizie Gripps"
       performer: "Flora Le Breton"
       person_id: "33880"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Frances Wise"
-      person_id: "34881"
       billing: null
       start: null
       end: null
@@ -107,13 +93,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble"
-      performer: "Georgianna Orr"
-      person_id: "39774"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Clement Daudet"
       performer: "José Ruben"
       person_id: "60423"
@@ -135,20 +114,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble"
-      performer: "Lisa Guigon"
-      person_id: "67990"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Claudine"
-      performer: "Lucette Valsy"
-      person_id: "69752"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Constance Carrington"
       performer: "Margaret Adams"
       person_id: "72268"
@@ -166,13 +131,6 @@ people:
     - character: "Jean Colbert"
       performer: "Peter Chambers"
       person_id: "89064"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Karl Theman"
-      person_id: "61932"
       billing: null
       start: null
       end: null
@@ -632,14 +590,9 @@ No pre-Broadway engagement recorded.
 | Angie Sheridan | Doris Carson |
 | Book Vendor | George Kirk |
 | Chester Biddlesby | Fred Walton |
-| Claudine | Lucette Valsy |
 | Claudine; Mme. Abajoue | Lucette Valsy |
 | Clement Daudet | José Ruben |
 | Constance Carrington | Margaret Adams |
-| Ensemble | Dorothy Lane |
-| Ensemble | Frances Wise |
-| Ensemble | Georgianna Orr |
-| Ensemble | Lisa Guigon |
 | Jean Colbert | Karl Theman |
 | Jean Colbert | Peter Chambers |
 | Maizie Gripps | Flora Le Breton |
@@ -647,7 +600,6 @@ No pre-Broadway engagement recorded.
 | Odette | Odette Myrtil |
 | Pompineau | George Meader |
 | Shirley Sheridan | Bettina Hall |
-| Unnamed role | Karl Theman |
 | Victor Florescu | Georges Metaxa |
 
 Roles are alphabetical; the source does not preserve billing order.

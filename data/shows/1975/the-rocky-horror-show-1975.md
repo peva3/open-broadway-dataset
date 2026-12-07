@@ -66,23 +66,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Magenta"
-      performer: "Jamie Donnelly"
-      person_id: "52341"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Rocky"
       performer: "Kim Milford"
       person_id: "63808"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Eddie"
-      performer: "Meat Loaf"
-      person_id: "77930"
       billing: null
       start: null
       end: null
@@ -472,11 +458,9 @@ No pre-Broadway engagement recorded.
 | Columbia | Boni Enten |
 | Dr. Scott; Eddie | Meat Loaf |
 | Eddie | David Patrick Kelly |
-| Eddie | Meat Loaf |
 | Frank 'N' Furter | Tim Curry |
 | Janet Weiss | Abigale Haness |
 | Janet Weiss | Pamela Palluzzi |
-| Magenta | Jamie Donnelly |
 | Magenta; Popcorn Girl | Jamie Donnelly |
 | Narrator | Graham Jarvis |
 | Riff Raff | Richard O'Brien |

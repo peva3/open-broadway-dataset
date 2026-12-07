@@ -51,30 +51,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Performer"
-      performer: "Emily Knapp Chatfield"
-      person_id: "30729"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Evalyn Baron"
-      person_id: "32691"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Daughter"
       performer: "Jennifer Parsons"
       person_id: "54581"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "John S Lionarons"
-      person_id: "58483"
       billing: null
       start: null
       end: null
@@ -86,23 +65,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Performer"
-      performer: "Lenka Peterson"
-      person_id: "65965"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Daughter"
       performer: "Lynn Lobban"
       person_id: "70449"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Marjorie Berman"
-      person_id: "74322"
       billing: null
       start: null
       end: null
@@ -577,11 +542,6 @@ No pre-Broadway engagement recorded.
 | Musician Daughter | Melanie Sue Harby |
 | Musician Son | John S Lionarons |
 | Musician Son | Joseph A Waterkotte |
-| Performer | Emily Knapp Chatfield |
-| Performer | Evalyn Baron |
-| Performer | John S Lionarons |
-| Performer | Lenka Peterson |
-| Performer | Marjorie Berman |
 | Sarah | Lenka Peterson |
 
 Roles are alphabetical; the source does not preserve billing order.

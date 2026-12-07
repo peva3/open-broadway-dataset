@@ -37,13 +37,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Barber"
-      performer: "Bill Christ"
-      person_id: "11077"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Bellhop"
       performer: "Danny Rutigliano"
       person_id: "21201"
@@ -61,13 +54,6 @@ people:
     - character: "Another Bellhop"
       performer: "Freddy Arsenault"
       person_id: "36766"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Helen"
-      performer: "Jennifer Regan"
-      person_id: "54589"
       billing: null
       start: null
       end: null
@@ -780,14 +766,12 @@ No pre-Broadway engagement recorded.
 | Another Bellhop | Freddy Arsenault |
 | Another Bellhop; Bootblack | Danny Rutigliano |
 | Assistant Manager | Andrew Weems |
-| Barber | Bill Christ |
 | Barber | Robert Emmet Lunney |
 | Bellhop | Danny Rutigliano |
 | Billie Dawn | Nina Arianda |
 | Ed Devery | Frank Wood |
 | Eddie Brock | Michael McGrath |
 | Harry Brock | Jim Belushi |
-| Helen | Jennifer Regan |
 | Helen, a maid | Jennifer Regan |
 | Manicurist | Liv Rooth |
 | Mrs. Hedges | Patricia Hodges |

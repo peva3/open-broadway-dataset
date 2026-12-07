@@ -44,13 +44,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Bartender"
-      performer: "Austin Meldon"
-      person_id: "7792"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "The Young Covey"
       performer: "Denis O'Dea"
       person_id: "22946"
@@ -250,7 +243,6 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| Bartender | Austin Meldon |
 | Bartender; Corporal Stoddart | Austin Meldon |
 | Bessie Burgess | Maureen Delany |
 | Capt. Brennan | Joseph Linnane |

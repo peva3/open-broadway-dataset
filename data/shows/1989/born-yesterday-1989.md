@@ -58,13 +58,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "A Bellhop"
-      performer: "Gregory Jbara"
-      person_id: "41982"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Helen"
       performer: "Heather Ehlers"
       person_id: "44853"
@@ -578,7 +571,6 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | A Barber; A Waiter; Bellhop | Paul Hebron |
-| A Bellhop | Gregory Jbara |
 | A Bellhop; A Bootblack | Gregory Jbara |
 | A Manicurist | Charlotte Booker |
 | Another Bellhop | Paul Hebron |

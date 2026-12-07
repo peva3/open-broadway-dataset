@@ -30,37 +30,9 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Bandsman Bricoux"
-      performer: "Adam Alexi Malle"
-      person_id: "751"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Henry Etches"
       performer: "Allan Corduner"
       person_id: "3657"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ida Straus"
-      performer: "Alma Cuervo"
-      person_id: "3922"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "4th Officer Joseph Boxhall"
-      performer: "Andy Taylor"
-      person_id: "4909"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "3rd Class Passenger"
-      performer: "Becky Ann Baker"
-      person_id: "8971"
       billing: null
       start: null
       end: null
@@ -86,27 +58,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Jim Farrell"
-      performer: "Clarke Thorell"
-      person_id: "18741"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "2nd Class Passenger"
-      performer: "David Costabile"
-      person_id: "21640"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "1st Class Passenger"
-      performer: "David Elder"
-      person_id: "21698"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "J. Bruce Ismay"
       performer: "David Garrison"
       person_id: "21761"
@@ -124,41 +75,6 @@ people:
     - character: "Performer"
       performer: "Drew McVety"
       person_id: "25827"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Kate Mullins"
-      performer: "Erin Hill"
-      person_id: "31379"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "3rd Class Passenger"
-      performer: "Henry Stram"
-      person_id: "46402"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "1st Class Passenger"
-      performer: "Jennifer Piech"
-      person_id: "54584"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "3rd Class Passenger"
-      performer: "Jody Gelb"
-      person_id: "56203"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "2nd Class Passenger"
-      performer: "John Bolton"
-      person_id: "56925"
       billing: null
       start: null
       end: null
@@ -184,13 +100,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "3rd Class Passenger"
-      performer: "Joseph Kolinski"
-      person_id: "59737"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Caroline Neville"
       performer: "Judith Blazer"
       person_id: "60675"
@@ -205,44 +114,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "3rd Class Passenger"
-      performer: "Kimberly Hester"
-      person_id: "63852"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "3rd Class Passenger"
-      performer: "Larry Keith"
-      person_id: "64732"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "3rd Class Passenger"
-      performer: "Lisa Datz"
-      person_id: "67972"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "3rd Class Passenger"
-      performer: "Mara Stephens"
-      person_id: "71960"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Harold Bride"
       performer: "Martin Moran"
       person_id: "75325"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "3rd Officer Herbert J. Pitman"
-      performer: "Matthew Bennett"
-      person_id: "76661"
       billing: null
       start: null
       end: null
@@ -261,23 +135,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "3rd Class Passenger"
-      performer: "Michael Mulheren"
-      person_id: "79006"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Stewardess Robinson"
       performer: "Michele Ragusa"
       person_id: "79392"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Edith Corse Evans"
-      performer: "Mindy Cooper"
-      person_id: "80227"
       billing: null
       start: null
       end: null
@@ -289,13 +149,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "3rd Class Passenger"
-      performer: "Robin Irwin"
-      person_id: "95143"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Stewardess Hutchinson"
       performer: "Stephanie Park"
       person_id: "101160"
@@ -303,44 +156,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Chief Engineer Joseph Bell"
-      performer: "Ted Sperling"
-      person_id: "103286"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "1st Class Passenger"
-      performer: "Theresa McCarthy"
-      person_id: "104252"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Alice Beane"
       performer: "Victoria Clark"
       person_id: "107276"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "J. J. Astor"
-      performer: "William Youmans"
-      person_id: "111739"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Matthew Bennett"
-      person_id: "76661"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Joseph Kolinski"
-      person_id: "59737"
       billing: null
       start: null
       end: null
@@ -360,22 +178,8 @@ people:
       end: null
       note: null
     - character: "Unnamed role"
-      performer: "Clarke Thorell"
-      person_id: "18741"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
       performer: "Paul Kandel"
       person_id: "87741"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Henry Stram"
-      person_id: "46402"
       billing: null
       start: null
       end: null
@@ -429,23 +233,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Unnamed role"
-      performer: "Don Stephenson"
-      person_id: "24111"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "1st Class Passenger; Kate McGowen"
       performer: "Jennifer Piech"
       person_id: "54584"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "John Bolton"
-      person_id: "56925"
       billing: null
       start: null
       end: null
@@ -2527,30 +2317,15 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| 1st Class Passenger | Theresa McCarthy |
-| 1st Class Passenger | David Elder |
-| 1st Class Passenger | Jennifer Piech |
 | 1st Class Passenger; 2nd Class Passenger; Frederick Fleet | David Elder |
 | 1st Class Passenger; Jim Farrell | Clarke Thorell |
 | 1st Class Passenger; Kate McGowen | Jennifer Piech |
 | 1st Class Passenger; Kate Mullins | Erin Hill |
 | 1st Class Passenger; Kate Murphey | Theresa McCarthy |
 | 1st Officer William Murdoch; 2nd Class Passenger | David Costabile |
-| 2nd Class Passenger | David Costabile |
-| 2nd Class Passenger | John Bolton |
 | 2nd Class Passenger; 2nd Officer Charles Lightoller | John Bolton |
 | 2nd Class Passenger; 3rd Class Passenger; Edith Corse Evans | Mindy Cooper |
 | 3rd Class Passenger | Charles McAteer |
-| 3rd Class Passenger | Henry Stram |
-| 3rd Class Passenger | Jody Gelb |
-| 3rd Class Passenger | Joseph Kolinski |
-| 3rd Class Passenger | Kimberly Hester |
-| 3rd Class Passenger | Larry Keith |
-| 3rd Class Passenger | Lisa Datz |
-| 3rd Class Passenger | Mara Stephens |
-| 3rd Class Passenger | Michael Mulheren |
-| 3rd Class Passenger | Becky Ann Baker |
-| 3rd Class Passenger | Robin Irwin |
 | 3rd Class Passenger; 3rd Officer Herbert J. Pitman; The Major | Matthew Bennett |
 | 3rd Class Passenger; 4th Officer Joseph Boxhall; Bandsman Taylor; J. H. Rogers | Andy Taylor |
 | 3rd Class Passenger; Bandsman Bricoux; Quartermaster Robert Hichens | Adam Alexi Malle |
@@ -2567,27 +2342,18 @@ No pre-Broadway engagement recorded.
 | 3rd Class Passenger; Madeleine Astor | Lisa Datz |
 | 3rd Class Passenger; Marion Thayer | Robin Irwin |
 | 3rd Class Passenger; Mme. Aubert | Kimberly Hester |
-| 3rd Officer Herbert J. Pitman | Matthew Bennett |
-| 4th Officer Joseph Boxhall | Andy Taylor |
 | Alice Beane | Victoria Clark |
-| Bandsman Bricoux | Adam Alexi Malle |
 | Capt. E. J. Smith | John Cunningham |
 | Captain E.J. Smith | John Cunningham |
 | Caroline Neville | Judith Blazer |
 | Caroline Neville | Judy Blazer |
 | Charles Clarke | Don Stephenson |
-| Chief Engineer Joseph Bell | Ted Sperling |
 | Edgar Beane | Bill Buell |
-| Edith Corse Evans | Mindy Cooper |
 | Frederick Barrett | Brian d'Arcy James |
 | Harold Bride | Martin Moran |
 | Henry Etches | Allan Corduner |
-| Ida Straus | Alma Cuervo |
 | J. Bruce Ismay | David Garrison |
-| J. J. Astor | William Youmans |
-| Jim Farrell | Clarke Thorell |
 | John B. Thayer | Peter Kapetan |
-| Kate Mullins | Erin Hill |
 | Performer | Drew McVety |
 | Performer | John Jellison |
 | Performer | Jonathan Brody |
@@ -2598,14 +2364,8 @@ No pre-Broadway engagement recorded.
 | Thomas Andrews | Michael Cerveris |
 | Unnamed role | Stephen R Buntrock |
 | Unnamed role | Christopher Wells |
-| Unnamed role | Clarke Thorell |
 | Unnamed role | Danny Burstein |
-| Unnamed role | Don Stephenson |
-| Unnamed role | Henry Stram |
-| Unnamed role | John Bolton |
 | Unnamed role | John Jellison |
-| Unnamed role | Joseph Kolinski |
-| Unnamed role | Matthew Bennett |
 | Unnamed role | Adam Pelty |
 | Unnamed role | Paul Kandel |
 

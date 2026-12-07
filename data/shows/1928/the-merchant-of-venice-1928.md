@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Stephano"
-      performer: "Alan Willey"
-      person_id: "1962"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Prince of Morocco"
       performer: "David Leonard"
       person_id: "21982"
@@ -68,13 +61,6 @@ people:
     - character: "Solanio"
       performer: "Hardie Albright"
       person_id: "43163"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Old Gobbo"
-      performer: "Henry Morrell"
-      person_id: "46289"
       billing: null
       start: null
       end: null
@@ -285,14 +271,12 @@ No pre-Broadway engagement recorded.
 | Launcelot Gobbo | Romney Brent |
 | Lorenzo | Guido Nadzo |
 | Nerissa | Spring Byington |
-| Old Gobbo | Henry Morrell |
 | Old Gobbo; Tubal | Henry Morrell |
 | Portia | Peggy Wood |
 | Prince of Morocco | David Leonard |
 | Salarino | Sydney Booth |
 | Shylock | George Arliss |
 | Solanio | Hardie Albright |
-| Stephano | Alan Willey |
 
 Roles are alphabetical; the source does not preserve billing order.
 

@@ -37,13 +37,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Charles"
-      performer: "Boyd Davis"
-      person_id: "12537"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "President of the Divorce Court"
       performer: "Donald Campbell"
       person_id: "24198"
@@ -82,13 +75,6 @@ people:
     - character: "A Waiter"
       performer: "Julius Campo"
       person_id: "61333"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Henriette"
-      performer: "Kay McKay"
-      person_id: "62862"
       billing: null
       start: null
       end: null
@@ -319,13 +305,11 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | A Waiter | Julius Campo |
 | Assessor to the Court | Niska Stefanini |
-| Charles | Boyd Davis |
 | Charles; Dolly's Butler | Boyd Davis |
 | Clerk of the Court | Graham Velsey |
 | Dolly Molinar | Bettina Hall |
 | Dolly's Footman | George Spelvin |
 | Eric Molinar | Walter Slezak |
-| Henriette | Kay McKay |
 | Henriette; Dolly's Maid | Kay McKay |
 | Irma | Olive Olsen |
 | Marquis De Chatelard | George Grossmith |

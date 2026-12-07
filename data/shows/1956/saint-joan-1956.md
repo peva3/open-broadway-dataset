@@ -44,13 +44,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Unnamed role"
-      performer: "Chris Gampel"
-      person_id: "17705"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "The Inquisitor"
       performer: "David J Stewart"
       person_id: "21880"
@@ -93,13 +86,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Unnamed role"
-      performer: "Janet Dowd"
-      person_id: "52853"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Court Page"
       performer: "John Glennon"
       person_id: "57565"
@@ -128,13 +114,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "The Executioner"
-      performer: "Paul Sparer"
-      person_id: "88007"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "English Soldier"
       performer: "Peter Falk"
       person_id: "89135"
@@ -145,13 +124,6 @@ people:
     - character: "Dunois' Page"
       performer: "Ralph Williams"
       person_id: "91230"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Thomas de Courcelles"
-      performer: "Richard Purdy"
-      person_id: "93062"
       billing: null
       start: null
       end: null
@@ -699,17 +671,13 @@ No pre-Broadway engagement recorded.
 | The Dauphin | Michael Wager |
 | The Duke de la Trémouille | Chris Gampel |
 | The Earl of Warwick | Kent Smith |
-| The Executioner | Paul Sparer |
 | The Inquisitor | Thayer David |
 | The Inquisitor | David J Stewart |
-| Thomas de Courcelles | Richard Purdy |
 | Unnamed role | Tom Clancy |
 | Unnamed role | Byron Russell |
-| Unnamed role | Chris Gampel |
 | Unnamed role | David J Stewart |
 | Unnamed role | Alexander Scourby |
 | Unnamed role | James Neylin |
-| Unnamed role | Janet Dowd |
 | Unnamed role | Lee Richardson |
 | Unnamed role | Robert Ludlum |
 | Unnamed role | Jennifer Hill |

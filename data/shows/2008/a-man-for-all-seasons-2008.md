@@ -44,13 +44,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Performer"
-      performer: "Emily Dorsch"
-      person_id: "30688"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Sir Thomas More"
       performer: "Frank Langella"
       person_id: "35664"
@@ -138,13 +131,6 @@ people:
     - character: "Thomas Cranmer"
       performer: "George Morfogen"
       person_id: "39150"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "The Jailor"
-      performer: "Charles Borland"
-      person_id: "15992"
       billing: null
       start: null
       end: null
@@ -679,13 +665,11 @@ No pre-Broadway engagement recorded.
 | King Henry VIII | Patrick Page |
 | Margaret More | Hannah Cabell |
 | Matthew | Peter Bradbury |
-| Performer | Emily Dorsch |
 | Richard Rich | Jeremy Strong |
 | Signor Chapuys | Triney Sandoval |
 | Sir Thomas More | Frank Langella |
 | Steward | Peter Bradbury |
 | The Duke of Norfolk | Michel Gill |
-| The Jailor | Charles Borland |
 | The Woman | Patricia Hodges |
 | Thomas Cranmer | George Morfogen |
 | Thomas Cromwell | Zach Grenier |

@@ -170,13 +170,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble"
-      performer: "Louise Robinson"
-      person_id: "69600"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Rockets"
       performer: "Obba Babatundé"
       person_id: "85641"
@@ -787,7 +780,6 @@ No pre-Broadway engagement recorded.
 | Ensemble | Kiki Shepard |
 | Ensemble | Lewis Whitlock |
 | Ensemble | Loretta Abbott |
-| Ensemble | Louise Robinson |
 | Ensemble | Avon Testamark |
 | Ensemble | Pail Cook'Tartt |
 | Ensemble | Paul Cook'Tartt |

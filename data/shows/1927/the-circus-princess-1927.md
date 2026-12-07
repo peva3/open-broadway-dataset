@@ -86,13 +86,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Majordomo"
-      performer: "Edmund Ruffner"
-      person_id: "27346"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Footman"
       performer: "Edouard Grobe"
       person_id: "27599"
@@ -124,13 +117,6 @@ people:
     - character: "Frau Schlumberger"
       performer: "Florence Morrison"
       person_id: "34181"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Frank Horn"
-      person_id: "35576"
       billing: null
       start: null
       end: null
@@ -170,37 +156,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Prince Alexis Orloff"
-      performer: "Guy Robertson"
-      person_id: "42372"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Constantine"
-      performer: "Harry Shackelford"
-      person_id: "44387"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble"
       performer: "Herbert Eaddy"
       person_id: "46584"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Herbert Lyle"
-      person_id: "46660"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "First Waiter"
-      performer: "James C Morton"
-      person_id: "51290"
       billing: null
       start: null
       end: null
@@ -310,13 +268,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "First Cossack"
-      performer: "Poodles Hanneford"
-      person_id: "90332"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble"
       performer: "Raymond Moore"
       person_id: "91767"
@@ -338,13 +289,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Loris"
-      performer: "Roy Vitalis"
-      person_id: "96646"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble"
       performer: "Russell Bryant"
       person_id: "96927"
@@ -362,13 +306,6 @@ people:
     - character: "Baron Sakuskine"
       performer: "Stanley Harrison"
       person_id: "100888"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Starr West Jones"
-      person_id: "101004"
       billing: null
       start: null
       end: null
@@ -397,13 +334,6 @@ people:
     - character: "Ensemble"
       performer: "Tom Donohue"
       person_id: "105360"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Virginia Hassell"
-      person_id: "107896"
       billing: null
       start: null
       end: null
@@ -712,13 +642,10 @@ No pre-Broadway engagement recorded.
 | Baron Sakuskine | Stanley Harrison |
 | Bus Boy; First Cossack | Poodles Hanneford |
 | Commissionaire; Majordomo | Edmund Ruffner |
-| Constantine | Harry Shackelford |
 | Constantine; Ensemble | Harry Shackelford |
-| Ensemble | Starr West Jones |
 | Ensemble | Stella Shields |
 | Ensemble | Thomas Coppe |
 | Ensemble | Tom Donohue |
-| Ensemble | Virginia Hassell |
 | Ensemble | Bill Arnold |
 | Ensemble | William Browne |
 | Ensemble | Wilma Miller |
@@ -730,10 +657,8 @@ No pre-Broadway engagement recorded.
 | Ensemble | Eleanor Witmar |
 | Ensemble | Alfred Russ |
 | Ensemble | Florence Kowalewska |
-| Ensemble | Frank Horn |
 | Ensemble | Gerald Moore |
 | Ensemble | Herbert Eaddy |
-| Ensemble | Herbert Lyle |
 | Ensemble | Jessica Hagenah |
 | Ensemble | John Zimmerman |
 | Ensemble | Karin Colon |
@@ -750,8 +675,6 @@ No pre-Broadway engagement recorded.
 | Ensemble | Rose Gordon |
 | Ensemble | Russell Bryant |
 | Ensemble | Sam True |
-| First Cossack | Poodles Hanneford |
-| First Waiter | James C Morton |
 | First Waiter; Pinelli; Second Cossack | James C Morton |
 | Footman | Edouard Grobe |
 | Frau Schlumberger | Florence Morrison |
@@ -759,14 +682,11 @@ No pre-Broadway engagement recorded.
 | Grand Duke's Adjutant; Nicholas; Ensemble | Starr West Jones |
 | Ivan Panin | Joseph Toner |
 | Lieutenant Petrovitch; Ensemble | Frank Horn |
-| Loris | Roy Vitalis |
 | Loris; Ensemble | Roy Vitalis |
 | Mabel Gibson | Gloria Foy |
-| Majordomo | Edmund Ruffner |
 | Mr. X; Prince Alexis Orloff | Guy Robertson |
 | Pelican | George Bickel |
 | Porter; Ensemble | William Culloo |
-| Prince Alexis Orloff | Guy Robertson |
 | Prince Palinsky | Arthur Barry |
 | Princess Fedora Palinska | Desiree Tabor |
 | Stanislavsky | Robert E O'Connor |

@@ -37,13 +37,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Sailor"
-      performer: "Alfred Paschall"
-      person_id: "3027"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble"
       performer: "Constance Friend"
       person_id: "19558"
@@ -65,27 +58,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Guildenstern"
-      performer: "Emmett Rogers"
-      person_id: "30968"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Frederic Carney"
-      person_id: "36784"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Gentleman"
-      performer: "George Keane"
-      person_id: "38956"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Claudius"
       performer: "Henry Edwards"
       person_id: "46107"
@@ -93,44 +65,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Reynaldo"
-      performer: "Henry Jones"
-      person_id: "46209"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Howard Wierum"
-      person_id: "47569"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Lady in Waiting"
-      performer: "Jackson Perkins"
-      person_id: "50855"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble"
       performer: "Jessie Dimond"
       person_id: "55246"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Fortinbras"
-      performer: "John Barclay"
-      person_id: "56837"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Player"
-      performer: "John McQuade"
-      person_id: "58133"
       billing: null
       start: null
       end: null
@@ -145,20 +82,6 @@ people:
     - character: "Ophelia"
       performer: "Katherine Locke"
       person_id: "62321"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Player Queen"
-      performer: "Kurt Richards"
-      person_id: "64232"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Rosencrantz"
-      performer: "Lauren Gilbert"
-      person_id: "65069"
       billing: null
       start: null
       end: null
@@ -198,51 +121,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "First Gravedigger"
-      performer: "Rhys Williams"
-      person_id: "92400"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Laertes"
       performer: "Sydney Smith"
       person_id: "102578"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Priest"
-      performer: "Walter Williams"
-      person_id: "109368"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Hamlet; Hamlet"
-      performer: "Maurice Evans"
-      person_id: "77141"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Gertrude; Gertrude"
-      performer: "Mady Christians"
-      person_id: "71499"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Claudius; Claudius"
-      performer: "Henry Edwards"
-      person_id: "46107"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ophelia; Ophelia"
-      performer: "Katherine Locke"
-      person_id: "62321"
       billing: null
       start: null
       end: null
@@ -488,45 +369,28 @@ No pre-Broadway engagement recorded.
 | Bernardo; Ensemble; Player; Sailor | John McQuade |
 | Captain; Ensemble; Sailor | Alfred Paschall |
 | Claudius | Henry Edwards |
-| Claudius; Claudius | Henry Edwards |
 | Cornelius; Ensemble | Frederic Carney |
 | Ensemble | Constance Friend |
 | Ensemble | Alexander Nicol |
-| Ensemble | Frederic Carney |
-| Ensemble | Howard Wierum |
 | Ensemble | Jessie Dimond |
 | Ensemble | June Brown |
 | Ensemble | Melvin Parks |
 | Ensemble; Lady in Waiting | Jackson Perkins |
 | Ensemble; Player | Howard Wierum |
-| First Gravedigger | Rhys Williams |
 | First Gravedigger; Player King | Rhys Williams |
-| Fortinbras | John Barclay |
 | Fortinbras; Ghost | John Barclay |
 | Francisco; Rosencrantz | Lauren Gilbert |
-| Gentleman | George Keane |
 | Gertrude | Mady Christians |
-| Gertrude; Gertrude | Mady Christians |
-| Guildenstern | Emmett Rogers |
 | Hamlet | Maurice Evans |
-| Hamlet; Hamlet | Maurice Evans |
 | Horatio | Donald Randolph |
-| Lady in Waiting | Jackson Perkins |
 | Laertes | Sydney Smith |
 | Marcellus | Donald Cameron |
 | Ophelia | Katherine Locke |
-| Ophelia; Ophelia | Katherine Locke |
 | Osric | Maury Tuckerman |
 | Page; Player Queen | Kurt Richards |
-| Player | John McQuade |
-| Player Queen | Kurt Richards |
 | Polonius | Raymond Johnson |
-| Priest | Walter Williams |
 | Priest; Voltemand | Walter Williams |
-| Reynaldo | Henry Jones |
 | Reynaldo; Second Gravedigger | Henry Jones |
-| Rosencrantz | Lauren Gilbert |
-| Sailor | Alfred Paschall |
 
 Roles are alphabetical; the source does not preserve billing order.
 

@@ -107,13 +107,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Neilly McNeill; Neilly McNeill"
-      performer: "Stanley Greene"
-      person_id: "100881"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Muh Hack"
       performer: "Abbie Mitchell Cook"
       person_id: "523"
@@ -289,7 +282,6 @@ No pre-Broadway engagement recorded.
 | Muh Hack | Abbie Mitchell Cook |
 | Muh Mack | Abbie Mitchell |
 | Neilly McNeill | Stanley Greene |
-| Neilly McNeill; Neilly McNeill | Stanley Greene |
 | Puny Avery | James Dunmore |
 
 Roles are alphabetical; the source does not preserve billing order.

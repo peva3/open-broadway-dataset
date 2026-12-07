@@ -86,23 +86,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Another Soldier"
-      performer: "Henry Levin"
-      person_id: "46242"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Petra"
       performer: "Hilda Bruce"
       person_id: "46974"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "A Prowler"
-      performer: "John Gerard"
-      person_id: "57544"
       billing: null
       start: null
       end: null
@@ -135,13 +121,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "An Artilleryman"
-      performer: "Michael Sage"
-      person_id: "79143"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Another Assault Guard"
       performer: "Peter Knego"
       person_id: "89275"
@@ -152,20 +131,6 @@ people:
     - character: "Holt"
       performer: "Philip Lewis"
       person_id: "89773"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "A Sentry"
-      performer: "Raoul Henry"
-      person_id: "91407"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "First Waiter"
-      performer: "Sid Cassel"
-      person_id: "100024"
       billing: null
       start: null
       end: null
@@ -369,22 +334,17 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | A General from Germany | William F Schoeller |
 | A Man in Civilian Clothes | David Leonard |
-| A Prowler | John Gerard |
 | A Prowler; A Thin Officer; Second Waiter | John Gerard |
-| A Sentry | Raoul Henry |
 | A Sentry; Another Assault Guard | Raoul Henry |
 | A Signaler; Another Soldier | Henry Levin |
 | A Soldier from New York | Wendell K Phillips |
-| An Artilleryman | Michael Sage |
 | An Artilleryman; An Assault Guard; Another Sentry | Michael Sage |
 | Anita | Lenore Ulric |
 | Another Assault Guard | Fred Catania |
 | Another Assault Guard | Peter Knego |
-| Another Soldier | Henry Levin |
 | Antonio | Arnold Moss |
 | Dorothy Bridges | Katherine Locke |
 | Doyle | Charles Jordan |
-| First Waiter | Sid Cassel |
 | First Waiter; Hotel Electrician | Sid Cassel |
 | Holt | Philip Lewis |
 | Hotel Manager | Emil Boreo |

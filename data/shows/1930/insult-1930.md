@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Sidin"
-      performer: "Ali Taieb Boucari"
-      person_id: "3112"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Major De Weert"
       performer: "DA Clarke Smith"
       person_id: "20383"
@@ -240,7 +233,6 @@ No pre-Broadway engagement recorded.
 | Kees Witte | Roland Hogue |
 | Major De Weert | DA Clarke Smith |
 | Sarbini | HH McCollum |
-| Sidin | Ali Taieb Boucari |
 | Sidin; A Messenger | Ali Taieb Boucari |
 
 Roles are alphabetical; the source does not preserve billing order.

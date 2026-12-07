@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Beauticians"
-      performer: "Andrew Weems"
-      person_id: "4820"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Pantalone"
       performer: "Bill Cohen"
       person_id: "11080"
@@ -72,13 +65,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Dancing Water Soloist"
-      performer: "Erico Villanueva"
-      person_id: "31332"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ninetta"
       performer: "Jan Leslie Harding"
       person_id: "52408"
@@ -93,13 +79,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble"
-      performer: "Ken Barnett"
-      person_id: "63136"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ninetta"
       performer: "Kristine Nielsen"
       person_id: "64183"
@@ -107,30 +86,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Pompea"
-      performer: "Lee Lewis"
-      person_id: "65653"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Singing Apple"
-      performer: "Meredith Patterson"
-      person_id: "78240"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Truffaldino"
       performer: "Ned Eisenberg"
       person_id: "84039"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Servant/Marching Band/Puppeteer"
-      performer: "Ramón Flowers"
-      person_id: "91272"
       billing: null
       start: null
       end: null
@@ -149,23 +107,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble"
-      performer: "Sarah Jane Nelson"
-      person_id: "98743"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Renzo"
       performer: "Sebastian Roché"
       person_id: "99195"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Singing Apple Soloist"
-      performer: "Sophia Salguero"
-      person_id: "100602"
       billing: null
       start: null
       end: null
@@ -955,28 +899,20 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Barbarina | Katie MacNichol |
-| Beauticians | Andrew Weems |
 | Beauticians; Pantalone; Pierrot; Voice of Calmon | Andrew Weems |
 | Brighella | Reg E Cathey |
-| Dancing Water Soloist | Erico Villanueva |
 | Dancing Water Soloist; Servant/Marching Band/Puppeteer | Erico Villanueva |
 | Dancing Water; Servant/Marching Band/Puppeteer | Ramón Flowers |
-| Ensemble | Ken Barnett |
-| Ensemble | Sarah Jane Nelson |
 | Ninetta | Jan Leslie Harding |
 | Ninetta | Kristine Nielsen |
 | Pantalone | Bill Cohen |
-| Pompea | Lee Lewis |
 | Pompea; Voice Of Serpentina | Lee Lewis |
 | Renzo | Sebastian Roché |
 | Servant/Marching Band/Puppeteer | Tricia Paoluccio |
 | Servant/Marching Band/Puppeteer | Ken Barnett |
-| Servant/Marching Band/Puppeteer | Ramón Flowers |
 | Servant/Marching Band/Puppeteer; Singing Apple | Meredith Patterson |
 | Servant/Marching Band/Puppeteer; Singing Apple | Sarah Jane Nelson |
 | Servant/Marching Band/Puppeteer; Singing Apple Soloist | Sophia Salguero |
-| Singing Apple | Meredith Patterson |
-| Singing Apple Soloist | Sophia Salguero |
 | Smeraldina | Didi Conn |
 | Tartaglia | Derek Smith |
 | Tartagliona | Edward Hibbert |

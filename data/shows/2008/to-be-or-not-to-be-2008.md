@@ -65,13 +65,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Major Schweinlich"
-      performer: "Jimmy Smagula"
-      person_id: "55706"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Anna"
       performer: "Kristine Nielsen"
       person_id: "64183"
@@ -117,13 +110,6 @@ people:
     - character: "Grunberg"
       performer: "Robert Dorfman"
       person_id: "93993"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Rocco Sisto"
-      person_id: "95228"
       billing: null
       start: null
       end: null
@@ -688,12 +674,10 @@ No pre-Broadway engagement recorded.
 | Eva | Marina Squerciati |
 | Grunberg | Robert Dorfman |
 | Josef | David Rasche |
-| Major Schweinlich | Jimmy Smagula |
 | Major Schweinlich; Walowski | Jimmy Smagula |
 | Maria | Jan Maxwell |
 | Officer | Mark J Sullivan |
 | Officer | Mark Jude Sullivan |
-| Performer | Rocco Sisto |
 | Performer; Silewski | Rocco Sisto |
 | Rowicz | Peter Benson |
 | Silewski | Rufus Collins |

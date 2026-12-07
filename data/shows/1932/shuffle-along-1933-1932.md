@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Waiter"
-      performer: "Adolph Henderson"
-      person_id: "1122"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Singing Ensemble"
       performer: "Annis Davis"
       person_id: "6102"
@@ -75,13 +68,6 @@ people:
     - character: "Dancing Girl"
       performer: "Carolyn Rich"
       person_id: "15060"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Singing Ensemble"
-      performer: "Catherine Brooks"
-      person_id: "15318"
       billing: null
       start: null
       end: null
@@ -198,23 +184,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Singing Ensemble"
-      performer: "Herman Reed"
-      person_id: "46837"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Sam"
       performer: "Howard Hill"
       person_id: "47431"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Singing Ensemble"
-      performer: "Ida Brown"
-      person_id: "47993"
       billing: null
       start: null
       end: null
@@ -229,20 +201,6 @@ people:
     - character: "Singing Ensemble"
       performer: "James Anderson"
       person_id: "51158"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Summons Server"
-      performer: "James Arnold"
-      person_id: "51164"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Sheriff"
-      performer: "Joe Willis"
-      person_id: "56547"
       billing: null
       start: null
       end: null
@@ -264,13 +222,6 @@ people:
     - character: "Edith Wilkes"
       performer: "Lavada Carter"
       person_id: "65219"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "A Customer"
-      performer: "Louise Williams"
-      person_id: "69659"
       billing: null
       start: null
       end: null
@@ -331,13 +282,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Singing Ensemble"
-      performer: "Romaine Johns"
-      person_id: "95575"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Dancing Boy"
       performer: "Roy Carter"
       person_id: "96497"
@@ -355,13 +299,6 @@ people:
     - character: "Singing Ensemble"
       performer: "Rudolph Scott"
       person_id: "96802"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dancing Boy"
-      performer: "Taps Miller"
-      person_id: "103075"
       billing: null
       start: null
       end: null
@@ -674,13 +611,11 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| A Customer | Louise Williams |
 | A Customer; Singing Ensemble | Louise Williams |
 | Alice Walker | Vivian Baber |
 | At the Piano | Eubie Blake |
 | Caesar Jones | Mantan Moreland |
 | Dance Specialty | Four Flash Devils |
-| Dancing Boy | Taps Miller |
 | Dancing Boy | Bill Bailey |
 | Dancing Boy | Willie Avant |
 | Dancing Boy | Derby Wilson |
@@ -710,20 +645,15 @@ No pre-Broadway engagement recorded.
 | Mrs. Jones | Edith Wilson |
 | Office Boy; Singing Ensemble | Herman Reed |
 | Sam | Howard Hill |
-| Sheriff | Joe Willis |
 | Sheriff; Singing Ensemble | Joe Willis |
 | Shipping Clerk; Singing Ensemble | Romaine Johns |
 | Singing Ensemble | Tony Gaytzera |
-| Singing Ensemble | Catherine Brooks |
 | Singing Ensemble | David Collins |
 | Singing Ensemble | Douglass Felix |
-| Singing Ensemble | Herman Reed |
-| Singing Ensemble | Ida Brown |
 | Singing Ensemble | James Anderson |
 | Singing Ensemble | Annis Davis |
 | Singing Ensemble | Larry Seymour |
 | Singing Ensemble | Aurora Edwards |
-| Singing Ensemble | Romaine Johns |
 | Singing Ensemble | Roy Holland |
 | Singing Ensemble | Rudolph Scott |
 | Singing Ensemble | Bernie Brown |
@@ -733,11 +663,9 @@ No pre-Broadway engagement recorded.
 | Singing Ensemble; Waiter | Adolph Henderson |
 | Steve Jenkins | FE Miller |
 | Steve Jenkins | Flournoy Miller |
-| Summons Server | James Arnold |
 | Sylvia Williams | Fay Conty |
 | Taxi Ben | Marshall Rodgers |
 | Tom Sharp | Noble Sissle |
-| Waiter | Adolph Henderson |
 
 Roles are alphabetical; the source does not preserve billing order.
 

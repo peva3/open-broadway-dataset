@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Performer"
-      performer: "Valerie French"
-      person_id: "106594"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Valerie Pitman"
       performer: "Ann Bell"
       person_id: "pbp-annbell"
@@ -252,7 +245,6 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | David Lord | Roddy Maude-Roxby |
-| Performer | Valerie French |
 | Sarah Lord | Valerie French |
 | Stuart Wheeler | Francis Matthews |
 | Valerie Pitman | Ann Bell |

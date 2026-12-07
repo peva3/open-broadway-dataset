@@ -52,13 +52,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Harry"
-      performer: "Ben Wrigley"
-      person_id: "9343"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Mrs. Higgins"
       performer: "Cathleen Nesbitt"
       person_id: "15502"
@@ -66,30 +59,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Hoxton Man"
-      performer: "Clifford Fearl"
-      person_id: "19076"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Singing Ensemble"
       performer: "Cynthia Sophiea"
       person_id: "20235"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Major-Domo"
-      performer: "David Cale Johnson"
-      person_id: "21592"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Servant"
-      performer: "David Miles"
-      person_id: "22065"
       billing: null
       start: null
       end: null
@@ -104,27 +76,6 @@ people:
     - character: "Mrs. Higgins's Maid"
       performer: "Elizabeth Worthington"
       person_id: "29812"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Singing Ensemble"
-      performer: "Ellen McLain"
-      person_id: "29975"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dancing Ensemble"
-      performer: "Eric Alderfer"
-      person_id: "31099"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Singing Ensemble"
-      performer: "Frank Bouley"
-      person_id: "35236"
       billing: null
       start: null
       end: null
@@ -171,41 +122,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Fourth Cockney"
-      performer: "Jeffrey Calder"
-      person_id: "54279"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Singing Ensemble"
-      performer: "Jeralyn Glass"
-      person_id: "54687"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Footman"
-      performer: "John Caleb"
-      person_id: "57059"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Bystander"
-      performer: "Joseph Billone"
-      person_id: "59424"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Singing Ensemble"
-      performer: "Judith Thiergaard"
-      person_id: "60743"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Singing Ensemble"
       performer: "Julie Ann Fogt"
       person_id: "61131"
@@ -220,23 +136,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Dancing Ensemble"
-      performer: "Karen Toto"
-      person_id: "61846"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Eliza Doolittle"
       performer: "Kitty Sullivan"
       person_id: "64048"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dancing Ensemble"
-      performer: "Lisa Guignard"
-      person_id: "67989"
       billing: null
       start: null
       end: null
@@ -251,13 +153,6 @@ people:
     - character: "Mrs. Pearce"
       performer: "Marian Baer"
       person_id: "73180"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Mrs. Hopkins/Lady Boxington"
-      performer: "Mary O'Brien"
-      person_id: "76151"
       billing: null
       start: null
       end: null
@@ -297,13 +192,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Footman"
-      performer: "Ned Peterson"
-      person_id: "84059"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Freddy Eynsford-Hill"
       performer: "Nicholas Wyman"
       person_id: "84630"
@@ -321,13 +209,6 @@ people:
     - character: "Henry Higgins"
       performer: "Rex Harrison"
       person_id: "92321"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Lord Boxington"
-      performer: "Richard Ammon"
-      person_id: "92470"
       billing: null
       start: null
       end: null
@@ -1061,18 +942,14 @@ No pre-Broadway engagement recorded.
 | Busker; Dancing Ensemble | Eric Alderfer |
 | Busker; Dancing Ensemble | Lisa Guignard |
 | Butler; Singing Ensemble | Frank Bouley |
-| Bystander | Joseph Billone |
 | Bystander/2d Cockney | Ned Coulter |
 | Bystander; Dancing Ensemble | Joseph Billone |
 | Colonel Pickering | Jack Gwillim |
 | Dancing Ensemble | "ii" Alan Gilbert |
-| Dancing Ensemble | Eric Alderfer |
 | Dancing Ensemble | Gail Lohla |
 | Dancing Ensemble | James Boyd Parker |
 | Dancing Ensemble | Karen Paskow |
-| Dancing Ensemble | Karen Toto |
 | Dancing Ensemble | Arlene Columbo |
-| Dancing Ensemble | Lisa Guignard |
 | Dancing Ensemble | Lynn Keeton |
 | Dancing Ensemble | Raul Gallyot |
 | Dancing Ensemble | Ron Crofoot |
@@ -1086,29 +963,20 @@ No pre-Broadway engagement recorded.
 | Eliza Doolittle | Nancy Ringham |
 | First Bartender; Major-Domo; Singing Ensemble | David Cale Johnson |
 | First Cockney; Footman; Singing Ensemble | John Caleb |
-| Footman | John Caleb |
-| Footman | Ned Peterson |
 | Footman; Second Bartender; Singing Ensemble; Third Cockney | Ned Peterson |
-| Fourth Cockney | Jeffrey Calder |
 | Fourth Cockney; Singing Ensemble | Jeffrey Calder |
 | Freddy Eynsford-Hill | Nicholas Wyman |
 | Freddy Eynsford-Hill | Nick Wyman |
-| Harry | Ben Wrigley |
 | Henry Higgins | Michael Allinson |
 | Henry Higgins | Rex Harrison |
-| Hoxton Man | Clifford Fearl |
 | Hoxton Man; Jamie | Clifford Fearl |
 | Lady Boxington; Mrs. Hopkins; Singing Ensemble | Mary O'Brien |
-| Lord Boxington | Richard Ammon |
-| Major-Domo | David Cale Johnson |
 | Mrs. Eynsford-Hill | Harriet Medin |
 | Mrs. Higgins | Cathleen Nesbitt |
 | Mrs. Higgins's Maid | Elizabeth Worthington |
-| Mrs. Hopkins/Lady Boxington | Mary O'Brien |
 | Mrs. Pearce | Marian Baer |
 | Queen of Transylvania | Svetlana McLee Grody |
 | Selsey Man/Harry | Gary Gage |
-| Servant | David Miles |
 | Servant; Singing Ensemble | David Miles |
 | Servant; Singing Ensemble | Ellen McLain |
 | Servant; Singing Ensemble | Jeralyn Glass |
@@ -1116,10 +984,6 @@ No pre-Broadway engagement recorded.
 | Singing Ensemble | Terri Gervais |
 | Singing Ensemble | Cynthia Sophiea |
 | Singing Ensemble | Diana Lynne Drew |
-| Singing Ensemble | Ellen McLain |
-| Singing Ensemble | Frank Bouley |
-| Singing Ensemble | Jeralyn Glass |
-| Singing Ensemble | Judith Thiergaard |
 | Singing Ensemble | Julie Ann Fogt |
 | Singing Ensemble | Michael McGifford |
 | Unnamed role | Cheryl Kennedy |

@@ -164,13 +164,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Pseudolus"
-      performer: "Nathan Lane"
-      person_id: "83930"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Tintinabula"
       performer: "Pamela Everett"
       person_id: "86631"
@@ -1745,7 +1738,6 @@ No pre-Broadway engagement recorded.
 | Protean | Brad Aspel |
 | Protean | Cory English |
 | Protean | Ray Roderick |
-| Pseudolus | Nathan Lane |
 | Senex | Kenneth Kantor |
 | Senex | Lewis J Stadlen |
 | Tintinabula | Pamela Everett |

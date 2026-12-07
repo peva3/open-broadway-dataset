@@ -93,13 +93,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble"
-      performer: "Edith Laumer"
-      person_id: "27118"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Byron Burns"
       performer: "Eric Brotherson"
       person_id: "31120"
@@ -152,13 +145,6 @@ people:
     - character: "Ensemble"
       performer: "Jack Lyons"
       person_id: "50441"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ruth"
-      performer: "Janice Wallace"
-      person_id: "53008"
       billing: null
       start: null
       end: null
@@ -240,13 +226,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble"
-      performer: "Mitzi Perry"
-      person_id: "81240"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Specialty"
       performer: "Monica Boyer"
       person_id: "81646"
@@ -264,13 +243,6 @@ people:
     - character: "Ensemble"
       performer: "Paul Vincent"
       person_id: "88065"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Renee Russell"
-      person_id: "92227"
       billing: null
       start: null
       end: null
@@ -689,7 +661,6 @@ No pre-Broadway engagement recorded.
 | Ensemble | Zynaid Spencer |
 | Ensemble | Dorothy Hyatt |
 | Ensemble | Dorothy Thomas |
-| Ensemble | Edith Laumer |
 | Ensemble | Ernie DiGennaro |
 | Ensemble | Ginger Lynne |
 | Ensemble | Jack Lyons |
@@ -701,9 +672,7 @@ No pre-Broadway engagement recorded.
 | Ensemble | Louise Fiske |
 | Ensemble | Marilyn J Johnson |
 | Ensemble | Marjorie Gaye |
-| Ensemble | Mitzi Perry |
 | Ensemble | Paul Vincent |
-| Ensemble | Renee Russell |
 | Ensemble | Richard Andre |
 | Ensemble | Robin Marlowe |
 | Ensemble | Marilyn Johnson |
@@ -715,7 +684,6 @@ No pre-Broadway engagement recorded.
 | Mitzi; Ensemble | Mitzi Perry |
 | Playwright | William Nunn |
 | Renee; Ensemble | Renee Russell |
-| Ruth | Janice Wallace |
 | Ruth; Ensemble | Janice Wallace |
 | Specialty | The Harmoneers |
 | Specialty | Crandall Sisters |

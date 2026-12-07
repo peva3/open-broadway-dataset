@@ -44,20 +44,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "The Daughter"
-      performer: "Julie Haydon"
-      person_id: "61185"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "The Mother"
-      performer: "Laurette Taylor"
-      person_id: "65164"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "The Son (Tom Wingfield)"
       performer: "Eddie Dowling"
       person_id: "pbp-eddiedowling"
@@ -335,11 +321,9 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | The Daughter | Betsy Blair |
-| The Daughter | Julie Haydon |
 | The Daughter (Laura Wingfield) | Julie Haydon |
 | The Gentleman Caller | Anthony Ross |
 | The Gentleman Caller (Jim O'Connor) | Anthony Ross |
-| The Mother | Laurette Taylor |
 | The Mother (Amanda Wingfield) | Laurette Taylor |
 | The Son (Tom Wingfield) | Eddie Dowling |
 | Unnamed role | Margaret Wycherly |

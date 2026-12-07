@@ -72,13 +72,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Lady of the Ensemble"
-      performer: "Dorothea Jackson"
-      person_id: "24807"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Comptesse De Marco"
       performer: "Dorothy Maris"
       person_id: "25264"
@@ -142,20 +135,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Leland"
-      performer: "Hugh Ellsworth"
-      person_id: "47658"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Rich Traveler"
-      performer: "Jack Gilchrist"
-      person_id: "50270"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Gentleman of the Ensemble"
       performer: "Jack Riley"
       person_id: "50605"
@@ -184,23 +163,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ship's Captain"
-      performer: "Joey Ray"
-      person_id: "56668"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Flora Baldwin"
       performer: "Leona Powers"
       person_id: "66323"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Lissa"
-      performer: "Leona Stephens"
-      person_id: "66328"
       billing: null
       start: null
       end: null
@@ -264,13 +229,6 @@ people:
     - character: "Gentleman of the Ensemble"
       performer: "William Cope"
       person_id: "110422"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "The Girl"
-      performer: "Zynaid Spencer"
-      person_id: "112662"
       billing: null
       start: null
       end: null
@@ -570,7 +528,6 @@ No pre-Broadway engagement recorded.
 | Lady of the Ensemble | Catherine O'Neal |
 | Lady of the Ensemble | Charlotte Stoll |
 | Lady of the Ensemble | Christine Bromley |
-| Lady of the Ensemble | Dorothea Jackson |
 | Lady of the Ensemble | Dorothy Speicher |
 | Lady of the Ensemble | Edith Stromberg |
 | Lady of the Ensemble | Florence Ward |
@@ -579,15 +536,10 @@ No pre-Broadway engagement recorded.
 | Lady of the Ensemble | Maude Carroll |
 | Lady of the Ensemble; Mimi's Assistant | Dorothea Jackson |
 | Lady of the Ensemble; The Girl | Zynaid Spencer |
-| Leland | Hugh Ellsworth |
-| Lissa | Leona Stephens |
 | Lissa; Peasant Vendor | Leona Stephens |
 | Mimi Chester | Tamara |
 | Phil Doane | Henry Arthur |
-| Rich Traveler | Jack Gilchrist |
-| Ship's Captain | Joey Ray |
 | Spaulding | Joe E Lewis |
-| The Girl | Zynaid Spencer |
 
 Roles are alphabetical; the source does not preserve billing order.
 

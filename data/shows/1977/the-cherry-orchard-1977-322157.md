@@ -58,20 +58,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "A Vagrant"
-      performer: "C S Hayward"
-      person_id: "13834"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dunyasha"
-      performer: "Christine Estabrook"
-      person_id: "17919"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Trofimov, Petr Sergeyevich"
       performer: "David Clennon"
       person_id: "21621"
@@ -180,13 +166,6 @@ people:
     - character: "Sharlotta Ivanovna"
       performer: "Ruby Holbrook"
       person_id: "96734"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Varya"
-      performer: "Suzanne Collins"
-      person_id: "102324"
       billing: null
       start: null
       end: null
@@ -708,11 +687,9 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| A Vagrant | C S Hayward |
 | A Vagrant | Jon DeVries |
 | A Vagrant; Ensemble | C S Hayward |
 | Anya | Marybeth Hurt |
-| Dunyasha | Christine Estabrook |
 | Dunyasha | Meryl Streep |
 | Dunyasha; Ensemble | Christine Estabrook |
 | Ensemble | Bruce McGill |
@@ -738,7 +715,6 @@ No pre-Broadway engagement recorded.
 | Stationmaster | William Duff Griffin |
 | Trofimov, Petr Sergeyevich | David Clennon |
 | Trofimov, Petr Sergeyevich (a student) | Michael Cristofer |
-| Varya | Suzanne Collins |
 | Varya | Gloria Maddox |
 | Varya (adopted daughter of Ranevskaya) | Priscilla Smith |
 | Yasha | Ben Masters |

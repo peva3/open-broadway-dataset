@@ -37,13 +37,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Unnamed role"
-      performer: "Arlene Francis"
-      person_id: "6570"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Atwood Post"
       performer: "Barry Sullivan"
       person_id: "8596"
@@ -316,7 +309,6 @@ No pre-Broadway engagement recorded.
 | Mrs. E. Mortimer Townsend | Helen Gardner |
 | Sally | Florence Britton |
 | Saunders | Colin Dawson |
-| Unnamed role | Arlene Francis |
 | William Fellowes | Edward Lester |
 
 Roles are alphabetical; the source does not preserve billing order.

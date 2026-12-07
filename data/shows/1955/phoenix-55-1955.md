@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "\"Tomorrow Is Here\" Company"
-      performer: "Bill Heyer"
-      person_id: "11153"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "\"Finale\" Performer"
       performer: "Bob Bakanic"
       person_id: "11921"
@@ -44,121 +37,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "The Young Dreamer"
-      performer: "Boris Runanin"
-      person_id: "12502"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Friends, Relatives and Other Disreputable Elements"
-      performer: "Cynthia Price"
-      person_id: "20229"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "\"Finale\" Performer"
       performer: "Dick Korthaze"
       person_id: "23489"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Elise Rhodes"
-      person_id: "29439"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "\"Never Wait For Love\" Singer"
-      performer: "Elton J Warren"
-      person_id: "30467"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "\"Tomorrow Is Here\" Company"
-      performer: "Gemze de Lappe"
-      person_id: "37882"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Mike Snodgrass"
-      performer: "Harvey Lembeck"
-      person_id: "44582"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "\"It Says Here\" Performer"
-      performer: "Jay Harnick"
-      person_id: "53285"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "\"Finale\" Performer"
-      performer: "Jerry Fries"
-      person_id: "54926"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "\"It Says Here\" Performer"
-      performer: "Joshua Shelley"
-      person_id: "60372"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Bradbury"
-      performer: "Kenneth Harvey"
-      person_id: "63355"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Brenda"
-      performer: "Louise Hoff"
-      person_id: "69483"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Viv"
-      performer: "Marge Redmond"
-      person_id: "72754"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Chickie Popjoy"
-      performer: "Nancy Walker"
-      person_id: "83611"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "\"It Says Here\" Performer"
-      performer: "Rain Winslow"
-      person_id: "90972"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "\"It Says Here\" Performer"
-      performer: "Ralph McWilliams"
-      person_id: "91122"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "\"Tomorrow Is Here\" Company"
-      performer: "Shellie Farrell"
-      person_id: "99726"
       billing: null
       start: null
       end: null
@@ -634,7 +515,6 @@ No pre-Broadway engagement recorded.
 | "A Funny Heart" Performer; "Down to the Sea" Performer; "Finale" Performer; "Tomorrow Is Here" Performer; Annie Snodgrass (Upper Birth); Chickie Popjoy (The Ingenue); Millie Wubble (First Prize); The Maiden (The Trap) | Nancy Walker |
 | "Finale" Performer | Bob Bakanic |
 | "Finale" Performer | Dick Korthaze |
-| "Finale" Performer | Jerry Fries |
 | "Finale" Performer; "It Says Here" Performer; "Never Wait For Love" Dancer; "This Tuxedo Is Mine!" Dancer; "Tomorrow Is Here" Company; Friends, Relatives and Other Disreputable Elements (The Trap) | Shellie Farrell |
 | "Finale" Performer; "It Says Here" Performer; "Never Wait For Love" Dancer; "This Tuxedo Is Mine!" Dancer; "Tomorrow Is Here" Company; Friends, Relatives and Other Disreputable Elements (The Trap); Uncle Willie (Upper Birth) | Robert Bakanic |
 | "Finale" Performer; "It Says Here" Performer; "Never Wait For Love" Dancer; "This Tuxedo Is Mine!" Dancer; Friends, Relatives and Other Disreputable Elements (The Trap); "Tomorrow Is Here" Company | Jerry Fries |
@@ -650,25 +530,9 @@ No pre-Broadway engagement recorded.
 | "Finale" Performer; "Opening" Performer; 2nd Customer (Utter Ecstasy); Brenda ('Suburban Retreat"); Nellie (Handy Man Around the House); Tomorrow Is Here Company | Louise Hoff |
 | "Finale" Performer; "Tomorrow Is Here" Company; Delivery Man (Upper Birth); Friends, Relatives and Other Disreputable Elements (The Trap); It Says Here Performer; Photographer (First Prize) | Jay Harnick |
 | "Finale" Performer; Clerk (Utter Ecstasy); Clifford Bodmer (The Ingenue); Dobberman (First Prize); Interviewer ("Tomorrow Is Here"); Mike Snodgrass (Upper Birth); The Father (The Trap) | Harvey Lembeck |
-| "It Says Here" Performer | Jay Harnick |
-| "It Says Here" Performer | Joshua Shelley |
-| "It Says Here" Performer | Rain Winslow |
-| "It Says Here" Performer | Ralph McWilliams |
-| "Never Wait For Love" Singer | Elton J Warren |
-| "Tomorrow Is Here" Company | Bill Heyer |
-| "Tomorrow Is Here" Company | Gemze de Lappe |
-| "Tomorrow Is Here" Company | Shellie Farrell |
-| Bradbury | Kenneth Harvey |
-| Brenda | Louise Hoff |
-| Chickie Popjoy | Nancy Walker |
-| Friends, Relatives and Other Disreputable Elements | Cynthia Price |
-| Mike Snodgrass | Harvey Lembeck |
-| Performer | Elise Rhodes |
 | Performer; "Finale" Performer; "It Says Here" Performer; "This Tuxedo Is Mine!" Singer; Friends, Relatives and Other Disreputable Elements (The Trap); Him ("Just Him"); Tomorrow Is Here Company | Bill Heyer |
 | Performer; "Finale" Performer; "It Says Here" Performer; "Tomorrow Is Here" Company; Amanda Claxton (The Ingenue); Friends, Relatives and Other Disreputable Elements (The Trap; She ("All Around the World") | Elise Rhodes |
-| The Young Dreamer | Boris Runanin |
 | The Young Dreamer (The Trap) | Boris Runanin |
-| Viv | Marge Redmond |
 
 Roles are alphabetical; the source does not preserve billing order.
 

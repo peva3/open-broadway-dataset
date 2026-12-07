@@ -44,20 +44,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Regina Engstrand"
-      performer: "Joan Cordes"
-      person_id: "55874"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Jacob Engstrand"
-      performer: "John Ravold"
-      person_id: "58408"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Pastor Manders"
       performer: "Stuart Beebe"
       person_id: "101808"
@@ -222,14 +208,12 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| Jacob Engstrand | John Ravold |
 | Jacob Engstrand (a carpenter) | John Ravold |
 | Mrs. Helen Alving | Hilda Englund |
 | Mrs. Helen Alving (widow of Cpt. Alving, late Chamberlain to the King) | Hilda Englund |
 | Oswald Alving | Donald Somers |
 | Oswald Alving (Mrs. Alving's son, a painter) | Donald Somers |
 | Pastor Manders | Stuart Beebe |
-| Regina Engstrand | Joan Cordes |
 | Regina Engstrand (Mrs. Alving's maid) | Joan Cordes |
 
 Roles are alphabetical; the source does not preserve billing order.

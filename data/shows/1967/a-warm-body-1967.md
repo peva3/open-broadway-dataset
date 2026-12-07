@@ -31,29 +31,8 @@ venues:
 people:
   cast:
     - character: "Performer"
-      performer: "Doris Rich"
-      person_id: "24744"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Franklin Cover"
-      person_id: "36160"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
       performer: "Kevin McCarthy"
       person_id: "63676"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Lois Markle"
-      person_id: "68354"
       billing: null
       start: null
       end: null
@@ -309,10 +288,7 @@ No pre-Broadway engagement recorded.
 | Kate | Lois Markle |
 | Lola | Dorothy Sefton |
 | Mrs. Finn | Doris Rich |
-| Performer | Doris Rich |
-| Performer | Franklin Cover |
 | Performer | Kevin McCarthy |
-| Performer | Lois Markle |
 | Sally | Rita McLaughlin |
 
 Roles are alphabetical; the source does not preserve billing order.

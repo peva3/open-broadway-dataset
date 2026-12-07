@@ -51,13 +51,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Performer"
-      performer: "Alice Playten"
-      person_id: "3428"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Emmie Thibodeaux"
       performer: "Anika Noni Rose"
       person_id: "5067"
@@ -72,13 +65,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Performer"
-      performer: "Capathia Jenkins"
-      person_id: "14157"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Dotty Moffett"
       performer: "Chandra Wilson"
       person_id: "15807"
@@ -89,13 +75,6 @@ people:
     - character: "Jackie Thibodeaux"
       performer: "Chevon Rutty"
       person_id: "17580"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Chuck Cooper"
-      person_id: "18209"
       billing: null
       start: null
       end: null
@@ -135,30 +114,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Performer"
-      performer: "Marva Hicks"
-      person_id: "75442"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "The Dryer"
       performer: "Milton Craig Nealy"
       person_id: "80065"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Ramona Keller"
-      person_id: "91258"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Reathel Bean"
-      person_id: "91845"
       billing: null
       start: null
       end: null
@@ -201,13 +159,6 @@ people:
     - character: "The Moon"
       performer: "Vanessa A Jones"
       person_id: "106706"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Veanne Cox"
-      person_id: "106769"
       billing: null
       start: null
       end: null
@@ -1321,14 +1272,7 @@ No pre-Broadway engagement recorded.
 | Mr. Stopnick | Larry Keith |
 | Noah Gellman | Sy Adamowsky |
 | Noah Gellman | Harrison Chad |
-| Performer | Veanne Cox |
-| Performer | Capathia Jenkins |
-| Performer | Chuck Cooper |
-| Performer | Alice Playten |
-| Performer | Marva Hicks |
 | Performer | Adam Heller |
-| Performer | Ramona Keller |
-| Performer | Reathel Bean |
 | Rose Stopnick Gellman | Veanne Cox |
 | Stuart Gellman | David Costabile |
 | The Bus; The Dryer | Chuck Cooper |

@@ -135,13 +135,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Priest"
-      performer: "Harry Irvine"
-      person_id: "44079"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Theodotus"
       performer: "Ivan Simpson"
       person_id: "49133"
@@ -173,13 +166,6 @@ people:
     - character: "Iris"
       performer: "Julann Caffrey"
       person_id: "60832"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Persian"
-      performer: "Jules Getlin"
-      person_id: "60862"
       billing: null
       start: null
       end: null
@@ -240,13 +226,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Belzanor"
-      performer: "Norman Roland"
-      person_id: "85482"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Soldier, Courtier, Porter"
       performer: "Ralph Browne"
       person_id: "91018"
@@ -257,20 +236,6 @@ people:
     - character: "Rufio"
       performer: "Ralph Forbes"
       person_id: "91061"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Porter"
-      performer: "Robert Earl Jones"
-      person_id: "94037"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "First Palace Official"
-      performer: "Ronald Telfer"
-      person_id: "95818"
       billing: null
       start: null
       end: null
@@ -705,14 +670,12 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Achillas | Michael Harvey |
 | Apollodorus | John Buckmaster |
-| Belzanor | Norman Roland |
 | Belzanor; Boatman | Norman Roland |
 | Britannus | Arthur Treacher |
 | Centurion; First Palace Official | Ronald Telfer |
 | Charmian | Mary Scott |
 | Cleopatra | Lilli Palmer |
 | First Auxiliary Sentinel | Andrew George |
-| First Palace Official | Ronald Telfer |
 | Ftatateeta | Bertha Belmore |
 | Harpmaster; Priest | Harry Irvine |
 | Iris | Julann Caffrey |
@@ -730,11 +693,8 @@ No pre-Broadway engagement recorded.
 | Major Domo | Tony Randall |
 | Major Domo | Anthony Randall |
 | Nubian Slave; Porter | Robert Earl Jones |
-| Persian | Jules Getlin |
 | Persian; Second Auxiliary Sentinel | Jules Getlin |
-| Porter | Robert Earl Jones |
 | Pothinus | Nicholas Joy |
-| Priest | Harry Irvine |
 | Ptolemy | Donny Harris |
 | Roman Sentinel | Clifford Carpenter |
 | Rufio | Ralph Forbes |

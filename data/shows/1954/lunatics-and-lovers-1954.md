@@ -107,13 +107,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Bellboy"
-      performer: "Maurice Brenner"
-      person_id: "77106"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Joe Gonz"
       performer: "Nat Cantor"
       person_id: "83709"
@@ -431,7 +424,6 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| Bellboy | Maurice Brenner |
 | Bellboy; Waiter | Maurice Brenner |
 | Bride | Lynn Merrill |
 | Bridesmaid | Donna Pearson |

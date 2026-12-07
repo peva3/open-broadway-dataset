@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Katherine Smith"
-      performer: "Caryl Tenney"
-      person_id: "15223"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Vittorio Bruno"
       performer: "Cesare Siepi"
       person_id: "15753"
@@ -68,13 +61,6 @@ people:
     - character: "Gia Campbell"
       performer: "Debra Matthews"
       person_id: "22738"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Father Tommaso"
-      performer: "Frank Bouley"
-      person_id: "35236"
       billing: null
       start: null
       end: null
@@ -114,13 +100,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble"
-      performer: "Ian Michael Towers"
-      person_id: "47948"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Carlton Smith"
       performer: "John Michael King"
       person_id: "58158"
@@ -138,13 +117,6 @@ people:
     - character: "Gia Campbell"
       performer: "Jossie de Guzman"
       person_id: "60412"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Signora Bernardi"
-      performer: "Judy Sabo"
-      person_id: "60812"
       billing: null
       start: null
       end: null
@@ -706,7 +678,6 @@ No pre-Broadway engagement recorded.
 | Ensemble | Spence Ford |
 | Ensemble | Charles Spoerri |
 | Ensemble | David E Thomas |
-| Ensemble | Ian Michael Towers |
 | Ensemble | Karen DiBianco |
 | Ensemble | Kathryn Carter |
 | Ensemble | Kevin Wilson |
@@ -723,17 +694,14 @@ No pre-Broadway engagement recorded.
 | Ensemble; Mildred Karzinski | Kita Bouroff |
 | Ensemble; Salvatore | Ian Michael Towers |
 | Ensemble; Signora Bernardi | Judy Sabo |
-| Father Tommaso | Frank Bouley |
 | Flo Braddock | Virginia Martin |
 | Gia Campbell | Debra Matthews |
 | Gia Campbell | Josie de+Guzman |
 | Gia Campbell | Jossie de Guzman |
-| Katherine Smith | Caryl Tenney |
 | Mayor Nunzio Manzoni | Gonzalo Madurga |
 | Mildred Karzinski | Kita Bouroff+de+Sesa |
 | Roberto Bonafaccio | Joseph d'Angerio |
 | Rosa | Grace Keagy |
-| Signora Bernardi | Judy Sabo |
 | Signora Carmelina Campbell | Georgia Brown |
 | Signora Carmelina Campbell | Lorraine Serabian |
 | Steve Karzinski | Howard Ross |

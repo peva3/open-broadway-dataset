@@ -177,13 +177,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Unnamed role"
-      performer: "Timothy Lynn Kearse"
-      person_id: "105080"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Tessie, èe Assistant Stage Manager"
       performer: "Timothy Lynn Kearse"
       person_id: "105080"
@@ -429,7 +422,6 @@ No pre-Broadway engagement recorded.
 | Smith | Stephen Roberts |
 | Tessie, èe Assistant Stage Manager | Timothy Lynn Kearse |
 | The Electrician | Peter Hobbs |
-| Unnamed role | Timothy Lynn Kearse |
 
 Roles are alphabetical; the source does not preserve billing order.
 

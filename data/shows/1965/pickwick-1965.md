@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Turnkey"
-      performer: "Allan Lokos"
-      person_id: "3689"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble"
       performer: "Ann C Davies"
       person_id: "5210"
@@ -129,27 +122,6 @@ people:
       end: null
       note: null
     - character: "Ensemble"
-      performer: "Edmond Varrato"
-      person_id: "27266"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Elizabeth Parrish"
-      person_id: "29711"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Mr. Leo Hunter"
-      performer: "Gerrit de Beer"
-      person_id: "40093"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
       performer: "Gina Mason"
       person_id: "40594"
       billing: null
@@ -159,13 +131,6 @@ people:
     - character: "Performer"
       performer: "Harry Secombe"
       person_id: "44378"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "2nd Officer"
-      performer: "Haydon Smith"
-      person_id: "44681"
       billing: null
       start: null
       end: null
@@ -180,13 +145,6 @@ people:
     - character: "Ensemble"
       performer: "Jill Alexander"
       person_id: "55362"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Hot Toddy Seller"
-      performer: "Jim Connor"
-      person_id: "55462"
       billing: null
       start: null
       end: null
@@ -215,13 +173,6 @@ people:
     - character: "Augustus Snodgrass"
       performer: "Julian Orchard"
       person_id: "61101"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Jackson"
-      performer: "Keith Perry"
-      person_id: "63011"
       billing: null
       start: null
       end: null
@@ -261,23 +212,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Performer"
-      performer: "Michael Darbyshire"
-      person_id: "78583"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Child"
       performer: "Michael Easton"
       person_id: "78622"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Michael Logan"
-      person_id: "78906"
       billing: null
       start: null
       end: null
@@ -289,23 +226,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Performer"
-      performer: "Nancy Haywood"
-      person_id: "83497"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble"
       performer: "Nancy Stevens"
       person_id: "83597"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Oscar Quitak"
-      person_id: "86259"
       billing: null
       start: null
       end: null
@@ -317,13 +240,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Dr. Slammer"
-      performer: "Peter Costanza"
-      person_id: "89080"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Child"
       performer: "Richard Easton"
       person_id: "92686"
@@ -331,30 +247,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "1st Officer"
-      performer: "Richard Neilson"
-      person_id: "93004"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Roger Le Page"
-      person_id: "95410"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble"
       performer: "Ross Miles"
       person_id: "96409"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Roy Castle"
-      person_id: "96498"
       billing: null
       start: null
       end: null
@@ -387,20 +282,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble"
-      performer: "Taylor Reed"
-      person_id: "103142"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Tony Sympson"
-      person_id: "105976"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Child"
       performer: "Tracy Evans"
       person_id: "106069"
@@ -418,13 +299,6 @@ people:
     - character: "Pickwick"
       performer: "Sir Harry Secombe"
       person_id: "pbp-sirharrysecombe"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Taylor Reed"
-      person_id: "103142"
       billing: null
       start: null
       end: null
@@ -955,9 +829,7 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| 1st Officer | Richard Neilson |
 | 1st Officer; Judge | Richard Neilson |
-| 2nd Officer | Haydon Smith |
 | 2nd Officer; Ensemble; Wicks | Haydon Smith |
 | Augustus Snodgrass | Julian Orchard |
 | Bailiff | Stanley Simmonds |
@@ -970,11 +842,9 @@ No pre-Broadway engagement recorded.
 | Child | Richard Easton |
 | Cold Drinks Seller; Ensemble; Landlord | Edmond Varrato |
 | Dodson | Michael Darbyshire |
-| Dr. Slammer | Peter Costanza |
 | Dr. Slammer; Roker | Peter Costanza |
 | Emily | Sybil Scotford |
 | Ensemble | Susan Cartt |
-| Ensemble | Taylor Reed |
 | Ensemble | William Coppola |
 | Ensemble | Bill Black |
 | Ensemble | William Nuss |
@@ -983,7 +853,6 @@ No pre-Broadway engagement recorded.
 | Ensemble | Clyde Laurents |
 | Ensemble | Don Lawrence |
 | Ensemble | Don Strong |
-| Ensemble | Edmond Varrato |
 | Ensemble | Gina Mason |
 | Ensemble | Ann C Davies |
 | Ensemble | Ann Tell |
@@ -994,7 +863,6 @@ No pre-Broadway engagement recorded.
 | Ensemble | Mary Keller |
 | Ensemble | Michael Amber |
 | Ensemble | Nancy Stevens |
-| Ensemble | Roger Le Page |
 | Ensemble | Ross Miles |
 | Ensemble | Selma Marcus |
 | Ensemble | Ginia Mason |
@@ -1003,34 +871,22 @@ No pre-Broadway engagement recorded.
 | Ensemble; Usher | Taylor Reed |
 | Fat Boy | Joe Richards |
 | Fogg | Tony Sympson |
-| Hot Toddy Seller | Jim Connor |
 | Hot Toddy Seller; Major Domo | Jim Connor |
 | Isabella | Nancy Haywood |
-| Jackson | Keith Perry |
 | Mary | Nancy Barrett |
 | Mr. Jingle | Anton Rodgers |
-| Mr. Leo Hunter | Gerrit de Beer |
 | Mr. Wardle | Michael Logan |
 | Mrs. Bardell | Charlotte Rae |
 | Mrs. Leo Hunter | Elizabeth Parrish |
 | Nathaniel Winkle | Oscar Quitak |
-| Performer | Tony Sympson |
 | Performer | Brendan Barry |
-| Performer | Elizabeth Parrish |
 | Performer | Harry Secombe |
-| Performer | Michael Darbyshire |
-| Performer | Michael Logan |
-| Performer | Nancy Haywood |
-| Performer | Oscar Quitak |
-| Performer | Roy Castle |
 | Pickwick | Sir Harry Secombe |
 | Rachel | Helena Carroll |
 | Sam Weller | Roy Castle |
 | Sgt. Buzfuz | Peter Bull |
 | Sgt. Snubbins; Turnkey | Allan Lokos |
 | Tracy Tupman | John Call |
-| Turnkey | Allan Lokos |
-| Unnamed role | Taylor Reed |
 
 Roles are alphabetical; the source does not preserve billing order.
 

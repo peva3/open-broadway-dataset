@@ -45,27 +45,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Lucentio/Bill Calhoun"
-      performer: "Corbin Bleu"
-      person_id: "19721"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Darius Barnes"
-      person_id: "21275"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Derrick Cobey"
-      person_id: "23155"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble"
       performer: "Erica Mansfield"
       person_id: "31305"
@@ -87,23 +66,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble"
-      performer: "Jesmille Darbouze"
-      person_id: "55066"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Gangster (First Man)"
       performer: "John Pankow"
       person_id: "58297"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Justin Prescott"
-      person_id: "61593"
       billing: null
       start: null
       end: null
@@ -137,36 +102,8 @@ people:
       end: null
       note: null
     - character: "Ensemble"
-      performer: "Preston Truman Boyd"
-      person_id: "90393"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Rick Faugno"
-      person_id: "93319"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Sam Strasfeld"
-      person_id: "98211"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
       performer: "Sarah Meahl"
       person_id: "98772"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Sherisse Springer"
-      person_id: "99776"
       billing: null
       start: null
       end: null
@@ -174,13 +111,6 @@ people:
     - character: "Lois Lane/ Biance"
       performer: "Stephanie Styles"
       person_id: "101176"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Tanya Haglund"
-      person_id: "103062"
       billing: null
       start: null
       end: null
@@ -199,13 +129,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble"
-      performer: "Will Burton"
-      person_id: "109929"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Fred Graham/ Petruchio"
       performer: "Will Chase"
       person_id: "109934"
@@ -220,23 +143,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Fred Graham/Petruchio"
-      performer: "Will Chase"
-      person_id: "109934"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Bill Calhoun/Lucentio"
       performer: "Corbin Bleu"
       person_id: "19721"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Harry Trevor/Baptista"
-      performer: "Mel Johnson Jr."
-      person_id: "78013"
       billing: null
       start: null
       end: null
@@ -1382,39 +1291,26 @@ No pre-Broadway engagement recorded.
 | Bill Calhoun/Lucentio | Corbin Bleu |
 | Cab Driver; Title Dancer; Philip; Ensemble | Justin Prescott |
 | Dance Captain; Ensemble; Gremio (First Suitor) | Will Burton |
-| Ensemble | Tanya Haglund |
-| Ensemble | Will Burton |
 | Ensemble | Christine Cornish Smith |
-| Ensemble | Darius Barnes |
-| Ensemble | Derrick Cobey |
 | Ensemble | Erica Mansfield |
 | Ensemble | Haley Fish |
-| Ensemble | Jesmille Darbouze |
-| Ensemble | Justin Prescott |
 | Ensemble | Marissa McGowan |
-| Ensemble | Preston Truman Boyd |
-| Ensemble | Rick Faugno |
-| Ensemble | Sam Strasfeld |
 | Ensemble | Sarah Meahl |
-| Ensemble | Sherisse Springer |
 | Ensemble; Frank (Stage Doorman); Ensemble | Derrick Cobey |
 | Ensembles | Travis Waldschmidt |
 | Fred Graham/ Petruchio | Will Chase |
-| Fred Graham/Petruchio | Will Chase |
 | Gangster (First Man) | John Pankow |
 | Gangster (Second Man) | Lance Coadie Williams |
 | Gregory; Ensemble | Sam Strasfeld |
 | Haberdasher; Ensemble | Jesmille Darbouze |
 | Harrison Howell | Terence Archie |
 | Harry Trevor/ Baptista | Mel Johnson Jr. |
-| Harry Trevor/Baptista | Mel Johnson Jr. |
 | Hattie | Adrienne Walker |
 | Hortensio (Second Suitor); Ensemble | Rick Faugno |
 | Kate/Lilli Vanessi | Kelli O'Hara |
 | Lilli Vanessi/Katharine | Kelli O'Hara |
 | Lois Lane/ Biance | Stephanie Styles |
 | Lois Lane/Bianca | Stephanie Styles |
-| Lucentio/Bill Calhoun | Corbin Bleu |
 | Paul | James T Lane |
 | Ralph (Stage Manager); Ensemble | Preston Truman Boyd |
 | Title Dancer; Ensemble | Christine Cornish |

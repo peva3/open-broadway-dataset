@@ -44,37 +44,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Performer"
-      performer: "Chris Cooper"
-      person_id: "17686"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Condola Rashad"
-      person_id: "19425"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Anne Marie"
       performer: "Glynis Bell"
       person_id: "41177"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Jayne Houdyshell"
-      person_id: "53388"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Laurie Metcalf"
-      person_id: "65196"
       billing: null
       start: null
       end: null
@@ -915,10 +887,6 @@ No pre-Broadway engagement recorded.
 | Emmy | Ashlei Sharpe Chestnut |
 | Nora | Angela Reed |
 | Nora | Laurie Metcalf |
-| Performer | Chris Cooper |
-| Performer | Condola Rashad |
-| Performer | Jayne Houdyshell |
-| Performer | Laurie Metcalf |
 | Torvald | Chris Cooper |
 | Torvald | Michael Bryan French |
 | Unnamed role | Stephen McKinley+Henderson |

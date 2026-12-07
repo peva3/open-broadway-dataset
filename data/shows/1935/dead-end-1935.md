@@ -367,27 +367,6 @@ people:
       end: null
       note: null
     - character: "Unnamed role"
-      performer: "Francis De Sales"
-      person_id: "34986"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Leo Gorcey"
-      person_id: "66077"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Dane Clark"
-      person_id: "20832"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
       performer: "George Levinson"
       person_id: "pbp-georgelevinson"
       billing: null
@@ -832,13 +811,10 @@ No pre-Broadway engagement recorded.
 | T B | Gabriel Dell |
 | Tommy | Billy Halop |
 | Unnamed role | Coburn Goodwin |
-| Unnamed role | Dane Clark |
 | Unnamed role | Donald Foster |
 | Unnamed role | Edward Butler |
-| Unnamed role | Francis De Sales |
 | Unnamed role | Frank Fenton |
 | Unnamed role | Julia Fassett |
-| Unnamed role | Leo Gorcey |
 | Unnamed role | Lester Damon |
 | Unnamed role | Lew Eckels |
 | Unnamed role | Richard Ellington |

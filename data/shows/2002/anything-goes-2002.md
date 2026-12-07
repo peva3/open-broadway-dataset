@@ -31,13 +31,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Ensemble/Other Roles"
-      performer: "Allyson Tucker"
-      person_id: "3907"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Lord Evelyn Oakleigh"
       performer: "Boyd Gaines"
       person_id: "12539"
@@ -55,20 +48,6 @@ people:
     - character: "Sailor"
       performer: "Brian O'Brien"
       person_id: "12922"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Minister"
-      performer: "Bruce Dow"
-      person_id: "13158"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Girl"
-      performer: "Danette Holden"
-      person_id: "20841"
       billing: null
       start: null
       end: null
@@ -104,13 +83,6 @@ people:
     - character: "Billy Crocker"
       performer: "Howard McGillin"
       person_id: "47485"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Member of the Chantey Quartet"
-      performer: "Jeff Williams"
-      person_id: "54244"
       billing: null
       start: null
       end: null
@@ -157,13 +129,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Member of the Chantey Quartet"
-      performer: "Kevyn Morrow"
-      person_id: "63734"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ship's Passenger"
       performer: "Kim Varhola"
       person_id: "63828"
@@ -174,13 +139,6 @@ people:
     - character: "Erma"
       performer: "Linda Hart"
       person_id: "67759"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Marc Oka"
-      person_id: "72035"
       billing: null
       start: null
       end: null
@@ -199,30 +157,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Randy Bobish"
-      person_id: "91352"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Reno's Angel"
       performer: "Renée Klapmeyer"
       person_id: "92270"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Sailor"
-      performer: "Rich Ceraulo"
-      person_id: "92434"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "G-Man # 2"
-      performer: "Rod McCune"
-      person_id: "95264"
       billing: null
       start: null
       end: null
@@ -659,27 +596,19 @@ No pre-Broadway engagement recorded.
 | Captain | John Jellison |
 | Elisha J. Whitney | John Cunningham |
 | Ensemble/Other Roles | Eric Chan |
-| Ensemble/Other Roles | Allyson Tucker |
 | Ensemble/Other Roles | "ii" Jeff Williams |
-| Ensemble/Other Roles | Marc Oka |
-| Ensemble/Other Roles | Randy Bobish |
 | Erma | Linda Hart |
 | Fred; Member of the Chantey Quartet; Ship's Passenger | Jeff Williams |
 | G-Man # 1; Sailor | Randy Bobish |
-| G-Man # 2 | Rod McCune |
 | G-Man # 2; Sailor | Rod McCune |
-| Girl | Danette Holden |
 | Girl; Ship's Passenger | Danette Holden |
 | Hope Harcourt | Kaitlin Hopkins |
 | John Hawksley | Eric YL Chan |
 | Lord Evelyn Oakleigh | Boyd Gaines |
 | Luke | Marc Oka |
-| Member of the Chantey Quartet | Jeff Williams |
-| Member of the Chantey Quartet | Kevyn Morrow |
 | Member of the Chantey Quartet; Minister; Ship's Passenger | Bruce Dow |
 | Member of the Chantey Quartet; Photographer; Ship's Passenger | Kevyn Morrow |
 | Member of the Chantey Quartet; Reporter # 1; Sailor; Ship's Passenger | Rich Ceraulo |
-| Minister | Bruce Dow |
 | Moonface Martin | Michael McGrath |
 | Mrs. Evangeline Harcourt | Elizabeth Hubbard |
 | Purser | David Hibbard |
@@ -691,7 +620,6 @@ No pre-Broadway engagement recorded.
 | Reno's Angel | Renée Klapmeyer |
 | Sailor | Brad Anderson |
 | Sailor | Brian O'Brien |
-| Sailor | Rich Ceraulo |
 | Ship's Passenger | Allyson Tucker |
 | Ship's Passenger | Kim Varhola |
 | Ship's Passenger | Sara Gettelfinger |

@@ -73,22 +73,8 @@ people:
       end: null
       note: null
     - character: "Ensemble/Other Roles"
-      performer: "David McDaniel"
-      person_id: "22050"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
       performer: "Don Emmons"
       person_id: "23955"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Donna Sanders"
-      person_id: "24479"
       billing: null
       start: null
       end: null
@@ -135,23 +121,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Frank Aletter"
-      person_id: "35167"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Dancer"
       performer: "Frank Derbas"
       person_id: "35383"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Another Actor"
-      performer: "Frank Green"
-      person_id: "35504"
       billing: null
       start: null
       end: null
@@ -170,13 +142,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Singer"
-      performer: "Gordon Woodburn"
-      person_id: "41372"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Jeff Moss"
       performer: "Hal Linden"
       person_id: "42911"
@@ -184,23 +149,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Jack Weston"
-      person_id: "50744"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Sue"
       performer: "Jean Stapleton"
       person_id: "53759"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Singer"
-      performer: "Jeannine Masterson"
-      person_id: "54113"
       billing: null
       start: null
       end: null
@@ -262,22 +213,8 @@ people:
       end: null
       note: null
     - character: "Ensemble/Other Roles"
-      performer: "Michelle Reiner"
-      person_id: "79446"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
       performer: "Nancy Perkins"
       person_id: "83562"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Olga"
-      performer: "Norma Doggett"
-      person_id: "85284"
       billing: null
       start: null
       end: null
@@ -327,13 +264,6 @@ people:
     - character: "Ella Peterson"
       performer: "Phyllis Newman"
       person_id: "90088"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Paul Arnold"
-      performer: "Steve Roland"
-      person_id: "101579"
       billing: null
       start: null
       end: null
@@ -1286,7 +1216,6 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| Another Actor | Frank Green |
 | Another Actor; Charles Bessemer; Singer at Night Club | Frank Green |
 | Blake Barton | Frank Aletter |
 | Carl | Peter Gennaro |
@@ -1317,16 +1246,11 @@ No pre-Broadway engagement recorded.
 | Ella Peterson | Phyllis Newman |
 | Ensemble/Other Roles | Urylee Leonardos |
 | Ensemble/Other Roles | Billy Wilson |
-| Ensemble/Other Roles | David McDaniel |
 | Ensemble/Other Roles | Don Emmons |
-| Ensemble/Other Roles | Donna Sanders |
 | Ensemble/Other Roles | Doria Avila |
-| Ensemble/Other Roles | Frank Aletter |
-| Ensemble/Other Roles | Jack Weston |
 | Ensemble/Other Roles | Joanne Birks |
 | Ensemble/Other Roles | Julian Patrick |
 | Ensemble/Other Roles | Marsha Rivers |
-| Ensemble/Other Roles | Michelle Reiner |
 | Ensemble/Other Roles | Nancy Perkins |
 | Ensemble/Other Roles | Pam Abbott |
 | Ensemble/Other Roles | Pat Wilkes |
@@ -1343,15 +1267,11 @@ No pre-Broadway engagement recorded.
 | Man from Corvello Mob | John Perkins |
 | Michelle; Singer | Michelle Reiner |
 | Mrs. Mallet; Singer | Jeannine Masterson |
-| Olga | Norma Doggett |
-| Paul Arnold | Steve Roland |
 | Paul Arnold; Singer | Steve Roland |
 | Police Officer; Singer | Gordon Woodburn |
 | Sandor | Eddie Lawrence |
 | Singer | Urylee Leonardos |
 | Singer | Ed Thompson |
-| Singer | Gordon Woodburn |
-| Singer | Jeannine Masterson |
 | Singer | Joanne Birks |
 | Singer | Julian Patrick |
 | Singer | Marc Leon |

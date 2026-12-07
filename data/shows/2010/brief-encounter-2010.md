@@ -44,13 +44,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Bill"
-      performer: "Damon Daunno"
-      person_id: "20586"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Beryl"
       performer: "Dorothy Atkinson"
       person_id: "24843"
@@ -75,13 +68,6 @@ people:
     - character: "Laura"
       performer: "Hannah Yelland"
       person_id: "43081"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Albert"
-      performer: "Joseph Alessi"
-      person_id: "59382"
       billing: null
       start: null
       end: null
@@ -668,11 +654,9 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| Albert | Joseph Alessi |
 | Albert; Fred | Joseph Alessi |
 | Alec | Tristan Sturrock |
 | Beryl | Dorothy Atkinson |
-| Bill | Damon Daunno |
 | Bill; Ensemble | Damon Daunno |
 | Laura | Hannah Yelland |
 | Musician | Edward Jay |

@@ -93,13 +93,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "1st Helper"
-      performer: "David Brummel"
-      person_id: "21567"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Dancer"
       performer: "David Kresser Jr."
       person_id: "21934"
@@ -135,13 +128,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Joe"
-      performer: "Gerrit de Beer"
-      person_id: "40093"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Sid Sorokin"
       performer: "Hal Linden"
       person_id: "42911"
@@ -173,13 +159,6 @@ people:
     - character: "Ensemble/Other Roles"
       performer: "Jo Ann Ogawa"
       person_id: "55743"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dancer"
-      performer: "Jon Engstrom"
-      person_id: "59029"
       billing: null
       start: null
       end: null
@@ -771,7 +750,6 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | 'Once a Year Day' Dancer | Dallas Johann |
-| 1st Helper | David Brummel |
 | 1st Helper; Singer | David Brummel |
 | 2nd Helper; Dancer | Jon Engstrom |
 | Babe Williams | Barbara McNair |
@@ -784,7 +762,6 @@ No pre-Broadway engagement recorded.
 | Dancer | Eileen Casey |
 | Dancer | Hank Brunjes |
 | Dancer | Jo Ann Ogawa |
-| Dancer | Jon Engstrom |
 | Dancer | Mickey Gunnersen |
 | Dancer | Mickey Gunnerson |
 | Dancer | P J Benjamin |
@@ -805,7 +782,6 @@ No pre-Broadway engagement recorded.
 | Hasler | Willard Waterman |
 | Hasler | Ida Waterman |
 | Hines | Cab Calloway |
-| Joe | Gerrit de Beer |
 | Joe; Singer | Gerrit de Beer |
 | Mabel | Mary Jo Catlett |
 | Mae | Margret Coleman |

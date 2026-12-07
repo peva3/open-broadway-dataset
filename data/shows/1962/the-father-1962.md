@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Unnamed role"
-      performer: "Bengt Ekerot"
-      person_id: "9365"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Bertha"
       performer: "Catrin Westerlund"
       person_id: "15534"
@@ -68,13 +61,6 @@ people:
     - character: "Laura"
       performer: "Irma Christenson"
       person_id: "48659"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Jan Erik Lindqvist"
-      person_id: "52442"
       billing: null
       start: null
       end: null
@@ -242,8 +228,6 @@ No pre-Broadway engagement recorded.
 | The Cavalry Captain | Lars Hanson |
 | The Nurse | Elsa Carlsson |
 | The Pastor | Hans Straat |
-| Unnamed role | Jan Erik Lindqvist |
-| Unnamed role | Bengt Ekerot |
 
 Roles are alphabetical; the source does not preserve billing order.
 

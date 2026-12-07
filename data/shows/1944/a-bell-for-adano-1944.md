@@ -240,20 +240,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Unnamed role"
-      performer: "Michael Vallon"
-      person_id: "79257"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Mario Badolati"
-      person_id: "73915"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Gargano"
       performer: "Harold Stone"
       person_id: "43444"
@@ -493,8 +479,6 @@ No pre-Broadway engagement recorded.
 | Tomasino | Alexander Granach |
 | Unnamed role | Guy Tano |
 | Unnamed role | Leopold Badia |
-| Unnamed role | Mario Badolati |
-| Unnamed role | Michael Vallon |
 
 Roles are alphabetical; the source does not preserve billing order.
 

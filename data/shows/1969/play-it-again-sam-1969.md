@@ -37,13 +37,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Sharon"
-      performer: "Barbara Brownell"
-      person_id: "8155"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Intellectual Girl"
       performer: "Barbara Press"
       person_id: "8357"
@@ -131,13 +124,6 @@ people:
     - character: "Unnamed role"
       performer: "Lawrence Pressman"
       person_id: "65368"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Sheila Sullivan"
-      person_id: "99653"
       billing: null
       start: null
       end: null
@@ -482,10 +468,8 @@ No pre-Broadway engagement recorded.
 | Intellectual Girl | Barbara Press |
 | Linda Christie | Diane Keaton |
 | Nancy | Sheila Sullivan |
-| Sharon | Barbara Brownell |
 | Sharon Lake | Diana Walker |
 | Unnamed role | Lawrence Pressman |
-| Unnamed role | Sheila Sullivan |
 | Unnamed role | Bob Denver |
 | Vanessa | Cynthia Dalbey |
 

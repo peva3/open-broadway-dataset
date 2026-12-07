@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Performer"
-      performer: "Alexander Scourby"
-      person_id: "2696"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Singer"
       performer: "Alice Evans"
       person_id: "3250"
@@ -72,37 +65,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Dancer"
-      performer: "Bettye Jenkins"
-      person_id: "10880"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "George Davis"
       performer: "Byron Mitchell"
       person_id: "13647"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Mme. Muratova"
-      performer: "Carol Flemming"
-      person_id: "14717"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dancer"
-      performer: "Charlene Mehl"
-      person_id: "15842"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "General Boruvsky"
-      performer: "Dale Malone"
-      person_id: "20532"
       billing: null
       start: null
       end: null
@@ -128,37 +93,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Mme. Boruvsky"
-      performer: "Eleonore Treiber"
-      person_id: "29276"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Singer"
-      performer: "Elliott Savage"
-      person_id: "30086"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Gene Varrone"
-      person_id: "38047"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Charles Davis"
       performer: "George S Irving"
       person_id: "39347"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "The Footman at The Davis Home"
-      performer: "Harald Horn"
-      person_id: "43153"
       billing: null
       start: null
       end: null
@@ -184,41 +121,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Lady Soukhomine"
-      performer: "Joan Trona"
-      person_id: "56044"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Baroness Roumel"
-      performer: "Katia Geleznova"
-      person_id: "62743"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Prince Ossipovsky"
-      performer: "Larry Roquemore"
-      person_id: "64787"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dancer"
-      performer: "Lorenzo Bianco"
-      person_id: "68560"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Louise Kirtland"
-      person_id: "69509"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Natalia Mayovskaya"
       performer: "Louise Troy"
       person_id: "69644"
@@ -226,37 +128,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Louise"
-      performer: "Maggie Task"
-      person_id: "71653"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Margery Gray"
-      person_id: "72777"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dancer"
-      performer: "Marion Fels"
-      person_id: "74046"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Admiral Boris Soukhomine"
       performer: "Michael Kermoyan"
       person_id: "78847"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Baroness Rasumov"
-      performer: "Michele Franchi"
-      person_id: "79379"
       billing: null
       start: null
       end: null
@@ -275,44 +149,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Performer"
-      performer: "Rita Metzger"
-      person_id: "93509"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dancer"
-      performer: "Tom Abbott"
-      person_id: "105270"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Tatiana"
       performer: "Vivien Leigh"
       person_id: "108227"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Count Rostoff"
-      performer: "Will Parkins"
-      person_id: "110026"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dancer"
-      performer: "William Glassman"
-      person_id: "110685"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ivan"
-      performer: "William Reilly"
-      person_id: "111376"
       billing: null
       start: null
       end: null
@@ -1045,21 +884,12 @@ No pre-Broadway engagement recorded.
 | Admiral Boris Soukhomine | Michael Kermoyan |
 | Ballet Master; Count Yuriev Neglinsky; Dancer | Tom Abbott |
 | Baron General Rosumov; Dancer; The Footman at The Davis Home | Harald Horn |
-| Baroness Rasumov | Michele Franchi |
 | Baroness Rasumov; Dancer | Michele Franchi |
-| Baroness Roumel | Katia Geleznova |
 | Baroness Roumel; Dancer | Katia Geleznova |
 | Charles Davis | George S Irving |
 | Colonel Yarov; Dancer; Ivan | William Reilly |
 | Count Ivan Shamforoff | Gene Varrone |
-| Count Rostoff | Will Parkins |
 | Count Rostoff; Dancer | Will Parkins |
-| Dancer | Tom Abbott |
-| Dancer | Bettye Jenkins |
-| Dancer | William Glassman |
-| Dancer | Charlene Mehl |
-| Dancer | Lorenzo Bianco |
-| Dancer | Marion Fels |
 | Dancer | Barbara Richman |
 | Dancer; Elena Violinin | Charlene Mehl |
 | Dancer; Essaul of Cossacks Volinin | Lorenzo Bianco |
@@ -1071,42 +901,28 @@ No pre-Broadway engagement recorded.
 | Dancer; Prince Dobrynin | Anthony De Vecchi |
 | Dancer; Prince Ossipovsky; Sergei | Larry Roquemore |
 | Dancer; Princess Dobrynin | Marion Fels |
-| General Boruvsky | Dale Malone |
 | General Boruvsky; Night Club Singer; Singer | Dale Malone |
 | George Davis | Byron Mitchell |
 | Gorotchenko | Alexander Scourby |
 | Grace Davis | Louise Kirtland |
 | Helen Davis | Margery Gray |
-| Ivan | William Reilly |
 | Katrina Volinin | Barbara Monte |
-| Lady Soukhomine | Joan Trona |
 | Lady Soukhomine; Singer | Joan Trona |
-| Louise | Maggie Task |
 | Louise; Singer | Maggie Task |
 | M. Chauffourier-Dubieff | Don McHenry |
 | Marina; Singer | Rita Metzger |
 | Mikail | Jean Pierre Aumont |
-| Mme. Boruvsky | Eleonore Treiber |
-| Mme. Muratova | Carol Flemming |
 | Mme. Van Hemert; Princess Mondovska; Singer | Patricia Kelly |
 | Natalia Mayovskaya | Louise Troy |
 | Performer | Earl Montgomery |
-| Performer | Alexander Scourby |
-| Performer | Gene Varrone |
-| Performer | Louise Kirtland |
-| Performer | Margery Gray |
-| Performer | Rita Metzger |
 | Prince Dobrynin | Antony De Vecci |
-| Prince Ossipovsky | Larry Roquemore |
 | Princess Mondovska | Pat Kelly |
 | Singer | Del Horstmann |
-| Singer | Elliott Savage |
 | Singer | Alice Evans |
 | Singer | Jeff Killion |
 | Singer | Barney Johnston |
 | Tatiana | Vivien Leigh |
 | Tatiana | Joan Copeland |
-| The Footman at The Davis Home | Harald Horn |
 | Unnamed role | Eva Gabor |
 | Unnamed role | Joan Copeland |
 | Unnamed role | Roger De+Koven |

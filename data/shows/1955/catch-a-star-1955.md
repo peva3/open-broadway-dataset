@@ -30,30 +30,9 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Couples"
-      performer: "Calvin Holt"
-      person_id: "14014"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Thief"
       performer: "Carl Jeffrey"
       person_id: "14308"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Miss B"
-      performer: "Carol Field"
-      person_id: "14716"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Producer"
-      performer: "David Burns"
-      person_id: "21575"
       billing: null
       start: null
       end: null
@@ -68,104 +47,6 @@ people:
     - character: "\"Theatre Piece\" Dancer"
       performer: "Elaine Dunn"
       person_id: "28863"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Kitty"
-      performer: "Helen Halpin"
-      person_id: "45249"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Harry"
-      performer: "Jack Wakefield"
-      person_id: "50722"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Charity Collector"
-      performer: "Kay Kingston"
-      person_id: "62844"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Glamour Girl"
-      performer: "Kay Malone"
-      person_id: "62858"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Couples"
-      performer: "Lillian D'Honau"
-      person_id: "67328"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Louise Golden"
-      person_id: "69462"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Marc Breaux"
-      person_id: "71984"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Mickey Calin"
-      person_id: "79477"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Girl in \"Las Vegas\""
-      performer: "Pat Carroll"
-      person_id: "86772"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Glamour Girl"
-      performer: "Rhoda Kerns"
-      person_id: "92383"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "The Body"
-      performer: "Sonny Sparks"
-      person_id: "100569"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Trude Adams"
-      person_id: "106235"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "First Woman"
-      performer: "Undine Forrest"
-      person_id: "106426"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Wayne Sherwood"
-      person_id: "109622"
       billing: null
       start: null
       end: null
@@ -610,32 +491,15 @@ No pre-Broadway engagement recorded.
 | Belle; First Woman; Glamour Girl; Lucille; Model; Phoebe | Undine Forrest |
 | Belle; Folk Singer; Fourth Roomer; Glamour Girl; Harriett; Second Woman; Woman With Baby Carriage | Kay Malone |
 | Bellhop; Character; Couples; First Man in "Matrimonial Agency"; Patient; Posse; Sailor | Mickey Calin |
-| Charity Collector | Kay Kingston |
 | Charity Collector; First Shopper; Florence | Kay Kingston |
 | Chorus Girl; Couples; Dancer; Girl in "Carnival in Court"; Improper Bostonian | Sigyn |
 | Co-respondent; Girl in "Las Vegas"; Mom; Mrs. Ennis; Southern Belle; The Ingenue; Trixie | Pat Carroll |
-| Couples | Calvin Holt |
-| Couples | Lillian D'Honau |
 | Couples; Dancer; Girl in "Fly Little Heart"; Girl in "Twist My Arm"; Private Eye's Wife; Secretary; The Traveler | Elaine Dunn |
 | Dancer; Girl in "Carnival in Court"; Improper Bostonian; Secretary | Louise Golden |
 | Defendant; Labonza; Second Man in "Arty"; Second Roomer; Tennis Player; The Body | Sonny Sparks |
 | Dorothy; Girl in "Gruntled"; Kitty; Member of the Quartet; Plaintiff; Waitress | Helen Halpin |
-| First Woman | Undine Forrest |
 | Folk Singer; Glamour Girl; Hazel; Magician's Assistant | Rhoda Kerns |
-| Girl in "Las Vegas" | Pat Carroll |
 | Girl in "To Be or Not To Be in Love" | Trude Adams |
-| Glamour Girl | Kay Malone |
-| Glamour Girl | Rhoda Kerns |
-| Harry | Jack Wakefield |
-| Kitty | Helen Halpin |
-| Miss B | Carol Field |
-| Performer | Trude Adams |
-| Performer | Wayne Sherwood |
-| Performer | Louise Golden |
-| Performer | Marc Breaux |
-| Performer | Mickey Calin |
-| Producer | David Burns |
-| The Body | Sonny Sparks |
 | Thief | Carl Jeffrey |
 | Third Roomer | Lynne Bretonn |
 

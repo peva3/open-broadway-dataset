@@ -31,34 +31,6 @@ venues:
 people:
   cast:
     - character: "Ensemble"
-      performer: "Abbi Hutcherson"
-      person_id: "519"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Nurse"
-      performer: "Adinah Alexander"
-      person_id: "1096"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Angela Lockett"
-      person_id: "4965"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Sally Slaton"
-      performer: "Anne Torsiglieri"
-      person_id: "5934"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
       performer: "Bill Szobody"
       person_id: "11301"
       billing: null
@@ -68,13 +40,6 @@ people:
     - character: "Leo Frank"
       performer: "Brent Carver"
       person_id: "12755"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Iola Stover"
-      performer: "Brooke Sunny Moriber"
-      person_id: "13076"
       billing: null
       start: null
       end: null
@@ -107,23 +72,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Aide"
-      performer: "Don Stephenson"
-      person_id: "24111"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble"
       performer: "Duane Boutté"
       person_id: "25857"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Essie"
-      performer: "Emily Klein"
-      person_id: "30728"
       billing: null
       start: null
       end: null
@@ -159,20 +110,6 @@ people:
     - character: "Floyd MacDaniel/Luther Rosser"
       performer: "JB Adams"
       person_id: "49851"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "JC Montgomery"
-      person_id: "49877"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Young Soldier"
-      performer: "Jeff Edgerton"
-      person_id: "54168"
       billing: null
       start: null
       end: null
@@ -219,27 +156,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble"
-      performer: "Melanie Vaughan"
-      person_id: "78051"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Peter Samuel"
-      person_id: "89412"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Randy Redd"
-      person_id: "91389"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Newt Lee"
       performer: "Ray Aranha"
       person_id: "91464"
@@ -254,23 +170,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Lizzie Phagan"
-      performer: "Robin Skye"
-      person_id: "95178"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Jim Conley"
       performer: "Rufus Bonds Jr."
       person_id: "96840"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Officer Ivey"
-      performer: "Tad Ingram"
-      person_id: "102922"
       billing: null
       start: null
       end: null
@@ -299,20 +201,6 @@ people:
     - character: "Ensemble"
       performer: "Wysandria Woolsey"
       person_id: "112178"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Floyd MacDaniel; Luther Rosser"
-      performer: "JB Adams"
-      person_id: "49851"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Judge Roan; Old Soldier"
-      performer: "Don Chastain"
-      person_id: "23925"
       billing: null
       start: null
       end: null
@@ -1669,7 +1557,6 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| Aide | Don Stephenson |
 | Aide; Mr. Peavy; Ensemble | Don Stephenson |
 | Angela; Ensemble | Angela Lockett |
 | Assistant; Ensemble | Melanie Vaughan |
@@ -1681,49 +1568,34 @@ No pre-Broadway engagement recorded.
 | Ensemble | Diana Brownstone |
 | Ensemble | Duane Boutté |
 | Ensemble | J C Montgomery |
-| Ensemble | Angela Lockett |
-| Ensemble | JC Montgomery |
-| Ensemble | Abbi Hutcherson |
 | Ensemble | Joel Robertson |
 | Ensemble | Megan McGinnis |
-| Ensemble | Melanie Vaughan |
-| Ensemble | Peter Samuel |
-| Ensemble | Randy Redd |
-| Essie | Emily Klein |
 | Essie; Ensemble | Emily Klein |
 | Fiddlin' John; Young Soldier | Jeff Edgerton |
 | Floyd MacDaniel | J B Adams |
 | Floyd MacDaniel/Luther Rosser | JB Adams |
-| Floyd MacDaniel; Luther Rosser | JB Adams |
 | Frankie Epps | Kirk McDonald |
 | Governor Slaton | John Hickok |
 | Hugh Dorsey | "ii" Tom Watson |
 | Hugh Dorsey | Herndon Lackey |
-| Iola Stover | Brooke Sunny Moriber |
 | Iola Stover; Ensemble | Brooke Sunny Moriber |
 | J. N. Starnes; Ensemble | Peter Samuel |
 | Jim Conley | Rufus Bonds Jr. |
-| Judge Roan; Old Soldier | Don Chastain |
 | Leo Frank | Brent Carver |
-| Lizzie Phagan | Robin Skye |
 | Lizzie Phagan; Ensemble | Robin Skye |
 | Lucille Frank | Carolee Carmello |
 | Mary Phagan | Christy Carlson Romano |
 | Monteen; Ensemble | Abbi Hutcherson |
 | Mrs. Phagan | Jessica Molaskey |
 | Newt Lee | Ray Aranha |
-| Nurse | Adinah Alexander |
 | Nurse; Ensemble | Adinah Alexander |
-| Officer Ivey | Tad Ingram |
 | Officer Ivey; Ensemble | Tad Ingram |
 | Old Soldier/Judge Roan | Don Chastain |
 | Performer | Rob Ashford |
 | Prison Guard; Ensemble | Randy Redd |
 | Riley; Ensemble | JC Montgomery |
-| Sally Slaton | Anne Torsiglieri |
 | Sally Slaton; Ensemble | Anne Torsiglieri |
 | Tom Watson | John Leslie Wolfe |
-| Young Soldier | Jeff Edgerton |
 
 Roles are alphabetical; the source does not preserve billing order.
 

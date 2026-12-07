@@ -31,13 +31,6 @@ venues:
 people:
   cast:
     - character: "Ensemble/Other Roles"
-      performer: "Albert Allen"
-      person_id: "1996"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
       performer: "Bruce Hamilton"
       person_id: "13180"
       billing: null
@@ -47,13 +40,6 @@ people:
     - character: "Citizen of New Amsterdam"
       performer: "Carol Dies"
       person_id: "14707"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Charles Arnt"
-      person_id: "15905"
       billing: null
       start: null
       end: null
@@ -100,34 +86,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Francis Pierlot"
-      person_id: "35063"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Vanderbilt"
-      performer: "George Watts"
-      person_id: "39590"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Harry Meehan"
-      person_id: "44236"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Helen Carroll"
-      person_id: "45057"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Schermerhorn"
       performer: "Howard Freeman"
       person_id: "47408"
@@ -142,13 +100,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Jane Brotherton"
-      person_id: "52491"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Tina Tienhoven"
       performer: "Jeanne Madden"
       person_id: "54005"
@@ -159,13 +110,6 @@ people:
     - character: "DeVries"
       performer: "John E Young"
       person_id: "57359"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Margaret MacLaren"
-      person_id: "72540"
       billing: null
       start: null
       end: null
@@ -226,37 +170,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Rufus Smith"
-      person_id: "96853"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Ruth Mamel"
-      person_id: "97289"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Pieter Stuyvesant"
       performer: "Walter Huston"
       person_id: "109124"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Warde Peters"
-      person_id: "109450"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "William Marel"
-      person_id: "111123"
       billing: null
       start: null
       end: null
@@ -607,19 +523,8 @@ No pre-Broadway engagement recorded.
 | Citizen of New Amsterdam | Ruth Mamel |
 | DePeyster | Charles Arnt |
 | DeVries | John E Young |
-| Ensemble/Other Roles | Warde Peters |
-| Ensemble/Other Roles | William Marel |
 | Ensemble/Other Roles | Bruce Hamilton |
-| Ensemble/Other Roles | Charles Arnt |
-| Ensemble/Other Roles | Albert Allen |
 | Ensemble/Other Roles | Edit Angold |
-| Ensemble/Other Roles | Francis Pierlot |
-| Ensemble/Other Roles | Harry Meehan |
-| Ensemble/Other Roles | Helen Carroll |
-| Ensemble/Other Roles | Jane Brotherton |
-| Ensemble/Other Roles | Margaret MacLaren |
-| Ensemble/Other Roles | Rufus Smith |
-| Ensemble/Other Roles | Ruth Mamel |
 | General Poffenburgh | Donald Black |
 | Mistress Schermerhorn | Edith Angold |
 | Pieter Stuyvesant | Walter Huston |
@@ -635,7 +540,6 @@ No pre-Broadway engagement recorded.
 | Tina Tienhoven | Jeanne Madden |
 | Van Cortlandt, Jr. | Richard Cowdery |
 | Van Rensselaer | James Phillips |
-| Vanderbilt | George Watts |
 | Washington Irving | Ray Middleton |
 
 Roles are alphabetical; the source does not preserve billing order.

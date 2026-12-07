@@ -115,34 +115,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Lady Saphir"
-      performer: "Maisie Baxter"
-      person_id: "71711"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Lady Angela"
-      performer: "Marjorie Eyre"
-      person_id: "74376"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Lady Ella"
-      performer: "Kathleen Frances"
-      person_id: "62480"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Lady Jane"
-      performer: "Dorothy Gill"
-      person_id: "25102"
-      billing: null
-      start: null
-      end: null
-      note: null
   understudies: []
   swings: []
   standbys: []
@@ -281,10 +253,6 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Archibald Grosvenor | Leslie Rands |
 | Colonel Calverley | Darrell Fancourt |
-| Lady Angela | Marjorie Eyre |
-| Lady Ella | Kathleen Frances |
-| Lady Jane | Dorothy Gill |
-| Lady Saphir | Maisie Baxter |
 | Lieut. The Duke of Dunstable | John Dean |
 | Major Murgatroyd | Frank Steward |
 | Mr. Bunthorne's Solicitor | W F Hodgkins |

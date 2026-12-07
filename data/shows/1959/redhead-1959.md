@@ -45,20 +45,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Inez"
-      performer: "Bette Graham"
-      person_id: "10416"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Singer"
-      performer: "Bob Dixon"
-      person_id: "11975"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Jailer"
       performer: "Buzz Miller"
       person_id: "13616"
@@ -251,13 +237,6 @@ people:
     - character: "Dancer"
       performer: "Noel Parenti"
       person_id: "85103"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dancer"
-      performer: "Pat Ferrier"
-      person_id: "86791"
       billing: null
       start: null
       end: null
@@ -982,7 +961,6 @@ No pre-Broadway engagement recorded.
 | Dancer | Liane Plane |
 | Dancer | Margery Beddow |
 | Dancer | Noel Parenti |
-| Dancer | Pat Ferrier |
 | Dancer | Patti Karr |
 | Dancer | Reby Howells |
 | Dancer | Shirley de Burgh |
@@ -992,7 +970,6 @@ No pre-Broadway engagement recorded.
 | Essie Whimple | Gwen Verdon |
 | George Poppett | Leonard Stone |
 | Howard Cavanaugh | William LeMassena |
-| Inez | Bette Graham |
 | Inez; Singer | Bette Graham |
 | Inspector White | Ralph Sumpter |
 | Jailer | Buzz Miller |
@@ -1000,7 +977,6 @@ No pre-Broadway engagement recorded.
 | May | Joy Nichols |
 | Sarah Simpson | Doris Rich |
 | Singer | Stan Page |
-| Singer | Bob Dixon |
 | Singer | Clifford Fearl |
 | Singer | Dee Harless |
 | Singer | Janie Janvier |

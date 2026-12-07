@@ -37,13 +37,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Performer"
-      performer: "Arny Freeman"
-      person_id: "6764"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble"
       performer: "Audre Johnston"
       person_id: "7583"
@@ -61,13 +54,6 @@ people:
     - character: "Howard Mason"
       performer: "Bob McClure"
       person_id: "12090"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Pulski"
-      performer: "Buzz Miller"
-      person_id: "13616"
       billing: null
       start: null
       end: null
@@ -135,13 +121,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Sumber Tubb, Jr."
-      performer: "George Furth"
-      person_id: "38761"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Grobanykov"
       performer: "Gerald Teijelo"
       person_id: "39949"
@@ -177,23 +156,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Performer"
-      performer: "Jack Dabdoub"
-      person_id: "50175"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Deva"
       performer: "Jack Eddleman"
       person_id: "50218"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Duke"
-      performer: "James Cresson"
-      person_id: "51372"
       billing: null
       start: null
       end: null
@@ -236,13 +201,6 @@ people:
     - character: "Ensemble"
       performer: "John Herbert"
       person_id: "57707"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Joseph Bova"
-      person_id: "59436"
       billing: null
       start: null
       end: null
@@ -290,13 +248,6 @@ people:
       end: null
       note: null
     - character: "Performer"
-      performer: "Mary Louise Wilson"
-      person_id: "76021"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
       performer: "Mary Sue Berry"
       person_id: "76280"
       billing: null
@@ -313,20 +264,6 @@ people:
     - character: "Ensemble"
       performer: "Sandra Devlin"
       person_id: "98476"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Sheila Smith"
-      person_id: "99652"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Mrs. Sumner Tubb"
-      performer: "Virginia Craig"
-      person_id: "107839"
       billing: null
       start: null
       end: null
@@ -776,7 +713,6 @@ No pre-Broadway engagement recorded.
 | Allison Kent | Sheila Smith |
 | Anderson; Duke | James Cresson |
 | Deva | Jack Eddleman |
-| Duke | James Cresson |
 | Ensemble | Virginia Oswald |
 | Ensemble | Bill Richards |
 | Ensemble | David Bean |
@@ -815,21 +751,13 @@ No pre-Broadway engagement recorded.
 | Iram | Carmen DeLavallade |
 | Minister of State | Howard Kahl |
 | Minister of State | Jack Dabdoub |
-| Mrs. Sumner Tubb | Virginia Craig |
 | Performer | Frank Bouley |
-| Performer | Jack Dabdoub |
-| Performer | Joseph Bova |
-| Performer | Arny Freeman |
-| Performer | Mary Louise Wilson |
 | Performer | Mary Sue Berry |
-| Performer | Sheila Smith |
-| Pulski | Buzz Miller |
 | Pulski; Rami | Buzz Miller |
 | Sally Hopwinder | Judy Holliday |
 | Sally Hopwinder | Marilyn Child |
 | Shim | Joseph Bova |
 | Sue Ann | Mary Louise Wilson |
-| Sumber Tubb, Jr. | George Furth |
 | Sumner Tubb, Sr. | Howard Freeman |
 | The Nadir of D'hum | Arny Freeman |
 | Vernon Breen | James Moore |

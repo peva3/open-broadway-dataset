@@ -51,13 +51,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Joseph"
-      performer: "Bernard Savage"
-      person_id: "9684"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ezekiel"
       performer: "Bert C Wood"
       person_id: "9826"
@@ -345,13 +338,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "A Galilean"
-      performer: "Michael Cisney"
-      person_id: "78537"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Second Officer of the Temple"
       performer: "Paul Jones"
       person_id: "87729"
@@ -369,13 +355,6 @@ people:
     - character: "Blind Man"
       performer: "Peter Pann"
       person_id: "89374"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Andrew"
-      performer: "Richard Abbott"
-      person_id: "92457"
       billing: null
       start: null
       end: null
@@ -411,13 +390,6 @@ people:
     - character: "Levi"
       performer: "Victor Beecroft"
       person_id: "107131"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Caius"
-      performer: "Walker Thornton"
-      person_id: "108800"
       billing: null
       start: null
       end: null
@@ -603,18 +575,15 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| A Galilean | Michael Cisney |
 | A Galilean; Second Thief | Michael Cisney |
 | A Singer | George Heller |
 | Abidah | Richard Warner |
 | Abishau; Andrew | Richard Abbott |
-| Andrew | Richard Abbott |
 | Annas | Fuller Mellish |
 | Barabbas | Herbert Gubelman |
 | Bartholomew | Angus Duncan |
 | Blind Man | Peter Pann |
 | Caiaphas | Herbert Ranson |
-| Caius | Walker Thornton |
 | Caius; Third Officer of the Temple | Walker Thornton |
 | Centurion | Bram Nossen |
 | Ezekiel | Bert C Wood |
@@ -629,7 +598,6 @@ No pre-Broadway engagement recorded.
 | James | H Craig Neslo |
 | John | House Jameson |
 | Jonas | George Bleasdale |
-| Joseph | Bernard Savage |
 | Judas | Hugh Miller |
 | Lazarus | Ian Bowers |
 | Leper | John C Hickey |

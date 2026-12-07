@@ -219,13 +219,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Thatcher"
-      performer: "Marcel Dill"
-      person_id: "72076"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Gracey"
       performer: "Marjorie Main"
       person_id: "74440"
@@ -505,7 +498,6 @@ No pre-Broadway engagement recorded.
 | Reverend Duncan; Thatcher | Marcel Dill |
 | Seraphine | Ethel Barrymore Colt |
 | Sister Mary | Ethel Barrymore |
-| Thatcher | Marcel Dill |
 | The Heaven Gate Singers | Bertha Powell |
 | The Heaven Gate Singers | Sylvia Allen |
 | The Heaven Gate Singers | Toussaint Duers |

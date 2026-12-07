@@ -58,13 +58,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Conrad"
-      performer: "John Behlmann"
-      person_id: "56881"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Helene"
       performer: "Kathryn Kates"
       person_id: "62638"
@@ -75,13 +68,6 @@ people:
     - character: "Laura"
       performer: "Lindsay Mendez"
       person_id: "67859"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Evan"
-      performer: "Luke Smith"
-      person_id: "70172"
       billing: null
       start: null
       end: null
@@ -615,8 +601,6 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Conrad | Brooks Brantly |
-| Conrad | John Behlmann |
-| Evan | Luke Smith |
 | Helene | Kathryn Kates |
 | Helene | Barbara Barrie |
 | Helene Berman | Barbara Barrie |

@@ -58,20 +58,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Wino"
-      performer: "Chuck Patterson"
-      person_id: "18226"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Harmonica Player"
-      performer: "Craig Wasson"
-      person_id: "20006"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Child"
       performer: "Derrel Edwards"
       person_id: "23149"
@@ -454,7 +440,6 @@ No pre-Broadway engagement recorded.
 | Child | Beatrice Dunmore |
 | Ella Downey | Trish Van DeVere |
 | Ella Downey | Judith Barcroft |
-| Harmonica Player | Craig Wasson |
 | Harmonica Player; Singer | Craig Wasson |
 | Hattie Harris | Vickie Thomas |
 | Jim Harris | Robert Christian |
@@ -469,7 +454,6 @@ No pre-Broadway engagement recorded.
 | Street Person | Grace Carroll |
 | Street Person | Arthur French |
 | Street Person | Robert Earl Jones |
-| Wino | Chuck Patterson |
 | Young Ella | Susan Jayne |
 | Young Jim | Carl Thomas |
 | Young Joe | Robert Lee Grant |

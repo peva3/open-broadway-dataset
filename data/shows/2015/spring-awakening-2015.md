@@ -86,13 +86,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Voice of Ernst"
-      performer: "Daniel David Stewart"
-      person_id: "20895"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Moritz"
       performer: "Daniel Durant"
       person_id: "20903"
@@ -1509,7 +1502,6 @@ No pre-Broadway engagement recorded.
 | The Adult Women | Camryn Manheim |
 | The Adult Women | Marlee Matlin |
 | Thea | Amelia Hensley |
-| Voice of Ernst | Daniel David Stewart |
 | Voice of Ernst/Piano | Daniel David Stewart |
 | Voice of Martha/Guitar | Kathryn Gallagher |
 | Voice of Moritz/Guitar | Alex Boniello |

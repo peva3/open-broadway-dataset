@@ -150,13 +150,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Pseudolus"
-      performer: "Phil Silvers"
-      person_id: "89628"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Erronius"
       performer: "Reginald Owen"
       person_id: "92053"
@@ -641,7 +634,6 @@ No pre-Broadway engagement recorded.
 | Protean | Chad Block |
 | Protean | Joe Ross |
 | Protean | Patrick Spohn |
-| Pseudolus | Phil Silvers |
 | Senex | Lew Parker |
 | Tintinabula | Lauren Lucas |
 | Vibrata | Keita Keita |

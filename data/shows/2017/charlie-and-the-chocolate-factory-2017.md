@@ -121,13 +121,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble"
-      performer: "Jared Bradshaw"
-      person_id: "53059"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Grandpa Joe"
       performer: "John Rubinstein"
       person_id: "58464"
@@ -159,20 +152,6 @@ people:
     - character: "Mrs. Teavee"
       performer: "Kristy Cates"
       person_id: "64191"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Mrs. Green"
-      performer: "Kyle Taylor Parker"
-      person_id: "64280"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Grandma Georgina"
-      performer: "Madeleine Doherty"
-      person_id: "71250"
       billing: null
       start: null
       end: null
@@ -212,13 +191,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble"
-      performer: "Paul Slade Smith"
-      person_id: "87993"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Performer"
       performer: "Robin Masella"
       person_id: "95157"
@@ -243,13 +215,6 @@ people:
     - character: "Charlie Bucket"
       performer: "Ryan Sell"
       person_id: "97558"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Stephanie Gibson"
-      person_id: "101137"
       billing: null
       start: null
       end: null
@@ -1384,20 +1349,16 @@ No pre-Broadway engagement recorded.
 | Charlie Bucket | Ryan Foust |
 | Charlie Bucket | Ryan Sell |
 | Cherry; Ensemble | Stephanie Gibson |
-| Ensemble | Stephanie Gibson |
 | Ensemble | Talya Groves |
 | Ensemble | Yesenia Ayala |
 | Ensemble | Colin Bradbury |
 | Ensemble | Cory Lingner |
 | Ensemble | Darius Barnes |
 | Ensemble | Elliott Mattox |
-| Ensemble | Jared Bradshaw |
 | Ensemble | Katie Webber |
 | Ensemble | Monette McKay |
 | Ensemble | Paloma Garcia Lee |
-| Ensemble | Paul Slade Smith |
 | Ensemble | Ryan Breslin |
-| Grandma Georgina | Madeleine Doherty |
 | Grandma Georgina; Ensemble | Madeleine Doherty |
 | Grandma Josephine; Ensemble | Kristy Cates |
 | Grandpa George; Ensemble | Paul Slade Smith |
@@ -1409,7 +1370,6 @@ No pre-Broadway engagement recorded.
 | Mr. Salt | Ben Crawford |
 | Mrs. Bucket | Emily Padgett |
 | Mrs. Gloop | Kathy Fitzgerald |
-| Mrs. Green | Kyle Taylor Parker |
 | Mrs. Green; Ensemble | Kyle Taylor Parker |
 | Mrs. Teavee | Jackie Hoffman |
 | Mrs. Teavee | Kristy Cates |

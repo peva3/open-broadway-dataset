@@ -37,13 +37,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Officer"
-      performer: "Bern Sundstedt"
-      person_id: "9554"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Iago"
       performer: "Christopher Plummer"
       person_id: "18134"
@@ -65,23 +58,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Cypriot"
-      performer: "Ellen Newman"
-      person_id: "29985"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Roderigo"
       performer: "Graeme Campbell"
       person_id: "41757"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Officer"
-      performer: "Harry S Murphy"
-      person_id: "44365"
       billing: null
       start: null
       end: null
@@ -121,13 +100,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Cypriot"
-      performer: "Randy Kovitz"
-      person_id: "91377"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Lodovico"
       performer: "Raymond Skipp"
       person_id: "91799"
@@ -138,20 +110,6 @@ people:
     - character: "Gratiano"
       performer: "Richard Dix"
       person_id: "92664"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Montano"
-      performer: "Robert Burr"
-      person_id: "93825"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Servant to Brabantio"
-      performer: "Robert Ousley"
-      person_id: "94627"
       billing: null
       start: null
       end: null
@@ -776,8 +734,6 @@ No pre-Broadway engagement recorded.
 | Bianca | Patricia Mauceri |
 | Brabantio | David Sabin |
 | Cassio | Kelsey Grammer |
-| Cypriot | Ellen Newman |
-| Cypriot | Randy Kovitz |
 | Cypriot; Servant to Brabantio | Ellen Newman |
 | Cypriot; Servant to Brabantio | Randy Kovitz |
 | Desdemona | Dianne Wiest |
@@ -790,13 +746,9 @@ No pre-Broadway engagement recorded.
 | Herald | Kim Bemis |
 | Iago | Christopher Plummer |
 | Lodovico | Raymond Skipp |
-| Montano | Robert Burr |
-| Officer | Harry S Murphy |
-| Officer | Bern Sundstedt |
 | Othello | James Earl Jones |
 | Othello | Mel Winkler |
 | Roderigo | Graeme Campbell |
-| Servant to Brabantio | Robert Ousley |
 | Unnamed role | Cecilia Hart |
 
 Roles are alphabetical; the source does not preserve billing order.

@@ -37,13 +37,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "A Wanderer"
-      performer: "A Tudela"
-      person_id: "354"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Cayetana"
       performer: "C Fernandez"
       person_id: "13735"
@@ -100,13 +93,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Casilda"
-      performer: "M Larrabeiti"
-      person_id: "70715"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Sibila"
       performer: "M Leal"
       person_id: "70718"
@@ -117,20 +103,6 @@ people:
     - character: "The Mechanic"
       performer: "R Mazo"
       person_id: "90717"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Catita"
-      performer: "R Satorres"
-      person_id: "90748"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Second Gypsy"
-      performer: "T Fernandez"
-      person_id: "102780"
       billing: null
       start: null
       end: null
@@ -298,12 +270,9 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | A Farmer | V Plasencia |
 | A Wagon Driver | J Alburquerque |
-| A Wanderer | A Tudela |
 | A Wanderer; The Blind Man | A Tudela |
 | Blanca Rosa | Catalina Barcena |
-| Casilda | M Larrabeiti |
 | Casilda; Justamante | M Larrabeiti |
-| Catita | R Satorres |
 | Catita; Justina | R Satorres |
 | Cayetana | C Fernandez |
 | Damian | L Manrique |
@@ -314,7 +283,6 @@ No pre-Broadway engagement recorded.
 | Martina; Second Gypsy | T Fernandez |
 | Melchoro | F Fernandez |
 | Pericanta | A G Alonso |
-| Second Gypsy | T Fernandez |
 | Sibila | M Leal |
 | The Aviator | M Collado |
 | The Mechanic | R Mazo |

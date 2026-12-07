@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Performer"
-      performer: "Beatrice Lillie"
-      person_id: "8829"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Boy"
       performer: "Beau Tilden"
       person_id: "8943"
@@ -47,27 +40,6 @@ people:
     - character: "Girl"
       performer: "Betty Lee"
       person_id: "10690"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "The Hunter"
-      performer: "Bob Long"
-      person_id: "12071"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "He"
-      performer: "Carl Randall"
-      person_id: "14360"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Miss Harvey"
-      performer: "Constance Carpenter"
-      person_id: "19535"
       billing: null
       start: null
       end: null
@@ -86,13 +58,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Les Autres"
-      performer: "Dorothy Fitzgibbon"
-      person_id: "25074"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Girl"
       performer: "Dorothy Waller"
       person_id: "25467"
@@ -100,23 +65,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Performer"
-      performer: "Edward Arnold"
-      person_id: "27666"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Girl"
       performer: "Elaine Mann"
       person_id: "28904"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Mr.Mercer"
-      performer: "Ernest Truex"
-      person_id: "31597"
       billing: null
       start: null
       end: null
@@ -145,20 +96,6 @@ people:
     - character: "Girl"
       performer: "Gertrude Blake"
       person_id: "40178"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "She"
-      performer: "Gertrude McDonald"
-      person_id: "40309"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Jack Riano"
-      person_id: "50599"
       billing: null
       start: null
       end: null
@@ -275,30 +212,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Fango"
-      performer: "Sandra Gale"
-      person_id: "98478"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Girl"
       performer: "Sara Jane"
       person_id: "98629"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Grimes"
-      performer: "Walter O'Keefe"
-      person_id: "109234"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Maxie-the-Taxi"
-      performer: "William M Griffith"
-      person_id: "111104"
       billing: null
       start: null
       end: null
@@ -535,7 +451,6 @@ No pre-Broadway engagement recorded.
 | Catchelor-the Bachelor; He; Un Apache; "I've Lost My Heart" | Carl Randall |
 | Chango; Frankie; Grimes; Traitor-the-Waiter; "When Yuba Plays the Tuba" | Walter O'Keefe |
 | Dorine-the-Chorine; Les Autres; Maid; Secretary; "Say the Word" | Dorothy Fitzgibbon |
-| Fango | Sandra Gale |
 | Fango; Ida May Tong; La Patronne; Lady Kitty; Toastess-the-Hostess | Sandra Gale |
 | Gigolo; Norman-the-Doorman; The Rt. Hon. Harry Bellairs; "Falling in Love"; "Say the Word"; "You Forgot Your Gloves"; "You Might As Well Pretend" | Jerry Norris |
 | Girl | Betty Lee |
@@ -556,21 +471,10 @@ No pre-Broadway engagement recorded.
 | Girl | Rose Shaw |
 | Girl | Ruth Gormly |
 | Girl | Sara Jane |
-| Grimes | Walter O'Keefe |
-| He | Carl Randall |
-| Les Autres | Dorothy Fitzgibbon |
 | Les Autres; Lord Melton; Maxie-the-Taxi; Morton | William M Griffith |
 | Mango; Monkey Specialty | Jack Riano |
-| Maxie-the-Taxi | William M Griffith |
 | Miss Hammond; Miss Tassell; The Late Comer; "Cinema Lorelei"; "Mad Dogs and Englishmen"; "Sevilla" | Beatrice Lillie |
-| Miss Harvey | Constance Carpenter |
-| Mr.Mercer | Ernest Truex |
-| Performer | Edward Arnold |
-| Performer | Jack Riano |
-| Performer | Beatrice Lillie |
 | Ratcheck-the-Hatcheck; She; "I've Lost My Heart" | Gertrude McDonald |
-| She | Gertrude McDonald |
-| The Hunter | Bob Long |
 | The Hunter; Boy | Bob Long |
 
 Roles are alphabetical; the source does not preserve billing order.

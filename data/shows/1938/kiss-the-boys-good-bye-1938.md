@@ -121,13 +121,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Top Rumson"
-      performer: "Hugh Marlowe"
-      person_id: "47704"
-      billing: null
-      start: null
-      end: null
-      note: null
   understudies: []
   swings: []
   standbys: []
@@ -288,7 +281,6 @@ No pre-Broadway engagement recorded.
 | Maimie | Ollie Burgoyne |
 | Myra Stanhope | Benay Venuta |
 | Oscar | Lex Lindsay |
-| Top Rumson | Hugh Marlowe |
 
 Roles are alphabetical; the source does not preserve billing order.
 

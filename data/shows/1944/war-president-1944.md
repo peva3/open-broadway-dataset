@@ -100,13 +100,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "General Philip Kearny"
-      performer: "Kenneth Dana"
-      person_id: "63324"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "General William F. Smith"
       performer: "Morton Da Costa"
       person_id: "81929"
@@ -327,7 +320,6 @@ No pre-Broadway engagement recorded.
 | Fernando Wood | Gregory Morton |
 | General George B. McClellan | Alexander Scourby |
 | General Joe Hooker | Joseph Leon |
-| General Philip Kearny | Kenneth Dana |
 | General Philip Kearny; Joel Starbuck | Kenneth Dana |
 | General William F. Smith | Morton Da Costa |
 | General William F. Smith | Morton DaCosta |

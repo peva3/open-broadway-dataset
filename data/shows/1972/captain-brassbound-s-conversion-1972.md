@@ -44,13 +44,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "American Armed Guard"
-      performer: "Calvin Culver"
-      person_id: "14012"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Sir Howard Hallam"
       performer: "Eric Berry"
       person_id: "31111"
@@ -173,13 +166,6 @@ people:
     - character: "Ensemble"
       performer: "Steven Rosenthal"
       person_id: "101700"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Hassan"
-      performer: "Yusef Bulos"
-      person_id: "112356"
       billing: null
       start: null
       end: null
@@ -433,7 +419,6 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| American Armed Guard | Calvin Culver |
 | American Armed Guard; Ensemble | Calvin Culver |
 | American Bluejacket | Ben Masters |
 | Capt. Kearney, U.S.N. | Jay Garner |
@@ -448,7 +433,6 @@ No pre-Broadway engagement recorded.
 | Ensemble | Michael Diamond |
 | Ensemble | Richard Bowden |
 | Ensemble; Hassan | Yusef Bulos |
-| Hassan | Yusef Bulos |
 | Johnson | Jack Davidson |
 | Lady Cicely Waynflete | Ingrid Bergman |
 | Marzo | Zito Kozan |

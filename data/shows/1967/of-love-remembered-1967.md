@@ -30,20 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Performer"
-      performer: "George Gaynes"
-      person_id: "38775"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Ingrid Thulin"
-      person_id: "48304"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Inga"
       performer: "Ingrid Thulin"
       person_id: "48304"
@@ -319,8 +305,6 @@ No pre-Broadway engagement recorded.
 | Inga | Ingrid Thulin |
 | Karl | James Olson |
 | Lars | William Traylor |
-| Performer | George Gaynes |
-| Performer | Ingrid Thulin |
 | The Father | George Gaynes |
 
 Roles are alphabetical; the source does not preserve billing order.

@@ -114,13 +114,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Anthony Justin 'AJ' James"
-      performer: "John Clay III"
-      person_id: "57132"
-      billing: null
-      start: null
-      end: null
-      note: null
   understudies:
     - character: "Anthony Justin 'AJ' James"
       performer: "Daniel Bellomy"
@@ -822,7 +815,6 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Anthony Justin "AJ" James | John Clay III |
-| Anthony Justin 'AJ' James | John Clay III |
 | Bobby Marrow | J Quinton Johnson |
 | David Heard | Caleb Eberhardt |
 | Ensemble | Daniel Bellomy |

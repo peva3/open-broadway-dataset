@@ -31,36 +31,8 @@ venues:
 people:
   cast:
     - character: "Performer"
-      performer: "Charles Barlow"
-      person_id: "15948"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Erin Martin"
-      person_id: "31383"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Helen Kardon"
-      person_id: "45319"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
       performer: "Helene Kardon"
       person_id: "45802"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "James Moore"
-      person_id: "51931"
       billing: null
       start: null
       end: null
@@ -80,85 +52,8 @@ people:
       end: null
       note: null
     - character: "Performer"
-      performer: "Joan Thornton"
-      person_id: "56040"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Joey Carter"
-      person_id: "56647"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Juan Carlos Copes"
-      person_id: "60578"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Marian Mercer"
-      person_id: "73227"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "María Nieves"
-      person_id: "76415"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Michael Fesco"
-      person_id: "78659"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Mickey Wayland"
-      person_id: "79503"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Patti Karr"
-      person_id: "87352"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "RG Brown"
-      person_id: "90785"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
       performer: "Sylvia Lord"
       person_id: "102681"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Tom Arthur"
-      person_id: "105279"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Travis Hudson"
-      person_id: "106102"
       billing: null
       start: null
       end: null
@@ -654,24 +549,9 @@ No pre-Broadway engagement recorded.
 | Father; Folk Singer; Foreman; George; Hymie | Joey Carter |
 | Happiness Girl; Lady; Momma; Wife | Travis Hudson |
 | Performer | Sylvia Lord |
-| Performer | Tom Arthur |
-| Performer | Travis Hudson |
-| Performer | Charles Barlow |
-| Performer | Erin Martin |
-| Performer | Helen Kardon |
 | Performer | Helene Kardon |
-| Performer | James Moore |
 | Performer | "ii" James Moore |
 | Performer | Jim Corbett |
-| Performer | Joan Thornton |
-| Performer | Joey Carter |
-| Performer | Juan Carlos Copes |
-| Performer | Marian Mercer |
-| Performer | María Nieves |
-| Performer | Michael Fesco |
-| Performer | Mickey Wayland |
-| Performer | Patti Karr |
-| Performer | RG Brown |
 
 Roles are alphabetical; the source does not preserve billing order.
 

@@ -31,13 +31,6 @@ venues:
 people:
   cast:
     - character: "Singer"
-      performer: "Abner Dorsey"
-      person_id: "599"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Singer"
       performer: "Adolph Henderson"
       person_id: "1122"
       billing: null
@@ -47,13 +40,6 @@ people:
     - character: "Cabaret Patron"
       performer: "Aimee Bates"
       person_id: "1487"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Singer"
-      performer: "Alonzo Bozan"
-      person_id: "4014"
       billing: null
       start: null
       end: null
@@ -135,13 +121,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Entertainer"
-      performer: "Frances Smith"
-      person_id: "34826"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "M'Gana Frimbo"
       performer: "Fritz Weller"
       person_id: "37220"
@@ -184,13 +163,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Singer"
-      performer: "Josephine Heathman"
-      person_id: "60198"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Tynes"
       performer: "Julian Costello"
       person_id: "61060"
@@ -205,23 +177,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Cabaret Patron"
-      performer: "Leona Hemmingway"
-      person_id: "66302"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Dr. John Archer"
       performer: "Lionel Monagas"
       person_id: "67925"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Singer"
-      performer: "Louis Godfrey"
-      person_id: "69096"
       billing: null
       start: null
       end: null
@@ -285,20 +243,6 @@ people:
     - character: "Cabaret Patron"
       performer: "Rose Poindexter"
       person_id: "96209"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Singer"
-      performer: "Roy Holland"
-      person_id: "96549"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Singer"
-      performer: "Virginia Girvin"
-      person_id: "107881"
       billing: null
       start: null
       end: null
@@ -560,7 +504,6 @@ No pre-Broadway engagement recorded.
 | Cabaret Patron | Ernest Brown |
 | Cabaret Patron | Ethel Drayton |
 | Cabaret Patron | Gena May Brown |
-| Cabaret Patron | Leona Hemmingway |
 | Cabaret Patron | Aselean Lynch |
 | Cabaret Patron | Mary Goodwin |
 | Cabaret Patron | Maud Ward |
@@ -577,7 +520,6 @@ No pre-Broadway engagement recorded.
 | Dr. John Archer | Lionel Monagas |
 | Dr. Winkler | Bertram Miller |
 | Easley Jones | George Spelvin |
-| Entertainer | Frances Smith |
 | Entertainer; Singer | Frances Smith |
 | Girl | Mozelle Holmes |
 | Hanks | Paul Johnson |
@@ -587,17 +529,11 @@ No pre-Broadway engagement recorded.
 | Man on the Stoop | Walter Duke |
 | Martha Crouch | Dorothy Paul |
 | Samuel Crouch | Louis Sharp |
-| Singer | Virginia Girvin |
 | Singer | Adolph Henderson |
 | Singer | Estella Miller |
-| Singer | Alonzo Bozan |
 | Singer | John Milton Lacey |
-| Singer | Abner Dorsey |
-| Singer | Josephine Heathman |
 | Singer | Lavinia Turner |
-| Singer | Louis Godfrey |
 | Singer | Milton Lacey |
-| Singer | Roy Holland |
 | Small | Emanuel Middleton |
 | Smitty | Phil Thomas |
 | Spider Webb | Percy Verwayne |

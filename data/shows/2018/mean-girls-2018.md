@@ -51,20 +51,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble"
-      performer: "Ben Cook"
-      person_id: "9159"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Brendon Stimson"
-      person_id: "12746"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Performer"
       performer: "Brittany Nicholas"
       person_id: "13029"
@@ -163,30 +149,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ms. Norbury"
-      performer: "Kerry Butler"
-      person_id: "63562"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Kevin Csolak"
-      person_id: "63623"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Aaron Samuels"
       performer: "Kyle Selig"
       person_id: "64278"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Myles McHale"
-      person_id: "83106"
       billing: null
       start: null
       end: null
@@ -2496,7 +2461,6 @@ No pre-Broadway engagement recorded.
 | Damian Hubbard | Grey Henson |
 | Ensemble | Stephanie Bissonnette |
 | Ensemble | Zurin Villanueva |
-| Ensemble | Brendon Stimson |
 | Ensemble | Collins Conley |
 | Ensemble | Curtis Holland |
 | Ensemble | DeMarius Copes |
@@ -2504,10 +2468,7 @@ No pre-Broadway engagement recorded.
 | Ensemble | Gianna Yanelli |
 | Ensemble | Jonalyn Saxer |
 | Ensemble | Kamille Upshaw |
-| Ensemble | Kevin Csolak |
-| Ensemble | Myles McHale |
 | Ensemble | Becca Petersen |
-| Ensemble | Ben Cook |
 | Ensemble | Riza Takahashi |
 | Ensemble | Kamille Upshaw-Darrington |
 | Ensemble | Stephanie Lynn Bissonnette |
@@ -2521,7 +2482,6 @@ No pre-Broadway engagement recorded.
 | Mr. Duvall | Rick Younger |
 | Mr. Heron; Ensemble | Brendon Stimson |
 | Mrs. Heron; Ms. Norbury; Mrs. George | Kerry Butler |
-| Ms. Norbury | Kerry Butler |
 | Performer | Talya Groves |
 | Performer | Brittany Nicholas |
 | Performer | Chris Medlin |

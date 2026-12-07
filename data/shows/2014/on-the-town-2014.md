@@ -30,30 +30,9 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Lucy Schmeeler"
-      performer: "Allison Guinn"
-      person_id: "3866"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Hildy"
       performer: "Alysha Umphress"
       person_id: "4149"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Angela Brydon"
-      person_id: "4942"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Brandon Leffler"
-      person_id: "12661"
       billing: null
       start: null
       end: null
@@ -80,13 +59,6 @@ people:
       end: null
       note: null
     - character: "Ensemble"
-      performer: "Cody Williams"
-      person_id: "19255"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
       performer: "Cory Linger"
       person_id: "19855"
       billing: null
@@ -96,20 +68,6 @@ people:
     - character: "Claire"
       performer: "Elizabeth Stanley"
       person_id: "29758"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Eloise Kropp"
-      person_id: "30199"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Holly Ann Butler"
-      person_id: "47137"
       billing: null
       start: null
       end: null
@@ -124,34 +82,6 @@ people:
     - character: "Chip"
       performer: "Jay Armstrong Johnson"
       person_id: "53235"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Jess LeProtto"
-      person_id: "55081"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Julius Carter"
-      person_id: "61334"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Kristine Covillo"
-      person_id: "64180"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Lori+Ann Ferreri"
-      person_id: "68634"
       billing: null
       start: null
       end: null
@@ -199,43 +129,8 @@ people:
       end: null
       note: null
     - character: "Ensemble"
-      performer: "Phillip Boykin"
-      person_id: "89899"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Samantha Sturm"
-      person_id: "98257"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
       performer: "Skye Mattox"
       person_id: "100401"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Stephen DeRosa"
-      person_id: "101242"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Stephen Hanna"
-      person_id: "101290"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Tanya Birl"
-      person_id: "103057"
       billing: null
       start: null
       end: null
@@ -283,13 +178,6 @@ people:
       end: null
       note: null
     - character: "Workman; Miss Turnstiles’ Announcer; Dream Coney Island Master of Ceremonies; Bimmy"
-      performer: "Phillip Boykin"
-      person_id: "89899"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
       performer: "Phillip Boykin"
       person_id: "89899"
       billing: null
@@ -1893,26 +1781,12 @@ No pre-Broadway engagement recorded.
 | Claire | Elizabeth Stanley |
 | Claire De Loone | Elizabeth Stanley |
 | Ensemble | Skye Mattox |
-| Ensemble | Stephen DeRosa |
-| Ensemble | Stephen Hanna |
-| Ensemble | Tanya Birl |
-| Ensemble | Brandon Leffler |
 | Ensemble | Chip Abbott |
 | Ensemble | Christopher Vo |
-| Ensemble | Cody Williams |
 | Ensemble | Cory Linger |
-| Ensemble | Eloise Kropp |
-| Ensemble | Holly Ann Butler |
-| Ensemble | Angela Brydon |
-| Ensemble | Jess LeProtto |
-| Ensemble | Julius Carter |
-| Ensemble | Kristine Covillo |
-| Ensemble | Lori+Ann Ferreri |
 | Ensemble | Michael Rosen |
 | Ensemble | Mikey Winslow |
 | Ensemble | Paloma Garcia Lee |
-| Ensemble | Phillip Boykin |
-| Ensemble | Samantha Sturm |
 | Flossie's Friend; Ensemble | Lori+Ann Ferreri |
 | Flossie; Ensemble | Holly Ann Butler |
 | Gabey | Tony Yazbeck |
@@ -1926,7 +1800,6 @@ No pre-Broadway engagement recorded.
 | Judge Pitkin | Michael Rupert |
 | Lonely Town Girl; Ensemble | Kristine Covillo |
 | Lonely Town Sailor; Ensemble | Stephen Hanna |
-| Lucy Schmeeler | Allison Guinn |
 | Lucy Schmeeler; Nun; Singer | Allison Guinn |
 | Madame Dilly | Jackie Hoffman |
 | Maude P. Dilly; Little Old Lady; Diana Dream; Dolores Dolores | Jackie Hoffman |
@@ -1940,7 +1813,6 @@ No pre-Broadway engagement recorded.
 | Unnamed role | Justin Lee Miller |
 | Unnamed role | Misty Copeland |
 | Unnamed role | Nicholas Ward |
-| Unnamed role | Phillip Boykin |
 | Workman; Miss Turnstiles’ Announcer; Dream Coney Island Master of Ceremonies; Bimmy | Phillip Boykin |
 
 Roles are alphabetical; the source does not preserve billing order.

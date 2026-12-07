@@ -240,13 +240,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble"
-      performer: "Gladys Keck"
-      person_id: "40814"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Captain Halliday"
       performer: "Greek Evans"
       person_id: "41867"
@@ -746,7 +739,6 @@ No pre-Broadway engagement recorded.
 | Ensemble | Francis Guinan |
 | Ensemble | Frederica Finley |
 | Ensemble | Gene Fontaine |
-| Ensemble | Gladys Keck |
 | Ensemble | Hazzard Newberry |
 | Ensemble | Helen Herms |
 | Ensemble | "i" Helen Murray |

@@ -44,79 +44,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Louis Says Ensemble"
-      performer: "Amy Heggins"
-      person_id: "4373"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Jazz Hot Ensemble"
-      performer: "Angelo Fraboni"
-      person_id: "5022"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Victoria Grant"
       performer: "Anne Runolfsson"
       person_id: "5906"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Jazz Hot Musician"
-      performer: "Arte Phillips"
-      person_id: "6805"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Louis Says Ensemble"
-      performer: "Caitlin Carter"
-      person_id: "13971"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Casey Nicholaw"
-      person_id: "15244"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Christopher Innvar"
-      person_id: "18093"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Louis Says Ensemble"
-      performer: "Cynthia Onrubia"
-      person_id: "20226"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Louis Says Ensemble"
-      performer: "Cynthia Sophiea"
-      person_id: "20235"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Darren Lee"
-      person_id: "21328"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Victor / Victoria Ensemble"
-      performer: "Devin Richards"
-      person_id: "23204"
       billing: null
       start: null
       end: null
@@ -131,13 +61,6 @@ people:
     - character: "Squash (Mr. Bernstein)"
       performer: "Gregory Jbara"
       person_id: "41982"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Madame Roget"
-      performer: "Jennifer Smith"
-      person_id: "54606"
       billing: null
       start: null
       end: null
@@ -184,27 +107,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Apache Dancer"
-      performer: "Michael O'Donnell"
-      person_id: "79020"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Les Boy"
-      performer: "Michael Demby Cain"
-      person_id: "79314"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Norma's Girl"
-      performer: "Pascale Faye"
-      person_id: "86753"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Norma Cassidy"
       performer: "Rachel York"
       person_id: "90887"
@@ -219,20 +121,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Rocker Verastique"
-      person_id: "95244"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Roxane Barlow"
-      person_id: "96457"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Performer"
       performer: "Scott Taylor"
       person_id: "99071"
@@ -240,23 +128,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Street Singer"
-      performer: "Tara O'Brien"
-      person_id: "103087"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Carroll Todd"
       performer: "Tony Roberts"
       person_id: "105955"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Jazz Hot Ensemble"
-      performer: "Vince Pesce"
-      person_id: "107385"
       billing: null
       start: null
       end: null
@@ -271,13 +145,6 @@ people:
     - character: "Unnamed role"
       performer: "Raquel Welch"
       person_id: "pbp-raquelwelch"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Tara O'Brien"
-      person_id: "103087"
       billing: null
       start: null
       end: null
@@ -1927,7 +1794,6 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | André Cassell | Richard B Shull |
-| Apache Dancer | Michael O'Donnell |
 | Apache Dancer; Jazz Hot Ensemble; Les Boy; Louis Says Ensemble; Victor / Victoria Ensemble | Vince Pesce |
 | Apache Dancer; Jazz Hot Ensemble; Les Boy; Louis Says Ensemble; Victor / Victoria Ensemble | Darren Lee |
 | Apache Dancer; Jazz Hot Ensemble; Les Boy; Louis Says Ensemble; Victor / Victoria Ensemble | Angelo Fraboni |
@@ -1939,47 +1805,29 @@ No pre-Broadway engagement recorded.
 | Chambermaid; Louis Says Ensemble; Madame Roget; Victor / Victoria Ensemble | Jennifer Smith |
 | Choreographer | Christopher Innvar |
 | Clam | Mark Lotito |
-| Ensemble/Other Roles | Casey Nicholaw |
-| Ensemble/Other Roles | Christopher Innvar |
-| Ensemble/Other Roles | Darren Lee |
-| Ensemble/Other Roles | Rocker Verastique |
-| Ensemble/Other Roles | Roxane Barlow |
 | Gregor; Jazz Hot Ensemble; Juke | Casey Nicholaw |
 | Henri Labisse | Adam Heller |
-| Jazz Hot Ensemble | Vince Pesce |
-| Jazz Hot Ensemble | Angelo Fraboni |
 | Jazz Hot Ensemble; Louis Says Ensemble; Norma's Girl; Victor / Victoria Ensemble | Caitlin Carter |
 | Jazz Hot Ensemble; Louis Says Ensemble; Norma's Girl; Victor / Victoria Ensemble | Cynthia Onrubia |
 | Jazz Hot Ensemble; Louis Says Ensemble; Norma's Girl; Victor / Victoria Ensemble | Amy Heggins |
 | Jazz Hot Ensemble; Louis Says Ensemble; Norma's Girl; Victor / Victoria Ensemble | Pascale Faye |
 | Jazz Hot Ensemble; Louis Says Ensemble; Norma's Girl; Victor / Victoria Ensemble | Roxane Barlow |
 | Jazz Hot Ensemble; Louis Says Ensemble; Norma's Girl; Victor / Victoria Ensemble | Aixa M. Rosario Medina |
-| Jazz Hot Musician | Arte Phillips |
 | Jazz Hot Musician; Les Boy; Louis Says Ensemble; Victor / Victoria Ensemble | Michael Demby Cain |
 | Jazz Singer; Louis Says Ensemble; Victor / Victoria Ensemble | Devin Richards |
 | King Marchan | Michael Nouri |
-| Les Boy | Michael Demby Cain |
-| Louis Says Ensemble | Caitlin Carter |
-| Louis Says Ensemble | Cynthia Onrubia |
-| Louis Says Ensemble | Cynthia Sophiea |
-| Louis Says Ensemble | Amy Heggins |
-| Madame Roget | Jennifer Smith |
 | Miss Selmer; Louis Says Ensemble | Cynthia Sophiea |
 | Norma Cassidy | Rachel York |
-| Norma's Girl | Pascale Faye |
 | Performer | Elizabeth Mozer |
 | Performer | Mark S Hoebee |
 | Performer | Scott Taylor |
 | Richard Di Nardo | Michael Cripe |
 | Sal Andretti | Ken Land |
 | Squash (Mr. Bernstein) | Gregory Jbara |
-| Street Singer | Tara O'Brien |
 | Street Singer; Victor / Victoria Ensemble | Tara O'Brien |
-| Unnamed role | Tara O'Brien |
 | Unnamed role | Liza Minnelli |
 | Unnamed role | Raquel Welch |
 | Unnamed role | Tom Sardinia |
-| Victor / Victoria Ensemble | Devin Richards |
 | Victoria Grant | Anne Runolfsson |
 | Victoria Grant | Julie Andrews |
 

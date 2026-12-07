@@ -51,23 +51,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "A Postman"
-      performer: "Jack Davidson"
-      person_id: "50181"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Mat Burke"
       performer: "John Lithgow"
       person_id: "57989"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Sailor"
-      performer: "Ken Harrison"
-      person_id: "63161"
       billing: null
       start: null
       end: null
@@ -96,13 +82,6 @@ people:
     - character: "Chris Christopherson"
       performer: "Robert Donley"
       person_id: "93992"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Sailor"
-      performer: "Vic Polizos"
-      person_id: "107078"
       billing: null
       start: null
       end: null
@@ -485,7 +464,6 @@ No pre-Broadway engagement recorded.
 | A Longshoreman | Alan Coleridge |
 | A Longshoreman | Edwin J McDonough |
 | A Longshoreman; Sailor | Vic Polizos |
-| A Postman | Jack Davidson |
 | A Postman; Johnson | Jack Davidson |
 | Anna Christopherson | Liv Ullmann |
 | Chris Christopherson | Robert Donley |
@@ -494,8 +472,6 @@ No pre-Broadway engagement recorded.
 | Marthy Owen | Elsa Raven |
 | Marthy Owen | Mary McCarty |
 | Mat Burke | John Lithgow |
-| Sailor | Vic Polizos |
-| Sailor | Ken Harrison |
 
 Roles are alphabetical; the source does not preserve billing order.
 

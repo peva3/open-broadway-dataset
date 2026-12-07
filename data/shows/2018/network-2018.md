@@ -37,13 +37,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Jack Snowden"
-      performer: "Barzin Akhavan"
-      person_id: "8649"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Director"
       performer: "Bill Timoney"
       person_id: "11306"
@@ -1053,7 +1046,6 @@ No pre-Broadway engagement recorded.
 | Frank Hackett | Joshua Boone |
 | Harry Hunter | Julian Elijah Martinez |
 | Howard Beale | Bryan Cranston |
-| Jack Snowden | Barzin Akhavan |
 | Jack Snowden; Warm-Up Guy | Barzin Akhavan |
 | Louise Schumacher | Alyssa Bresnahan |
 | Max Schumacher | Tony Goldwyn |

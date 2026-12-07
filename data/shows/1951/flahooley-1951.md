@@ -31,13 +31,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Arab"
-      performer: "Andy Aprea"
-      person_id: "4855"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Dancer"
       performer: "Annaliese Widman"
       person_id: "5764"
@@ -59,44 +52,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Clyde"
-      performer: "Bil Baird"
-      person_id: "11019"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Puppets"
       performer: "Bil Baird's Marionettes"
       person_id: "11020"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Tom Payne Puppet Singing Voice"
-      performer: "Carl Harms"
-      person_id: "14291"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Hen Puppet Singing Voice"
-      performer: "Carol Donn"
-      person_id: "14708"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Singer"
-      performer: "Clifford Fearl"
-      person_id: "19076"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Marionette Operator"
-      performer: "Cora Baird"
-      person_id: "19673"
       billing: null
       start: null
       end: null
@@ -129,27 +87,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Cat Puppet Singing Voice"
-      performer: "Fay DeWitt"
-      person_id: "33510"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Doctor Smith"
-      performer: "Franklin T Syme"
-      person_id: "36199"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Lion Puppet Singing Voice"
-      performer: "Franz Fazakas"
-      person_id: "36247"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Abou Ben Atom"
       performer: "Irwin Corey"
       person_id: "48826"
@@ -160,13 +97,6 @@ people:
     - character: "Dancer"
       performer: "James Tarbutton"
       person_id: "52212"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dancer"
-      performer: "Jane Fischer"
-      person_id: "52568"
       billing: null
       start: null
       end: null
@@ -193,13 +123,6 @@ people:
       end: null
       note: null
     - character: "Buyer"
-      performer: "Laurel Shelby"
-      person_id: "65056"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Buyer"
       performer: "Lee Ballard"
       person_id: "65555"
       billing: null
@@ -209,13 +132,6 @@ people:
     - character: "Singer"
       performer: "Lewis Bolyard"
       person_id: "66997"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Cinderella"
-      performer: "Lois Shearer"
-      person_id: "68379"
       billing: null
       start: null
       end: null
@@ -255,20 +171,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Singer"
-      performer: "Norval Tormsen"
-      person_id: "85551"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Singer"
-      performer: "Ray Cook"
-      person_id: "91491"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Buyer"
       performer: "\"i\" Ray Cook"
       person_id: "91492"
@@ -283,58 +185,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Evans"
-      performer: "Rowan Tudor"
-      person_id: "96440"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Dancer"
       performer: "Sara Aman"
       person_id: "98598"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Citizen of Capsulanti"
-      performer: "Sheldon Ossosky"
-      person_id: "99687"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Quimsy"
-      performer: "Stanley Carlson"
-      person_id: "100851"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Singer"
-      performer: "Tafi Towers"
-      person_id: "102931"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Rhino Puppet Singing Voice"
-      performer: "Ted Thurston"
-      person_id: "103295"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Switchboard Operator"
-      performer: "Urylee Leonardos"
-      person_id: "106476"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Switchboard Operator"
-      performer: "Vicki Barrett"
-      person_id: "107086"
       billing: null
       start: null
       end: null
@@ -859,70 +712,49 @@ No pre-Broadway engagement recorded.
 | A Radio Voice | Edgar Thompson |
 | A Radio Voice; Hastings; Singer | Edgar F Thompson |
 | Abou Ben Atom | Irwin Corey |
-| Arab | Andy Aprea |
 | Arab | Anthony Tudor |
 | Arab; Lovingham; Singer | Andy Aprea |
 | Arab; Peabody; Rhino Puppet Singing Voice | Ted Thurston |
 | B.G. Bigelow | Ernest Truex |
-| Buyer | Laurel Shelby |
 | Buyer | Lee Ballard |
 | Buyer | "i" Ray Cook |
 | Buyer; Citizen of Capsulanti; Singer | Clifford Fearl |
 | Buyer; Citizen of Capsulanti; Singer | Ray Cook |
 | Buyer; Doctor Smith; Singer | Franklin T Syme |
 | Buyer; Nurse; Singer; Switchboard Operator | Laurel Shelby |
-| Cat Puppet Singing Voice | Fay DeWitt |
 | Cat Puppet Singing Voice; Griselda | Fay DeWitt |
-| Cinderella | Lois Shearer |
-| Citizen of Capsulanti | Sheldon Ossosky |
 | Citizen of Capsulanti; Dancer | Sheldon Ossosky |
 | Citizen of Capsulanti; Singer | Norval Tormsen |
 | Clayfoot Trowbridge; Evans | Rowan Tudor |
-| Clyde | Bil Baird |
 | Clyde, F.D.R. Puppets Singing Voice; Singer | Jonathan Anderson |
 | Clyde; Marionette Operator | Bil Baird |
 | Dancer | James Tarbutton |
-| Dancer | Jane Fischer |
 | Dancer | Joe Nash |
 | Dancer | Annaliese Widman |
 | Dancer | Normand Maxon |
 | Dancer | Sara Aman |
 | Dancer; Switchboard Operator | Jane Fischer |
-| Doctor Smith | Franklin T Syme |
 | El-Akbar | Louis Nye |
 | Elsa Bullinger | Lulu Bates |
-| Evans | Rowan Tudor |
 | F.D.R. Puppets Singing Voice | John Anderson |
 | Farquarson | Richard Temple |
 | Flahooley | Elizabeth Logue |
 | Fowzi | Nehemiah Persoff |
-| Hen Puppet Singing Voice | Carol Donn |
 | Hen Puppet Singing Voice; Singer | Carol Donn |
 | K.T. Pettigrew | Edith Atwater |
-| Lion Puppet Singing Voice | Franz Fazakas |
 | Lion Puppet Singing Voice; Marionette Operator | Franz Fazakas |
-| Marionette Operator | Cora Baird |
 | Marionette Operator; Mirabelle | Cora Baird |
 | Marionette Operator; Tom Payne Puppet Singing Voice | Carl Harms |
 | Mirabelle, Cinderella, Poodle Puppets Singing Voice; Singer | Lois Shearer |
 | Miss Buckley | Marilyn Ross |
 | Najla | Yma Sumac |
 | Puppets | Bil Baird's Marionettes |
-| Quimsy | Stanley Carlson |
-| Rhino Puppet Singing Voice | Ted Thurston |
 | Sandy | Barbara Cook |
-| Singer | Tafi Towers |
-| Singer | Clifford Fearl |
 | Singer | Lewis Bolyard |
-| Singer | Norval Tormsen |
-| Singer | Ray Cook |
 | Singer; Switchboard Operator | Urylee Leonardos |
 | Singer; Switchboard Operator | Vicki Barrett |
 | Singer; Switchboard Operator; The Voice on the P.A. | Tafi Towers |
-| Switchboard Operator | Urylee Leonardos |
-| Switchboard Operator | Vicki Barrett |
 | Sylvester | Jerome Courtland |
-| Tom Payne Puppet Singing Voice | Carl Harms |
 
 Roles are alphabetical; the source does not preserve billing order.
 

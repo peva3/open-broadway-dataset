@@ -31,13 +31,6 @@ venues:
 people:
   cast:
     - character: "Performer"
-      performer: "Ben Livingston"
-      person_id: "9246"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
       performer: "Brian Gonzales"
       person_id: "12858"
       billing: null
@@ -1057,7 +1050,6 @@ No pre-Broadway engagement recorded.
 | Performer | David Ryan Smith |
 | Performer | Eli James |
 | Performer | Natalie Smith |
-| Performer | Ben Livingston |
 | Performer | Sarah Manton |
 | Rachel Crabbe | Jemima Rooper |
 | Stanley Stubbers | Oliver Chris |

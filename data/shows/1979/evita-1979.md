@@ -338,13 +338,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Eva Peron"
-      performer: "Terri Klausner"
-      person_id: "103504"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Person of Argentina"
       performer: "Tom Carder"
       person_id: "105322"
@@ -355,13 +348,6 @@ people:
     - character: "Unnamed role"
       performer: "David Cryer"
       person_id: "21649"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Jack Neubeck"
-      person_id: "50530"
       billing: null
       start: null
       end: null
@@ -388,22 +374,8 @@ people:
       end: null
       note: null
     - character: "Unnamed role"
-      performer: "Nancy Opel"
-      person_id: "83558"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
       performer: "Pamela Blake"
       person_id: "pbp-pamelablake"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "James Sbano"
-      person_id: "52133"
       billing: null
       start: null
       end: null
@@ -439,13 +411,6 @@ people:
     - character: "Unnamed role"
       performer: "Amy Niles"
       person_id: "pbp-amyniles"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Peter Marinos"
-      person_id: "89315"
       billing: null
       start: null
       end: null
@@ -2285,7 +2250,6 @@ No pre-Broadway engagement recorded.
 | Child | Megan Forste |
 | Child | Michael Pastryk |
 | Child | Nicole Francis |
-| Eva Peron | Terri Klausner |
 | Eva Peron | Patti LuPone |
 | Eva Peron; Person of Argentina | Terri Klausner |
 | Magaldi | Mark Syers |
@@ -2329,12 +2293,8 @@ No pre-Broadway engagement recorded.
 | Unnamed role | David Cryer |
 | Unnamed role | Derin Altay |
 | Unnamed role | Florence Lacey |
-| Unnamed role | Jack Neubeck |
-| Unnamed role | James Sbano |
 | Unnamed role | Anthony Crivello |
 | Unnamed role | Loni Ackerman |
-| Unnamed role | Nancy Opel |
-| Unnamed role | Peter Marinos |
 | Unnamed role | Amy Niles |
 | Unnamed role | Cynthia Hunt |
 | Unnamed role | James Stein |

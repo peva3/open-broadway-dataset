@@ -44,48 +44,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Green Dwarf"
-      performer: "Andrea Kane"
-      person_id: "4587"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Old Woman"
-      performer: "Ariel Ashwell"
-      person_id: "6530"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Barbara Pollitt"
-      person_id: "8355"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Mr. Bones"
-      performer: "Bruce Turk"
-      person_id: "13254"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Daniel Hodd"
-      person_id: "20948"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Street Singer"
-      performer: "David Toney"
-      person_id: "22353"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble"
       performer: "Estelle Mays"
       person_id: "31789"
@@ -107,44 +65,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ballad of Return Soloist"
-      performer: "Irma Estel LaGuerre"
-      person_id: "48693"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble"
       performer: "Khalid Rivera"
       person_id: "63742"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Juan (Puppet)"
-      performer: "Kristofer Batho"
-      person_id: "64185"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Martín Santangelo"
-      person_id: "75438"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Sophia Salguero"
-      person_id: "100602"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Stephen Kaplin"
-      person_id: "101306"
       billing: null
       start: null
       end: null
@@ -917,37 +840,26 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| Ballad of Return Soloist | Irma Estel LaGuerre |
 | Ballad of Return Soloist; Ensemble | Irma Estel LaGuerre |
 | Circus Barker; Street Singer; Ensemble | David Toney |
 | Drunken Man; Hunter; Juan (Puppet); Ensemble | Kristofer Batho |
 | Drunken Woman; Green Dwarf; Juan (Puppet); Ensemble | Andrea Kane |
-| Ensemble | Sophia Salguero |
-| Ensemble | Stephen Kaplin |
 | Ensemble | Tom Flynn |
 | Ensemble | Vanessa A Jones |
-| Ensemble | Daniel Hodd |
 | Ensemble | Alexandra Montano |
 | Ensemble | Estelle Mays |
 | Ensemble | Fuschia Walker |
 | Ensemble | Irene Wiley |
 | Ensemble | Khalid Rivera |
-| Ensemble | Martín Santangelo |
-| Ensemble | Barbara Pollitt |
-| Green Dwarf | Andrea Kane |
 | Green Dwarf; Marie Posa; Ensemble | Sophia Salguero |
 | Juan (Boy); Ensemble | Daniel Hodd |
-| Juan (Puppet) | Kristofer Batho |
 | Juan (Puppet); Ensemble | Barbara Pollitt |
 | Mother (Dancer); Old Woman; Ensemble | Ariel Ashwell |
 | Mother (Vocalist) | Andrea Frierson Toney |
 | Mother (Vocalist); Ensemble | Andrea Frierson |
-| Mr. Bones | Bruce Turk |
 | Mr. Bones; Schoolteacher; Ensemble | Bruce Turk |
-| Old Woman | Ariel Ashwell |
 | Señor Toledo; Ensemble | Martín Santangelo |
 | Shadow; Ensemble | Stephen Kaplin |
-| Street Singer | David Toney |
 
 Roles are alphabetical; the source does not preserve billing order.
 

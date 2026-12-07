@@ -65,13 +65,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Collins"
-      performer: "John Maroney"
-      person_id: "58065"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ryder Gerrard"
       performer: "Leslie Banks"
       person_id: "66648"
@@ -244,7 +237,6 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Binkie Niebuhr | Alexander Woollcott |
 | Charles Dow Hanlon | Herbert Yost |
-| Collins | John Maroney |
 | Collins; Assistant Stage Manager | John Maroney |
 | Dow Christophsen | Theodore Newton |
 | Laddy Sears | Donald Cook |

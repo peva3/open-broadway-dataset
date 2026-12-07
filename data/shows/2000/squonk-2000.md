@@ -30,37 +30,9 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Keyboard, Accordion"
-      performer: "Jackie Dempsey"
-      person_id: "50794"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Jana Losey"
-      person_id: "52444"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Kevin Kornicki"
-      person_id: "63656"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Flutes, Electronic Winds, Many-Belled Trumpet"
       performer: "Steve O'Hearn"
       person_id: "101560"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "T Weldon Anderson"
-      person_id: "102857"
       billing: null
       start: null
       end: null
@@ -467,10 +439,6 @@ No pre-Broadway engagement recorded.
 | Electronic & Acoustic Percussion, Sound Textures | Kevin Kornicki |
 | Flutes, Electronic Winds, Many-Belled Trumpet | Steve O'Hearn |
 | Keyboard & Accordion | Jackie Dempsey |
-| Keyboard, Accordion | Jackie Dempsey |
-| Performer | T Weldon Anderson |
-| Performer | Jana Losey |
-| Performer | Kevin Kornicki |
 | Vocals | Jana Losey |
 
 Roles are alphabetical; the source does not preserve billing order.

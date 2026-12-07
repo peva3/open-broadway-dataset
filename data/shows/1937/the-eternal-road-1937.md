@@ -121,30 +121,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Second Dark Angel"
-      performer: "Ben Cutler"
-      person_id: "9161"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "The Adversary's Follower"
       performer: "Benjamin Zemach"
       person_id: "9459"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Samuel"
-      performer: "Bennett Challis"
-      person_id: "9470"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Naomi"
-      performer: "Bertha Kunz Baker"
-      person_id: "10003"
       billing: null
       start: null
       end: null
@@ -166,13 +145,6 @@ people:
     - character: "Dancer"
       performer: "Blanche Evan"
       person_id: "11771"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dan"
-      performer: "Carl Formes"
-      person_id: "14271"
       billing: null
       start: null
       end: null
@@ -247,23 +219,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Joseph"
-      performer: "Earl Weatherford"
-      person_id: "26452"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Naphtali"
       performer: "Edward Fisher"
       person_id: "27880"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "First Dark Angel"
-      performer: "Edward Kane"
-      person_id: "28032"
       billing: null
       start: null
       end: null
@@ -317,13 +275,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "The Priestess of the Golden Calf"
-      performer: "Florence Meyer"
-      person_id: "34172"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Dancer"
       performer: "Frances Hellman"
       person_id: "34662"
@@ -331,23 +282,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Henchman"
-      performer: "Fred Barrie"
-      person_id: "36301"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Elder"
       performer: "Gustav Stryker"
       person_id: "42260"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Eighth Pious Man"
-      performer: "Hal Kingsley"
-      person_id: "42907"
       billing: null
       start: null
       end: null
@@ -415,13 +352,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "The White Angel"
-      performer: "John Uppman"
-      person_id: "58712"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Judah"
       performer: "Joseph Macaulay"
       person_id: "59801"
@@ -429,30 +359,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "The Dark Angel"
-      performer: "Joseph Macauley"
-      person_id: "59802"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Dancer"
       performer: "Jules Flier"
       person_id: "60859"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "The Ghost of Ruth"
-      performer: "Katherine Carrington"
-      person_id: "62221"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Zebulon"
-      performer: "Kurt Kasznar"
-      person_id: "64222"
       billing: null
       start: null
       end: null
@@ -495,13 +404,6 @@ people:
     - character: "Ensemble"
       performer: "Lola Curtiss"
       person_id: "68407"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Miriam"
-      performer: "Lotte Lenya"
-      person_id: "68807"
       billing: null
       start: null
       end: null
@@ -758,23 +660,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Shimon"
-      performer: "Noel Cravat"
-      person_id: "85089"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "The Alien Girl"
       performer: "Olive Deering"
       person_id: "85847"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "David's Comrade"
-      performer: "Paul Hammond"
-      person_id: "87667"
       billing: null
       start: null
       end: null
@@ -789,27 +677,6 @@ people:
     - character: "A Herbrew Slave"
       performer: "Paul Marion"
       person_id: "87813"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Jacob"
-      performer: "Ralph Jameson"
-      person_id: "91095"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "The Taskmaster"
-      performer: "Raymond Miller"
-      person_id: "91766"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Reuben"
-      performer: "Robert Bentley"
-      person_id: "93762"
       billing: null
       start: null
       end: null
@@ -884,13 +751,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Rachel"
-      performer: "Sarah Osnath Halevy"
-      person_id: "98780"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "The Estranged One's Son"
       performer: "Sidney Lumet"
       person_id: "100125"
@@ -908,13 +768,6 @@ people:
     - character: "Dancer"
       performer: "Sophie Brent"
       person_id: "100606"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "The King's Messenger"
-      performer: "Starr West Jones"
-      person_id: "101004"
       billing: null
       start: null
       end: null
@@ -1509,7 +1362,6 @@ No pre-Broadway engagement recorded.
 | Bath-Sheba | Rosamond Pinchot |
 | Benjamin | Walter Elliott |
 | Boaz; Jacob | Ralph Jameson |
-| Dan | Carl Formes |
 | Dan; Eliezer | Carl Formes |
 | Dancer | Sophie Brent |
 | Dancer | Sylvia Shane |
@@ -1547,10 +1399,8 @@ No pre-Broadway engagement recorded.
 | Dancer | Ruth Ross |
 | Dancer | Ruth Stromberg |
 | Dancer | Marie Gattman |
-| David's Comrade | Paul Hammond |
 | David's Comrade; Levi | Paul Hammond |
 | David; Joseph; King David | Earl Weatherford |
-| Eighth Pious Man | Hal Kingsley |
 | Eighth Pious Man; Jonathan | Hal Kingsley |
 | Elder | Al Clifford |
 | Elder | Charles Homer |
@@ -1608,40 +1458,29 @@ No pre-Broadway engagement recorded.
 | Ensemble | Mr. Burns |
 | Fanatic | Roger De+Koven |
 | Fifth Pious Man; Samuel | Bennett Challis |
-| First Dark Angel | Edward Kane |
 | First Dark Angel; White Angel | Edward Kane |
 | First Pious Man | Robert Harrison |
 | Fourth Pious Man | Leslie Austen |
 | Gad | Leonard Mence |
 | Head Reaper; Ninth Pious Man; Zebulon | Kurt Kasznar |
-| Henchman | Fred Barrie |
 | Isaac | Dick Van Patten |
 | Isaac | Dickie Van Patten |
-| Jacob | Ralph Jameson |
 | Jesse | Herbert Rudley |
-| Joseph | Earl Weatherford |
 | Joshua; Reuben | Robert Bentley |
 | Judah | Joseph Macaulay |
 | Judah; The Angel of Death; The Dark Angel | Joseph Macauley |
 | King Saul | Walter Gilbert |
 | King Solomon; The White Angel | John Uppman |
-| Miriam | Lotte Lenya |
 | Miriam; The Witch of Endor | Lotte Lenya |
 | Moses | Samuel Goldenberg |
-| Naomi | Bertha Kunz Baker |
 | Naomi; Sarah | Bertha Kunz Baker |
 | Naphtali | Edward Fisher |
 | President of the Congregation | David A Leonard |
-| Rachel | Sarah Osnath Halevy |
 | Rachel; The Ghost of Rachel | Sarah Osnath Halevy |
-| Reuben | Robert Bentley |
 | Ruth; The Ghost of Ruth | Katherine Carrington |
-| Samuel | Bennett Challis |
-| Second Dark Angel | Ben Cutler |
 | Second Dark Angel; The Voice of God | Ben Cutler |
 | Second Pious Man | Charles Adler |
 | Seventh Pious Man | Harry Hamill |
-| Shimon | Noel Cravat |
 | Sixth Pious Man | Cassius C Quimby |
 | Sixth Pious Man | Cassius C Quinby |
 | Soul of Moses; The Voice; Voice of a Cherub | Tommy Mott |
@@ -1662,24 +1501,17 @@ No pre-Broadway engagement recorded.
 | The Adversary | Sam Jaffe |
 | The Adversary's Follower | Benjamin Zemach |
 | The Alien Girl | Olive Deering |
-| The Dark Angel | Joseph Macauley |
 | The Estranged One | Harold Johnsrud |
 | The Estranged One's Son | Sidney Lumet |
-| The Ghost of Ruth | Katherine Carrington |
 | The Juggler; The Priestess of the Golden Calf | Florence Meyer |
-| The King's Messenger | Starr West Jones |
-| The Priestess of the Golden Calf | Florence Meyer |
 | The Rabbi | Myron Taylor |
 | The Rich Man | Anthony Blair |
 | The Steward | Blake Scott |
-| The Taskmaster | Raymond Miller |
 | The Taskmaster; Uriah | Raymond Miller |
 | The Timid Soul | Mark Schweid |
 | The Voice | "i" Tommy Mott |
-| The White Angel | John Uppman |
 | Third Pious Man | Baruch Lumet |
 | Watchman | David Kurlan |
-| Zebulon | Kurt Kasznar |
 
 Roles are alphabetical; the source does not preserve billing order.
 

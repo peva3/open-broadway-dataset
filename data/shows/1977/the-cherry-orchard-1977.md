@@ -44,23 +44,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble"
-      performer: "C S Hayward"
-      person_id: "13834"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Sharlotta Ivanovna"
       performer: "Cathryn Damon"
       person_id: "15506"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Christine Estabrook"
-      person_id: "17919"
       billing: null
       start: null
       end: null
@@ -180,13 +166,6 @@ people:
     - character: "Lopakhin, Ermolai Alekseevich"
       performer: "Raul Julia"
       person_id: "91450"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Suzanne Collins"
-      person_id: "102324"
       billing: null
       start: null
       end: null
@@ -809,10 +788,7 @@ No pre-Broadway engagement recorded.
 | Anya | Marybeth Hurt |
 | Dunyasha | Meryl Streep |
 | Dunyasha; Ensemble | Christine Estabrook |
-| Ensemble | Suzanne Collins |
 | Ensemble | Bruce McGill |
-| Ensemble | C S Hayward |
-| Ensemble | Christine Estabrook |
 | Ensemble | Diane Lane |
 | Ensemble | Jim Siering |
 | Ensemble | John Ahlberg |

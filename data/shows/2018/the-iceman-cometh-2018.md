@@ -72,13 +72,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Piet Wetjoen"
-      performer: "Dakin Matthews"
-      person_id: "20504"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Chuck Morello"
       performer: "Danny Mastrogiorgio"
       person_id: "21191"
@@ -110,13 +103,6 @@ people:
     - character: "Theodore \"Hickey\" Hickman"
       performer: "Denzel Washington"
       person_id: "23105"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Cecil Lewis"
-      performer: "Frank Wood"
-      person_id: "36102"
       billing: null
       start: null
       end: null
@@ -833,7 +819,6 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| Cecil Lewis | Frank Wood |
 | Cecil Lewis (The Captain) | Frank Wood |
 | Chuck Morello | Danny Mastrogiorgio |
 | Cora | Tammy Blanchard |
@@ -852,7 +837,6 @@ No pre-Broadway engagement recorded.
 | Moran | Thomas Michael Hammond |
 | Pat McGloin | Jack McGee |
 | Pearl | Carolyn Braver |
-| Piet Wetjoen | Dakin Matthews |
 | Piet Wetjoen | David L Townsend |
 | Piet Wetjoen (The General) | Dakin Matthews |
 | Rocky Pioggi | Danny McCarthy |

@@ -51,13 +51,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble"
-      performer: "Ari Groover"
-      person_id: "6513"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Mopsa"
       performer: "Arica Jackson"
       person_id: "6529"
@@ -1196,7 +1189,6 @@ No pre-Broadway engagement recorded.
 | Ensemble | Gregory Liles |
 | Ensemble | Amber Ardolino |
 | Ensemble | Justin Prescott |
-| Ensemble | Ari Groover |
 | Ensemble | Lisa Finegold |
 | Ensemble | Ricardo A Zayas |
 | Ensemble | Samantha Pollino |

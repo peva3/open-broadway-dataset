@@ -51,13 +51,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Gusman"
-      performer: "Clyde Burton"
-      person_id: "19199"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Don Alonso"
       performer: "Curt Karibalis"
       person_id: "20112"
@@ -75,13 +68,6 @@ people:
     - character: "Veiled Woman"
       performer: "Ellen Tovatt"
       person_id: "30018"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Poor Man"
-      performer: "James Greene"
-      person_id: "51580"
       billing: null
       start: null
       end: null
@@ -138,20 +124,6 @@ people:
     - character: "Ragotin"
       performer: "Robert Ginzler"
       person_id: "94155"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "La Ramee"
-      performer: "Robert Phelps"
-      person_id: "94664"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Robber"
-      performer: "Thomas A Stewart"
-      person_id: "104329"
       billing: null
       start: null
       end: null
@@ -467,17 +439,13 @@ No pre-Broadway engagement recorded.
 | Don Juan | Paul Hecht |
 | Don Luis | Bill Moor |
 | Dona Elvira | Katherine Helmond |
-| Gusman | Clyde Burton |
 | Gusman; La Violette | Clyde Burton |
-| La Ramee | Robert Phelps |
 | La Ramee; Robber | Robert Phelps |
 | M. Dimanche; Poor Man | James Greene |
 | Matherine | Marilyn Sokol |
 | Pierrot | John Glover |
-| Poor Man | James Greene |
 | Ragotin | Robert Ginzler |
 | Ragotin; Robber | Thomas A Stewart |
-| Robber | Thomas A Stewart |
 | Robber | Robert Ginty |
 | Sganarelle | John McMartin |
 | Veiled Woman | Bonnie Gallup |

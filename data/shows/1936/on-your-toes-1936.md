@@ -44,20 +44,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Dimitri"
-      performer: "Basil Galahoff"
-      person_id: "8657"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Gentleman of the Ensemble"
-      performer: "Beau Tilden"
-      person_id: "8943"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Lola"
       performer: "Betty Jane Smith"
       person_id: "10658"
@@ -86,13 +72,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Phil Dolan II"
-      performer: "Dave Jones"
-      person_id: "21411"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Lady of the Ensemble"
       performer: "Davenie Watson"
       person_id: "21462"
@@ -103,13 +82,6 @@ people:
     - character: "Sidney Cohn"
       performer: "David Morris"
       person_id: "22079"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Beggar"
-      performer: "Demetrios Vilan"
-      person_id: "22914"
       billing: null
       start: null
       end: null
@@ -191,20 +163,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Young Prince"
-      performer: "George Church"
-      person_id: "38515"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Gentleman of the Ensemble"
-      performer: "George Young"
-      person_id: "39635"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Lady of the Ballet"
       performer: "Gertrude Magee"
       person_id: "40296"
@@ -243,13 +201,6 @@ people:
     - character: "Leon"
       performer: "Harold Haskins"
       person_id: "43305"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Gentleman of the Ensemble"
-      performer: "Harry Peterson"
-      person_id: "44299"
       billing: null
       start: null
       end: null
@@ -359,20 +310,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Phil Dolan III"
-      performer: "Ray Bolger"
-      person_id: "91473"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "A Policeman"
-      performer: "Robert H Forsythe"
-      person_id: "94185"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Vassilli"
       performer: "Robert Sidney"
       person_id: "94814"
@@ -387,13 +324,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Vera Barnova"
-      performer: "Tamara Geva"
-      person_id: "102987"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Young Phil Dolan III"
       performer: "Tyrone Kearney"
       person_id: "106372"
@@ -404,20 +334,6 @@ people:
     - character: "Lady of the Ballet"
       performer: "Ursula Seiler"
       person_id: "106471"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Gentleman of the Ballet"
-      performer: "Valery Streshnev"
-      person_id: "106643"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Gentleman of the Ballet"
-      performer: "William Baker"
-      person_id: "110216"
       billing: null
       start: null
       end: null
@@ -790,21 +706,16 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| A Policeman | Robert H Forsythe |
 | A Policeman; Gentleman of the Ensemble | George Young |
 | A Policeman; Gentleman of the Ensemble | Robert H Forsythe |
 | A Singer | Guy Stanion |
 | A Waiter; Gentleman of the Ballet; Old Prince | William Baker |
 | Anushka | Mae Noble |
-| Beggar | Demetrios Vilan |
 | Big Boss; Young Prince | George Church |
 | Call Boy | Bob Long |
 | Call Boy; Gentleman of the Ensemble; Thug | Beau Tilden |
-| Dimitri | Basil Galahoff |
 | Dimitri; Gentleman of the Ballet | Basil Galahoff |
 | Frankie Frayne | Doris Carson |
-| Gentleman of the Ballet | Valery Streshnev |
-| Gentleman of the Ballet | William Baker |
 | Gentleman of the Ballet | Edward Brinkman |
 | Gentleman of the Ballet | Edward Brinkmann |
 | Gentleman of the Ballet | Fred Danieli |
@@ -812,10 +723,7 @@ No pre-Broadway engagement recorded.
 | Gentleman of the Ballet | Jack Quinn |
 | Gentleman of the Ballet | Julian Mitchell |
 | Gentleman of the Ensemble | William Broder |
-| Gentleman of the Ensemble | George Young |
-| Gentleman of the Ensemble | Harry Peterson |
 | Gentleman of the Ensemble | Henry Dick |
-| Gentleman of the Ensemble | Beau Tilden |
 | Gentleman of the Ensemble | Russ Milton |
 | Gentleman of the Ensemble; Stage Manager | Harry Peterson |
 | Hoofer; Phil Dolan III | Ray Bolger |
@@ -852,9 +760,7 @@ No pre-Broadway engagement recorded.
 | Lola; Lady of the Ballet | Betty Anne Smith |
 | Mishka; Gentleman of the Ballet | Valery Streshnev |
 | Peggy Porterfield | Luella Gear |
-| Phil Dolan II | Dave Jones |
 | Phil Dolan II; Gentleman of the Ensemble | Dave Jones |
-| Phil Dolan III | Ray Bolger |
 | Princess Zenobia; Strip Tease Girl; Vera Barnova | Tamara Geva |
 | Sergei Alexandrovitch | Monty Woolley |
 | Sidney Cohn | David Morris |
@@ -862,9 +768,7 @@ No pre-Broadway engagement recorded.
 | Snoopy | William Wadsworth |
 | Thug | Nick Dennis |
 | Vassilli | Robert Sidney |
-| Vera Barnova | Tamara Geva |
 | Young Phil Dolan III | Tyrone Kearney |
-| Young Prince | George Church |
 
 Roles are alphabetical; the source does not preserve billing order.
 

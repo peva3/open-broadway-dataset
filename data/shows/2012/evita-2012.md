@@ -233,13 +233,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "The Mistress"
-      performer: "Rachel Potter"
-      person_id: "90864"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Che"
       performer: "Ricky Martin"
       person_id: "93380"
@@ -264,13 +257,6 @@ people:
     - character: "Ensemble"
       performer: "Wendi Bergamini"
       person_id: "109679"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Max von Essen"
-      person_id: "77447"
       billing: null
       start: null
       end: null
@@ -341,13 +327,6 @@ people:
     - character: "Ensemble"
       performer: "Bahiyah Hibah"
       person_id: "8076"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Child [Alternate]"
-      performer: "Isabela Moner"
-      person_id: "48954"
       billing: null
       start: null
       end: null
@@ -1685,7 +1664,6 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Che | Ricky Martin |
 | Child | Isabela Moner |
-| Child [Alternate] | Isabela Moner |
 | Child [Alternate] | Maya Jade Frank |
 | Ensemble | Sydney Morton |
 | Ensemble | Timothy Shew |
@@ -1725,11 +1703,9 @@ No pre-Broadway engagement recorded.
 | Magaldi | Max von Essen |
 | Mistress; Ensemble | Rachel Potter |
 | Perón | Michael Cerveris |
-| The Mistress | Rachel Potter |
 | Unnamed role | Christina DeCicco |
 | Unnamed role | Daniel Torres |
 | Unnamed role | Jessica Lea Patty |
-| Unnamed role | Max von Essen |
 
 Roles are alphabetical; the source does not preserve billing order.
 

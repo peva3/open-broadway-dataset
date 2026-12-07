@@ -44,13 +44,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "The Doorman"
-      performer: "Christopher Drake"
-      person_id: "18058"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "The Street Singer"
       performer: "Claiborne Bryson"
       person_id: "18309"
@@ -72,37 +65,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "The Broker"
-      performer: "Fay Roope"
-      person_id: "33528"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Lady"
-      performer: "Frances Hammond"
-      person_id: "34652"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "The Little Man"
       performer: "Harold Grau"
       person_id: "43292"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "The Sewer-Man"
-      performer: "Jacques Aubuchon"
-      person_id: "51001"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "The Policeman"
-      performer: "James Ramsey"
-      person_id: "52066"
       billing: null
       start: null
       end: null
@@ -128,13 +93,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "One of the Presidents"
-      performer: "Louis Sorin"
-      person_id: "69274"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "The Deaf Mute"
       performer: "Martin Kosleck"
       person_id: "75292"
@@ -145,20 +103,6 @@ people:
     - character: "Countess Aurelia"
       performer: "Martita Hunt"
       person_id: "75405"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "One of the Prospectors"
-      performer: "Maurice Brenner"
-      person_id: "77106"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Lady"
-      performer: "Millicent Brower"
-      person_id: "79974"
       billing: null
       start: null
       end: null
@@ -243,13 +187,6 @@ people:
     - character: "Lady; Therese"
       performer: "Frances Hammond"
       person_id: "34652"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Paulette; Paulette"
-      performer: "Barbara Pond"
-      person_id: "8356"
       billing: null
       start: null
       end: null
@@ -394,32 +331,23 @@ No pre-Broadway engagement recorded.
 | Countess Aurelia | Martita Hunt |
 | Dr. Jadin | Sandro Giglio |
 | Irma | Roberta Haynes |
-| Lady | Frances Hammond |
-| Lady | Millicent Brower |
 | Lady; The Flower Girl | Millicent Brower |
 | Lady; Therese | Frances Hammond |
 | Mlle. Gabrielle | Nydia Westman |
 | Mme. Constance | Estelle Winwood |
 | Mme. Josephine | Eleanora von Mendelssohn |
-| One of the Presidents | Louis Sorin |
 | One of the Presidents | Paul Byron |
 | One of the Presidents; The Broker | Fay Roope |
 | One of the Presidents; The President | Louis Sorin |
 | One of the Press Agents; The Sewer-Man | Jacques Aubuchon |
-| One of the Prospectors | Maurice Brenner |
 | One of the Prospectors; The Shoe-Lace Peddler | Maurice Brenner |
 | Paulette | Barbara Pond |
-| Paulette; Paulette | Barbara Pond |
 | Pierre | Alan Shayne |
-| The Broker | Fay Roope |
 | The Deaf Mute | Martin Kosleck |
-| The Doorman | Christopher Drake |
 | The Little Man | Harold Grau |
-| The Policeman | James Ramsey |
 | The Prospector | Jonathan Harris |
 | The Ragpicker | John Carradine |
 | The Sergeant | Tom Emlyn Williams |
-| The Sewer-Man | Jacques Aubuchon |
 | The Street Juggler | John Beahan |
 | The Street Singer | Claiborne Bryson |
 | The Waiter | Ralph Smiley |

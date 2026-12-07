@@ -30,41 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Performer"
-      performer: "Darren McGavin"
-      person_id: "21330"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Hy Anzell"
-      person_id: "47826"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "John McMartin"
-      person_id: "58130"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Peg Murray"
-      person_id: "88454"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Peter Fonda"
-      person_id: "89152"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Master Sgt. J.J. LaRue"
       performer: "Hy Anzell"
       person_id: "47826"
@@ -388,11 +353,6 @@ No pre-Broadway engagement recorded.
 | Master Sgt. Jerry Wheeler | Richard Hamilton |
 | Master Sgt. Lucious Snow | J Talbot Holland |
 | Mrs. Bucci | Peg Murray |
-| Performer | Darren McGavin |
-| Performer | Hy Anzell |
-| Performer | John McMartin |
-| Performer | Peg Murray |
-| Performer | Peter Fonda |
 | Pfc. Rooney | Gene Roch |
 | Private First Class Rooney | Gene Roche |
 | Pvt. Robert Oglethorpe | Peter Fonda |

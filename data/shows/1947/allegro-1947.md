@@ -44,20 +44,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Philosophy Professor"
-      performer: "Blake Ritter"
-      person_id: "11715"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Cheer Leader"
-      performer: "Charles Tate"
-      person_id: "17040"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Singer"
       performer: "Charlotte Howard"
       person_id: "17317"
@@ -68,13 +54,6 @@ people:
     - character: "Singer"
       performer: "Christina Lind"
       person_id: "17867"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Singer"
-      performer: "David Collyer"
-      person_id: "21630"
       billing: null
       start: null
       end: null
@@ -100,34 +79,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Mayor"
-      performer: "Edward Platt"
-      person_id: "28211"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Mabel"
-      performer: "Evelyn Taylor"
-      person_id: "33016"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Mrs. Mulhouse"
-      performer: "Frances Rainer"
-      person_id: "34787"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dancer"
-      performer: "Frank Westbrook"
-      person_id: "36082"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Singer"
       performer: "Gene Tobin"
       person_id: "38043"
@@ -149,13 +100,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Georgie"
-      performer: "Harrison Muller"
-      person_id: "43686"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Singer"
       performer: "Helen Hunter"
       person_id: "45300"
@@ -173,13 +117,6 @@ people:
     - character: "Singer"
       performer: "James Jewell"
       person_id: "51716"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dancer"
-      performer: "Jean Houloose"
-      person_id: "53596"
       billing: null
       start: null
       end: null
@@ -212,13 +149,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Singer"
-      performer: "Julie Humphries"
-      person_id: "61194"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Hazel"
       performer: "Kathryn Lee"
       person_id: "62651"
@@ -236,13 +166,6 @@ people:
     - character: "Dr. Bigby Denby"
       performer: "Lawrence Fletcher"
       person_id: "65292"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Mrs. Lansdale"
-      performer: "Lily Paget"
-      person_id: "67665"
       billing: null
       start: null
       end: null
@@ -303,13 +226,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Addie"
-      performer: "Patricia Bybell"
-      person_id: "86939"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Dancer"
       performer: "Patricia Gianinoto"
       person_id: "86990"
@@ -338,30 +254,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Friend of Joey"
-      performer: "Ray Harrison"
-      person_id: "91530"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Greek Professor"
-      performer: "Raymond Keast"
-      person_id: "91740"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Singer"
       performer: "Robert Arnold"
       person_id: "93703"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Principal"
-      performer: "Robert Byrn"
-      person_id: "93829"
       billing: null
       start: null
       end: null
@@ -401,13 +296,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Dancer"
-      performer: "Sam Steen"
-      person_id: "98207"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Bicycle Boy"
       performer: "Stanley Simmons"
       person_id: "100956"
@@ -425,20 +313,6 @@ people:
     - character: "Brook Lansdale"
       performer: "Stephen Chase"
       person_id: "101222"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Shakespeare Student"
-      performer: "Susan Svetlik"
-      person_id: "102203"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Singer"
-      performer: "Sylvia Karlton"
-      person_id: "102668"
       billing: null
       start: null
       end: null
@@ -488,20 +362,6 @@ people:
     - character: "Dr. Joseph Taylor"
       performer: "William Ching"
       person_id: "110386"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Singer"
-      performer: "William McCully"
-      person_id: "111145"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Buckley"
-      performer: "Wilson Smith"
-      person_id: "111897"
       billing: null
       start: null
       end: null
@@ -640,13 +500,6 @@ people:
       end: null
       note: null
     - character: "Unnamed role"
-      performer: "Sam Steen"
-      person_id: "98207"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
       performer: "Robert Herget"
       person_id: "pbp-robertherget"
       billing: null
@@ -758,23 +611,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Unnamed role"
-      performer: "Susan Svetlik"
-      person_id: "102203"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Dancer; Friend of Joey"
       performer: "Frank Westbrook"
       person_id: "36082"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Katrina Van Oss"
-      person_id: "62790"
       billing: null
       start: null
       end: null
@@ -1294,7 +1133,6 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| Addie | Patricia Bybell |
 | Addie; Singer | Patricia Bybell |
 | Bertram Woolhaven; Friend of Joey | Ray Harrison |
 | Beulah | Gloria Wills |
@@ -1302,24 +1140,19 @@ No pre-Broadway engagement recorded.
 | Bicycle Boy | "ii" Stanley Simmons |
 | Biology Professor; Principal; Singer | Robert Byrn |
 | Brook Lansdale | Stephen Chase |
-| Buckley | Wilson Smith |
 | Buckley; Coach; Singer | Wilson Smith |
 | Charlie Townsend | John Conte |
-| Cheer Leader | Charles Tate |
 | Cheer Leader; Dancer | Charles Tate |
 | Cheer Leader; Dancer | Sam Steen |
 | Chemistry Professor; Singer | William McCully |
 | Dancer | Edmund Howland |
-| Dancer | Frank Westbrook |
 | Dancer | James Barron |
-| Dancer | Jean Houloose |
 | Dancer | Mariane Oliphant |
 | Dancer | Melissa Hayden |
 | Dancer | Patricia Barker |
 | Dancer | Patricia Gianinoto |
 | Dancer | Ralph Williams |
 | Dancer | Ruth Ostrander |
-| Dancer | Sam Steen |
 | Dancer; Friend of Joey | Frank Westbrook |
 | Dancer; Georgie | Harrison Muller |
 | Dancer; Mabel | Evelyn Taylor |
@@ -1332,40 +1165,27 @@ No pre-Broadway engagement recorded.
 | Dr. Joseph Taylor | William Ching |
 | Emily | Lisa Kirk |
 | English Professor; Singer | David Collyer |
-| Friend of Joey | Ray Harrison |
-| Georgie | Harrison Muller |
 | Grandma Taylor | Muriel O'Malley |
-| Greek Professor | Raymond Keast |
 | Greek Professor; Singer | Raymond Keast |
 | Hazel | Kathryn Lee |
 | Jarman | Bill Bradley |
 | Jennie Brinker | Roberta Jonay |
 | Joseph Taylor, Jr. | John Battles |
-| Mabel | Evelyn Taylor |
 | Marjorie Taylor | Annamary Dickey |
-| Mayor | Edward Platt |
 | Mayor; Minister; Singer | Edward Platt |
 | Millie; Singer | Julie Humphries |
 | Molly | Katrina Van Oss |
-| Mrs. Lansdale | Lily Paget |
 | Mrs. Lansdale; Singer | Lily Paget |
-| Mrs. Mulhouse | Frances Rainer |
 | Ned Brinker | Paul Parks |
-| Philosophy Professor | Blake Ritter |
 | Philosophy Professor; Singer | Blake Ritter |
-| Principal | Robert Byrn |
-| Shakespeare Student | Susan Svetlik |
-| Singer | Sylvia Karlton |
 | Singer | Tommy Barragan |
 | Singer | Victor Clark |
 | Singer | Victor Clarke |
 | Singer | Walter Kelvin |
 | Singer | Wesley Swails |
-| Singer | William McCully |
 | Singer | Yolanda Renay |
 | Singer | Charlotte Howard |
 | Singer | Christina Lind |
-| Singer | David Collyer |
 | Singer | David Poleri |
 | Singer | Devida Sewart |
 | Singer | Gene Tobin |
@@ -1374,7 +1194,6 @@ No pre-Broadway engagement recorded.
 | Singer | James Jewell |
 | Singer | Joseph Caruso |
 | Singer | Josephine Lambert |
-| Singer | Julie Humphries |
 | Singer | Lucille Udovick |
 | Singer | Mary O'Fallon |
 | Singer | Mia Stenn |
@@ -1384,17 +1203,14 @@ No pre-Broadway engagement recorded.
 | Singer | Robert Reeves |
 | Singer | Ruth Vrana |
 | Unnamed role | Stanley Simmons |
-| Unnamed role | Susan Svetlik |
 | Unnamed role | Therese Miele |
 | Unnamed role | Clara Knox |
 | Unnamed role | Andrea Downing |
 | Unnamed role | Jean Tachau |
 | Unnamed role | John Laverty |
-| Unnamed role | Katrina Van Oss |
 | Unnamed role | Nanette Vezina |
 | Unnamed role | Ralph Linn |
 | Unnamed role | Bernard Green |
-| Unnamed role | Sam Steen |
 | Unnamed role | Clarence Hall |
 | Unnamed role | Davidia Stewart |
 | Unnamed role | Edward Weston |

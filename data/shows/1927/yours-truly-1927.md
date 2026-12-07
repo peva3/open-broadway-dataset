@@ -44,13 +44,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Paquita"
-      performer: "Aida DeMaris"
-      person_id: "1417"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble"
       performer: "Alice Pitman"
       person_id: "3427"
@@ -101,13 +94,6 @@ people:
       end: null
       note: null
     - character: "Ensemble"
-      performer: "Charles Wheeler"
-      person_id: "17150"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
       performer: "Connie Clements"
       person_id: "19437"
       billing: null
@@ -121,23 +107,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Bandit"
-      performer: "David Herblin"
-      person_id: "21839"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble"
       performer: "Dolly Faulkner"
       person_id: "23745"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Dolly Pross"
-      person_id: "23773"
       billing: null
       start: null
       end: null
@@ -194,13 +166,6 @@ people:
     - character: "Ensemble"
       performer: "Edwin Young"
       person_id: "28609"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Chinese Girl"
-      performer: "Eleanor Sweet"
-      person_id: "29176"
       billing: null
       start: null
       end: null
@@ -296,13 +261,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble"
-      performer: "Harry Long"
-      person_id: "44185"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Herbert"
       performer: "Herbert Schwartz"
       person_id: "46716"
@@ -394,13 +352,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Minnie Fletcher"
-      performer: "Joy Sutphen"
-      person_id: "60471"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble"
       performer: "Juliet Morena"
       person_id: "61282"
@@ -453,13 +404,6 @@ people:
     - character: "Ensemble"
       performer: "Lily Smart"
       person_id: "67669"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Miss Tillinghast"
-      performer: "Lotta Fanning"
-      person_id: "68795"
       billing: null
       start: null
       end: null
@@ -555,13 +499,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Chinese Girl"
-      performer: "Peggy Frawley"
-      person_id: "88556"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble"
       performer: "Peggy O'Connor"
       person_id: "88642"
@@ -586,13 +523,6 @@ people:
     - character: "Ensemble"
       performer: "Robert Rachford"
       person_id: "94697"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Ronald Wyse"
-      person_id: "95827"
       billing: null
       start: null
       end: null
@@ -884,12 +814,9 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | A Bowery Rose | Hilda Ferguson |
 | Abe Levy; Ensemble | Ronald Wyse |
-| Bandit | David Herblin |
 | Bandit; Phil | David Herblin |
 | Bonzolino | Victor Casmore |
 | Chang | Greek Evans |
-| Chinese Girl | Eleanor Sweet |
-| Chinese Girl | Peggy Frawley |
 | Chinese Girl; Ensemble | Dolly Pross |
 | Chinese Girl; Ensemble | Eleanor Sweet |
 | Chinese Girl; Ensemble | Peggy Frawley |
@@ -901,11 +828,9 @@ No pre-Broadway engagement recorded.
 | Ensemble | Winnie Hollingshead |
 | Ensemble | Agnes Frawley |
 | Ensemble | Charles Perry |
-| Ensemble | Charles Wheeler |
 | Ensemble | Connie Clements |
 | Ensemble | Cora Neary |
 | Ensemble | Dolly Faulkner |
-| Ensemble | Dolly Pross |
 | Ensemble | Donald Catlin |
 | Ensemble | Dorothy Brown |
 | Ensemble | Edith Bennett |
@@ -919,7 +844,6 @@ No pre-Broadway engagement recorded.
 | Ensemble | Frank Callahan |
 | Ensemble | Georgie Moore |
 | Ensemble | Gladys Keck |
-| Ensemble | Harry Long |
 | Ensemble | Irene Todd |
 | Ensemble | Irving Jackson |
 | Ensemble | James H Beattie |
@@ -942,7 +866,6 @@ No pre-Broadway engagement recorded.
 | Ensemble | Bella Pilling |
 | Ensemble | Ray Justice |
 | Ensemble | Robert Rachford |
-| Ensemble | Ronald Wyse |
 | Ensemble | Sadie Hudson |
 | Helen | Eleanor Terry |
 | Herbert | Herbert Schwartz |
@@ -953,7 +876,6 @@ No pre-Broadway engagement recorded.
 | Mac | John L Kearney |
 | Mary Stillwell | Marion Harris |
 | Mike | Edgar Nelson |
-| Minnie Fletcher | Joy Sutphen |
 | Minnie Fletcher; Miss Matteson | Joy Sutphen |
 | Miss Blydenburgh | Beatrice Hughes |
 | Miss Buskminster | Lelia McGuire |
@@ -966,11 +888,9 @@ No pre-Broadway engagement recorded.
 | Miss Rhinelander | Ila Hopkins |
 | Miss Southworth | Evelyn Lawrence |
 | Miss Stuyvesant | Adele Smith |
-| Miss Tillinghast | Lotta Fanning |
 | Miss Tillinghast; Tillie Dupont | Lotta Fanning |
 | Miss Wadsworth | Olga Brounoff |
 | Old 'Pop' | Earl Van Horn |
-| Paquita | Aida DeMaris |
 | Paquita; Ensemble | Aida DeMaris |
 | Ruth | Audrey Berry |
 | Scats | Ina Williams |

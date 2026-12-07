@@ -44,13 +44,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "George"
-      performer: "Bernard Dotson"
-      person_id: "9582"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Sheriff"
       performer: "Brian Reddy"
       person_id: "12936"
@@ -100,13 +93,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Third Gospeleer"
-      performer: "Devin Richards"
-      person_id: "23204"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Performer"
       performer: "Elisa Van Duyne"
       person_id: "29389"
@@ -128,23 +114,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Second Gospeleer"
-      performer: "James Stovall"
-      person_id: "52183"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Finian McLonergan"
       performer: "Jim Norton"
       person_id: "55529"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Jesse"
-      performer: "Joe Aaron Reid"
-      person_id: "56212"
       billing: null
       start: null
       end: null
@@ -159,13 +131,6 @@ people:
     - character: "Suzanne"
       performer: "Kearran Giovanni"
       person_id: "62930"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Frank"
-      performer: "Kevin Ligon"
-      person_id: "63663"
       billing: null
       start: null
       end: null
@@ -233,13 +198,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Sam"
-      performer: "Steve Schepis"
-      person_id: "101588"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Betty"
       performer: "Tanya Birl"
       person_id: "103057"
@@ -247,23 +205,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "White Geologist"
-      performer: "Taylor Frey"
-      person_id: "103134"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Dottie"
       performer: "Terri White"
       person_id: "103508"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "John"
-      performer: "Tim Hartman"
-      person_id: "104948"
       billing: null
       start: null
       end: null
@@ -1622,15 +1566,11 @@ No pre-Broadway engagement recorded.
 | Eugene; Third Gospeleer | Devin Richards |
 | Finian McLonergan | Jim Norton |
 | First Gospeleer; George | Bernard Dotson |
-| Frank | Kevin Ligon |
 | Frank; Mr. Robust | Kevin Ligon |
-| George | Bernard Dotson |
 | Henry | Christopher Borger |
 | Henry | Aaron Bantum |
 | Howard | Tyrick Wiltez Jones |
 | Jack; White Geologist | Taylor Frey |
-| Jesse | Joe Aaron Reid |
-| John | Tim Hartman |
 | John; Mr. Shears | Tim Hartman |
 | Meg | Meggie Cansler |
 | Melinda | Leslie Donna Flesner |
@@ -1640,16 +1580,12 @@ No pre-Broadway engagement recorded.
 | Performer | Lauren Lim Jackson |
 | Preacher; Second Gospeleer; Willie | James Stovall |
 | Rose | Lisa Gajda |
-| Sam | Steve Schepis |
-| Second Gospeleer | James Stovall |
 | Senator Rawkins | David Schramm |
 | Sharon McLonergan | Kate Baldwin |
 | Sheriff | Brian Reddy |
 | Sunny | Guy Davis |
 | Susan Mahoney | Alina Faye |
 | Suzanne | Kearran Giovanni |
-| Third Gospeleer | Devin Richards |
-| White Geologist | Taylor Frey |
 | Woody Mahoney | Cheyenne Jackson |
 
 Roles are alphabetical; the source does not preserve billing order.

@@ -79,13 +79,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Footman"
-      performer: "John Newton"
-      person_id: "58236"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Frederic"
       performer: "Josh Mosby"
       person_id: "60317"
@@ -145,13 +138,6 @@ people:
     - character: "Romainville"
       performer: "Simon Jones"
       person_id: "100285"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Frederic"
-      performer: "Toby Stephens"
-      person_id: "105199"
       billing: null
       start: null
       end: null
@@ -768,11 +754,9 @@ No pre-Broadway engagement recorded.
 | Diana Messerschmann | Haviland Morris |
 | Diana Messerschmann | Melinda Page Hamilton |
 | Footman | David Fitzgerald |
-| Footman | John Newton |
 | Footman | Lee Coleman |
 | Footman | Philip Hoffman |
 | Footman; The General | John Newton |
-| Frederic | Toby Stephens |
 | Frederic | Josh Mosby |
 | Frederic; Hugo | Toby Stephens |
 | Isabelle | Gretchen Egolf |

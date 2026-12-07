@@ -170,13 +170,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Hattie Heffner"
-      performer: "Peggy Ann Holmes"
-      person_id: "88474"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "John"
       performer: "Richard Hart"
       person_id: "92799"
@@ -443,7 +436,6 @@ No pre-Broadway engagement recorded.
 | Floyd Allen | Conrad Janis |
 | Greeny Gorman | Dorothy Lambert |
 | Hank Gudger | John Gerstad |
-| Hattie Heffner | Peggy Ann Holmes |
 | John | Richard Hart |
 | Marvin Hudgens | John Gifford |
 | Miss Metcalf | Frances Goforth |

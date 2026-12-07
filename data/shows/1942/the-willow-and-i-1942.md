@@ -79,13 +79,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Robin Todd"
-      performer: "Gregory Peck"
-      person_id: "41998"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Mara Sutro"
       performer: "Martha Scott"
       person_id: "75159"
@@ -269,7 +262,6 @@ No pre-Broadway engagement recorded.
 | Mabel | Pauline Myers |
 | Mara Sutro | Martha Scott |
 | Millie Sutro | Cora Witherspoon |
-| Robin Todd | Gregory Peck |
 | Theodore Sutro | Edward Pawley |
 | Tinny | Amanda Randolph |
 

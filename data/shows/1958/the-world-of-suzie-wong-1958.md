@@ -79,13 +79,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Lily"
-      performer: "Ellen Davalos"
-      person_id: "29915"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Wednesday Lulu"
       performer: "Flavia Hsu Kingman"
       person_id: "33799"
@@ -289,13 +282,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Bystander"
-      performer: "Viraj Amonsin"
-      person_id: "107758"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Drunken Sailor"
       performer: "Warren Robertson"
       person_id: "109547"
@@ -313,27 +299,6 @@ people:
     - character: "Robert Lomax"
       performer: "William Shatner"
       person_id: "111486"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ben Jeffcoat; Ben Jeffcoat"
-      performer: "Ron Randell"
-      person_id: "95677"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ah Tong; Ah Tong"
-      performer: "Stephen Cheng"
-      person_id: "101223"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "George O'Neill; George O'Neill"
-      performer: "Noel Leslie"
-      person_id: "85101"
       billing: null
       start: null
       end: null
@@ -703,11 +668,8 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Ah Tong | Stephen Cheng |
-| Ah Tong; Ah Tong | Stephen Cheng |
 | Ben Jeffcoat | Ron Randell |
-| Ben Jeffcoat; Ben Jeffcoat | Ron Randell |
 | British Sailor | David Kitchen |
-| Bystander | Viraj Amonsin |
 | Bystander; Waiter | Viraj Amonsin |
 | Child | Sufei T'ang |
 | Child | Hokon T'ang |
@@ -721,10 +683,8 @@ No pre-Broadway engagement recorded.
 | Flower of the Bar | Meiyu Chang |
 | Flower of the Bar; Lily | Ellen Davalos |
 | George O'Neill | Noel Leslie |
-| George O'Neill; George O'Neill | Noel Leslie |
 | Gwenny | Takayo |
 | Kay Fletcher | Sarah Marshall |
-| Lily | Ellen Davalos |
 | Minnie Ho | Mary Mon Toy |
 | Robert Lomax | William Shatner |
 | Sailor | Ted Morell |

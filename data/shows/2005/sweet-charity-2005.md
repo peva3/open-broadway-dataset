@@ -44,20 +44,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble"
-      performer: "Anika Ellis"
-      person_id: "5065"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Bob Gaynor"
-      person_id: "11999"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Charity Hope Valentine"
       performer: "Charlotte d'Amboise"
       person_id: "17405"
@@ -86,13 +72,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Rosie"
-      performer: "Dylis Croman"
-      person_id: "26009"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Herman"
       performer: "Ernie Sabella"
       person_id: "31652"
@@ -103,13 +82,6 @@ people:
     - character: "Nickie"
       performer: "Janine LaManna"
       person_id: "53021"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Daddy's All-Girl Rhythm Choir"
-      performer: "Joyce Chittick"
-      person_id: "60497"
       billing: null
       start: null
       end: null
@@ -149,13 +121,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble"
-      performer: "Mylinda Hull"
-      person_id: "83108"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Vittorio Vidal"
       performer: "Paul Schoeffler"
       person_id: "87975"
@@ -170,13 +135,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Daddy Johann Sebastian Brubeck"
-      performer: "Rhett G George"
-      person_id: "92367"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble"
       performer: "Seth Stewart"
       person_id: "99353"
@@ -185,36 +143,8 @@ people:
       end: null
       note: null
     - character: "Ensemble"
-      performer: "Shannon Lewis"
-      person_id: "99494"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
       performer: "Tim Craskey"
       person_id: "104932"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Manfred"
-      performer: "Timothy Edward Smith"
-      person_id: "105050"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Quartet"
-      performer: "Todd Anderson"
-      person_id: "105214"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Charlie"
-      performer: "Tyler Hanes"
-      person_id: "106344"
       billing: null
       start: null
       end: null
@@ -1576,21 +1506,14 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Charity Hope Valentine | Charlotte d'Amboise |
 | Charity Hope Valentine | Christina Applegate |
-| Charlie | Tyler Hanes |
-| Daddy Johann Sebastian Brubeck | Rhett G George |
 | Daddy Johann Sebastian Brubeck; Ensemble | Rhett G George |
-| Daddy's All-Girl Rhythm Choir | Joyce Chittick |
 | Ensemble | Tim Craskey |
-| Ensemble | Bob Gaynor |
 | Ensemble | Corinne McFadden |
 | Ensemble | Amy Nicole Krawcek |
-| Ensemble | Anika Ellis |
 | Ensemble | Kisha Howard |
 | Ensemble | Manuel Herrera |
 | Ensemble | Marielys Molina |
-| Ensemble | Mylinda Hull |
 | Ensemble | Seth Stewart |
-| Ensemble | Shannon Lewis |
 | Ensemble; Charlie; Quartet | Tyler Hanes |
 | Ensemble; Daddy's All-Girl Rhythm Choir | Anika Ellis |
 | Ensemble; Daddy's All-Girl Rhythm Choir | Joyce Chittick |
@@ -1603,13 +1526,10 @@ No pre-Broadway engagement recorded.
 | Helene | Krya DaCosta |
 | Helene | Kyra DaCosta |
 | Herman | Ernie Sabella |
-| Manfred | Timothy Edward Smith |
 | Nickie | Janine LaManna |
 | Oscar Lindquist | Denis O'Hare |
 | Performer | Alexis Carra |
 | Performer | Reginald Holden Jennings |
-| Quartet | Todd Anderson |
-| Rosie | Dylis Croman |
 | Unnamed role | Wayne Knight |
 | Unnamed role | Kearran Giovanni |
 | Unnamed role | Rob Bartlett |

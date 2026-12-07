@@ -30,23 +30,9 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Performer"
-      performer: "Bill Gibbens"
-      person_id: "11132"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Russian Soldier"
       performer: "Charles Abbott"
       person_id: "15879"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Jay Gregory"
-      person_id: "53282"
       billing: null
       start: null
       end: null
@@ -61,13 +47,6 @@ people:
     - character: "Private William Cockroft"
       performer: "Jess Richards"
       person_id: "55086"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Lowell Harris"
-      person_id: "69694"
       billing: null
       start: null
       end: null
@@ -89,20 +68,6 @@ people:
     - character: "Prince Albert"
       performer: "Ronald Drake"
       person_id: "95746"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Sydney Walker"
-      person_id: "102585"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Grenadier Guard"
-      performer: "William Tost"
-      person_id: "111613"
       billing: null
       start: null
       end: null
@@ -497,13 +462,8 @@ No pre-Broadway engagement recorded.
 | Evans; Grenadier Guard | William Tost |
 | Fitzroy Somerset Lord Raglan | Sydney Walker |
 | Grenadier Guard | Bill Gibbens |
-| Grenadier Guard | William Tost |
 | Napoleon III | Keene Curtis |
-| Performer | Sydney Walker |
-| Performer | Bill Gibbens |
-| Performer | Jay Gregory |
 | Performer | Jeanie Carson |
-| Performer | Lowell Harris |
 | Performer | Michael Valenti |
 | Prince Albert | Ronald Drake |
 | Private John Smalls | Philip Bruns |

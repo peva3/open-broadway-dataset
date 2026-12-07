@@ -37,13 +37,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Bill Collector"
-      performer: "Barry Mahool"
-      person_id: "8565"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Claire Baxter"
       performer: "Carmin Lewis"
       person_id: "14649"
@@ -54,13 +47,6 @@ people:
     - character: "Jim Sherman"
       performer: "Charles Ryder"
       person_id: "16925"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Second Reporter"
-      performer: "Clarence Chase"
-      person_id: "18601"
       billing: null
       start: null
       end: null
@@ -328,7 +314,6 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Benny Gorden | Edgar Nelson |
 | Beulah Crowly | Lois Landon |
-| Bill Collector | Barry Mahool |
 | Bill Collector; Larry Jansen | Barry Mahool |
 | Bumps Malone | Joseph Downing |
 | Caterer | Roland Bottomley |
@@ -346,7 +331,6 @@ No pre-Broadway engagement recorded.
 | Mary Malone | Mary McCormack |
 | Montgomery Barton | Herbert Warren |
 | Pops Malone | Jack Irwin |
-| Second Reporter | Clarence Chase |
 | Sid Stein | Walter Armin |
 | Winchell Matthews | Vaughan Glaser |
 

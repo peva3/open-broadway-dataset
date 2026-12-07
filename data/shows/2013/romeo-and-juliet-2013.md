@@ -163,13 +163,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Abraham"
-      performer: "Spencer Plachy"
-      person_id: "100688"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Friar John"
       performer: "Thomas Schall"
       person_id: "104739"
@@ -780,7 +773,6 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| Abraham | Spencer Plachy |
 | Abraham/Apothecary | Spencer Plachy |
 | Balthasar | Eric Loscheider |
 | Balthasar | Joe Carroll |

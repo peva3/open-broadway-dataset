@@ -37,13 +37,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Citizen, Girl Guide, Schoolgirl, etc."
-      performer: "Brooks Morton"
-      person_id: "13096"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Monica"
       performer: "Catherine Burns"
       person_id: "15322"
@@ -589,7 +582,6 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Citizen, Girl Guide, Schoolgirl, etc. | Stephanie Sheppard |
-| Citizen, Girl Guide, Schoolgirl, etc. | Brooks Morton |
 | Citizen, Girl Guide, Schoolgirl, etc. | Celia Watson |
 | Citizen, Girl Guide, Schoolgirl, etc. | Donna Conforti |
 | Citizen, Girl Guide, Schoolgirl, etc. | Doreen Miller |

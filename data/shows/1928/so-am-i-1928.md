@@ -30,34 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Elena Stiradi"
-      performer: "Betty Linley"
-      person_id: "10699"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Peppina"
-      performer: "Louise Carter"
-      person_id: "69385"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Gino"
-      performer: "Vernon Steele"
-      person_id: "107020"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Sebastino"
-      performer: "Walter Kingsford"
-      person_id: "109155"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Paolina; Peppina"
       performer: "Louise Carter"
       person_id: "69385"
@@ -227,14 +199,10 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| Elena Stiradi | Betty Linley |
 | Elena Stiradi; Francesca | Betty Linley |
-| Gino | Vernon Steele |
 | Gino; Roberto | Vernon Steele |
 | Giovanni Stiradi; Sebastino | Walter Kingsford |
 | Paolina; Peppina | Louise Carter |
-| Peppina | Louise Carter |
-| Sebastino | Walter Kingsford |
 
 Roles are alphabetical; the source does not preserve billing order.
 

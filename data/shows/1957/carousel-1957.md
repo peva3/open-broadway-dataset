@@ -65,13 +65,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Principal"
-      performer: "Bruce Baggett"
-      person_id: "13118"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Dancer"
       performer: "Catherine Horn"
       person_id: "15385"
@@ -149,13 +142,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "June Girl"
-      performer: "Evelyn Taylor"
-      person_id: "33016"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Townsperson"
       performer: "Faith Compo"
       person_id: "33376"
@@ -201,13 +187,6 @@ people:
     - character: "Townsperson"
       performer: "James E Gannon"
       person_id: "51444"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Townsperson"
-      performer: "James Gannon"
-      person_id: "51547"
       billing: null
       start: null
       end: null
@@ -264,13 +243,6 @@ people:
     - character: "Dancer"
       performer: "Kiki Minor"
       person_id: "63766"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dancer"
-      performer: "Larry Fuller"
-      person_id: "64698"
       billing: null
       start: null
       end: null
@@ -338,13 +310,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Carnival Boy"
-      performer: "Robert Pagent"
-      person_id: "94634"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Dancer"
       performer: "Robert St Clair"
       person_id: "94833"
@@ -383,13 +348,6 @@ people:
     - character: "Townsperson"
       performer: "Sam Kirkham"
       person_id: "98123"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Captain"
-      performer: "Samuel N Kirkham"
-      person_id: "98394"
       billing: null
       start: null
       end: null
@@ -731,9 +689,7 @@ No pre-Broadway engagement recorded.
 | 2nd Policeman; Townsperson | James Gannon |
 | Billy Bigelow | Howard Keel |
 | Boatswain; Carnival Boy | Robert Pagent |
-| Captain | Samuel N Kirkham |
 | Captain; Townsperson | Samuel N Kirkham |
-| Carnival Boy | Robert Pagent |
 | Carrie Pipperidge | Pat Stanley |
 | Dancer | Verna Cain |
 | Dancer | William Inglis |
@@ -748,7 +704,6 @@ No pre-Broadway engagement recorded.
 | Dancer | Glenn Olson |
 | Dancer | Jimmy Albright |
 | Dancer | Kiki Minor |
-| Dancer | Larry Fuller |
 | Dancer | Mickey Gunnersen |
 | Dancer | Mickey Gunnerson |
 | Dancer | Patricia Birsh |
@@ -767,11 +722,9 @@ No pre-Broadway engagement recorded.
 | Heavenly Friend | Leo Lucker |
 | Jigger Craigin | James Mitchell |
 | Julie Jordan | Barbara Cook |
-| June Girl | Evelyn Taylor |
 | Louise | Bambi Linn |
 | Mrs. Mullin | Kay Medford |
 | Nettie Fowler | Marie Powers |
-| Principal | Bruce Baggett |
 | Principal; Townsperson | Bruce Baggett |
 | Starkeeper | Victor Moore |
 | Townsperson | Ted Otis |
@@ -786,7 +739,6 @@ No pre-Broadway engagement recorded.
 | Townsperson | Faith Compo |
 | Townsperson | Jack Eddleman |
 | Townsperson | James E Gannon |
-| Townsperson | James Gannon |
 | Townsperson | Jane Burke |
 | Townsperson | Jeanne Shea |
 | Townsperson | Joy Lynne Sica |

@@ -86,13 +86,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "King Perivale"
-      performer: "Henry Hull"
-      person_id: "46191"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Anton"
       performer: "John Pote"
       person_id: "58357"
@@ -124,13 +117,6 @@ people:
     - character: "Jessica"
       performer: "Margaret Gaillard"
       person_id: "72424"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Carlo"
-      performer: "Trevor Bland"
-      person_id: "106134"
       billing: null
       start: null
       end: null
@@ -277,11 +263,9 @@ No pre-Broadway engagement recorded.
 | Anton | John Pote |
 | Brand | A P Kaye |
 | Bruno | Edward Rigby |
-| Carlo | Trevor Bland |
 | Carlo; Count Rollo | Trevor Bland |
 | Jessica | Margaret Gaillard |
 | King Hilary; King Perivale; The King | Henry Hull |
-| King Perivale | Henry Hull |
 | Old Beppo | Donald Meek |
 | Prince Perivale | David Vivian |
 | Princess Lilia | Linda Watkins |

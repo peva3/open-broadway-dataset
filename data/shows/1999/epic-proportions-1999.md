@@ -79,37 +79,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "First General"
-      performer: "Richard Ziman"
-      person_id: "93283"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Phil Bennet"
       performer: "Robert Petkoff"
       person_id: "94659"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Gladiator"
-      performer: "Ross Lehman"
-      person_id: "96401"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Egyptian Dancing Girl"
-      performer: "Ruth Williamson"
-      person_id: "97487"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Octavium"
-      performer: "Tom Beckett"
-      person_id: "105293"
       billing: null
       start: null
       end: null
@@ -635,12 +607,8 @@ No pre-Broadway engagement recorded.
 | Conspirator; Egyptian; Executioner; Extra; Gladiator; Guard; Second General; Shel | Ross Lehman |
 | D.W. DeWitt | Richard B Shull |
 | Egyptian Dancing Girl | Beverly Ward |
-| Egyptian Dancing Girl | Ruth Williamson |
-| First General | Richard Ziman |
-| Gladiator | Ross Lehman |
 | Louise Goldman | Kristin Chenoweth |
 | Narrator | Michael Carroll |
-| Octavium | Tom Beckett |
 | Phil Bennet | Jeremy Davidson |
 | Phil Bennet | Robert Petkoff |
 | Shel | Larry Cahn |

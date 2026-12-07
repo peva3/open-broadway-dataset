@@ -79,13 +79,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Egyptian"
-      performer: "Diana Corto"
-      person_id: "23259"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Roman Soldier"
       performer: "Don Stomsvik"
       person_id: "24114"
@@ -110,13 +103,6 @@ people:
     - character: "Egyptian"
       performer: "Fran Stevens"
       person_id: "34500"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Roman Sentry"
-      performer: "George Blackwell"
-      person_id: "38387"
       billing: null
       start: null
       end: null
@@ -194,13 +180,6 @@ people:
     - character: "Cleopatra"
       performer: "Leslie Uggams"
       person_id: "66785"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Palace Official"
-      performer: "Marc Jordan"
-      person_id: "72013"
       billing: null
       start: null
       end: null
@@ -656,7 +635,6 @@ No pre-Broadway engagement recorded.
 | Cleopatra | Leslie Uggams |
 | Egyptian | Suzanne Rogers |
 | Egyptian | Trina Parks |
-| Egyptian | Diana Corto |
 | Egyptian | Alexander Orfaly |
 | Egyptian | Fran Stevens |
 | Egyptian | George Nestor |
@@ -670,12 +648,10 @@ No pre-Broadway engagement recorded.
 | Egyptian; Palace Official | Marc Jordan |
 | Ftatateeta | Claudia McNeil |
 | Iris | Barbara Sharma |
-| Palace Official | Marc Jordan |
 | Pothinus | Earl Montgomery |
 | Ptolemy | Jason Howard |
 | Ptolemy | Philip Graves |
 | Roman Centurion | Jack Dabdoub |
-| Roman Sentry | George Blackwell |
 | Roman Sentry; Roman Soldier | George Blackwell |
 | Roman Soldier | Bill Gibbens |
 | Roman Soldier | Don Stomsvik |

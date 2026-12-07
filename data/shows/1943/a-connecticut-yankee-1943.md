@@ -66,13 +66,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensign Gerald Lake"
-      performer: "Chester Stratton"
-      person_id: "17562"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Singing Boy"
       performer: "Craig Holden"
       person_id: "19969"
@@ -157,30 +150,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Sir Gawain"
-      performer: "Jere McMahon"
-      person_id: "54695"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Judge Thurston Merrill"
-      performer: "John Cherry"
-      person_id: "57115"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Dancing Girl"
       performer: "Joyce Ring"
       person_id: "60553"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Corp. Alice Courtleigh"
-      performer: "Julie Warren"
-      person_id: "61250"
       billing: null
       start: null
       end: null
@@ -248,20 +220,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Sir Kay the Seneschal"
-      performer: "Robert Byrn"
-      person_id: "93829"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Robert Chisholm"
-      person_id: "93877"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Dancing Girl"
       performer: "Rose Marie Magrill"
       person_id: "96176"
@@ -272,13 +230,6 @@ people:
     - character: "Dancing Girl"
       performer: "Rosemary Sankey"
       person_id: "96305"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Capt. Lawrence Lake"
-      performer: "Stuart Casey"
-      person_id: "101816"
       billing: null
       start: null
       end: null
@@ -314,13 +265,6 @@ people:
     - character: "Dancing Girl"
       performer: "Virginia Gorski"
       person_id: "107884"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Vivienne Segal"
-      person_id: "108251"
       billing: null
       start: null
       end: null
@@ -659,9 +603,7 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Admiral Arthur K. Arthur; King Arthur of Britain | Robert Chisholm |
-| Capt. Lawrence Lake | Stuart Casey |
 | Capt. Lawrence Lake; Sir Launcelot of the Lake | Stuart Casey |
-| Corp. Alice Courtleigh | Julie Warren |
 | Corp. Alice Courtleigh; The Demoiselle Alisande la Carteloise | Julie Warren |
 | Dancing Boy | Tad Bruce |
 | Dancing Boy | William Hunter |
@@ -690,17 +632,13 @@ No pre-Broadway engagement recorded.
 | Dancing Girl | Rose Marie Magrill |
 | Dancing Girl | Rosemary Sankey |
 | Ensign Allan Gwynn; Sir Gawain | Jere McMahon |
-| Ensign Gerald Lake | Chester Stratton |
 | Ensign Gerald Lake; Sir Galahad | Chester Stratton |
-| Judge Thurston Merrill | John Cherry |
 | Judge Thurston Merrill; Merlin | John Cherry |
 | Lt. (J.G.) Kenneth Kay; Sir Kay the Seneschal | Robert Byrn |
 | Lt. Fay Merrill; Queen Morgan Le Fay | Vivienne Segal |
 | Lt. Martin Barrett | Dick Foran |
 | Maid Angela | Mimi Berry |
 | Mistress Evelyn Al Belle-Ans | Vera Ellen |
-| Performer | Vivienne Segal |
-| Performer | Robert Chisholm |
 | Queen Guinevere | Katherine Anderson |
 | Singing Boy | Vincent Henry |
 | Singing Boy | Wayne McIntyre |
@@ -710,8 +648,6 @@ No pre-Broadway engagement recorded.
 | Singing Girl | Linda Mason |
 | Singing Girl | Marjorie Cowen |
 | Singing Girl | Martha Emma Watson |
-| Sir Gawain | Jere McMahon |
-| Sir Kay the Seneschal | Robert Byrn |
 
 Roles are alphabetical; the source does not preserve billing order.
 

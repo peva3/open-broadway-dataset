@@ -66,13 +66,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Dolly"
-      performer: "Dale Kristien"
-      person_id: "20529"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Men (Chorus)"
       performer: "Dennis Perren"
       person_id: "23069"
@@ -94,37 +87,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Men (Chorus)"
-      performer: "Glenn Martin"
-      person_id: "40979"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Women (Chorus)"
-      performer: "Gloria Parker"
-      person_id: "41123"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Radio Announcer's Voice"
       performer: "Hal Douglas"
       person_id: "42880"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Vallon"
-      performer: "Jacob Mark Hopkin"
-      person_id: "50887"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "James Gedge"
-      person_id: "51554"
       billing: null
       start: null
       end: null
@@ -150,13 +115,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Kim"
-      performer: "Karen Culliver"
-      person_id: "61769"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Queenie"
       performer: "Karla Burns"
       person_id: "61941"
@@ -172,29 +130,8 @@ people:
       end: null
       note: null
     - character: "Ensemble"
-      performer: "Larry Hansen"
-      person_id: "64716"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
       performer: "Leonard Piggee"
       person_id: "66435"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Lewis White"
-      person_id: "67070"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Women (Chorus)"
-      performer: "Linda Milani"
-      person_id: "67798"
       billing: null
       start: null
       end: null
@@ -209,20 +146,6 @@ people:
     - character: "Julie"
       performer: "Lonette McKee"
       person_id: "68471"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Lynda Karen"
-      person_id: "70375"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Mary Rocco"
-      person_id: "76218"
       billing: null
       start: null
       end: null
@@ -269,13 +192,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Charlie"
-      performer: "PL Brown"
-      person_id: "86515"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ellie"
       performer: "Paige O'Hara"
       person_id: "86569"
@@ -286,13 +202,6 @@ people:
     - character: "Frank"
       performer: "Paul Keith"
       person_id: "87744"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Jake"
-      performer: "Randy Hansen"
-      person_id: "91368"
       billing: null
       start: null
       end: null
@@ -1124,9 +1033,7 @@ No pre-Broadway engagement recorded.
 | Barker; Ensemble; Jake; Mahoney | Randy Hansen |
 | Barker; Ensemble; Jeb | James Gedge |
 | Cap'n Andy | Donald O'Connor |
-| Charlie | PL Brown |
 | Charlie; Ensemble | PL Brown |
-| Dolly | Dale Kristien |
 | Dolly; Ensemble | Dale Kristien |
 | Ellie | Paige O'Hara |
 | Ensemble | Vanessa Ayers |
@@ -1136,15 +1043,10 @@ No pre-Broadway engagement recorded.
 | Ensemble | Cheryl Freeman |
 | Ensemble | Dennis Perren |
 | Ensemble | Alton Spencer |
-| Ensemble | James Gedge |
 | Ensemble | Joanna Beck |
 | Ensemble | Joe Garcia |
 | Ensemble | Kim Fairchild |
-| Ensemble | Larry Hansen |
 | Ensemble | Leonard Piggee |
-| Ensemble | Lewis White |
-| Ensemble | Lynda Karen |
-| Ensemble | Mary Rocco |
 | Ensemble | Merwin Foard |
 | Ensemble | Michael Gray |
 | Ensemble | Michael Pierre Dean |
@@ -1162,15 +1064,12 @@ No pre-Broadway engagement recorded.
 | Ensemble; Pete | Glenn Martin |
 | Frank | Paul Keith |
 | Gaylord Ravenal | Ron Raines |
-| Jake | Randy Hansen |
 | Joe | Bruce Hubbard |
 | Julie | Lonette McKee |
-| Kim | Karen Culliver |
 | Magnolia | Sheryl Woods |
 | Mahoney | "i" Randy Hansen |
 | Men (Chorus) | Wardell Woodard |
 | Men (Chorus) | Dennis Perren |
-| Men (Chorus) | Glenn Martin |
 | Men (Chorus) | Joe Garcia |
 | Men (Chorus) | Merwin Foard |
 | Men (Chorus) | Michael Gray |
@@ -1185,12 +1084,9 @@ No pre-Broadway engagement recorded.
 | Radio Announcer | Hal Douglas |
 | Radio Announcer's Voice | Hal Douglas |
 | Steve | Wayne Turnage |
-| Vallon | Jacob Mark Hopkin |
 | Windy | Richard Dix |
 | Women (Chorus) | Vanessa Ayers |
 | Women (Chorus) | Veronica Rhodes |
-| Women (Chorus) | Gloria Parker |
-| Women (Chorus) | Linda Milani |
 | Women (Chorus) | Molly Wassermann |
 | Women (Chorus) | Olivia Detante |
 | Young Kim | Tracy Paul |

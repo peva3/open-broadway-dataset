@@ -213,13 +213,6 @@ people:
       end: null
       note: null
     - character: "Ensemble"
-      performer: "Scott Willis"
-      person_id: "99087"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
       performer: "Shannon Rugani"
       person_id: "99499"
       billing: null
@@ -2420,7 +2413,6 @@ No pre-Broadway engagement recorded.
 | Ensemble | Rebecca Riker |
 | Ensemble | Sara Esty |
 | Ensemble | Sarrah Strimel |
-| Ensemble | Scott Willis |
 | Ensemble | Shannon Rugani |
 | Henri | Max von Essen |
 | Henri Baurel | Max von Essen |

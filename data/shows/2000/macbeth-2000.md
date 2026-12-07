@@ -58,30 +58,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Fleance"
-      performer: "Jacob Pitts"
-      person_id: "50895"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Murderer"
-      performer: "John Ahlin"
-      person_id: "56746"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Lady Macduff"
       performer: "Kate Forbes"
       person_id: "62031"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Gentlewoman"
-      performer: "Kelly Hutchinson"
-      person_id: "63087"
       billing: null
       start: null
       end: null
@@ -117,20 +96,6 @@ people:
     - character: "Macduff's Daughter"
       performer: "Parris Nicole Cisco"
       person_id: "86746"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Porter"
-      performer: "Peter Gerety"
-      person_id: "89169"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Old Man"
-      performer: "Peter Michael Goetz"
-      person_id: "89337"
       billing: null
       start: null
       end: null
@@ -489,8 +454,6 @@ No pre-Broadway engagement recorded.
 | Banquo | Stephen Markle |
 | Donalbain; Young Siward | Austin Lysy |
 | Duncan; English Doctor; Old Man; Siward | Peter Michael Goetz |
-| Fleance | Jacob Pitts |
-| Gentlewoman | Kelly Hutchinson |
 | Gentlewoman; Witch | Kelly Hutchinson |
 | Lady Macbeth | Diane Venora |
 | Lady Macduff | Kate Forbes |
@@ -500,11 +463,8 @@ No pre-Broadway engagement recorded.
 | Macduff's Daughter | Parris Nicole Cisco |
 | Macduff's Son | Grant Rosenmeyer |
 | Malcolm | Sam Breslin Wright |
-| Murderer | John Ahlin |
 | Murderer | Mark Mineart |
 | Murderer; Scottish Doctor | John Ahlin |
-| Old Man | Peter Michael Goetz |
-| Porter | Peter Gerety |
 | Ross | Michael Gross |
 | Siward | Austin Lysy |
 | Witch | Starla Benford |

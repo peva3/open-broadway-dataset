@@ -30,44 +30,9 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Gurney"
-      performer: "Anderson Matthews"
-      person_id: "4508"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Lightborn"
-      performer: "Benjamin Hendrickson"
-      person_id: "9404"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Berkeley"
-      performer: "Brooks Baldwin"
-      person_id: "13087"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Beggar II"
-      performer: "Cynthia Dickason"
-      person_id: "20197"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Kent"
       performer: "David Schramm"
       person_id: "22256"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Lady Margaret"
-      performer: "Elaine Hausman"
-      person_id: "28882"
       billing: null
       start: null
       end: null
@@ -86,20 +51,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Baldock"
-      performer: "J W Harper"
-      person_id: "49804"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Lancaster"
-      performer: "Kevin Kline"
-      person_id: "63655"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Queen Isabella"
       performer: "Mary Lou Rosato"
       person_id: "76007"
@@ -110,13 +61,6 @@ people:
     - character: "Queen Isabella"
       performer: "Mary Joan Negro"
       person_id: "76362"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Leicester"
-      performer: "Michael Tolaydo"
-      person_id: "79234"
       billing: null
       start: null
       end: null
@@ -142,20 +86,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Gaveston"
-      performer: "Peter Dvorsky"
-      person_id: "89122"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Elder Mortimer"
-      performer: "Richard Ooms"
-      person_id: "93025"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Spencer"
       performer: "Robert Bacigalupi"
       person_id: "93727"
@@ -163,23 +93,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Beggar III"
-      performer: "Roy K Stevens"
-      person_id: "96559"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Young Mortimer"
       performer: "Sam Tsoutsouvas"
       person_id: "98221"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Attendant"
-      performer: "Sandra Halperin"
-      person_id: "98482"
       billing: null
       start: null
       end: null
@@ -581,7 +497,6 @@ No pre-Broadway engagement recorded.
 | Abbott; Attendant; Elder Mortimer | Richard Ooms |
 | Archbishop of Canterbury | Nicolas Surovy |
 | Attendant | Gerald Gutierrez |
-| Attendant | Sandra Halperin |
 | Attendant; Baldock | J W Harper |
 | Attendant; Beggar I; Gurney | Anderson Matthews |
 | Attendant; Beggar II; Lady-in-Waiting | Cynthia Dickason |
@@ -590,23 +505,12 @@ No pre-Broadway engagement recorded.
 | Attendant; Gaveston | Peter Dvorsky |
 | Attendant; Lady Margaret | Elaine Hausman |
 | Attendant; Lady-in-Waiting | Sandra Halperin |
-| Baldock | J W Harper |
-| Beggar II | Cynthia Dickason |
-| Beggar III | Roy K Stevens |
-| Berkeley | Brooks Baldwin |
 | Berkeley; Warwick | Brooks Baldwin |
-| Elder Mortimer | Richard Ooms |
-| Gaveston | Peter Dvorsky |
-| Gurney | Anderson Matthews |
 | Kent | David Schramm |
 | King Edward II | Norman Snow |
-| Lady Margaret | Elaine Hausman |
 | Lady-in-Waiting | Glynis Bell |
-| Lancaster | Kevin Kline |
 | Lancaster; Lightborn | Kevin Kline |
 | Lancaster; Lightborn | Benjamin Hendrickson |
-| Leicester | Michael Tolaydo |
-| Lightborn | Benjamin Hendrickson |
 | Prince Edward | Patti LuPone |
 | Queen Isabella | Mary Lou Rosato |
 | Queen Isabella | Mary Joan Negro |

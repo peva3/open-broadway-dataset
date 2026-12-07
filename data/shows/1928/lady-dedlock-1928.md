@@ -58,13 +58,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Harold Skimpole"
-      performer: "Edward Cooper"
-      person_id: "27785"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "The Duchess of Lincolnshire"
       performer: "Esta Rollo"
       person_id: "31727"
@@ -86,13 +79,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Constable Gregory"
-      performer: "Francis Compton"
-      person_id: "34979"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Inspector Bucket"
       performer: "Hubert Druce"
       person_id: "47602"
@@ -110,13 +96,6 @@ people:
     - character: "Mary, Lady Woodcourt"
       performer: "Katherine Lorimer"
       person_id: "62323"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Hortense"
-      performer: "Margaret Anglin"
-      person_id: "72274"
       billing: null
       start: null
       end: null
@@ -327,12 +306,9 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | A Link Boy | Charles Dill |
 | Allan Dedlock | Robert Harrigan |
-| Constable Gregory | Francis Compton |
 | Constable Gregory; Mr. Guppy | Francis Compton |
 | Constable Neckert; Harold Skimpole | Edward Cooper |
 | Esther Summerson | Margaret Shackelford |
-| Harold Skimpole | Edward Cooper |
-| Hortense | Margaret Anglin |
 | Hortense; Lady Dedlock | Margaret Anglin |
 | Inspector Bucket | Hubert Druce |
 | Inspector Bucket | Herbert Druce |

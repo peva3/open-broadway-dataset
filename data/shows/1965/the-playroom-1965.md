@@ -31,43 +31,8 @@ venues:
 people:
   cast:
     - character: "Performer"
-      performer: "Augusta Dabney"
-      person_id: "7685"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Bonnie Bedelia"
-      person_id: "12391"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
       performer: "Don Scardino"
       person_id: "24099"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Karen Black"
-      person_id: "61758"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "P Jay Sidney"
-      person_id: "86472"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Richard Thomas"
-      person_id: "93194"
       billing: null
       start: null
       end: null
@@ -367,12 +332,7 @@ No pre-Broadway engagement recorded.
 | Lt. McAfee | P Jay Sidney |
 | Patrolman Young | Jon De Hart |
 | Paulie | Bonnie Bedelia |
-| Performer | Bonnie Bedelia |
 | Performer | Don Scardino |
-| Performer | Karen Black |
-| Performer | Augusta Dabney |
-| Performer | P Jay Sidney |
-| Performer | Richard Thomas |
 
 Roles are alphabetical; the source does not preserve billing order.
 

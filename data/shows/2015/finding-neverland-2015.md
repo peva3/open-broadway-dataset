@@ -37,37 +37,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Michael Llewelyn Davies"
-      performer: "Alex Dreier"
-      person_id: "2475"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Madame du Maurier"
       performer: "Carolee Carmello"
       person_id: "14884"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Chris Dwan"
-      person_id: "17697"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Jack Llewelyn Davies"
-      performer: "Christopher Paul Richards"
-      person_id: "18131"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Courtney Balan"
-      person_id: "19899"
       billing: null
       start: null
       end: null
@@ -86,44 +58,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Jack Llewelyn Davies"
-      performer: "Hayden Signoretti"
-      person_id: "44675"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Servant"
       performer: "JC Schuster"
       person_id: "50023"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Peter Llewelyn Davies"
-      performer: "Jackson Demott Hill"
-      person_id: "50847"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Jonathan Ritter"
-      person_id: "59185"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Mr. Cromer"
-      performer: "Josh Lamon"
-      person_id: "60311"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Charles Frohman"
-      performer: "Kelsey Grammer"
-      person_id: "63120"
       billing: null
       start: null
       end: null
@@ -149,23 +86,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Peter Pan"
-      performer: "Melanie Moore"
-      person_id: "78048"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Michael Llewelyn Davies"
       performer: "Noah Hinsdale"
       person_id: "85058"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Paul Slade Smith"
-      person_id: "87993"
       billing: null
       start: null
       end: null
@@ -198,13 +121,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Lord Cannan"
-      performer: "Tyley Ross"
-      person_id: "106354"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Unnamed role"
       performer: "Tony Yazbeck"
       person_id: "105993"
@@ -229,13 +145,6 @@ people:
     - character: "Unnamed role"
       performer: "Marc Kudisch"
       person_id: "72019"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Paul Slade Smith"
-      person_id: "87993"
       billing: null
       start: null
       end: null
@@ -299,13 +208,6 @@ people:
     - character: "Unnamed role"
       performer: "Eli Tokash"
       person_id: "pbp-elitokash"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Alex Dreier"
-      person_id: "2475"
       billing: null
       start: null
       end: null
@@ -1811,44 +1713,32 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Albert; Ensemble | Jonathan Ritter |
 | Captain Hook (Acting Troupe); Ensemble | Rory Donovan |
-| Charles Frohman | Kelsey Grammer |
 | Charles Frohman; Captain James Hook | Kelsey Grammer |
 | Elliot; Ensemble | Chris Dwan |
 | Emily; Wendy (Acting Troupe); Ensemble | Emma Sofia |
-| Ensemble | Chris Dwan |
 | Ensemble | Colin Cunliffe |
-| Ensemble | Courtney Balan |
 | Ensemble | Dana Costello |
-| Ensemble | Jonathan Ritter |
 | Ensemble | Julius Anthony Rubio |
 | Ensemble | Mary Page Nance |
-| Ensemble | Paul Slade Smith |
 | Ensemble | Ron Todorowski |
 | George Llewelyn Davies | Sawyer Nunes |
 | George Llewelyn Davies [Alternate]; Peter Llewelyn Davies; Jack Llewelyn Davies | Christopher Paul Richards |
 | George Llewelyn Davies; Peter Llewelyn Davies [Alternate] | Jackson Demott Hill |
 | J.M. Barrie | Matthew Morrison |
-| Jack Llewelyn Davies | Christopher Paul Richards |
-| Jack Llewelyn Davies | Hayden Signoretti |
 | Jack Llewelyn Davies [Alternate]; Michael Llewelyn Davies [Alternate] | Alex Dreier |
 | Jack Llewelyn Davies; Michael Llewelyn Davies | Hayden Signoretti |
-| Lord Cannan | Tyley Ross |
 | Lord Cannan; Ensemble | Tyley Ross |
 | Madame du Maurier | Carolee Carmello |
 | Mary Barrie | Teal Wicks |
-| Michael Llewelyn Davies | Alex Dreier |
 | Michael Llewelyn Davies | Noah Hinsdale |
 | Miss Bassett; Ensemble | Jessica Vosk |
 | Miss Jones; Ensemble | Courtney Balan |
 | Miss Potter | Dana Costello |
-| Mr. Cromer | Josh Lamon |
 | Mr. Cromer; Ensemble | Josh Lamon |
 | Mr. Henshaw; Ensemble | Paul Slade Smith |
 | Mr. Turpin | Rory Donovan |
 | Mrs. du Maurier | Carolee Carmello |
 | Peter Llewelyn Davies | Aidan Gemme |
-| Peter Llewelyn Davies | Jackson Demott Hill |
-| Peter Pan | Melanie Moore |
 | Peter Pan; Ensemble | Melanie Moore |
 | Porthos | Jack |
 | Servant | JC Schuster |
@@ -1858,10 +1748,8 @@ No pre-Broadway engagement recorded.
 | Unnamed role | Terrence Mann |
 | Unnamed role | Tony Yazbeck |
 | Unnamed role | Dana Costello |
-| Unnamed role | Alex Dreier |
 | Unnamed role | Anthony Warlow |
 | Unnamed role | Marc Kudisch |
-| Unnamed role | Paul Slade Smith |
 | Unnamed role | Sandy Duncan |
 | Unnamed role | Alfie Boe |
 | Unnamed role | Casey Butler |

@@ -226,13 +226,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Army Angel"
-      performer: "Phyllis Lynne"
-      person_id: "90076"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Dancer"
       performer: "Priscilla Callan"
       person_id: "90422"
@@ -491,7 +484,6 @@ No pre-Broadway engagement recorded.
 | A Girl | Betty Jane Watson |
 | Angelo | Warde Donovan |
 | Angelo | Ray Dooley |
-| Army Angel | Phyllis Lynne |
 | Army Angel; Patti | Phyllis Lynne |
 | Betty | Marion Colby |
 | Dancer | Thomas Kenny |

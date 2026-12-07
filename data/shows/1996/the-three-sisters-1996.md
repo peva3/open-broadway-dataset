@@ -177,34 +177,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Masker, Victim of Fire, Soldier"
-      performer: "Vladislav Fedchenko"
-      person_id: "108283"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Masker, Victim of Fire, Soldier"
-      performer: "Sergei Garmash"
-      person_id: "99298"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Masker, Victim of Fire, Soldier"
-      performer: "Alexander Kakhun"
-      person_id: "2646"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Masker, Victim of Fire, Soldier"
-      performer: "Marina Khazova"
-      person_id: "73903"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Rode"
       performer: "Alexey Kutuzov"
       person_id: "2796"
@@ -212,23 +184,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Masker, Victim of Fire, Soldier"
-      performer: "Vassily Mishchenko"
-      person_id: "106744"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Irina"
       performer: "Ekaterina Semyonova"
       person_id: "28835"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Masker, Victim of Fire, Soldier"
-      performer: "Inna Timofeeva"
-      person_id: "48309"
       billing: null
       start: null
       end: null
@@ -478,17 +436,11 @@ No pre-Broadway engagement recorded.
 | Masha | Marina Neyolova |
 | Masha | Olga Drozdova |
 | Masker, victim of fire, soldier | Vassily Mishchenko |
-| Masker, Victim of Fire, Soldier | Vassily Mishchenko |
 | Masker, victim of fire, soldier | Vladislav Fedchenko |
-| Masker, Victim of Fire, Soldier | Vladislav Fedchenko |
 | Masker, victim of fire, soldier | Alexander Kakhun |
-| Masker, Victim of Fire, Soldier | Alexander Kakhun |
 | Masker, victim of fire, soldier | Inna Timofeeva |
-| Masker, Victim of Fire, Soldier | Inna Timofeeva |
 | Masker, victim of fire, soldier | Marina Khazova |
-| Masker, Victim of Fire, Soldier | Marina Khazova |
 | Masker, victim of fire, soldier | Sergei Garmash |
-| Masker, Victim of Fire, Soldier | Sergei Garmash |
 | Natalya Ivanovna | Yelena Yakovleva |
 | Olga | Galina Petrova |
 | Rode | Alexei Kutuzov |

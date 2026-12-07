@@ -128,13 +128,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Voice of President Reagan"
-      performer: "Reathel Bean"
-      person_id: "91845"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Roland; Voice of President Reagan"
       performer: "Reathel Bean"
       person_id: "91845"
@@ -646,7 +639,6 @@ No pre-Broadway engagement recorded.
 | Mike Doonesbury | Ralph Bruneau |
 | Provost | Peter Shawn |
 | Roland; Voice of President Reagan | Reathel Bean |
-| Voice of President Reagan | Reathel Bean |
 | Zonker | Albert Macklin |
 
 Roles are alphabetical; the source does not preserve billing order.

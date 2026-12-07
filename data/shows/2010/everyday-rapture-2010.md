@@ -31,22 +31,8 @@ venues:
 people:
   cast:
     - character: "Performer"
-      performer: "Betsy Wolfe"
-      person_id: "10406"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
       performer: "Eamon Foley"
       person_id: "26337"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Lindsay Mendez"
-      person_id: "67859"
       billing: null
       start: null
       end: null
@@ -877,9 +863,7 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Mennonette | Betsy Wolfe |
 | Mennonette | Lindsay Mendez |
-| Performer | Betsy Wolfe |
 | Performer | Eamon Foley |
-| Performer | Lindsay Mendez |
 | Performer | Natalie Weiss |
 | Performer | Riley Costello |
 | Performer | Sherie Rene Scott |

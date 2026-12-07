@@ -58,13 +58,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Father Jerome"
-      performer: "Damian Young"
-      person_id: "20581"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Sister Grace"
       performer: "Ellen Burstyn"
       person_id: "29906"
@@ -89,13 +82,6 @@ people:
     - character: "Cardinal King"
       performer: "Herb Foster"
       person_id: "46490"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Sister Joseph"
-      performer: "Jane Cecil"
-      person_id: "52507"
       billing: null
       start: null
       end: null
@@ -441,7 +427,6 @@ No pre-Broadway engagement recorded.
 | Bishop Foley | Reno Roop |
 | Cardinal King | Herb Foster |
 | Crackerjack | Brian Tarantina |
-| Father Jerome | Damian Young |
 | Father Jerome; Radio Voice | Damian Young |
 | Monsignor Frigerio | Frank Raiter |
 | Radio Caller; Sister Joseph | Jane Cecil |
@@ -449,7 +434,6 @@ No pre-Broadway engagement recorded.
 | Ramon | Giancarlo Esposito |
 | Sister Grace | Carol Fox Prescott |
 | Sister Grace | Ellen Burstyn |
-| Sister Joseph | Jane Cecil |
 | Sister Virgilia | June Squibb |
 | Sister Virgilia | Augusta Dabney |
 

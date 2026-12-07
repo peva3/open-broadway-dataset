@@ -65,13 +65,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Tom"
-      performer: "John Farrell"
-      person_id: "57434"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Joe"
       performer: "Joseph Laurner"
       person_id: "59752"
@@ -313,7 +306,6 @@ No pre-Broadway engagement recorded.
 | Lizzie Shaw | Joan McCracken |
 | Priscilla Nash | Elizabeth Kerr |
 | Timothy Spangle | Herbert Evers |
-| Tom | John Farrell |
 | Young Man | Arthur Oshlag |
 
 Roles are alphabetical; the source does not preserve billing order.

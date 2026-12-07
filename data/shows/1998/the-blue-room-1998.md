@@ -30,20 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "The student"
-      performer: "Iain Glen"
-      person_id: "47889"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "The au pair"
-      performer: "Nicole Kidman"
-      person_id: "84783"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "The actress; The au pair; The girl; The married woman; The model"
       performer: "Nicole Kidman"
       person_id: "84783"
@@ -459,8 +445,6 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | The actress; The au pair; The girl; The married woman; The model | Nicole Kidman |
 | The aristocrat; The cab driver; The playwright; The politician; The student | Iain Glen |
-| The au pair | Nicole Kidman |
-| The student | Iain Glen |
 
 Roles are alphabetical; the source does not preserve billing order.
 

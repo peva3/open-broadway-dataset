@@ -114,23 +114,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Musical Interludes performer"
-      performer: "Melissa Errico"
-      person_id: "78097"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Mary"
       performer: "Patricia Kalember"
       person_id: "87021"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Musical Interludes performer"
-      performer: "Raul Esparza"
-      person_id: "91447"
       billing: null
       start: null
       end: null
@@ -527,8 +513,6 @@ No pre-Broadway engagement recorded.
 | Mary in "Extra" | Patricia Kalember |
 | Max | Chris O'Donnell |
 | Max in "Ghost Light" | Chris O'Donnell |
-| Musical Interludes performer | Melissa Errico |
-| Musical Interludes performer | Raul Esparza |
 | Musical Interludes Performer ("A Gift from Stephen Sondheim") | Melissa Errico |
 | Musical Interludes Performer ("A Gift from Stephen Sondheim") | Raul Esparza |
 | Nora | Bette Midler |

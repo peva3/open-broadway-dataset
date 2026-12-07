@@ -38,36 +38,8 @@ people:
       end: null
       note: null
     - character: "Performer"
-      performer: "Buster Grace"
-      person_id: "13599"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Charlie Slagle"
-      person_id: "17238"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
       performer: "Claire Dalton"
       person_id: "18340"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Denise Briault"
-      person_id: "22951"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Florence Ballard"
-      person_id: "33924"
       billing: null
       start: null
       end: null
@@ -82,27 +54,6 @@ people:
     - character: "Performer"
       performer: "Fritz Dietl"
       person_id: "37191"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Geoffe Stevens"
-      person_id: "38178"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Helga Brandt"
-      person_id: "45851"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Inge Brandt"
-      person_id: "48280"
       billing: null
       start: null
       end: null
@@ -136,13 +87,6 @@ people:
       end: null
       note: null
     - character: "Performer"
-      performer: "Monte Stott"
-      person_id: "81744"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
       performer: "Patrick Kazda"
       person_id: "87207"
       billing: null
@@ -152,34 +96,6 @@ people:
     - character: "Performer"
       performer: "Paul Castle"
       person_id: "87504"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Richard Craig"
-      person_id: "92627"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Robert Ballard"
-      person_id: "93736"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Shirley Weber"
-      person_id: "99969"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Sid Spalding"
-      person_id: "100045"
       billing: null
       start: null
       end: null
@@ -723,25 +639,17 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| Performer | Sid Spalding |
 | Performer | Walli Hackman |
 | Performer | Bing Stott |
 | Performer | Buck Pennington |
-| Performer | Buster Grace |
 | Performer | Charles Cavanaugh |
-| Performer | Charlie Slagle |
 | Performer | Cissy Trenholm |
 | Performer | Claire Dalton |
-| Performer | Denise Briault |
 | Performer | Eileen Thompson |
-| Performer | Florence Ballard |
 | Performer | Freddie Trenkler |
 | Performer | Fritz Dietl |
-| Performer | Geoffe Stevens |
 | Performer | Helen Carter |
 | Performer | Helen Dutcher |
-| Performer | Helga Brandt |
-| Performer | Inge Brandt |
 | Performer | Jack Reese |
 | Performer | James Caesar |
 | Performer | James Carter |
@@ -756,15 +664,11 @@ No pre-Broadway engagement recorded.
 | Performer | Kay Corcoran |
 | Performer | Lucille Risch |
 | Performer | Marion Lulling |
-| Performer | Monte Stott |
 | Performer | Patrick Kazda |
 | Performer | Paul Castle |
 | Performer | Ragna Ray |
-| Performer | Richard Craig |
-| Performer | Robert Ballard |
 | Performer | Sally Tepley |
 | Performer | Sharlee Munster |
-| Performer | Shirley Weber |
 | Performer | Ann Michel |
 | Performer | Berenice Odell |
 | Performer | Ed McDonald |

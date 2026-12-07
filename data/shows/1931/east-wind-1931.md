@@ -128,13 +128,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Gabrielle"
-      performer: "Betty Junod"
-      person_id: "10669"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Cellist"
       performer: "Blanche Stepner"
       person_id: "11860"
@@ -198,13 +191,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Unnamed role"
-      performer: "Emile Ladoux"
-      person_id: "30613"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Male Singer"
       performer: "Eugene King"
       person_id: "32373"
@@ -234,13 +220,6 @@ people:
       end: null
       note: null
     - character: "Male Singer"
-      performer: "Frank Dobert"
-      person_id: "35391"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Male Singer"
       performer: "Frank Vaughn"
       person_id: "36038"
       billing: null
@@ -257,13 +236,6 @@ people:
     - character: "Dr. Duval"
       performer: "George Chapell"
       person_id: "38509"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Captain Gervais"
-      performer: "Gladstone Waldrip"
-      person_id: "40704"
       billing: null
       start: null
       end: null
@@ -320,13 +292,6 @@ people:
     - character: "Taxi Driver"
       performer: "I Anchong"
       person_id: "47857"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "King of Luang-Prabang"
-      performer: "Ivan Izmailov"
-      person_id: "49113"
       billing: null
       start: null
       end: null
@@ -541,13 +506,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Dancer"
-      performer: "Sherry Pelham"
-      person_id: "99830"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Female Singer"
       performer: "Sylvia Nelson"
       person_id: "102698"
@@ -576,13 +534,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Male Singer"
-      performer: "Vance Elliott"
-      person_id: "106697"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Marie Martel"
       performer: "Vera Marsh"
       person_id: "106893"
@@ -600,13 +551,6 @@ people:
     - character: "Male Singer"
       performer: "William Warren"
       person_id: "111682"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "William Williams"
-      person_id: "111714"
       billing: null
       start: null
       end: null
@@ -878,7 +822,6 @@ No pre-Broadway engagement recorded.
 | A Maid | Marjorie Dille |
 | A Tourist | Gus Howard |
 | Captain Dejan | Thomas Chadwick |
-| Captain Gervais | Gladstone Waldrip |
 | Captain Gervais; Male Singer | Gladstone Waldrip |
 | Captain Paul Beauvais | J Harold Murray |
 | Cellist | Blanche Stepner |
@@ -899,7 +842,6 @@ No pre-Broadway engagement recorded.
 | Dancer | Rosalie Trego |
 | Dancer | Ruth Gordon |
 | Dancer | Ruth Green |
-| Dancer | Sherry Pelham |
 | Dr. Duval | George Chapell |
 | Female Singer | Sylvia Nelson |
 | Female Singer | Sylvie Roberts |
@@ -910,7 +852,6 @@ No pre-Broadway engagement recorded.
 | Female Singer | Norma Nash |
 | Female Singer | Olga Leigh |
 | Female Singer | Peggy Strickland |
-| Gabrielle | Betty Junod |
 | Gabrielle; Dancer | Betty Junod |
 | Hop Sing | JC Donsu |
 | International Gypsy | Alada Sio |
@@ -923,12 +864,10 @@ No pre-Broadway engagement recorded.
 | King in Ballet | Alex Yakovleff |
 | King of Cambodia's Interpreter | S Wong |
 | King of Cambodia; Male Singer | Frank Dobert |
-| King of Luang-Prabang | Ivan Izmailov |
 | King of Luang-Prabang's Interpreter | Y Y Hsu |
 | King of Luang-Prabang; Male Singer | Ivan Izmailov |
 | Lorraine Fortier | Dennie Moore |
 | Male Singer | Tom Chadwick |
-| Male Singer | Vance Elliott |
 | Male Singer | Walter Leven |
 | Male Singer | William Warren |
 | Male Singer | Charles Glazer |
@@ -937,7 +876,6 @@ No pre-Broadway engagement recorded.
 | Male Singer | Alfonso Inglasia |
 | Male Singer | Alfred Russ |
 | Male Singer | Eugene King |
-| Male Singer | Frank Dobert |
 | Male Singer | Frank Vaughn |
 | Male Singer | Harry Pickering |
 | Male Singer | Herman Belmonte |
@@ -964,8 +902,6 @@ No pre-Broadway engagement recorded.
 | The McNulty Sisters | Lorraine Pearl |
 | The Stage Manager | O J Vanasse |
 | Tsoi Tsing | Ahi |
-| Unnamed role | William Williams |
-| Unnamed role | Emile Ladoux |
 | Victor Cliquot | Joe Penner |
 | Violinist | Evelyn King |
 

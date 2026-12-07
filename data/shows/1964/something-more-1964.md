@@ -86,13 +86,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Dancer"
-      performer: "Connie Sanchez"
-      person_id: "19470"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Singer"
       performer: "Edmond Varrato"
       person_id: "27266"
@@ -110,13 +103,6 @@ people:
     - character: "Dick"
       performer: "Hal Linden"
       person_id: "42911"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Singer"
-      performer: "James Lavery"
-      person_id: "51791"
       billing: null
       start: null
       end: null
@@ -156,23 +142,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Clubwoman"
-      performer: "Laurie Franks"
-      person_id: "65184"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Dancer"
       performer: "Lynn Kollenberg"
       person_id: "70445"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Gladys"
-      performer: "Marilyn Murphy"
-      person_id: "73864"
       billing: null
       start: null
       end: null
@@ -226,13 +198,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Policeman"
-      performer: "Rico Froehlich"
-      person_id: "93389"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Monte Checkovitch"
       performer: "Ronny Graham"
       person_id: "95883"
@@ -250,20 +215,6 @@ people:
     - character: "Dancer"
       performer: "Steve Jacobs"
       person_id: "101530"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "The King"
-      performer: "Taylor Reed"
-      person_id: "103142"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Luigi"
-      performer: "Victor R Helou"
-      person_id: "107222"
       billing: null
       start: null
       end: null
@@ -706,13 +657,11 @@ No pre-Broadway engagement recorded.
 | Bill Deems | Arthur Hill |
 | Bill Deems | "ii" Arthur Hill |
 | Carol Deems | Barbara Cook |
-| Clubwoman | Laurie Franks |
 | Clubwoman; Singer | Laurie Franks |
 | Commandatoree Vermelli; Singer | James Lavery |
 | Dancer | Steve Jacobs |
 | Dancer | Bill Starr |
 | Dancer | Bob Bishop |
-| Dancer | Connie Sanchez |
 | Dancer | Joan Bell |
 | Dancer | Lynn Kollenberg |
 | Dancer | Mimi B Wallace |
@@ -724,12 +673,10 @@ No pre-Broadway engagement recorded.
 | Dick | Hal Linden |
 | Freddy Deems | Kenneth Kealey |
 | Freddy Deems | Kenny Kealy |
-| Gladys | Marilyn Murphy |
 | Gladys; Singer | Marilyn Murphy |
 | Joe Santini; Policeman | Rico Froehlich |
 | Julie; Maria | Kate O'Brady |
 | Lepescu | Michael Kermoyan |
-| Luigi | Victor R Helou |
 | Luigi; Tony Santini | Victor R Helou |
 | Marchesa Valentina Crespi | Joan Copeland |
 | Maria | Katey O'Brady |
@@ -737,14 +684,11 @@ No pre-Broadway engagement recorded.
 | Mr. Veloz | Jo Jo Smith |
 | Mrs. Ferenzi | Peg Murray |
 | Mrs. Veloz | Paula Kelly |
-| Policeman | Rico Froehlich |
 | Singer | Bobbi Lange |
 | Singer | Edmond Varrato |
-| Singer | James Lavery |
 | Singer | Natalie di Silvio |
 | Singer; The King | Taylor Reed |
 | Suzy Deems | Neva Small |
-| The King | Taylor Reed |
 | Tony | Christopher Man |
 
 Roles are alphabetical; the source does not preserve billing order.

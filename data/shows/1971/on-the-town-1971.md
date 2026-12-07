@@ -45,13 +45,6 @@ people:
       end: null
       note: null
     - character: "Dance Ensemble"
-      performer: "Carol Petri"
-      person_id: "14800"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dance Ensemble"
       performer: "Carole Bishop"
       person_id: "14858"
       billing: null
@@ -68,27 +61,6 @@ people:
     - character: "Dancing Ensemble"
       performer: "Craig Yates"
       person_id: "20011"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Workman/S. Uperman"
-      performer: "David Wilder"
-      person_id: "22420"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Diamond Eddie Master of Ceremonies"
-      performer: "Dennis Roth"
-      person_id: "23077"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Bill Poster/Congacabana Master of Ceremonies"
-      performer: "Don Croll"
-      person_id: "23934"
       billing: null
       start: null
       end: null
@@ -129,13 +101,6 @@ people:
       end: null
       note: null
     - character: "Dance Ensemble"
-      performer: "Gina Paglia"
-      person_id: "40596"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dance Ensemble"
       performer: "Jeff Phillips"
       person_id: "54214"
       billing: null
@@ -156,30 +121,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Dance Ensemble"
-      performer: "John Mineo"
-      person_id: "58173"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Dancing Ensemble"
       performer: "Ken Scalice"
       person_id: "63229"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dance Ensemble"
-      performer: "Larry Merritt"
-      person_id: "64753"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Senorita Dolores Dolores"
-      performer: "Laura Kenyon"
-      person_id: "64946"
       billing: null
       start: null
       end: null
@@ -212,13 +156,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Flossie's Friend"
-      performer: "Marybeth Kurdock"
-      person_id: "76385"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Dance Ensemble"
       performer: "Nancy Dalton"
       person_id: "83452"
@@ -229,13 +166,6 @@ people:
     - character: "Dancing Ensemble"
       performer: "Nancy Lynch"
       person_id: "83533"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Singing Ensemble"
-      performer: "Orrin Reiley"
-      person_id: "86172"
       billing: null
       start: null
       end: null
@@ -282,23 +212,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Singing Ensemble"
-      performer: "Sandra Dorsey"
-      person_id: "98477"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Pitkin W. Bridgework"
       performer: "Tom Avera"
       person_id: "105283"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dancing Ensemble"
-      performer: "Tony Stevens"
-      person_id: "105971"
       billing: null
       start: null
       end: null
@@ -894,24 +810,19 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Announcer; Singing Ensemble; Waldo Figment | Orrin Reiley |
-| Bill Poster/Congacabana Master of Ceremonies | Don Croll |
 | Bill Poster; Congacabana Master of Ceremonies; Singing Ensemble | Don Croll |
 | Chip | Jess Richards |
 | Claire DeLoone | Phyllis Newman |
 | Coney Island Zoot Suit Dancer; Dance Ensemble | Tony Stevens |
 | Coney Island Zoot Suit Dancer; Dance Ensemble | John Mineo |
-| Dance Ensemble | Carol Petri |
 | Dance Ensemble | Carole Bishop |
 | Dance Ensemble | Chester Walker |
 | Dance Ensemble | Doug Spingler |
 | Dance Ensemble | Eileen Casey |
-| Dance Ensemble | Gina Paglia |
 | Dance Ensemble | Jeff Phillips |
 | Dance Ensemble | Jill Cook |
-| Dance Ensemble | John Mineo |
 | Dance Ensemble | Kelly Bishop |
 | Dance Ensemble | Kenn Scalice |
-| Dance Ensemble | Larry Merritt |
 | Dance Ensemble | Nancy Dalton |
 | Dance Ensemble | Nancy Lynch |
 | Dance Ensemble | Pamela Peadon |
@@ -921,14 +832,11 @@ No pre-Broadway engagement recorded.
 | Dance Ensemble; Flossie's Friend | Marybeth Kurdock |
 | Dance Ensemble; Gina Henie | Gina Paglia |
 | Dance Ensemble; Rajah Bimmy | Larry Merritt |
-| Dancing Ensemble | Tony Stevens |
 | Dancing Ensemble | Craig Yates |
 | Dancing Ensemble | Ken Scalice |
 | Dancing Ensemble | Nancy Lynch |
-| Diamond Eddie Master of Ceremonies | Dennis Roth |
 | Diamond Eddie Master of Ceremonies; Singing Ensemble | Dennis Roth |
 | Diana Dream; Singing Ensemble | Sandra Dorsey |
-| Flossie's Friend | Marybeth Kurdock |
 | Gabey | Ron Husmann |
 | Hildy Esterhazy | Bernadette Peters |
 | Ivy Smith | Donna McKechnie |
@@ -938,7 +846,6 @@ No pre-Broadway engagement recorded.
 | Ozzie | Remak Ramsay |
 | Pitkin W. Bridgework | Tom Avera |
 | S. Uperman; Singing Ensemble; Workman | David Wilder |
-| Senorita Dolores Dolores | Laura Kenyon |
 | Senorita Dolores Dolores; Singing Ensemble | Laura Kenyon |
 | Singing Ensemble | Bobbi Franklin |
 | Singing Ensemble | Craig Yates |
@@ -946,10 +853,7 @@ No pre-Broadway engagement recorded.
 | Singing Ensemble | Luke Stover |
 | Singing Ensemble | Marie Santell |
 | Singing Ensemble | Martha Danielle |
-| Singing Ensemble | Orrin Reiley |
 | Singing Ensemble | Richard Marr |
-| Singing Ensemble | Sandra Dorsey |
-| Workman/S. Uperman | David Wilder |
 
 Roles are alphabetical; the source does not preserve billing order.
 

@@ -37,23 +37,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Banty Binks"
-      performer: "Brooks Morton"
-      person_id: "13096"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ruddy"
       performer: "Conrad Janis"
       person_id: "19498"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Beefy Bancroft"
-      performer: "Dick Bradford"
-      person_id: "23444"
       billing: null
       start: null
       end: null
@@ -79,13 +65,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble"
-      performer: "Gordon Phillips"
-      person_id: "41339"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Bozo Bazoo"
       performer: "Iggie Wolfington"
       person_id: "48096"
@@ -96,20 +75,6 @@ people:
     - character: "Ensemble"
       performer: "James Rado"
       person_id: "52060"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Janet Luoma"
-      person_id: "52901"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Janice Mars"
-      person_id: "52993"
       billing: null
       start: null
       end: null
@@ -149,13 +114,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ida"
-      performer: "Libby Dean"
-      person_id: "67142"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Schnozz Wilson"
       performer: "Logan Ramsey"
       person_id: "68281"
@@ -173,13 +131,6 @@ people:
     - character: "Helen Bazoo"
       performer: "Lucille Patton"
       person_id: "69937"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Pinky"
-      performer: "Marcella Dodge"
-      person_id: "72109"
       billing: null
       start: null
       end: null
@@ -240,20 +191,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble"
-      performer: "Ralph Waite"
-      person_id: "91216"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Petrushka Patrick"
-      performer: "Robert Heller"
-      person_id: "94236"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Robin Greenaman"
       performer: "Robin Howard"
       person_id: "95140"
@@ -278,13 +215,6 @@ people:
     - character: "Lusty \"One Punch\" Hutchinson"
       performer: "Tom Avera"
       person_id: "105283"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Mr. Forbes"
-      performer: "Will Hare"
-      person_id: "109975"
       billing: null
       start: null
       end: null
@@ -642,18 +572,12 @@ No pre-Broadway engagement recorded.
 | Abe O'Brien | Tim Everett |
 | Al Marciano | Gabriel Dell |
 | Angel; Ensemble | Janet Luoma |
-| Banty Binks | Brooks Morton |
 | Banty Binks; Ensemble | Brooks Morton |
-| Beefy Bancroft | Dick Bradford |
 | Beefy Bancroft; Ensemble; Joe | Dick Bradford |
 | Beezer | Peter Masterson |
 | Bozo Bazoo | Iggie Wolfington |
-| Ensemble | Gordon Phillips |
 | Ensemble | James Rado |
-| Ensemble | Janet Luoma |
-| Ensemble | Janice Mars |
 | Ensemble | Philip Dorian |
-| Ensemble | Ralph Waite |
 | Ensemble | Sally Alex |
 | Ensemble; Minister | Ralph Waite |
 | Ensemble; Mr. Burke | Gordon Phillips |
@@ -664,19 +588,15 @@ No pre-Broadway engagement recorded.
 | Flo Marciano | Pat Randall |
 | Helen Bazoo | Lucille Patton |
 | Hinky; Petrushka Patrick | Robert Heller |
-| Ida | Libby Dean |
 | Ida; Melba Marvel | Libby Dean |
 | June | Julie Harris |
 | Lusty "One Punch" Hutchinson | Tom Avera |
 | Mike | Philip Kenneally |
 | Mr. Dankle | Lonny Chapman |
-| Mr. Forbes | Will Hare |
 | Mr. James | Joe Don Baker |
 | Mrs. Beckett-Jones | Adelaide Klein |
 | Patsy | Lee Allen |
 | Pearl Schwartz | Patricia Quinn |
-| Petrushka Patrick | Robert Heller |
-| Pinky | Marcella Dodge |
 | Rae Wilson | Doris Roberts |
 | Red | John Strasberg |
 | Rita Marimba | Maya Kenin |

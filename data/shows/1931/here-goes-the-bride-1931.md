@@ -72,20 +72,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Singer"
-      performer: "Bruce Carrington"
-      person_id: "13139"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Baroness Von Ga Ga"
-      performer: "Charlotte Homann"
-      person_id: "17316"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Flossie"
       performer: "Chick  Andy"
       person_id: "17596"
@@ -205,13 +191,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Singer"
-      performer: "Gordon Clark"
-      person_id: "41256"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Betty Fish"
       performer: "Grace Brinkley"
       person_id: "41419"
@@ -222,13 +201,6 @@ people:
     - character: "Singer"
       performer: "Gus Hyland"
       person_id: "42189"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "June's Attorney"
-      performer: "Harry Holbrook"
-      person_id: "44052"
       billing: null
       start: null
       end: null
@@ -662,7 +634,6 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| Baroness Von Ga Ga | Charlotte Homann |
 | Baroness Von Ga Ga; Show Girl | Charlotte Homann |
 | Betty Fish | Grace Brinkley |
 | Blodgett | Paul McCullough |
@@ -697,7 +668,6 @@ No pre-Broadway engagement recorded.
 | House Detective | Philip Lord |
 | Judge Humphries | Dudley Clements |
 | June Doyle | Victoria Cummings |
-| June's Attorney | Harry Holbrook |
 | June's Maid | Norma Taylor |
 | Roddy Trotwood | Eric Blore |
 | Roger Loring | John Gallaudet |
@@ -710,14 +680,12 @@ No pre-Broadway engagement recorded.
 | Show Girl | La Verne Barker |
 | Show Girl | Loretta Goss |
 | Show Girl | Marion Glass |
-| Singer | Bruce Carrington |
 | Singer | Dick Neeley |
 | Singer | Edwin Drake |
 | Singer | Frank King |
 | Singer | Fred Barry |
 | Singer | George Lamb |
 | Singer | George O'Brien |
-| Singer | Gordon Clark |
 | Singer | Gus Hyland |
 | Sparker; June's Attorney | Harry Holbrook |
 | Tarkington | Joseph Spree |

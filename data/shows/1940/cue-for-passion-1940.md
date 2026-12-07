@@ -156,13 +156,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Photographer"
-      performer: "Leonard Keith"
-      person_id: "66400"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ilsa Keppler"
       performer: "Lili Valenty"
       person_id: "67228"
@@ -430,7 +423,6 @@ No pre-Broadway engagement recorded.
 | Medical Examiner | Russell Morrison |
 | Mr. Clark | Guy J Sampsel |
 | Paul Albert Keppler | Oscar Karlweis |
-| Photographer | Leonard Keith |
 | Photographer | Philip Faversham |
 | Photographer; Waiter | Leonard Keith |
 | Reporter | Ellen Love |

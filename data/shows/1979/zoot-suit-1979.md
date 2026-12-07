@@ -72,13 +72,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Sailor"
-      performer: "Dennis Stewart"
-      person_id: "23084"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "El Pachuco"
       performer: "Edward James Olmos"
       person_id: "28020"
@@ -124,13 +117,6 @@ people:
     - character: "Manchuka"
       performer: "Kim Miyori"
       person_id: "63809"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Newsboy"
-      performer: "Lee Mathis"
-      person_id: "65668"
       billing: null
       start: null
       end: null
@@ -184,20 +170,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Bailiff"
-      performer: "Raymond Barry"
-      person_id: "91667"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Hobo"
-      performer: "Richard Jay Alexander"
-      person_id: "92855"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Lupe Reyna"
       performer: "Roberta Delgado Esparza"
       person_id: "95048"
@@ -215,13 +187,6 @@ people:
     - character: "Rudy Reyna"
       performer: "Tony Plana"
       person_id: "105947"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Guard"
-      performer: "Vincent Duke Milana"
-      person_id: "107417"
       billing: null
       start: null
       end: null
@@ -678,7 +643,6 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Alice Bloomfield | Karen Hensel |
-| Bailiff | Raymond Barry |
 | Bailiff; Sailor; Sergeant Smith | Raymond Barry |
 | Bertha Villareal | Angela Moya |
 | Blondie | Helena Andreyko |
@@ -690,23 +654,19 @@ No pre-Broadway engagement recorded.
 | Elena Torres | Julie Carmen |
 | Enrique Reyna | Abel Franco |
 | George Shearer | Charles Aidman |
-| Guard | Vincent Duke Milana |
 | Guard; Judge F. W. Charles; Lieutenant Edwards | Vincent Duke Milana |
 | Guera | Gela Jacobson |
 | Henry Reyna | Daniel Valdez |
 | Hoba | Michele Mais |
-| Hobo | Richard Jay Alexander |
 | Hobo; Marine | Richard Jay Alexander |
 | Joey Castro | Mike Gomez |
 | Little Blue | Darlene Bryan |
 | Lupe Reyna | Roberta Delgado Esparza |
 | Manchuka | Kim Miyori |
-| Newsboy | Lee Mathis |
 | Newsboy; Ragman; Sailor | Lee Mathis |
 | Press | Arthur Hammer |
 | Rafas | Miguel Delgado |
 | Rudy Reyna | Tony Plana |
-| Sailor | Dennis Stewart |
 | Smiley Torres | Geno Silva |
 | Tommy Roberts | Paul Mace |
 | Zooter | Lewis Whitlock |

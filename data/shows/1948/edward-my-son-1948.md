@@ -51,13 +51,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Burton"
-      performer: "Godfrey Kenton"
-      person_id: "41191"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Larry Parker"
       performer: "Ian Hunter"
       person_id: "47924"
@@ -103,13 +96,6 @@ people:
     - character: "Harry Soames"
       performer: "Torin Thatcher"
       person_id: "106014"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Cunningham"
-      performer: "Waldo Sturrey"
-      person_id: "108787"
       billing: null
       start: null
       end: null
@@ -318,9 +304,7 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Arnold Holt | Robert Morley |
 | Betty Fowler | Patricia Hicks |
-| Burton | Godfrey Kenton |
 | Burton; Ellerby | Godfrey Kenton |
-| Cunningham | Waldo Sturrey |
 | Cunningham; Summers | Waldo Sturrey |
 | Dr. Waxman | Dayton Lummis |
 | Eileen Perry | Leueen MacGrath |

@@ -31,51 +31,9 @@ venues:
   tours: []
 people:
   cast:
-    - character: "\"Shoes\" Performer"
-      performer: "Alice Pearce"
-      person_id: "3422"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "At the Automat"
-      performer: "Ann Paige"
-      person_id: "5381"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Performer"
       performer: "Ann Robinson"
       person_id: "5398"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "At the Automat"
-      performer: "Bernard West"
-      person_id: "9710"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "\"Well, Well!\" Performer"
-      performer: "Blanche Fellows"
-      person_id: "11773"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "The Girl in \"Yes, Sir, I've Made A Date\""
-      performer: "Diane Davis"
-      person_id: "23361"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "The Showgirl"
-      performer: "Doris Dowling"
-      person_id: "24659"
       billing: null
       start: null
       end: null
@@ -94,37 +52,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "\"Well, Well!\" Performer"
-      performer: "Hie Thompson"
-      person_id: "46942"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "The Dancer in \"Opening\""
-      performer: "Ilsa Kevin"
-      person_id: "48157"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Performer"
       performer: "Irwin Corey"
       person_id: "48826"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "The Singer"
-      performer: "John Lund"
-      person_id: "58008"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "The Donkey"
-      performer: "Kent Edwards"
-      person_id: "63522"
       billing: null
       start: null
       end: null
@@ -136,44 +66,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "\"We'll Swing It Through!\" Performer"
-      performer: "Leonard Sillman"
-      person_id: "66451"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Marie"
-      performer: "Marie Lund"
-      person_id: "73587"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Mr. Jones"
-      performer: "Mervyn Nelson"
-      person_id: "78319"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "The Girl's Parent"
-      performer: "Ralph Lewis"
-      person_id: "91109"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Performer"
       performer: "Robert Weil"
       person_id: "94978"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Intern"
-      performer: "Tony Farrar"
-      person_id: "105885"
       billing: null
       start: null
       end: null
@@ -530,27 +425,12 @@ No pre-Broadway engagement recorded.
 | "Finale" Performer; "Shoes" Performer; "We'll Swing It Through!" Performer; "Well, Well!" Performer; At the Copacabana; Barber; Bolingbroke; Dr. Clystra; Ed; Physical Instructor; The Girl's Parent; The Man; The Singer | Ralph Lewis |
 | "Finale" Performer; "Shoes" Performer; "We'll Swing It Through!" Performer; "Well, Well!" Performer; Dowager; Drunken Woman; Marie; Miss Cue; Receptionist; Scoggins; The Boy's Parent; Typist | Marie Lund |
 | "Finale" Performer; "Shoes" Performer; "We'll Swing It Through!" Performer; "Well, Well!" Performer; Showgirl; The Showgirl | Doris Dowling |
-| "Shoes" Performer | Alice Pearce |
-| "We'll Swing It Through!" Performer | Leonard Sillman |
-| "Well, Well!" Performer | Blanche Fellows |
-| "Well, Well!" Performer | Hie Thompson |
-| At the Automat | Ann Paige |
-| At the Automat | Bernard West |
-| Intern | Tony Farrar |
-| Marie | Marie Lund |
-| Mr. Jones | Mervyn Nelson |
 | Performer | Dorothy Dennis |
 | Performer | Evelyn Brooks |
 | Performer | Irwin Corey |
 | Performer | Ann Robinson |
 | Performer | Laura Deane Dutton |
 | Performer | Robert Weil |
-| The Dancer in "Opening" | Ilsa Kevin |
-| The Donkey | Kent Edwards |
-| The Girl in "Yes, Sir, I've Made A Date" | Diane Davis |
-| The Girl's Parent | Ralph Lewis |
-| The Showgirl | Doris Dowling |
-| The Singer | John Lund |
 
 Roles are alphabetical; the source does not preserve billing order.
 

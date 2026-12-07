@@ -86,13 +86,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Unnamed role"
-      performer: "Luis Alberni"
-      person_id: "70117"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Jacob Herrington"
       performer: "Wyrley Birch"
       person_id: "112177"
@@ -256,7 +249,6 @@ No pre-Broadway engagement recorded.
 | Philip Barty | Gerald Oliver Smith |
 | Señor Leon Peroda | Luis Alberni |
 | T'mala | Helen Chandler |
-| Unnamed role | Luis Alberni |
 
 Roles are alphabetical; the source does not preserve billing order.
 

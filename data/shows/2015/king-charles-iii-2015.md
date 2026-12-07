@@ -72,13 +72,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Sarah"
-      performer: "Sally Scott"
-      person_id: "97981"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Jess"
       performer: "Tafline Steen"
       person_id: "102932"
@@ -807,7 +800,6 @@ No pre-Broadway engagement recorded.
 | Protester | Peter Bradbury |
 | Protester; Attendant | Lucas Hall |
 | Protester; Attendant | Rachel Spencer Hewitt |
-| Sarah | Sally Scott |
 | Sarah; Ghost; TV Producer | Sally Scott |
 | Spencer | Nyasha Hatendi |
 | William | Oliver Chris |

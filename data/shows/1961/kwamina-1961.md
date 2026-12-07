@@ -107,13 +107,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Policeman"
-      performer: "Edward Thomas"
-      person_id: "28339"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Eve"
       performer: "Elizabeth Hubbard"
       person_id: "29614"
@@ -233,13 +226,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Mammy Trader"
-      performer: "Lillian Hayman"
-      person_id: "67406"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Dancer"
       performer: "Louis Johnson"
       person_id: "69140"
@@ -348,20 +334,6 @@ people:
     - character: "Ako"
       performer: "Robert Guillaume"
       person_id: "94181"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Policeman"
-      performer: "Ronald Platts"
-      person_id: "95793"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Singer"
-      performer: "Rosalie Maxwell"
-      person_id: "95953"
       billing: null
       start: null
       end: null
@@ -924,13 +896,10 @@ No pre-Broadway engagement recorded.
 | Fonga | Myrna White |
 | Kojo | Ainsley Sigmond |
 | Kwamina (Peter) | Terry Carter |
-| Mammy Trader | Lillian Hayman |
 | Mammy Trader; Singer | Lillian Hayman |
 | Naii | Ethel Ayler |
 | Nana Mwalla | Rex Ingram |
 | Obitsebi | Brock Peters |
-| Policeman | Edward Thomas |
-| Policeman | Ronald Platts |
 | Singer | Victoria Harrison |
 | Singer | Wanza L King |
 | Singer | Clark Morgan |
@@ -947,7 +916,6 @@ No pre-Broadway engagement recorded.
 | Singer | Arthur Wright |
 | Singer | Mary Louise |
 | Singer | Rawn Spearman |
-| Singer | Rosalie Maxwell |
 | Singer | Scott Gibson |
 
 Roles are alphabetical; the source does not preserve billing order.

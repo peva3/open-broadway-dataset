@@ -101,22 +101,8 @@ people:
       end: null
       note: null
     - character: "Singer"
-      performer: "Gene Hollmann"
-      person_id: "37961"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Singer"
       performer: "Gloria Van Dorpe"
       person_id: "41152"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Porter"
-      performer: "Henry Hamilton"
-      person_id: "46168"
       billing: null
       start: null
       end: null
@@ -240,23 +226,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Singer"
-      performer: "Oran Osburn"
-      person_id: "86105"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Dancer"
       performer: "Patty Karkalits"
       person_id: "87396"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Conductor"
-      performer: "Paul Ukena"
-      person_id: "88055"
       billing: null
       start: null
       end: null
@@ -582,7 +554,6 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Alick Wylie | Bramwell Fletcher |
-| Conductor | Paul Ukena |
 | Conductor; Singer | Paul Ukena |
 | Dancer | Sura Gesben |
 | Dancer | Bob St Clair |
@@ -608,11 +579,9 @@ No pre-Broadway engagement recorded.
 | Maggie Wylie [in ballet] | Alicia Krug |
 | Maggie Wylie in ballet | Alicia Krug |
 | Mrs. MacLaughlin | Jenny Lou Law |
-| Porter | Henry Hamilton |
 | Porter; Professor Dubois; Singer | Henry Hamilton |
 | Porter; Singer | Oran Osburn |
 | Porter; Singer; Williams | Gene Hollmann |
-| Singer | Gene Hollmann |
 | Singer | Gloria Van Dorpe |
 | Singer | James E McCracken |
 | Singer | James McCracken |
@@ -620,7 +589,6 @@ No pre-Broadway engagement recorded.
 | Singer | Joanne Spiller |
 | Singer | John Ford |
 | Singer | Marion Lauer |
-| Singer | Oran Osburn |
 | Singer | Robert Busch |
 | Sybil Tenterdon | Celia Lipton |
 | Sybil Tenterdon in ballet | Kathryn Lee |

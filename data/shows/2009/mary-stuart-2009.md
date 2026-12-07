@@ -100,13 +100,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Count Aubespine"
-      performer: "Michael Rudko"
-      person_id: "79133"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Hanna Kennedy"
       performer: "Monique Fowler"
       person_id: "81675"
@@ -940,7 +933,6 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| Count Aubespine | Michael Rudko |
 | Count Aubespine; Melvil | Michael Rudko |
 | Courtier, Officer and other roles | Tony Carlin |
 | Courtier, Officer and other roles | Guy Paul |

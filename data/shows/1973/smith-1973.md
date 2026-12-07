@@ -30,27 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Performer"
-      performer: "Bonnie Walker"
-      person_id: "12453"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "David Vosburgh"
-      person_id: "22386"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Don Murray"
-      person_id: "24052"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Chief Punitana"
       performer: "Guy Spaull"
       person_id: "42378"
@@ -68,27 +47,6 @@ people:
     - character: "Ed Baggett"
       performer: "Mort Marshall"
       person_id: "81903"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Nicholas Dante"
-      person_id: "84553"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Sydney Jones"
-      performer: "Patricia Garland"
-      person_id: "86987"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Renee Baughman"
-      person_id: "92175"
       billing: null
       start: null
       end: null
@@ -508,15 +466,9 @@ No pre-Broadway engagement recorded.
 | Irish Maid; Mrs. Smith | Carol Morley |
 | Jacques the Frenchman | Michael Tartel |
 | Melody Hazleton | Virginia Sandifur |
-| Performer | Bonnie Walker |
-| Performer | David Vosburgh |
-| Performer | Don Murray |
-| Performer | Nicholas Dante |
-| Performer | Renee Baughman |
 | Ralph | Lou Criscuolo |
 | Ralph | Louis Criscuolo |
 | Sinclair Firestone | Ted Thurston |
-| Sydney Jones | Patricia Garland |
 | Walter Smith | Don Murray |
 
 Roles are alphabetical; the source does not preserve billing order.

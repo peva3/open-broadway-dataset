@@ -107,13 +107,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Bob Burkhardt"
-      person_id: "11949"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Pierre"
       performer: "Bob Neukum"
       person_id: "12105"
@@ -157,36 +150,8 @@ people:
       end: null
       note: null
     - character: "Ensemble/Other Roles"
-      performer: "Cholly Atkins"
-      person_id: "17656"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Crandall Diehl"
-      person_id: "20013"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Singer"
-      performer: "Curt Stafford"
-      person_id: "20120"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
       performer: "David Vogel"
       person_id: "22384"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "George"
-      performer: "Eddie Weston"
-      person_id: "26832"
       billing: null
       start: null
       end: null
@@ -219,13 +184,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Fran Keegan"
-      person_id: "34490"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Josephus Gage"
       performer: "George S Irving"
       person_id: "39347"
@@ -236,20 +194,6 @@ people:
     - character: "Dancer"
       performer: "Helen Wood"
       person_id: "45709"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Singer"
-      performer: "Hope Zee"
-      person_id: "47261"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Louis Lemanteur"
-      performer: "Howard Morris"
-      person_id: "47490"
       billing: null
       start: null
       end: null
@@ -268,13 +212,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "A Steward"
-      performer: "Jerry Craig"
-      person_id: "54907"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble/Other Roles"
       performer: "Joan Coburn"
       person_id: "55867"
@@ -289,13 +226,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Zizi"
-      performer: "Judy Sinclair"
-      person_id: "60815"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble/Other Roles"
       performer: "Standish"
       person_id: "61539"
@@ -304,22 +234,8 @@ people:
       end: null
       note: null
     - character: "Ensemble/Other Roles"
-      performer: "Kazimir Kokic"
-      person_id: "62924"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
       performer: "Lucille Udovick"
       person_id: "69962"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Show Girl"
-      performer: "Marjorie Winters"
-      person_id: "74523"
       billing: null
       start: null
       end: null
@@ -338,23 +254,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Dancer"
-      performer: "Nicole France"
-      person_id: "84777"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble/Other Roles"
       performer: "Norma Thornton"
       person_id: "85342"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Pat Donohue"
-      person_id: "86787"
       billing: null
       start: null
       end: null
@@ -369,20 +271,6 @@ people:
     - character: "Dancer"
       performer: "Pauline Goddard"
       person_id: "88257"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Peter Birch"
-      person_id: "89028"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dancer"
-      performer: "Peter Holmes"
-      person_id: "89228"
       billing: null
       start: null
       end: null
@@ -422,37 +310,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Dancer"
-      performer: "Robert Cooper"
-      person_id: "93909"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Deck Steward"
-      performer: "Shelton Lewis"
-      person_id: "99743"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble/Other Roles"
       performer: "Suzanne Ames"
       person_id: "102297"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Singer"
-      performer: "William Diehl"
-      person_id: "110498"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "William Krach"
-      person_id: "111012"
       billing: null
       start: null
       end: null
@@ -1448,7 +1308,6 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | A Flower Girl; Dancing Ensemble | Nicole France |
-| A Steward | Jerry Craig |
 | A Steward; Singing Ensemble | Jerry Craig |
 | An Olympic; Singing Ensemble | Curt Stafford |
 | As Himself | Cholly Atkins |
@@ -1462,13 +1321,10 @@ No pre-Broadway engagement recorded.
 | Dancer | Helen Wood |
 | Dancer | Aristide J Ginoulias |
 | Dancer | Mary Martinet |
-| Dancer | Nicole France |
 | Dancer | Patty Ann Jackson |
 | Dancer | Pauline Goddard |
-| Dancer | Peter Holmes |
 | Dancer | Prue Ward |
 | Dancer | Rex Cooper |
-| Dancer | Robert Cooper |
 | Dancing Ensemble | Suzanne Ames |
 | Dancing Ensemble | Bill Bradley |
 | Dancing Ensemble | Caren Preiss |
@@ -1490,7 +1346,6 @@ No pre-Broadway engagement recorded.
 | Dancing Ensemble; George | Eddie Weston |
 | Dancing Ensemble; Leon, a valet | Peter Holmes |
 | Dancing Ensemble; Maitre d'Hotel | Crandall Diehl |
-| Deck Steward | Shelton Lewis |
 | Deck Steward; Singing Ensemble | Bob Burkhardt |
 | Deck Steward; Singing Ensemble | Shelton Lewis |
 | Deck Walker; Show Girl | Fran Keegan |
@@ -1499,27 +1354,18 @@ No pre-Broadway engagement recorded.
 | Ensemble/Other Roles | Suzanne Ames |
 | Ensemble/Other Roles | Beverly Jane Weston |
 | Ensemble/Other Roles | Bill Bradley |
-| Ensemble/Other Roles | William Krach |
-| Ensemble/Other Roles | Bob Burkhardt |
 | Ensemble/Other Roles | Candy Montgomery |
 | Ensemble/Other Roles | Caren Preiss |
-| Ensemble/Other Roles | Cholly Atkins |
-| Ensemble/Other Roles | Crandall Diehl |
 | Ensemble/Other Roles | David Vogel |
 | Ensemble/Other Roles | Evelyn Taylor |
-| Ensemble/Other Roles | Fran Keegan |
 | Ensemble/Other Roles | Angela Castle |
 | Ensemble/Other Roles | Joan Coburn |
 | Ensemble/Other Roles | John Laverty |
 | Ensemble/Other Roles | Standish |
-| Ensemble/Other Roles | Kazimir Kokic |
 | Ensemble/Other Roles | Lucille Udovick |
 | Ensemble/Other Roles | Norma Thornton |
-| Ensemble/Other Roles | Pat Donohue |
-| Ensemble/Other Roles | Peter Birch |
 | Ensemble/Other Roles | Polly Ward |
 | Fifi; Singing Ensemble | Hope Zee |
-| George | Eddie Weston |
 | Gloria Stark | Anita Alvarez |
 | Gus Esmond | Jack McCauley |
 | Gus Esmond | John McCauley |
@@ -1529,7 +1375,6 @@ No pre-Broadway engagement recorded.
 | Lady Phyllis Beekman | Reta Shaw |
 | Lorelei Lee | Bibi Osterwald |
 | Lorelei Lee | Carol Channing |
-| Louis Lemanteur | Howard Morris |
 | Louis Lemanteur, his son | Howard Morris |
 | Mr. Esmond, Sr. | Irving Mitchell |
 | Mrs. Ella Spofford | Alice Pearce |
@@ -1539,13 +1384,9 @@ No pre-Broadway engagement recorded.
 | Robert Lemanteur | Mort Marshall |
 | Show Girl | Anna Rita Duffy |
 | Show Girl | Annette Kohl |
-| Show Girl | Marjorie Winters |
 | Show Girl; Sun Bather | Marjorie Winters |
 | Show Girl; Sun Bather | Pat Donohue |
-| Singer | William Diehl |
-| Singer | Curt Stafford |
 | Singer | Ellen McCown |
-| Singer | Hope Zee |
 | Singing Ensemble | Beverly Weston |
 | Singing Ensemble | Candy Montgomery |
 | Singing Ensemble | David Vogel |
@@ -1557,7 +1398,6 @@ No pre-Broadway engagement recorded.
 | Singing Ensemble; Zizi | Judy Sinclair |
 | Sir Francis Beekman | Rex Evans |
 | Unnamed role | Shirl Conway |
-| Zizi | Judy Sinclair |
 
 Roles are alphabetical; the source does not preserve billing order.
 

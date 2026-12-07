@@ -30,41 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Performer"
-      performer: "Gertrude Berg"
-      person_id: "40171"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Howard Da Silva"
-      person_id: "47388"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Ron Leibman"
-      person_id: "95642"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Sylvia Mann"
-      person_id: "102687"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Tresa Hughes"
-      person_id: "106122"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Robert Wolfe"
       performer: "Michael Baseleon"
       person_id: "78452"
@@ -351,11 +316,6 @@ No pre-Broadway engagement recorded.
 | Mr. Schlinger | Carl Don |
 | Mrs. Schlinger | Martha Greenhouse |
 | Paul Hirsch | Howard Da Silva |
-| Performer | Sylvia Mann |
-| Performer | Tresa Hughes |
-| Performer | Gertrude Berg |
-| Performer | Howard Da Silva |
-| Performer | Ron Leibman |
 | Peter Nemo | Ron Leibman |
 | Robert Wolfe | Michael Baseleon |
 | Sophie | Mimi Randolph |

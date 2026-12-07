@@ -37,13 +37,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble"
-      performer: "Adinah Alexander"
-      person_id: "1096"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Holly"
       performer: "Amy Spanger"
       person_id: "4439"
@@ -73,20 +66,6 @@ people:
       end: null
       note: null
     - character: "Ensemble"
-      performer: "Christina Sivrich"
-      person_id: "17878"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "David Josefsberg"
-      person_id: "21896"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
       performer: "Eric LaJuan Summers"
       person_id: "31186"
       billing: null
@@ -96,13 +75,6 @@ people:
     - character: "Linda"
       performer: "Felicia Finley"
       person_id: "33581"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "J Elaine Marcos"
-      person_id: "49394"
       billing: null
       start: null
       end: null
@@ -145,13 +117,6 @@ people:
     - character: "Sammy"
       performer: "Matthew Saldivar"
       person_id: "76764"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Matthew Stocke"
-      person_id: "76780"
       billing: null
       start: null
       end: null
@@ -201,13 +166,6 @@ people:
     - character: "Robbie Hart"
       performer: "Stephen Lynch"
       person_id: "101328"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "T+Oliver Reid"
-      person_id: "102823"
       billing: null
       start: null
       end: null
@@ -1508,16 +1466,10 @@ No pre-Broadway engagement recorded.
 | Angie; Ensemble | Adinah Alexander |
 | David; Ensemble | David Josefsberg |
 | Ensemble | Spencer Liff |
-| Ensemble | T+Oliver Reid |
-| Ensemble | Adinah Alexander |
-| Ensemble | Christina Sivrich |
-| Ensemble | David Josefsberg |
 | Ensemble | Eric LaJuan Summers |
-| Ensemble | J Elaine Marcos |
 | Ensemble | Ashley Amber |
 | Ensemble | Ashley Amber Haase |
 | Ensemble | Matt Allen |
-| Ensemble | Matthew Stocke |
 | Ensemble | Nicolette Hart |
 | George | Kevin Cahoon |
 | Glen Guglia | Richard H Blake |

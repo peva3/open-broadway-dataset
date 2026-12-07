@@ -45,13 +45,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Treasurer"
-      performer: "Jerry Mayer"
-      person_id: "54985"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Greenbaum"
       performer: "Jesse Garnee"
       person_id: "55104"
@@ -73,13 +66,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Wilkinson"
-      performer: "Paul Binotto"
-      person_id: "87462"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Harry Tinker"
       performer: "Ralph Bruneau"
       person_id: "91019"
@@ -97,13 +83,6 @@ people:
     - character: "Deborah Da Costa"
       performer: "Sophie Schwab"
       person_id: "100627"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "President"
-      performer: "Thomas Lee Sinclair"
-      person_id: "104604"
       billing: null
       start: null
       end: null
@@ -503,11 +482,8 @@ No pre-Broadway engagement recorded.
 | Harry Tinker the tin smith | Ralph Bruneau |
 | Housekeeper; Sadie the fish peddler | Angelina Réaux |
 | Isaac | Ed Dixon |
-| President | Thomas Lee Sinclair |
 | President; Rodriguez | Thomas Lee Sinclair |
 | Sadie/Housekeeper | Angelina Réaux |
-| Treasurer | Jerry Mayer |
-| Wilkinson | Paul Binotto |
 
 Roles are alphabetical; the source does not preserve billing order.
 

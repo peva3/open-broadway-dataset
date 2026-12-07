@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Performer"
-      performer: "Hiram Sherman"
-      person_id: "47087"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Berkowitz"
       performer: "George Barter"
       person_id: "pbp-georgebarter"
@@ -180,13 +173,6 @@ people:
     - character: "Mugglethorp"
       performer: "Orson Welles"
       person_id: "86176"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Edgerton Paul"
-      person_id: "26970"
       billing: null
       start: null
       end: null
@@ -846,14 +832,12 @@ No pre-Broadway engagement recorded.
 | Joseph | Harry McKee |
 | Mugglethorp | Orson Welles |
 | Myrtle Mugglethorp | Virginia Welles |
-| Performer | Hiram Sherman |
 | Queeper | Dana Stevens |
 | Raguso | Enrico Cellini |
 | Second Footman | J Headley |
 | The Countess | Sarah Burton |
 | Tillie | Arlene Francis |
 | Uncle Adolphe | Donald MacMillan |
-| Unnamed role | Edgerton Paul |
 
 Roles are alphabetical; the source does not preserve billing order.
 

@@ -37,30 +37,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Lena"
-      performer: "Alice Brooks"
-      person_id: "3174"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Marjorie Howard"
-      performer: "Allace Carroll"
-      person_id: "3647"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "John Andrews"
       performer: "Alvin Dexter"
       person_id: "4093"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dean Walker"
-      performer: "Charles Esdale"
-      person_id: "16258"
       billing: null
       start: null
       end: null
@@ -86,20 +65,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Fenning"
-      performer: "David Kerman"
-      person_id: "21912"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Max"
-      performer: "David Lesan"
-      person_id: "21985"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Flynn"
       performer: "Donald A Black"
       person_id: "24158"
@@ -107,23 +72,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Charlie Wilcox"
-      performer: "Earl Ford"
-      person_id: "26378"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Jo Owens"
       performer: "Ethel Intropidi"
       person_id: "32077"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Bill Prentice"
-      performer: "Frank Tweddell"
-      person_id: "36030"
       billing: null
       start: null
       end: null
@@ -156,23 +107,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Dr. Carl Kelsey"
-      performer: "John Brown"
-      person_id: "56976"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "The Messenger"
       performer: "Jules Garfield"
       person_id: "60861"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "The Blues Singer"
-      performer: "Mara Tartar"
-      person_id: "71961"
       billing: null
       start: null
       end: null
@@ -462,17 +399,12 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Attorney Gordon; Bill Prentice; Krauss | Frank Tweddell |
 | Biff Morris; Flynn | Donald Black |
-| Bill Prentice | Frank Tweddell |
 | Bishop Parkes | Thomas Coffin Cooke |
 | Bob Peters; The Messenger | John Garfield |
-| Charlie Wilcox | Earl Ford |
 | Charlie Wilcox; Ryan | Earl Ford |
 | Company Guard | Paul Stein |
-| Dean Walker | Charles Esdale |
 | Dean Walker; The Judge | Charles Esdale |
-| Dr. Carl Kelsey | John Brown |
 | Dr. Carl Kelsey; Primo; The District Attorney | John Brown |
-| Fenning | David Kerman |
 | Fenning; Radio Announcer | David Kerman |
 | Flynn | Donald A Black |
 | Fred Miller | Clem Wilenchick |
@@ -484,11 +416,8 @@ No pre-Broadway engagement recorded.
 | John Andrews | Alven Dexter |
 | John Andrews | Alvin Dexter |
 | Laurie Owens | Hilda Reis |
-| Lena | Alice Brooks |
 | Lena; Miss Ellen Bancroft | Alice Brooks |
-| Marjorie Howard | Allace Carroll |
 | Marjorie Howard; Mary Bonner | Allace Carroll |
-| Max | David Lesan |
 | Max; Mike; The Cop | David Lesan |
 | Mike; The Blues Singer | Mara Tartar |
 | Peter Owens | Maurice Wells |
@@ -497,7 +426,6 @@ No pre-Broadway engagement recorded.
 | Rose | Millicent Green |
 | Speed | Charles Thompson |
 | Stephen Hamill | David Gray |
-| The Blues Singer | Mara Tartar |
 | The Guard | Abner Biberman |
 | The Messenger | Jules Garfield |
 | Walter McCracken | John Boruff |

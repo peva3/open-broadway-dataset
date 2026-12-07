@@ -37,13 +37,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble"
-      performer: "Andrea Dotto"
-      person_id: "4574"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Performer"
       performer: "Andrew Leggieri"
       person_id: "4746"
@@ -75,13 +68,6 @@ people:
     - character: "Donny Novitski"
       performer: "Corey Cott"
       person_id: "19743"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Drew McVety"
-      person_id: "25827"
       billing: null
       start: null
       end: null
@@ -122,22 +108,8 @@ people:
       end: null
       note: null
     - character: "Ensemble"
-      performer: "Jonathan Shew"
-      person_id: "59198"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
       performer: "Keven Quillon"
       person_id: "63578"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Kevyn Morrow"
-      person_id: "63734"
       billing: null
       start: null
       end: null
@@ -156,23 +128,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble"
-      performer: "Mary Callanan"
-      person_id: "75645"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Performer"
       performer: "Matt Cusack"
       person_id: "76565"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Max Clayton"
-      person_id: "77310"
       billing: null
       start: null
       end: null
@@ -184,30 +142,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble"
-      performer: "Morgan Marcell"
-      person_id: "81804"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Performer"
       performer: "Patrick Connaghan"
       person_id: "87161"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Ryan Kasprzak"
-      person_id: "97537"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Ryan VanDenBoom"
-      person_id: "97568"
       billing: null
       start: null
       end: null
@@ -1502,18 +1439,9 @@ No pre-Broadway engagement recorded.
 | Davy Zlatic | Brandon J Ellis |
 | Donny Novitski | Corey Cott |
 | Drums | Joe Carroll |
-| Ensemble | Drew McVety |
 | Ensemble | Erica Mansfield |
-| Ensemble | Andrea Dotto |
 | Ensemble | Jaime Verazin |
-| Ensemble | Jonathan Shew |
 | Ensemble | Keven Quillon |
-| Ensemble | Kevyn Morrow |
-| Ensemble | Mary Callanan |
-| Ensemble | Max Clayton |
-| Ensemble | Morgan Marcell |
-| Ensemble | Ryan Kasprzak |
-| Ensemble | Ryan VanDenBoom |
 | Entertainment Director; Ensemble | Morgan Marcell |
 | Jean Ann Ryan; Production Assistant; Ensemble | Mary Callanan |
 | Jimmy Campbell | James Nathan Hopkins |

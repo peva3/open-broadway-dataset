@@ -44,13 +44,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Cossack"
-      performer: "Charles McClelland"
-      person_id: "16717"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Toby Van Buren"
       performer: "Claire Trevor"
       person_id: "18419"
@@ -219,13 +212,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Unnamed role"
-      performer: "Charles McClelland"
-      person_id: "16717"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Cossack; Police Sergeant"
       performer: "Charles McClelland"
       person_id: "16717"
@@ -377,7 +363,6 @@ No pre-Broadway engagement recorded.
 | Benny | Jack Stone |
 | Cap O'Rorke | Horace Cooper |
 | Charlie Shaw | Arthur R Vinton |
-| Cossack | Charles McClelland |
 | Cossack; Police Sergeant | Charles McClelland |
 | Doggy | John S Irwin |
 | Herman Lefkowitz | Joseph Kleema |
@@ -393,7 +378,6 @@ No pre-Broadway engagement recorded.
 | Slim Scanlon | S Henry Norell |
 | Toby Van Buren | Claire Trevor |
 | Unnamed role | William Balfour |
-| Unnamed role | Charles McClelland |
 | Unnamed role | Clyde Veaux |
 | Unnamed role | Curtis Karpe |
 | Unnamed role | Edwin Redding |

@@ -30,41 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Performer"
-      performer: "Arlene Golonka"
-      person_id: "6572"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Art Lund"
-      person_id: "6788"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Bob Cummings"
-      person_id: "11968"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Lois Nettleton"
-      person_id: "68366"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Rosalind Cash"
-      person_id: "95972"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Mrs. Galbraith"
       performer: "Molly Ardrey"
       person_id: "pbp-mollyardrey"
@@ -340,11 +305,6 @@ No pre-Broadway engagement recorded.
 | Mrs. Maggie Stevens | Arlene Golonka |
 | Mrs. Peters | Arlene Walker |
 | Nurse | Linn Mason |
-| Performer | Bob Cummings |
-| Performer | Arlene Golonka |
-| Performer | Art Lund |
-| Performer | Lois Nettleton |
-| Performer | Rosalind Cash |
 | Robert Stevens | Bob Cummings |
 | Roy Bailey | Art Lund |
 

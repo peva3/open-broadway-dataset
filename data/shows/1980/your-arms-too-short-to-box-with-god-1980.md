@@ -30,20 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Swing Dancer"
-      performer: "Adrian Bailey"
-      person_id: "1153"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Cleavant Derricks"
-      person_id: "18944"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Performer"
       performer: "Dwayne Phelps"
       person_id: "25963"
@@ -87,13 +73,6 @@ people:
       end: null
       note: null
     - character: "Performer"
-      performer: "Julius Richard Brown"
-      person_id: "61354"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
       performer: "Kiki Shepard"
       person_id: "63769"
       billing: null
@@ -110,13 +89,6 @@ people:
     - character: "Performer"
       performer: "Linda E Young"
       person_id: "67737"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Swing Dancer"
-      performer: "Linda James"
-      person_id: "67770"
       billing: null
       start: null
       end: null
@@ -709,7 +681,6 @@ No pre-Broadway engagement recorded.
 | [Alternate] | Cleavant Derricks |
 | [Alternate] | Julius Richard Brown |
 | Performer | William-Keebler Hardy Jr. |
-| Performer | Cleavant Derricks |
 | Performer | Dwayne Phelps |
 | Performer | Elijah Gill |
 | Performer | Faruma S Williams |
@@ -718,7 +689,6 @@ No pre-Broadway engagement recorded.
 | Performer | Jamil K Garland |
 | Performer | Jennifer Holliday |
 | Performer | Jennifer Yvette Holliday |
-| Performer | Julius Richard Brown |
 | Performer | Kiki Shepard |
 | Performer | Leslie Hardesty Sisson |
 | Performer | Linda E Young |
@@ -731,8 +701,6 @@ No pre-Broadway engagement recorded.
 | Performer | Jai Oscar St. John |
 | Performer; Swing Dancer | Adrian Bailey |
 | Performer; Swing Dancer | Linda James |
-| Swing Dancer | Adrian Bailey |
-| Swing Dancer | Linda James |
 
 Roles are alphabetical; the source does not preserve billing order.
 

@@ -94,20 +94,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Performer"
-      performer: "Frances Baviello"
-      person_id: "34543"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Frank Moulan"
-      person_id: "35793"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble"
       performer: "Frederick Rudin"
       person_id: "37035"
@@ -356,13 +342,6 @@ people:
     - character: "Mabel"
       performer: "Vivian Hart"
       person_id: "108158"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "William Danforth"
-      person_id: "110467"
       billing: null
       start: null
       end: null
@@ -620,9 +599,6 @@ No pre-Broadway engagement recorded.
 | Kate | Nina Dean |
 | Mabel | Vivian Hart |
 | Major General Stanley | Frank Moulan |
-| Performer | William Danforth |
-| Performer | Frances Baviello |
-| Performer | Frank Moulan |
 | Performer | Herbert Waterous |
 | Performer | Margaret Daum |
 | Richard | Herbert Waterous |

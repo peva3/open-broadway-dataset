@@ -30,37 +30,9 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Grandmother"
-      performer: "Alan Muraoka"
-      person_id: "1892"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Old Man"
-      performer: "Alvin Y+F Ing"
-      person_id: "4113"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Reciter"
       performer: "BD Wong"
       person_id: "7990"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "French Admiral"
-      performer: "Daniel Jay Park"
-      person_id: "20958"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Sailor"
-      performer: "Darren Lee"
-      person_id: "21328"
       billing: null
       start: null
       end: null
@@ -72,37 +44,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Observer"
-      performer: "Evan D'Angeles"
-      person_id: "32699"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dutch Admiral"
-      performer: "Francis Jue"
-      person_id: "35027"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Noble"
       performer: "Fred Isozaki"
       person_id: "36466"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Shogun's Wife"
-      performer: "Hazel Anne Raymundo"
-      person_id: "44705"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Lord of the South"
-      performer: "Hoon Lee"
-      person_id: "47216"
       billing: null
       start: null
       end: null
@@ -117,13 +61,6 @@ people:
     - character: "Performer"
       performer: "Kim Varhola"
       person_id: "63828"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Daughter"
-      performer: "Mayumi Omagari"
-      person_id: "77874"
       billing: null
       start: null
       end: null
@@ -163,30 +100,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Samurai Bodyguard"
-      performer: "Scott Watanabe"
-      person_id: "99080"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Sailor"
-      performer: "Telly Leung"
-      person_id: "103383"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Tamate"
       performer: "Yoko Fumoto"
       person_id: "112283"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Son"
-      performer: "Yuka Takara"
-      person_id: "112337"
       billing: null
       start: null
       end: null
@@ -1079,35 +995,23 @@ No pre-Broadway engagement recorded.
 | Commodore Matthew Calbraith Perry; Lord of the South; Merchant; Sailor | Hoon Lee |
 | Councilor; Emperor; Priest | Ming Lee |
 | Councilor; Grandmother | Alan Muraoka |
-| Daughter | Mayumi Omagari |
 | Daughter; Kanagawa Girl | Mayumi Omagari |
-| Dutch Admiral | Francis Jue |
 | Dutch Admiral; Madam | Francis Jue |
 | Emperor Priest | Ming Lee |
 | Fisherman; Older Swordsman; Physician; Russian Admiral; Samurai Bodyguard | Scott Watanabe |
-| French Admiral | Daniel Jay Park |
 | French Admiral; Kanagawa Girl; Priest | Daniel Jay Park |
-| Grandmother | Alan Muraoka |
 | Kanagawa Girl; Shogun's Wife | Hazel Anne Raymundo |
 | Kanagawa Girl; Shogun's Wife's Servant; Son | Yuka Takara |
 | Kayama | Michael K Lee |
 | Lord Abe | Sab Shimono |
-| Lord of the South | Hoon Lee |
 | Manjiro | Paolo Montalban |
 | Noble | Fred Isozaki |
-| Observer | Evan D'Angeles |
-| Old Man | Alvin Y+F Ing |
 | Old Man; Shogun's Mother | Alvin Y+F Ing |
 | Performer | Eric Bondoc |
 | Performer | Kim Varhola |
 | Performer | Rick Edinger |
 | Reciter | BD Wong |
-| Sailor | Telly Leung |
-| Sailor | Darren Lee |
-| Samurai Bodyguard | Scott Watanabe |
 | Samurai; Soothsayer; Storyteller; Thief | Joseph Foronda |
-| Shogun's Wife | Hazel Anne Raymundo |
-| Son | Yuka Takara |
 | Soothsayer | Joseph Anthony Foronda |
 | Tamate | Yoko Fumoto |
 

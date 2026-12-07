@@ -30,58 +30,9 @@ venues:
   tours: []
 people:
   cast:
-    - character: "D. P."
-      performer: "Alice Golembo"
-      person_id: "3283"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Golda Meir"
       performer: "Anne Bancroft"
       person_id: "5773"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "D. P."
-      performer: "Ben Hammer"
-      person_id: "9201"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Clara as Young Girl"
-      performer: "Corinne Neuchateau"
-      person_id: "19778"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "D. P."
-      performer: "David C Jones"
-      person_id: "21581"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Arab"
-      performer: "Eric Booth"
-      person_id: "31118"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Bar-Lev"
-      performer: "Ernest Graves"
-      person_id: "31504"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "D. P."
-      performer: "Frances Chaney"
-      person_id: "34569"
       billing: null
       start: null
       end: null
@@ -93,41 +44,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Morris"
-      performer: "Gerald Hiken"
-      person_id: "39893"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Nahum"
-      performer: "Glenn Scarpelli"
-      person_id: "40995"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "D. P."
-      performer: "Harry Davis"
-      person_id: "43893"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Allon"
-      performer: "James Tolkan"
-      person_id: "52226"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Gideon"
-      performer: "Josh Freund"
-      person_id: "60302"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "D. P."
       performer: "Judy Unger"
       person_id: "60821"
@@ -135,86 +51,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Golda as Child"
-      performer: "Justine Litchman"
-      person_id: "61620"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Grandson"
-      performer: "Michael Brown"
-      person_id: "78494"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "D. P."
-      performer: "Nicholas La Padula"
-      person_id: "84588"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Adolescent Grandson"
-      performer: "Phillip Cates"
-      person_id: "89903"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Clara"
-      performer: "Rebecca Schull"
-      person_id: "91896"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Lior"
-      performer: "Richard Kuss"
-      person_id: "92893"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "D. P."
-      performer: "Robert Levine"
-      person_id: "94416"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ben-Gurion"
-      performer: "Sam Gray"
-      person_id: "98091"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "T.V. Interviewer"
-      performer: "Sam Schacht"
-      person_id: "98192"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Golda Meir"
       performer: "Tresa Hughes"
       person_id: "106122"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Lou"
-      performer: "Vivian Nathan"
-      person_id: "108192"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "D. P."
-      performer: "Zack Matalon"
-      person_id: "112491"
       billing: null
       start: null
       end: null
@@ -667,31 +506,16 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | "Arab" Escort; Bar-Lev; D. P. | Ernest Graves |
 | Adolescent Grandchild; American Girl; Arab Woman; D. P.; Sister | Alice Golembo |
-| Adolescent Grandson | Phillip Cates |
 | Adolescent Grandson; Arab; Army Messenger; D. P.; T.V. Crew | Phillip Cates |
 | Adolescent Grandson; Arab; Body Guard; Cabinet Member; D. P.; T.V. Crew | Eric Booth |
-| Allon | James Tolkan |
 | Allon; D. P.; Menachem | James Tolkan |
 | American; Cabinet Member; D. P.; Father; Lior | Richard Kuss |
-| Arab | Eric Booth |
 | Arab Woman; Clara as Young Girl; D. P. | Corinne Neuchateau |
-| Bar-Lev | Ernest Graves |
 | Bearded Man; British Commandant; Cabinet Member; T.V. Interviewer | Sam Schacht |
-| Ben-Gurion | Sam Gray |
 | Ben-Gurion; D. P.; King Abdullah; Religious Minister | Sam Gray |
 | Cabinet Member; D. P.; Dinitz | Zack Matalon |
-| Clara | Rebecca Schull |
-| Clara as Young Girl | Corinne Neuchateau |
 | Clara; D. P. | Rebecca Schull |
-| D. P. | Zack Matalon |
-| D. P. | David C Jones |
-| D. P. | Alice Golembo |
-| D. P. | Frances Chaney |
-| D. P. | Harry Davis |
 | D. P. | Judy Unger |
-| D. P. | Nicholas La Padula |
-| D. P. | Ben Hammer |
-| D. P. | Robert Levine |
 | D. P.; Dayan | Ben Hammer |
 | D. P.; Elazar | Nicholas La Padula |
 | D. P.; Galili | Harry Davis |
@@ -702,19 +526,11 @@ No pre-Broadway engagement recorded.
 | D. P.; Morris | Gerald Hiken |
 | D. P.; Mother; Sarile | Frances Chaney |
 | Elazar | Gene Gross |
-| Gideon | Josh Freund |
 | Gideon; Modke | Josh Freund |
-| Golda as Child | Justine Litchman |
 | Golda as Child; Ruthie; Sarile as Child | Justine Litchman |
 | Golda Meir | Tresa Hughes |
 | Golda Meir | Anne Bancroft |
-| Grandson | Michael Brown |
-| Lior | Richard Kuss |
-| Lou | Vivian Nathan |
 | Menachem as a Boy; Nahum | Glenn Scarpelli |
-| Morris | Gerald Hiken |
-| Nahum | Glenn Scarpelli |
-| T.V. Interviewer | Sam Schacht |
 
 Roles are alphabetical; the source does not preserve billing order.
 

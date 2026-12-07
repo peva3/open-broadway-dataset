@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Coat Check Girl"
-      performer: "Alma Cuervo"
-      person_id: "3922"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Miss Leighton"
       performer: "Bella Jarrett"
       person_id: "9040"
@@ -51,13 +44,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Fulton"
-      performer: "Bob Harper"
-      person_id: "12019"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "May Daniels"
       performer: "Deborah May"
       person_id: "22701"
@@ -65,37 +51,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Woman"
-      performer: "Elizabeth Kemp"
-      person_id: "29638"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Cigarette Girl"
-      performer: "Ellen March"
-      person_id: "29967"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Electrician"
-      performer: "Eric Uhler"
-      person_id: "31274"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Herman Glogauer"
       performer: "George S Irving"
       person_id: "39347"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Reporter"
-      performer: "Jack Straw"
-      person_id: "50690"
       billing: null
       start: null
       end: null
@@ -114,20 +72,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Miss Fontaine's Maid"
-      performer: "Jill P Rose"
-      person_id: "55401"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Jolson"
-      performer: "Jim Shankman"
-      person_id: "55555"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "George Lewis"
       performer: "John Lithgow"
       person_id: "57989"
@@ -138,20 +82,6 @@ people:
     - character: "Susan Walker"
       performer: "Julia Duffy"
       person_id: "60939"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ernest"
-      performer: "Keith Perry"
-      person_id: "63011"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Miss Leigh's Chauffer"
-      performer: "Lance Davis"
-      person_id: "64554"
       billing: null
       start: null
       end: null
@@ -177,27 +107,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Biographer"
-      performer: "Michael Brindisi"
-      person_id: "78492"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Bellboy"
-      performer: "Michael Jeter"
-      person_id: "78815"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Norton"
-      performer: "Peter Bosché"
-      person_id: "89035"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Meterstein"
       performer: "Peter J Saputo"
       person_id: "89244"
@@ -208,13 +117,6 @@ people:
     - character: "Miss Chasen"
       performer: "Phyllis Somerville"
       person_id: "90112"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Jolson"
-      performer: "Richard Peterson"
-      person_id: "93040"
       billing: null
       start: null
       end: null
@@ -568,50 +470,36 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| Bellboy | Michael Jeter |
 | Bellboy; Jolson; Page | Jim Shankman |
 | Bellboy; Jolson; Page | Michael Jeter |
-| Biographer | Michael Brindisi |
 | Biographer; Couple #1; Electrician | Michael Brindisi |
 | Bishop; Policeman; Reporter | Jack Straw |
 | Boom Man; Mr. Flick; Norton | Peter Bosché |
 | Bridesmaid; Cigarette Girl | Ellen March |
 | Bridesmaid; Coat Check Girl | Alma Cuervo |
 | Cameraman; Ernest; Necktie Man | Keith Perry |
-| Cigarette Girl | Ellen March |
-| Coat Check Girl | Alma Cuervo |
 | Couple #1; George's Secretary; Miss Fontaine's Maid | Jill P Rose |
 | Couple #2; Electrician; Photographer | Eric Uhler |
 | Couple #2; Miss Leigh's Maid; Script Girl; Woman | Elizabeth Kemp |
-| Electrician | Eric Uhler |
-| Ernest | Keith Perry |
 | Florabel Leigh | Lee Meredith |
-| Fulton | Bob Harper |
 | Fulton; Miss Fontaine's Chauffer; Painter; Porter | Bob Harper |
 | George Lewis | John Lithgow |
 | Helen Hobart | Jayne Meadows |
 | Helen Hobart | Jayne Meadows Allen |
 | Herman Glogauer | George S Irving |
 | Jerry Hyland | Treat Williams |
-| Jolson | Jim Shankman |
-| Jolson | Richard Peterson |
 | Jolson; Leading Man; Moulton | Richard Peterson |
 | Lawrence Vail | Max Wright |
 | May Daniels | Deborah May |
 | Meterstein | Peter J Saputo |
 | Miss Chasen | Phyllis Somerville |
-| Miss Fontaine's Maid | Jill P Rose |
-| Miss Leigh's Chauffer | Lance Davis |
 | Miss Leigh's Chauffer; Reporter; Sullivan; Truckman | Lance Davis |
 | Miss Leighton | Bella Jarrett |
 | Mrs. Walker | Beverly May |
-| Norton | Peter Bosché |
 | Phyllis Fontaine | Sydney Blake |
-| Reporter | Jack Straw |
 | Rudolph Kammerling | MacIntyre Dixon |
 | Susan Walker | Julia Duffy |
 | Weisskopf | Jerry Zaks |
-| Woman | Elizabeth Kemp |
 
 Roles are alphabetical; the source does not preserve billing order.
 

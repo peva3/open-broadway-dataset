@@ -79,13 +79,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Policeman"
-      performer: "Gary Kirsch"
-      person_id: "37724"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Pete"
       performer: "James Homan"
       person_id: "51659"
@@ -187,13 +180,6 @@ people:
     - character: "Bobby; Policeman"
       performer: "Gary Kirsch"
       person_id: "37724"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ethel; Molly"
-      performer: "Annette Michelle"
-      person_id: "5989"
       billing: null
       start: null
       end: null
@@ -589,7 +575,6 @@ No pre-Broadway engagement recorded.
 | Detective | G Brandon Allen |
 | Elsie | Lora Jeanne Martens |
 | Ethel/Molly | Annette Michelle |
-| Ethel; Molly | Annette Michelle |
 | Gerald Brooks | Roger Rathburn |
 | Hudgins | Ted Pugh |
 | Jasper Cobb | Timothy Wallace |
@@ -601,7 +586,6 @@ No pre-Broadway engagement recorded.
 | Performer | Danute Debney |
 | Performer | Robert Rabin |
 | Pete | James Homan |
-| Policeman | Gary Kirsch |
 | Polly | Debra Grimm |
 | Rodney | Richard Ruth |
 | Ronnie Webb | Barry Preston |

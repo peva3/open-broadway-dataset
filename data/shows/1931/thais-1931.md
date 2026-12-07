@@ -65,13 +65,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Maria Pai"
-      performer: "Gene Woods"
-      person_id: "38059"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Albina"
       performer: "Gertrude Magill"
       person_id: "40297"
@@ -100,23 +93,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Dorian"
-      performer: "Richard Garrick"
-      person_id: "92754"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Drose"
       performer: "Rivkah Baselidrosa"
       person_id: "93569"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "A Bedaween"
-      performer: "Thomas H Kiely"
-      person_id: "104505"
       billing: null
       start: null
       end: null
@@ -262,15 +241,12 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| A Bedaween | Thomas H Kiely |
 | A Bedaween; Chareas | Thomas H Kiely |
 | A Cairene peddler; Dorian | Richard Garrick |
 | Albina | Gertrude Magill |
 | Crobyle; Maria Pai | Gene Woods |
-| Dorian | Richard Garrick |
 | Drose | Rivkah Baselidrosa |
 | Helen | Ann Rutledge |
-| Maria Pai | Gene Woods |
 | Myrtale | Eda Reis |
 | Nadito | Joseph Reller |
 | Nicias | M Manisoff |

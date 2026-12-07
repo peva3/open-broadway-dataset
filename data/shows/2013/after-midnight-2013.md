@@ -143,13 +143,6 @@ people:
       end: null
       note: null
     - character: "Performer"
-      performer: "Fantasia Barrino"
-      person_id: "33469"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
       performer: "Jared Grimes"
       person_id: "53066"
       billing: null
@@ -1674,7 +1667,6 @@ No pre-Broadway engagement recorded.
 | Performer | Dulé Hill |
 | Performer | Erin N Moore |
 | Performer | Everett Bradley |
-| Performer | Fantasia Barrino |
 | Performer | Allysa Shorte |
 | Performer | Jared Grimes |
 | Performer | "iGlide" Julius Chisolm |

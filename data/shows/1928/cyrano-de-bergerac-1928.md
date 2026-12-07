@@ -72,20 +72,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Montfleury"
-      performer: "C Norman Hammond"
-      person_id: "13808"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Mother Marguerite"
-      performer: "Caroline Meade"
-      person_id: "14935"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ragueneau"
       performer: "Cecil Yapp"
       person_id: "15632"
@@ -128,23 +114,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "A Flower Girl"
-      performer: "Evelyn Goodrich"
-      person_id: "32886"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Cuigy"
       performer: "Francis Dears"
       person_id: "34989"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Bertrandou"
-      performer: "Franklin Salisbury"
-      person_id: "36197"
       billing: null
       start: null
       end: null
@@ -208,13 +180,6 @@ people:
     - character: "Le Comte de Guiche"
       performer: "Louis Polan"
       person_id: "69227"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "An Orange Girl"
-      performer: "Mabel Moore"
-      person_id: "71054"
       billing: null
       start: null
       end: null
@@ -292,13 +257,6 @@ people:
     - character: "Cyrano de Bergerac"
       performer: "Walter Hampden"
       person_id: "109095"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "William Sauter"
-      person_id: "111455"
       billing: null
       start: null
       end: null
@@ -523,7 +481,6 @@ No pre-Broadway engagement recorded.
 | A Cavalier | OC Helming |
 | A Citizen | Joseph Milton |
 | A Comedienne | Harriet Ingersoll |
-| A Flower Girl | Evelyn Goodrich |
 | A Guardsman | Stephen Irving |
 | A Little Girl | Stella Kinsley |
 | A Man | Edward Voisin |
@@ -537,13 +494,11 @@ No pre-Broadway engagement recorded.
 | A Porter | Gage Bennett |
 | A Soubrette | Anna Lubowe |
 | A Spanish Officer | Howard Galt |
-| An Orange Girl | Mabel Moore |
 | Another Comedienne | Anne Mitchell |
 | Another Man | Murray D'Arcy |
 | Another Man | Murray Darcy |
 | Another Marquis | Robert C Schnitzer |
 | Bellerose | Antonio Salerno |
-| Bertrandou | Franklin Salisbury |
 | Bertrandou; A Marquis | Franklin Salisbury |
 | Brisaille | Albert G West |
 | Carbon de Castel Jaloux; Montfleury | C Norman Hammond |
@@ -559,14 +514,11 @@ No pre-Broadway engagement recorded.
 | Le Vicomte de Valvert | Gordon Hart |
 | Lignière | William Sauter |
 | Lise; Mother Marguerite | Caroline Meade |
-| Montfleury | C Norman Hammond |
-| Mother Marguerite | Caroline Meade |
 | Ragueneau | Cecil Yapp |
 | Roxane | Ingeborg Torrup |
 | Roxane's Duenna | Anne Tonetti |
 | Sister Claire; A Flower Girl | Evelyn Goodrich |
 | Sister Marthe; An Orange Girl | Mabel Moore |
-| Unnamed role | William Sauter |
 
 Roles are alphabetical; the source does not preserve billing order.
 

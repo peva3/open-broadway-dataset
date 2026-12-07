@@ -311,13 +311,6 @@ people:
       end: null
       note: null
     - character: "Unnamed role"
-      performer: "Peter Gregus"
-      person_id: "89190"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
       performer: "Barry Anderson"
       person_id: "pbp-barryanderson"
       billing: null
@@ -5100,7 +5093,6 @@ No pre-Broadway engagement recorded.
 | Unnamed role | Jonathan Hadley |
 | Unnamed role | Matt Bogart |
 | Unnamed role | Michael Longoria |
-| Unnamed role | Peter Gregus |
 | Unnamed role | Richard H Blake |
 | Unnamed role | Sebastian Arcelus |
 | Unnamed role | Barry Anderson |

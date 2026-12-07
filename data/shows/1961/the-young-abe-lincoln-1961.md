@@ -31,13 +31,6 @@ venues:
 people:
   cast:
     - character: "Performer"
-      performer: "Darrell Sandeen"
-      person_id: "21318"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
       performer: "Jack Blackton"
       person_id: "50088"
       billing: null
@@ -47,20 +40,6 @@ people:
     - character: "Performer"
       performer: "Jack Kauflin"
       person_id: "50368"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Ray Hyson"
-      person_id: "91544"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Robert Darnell"
-      person_id: "93960"
       billing: null
       start: null
       end: null
@@ -366,11 +345,8 @@ No pre-Broadway engagement recorded.
 | Minnie | Joan Kibrig |
 | Ninian Edwards | Dan Resin |
 | Performer | Travis Hudson |
-| Performer | Darrell Sandeen |
 | Performer | Jack Blackton |
 | Performer | Jack Kauflin |
-| Performer | Ray Hyson |
-| Performer | Robert Darnell |
 | Seth | Ralston+ Hill+ |
 | William Berry | Lou Cutell |
 

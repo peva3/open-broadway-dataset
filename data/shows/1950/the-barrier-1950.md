@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Sally"
-      performer: "Charlotte Holloman"
-      person_id: "17315"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Livonia"
       performer: "Dolores Bowman"
       person_id: "23789"
@@ -75,13 +68,6 @@ people:
     - character: "Sam"
       performer: "Laurence Watson"
       person_id: "65149"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Colonel Thomas Norwood"
-      performer: "Lawrence Tibbett"
-      person_id: "65393"
       billing: null
       start: null
       end: null
@@ -337,7 +323,6 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Assistant to the Undertaker | Stuart Hodes |
 | Bert | Wilton Clary |
-| Colonel Thomas Norwood | Lawrence Tibbett |
 | Colonel Thomas Norwood; Young Norwood Singer | Lawrence Tibbett |
 | Cora Lewis | Muriel Rahn |
 | Fred Higgins | Richard Dennis |
@@ -345,7 +330,6 @@ No pre-Broadway engagement recorded.
 | Livonia | Dolores Bowman |
 | Maid | Reri Grist |
 | Plantation Storekeeper | Robert Tankersley |
-| Sally | Charlotte Holloman |
 | Sally; Young Cora Singer | Charlotte Holloman |
 | Sam | Laurence Watson |
 | Talbot | Victor Thorley |

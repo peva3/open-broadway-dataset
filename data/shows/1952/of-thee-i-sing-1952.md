@@ -219,13 +219,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Beauty Contestant"
-      performer: "Jean Bartel"
-      person_id: "53434"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Singer"
       performer: "Jeanne Schlegel"
       person_id: "54028"
@@ -303,13 +296,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Chambermaid"
-      performer: "Louise Carlyle"
-      person_id: "69383"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Flunkie"
       performer: "Michael King"
       person_id: "78851"
@@ -317,23 +303,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Chief Senate Clerk"
-      performer: "Mort Marshall"
-      person_id: "81903"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Singer"
       performer: "Norman Clayton"
       person_id: "85377"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "A Sightseer"
-      performer: "Parker Wilson"
-      person_id: "86745"
       billing: null
       start: null
       end: null
@@ -397,13 +369,6 @@ people:
     - character: "Singer"
       performer: "Warren Galjour"
       person_id: "109505"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Flunkie"
-      performer: "William Krach"
-      person_id: "111012"
       billing: null
       start: null
       end: null
@@ -887,18 +852,14 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| A Sightseer | Parker Wilson |
 | A Sightseer; Dancer | Parker Wilson |
 | Alexander Throttlebottom | Paul Hartman |
 | Announcer; Chief Senate Clerk | Mort Marshall |
 | Attache | Tom Wells |
 | Attaché | Tom Wells |
-| Beauty Contestant | Jean Bartel |
 | Beauty Contestant; Showgirl | Jean Bartel |
-| Chambermaid | Louise Carlyle |
 | Chambermaid; Singer | Louise Carlyle |
 | Chief Flunkey | Al McGranary |
-| Chief Senate Clerk | Mort Marshall |
 | Dancer | Skeet Guenther |
 | Dancer | Betty Buday |
 | Dancer | Vicki Barrett |
@@ -911,7 +872,6 @@ No pre-Broadway engagement recorded.
 | Dancer | Peggy Merber |
 | Diana Devereaux | Lenore Lonergan |
 | Emily Benson | Joan Mann |
-| Flunkie | William Krach |
 | Flunkie | Michael King |
 | Flunkie; Singer | William Krach |
 | Flunkie; Singer | John Michael King |

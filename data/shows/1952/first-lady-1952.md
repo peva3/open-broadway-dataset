@@ -114,13 +114,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Performer"
-      performer: "Jean Jordan"
-      person_id: "53604"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "A General"
       performer: "Leonard Lord"
       person_id: "66411"
@@ -180,13 +173,6 @@ people:
     - character: "Herbert Sedgwick"
       performer: "Richard Sterling"
       person_id: "93168"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Richard Warner"
-      person_id: "93242"
       billing: null
       start: null
       end: null
@@ -435,8 +421,6 @@ No pre-Broadway engagement recorded.
 | Mrs. Creevey | Ruth McDevitt |
 | Mrs. Davenport | Bette Ford |
 | Mrs. Ives | Regina Wallace |
-| Performer | Jean Jordan |
-| Performer | Richard Warner |
 | Senator Keane | Scott McKay |
 | Senor Ortega | Luis Martinez |
 | Sophy Prescott | Ona Munson |

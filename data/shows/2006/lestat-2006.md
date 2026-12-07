@@ -94,30 +94,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble"
-      performer: "Joseph Dellger"
-      person_id: "59538"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Megan Reinking"
-      person_id: "77970"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Marius"
       performer: "Michael Genet"
       person_id: "78690"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Nikki Renee Daniels"
-      person_id: "84849"
       billing: null
       start: null
       end: null
@@ -167,13 +146,6 @@ people:
     - character: "Ensemble"
       performer: "Tommar Wilson"
       person_id: "105700"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Marquis"
-      performer: "Will Swenson"
-      person_id: "110052"
       billing: null
       start: null
       end: null
@@ -1145,9 +1117,6 @@ No pre-Broadway engagement recorded.
 | Ensemble | Chris Peluso |
 | Ensemble | Colleen Fitzpatrick |
 | Ensemble | Dominique Plaisant |
-| Ensemble | Joseph Dellger |
-| Ensemble | Megan Reinking |
-| Ensemble | Nikki Renee Daniels |
 | Ensemble | Patrick Mellen |
 | Ensemble | Rachel Coloff |
 | Gabrielle | Carolee Carmello |
@@ -1155,7 +1124,6 @@ No pre-Broadway engagement recorded.
 | Louis | Jim Stanek |
 | Magnus; Ensemble | Joseph Dellger |
 | Marius | Michael Genet |
-| Marquis | Will Swenson |
 | Marquis; Laurent; Ensemble | Will Swenson |
 | Nicolas | Roderick Hill |
 | Performer | Steve Wilson |

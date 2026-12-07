@@ -52,29 +52,8 @@ people:
       end: null
       note: null
     - character: "Ensemble"
-      performer: "Andrew Cao"
-      person_id: "4668"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
       performer: "Ariel Reid"
       person_id: "6540"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Bobby Pestka"
-      person_id: "12320"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Kassim"
-      performer: "Brandon O'Neill"
-      person_id: "12665"
       billing: null
       start: null
       end: null
@@ -121,13 +100,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Razoul"
-      performer: "Dennis Stowe"
-      person_id: "23085"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Iago"
       performer: "Don Darryl Rivera"
       person_id: "23941"
@@ -135,23 +107,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Henchman"
-      performer: "Donald Jones Jr."
-      person_id: "24286"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Genie"
       performer: "James Monroe Iglehart"
       person_id: "51929"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Prince Abdullah"
-      performer: "Jaz Sealey"
-      person_id: "53397"
       billing: null
       start: null
       end: null
@@ -184,23 +142,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble"
-      performer: "Khori Michelle Petinaud"
-      person_id: "63749"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Performer"
       performer: "Lauryn Ciardullo"
       person_id: "65216"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Marisha Wallace"
-      person_id: "74270"
       billing: null
       start: null
       end: null
@@ -250,13 +194,6 @@ people:
     - character: "Ensemble"
       performer: "Stanley Martin"
       person_id: "100920"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Attendant"
-      performer: "Tia Altinay"
-      person_id: "104873"
       billing: null
       start: null
       end: null
@@ -339,13 +276,6 @@ people:
       end: null
       note: null
     - character: "Unnamed role"
-      performer: "Dennis Stowe"
-      person_id: "23085"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
       performer: "Jonathan Weir"
       person_id: "pbp-jonathanweir"
       billing: null
@@ -390,13 +320,6 @@ people:
     - character: "Unnamed role"
       performer: "Sonya Balsara"
       person_id: "pbp-sonyabalsara"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Tia Altinay"
-      person_id: "104873"
       billing: null
       start: null
       end: null
@@ -5834,7 +5757,6 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Aladdin | Adam Jacobs |
-| Attendant | Tia Altinay |
 | Attendant; Ensemble | Tia Altinay |
 | Attendant; Ensemble | Khori Michelle Petinaud |
 | Attendant; Fortune Teller; Ensemble | Marisha Wallace |
@@ -5843,29 +5765,23 @@ No pre-Broadway engagement recorded.
 | Ensemble | Stanley Martin |
 | Ensemble | Trent Saunders |
 | Ensemble | Yurel Echezaretta |
-| Ensemble | Bobby Pestka |
 | Ensemble | Brandt Martinez |
 | Ensemble | Bud Weber |
 | Ensemble | Daisy Hobbs |
-| Ensemble | Andrew Cao |
 | Ensemble | Joshua Dela Cruz |
-| Ensemble | Khori Michelle Petinaud |
 | Ensemble | Ariel Reid |
-| Ensemble | Marisha Wallace |
 | Ensemble | Adam Kaokept |
 | Ensemble | Nikki Long |
 | Ensemble | Rhea Patterson |
 | Ensemble | Yurel Echezarreta |
 | Ensemble - ? | Cameron Jackson |
 | Genie | James Monroe Iglehart |
-| Henchman | Donald Jones Jr. |
 | Henchman; Ensemble | Donald Jones Jr. |
 | Henchman; Ensemble | Andrew Cao |
 | Iago | Don Darryl Rivera |
 | Jafar | Jonathan Freeman |
 | Jafar | Merwin Foard |
 | Jasmine | Courtney Reed |
-| Kassim | Brandon O'Neill |
 | Kassim; Spooky Voice; Voice of the Cave | Brandon O'Neill |
 | Omar | Jonathan Schwartz |
 | Performer | Aleks Pevec |
@@ -5873,19 +5789,15 @@ No pre-Broadway engagement recorded.
 | Performer | Lauryn Ciardullo |
 | Performer | Michael Mindlin |
 | Performer | Mike Cannon |
-| Prince Abdullah | Jaz Sealey |
 | Prince Abdullah; Ensemble | Jaz Sealey |
-| Razoul | Dennis Stowe |
 | Razoul; Ensemble | Dennis Stowe |
 | Shop Owner; Ensemble | Bobby Pestka |
 | Sultan | Clifton Davis |
 | Unnamed role | Steel Burkhardt |
 | Unnamed role | Telly Leung |
-| Unnamed role | Tia Altinay |
 | Unnamed role | Wes Hart |
 | Unnamed role | Alan Muraoka |
 | Unnamed role | Colt Prattes |
-| Unnamed role | Dennis Stowe |
 | Unnamed role | Isabelle McCalla |
 | Unnamed role | JC Montgomery |
 | Unnamed role | Jerald Vincent |

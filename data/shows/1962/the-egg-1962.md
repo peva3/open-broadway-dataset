@@ -31,36 +31,8 @@ venues:
 people:
   cast:
     - character: "Performer"
-      performer: "Arnold Soboloff"
-      person_id: "6744"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
       performer: "Dick Shawn"
       person_id: "23522"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Frederick Rolf"
-      person_id: "37031"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Michael Constantine"
-      person_id: "78548"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Michael Vale"
-      person_id: "79254"
       billing: null
       start: null
       end: null
@@ -381,10 +353,6 @@ No pre-Broadway engagement recorded.
 | Justine | Sudie Bond |
 | Mlle. Duvant; Mme. Berthoullet; Woman in Subway | Mabel Albertson |
 | Performer | Dick Shawn |
-| Performer | Frederick Rolf |
-| Performer | Arnold Soboloff |
-| Performer | Michael Constantine |
-| Performer | Michael Vale |
 | Rose; Woman in Cafe | Janet Ward |
 
 Roles are alphabetical; the source does not preserve billing order.

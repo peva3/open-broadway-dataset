@@ -44,23 +44,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Dancing Ensemble"
-      performer: "Blake Bown"
-      person_id: "11707"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Singing Student of the St. Pierre Boys' School"
       performer: "Brandy Wayne"
       person_id: "12687"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Singing Ensemble"
-      performer: "Brian Shyer"
-      person_id: "12953"
       billing: null
       start: null
       end: null
@@ -75,13 +61,6 @@ people:
     - character: "Nanette Bonnard"
       performer: "Connie Simmons"
       person_id: "19475"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dancing Ensemble"
-      performer: "Dallas Johann"
-      person_id: "20559"
       billing: null
       start: null
       end: null
@@ -110,13 +89,6 @@ people:
     - character: "Dancing Student of the St. Pierre Boys' School"
       performer: "Gene Law"
       person_id: "37975"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Singing Ensemble"
-      performer: "George Connolly"
-      person_id: "38537"
       billing: null
       start: null
       end: null
@@ -170,23 +142,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Jacques Bonnard"
-      performer: "John Gabriel"
-      person_id: "57510"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Dancing Student of the St. Pierre Boys' School"
       performer: "John Simonson"
       person_id: "58561"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dancing Ensemble"
-      performer: "Jovanni Anthony"
-      person_id: "60428"
       billing: null
       start: null
       end: null
@@ -275,13 +233,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Dancing Ensemble"
-      performer: "Michael Stearns"
-      person_id: "79204"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Bibi Bonnard"
       performer: "Mike Rupert"
       person_id: "79638"
@@ -338,13 +289,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Dancing Ensemble"
-      performer: "Steve Reinhart"
-      person_id: "101577"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Grace"
       performer: "Susan Sigrist"
       person_id: "102190"
@@ -394,13 +338,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Sylvie"
-      performer: "Tammie Fillhart"
-      person_id: "103017"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Jacques Bonnard; Philippe Bonnard"
       performer: "John Gabriel"
       person_id: "57510"
@@ -408,30 +345,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Lizette"
-      performer: "Jacki Garland"
-      person_id: "50780"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ganache; Dancing Student of the St. Pierre Boys' School"
       performer: "Dallas Johann"
       person_id: "20559"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dorine"
-      performer: "Mary Gail Laverenz"
-      person_id: "75793"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Bella"
-      performer: "Vicki Powers"
-      person_id: "107105"
       billing: null
       start: null
       end: null
@@ -1063,15 +979,9 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Annabelle Bonnard | Kim Freund |
-| Bella | Vicki Powers |
 | Bella [The Six Angels] | Vicki Powers |
 | Bibi Bonnard | Michael Rupert |
 | Bibi Bonnard | Mike Rupert |
-| Dancing Ensemble | Steve Reinhart |
-| Dancing Ensemble | Blake Bown |
-| Dancing Ensemble | Dallas Johann |
-| Dancing Ensemble | Jovanni Anthony |
-| Dancing Ensemble | Michael Stearns |
 | Dancing Student of the St. Pierre Boys' School | Steve Reinhart |
 | Dancing Student of the St. Pierre Boys' School | Wayne Dugger |
 | Dancing Student of the St. Pierre Boys' School | Blake Bown |
@@ -1087,7 +997,6 @@ No pre-Broadway engagement recorded.
 | Dancing Student of the St. Pierre Boys' School | Blake Brown |
 | Dancing Student of the St. Pierre Boys' School | Jon Simonson |
 | Dancing Student of the St. Pierre Boys' School | Andy Bew |
-| Dorine | Mary Gail Laverenz |
 | Dorine [The Six Angels] | Mary Gail Laverenz |
 | Felice Bonnard | June Squibb |
 | Foufie | Jeffrey Golkin |
@@ -1095,19 +1004,15 @@ No pre-Broadway engagement recorded.
 | Gillie Bonnard | Julane Stites |
 | Grace | Susan Sigrist |
 | Grandpere Bonnard | David Wayne |
-| Jacques Bonnard | John Gabriel |
 | Jacques Bonnard | Robert Goulet |
 | Jacques Bonnard; Philippe Bonnard | John Gabriel |
 | Laurie Mannon | Julie Gregg |
-| Lizette | Jacki Garland |
 | Lizette [The Six Angels] | Jacki Garland |
 | Louis Bonnard | Charles Durning |
 | Louis Bonnard | Ben Kapen |
 | Monique | Mary Ann O'Reilly |
 | Nanette Bonnard | Connie Simmons |
 | Philippe Bonnard | George S Irving |
-| Singing Ensemble | Brian Shyer |
-| Singing Ensemble | George Connolly |
 | Singing Ensemble | "i" Marc Anthony |
 | Singing Student of the St. Pierre Boys' School | Teddy Williams |
 | Singing Student of the St. Pierre Boys' School | Tom De Mastri |
@@ -1127,7 +1032,6 @@ No pre-Broadway engagement recorded.
 | Suzanne Bonnard | Iva Withers |
 | Suzanne Bonnard | Jeanne Arnold |
 | Swing Dancer | Sammy Williams |
-| Sylvie | Tammie Fillhart |
 | Sylvie [The Six Angels] | Tammie Fillhart |
 
 Roles are alphabetical; the source does not preserve billing order.

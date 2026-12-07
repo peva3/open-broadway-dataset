@@ -30,20 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Jesse Kiplinger"
-      performer: "Matthew Broderick"
-      person_id: "76668"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Karen Nash"
-      performer: "Sarah Jessica Parker"
-      person_id: "98746"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Sam Nash (Visitor From Mamaroneck); Jesse Kiplinger (Visitor From Hollywood); Roy Hubley (Visitor From Forest Hills)"
       performer: "Matthew Broderick"
       person_id: "76668"
@@ -541,8 +527,6 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Bellhop (Visitor From Mamaroneck); Borden Wisler (Visitor From Forest Hills) | Eric Wiegand |
 | Jean McCormick (Visitor From Mamaroneck); Mimsey Hubley (Visitor From Forest Hills) | Molly Ranson |
-| Jesse Kiplinger | Matthew Broderick |
-| Karen Nash | Sarah Jessica Parker |
 | Karen Nash (Visitor From Mamaroneck); Muriel Tate (Visitor From Hollywood); Norma Hubley (Visitor From Forest Hills) | Sarah Jessica Parker |
 | Sam Nash (Visitor From Mamaroneck); Jesse Kiplinger (Visitor From Hollywood); Roy Hubley (Visitor From Forest Hills) | Matthew Broderick |
 | Waiter (Visitor From Mamaroneck); Waiter (Visitor From Hollywood) | Danny Bolero |

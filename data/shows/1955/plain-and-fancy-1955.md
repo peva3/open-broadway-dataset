@@ -65,13 +65,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Rebecca"
-      performer: "Betty McGuire"
-      person_id: "10728"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Singer"
       performer: "Betty Zollinger"
       person_id: "10875"
@@ -121,13 +114,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Singer"
-      performer: "Edgar F Thompson"
-      person_id: "26896"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Another Young Miller"
       performer: "Elaine Lynn"
       person_id: "28902"
@@ -142,23 +128,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Bessie"
-      performer: "Faith Daltry"
-      person_id: "33378"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Katie Yoder"
       performer: "Gloria Marlowe"
       person_id: "41103"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "An Amishman"
-      performer: "Herbert Surface"
-      person_id: "46736"
       billing: null
       start: null
       end: null
@@ -180,13 +152,6 @@ people:
     - character: "Singer"
       performer: "Jack Irwin"
       person_id: "50352"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dancer"
-      performer: "James S Moore"
-      person_id: "52120"
       billing: null
       start: null
       end: null
@@ -219,13 +184,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Singer"
-      performer: "John Dennis"
-      person_id: "57261"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Dancer"
       performer: "Lucia Lambert"
       person_id: "69762"
@@ -243,13 +201,6 @@ people:
     - character: "Singer"
       performer: "Marilyn Bradley"
       person_id: "73812"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Singer"
-      performer: "Muriel Shaw"
-      person_id: "82992"
       billing: null
       start: null
       end: null
@@ -278,20 +229,6 @@ people:
     - character: "Dancer"
       performer: "Philip Nasta"
       person_id: "89804"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "State Trooper"
-      performer: "Ray Hyson"
-      person_id: "91544"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Greta"
-      performer: "Renee Orin"
-      person_id: "92215"
       billing: null
       start: null
       end: null
@@ -380,13 +317,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Esther"
-      performer: "Sybil Lamb"
-      person_id: "102475"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Dancer"
       performer: "Tao Strong"
       person_id: "103070"
@@ -394,23 +324,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Singer"
-      performer: "Tim Worthington"
-      person_id: "105012"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Jacob Yoder"
       performer: "Will Able"
       person_id: "109916"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Levi Stolzfuss"
-      performer: "William Weslow"
-      person_id: "111698"
       billing: null
       start: null
       end: null
@@ -1011,13 +927,11 @@ No pre-Broadway engagement recorded.
 | Abner Zook; Singer | Tim Worthington |
 | Abner Zook; Singer | Edgar F Thompson |
 | Amishman | Robert Lindgren |
-| An Amishman | Herbert Surface |
 | An Amishman; Singer | Herbert Surface |
 | Another Amishman; Dancer | Robert Lindgren |
 | Another Man | "ii" Chris Robinson |
 | Another Man; Samuel Lapp; Singer | Chris Robinson |
 | Another Young Miller | Elaine Lynn |
-| Bessie | Faith Daltry |
 | Bessie; Singer | Faith Daltry |
 | Dan King | Richard Derr |
 | Dancer | Beryl Towbin |
@@ -1026,7 +940,6 @@ No pre-Broadway engagement recorded.
 | Dancer | "ii" David Wood |
 | Dancer | Imelda De Martin |
 | Dancer | Ina Hahn |
-| Dancer | James S Moore |
 | Dancer | Ann Needham |
 | Dancer | Joan Darby |
 | Dancer | Lucia Lambert |
@@ -1043,10 +956,8 @@ No pre-Broadway engagement recorded.
 | Dancer; Levi Stolzfuss | William Weslow |
 | Emma Miller | Jo Hurt |
 | Emma Miller | Nancy Andrews |
-| Esther | Sybil Lamb |
 | Esther; Singer | Sybil Lamb |
 | Ezra Reber | Douglas Fletcher Rodgers |
-| Greta | Renee Orin |
 | Greta; Sarah; Singer | Renee Orin |
 | Hilda Miller | Barbara Cook |
 | Isaac Miller | Alan North |
@@ -1054,31 +965,24 @@ No pre-Broadway engagement recorded.
 | Jacob Yoder | Will Able |
 | Jacob Yoder | Will B. Able |
 | Katie Yoder | Gloria Marlowe |
-| Levi Stolzfuss | William Weslow |
 | Mary; Singer | Muriel Shaw |
 | Papa Yoder | Stefan Schnabel |
 | Papa Yoder | Richard Sharretts |
 | Peter Reber | David Daniels |
 | Rachel | Ethel May Cody |
-| Rebecca | Betty McGuire |
 | Rebecca; Singer | Betty McGuire |
 | Ruth Winters | Bea Arthur |
 | Ruth Winters | Shirl Conway |
 | Samuel Zook | Daniel Nagrin |
-| Singer | Tim Worthington |
 | Singer | Betty Zollinger |
-| Singer | Edgar F Thompson |
 | Singer | Jack Irwin |
 | Singer | James Schlader |
 | Singer | Janet Hayes |
-| Singer | John Dennis |
 | Singer | Marilyn Bradley |
-| Singer | Muriel Shaw |
 | Singer | Paul Brown |
 | Singer | "i" Paul Brown |
 | Singer | Robert Kole |
 | Singer; State Trooper | Ray Hyson |
-| State Trooper | Ray Hyson |
 | Unnamed role | Suzanne Easter |
 | Unnamed role | Carol Lawrence |
 | Unnamed role | Cathy Conklin |

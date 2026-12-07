@@ -45,27 +45,6 @@ people:
       end: null
       note: null
     - character: "Ensemble"
-      performer: "Bradley Dean"
-      person_id: "12611"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Briana Carlson Goodman"
-      person_id: "12976"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "David McDonald"
-      person_id: "22051"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
       performer: "Denis Lambert"
       person_id: "22943"
       billing: null
@@ -82,13 +61,6 @@ people:
     - character: "Ensemble"
       performer: "Ericka Hunter"
       person_id: "31330"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Gary Milner"
-      person_id: "37744"
       billing: null
       start: null
       end: null
@@ -128,34 +100,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Young Yurii"
-      performer: "Jonah Halperin"
-      person_id: "59082"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Joseph Medeiros"
-      person_id: "59844"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Liberius"
-      performer: "Josh Canfield"
-      person_id: "60293"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Julian Cihi"
-      person_id: "61059"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble"
       performer: "Julius Sermonia"
       person_id: "61360"
@@ -184,20 +128,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble"
-      performer: "Melody Butiu"
-      person_id: "78129"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Michael Brian Dunn"
-      person_id: "78491"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Pasha Antipov"
       performer: "Paul Nolan"
       person_id: "87874"
@@ -205,30 +135,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble"
-      performer: "Pilar Millhollen"
-      person_id: "90214"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Robert Hager"
-      person_id: "94197"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Young Katarina"
       performer: "Sophia Gennusa"
       person_id: "100597"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Spencer Moses"
-      person_id: "100686"
       billing: null
       start: null
       end: null
@@ -243,13 +152,6 @@ people:
     - character: "Viktor Komarovsky"
       performer: "Tom Hewitt"
       person_id: "105440"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Wendi Bergamini"
-      person_id: "109679"
       billing: null
       start: null
       end: null
@@ -1331,32 +1233,19 @@ No pre-Broadway engagement recorded.
 | Anna | Jacqueline Antaramian |
 | Anna Gromeko | Jacqueline Antaramian |
 | Doctor Yurii Zhivago | Tam Mutu |
-| Ensemble | Spencer Moses |
-| Ensemble | Wendi Bergamini |
-| Ensemble | Bradley Dean |
-| Ensemble | Briana Carlson Goodman |
-| Ensemble | David McDonald |
 | Ensemble | Denis Lambert |
 | Ensemble | Drew Foster |
 | Ensemble | Ericka Hunter |
-| Ensemble | Gary Milner |
 | Ensemble | Heather Botts |
 | Ensemble | Jacob Smith |
 | Ensemble | Jesse Wildman |
-| Ensemble | Joseph Medeiros |
-| Ensemble | Julian Cihi |
 | Ensemble | Julius Sermonia |
 | Ensemble | Kira Guloien |
-| Ensemble | Melody Butiu |
-| Ensemble | Michael Brian Dunn |
-| Ensemble | Pilar Millhollen |
-| Ensemble | Robert Hager |
 | Ensemble | Ericka Hunter Yang |
 | Gints; Ensemble | David McDonald |
 | Ilya; Ensemble | Spencer Moses |
 | Kubarikha; Ensemble | Melody Butiu |
 | Lara Guishar | Kelli Barrett |
-| Liberius | Josh Canfield |
 | Liberius; Ensemble | Josh Canfield |
 | Markel; Ensemble | Michael Brian Dunn |
 | Mischa; Shulygin; Ensemble | Joseph Medeiros |
@@ -1376,7 +1265,6 @@ No pre-Broadway engagement recorded.
 | Young Katarina | Sophia Gennusa |
 | Young Lara; Katarina | Sophia Gennusa |
 | Young Tonia | Ava Riley Miles |
-| Young Yurii | Jonah Halperin |
 | Young Yurii | Ashley Brooke |
 | Young Yurii; Sasha | Jonah Halperin |
 | Yurii Zhivago | Tam Mutu |

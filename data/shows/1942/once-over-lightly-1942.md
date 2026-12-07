@@ -44,13 +44,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Dr. Bartolo"
-      performer: "Carlos Alexander"
-      person_id: "14492"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Musicians and Soldiers"
       performer: "Dick Bracken"
       person_id: "23443"
@@ -351,7 +344,6 @@ No pre-Broadway engagement recorded.
 | Bertha | Ardelle Warner |
 | Don Basilio | Harold Kravitt |
 | Don Basilio; Dr. Bartolo | Carlos Alexander |
-| Dr. Bartolo | Carlos Alexander |
 | Dr. Bartolo | Richard Wentworth |
 | Figaro | Igor Gorin |
 | Fiorella | Myron Szandrowsky |

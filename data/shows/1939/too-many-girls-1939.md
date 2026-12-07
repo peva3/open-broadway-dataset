@@ -261,30 +261,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Fifth Co-Ed"
-      performer: "Key Taylor"
-      person_id: "63737"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Third Co-Ed"
-      performer: "La Verne Lupton"
-      person_id: "64458"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Talullah Lou"
       performer: "Leila Ernst"
       person_id: "65841"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Second Co-Ed"
-      performer: "Leonor Sola"
-      person_id: "66514"
       billing: null
       start: null
       end: null
@@ -334,13 +313,6 @@ people:
     - character: "Eileen Eilers"
       performer: "Mary Jane Walsh"
       person_id: "75910"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Sue"
-      performer: "Mildred Law"
-      person_id: "79803"
       billing: null
       start: null
       end: null
@@ -731,7 +703,6 @@ No pre-Broadway engagement recorded.
 | Dancer; Third Co-Ed | La Verne Lupton |
 | Deputy Sheriff | Willis Duncan |
 | Eileen Eilers | Mary Jane Walsh |
-| Fifth Co-Ed | Key Taylor |
 | First Robin Hood | Robert Arnold |
 | Fourth Robin Hood | William Mende |
 | Harvey Casey | Clyde Fillmore |
@@ -748,7 +719,6 @@ No pre-Broadway engagement recorded.
 | One of the Six Co-Eds | Vera Fern |
 | One of the Six Co-Eds | Diane Sinclair |
 | Pepe | Diosa Costello |
-| Second Co-Ed | Leonor Sola |
 | Second Robin Hood | James Wilkinson |
 | Sheriff Andaluz | Byron Shores |
 | Student | Van Johnson |
@@ -763,9 +733,7 @@ No pre-Broadway engagement recorded.
 | Student | John Beton |
 | Student | Randolph Hughes |
 | Student | Russ Milton |
-| Sue | Mildred Law |
 | Talullah Lou | Leila Ernst |
-| Third Co-Ed | La Verne Lupton |
 | Third Robin Hood | Romolo Di Spirito |
 
 Roles are alphabetical; the source does not preserve billing order.

@@ -51,13 +51,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Tom"
-      performer: "Francois Battiste"
-      person_id: "35138"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Dr. Boyle"
       performer: "James Rebhorn"
       person_id: "52076"
@@ -89,13 +82,6 @@ people:
     - character: "Minister"
       performer: "MacIntyre Dixon"
       person_id: "71171"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Aunt Dorothy"
-      performer: "Marceline Hugot"
-      person_id: "72104"
       billing: null
       start: null
       end: null
@@ -665,7 +651,6 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| Aunt Dorothy | Marceline Hugot |
 | Aunt Dorothy; Leah | Marceline Hugot |
 | Dr. Boyle | James Rebhorn |
 | Ensemble | Susan E Pellegrino |
@@ -680,7 +665,6 @@ No pre-Broadway engagement recorded.
 | Peter | Alan Tudyk |
 | Rita | Annie Parisse |
 | Taylor | Matthew Rauch |
-| Tom | Francois Battiste |
 | Uncle Fred | John Rothman |
 
 Roles are alphabetical; the source does not preserve billing order.

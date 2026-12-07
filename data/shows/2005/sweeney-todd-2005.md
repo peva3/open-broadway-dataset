@@ -31,13 +31,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "The Beadle"
-      performer: "Alexander Gemignani"
-      person_id: "2622"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Tobias Ragg"
       performer: "Benjamin Eakeley"
       person_id: "9387"
@@ -48,20 +41,6 @@ people:
     - character: "Anthony Hope"
       performer: "Benjamin Magnuson"
       person_id: "9425"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Beggar Woman"
-      performer: "Diana DiMarzio"
-      person_id: "23265"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Pirelli"
-      performer: "Donna Lynne Champlin"
-      person_id: "24460"
       billing: null
       start: null
       end: null
@@ -80,30 +59,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Jonas Fogg"
-      performer: "John Arbo"
-      person_id: "56780"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Johanna"
-      performer: "Lauren Molina"
-      person_id: "65084"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Tobias Ragg"
       performer: "Manoel Felciano"
       person_id: "71887"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Judge Turpin"
-      performer: "Mark Jacoby"
-      person_id: "74675"
       billing: null
       start: null
       end: null
@@ -115,28 +73,7 @@ people:
       start: null
       end: null
       note: null
-    - character: "Sweeney Todd"
-      performer: "Michael Cerveris"
-      person_id: "78530"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Mrs. Lovett"
-      performer: "Patti LuPone"
-      person_id: "87355"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Mrs. Lovett; Tuba, Orchestra Bells, Percussion"
-      performer: "Patti LuPone"
-      person_id: "87355"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
       performer: "Patti LuPone"
       person_id: "87355"
       billing: null
@@ -1309,30 +1246,21 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Anthony Hope | Benjamin Magnuson |
 | Anthony; Cello, Keyboard | Benjamin Magnuson |
-| Beggar Woman | Diana DiMarzio |
 | Beggar Woman | Elisa Winter |
 | Beggar Woman; Clarinet | Diana DiMarzio |
-| Johanna | Lauren Molina |
 | Johanna; Cello | Lauren Molina |
-| Jonas Fogg | John Arbo |
 | Jonas Fogg; Bass | John Arbo |
-| Judge Turpin | Mark Jacoby |
 | Judge Turpin | Merwin Foard |
 | Judge Turpin; Trumpet, Orchestra Bells, Percussion | Mark Jacoby |
-| Mrs. Lovett | Patti LuPone |
 | Mrs. Lovett; Tuba, Orchestra Bells, Percussion | Patti LuPone |
-| Pirelli | Donna Lynne Champlin |
 | Pirelli | Dorothy Stanley |
 | Pirelli; Accordion, Keyboard, Flute | Donna Lynne Champlin |
-| Sweeney Todd | Michael Cerveris |
 | Sweeney Todd; Guitar, Orchestra Bells, Percussion | Michael Cerveris |
-| The Beadle | Alexander Gemignani |
 | The Beadle; Keyboard, Trumpet | Alexander Gemignani |
 | Tobias Ragg | Manoel Felciano |
 | Tobias Ragg | Benjamin Eakeley |
 | Tobias; Violin, Clarinet, Keyboard | Manoel Felciano |
 | Unnamed role | Judy Kaye |
-| Unnamed role | Patti LuPone |
 
 Roles are alphabetical; the source does not preserve billing order.
 

@@ -51,13 +51,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Secretary"
-      performer: "Charles Peyton"
-      person_id: "16835"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Loukitch"
       performer: "Curtis Arnall"
       person_id: "20123"
@@ -413,7 +406,6 @@ No pre-Broadway engagement recorded.
 | Pimples | Lee Strasberg |
 | Piotr | Lutha Adler |
 | Piotr | Luther Adler |
-| Secretary | Charles Peyton |
 | Terekhine | Herbert Biberman |
 | Terekhine | Herbert J Biberman |
 | Varvara | Virginia Berry |

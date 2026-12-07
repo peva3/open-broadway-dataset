@@ -30,20 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Performer"
-      performer: "Jake Gyllenhaal"
-      person_id: "51092"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Ruth Wilson"
-      person_id: "97488"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Roland"
       performer: "Jake Gyllenhaal"
       person_id: "51092"
@@ -579,8 +565,6 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Marianne | Ruth Wilson |
-| Performer | Jake Gyllenhaal |
-| Performer | Ruth Wilson |
 | Roland | Jake Gyllenhaal |
 
 Roles are alphabetical; the source does not preserve billing order.

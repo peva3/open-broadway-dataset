@@ -107,20 +107,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Corkin"
-      performer: "Fred Herrick"
-      person_id: "36447"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dunlap"
-      performer: "Fred Miller"
-      person_id: "36557"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble"
       performer: "Gian Pace"
       person_id: "40408"
@@ -362,20 +348,6 @@ people:
     - character: "Tom Davenport"
       performer: "William Darrid"
       person_id: "110473"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Ed Begley"
-      person_id: "26531"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Paul Muni"
-      person_id: "87860"
       billing: null
       start: null
       end: null
@@ -933,9 +905,7 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Bertram Cates | Karl Light |
 | Bollinger | Donald Elson |
-| Corkin | Fred Herrick |
 | Corkin; Sillers | Fred Herrick |
-| Dunlap | Fred Miller |
 | Dunlap; Platt | Fred Miller |
 | E. K. Hornbeck | Tony Randall |
 | Elijah | Charles Brin |
@@ -984,9 +954,7 @@ No pre-Broadway engagement recorded.
 | Tom Davenport | William Darrid |
 | Unnamed role | Simon Oakland |
 | Unnamed role | Alan Hewitt |
-| Unnamed role | Ed Begley |
 | Unnamed role | Melvyn Douglas |
-| Unnamed role | Paul Muni |
 
 Roles are alphabetical; the source does not preserve billing order.
 

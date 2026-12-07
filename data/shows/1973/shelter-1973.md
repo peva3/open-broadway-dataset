@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Performer"
-      performer: "Britt Swanson"
-      person_id: "13016"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "television Crew"
       performer: "Charles Collins"
       person_id: "16101"
@@ -51,13 +44,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Performer"
-      performer: "Joanna Merlin"
-      person_id: "56093"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Maud"
       performer: "Lucy Martin"
       person_id: "70037"
@@ -65,23 +51,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Performer"
-      performer: "Marcia Rodd"
-      person_id: "72184"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Voice of the Director"
       performer: "Philip Kraus"
       person_id: "89763"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Susan Browning"
-      person_id: "102044"
       billing: null
       start: null
       end: null
@@ -435,10 +407,6 @@ No pre-Broadway engagement recorded.
 | Maud | Marcia Rodd |
 | Michael | Terry Kiser |
 | Michael | David Snell |
-| Performer | Susan Browning |
-| Performer | Britt Swanson |
-| Performer | Joanna Merlin |
-| Performer | Marcia Rodd |
 | television Crew | Britt Swanson |
 | television Crew | Charles Collins |
 | Voice of the Director | Philip Kraus |

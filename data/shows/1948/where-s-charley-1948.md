@@ -100,13 +100,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Reggie"
-      performer: "Douglas Deane"
-      person_id: "25657"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Wilkinson"
       performer: "Edgar Kent"
       person_id: "26918"
@@ -212,13 +205,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Professor"
-      performer: "John Friend"
-      person_id: "57495"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Brassett"
       performer: "John Lynds"
       person_id: "58012"
@@ -257,13 +243,6 @@ people:
     - character: "Singer"
       performer: "Marian Baird"
       person_id: "73181"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Patricia"
-      performer: "Marie Foster"
-      person_id: "73462"
       billing: null
       start: null
       end: null
@@ -851,11 +830,8 @@ No pre-Broadway engagement recorded.
 | Jack Chesney | Byron Palmer |
 | Kitty Verdun | Doretta Morrow |
 | Mr. Spettigue | Horace Cooper |
-| Patricia | Marie Foster |
 | Photographer | James C Lane |
 | Photographer | James Lane |
-| Professor | John Friend |
-| Reggie | Douglas Deane |
 | Singer | Stowe Phelps |
 | Singer | Betty Oakes |
 | Singer | Bob Held |

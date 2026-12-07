@@ -31,36 +31,8 @@ venues:
 people:
   cast:
     - character: "Performer"
-      performer: "Beau Bridges"
-      person_id: "8938"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Christina Pickles"
-      person_id: "17872"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
       performer: "Dino Shorte"
       person_id: "23618"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "G Wood"
-      person_id: "37394"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "George S Irving"
-      person_id: "39347"
       billing: null
       start: null
       end: null
@@ -73,43 +45,8 @@ people:
       end: null
       note: null
     - character: "Performer"
-      performer: "Jim Oyster"
-      person_id: "55533"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Josef Sommer"
-      person_id: "59351"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Joseph Maher"
-      person_id: "59807"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
       performer: "Miller Lide"
       person_id: "79962"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Olympia Dukakis"
-      person_id: "86053"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Peter Ustinov"
-      person_id: "89452"
       billing: null
       start: null
       end: null
@@ -407,18 +344,9 @@ No pre-Broadway engagement recorded.
 | Galina Chubkina | Christina Pickles |
 | General Mike O'Henry | G Wood |
 | Ilse | Olympia Dukakis |
-| Performer | Christina Pickles |
 | Performer | Dino Shorte |
-| Performer | G Wood |
-| Performer | George S Irving |
 | Performer | Jane Groves |
-| Performer | Jim Oyster |
-| Performer | Josef Sommer |
-| Performer | Joseph Maher |
 | Performer | Miller Lide |
-| Performer | Olympia Dukakis |
-| Performer | Beau Bridges |
-| Performer | Peter Ustinov |
 | Samuel E. McWhirter | Bob Lawrence |
 | Sir Augustus Ludbourne | Joseph Maher |
 | The Frenchman | Jim Oyster |

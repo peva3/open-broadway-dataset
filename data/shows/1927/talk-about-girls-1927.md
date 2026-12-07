@@ -142,13 +142,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble"
-      performer: "Floyd Marion"
-      person_id: "34391"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Jane Riker"
       performer: "Frances Upton"
       person_id: "34854"
@@ -236,13 +229,6 @@ people:
     - character: "Ensemble"
       performer: "Liane Mamet"
       person_id: "67126"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Lillian Michel"
-      person_id: "67480"
       billing: null
       start: null
       end: null
@@ -577,7 +563,6 @@ No pre-Broadway engagement recorded.
 | Ensemble | Alice Akers |
 | Ensemble | Alice O'Brien |
 | Ensemble | Florence Murray |
-| Ensemble | Floyd Marion |
 | Ensemble | Frank Phillips |
 | Ensemble | Gertrude Arthur |
 | Ensemble | Gertrude Lowe |
@@ -588,7 +573,6 @@ No pre-Broadway engagement recorded.
 | Ensemble | Kathleen McLoughlin |
 | Ensemble | Kenneth Smith |
 | Ensemble | Liane Mamet |
-| Ensemble | Lillian Michel |
 | Ensemble | Madeline Janis |
 | Ensemble | Marie Marceline |
 | Ensemble | Richard Tyle |

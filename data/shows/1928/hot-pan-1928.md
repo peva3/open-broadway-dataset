@@ -44,23 +44,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "\"Buttonhole\" Cloves"
-      performer: "Charles Ashton"
-      person_id: "15910"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Elam Hallow"
       performer: "Charles P Thompson"
       person_id: "16819"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Roderigo"
-      performer: "Charles Stepanek"
-      person_id: "17006"
       billing: null
       start: null
       end: null
@@ -82,13 +68,6 @@ people:
     - character: "John Farthinger"
       performer: "Goldwin Patten"
       person_id: "41213"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Andrew Inche"
-      performer: "Harold Johnson"
-      person_id: "43330"
       billing: null
       start: null
       end: null
@@ -326,12 +305,10 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | "Barefoot" Finnegan | Michael Gray |
-| "Buttonhole" Cloves | Charles Ashton |
 | "Buttonhole" Cloves; Guzman | Charles Ashton |
 | "Cargo" Casey | William Challee |
 | A Man; Jonathan Mindmender; Roderigo | Charles Stepanek |
 | Alonzo Goodball | Michael Lucy |
-| Andrew Inche | Harold Johnson |
 | Andrew Inche; Galen Hudgkins | Harold Johnson |
 | Anthony Maloney | Maxwell Sholes |
 | Don Armidio Herrera | Eduard Franz |
@@ -347,7 +324,6 @@ No pre-Broadway engagement recorded.
 | Ophir Bullgore | Warren Colston |
 | Reverend Frost | Harold McGee |
 | Ringo Rollacher | L Rufus Hill |
-| Roderigo | Charles Stepanek |
 | Seth Hawley | John Tucker Battle |
 | Simon Tales | Farrell S Sheridan |
 

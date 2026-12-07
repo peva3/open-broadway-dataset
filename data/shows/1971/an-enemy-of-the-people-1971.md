@@ -86,13 +86,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Morten"
-      performer: "Michael Meyers"
-      person_id: "78983"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Peter Stockmann"
       performer: "Philip Bosco"
       person_id: "89670"
@@ -138,20 +131,6 @@ people:
     - character: "Ejlif [Alternate]; Morten [Alternate]"
       performer: "Michael Meyers"
       person_id: "78983"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Morten [Alternate]"
-      performer: "Timmy Ousey"
-      person_id: "105026"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ejlif [Alternate]"
-      performer: "Barry Symonds"
-      person_id: "8597"
       billing: null
       start: null
       end: null
@@ -439,12 +418,9 @@ No pre-Broadway engagement recorded.
 | Captain Horster | Don Plumley |
 | Dr. Thomas Stockmann | Stephen Elliott |
 | Ejlif | Barry Symonds |
-| Ejlif [Alternate] | Barry Symonds |
 | Ejlif [Alternate]; Morten [Alternate] | Michael Meyers |
 | Hovstad | David Birney |
 | Morten | Timmy Ousey |
-| Morten | Michael Meyers |
-| Morten [Alternate] | Timmy Ousey |
 | Morten Kiil | Sydney Walker |
 | Mrs. Stockmann | Barbara Cason |
 | Peter Stockmann | Philip Bosco |

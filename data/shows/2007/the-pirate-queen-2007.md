@@ -58,13 +58,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Majella"
-      performer: "Brooke Elliott"
-      person_id: "13067"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble"
       performer: "Caitlin Allen"
       person_id: "13969"
@@ -166,13 +159,6 @@ people:
     - character: "Ensemble"
       performer: "Jerad Bortz"
       person_id: "54684"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Chieftain O'Flaherty"
-      performer: "Joseph Mahowald"
-      person_id: "59808"
       billing: null
       start: null
       end: null
@@ -1296,7 +1282,6 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| Chieftain O'Flaherty | Joseph Mahowald |
 | Chieftain O'Flaherty; Ensemble | Joseph Mahowald |
 | Donal O'Flaherty | Marcus Chait |
 | Dubhdara | Jeff McCarthy |
@@ -1331,7 +1316,6 @@ No pre-Broadway engagement recorded.
 | Evleen | Áine Uí Cheallaigh |
 | Grace (Grania) O'Malley | Stephanie J Block |
 | Grace (Grania) O'Malley | Kathy Voytko |
-| Majella | Brooke Elliott |
 | Majella; Ensemble | Brooke Elliott |
 | Performer | Timothy W Bish |
 | Performer | Don Brewer |

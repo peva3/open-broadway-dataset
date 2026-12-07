@@ -65,13 +65,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Yonkers"
-      performer: "David Winters"
-      person_id: "22428"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Showgirl"
       performer: "Denise McLaglen"
       person_id: "22972"
@@ -110,13 +103,6 @@ people:
     - character: "Newsboy"
       performer: "Gene Castle"
       person_id: "37912"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Bougeron-Cochon"
-      performer: "George Zima"
-      person_id: "39638"
       billing: null
       start: null
       end: null
@@ -191,13 +177,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Phil"
-      performer: "Joe Silver"
-      person_id: "56509"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Arnold (and his guitar)"
       performer: "John Borden"
       person_id: "56932"
@@ -229,13 +208,6 @@ people:
     - character: "Louise"
       performer: "Leila Martin"
       person_id: "65848"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Kringelein"
-      performer: "Loney Lewis"
-      person_id: "68473"
       billing: null
       start: null
       end: null
@@ -289,30 +261,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Farm Boy"
-      performer: "Michael Parks"
-      person_id: "79047"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Uncle Jocko"
-      performer: "Mort Marshall"
-      person_id: "81903"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Marjorie May"
       performer: "Patsy Bruder"
       person_id: "87294"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Farm Boy"
-      performer: "Paul Wallace"
-      person_id: "88073"
       billing: null
       start: null
       end: null
@@ -1200,7 +1151,6 @@ No pre-Broadway engagement recorded.
 | Baby June | Jan Tanzy |
 | Baby Louise | Karen Moore |
 | Balloon Girl | Jody Lane |
-| Bougeron-Cochon | George Zima |
 | Bougeron-Cochon; Cow | George Zima |
 | Cigar; Kringelein | Loney Lewis |
 | Cow | Willy Sumner |
@@ -1212,8 +1162,6 @@ No pre-Broadway engagement recorded.
 | Electra | Chotzi Foley |
 | Farm Boy | Don Emmons |
 | Farm Boy | Marvin Arnold |
-| Farm Boy | Michael Parks |
-| Farm Boy | Paul Wallace |
 | Farm Boy | Ricky Coll |
 | Farm Boy; L.A. | Michael Parks |
 | Farm Boy; Tulsa | Paul Wallace |
@@ -1221,7 +1169,6 @@ No pre-Broadway engagement recorded.
 | Gail | Imelda De Martin |
 | Herbie | Jack Klugman |
 | June | Lane Bradbury |
-| Kringelein | Loney Lewis |
 | Louise | Leila Martin |
 | Louise | Sandra Church |
 | Maid | Marsha Rivers |
@@ -1234,7 +1181,6 @@ No pre-Broadway engagement recorded.
 | Newsboy | Bobby Brownell |
 | Newsboy | Gene Castle |
 | Pastey | Richard Porter |
-| Phil | Joe Silver |
 | Phil; Weber | Joe Silver |
 | Pop | Erving Harmon |
 | Pop | Erv Harmon |
@@ -1250,10 +1196,8 @@ No pre-Broadway engagement recorded.
 | Tessie Tura | Maria Karnilova |
 | Thelma | Merle Letowt |
 | Thelma | Merle Louise |
-| Uncle Jocko | Mort Marshall |
 | Unnamed role | Julienne Marie |
 | Weber | Sterling Beath |
-| Yonkers | David Winters |
 
 Roles are alphabetical; the source does not preserve billing order.
 

@@ -290,13 +290,6 @@ people:
       end: null
       note: null
     - character: "Unnamed role"
-      performer: "John Cunningham"
-      person_id: "57197"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
       performer: "Larry Kert"
       person_id: "64733"
       billing: null
@@ -306,13 +299,6 @@ people:
     - character: "Unnamed role"
       performer: "Gary Krawford"
       person_id: "37727"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Charles Braswell"
-      person_id: "16004"
       billing: null
       start: null
       end: null
@@ -1243,14 +1229,12 @@ No pre-Broadway engagement recorded.
 | Unnamed role | Stanley Grover |
 | Unnamed role | Vivian Blaine |
 | Unnamed role | Carol Richards |
-| Unnamed role | Charles Braswell |
 | Unnamed role | Charlotte Frazier |
 | Unnamed role | Cynthia Harris |
 | Unnamed role | Alice Cannon |
 | Unnamed role | Gary Krawford |
 | Unnamed role | George Wallace |
 | Unnamed role | Jane Russell |
-| Unnamed role | John Cunningham |
 | Unnamed role | Annie McGreevey |
 | Unnamed role | Kenneth Kimmins |
 | Unnamed role | Larry Kert |

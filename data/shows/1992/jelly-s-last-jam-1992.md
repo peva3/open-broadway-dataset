@@ -31,13 +31,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Ancestor"
-      performer: "Adrian Bailey"
-      person_id: "1153"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble/Other Roles"
       performer: "Allison M Williams"
       person_id: "3873"
@@ -45,30 +38,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Ann Duquesnay"
-      person_id: "5255"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "A Melrose Brother"
       performer: "Bill Brassea"
       person_id: "11054"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "One of \"The Crowd\""
-      performer: "Brenda Braxton"
-      person_id: "12704"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Cee Cee Harshaw"
-      person_id: "15693"
       billing: null
       start: null
       end: null
@@ -83,20 +55,6 @@ people:
     - character: "A Melrose Brother"
       performer: "Don Johanson"
       person_id: "23998"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Three Finger Jake"
-      performer: "Gil Pritchett III"
-      person_id: "40446"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Gordon Joseph Weiss"
-      person_id: "41302"
       billing: null
       start: null
       end: null
@@ -129,13 +87,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "One of \"The Crowd\""
-      performer: "Ken Ard"
-      person_id: "63132"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Performer"
       performer: "Ken Roberson"
       person_id: "63223"
@@ -164,34 +115,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Miss Mamie"
-      performer: "Mary Bond Davis"
-      person_id: "75610"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ancestor"
-      performer: "Melissa Haizlip"
-      person_id: "78101"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Michelle M Robinson"
-      person_id: "79429"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ancestor"
-      performer: "Ralph Deaton"
-      person_id: "91041"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Buddy Bolden"
       performer: "Ruben Santiago Hudson"
       person_id: "96701"
@@ -214,20 +137,6 @@ people:
       end: null
       note: null
     - character: "One of \"The Crowd\""
-      performer: "Stanley Wayne Mathis"
-      person_id: "100973"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Stephanie Pope"
-      person_id: "101163"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "One of \"The Crowd\""
       performer: "Ted L Levy"
       person_id: "103234"
       billing: null
@@ -241,23 +150,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "One of \"The Crowd\""
-      performer: "Victoria Gabrielle Platt"
-      person_id: "107282"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Unnamed role"
       performer: "Brian Stokes Mitchell"
       person_id: "12956"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Ken Ard"
-      person_id: "63132"
       billing: null
       start: null
       end: null
@@ -1820,35 +1715,22 @@ No pre-Broadway engagement recorded.
 | A Melrose Brother | Gordon Joseph Weiss |
 | A Sister; One of "The Crowd" | Victoria Gabrielle Platt |
 | A Sister; One of "The Crowd" | Sherry Boone |
-| Ancestor | Adrian Bailey |
-| Ancestor | Melissa Haizlip |
-| Ancestor | Ralph Deaton |
 | Ancestor; One of "The Crowd" | Adrian Bailey |
 | Ancestor; One of "The Crowd" | Melissa Haizlip |
 | Ancestor; One of "The Crowd" | Ralph Deaton |
 | Anita | Tonya Pinkins |
 | Buddy Bolden | Ruben Santiago Hudson |
 | Chimney Man | Keith David |
-| Ensemble/Other Roles | Stephanie Pope |
-| Ensemble/Other Roles | Cee Cee Harshaw |
 | Ensemble/Other Roles | Allison M Williams |
-| Ensemble/Other Roles | Gordon Joseph Weiss |
-| Ensemble/Other Roles | Ann Duquesnay |
-| Ensemble/Other Roles | Michelle M Robinson |
 | Foot-in-Yo-Ass Sam; One of "The Crowd" | Ken Ard |
 | Gran Mimi | Claire Bathé |
 | Gran Mimi; Ancestor | Ann Duquesnay |
 | Jack the Bear; One of "The Crowd" | Stanley Wayne Mathis |
 | Jelly Roll Morton | Gregory Hines |
 | Jelly Roll Morton | Lawrence Hamilton |
-| Miss Mamie | Mary Bond Davis |
 | Miss Mamie; Ancestor; One of "The Crowd" | Mary Bond Davis |
-| One of "The Crowd" | Stanley Wayne Mathis |
 | One of "The Crowd" | Ted L Levy |
-| One of "The Crowd" | Victoria Gabrielle Platt |
-| One of "The Crowd" | Brenda Braxton |
 | One of "The Crowd" | Cee Cee Harshaw |
-| One of "The Crowd" | Ken Ard |
 | One of "The Crowd" | Michelle M Robinson |
 | One of "The Crowd" | Sherry D Boone |
 | One of "The Crowd"; Three Finger Jake | Gil Pritchett III |
@@ -1856,9 +1738,7 @@ No pre-Broadway engagement recorded.
 | Performer | Janice Lorraine Holt |
 | Performer | Ken Roberson |
 | Performer | La Rose Saxon |
-| Three Finger Jake | Gil Pritchett III |
 | Unnamed role | Brian Stokes Mitchell |
-| Unnamed role | Ken Ard |
 | Unnamed role | Phylicia Rashad |
 | Unnamed role | Ben Vereen |
 | Young Jelly | Jimmy W Tate |

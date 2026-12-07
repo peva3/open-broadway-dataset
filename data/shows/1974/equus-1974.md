@@ -58,13 +58,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Young Horseman"
-      performer: "Everett McGill"
-      person_id: "33071"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Dora Strang"
       performer: "Frances Sternhagen"
       person_id: "34832"
@@ -269,13 +262,6 @@ people:
       end: null
       note: null
     - character: "Unnamed role"
-      performer: "Mary Doyle"
-      person_id: "75711"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
       performer: "Catherine Byers"
       person_id: "15323"
       billing: null
@@ -285,13 +271,6 @@ people:
     - character: "Unnamed role"
       performer: "Beverly May"
       person_id: "10947"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Marian Seldes"
-      person_id: "73238"
       billing: null
       start: null
       end: null
@@ -1118,8 +1097,6 @@ No pre-Broadway engagement recorded.
 | Unnamed role | Keith McDermott |
 | Unnamed role | Laurinda Barrett |
 | Unnamed role | Leonard Nimoy |
-| Unnamed role | Marian Seldes |
-| Unnamed role | Mary Doyle |
 | Unnamed role | Page Johnson |
 | Unnamed role | Richard Burton |
 | Unnamed role | Jacob Milligan |
@@ -1127,7 +1104,6 @@ No pre-Broadway engagement recorded.
 | Unnamed role | Michael Snyder |
 | Unnamed role | Nancy Frangione |
 | Unnamed role | Ralph Seymour |
-| Young Horseman | Everett McGill |
 
 Roles are alphabetical; the source does not preserve billing order.
 

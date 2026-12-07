@@ -177,13 +177,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "A Pedant"
-      performer: "Robert Vivian"
-      person_id: "94934"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Tailor"
       performer: "Seldon Bennett"
       person_id: "99219"
@@ -194,13 +187,6 @@ people:
     - character: "Page to Baptista"
       performer: "Teddy Jones"
       person_id: "103342"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Huntsman"
-      performer: "Thomas Donnelly"
-      person_id: "104434"
       billing: null
       start: null
       end: null
@@ -376,7 +362,6 @@ No pre-Broadway engagement recorded.
 | A Guest | Elda Frankau |
 | A Guest; Bridesmaid | Edla Frankau |
 | A Lord | Beresford Lovett |
-| A Pedant | Robert Vivian |
 | A Pedant; Valet | Robert Vivian |
 | Baptista | A. C. Fothringham Lysons |
 | Baptista | Fothringham Lysons |
@@ -392,7 +377,6 @@ No pre-Broadway engagement recorded.
 | Grumio | Junius Matthews |
 | Hortensio | Gerald Hamer |
 | Hostess | Engel Sumner |
-| Huntsman | Thomas Donnelly |
 | Huntsman; Vincentio | Thomas Donnelly |
 | Katharina | Mary Ellis |
 | Lucentio | Leslie Barrie |

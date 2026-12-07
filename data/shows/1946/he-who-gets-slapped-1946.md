@@ -107,13 +107,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Waiter"
-      performer: "Frank De Silva"
-      person_id: "35368"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "1st Jockey"
       performer: "George Cory"
       person_id: "38544"
@@ -498,7 +491,6 @@ No pre-Broadway engagement recorded.
 | Tap Dancing Trio | Phil Sheridan |
 | Thomas | Ernest Sarracino |
 | Tilly | Bobby Barry |
-| Waiter | Frank De Silva |
 | Zinida | Stella Adler |
 
 Roles are alphabetical; the source does not preserve billing order.

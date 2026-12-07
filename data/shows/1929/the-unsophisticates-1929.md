@@ -51,13 +51,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Mistress Freeman"
-      performer: "Frances Hess"
-      person_id: "34668"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Priscilla"
       performer: "Gene Hynd"
       person_id: "37965"
@@ -394,7 +387,6 @@ No pre-Broadway engagement recorded.
 | Mistress Brewster | Molly Pearson |
 | Mistress Chilton | Catherine Hayden |
 | Mistress Chilton | Catherine Haydon |
-| Mistress Freeman | Frances Hess |
 | Mistress Jones | Florence Morse |
 | Mistress Smith | Enid Gray |
 | Mistress Winthrop | Margaret Arrow |

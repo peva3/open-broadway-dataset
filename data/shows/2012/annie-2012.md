@@ -30,23 +30,9 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Connie Boylan"
-      performer: "Amanda Lea LaVergne"
-      person_id: "4186"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Oliver Warbucks"
       performer: "Anthony Warlow"
       person_id: "6279"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ronnie Boylan"
-      performer: "Ashley Blanchet"
-      person_id: "7469"
       billing: null
       start: null
       end: null
@@ -79,13 +65,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Lt. Ward"
-      performer: "Dennis Stowe"
-      person_id: "23085"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Performer"
       performer: "Desi Oakley"
       person_id: "23164"
@@ -103,13 +82,6 @@ people:
     - character: "Performer"
       performer: "Fred Inkley"
       person_id: "36464"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Judge Brandeis"
-      performer: "Gavin Lodge"
-      person_id: "37812"
       billing: null
       start: null
       end: null
@@ -135,27 +107,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Apple Seller"
-      performer: "Jane Blass"
-      person_id: "52482"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Eddie"
-      performer: "Jeremy Davis"
-      person_id: "54724"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Drake"
-      performer: "Joel Hatch"
-      person_id: "56583"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Tessie"
       performer: "Junah Jang"
       person_id: "61372"
@@ -166,13 +117,6 @@ people:
     - character: "Miss Hannigan"
       performer: "Katie Finneran"
       person_id: "62755"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Howe"
-      performer: "Keven Quillon"
-      person_id: "63578"
       billing: null
       start: null
       end: null
@@ -222,13 +166,6 @@ people:
     - character: "Duffy"
       performer: "Sadie Sink"
       person_id: "97794"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Bonnie Boylan"
-      performer: "Sarah Solie"
-      person_id: "98803"
       billing: null
       start: null
       end: null
@@ -283,13 +220,6 @@ people:
       end: null
       note: null
     - character: "Unnamed role"
-      performer: "Taylor Richardson"
-      person_id: "103143"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
       performer: "Jenni Barber"
       person_id: "54427"
       billing: null
@@ -320,13 +250,6 @@ people:
     - character: "Unnamed role"
       performer: "Gaby Bradbury"
       person_id: "pbp-gabybradbury"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Tyrah Skye Odoms"
-      person_id: "106359"
       billing: null
       start: null
       end: null
@@ -1855,32 +1778,24 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Annette; Bonnie Boylan | Sarah Solie |
 | Annie | Lilla Crawford |
-| Apple Seller | Jane Blass |
 | Apple Seller; Mrs. Greer; Perkins | Jane Blass |
 | Assistant Dog Catcher | Ryan VanDenBoom |
 | Asst. Dog Catcher | Ryan VanDenBoom |
-| Bonnie Boylan | Sarah Solie |
 | Bundles; Bert Healy; Hull; Eddie | Jeremy Davis |
 | Cecile; Star to Be; Ronnie Boylan | Ashley Blanchet |
-| Connie Boylan | Amanda Lea LaVergne |
 | Connie Boylan; Sophie the Kettle | Amanda Lea LaVergne |
 | Daddy Warbucks | Anthony Warlow |
 | Dog Catcher; Ickes; Judge Brandeis | Gavin Lodge |
-| Drake | Joel Hatch |
 | Drake; Fred McCracken | Joel Hatch |
 | Duffy | Taylor Richardson |
 | Duffy | Jaidyn Young |
 | Duffy | Sadie Sink |
-| Eddie | Jeremy Davis |
 | F.D.R. | Merwin Foard |
 | Grace Farrell | Brynn O'Malley |
-| Howe | Keven Quillon |
-| Judge Brandeis | Gavin Lodge |
 | July | Madi Rae DiPietro |
 | Kate | Tyrah Skye Odoms |
 | Lily | J Elaine Marcos |
 | Lily St. Regis | J Elaine Marcos |
-| Lt. Ward | Dennis Stowe |
 | Lt. Ward; Jimmy Johnson; Morganthau | Dennis Stowe |
 | Miss Hannigan | Katie Finneran |
 | Molly | Emily Rosenfeld |
@@ -1890,7 +1805,6 @@ No pre-Broadway engagement recorded.
 | Performer | David Rossetti |
 | Performer | Desi Oakley |
 | Performer | Fred Inkley |
-| Ronnie Boylan | Ashley Blanchet |
 | Rooster Hannigan | Clarke Thorell |
 | Sandy | "i" Sunny |
 | Sandy | Sunny |
@@ -1899,8 +1813,6 @@ No pre-Broadway engagement recorded.
 | Stray Dog | Mikey |
 | Stray Dog | Casey |
 | Tessie | Junah Jang |
-| Unnamed role | Taylor Richardson |
-| Unnamed role | Tyrah Skye Odoms |
 | Unnamed role | Brooklyn Shuck |
 | Unnamed role | Faith Prince |
 | Unnamed role | Amaya Braganza |

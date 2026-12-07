@@ -100,27 +100,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble"
-      performer: "Jaime Lincoln Smith"
-      person_id: "51075"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Jared Joseph"
-      person_id: "53067"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Joaquina Kalukango"
-      person_id: "56153"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Street Preacher"
       performer: "John Earl Jelks"
       person_id: "57362"
@@ -873,9 +852,6 @@ No pre-Broadway engagement recorded.
 | Ensemble | Christina Sajous |
 | Ensemble | Donald Lawder Jr. |
 | Ensemble | Jahi A Kearse |
-| Ensemble | Jaime Lincoln Smith |
-| Ensemble | Jared Joseph |
-| Ensemble | Joaquina Kalukango |
 | Ensemble | Ari Groover |
 | Ensemble | Ariana Groover |
 | Ensemble | Mel Charlot |

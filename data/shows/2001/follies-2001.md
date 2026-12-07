@@ -32,13 +32,6 @@ venues:
 people:
   cast:
     - character: "Gentleman of the Ensemble"
-      performer: "Aldrin Gonzalez"
-      person_id: "2376"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Gentleman of the Ensemble"
       performer: "Alex Sanchez"
       person_id: "2543"
       billing: null
@@ -48,13 +41,6 @@ people:
     - character: "Lady of the Ensemble"
       performer: "Allyson Tucker"
       person_id: "3907"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Showgirl"
-      performer: "Amy Heggins"
-      person_id: "4373"
       billing: null
       start: null
       end: null
@@ -76,13 +62,6 @@ people:
     - character: "Young Heidi"
       performer: "Brooke Sunny Moriber"
       person_id: "13076"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Young Emily"
-      performer: "Carol Bentley"
-      person_id: "14673"
       billing: null
       start: null
       end: null
@@ -143,13 +122,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Young Solange"
-      performer: "Jacqueline Hendy"
-      person_id: "50960"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Solange LaFitte"
       performer: "Jane White"
       person_id: "52803"
@@ -160,13 +132,6 @@ people:
     - character: "Performer"
       performer: "Jeffrey Hankinson"
       person_id: "54298"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Showgirl"
-      performer: "Jessica McRoberts"
-      person_id: "55183"
       billing: null
       start: null
       end: null
@@ -283,30 +248,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Gentleman of the Ensemble"
-      performer: "Rod McCune"
-      person_id: "95264"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Lady of the Ensemble"
       performer: "Roxane Barlow"
       person_id: "96457"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Young Carlotta"
-      performer: "Sally Mae Dunn"
-      person_id: "97955"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Gentleman of the Ensemble"
-      performer: "Stephen Campanella"
-      person_id: "101217"
       billing: null
       start: null
       end: null
@@ -1499,12 +1443,9 @@ No pre-Broadway engagement recorded.
 | Ensemble; Young Solange | Jacqueline Hendy |
 | Ensemble; Young Stella | Allyson Tucker |
 | Ensemble; Young Theodore | Rod McCune |
-| Gentleman of the Ensemble | Stephen Campanella |
 | Gentleman of the Ensemble | T+Oliver Reid |
-| Gentleman of the Ensemble | Aldrin Gonzalez |
 | Gentleman of the Ensemble | Alex Sanchez |
 | Gentleman of the Ensemble | Matt Wall |
-| Gentleman of the Ensemble | Rod McCune |
 | Hattie Walker | Betty Garrett |
 | Heidi Schiller | Joan Roberts |
 | Lady of the Ensemble | Wendy Waring |
@@ -1522,8 +1463,6 @@ No pre-Broadway engagement recorded.
 | Sally Durant Plummer | Judith Ivey |
 | Sam Deems | Peter Cormican |
 | Sandra Crane | Nancy Ringham |
-| Showgirl | Amy Heggins |
-| Showgirl | Jessica McRoberts |
 | Showgirl | Jessica Leigh Brown |
 | Solange LaFitte | Jane White |
 | Stella Deems | Carol Woods |
@@ -1533,12 +1472,9 @@ No pre-Broadway engagement recorded.
 | Unnamed role | Marni Nixon |
 | Young Ben | Richard Roland |
 | Young Buddy | Joey Sorge |
-| Young Carlotta | Sally Mae Dunn |
-| Young Emily | Carol Bentley |
 | Young Heidi | Brooke Sunny Moriber |
 | Young Phyllis | Erin Dilly |
 | Young Sally | Lauren Ward |
-| Young Solange | Jacqueline Hendy |
 
 Roles are alphabetical; the source does not preserve billing order.
 

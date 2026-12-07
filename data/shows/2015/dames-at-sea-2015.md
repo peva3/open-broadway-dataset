@@ -72,13 +72,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Hennesey; The Captain"
-      performer: "John Bolton"
-      person_id: "56925"
-      billing: null
-      start: null
-      end: null
-      note: null
   understudies:
     - character: "Mona Kent; Joan; Ruby"
       performer: "Kristie Kerwin"
@@ -886,7 +879,6 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Dick | Cary Tedder |
-| Hennesey; The Captain | John Bolton |
 | Joan | Mara Davi |
 | Lucky | Danny Gardner |
 | Mona Kent | Lesli Margherita |

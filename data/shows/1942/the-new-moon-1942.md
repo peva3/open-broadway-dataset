@@ -37,13 +37,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Singer"
-      performer: "Carl Nelson"
-      person_id: "14347"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Julie"
       performer: "Doris Patson"
       person_id: "24738"
@@ -478,7 +471,6 @@ No pre-Broadway engagement recorded.
 | Premiere Danseuse | Viola Essen |
 | Robert | Wilbur Evans |
 | Singer | Tonya Cherney |
-| Singer | Carl Nelson |
 | Singer | Emily Marsh |
 | Singer | Gene Stern |
 | Singer | Harriet Borger |

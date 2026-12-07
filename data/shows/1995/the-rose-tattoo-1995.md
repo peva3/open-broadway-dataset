@@ -163,13 +163,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Salesman"
-      performer: "Philip LeStrange"
-      person_id: "89768"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Jack Hunter"
       performer: "Sam Trammell"
       person_id: "98219"
@@ -660,7 +653,6 @@ No pre-Broadway engagement recorded.
 | Peppina | Diane Martella |
 | Rosa Delle Rose | Cara Buono |
 | Rosa Delle Rose | Elizabeth Rouse |
-| Salesman | Philip LeStrange |
 | Salvatore | Anthony Manganiello |
 | Serafina Delle Rose | Mercedes Ruehl |
 | The Strega | Irma St Paule |

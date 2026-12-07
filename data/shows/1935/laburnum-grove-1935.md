@@ -107,13 +107,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Mrs. Lucy Baxley"
-      performer: "Elizabeth Risdon"
-      person_id: "29731"
-      billing: null
-      start: null
-      end: null
-      note: null
   understudies: []
   swings: []
   standbys: []
@@ -267,7 +260,6 @@ No pre-Broadway engagement recorded.
 | Joe Fletten | A G Andrews |
 | Joe Fletten | Albert G Andrews |
 | Mrs. Dorothy Radfern | Molly Pearson |
-| Mrs. Lucy Baxley | Elizabeth Risdon |
 | Mrs.Lucy Baxley | Elizabeth Risdon |
 | Sergeant Morris | "i" George Anderson |
 | Sergeant Morris | George Anderson |

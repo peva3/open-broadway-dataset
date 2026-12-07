@@ -72,13 +72,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Elaine Sargeant"
-      performer: "Frances Armstrong"
-      person_id: "34533"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble"
       performer: "Frederick Flint"
       person_id: "36916"
@@ -114,13 +107,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Belle Kemble"
-      performer: "Lillian Shrewsbury"
-      person_id: "67543"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble"
       performer: "Max Beck"
       person_id: "77296"
@@ -138,13 +124,6 @@ people:
     - character: "Ensemble"
       performer: "Ralph Young"
       person_id: "91234"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Senator Caldwell"
-      performer: "Richmond Cooper"
-      person_id: "93302"
       billing: null
       start: null
       end: null
@@ -350,10 +329,8 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| Belle Kemble | Lillian Shrewsbury |
 | Belle Kemble; Mother; Mrs. Nolan; Mrs. Ward | Lillian Shrewsbury |
 | Countess de Marq; Elaine Sargeant; Martha Benn; Miss Patricia; Street Girl | Frances Armstrong |
-| Elaine Sargeant | Frances Armstrong |
 | Ensemble | Sylvia Tree |
 | Ensemble | Betty Doyle |
 | Ensemble | Valerie Shinn |
@@ -375,7 +352,6 @@ No pre-Broadway engagement recorded.
 | Ensemble | Ralph Young |
 | Ensemble | Sarah Ellen |
 | Milton; Paul Kemble, as Beggar; Paul Kemble, as Playwright; Paul Kemble, as Producer; Senator Caldwell | Richmond Cooper |
-| Senator Caldwell | Richmond Cooper |
 
 Roles are alphabetical; the source does not preserve billing order.
 

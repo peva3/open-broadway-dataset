@@ -32,13 +32,6 @@ venues:
 people:
   cast:
     - character: "Ensemble"
-      performer: "Alison Cimmet"
-      person_id: "3586"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
       performer: "Andrew Kober"
       person_id: "4740"
       billing: null
@@ -59,13 +52,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble"
-      performer: "Cameron Adams"
-      person_id: "14034"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Kodaly"
       performer: "Gavin Creel"
       person_id: "37808"
@@ -73,30 +59,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble"
-      performer: "Gina Ferrall"
-      person_id: "40584"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ilona"
       performer: "Jane Krakowski"
       person_id: "52646"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Jenifer Foote"
-      person_id: "54407"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Jim Walton"
-      person_id: "55585"
       billing: null
       start: null
       end: null
@@ -111,20 +76,6 @@ people:
     - character: "Amalia"
       performer: "Laura Benanti"
       person_id: "64856"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Laura Shoop"
-      person_id: "65010"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Michael Fatica"
-      person_id: "78651"
       billing: null
       start: null
       end: null
@@ -1567,15 +1518,8 @@ No pre-Broadway engagement recorded.
 | Arpad | Nicholas Barasch |
 | Arpad Laszlo | Nicholas Barasch |
 | Busboy; Ensemble | Michael Fatica |
-| Ensemble | Cameron Adams |
-| Ensemble | Alison Cimmet |
-| Ensemble | Gina Ferrall |
 | Ensemble | Andrew Kober |
-| Ensemble | Jenifer Foote |
-| Ensemble | Jim Walton |
 | Ensemble | Justin Bowen |
-| Ensemble | Laura Shoop |
-| Ensemble | Michael Fatica |
 | Ensemble | Preston Truman Boyd |
 | Ensemble | Benjamin Eakeley |
 | Ensemble | Sara Edwards |

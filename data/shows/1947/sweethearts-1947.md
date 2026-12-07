@@ -30,30 +30,9 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Singer"
-      performer: "Alice Arnold"
-      person_id: "3132"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Hom. Butterfield Slingsby"
       performer: "Anthony Kemble Cooper"
       person_id: "6194"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dancer"
-      performer: "Aura Vainio"
-      person_id: "7756"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dancer"
-      performer: "Bernice Brady"
-      person_id: "9727"
       billing: null
       start: null
       end: null
@@ -75,13 +54,6 @@ people:
     - character: "Mikel Mikeloviz"
       performer: "\"i\" Bobby Clark"
       person_id: "12260"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dancer"
-      performer: "Bruce Cartwright"
-      person_id: "13141"
       billing: null
       start: null
       end: null
@@ -121,13 +93,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Singer"
-      performer: "Ella Mayer"
-      person_id: "29859"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Gretchen"
       performer: "Eva Soltesz"
       person_id: "32674"
@@ -142,23 +107,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Singer"
-      performer: "Gertrude Hild"
-      person_id: "40257"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Nadine"
       performer: "Gloria Lind"
       person_id: "41098"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dancer"
-      performer: "Ingrid Secretan"
-      person_id: "48300"
       billing: null
       start: null
       end: null
@@ -184,37 +135,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Dancer"
-      performer: "Jeanette Tannan"
-      person_id: "53905"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dancer"
-      performer: "Jeanne Lewis"
-      person_id: "54003"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Singer"
-      performer: "Jim Hawthorne"
-      person_id: "55487"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Adolphus"
       performer: "John Anania"
       person_id: "56773"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dancer"
-      performer: "John Ward"
-      person_id: "58785"
       billing: null
       start: null
       end: null
@@ -229,20 +152,6 @@ people:
     - character: "Singing Girl"
       performer: "La Vernn Yotti"
       person_id: "64459"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Singer"
-      performer: "Lillian Shelley"
-      person_id: "67539"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Singer"
-      performer: "Louis De+Mangus"
-      person_id: "69039"
       billing: null
       start: null
       end: null
@@ -264,13 +173,6 @@ people:
     - character: "Dame Lucy"
       performer: "Marjorie Gateson"
       person_id: "74392"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Singer"
-      performer: "Marjorie Wellock"
-      person_id: "74519"
       billing: null
       start: null
       end: null
@@ -310,13 +212,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Singer"
-      performer: "Nora Neal"
-      person_id: "85205"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Dancing Grl"
       performer: "Olivia Cardone"
       person_id: "86011"
@@ -345,41 +240,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Singing Boy"
-      performer: "Phil Crosbie"
-      person_id: "89559"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Singing Boy"
-      performer: "Raynor Howell"
-      person_id: "91832"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Singer"
-      performer: "Richard Benson"
-      person_id: "92519"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Singing Boy"
-      performer: "Robert Feyti"
-      person_id: "94094"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Peasant"
-      performer: "Robert Reeves"
-      person_id: "94719"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Lt. Karl"
       performer: "Robert Shackleton"
       person_id: "94796"
@@ -387,23 +247,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Dancer"
-      performer: "Sally Sorvo"
-      person_id: "97987"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Singer"
       performer: "Frank Whitmore"
       person_id: "99422"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Captain Laurent"
-      performer: "Tom Perkins"
-      person_id: "105560"
       billing: null
       start: null
       end: null
@@ -840,18 +686,9 @@ No pre-Broadway engagement recorded.
 | Ambassador; Singing Boy | Louis De+Mangus |
 | Ambassador; Singing Boy | Robert Feyti |
 | Baron Petrus Von Tromp | Paul Best |
-| Captain Laurent | Tom Perkins |
 | Captain Laurent; Singing Boy | Tom Perkins |
 | Corinne | Nony Franklin |
 | Dame Lucy | Marjorie Gateson |
-| Dancer | Bruce Cartwright |
-| Dancer | Ingrid Secretan |
-| Dancer | Jeanette Tannan |
-| Dancer | Jeanne Lewis |
-| Dancer | John Ward |
-| Dancer | Aura Vainio |
-| Dancer | Bernice Brady |
-| Dancer | Sally Sorvo |
 | Dancing Boy | Bruce Cartwright |
 | Dancing Boy | James Russell |
 | Dancing Boy | John Ward |
@@ -882,28 +719,15 @@ No pre-Broadway engagement recorded.
 | Mikel Mikeloviz | "i" Bobby Clark |
 | Nadine | Gloria Lind |
 | Pauline | Betty Ann Busch |
-| Peasant | Robert Reeves |
 | Peasant; Singing Boy | Raynor Howell |
 | Peasant; Singing Boy | Robert Reeves |
 | Peter; Singing Boy | Richard Benson |
 | Prima Ballerina | Janice Cioffi |
 | Prince Franz | Mark Dawson |
-| Singer | Ella Mayer |
-| Singer | Alice Arnold |
-| Singer | Gertrude Hild |
-| Singer | Jim Hawthorne |
-| Singer | Lillian Shelley |
-| Singer | Louis De+Mangus |
-| Singer | Marjorie Wellock |
-| Singer | Nora Neal |
-| Singer | Richard Benson |
 | Singer | Frank Whitmore |
 | Singing Boy | Charles Wood |
 | Singing Boy | Edward Cameron Wellman |
 | Singing Boy | Jim Hawthorne |
-| Singing Boy | Phil Crosbie |
-| Singing Boy | Raynor Howell |
-| Singing Boy | Robert Feyti |
 | Singing Boy | Sgt. Frank Whitmore |
 | Singing Girl | Ella Mayer |
 | Singing Girl | Alice Arnold |

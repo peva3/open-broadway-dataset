@@ -44,13 +44,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ross"
-      performer: "Anthony Heald"
-      person_id: "6177"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "John Merrick"
       performer: "Bradley Cooper"
       person_id: "12610"
@@ -59,29 +52,8 @@ people:
       end: null
       note: null
     - character: "Ensemble"
-      performer: "Chris Bannow"
-      person_id: "17672"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
       performer: "Emma Thornett"
       person_id: "30912"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Eric Clem"
-      person_id: "31131"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Carr Gomm"
-      performer: "Henry Stram"
-      person_id: "46402"
       billing: null
       start: null
       end: null
@@ -100,30 +72,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble"
-      performer: "Marguerite Stimpson"
-      person_id: "73014"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Mrs. Kendal"
       performer: "Patricia Clarkson"
       person_id: "86949"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Peter Bradbury"
-      person_id: "89043"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Lord John"
-      performer: "Scott Lowell"
-      person_id: "99015"
       billing: null
       start: null
       end: null
@@ -938,21 +889,15 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| Carr Gomm | Henry Stram |
 | Carr Gomm; Conductor | Henry Stram |
 | Dr. Fredrik Treves | Alessandro Nivola |
 | Duchess; Nurse | Marguerite Stimpson |
 | English Policeman; Orderly | Eric Clem |
-| Ensemble | Chris Bannow |
 | Ensemble | Emma Thornett |
-| Ensemble | Eric Clem |
 | Ensemble | Amanda Mason |
 | Ensemble | Lucas Calhoun |
-| Ensemble | Marguerite Stimpson |
-| Ensemble | Peter Bradbury |
 | Frederick Treves | Alessandro Nivola |
 | John Merrick | Bradley Cooper |
-| Lord John | Scott Lowell |
 | Miss Sandwich; Princess Alexandra; Nurse | Kathryn Meisle |
 | Mrs. Kendal | Patricia Clarkson |
 | Nurse | Emma Thorne |
@@ -960,7 +905,6 @@ No pre-Broadway engagement recorded.
 | Pinhead; Countess; Nurse | Amanda Lea Mason |
 | Pinhead; Will; Orderly | Chris Bannow |
 | Princess | Kathryn Meisle |
-| Ross | Anthony Heald |
 | Ross; Bishop How | Anthony Heald |
 | Voice; Belgian Policeman; Orderly | Peter Bradbury |
 

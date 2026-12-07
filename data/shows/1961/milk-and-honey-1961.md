@@ -59,13 +59,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Porter"
-      performer: "Burt Bier"
-      person_id: "13539"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble"
       performer: "Carlos Macri"
       person_id: "14518"
@@ -76,13 +69,6 @@ people:
     - character: "Mrs. Kessler"
       performer: "Ceil Delli"
       person_id: "15694"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Cantor"
-      performer: "David London"
-      person_id: "22002"
       billing: null
       start: null
       end: null
@@ -144,13 +130,6 @@ people:
       end: null
       note: null
     - character: "Ensemble"
-      performer: "Jane Zachary"
-      person_id: "52811"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
       performer: "John Mandia"
       person_id: "58057"
       billing: null
@@ -160,13 +139,6 @@ people:
     - character: "Shepherd Boy"
       performer: "Johnny Borden"
       person_id: "58907"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Wedding Couple (Groom)"
-      performer: "Jose Gutierrez"
-      person_id: "59308"
       billing: null
       start: null
       end: null
@@ -188,13 +160,6 @@ people:
     - character: "Barbara"
       performer: "Lanna Saunders"
       person_id: "64601"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Wedding Couple (Bride)"
-      performer: "Linda Howe"
-      person_id: "67765"
       billing: null
       start: null
       end: null
@@ -223,20 +188,6 @@ people:
     - character: "Ensemble"
       performer: "Marilyn Stark"
       person_id: "73881"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Matt Turney"
-      person_id: "76636"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Wedding Couple (Groom)"
-      performer: "Michael Nestor"
-      person_id: "79010"
       billing: null
       start: null
       end: null
@@ -286,13 +237,6 @@ people:
     - character: "Ensemble"
       performer: "Penny Ann Green"
       person_id: "88767"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Cafe Arab"
-      performer: "Renato Cibelli"
-      person_id: "92137"
       billing: null
       start: null
       end: null
@@ -1134,9 +1078,7 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Adi | Juki Arkin |
 | Barbara | Lanna Saunders |
-| Cafe Arab | Renato Cibelli |
 | Cafe Arab; Ensemble | Renato Cibelli |
-| Cantor | David London |
 | Cantor; Ensemble | David London |
 | Cantor; Ensemble | Louis Polacek |
 | Clara Weiss | Molly Picon |
@@ -1152,7 +1094,6 @@ No pre-Broadway engagement recorded.
 | Ensemble | Eddie Roll |
 | Ensemble | Edgar A Mastin |
 | Ensemble | Gerald Cardoni |
-| Ensemble | Jane Zachary |
 | Ensemble | John Mandia |
 | Ensemble | Judith Haskell |
 | Ensemble | Anthony De Vecchi |
@@ -1161,7 +1102,6 @@ No pre-Broadway engagement recorded.
 | Ensemble | Louis Gasparinetti |
 | Ensemble | Marceline Decker |
 | Ensemble | Marilyn Stark |
-| Ensemble | Matt Turney |
 | Ensemble | Murray Goldkind |
 | Ensemble | Myrna Aaron |
 | Ensemble | Nina Feinberg |
@@ -1187,7 +1127,6 @@ No pre-Broadway engagement recorded.
 | Mrs. Weinstein | Addi Negri |
 | Phil | Robert Weede |
 | Policeman | Ronald Holgate |
-| Porter | Burt Bier |
 | Ruth | Mimi Benzell |
 | Ruth | Rose Ingraham |
 | Shepherd Boy | Johnny Borden |
@@ -1196,9 +1135,6 @@ No pre-Broadway engagement recorded.
 | Unnamed role | Hermione Gingold |
 | Unnamed role | Marc Hertsens |
 | Unnamed role | Marceline Decker |
-| Wedding Couple (Bride) | Linda Howe |
-| Wedding Couple (Groom) | Jose Gutierrez |
-| Wedding Couple (Groom) | Michael Nestor |
 | Zipporah | Ellen Madison |
 
 Roles are alphabetical; the source does not preserve billing order.

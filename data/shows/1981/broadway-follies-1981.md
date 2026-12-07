@@ -37,13 +37,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Chorus"
-      performer: "Alice Anne Oakes"
-      person_id: "3129"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "The Broadway Follies Chorus"
       performer: "Aurelio Padron"
       person_id: "7764"
@@ -75,20 +68,6 @@ people:
     - character: "Performer"
       performer: "Gaylord Maynard"
       person_id: "37856"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Chorus"
-      performer: "Karen Teti"
-      person_id: "61843"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Chorus"
-      performer: "Kitty Kuhn"
-      person_id: "64019"
       billing: null
       start: null
       end: null
@@ -135,23 +114,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Chorus"
-      performer: "Nancy Meadows"
-      person_id: "83542"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "The Broadway Follies Chorus"
       performer: "R J Peters"
       person_id: "90692"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Chorus"
-      performer: "RJ Peters"
-      person_id: "90792"
       billing: null
       start: null
       end: null
@@ -166,13 +131,6 @@ people:
     - character: "Performer"
       performer: "Scott's Royal Boxers"
       person_id: "99095"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Chorus"
-      performer: "Stephen Bourneuf"
-      person_id: "101208"
       billing: null
       start: null
       end: null
@@ -646,12 +604,6 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| Chorus | Stephen Bourneuf |
-| Chorus | Alice Anne Oakes |
-| Chorus | Karen Teti |
-| Chorus | Kitty Kuhn |
-| Chorus | Nancy Meadows |
-| Chorus | RJ Peters |
 | Performer | Tessie O'Shea |
 | Performer | The Amazing Carazini |
 | Performer | The Dingbats |

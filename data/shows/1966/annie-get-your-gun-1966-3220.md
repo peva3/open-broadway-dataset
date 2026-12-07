@@ -44,23 +44,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Major Domo"
-      performer: "Ben Laney"
-      person_id: "9239"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Dolly Tate"
       performer: "Benay Venuta"
       person_id: "9355"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Singer"
-      performer: "Beno Foster"
-      person_id: "9505"
       billing: null
       start: null
       end: null
@@ -72,23 +58,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Singer"
-      performer: "Bobbi Baird"
-      person_id: "12196"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Frank Butler"
       performer: "Bruce Yarnell"
       person_id: "13270"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Iron Tail"
-      performer: "Brynar Mehl"
-      person_id: "13340"
       billing: null
       start: null
       end: null
@@ -128,13 +100,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Singer"
-      performer: "David Forssen"
-      person_id: "21737"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Little Jake"
       performer: "David Manning"
       person_id: "22034"
@@ -145,13 +110,6 @@ people:
     - character: "Little Girl"
       performer: "Deanna Melody"
       person_id: "22617"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "The Shy Girl"
-      performer: "Diana Banks"
-      person_id: "23244"
       billing: null
       start: null
       end: null
@@ -185,13 +143,6 @@ people:
       end: null
       note: null
     - character: "Dancer"
-      performer: "Eva Marie Sage"
-      person_id: "32638"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dancer"
       performer: "Evelyn Taylor"
       person_id: "33016"
       billing: null
@@ -213,22 +164,8 @@ people:
       end: null
       note: null
     - character: "Dancer"
-      performer: "Gary Jendell"
-      person_id: "37719"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dancer"
       performer: "Gene Myers"
       person_id: "37998"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Mr. Ernest Henderson"
-      performer: "Grant Spradling"
-      person_id: "41828"
       billing: null
       start: null
       end: null
@@ -247,13 +184,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Minnie (Her Sister)"
-      performer: "Holly Sherwood"
-      person_id: "47159"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Dolly Tate"
       performer: "Iris O'Connor"
       person_id: "48629"
@@ -268,20 +198,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Jessie (Her Sister)"
-      performer: "Jeanne Tanzy"
-      person_id: "54041"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Indian Boy"
-      performer: "Jeffrey Scott"
-      person_id: "54347"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Dancer"
       performer: "Jeremy Ives"
       person_id: "54733"
@@ -292,13 +208,6 @@ people:
     - character: "Charlie Davenport"
       performer: "Jerry Orbach"
       person_id: "55001"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Singer"
-      performer: "Jim Lynn"
-      person_id: "55507"
       billing: null
       start: null
       end: null
@@ -324,30 +233,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Mrs. Yellow Foot"
-      performer: "Kuniko Narai"
-      person_id: "64205"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Singer"
-      performer: "Lynn Carroll"
-      person_id: "70416"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Singer"
       performer: "Lynn Dovel"
       person_id: "70423"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Singer"
-      performer: "Marc Rowan"
-      person_id: "72049"
       billing: null
       start: null
       end: null
@@ -362,20 +250,6 @@ people:
     - character: "Mrs. Sylvia Potter-Porter"
       performer: "Mary Falconer"
       person_id: "75756"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Singer"
-      performer: "Patricia Hall"
-      person_id: "86999"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Mr. Schuyler Adams"
-      performer: "Ronn Carroll"
-      person_id: "95839"
       billing: null
       start: null
       end: null
@@ -404,20 +278,6 @@ people:
     - character: "Dancer"
       performer: "Ruth Lawrence"
       person_id: "97271"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dancer"
-      performer: "Tony Catanzaro"
-      person_id: "105857"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Mr. T.L.C. Keeler"
-      performer: "Walt Hunter"
-      person_id: "108895"
       billing: null
       start: null
       end: null
@@ -945,15 +805,12 @@ No pre-Broadway engagement recorded.
 | Col. William F. Cody (Buffalo Bill) | Rufus Smith |
 | Col. Wm. F. Cody (Buffalo Bill) | Rufus Smith |
 | Conductor; Singer | Jim Lynn |
-| Dancer | Tony Catanzaro |
 | Dancer | Bjarne Buchtrup |
 | Dancer | Carolyn Dyer |
 | Dancer | Daniel Joel |
 | Dancer | Diane Banks |
-| Dancer | Eva Marie Sage |
 | Dancer | Evelyn Taylor |
 | Dancer | Frank Derbas |
-| Dancer | Gary Jendell |
 | Dancer | Gene Myers |
 | Dancer | Jeremy Ives |
 | Dancer | Joanne DiVito |
@@ -972,49 +829,32 @@ No pre-Broadway engagement recorded.
 | Dr. Percy Ferguson; Singer | Marc Rowan |
 | Foster Wilson; Mr. Schuyler Adams | Ronn Carroll |
 | Frank Butler | Bruce Yarnell |
-| Indian Boy | Jeffrey Scott |
 | Indian Boy; Little Boy | Jeffrey Scott |
-| Iron Tail | Brynar Mehl |
 | Jessie | Jeanne Tanzy |
-| Jessie (Her Sister) | Jeanne Tanzy |
 | Little Girl | Deanna Melody |
 | Little Jake | David Manning |
 | Mac (Property Man) | John Dorrin |
 | Mac; Mr. Clay; Singer | John Dorrin |
-| Major Domo | Ben Laney |
 | Major Domo; Singer | Ben Laney |
 | Major Gordon Lillie (Pawnee Bill) | Jack Dabdoub |
 | Minnie | Holly Sherwood |
-| Minnie (Her Sister) | Holly Sherwood |
-| Mr. Ernest Henderson | Grant Spradling |
 | Mr. Ernest Henderson; Singer | Grant Spradling |
-| Mr. Schuyler Adams | Ronn Carroll |
-| Mr. T.L.C. Keeler | Walt Hunter |
 | Mr. T.L.C. Keeler; Pawnee's Messenger; Singer | Walt Hunter |
 | Mrs. Ernest Henderson; Singer | Lynn Carroll |
 | Mrs. Little Horse; Singer; Sylvia Potter-Porter | Mary Falconer |
 | Mrs. Percy Ferguson; Singer | Bobbi Baird |
 | Mrs. Schyler Adams; Singer | Patricia Hall |
 | Mrs. Sylvia Potter-Porter | Mary Falconer |
-| Mrs. Yellow Foot | Kuniko Narai |
 | Nellie | Donna Conforti |
 | Porter; Singer | Beno Foster |
 | Singer | Susan Terry |
-| Singer | Bobbi Baird |
 | Singer | Chrysten Caroll |
 | Singer | Chrysten Carroll |
-| Singer | David Forssen |
 | Singer | Florence Mercer |
-| Singer | Jim Lynn |
 | Singer | Kenny Adams |
-| Singer | Lynn Carroll |
 | Singer | Lynn Dovel |
-| Singer | Marc Rowan |
 | Singer | Audrey Dearden |
-| Singer | Patricia Hall |
-| Singer | Beno Foster |
 | Singer; Waiter | David Forssen |
-| The Shy Girl | Diana Banks |
 | Unnamed role | Ronald Stratton |
 | Wild Horse (Ceremonial Dancer) | Tony Catanzaro |
 

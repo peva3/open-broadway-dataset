@@ -44,13 +44,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Mr. Darling"
-      performer: "Boris Karloff"
-      person_id: "12486"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Nibs"
       performer: "Buzzy Martin"
       person_id: "13618"
@@ -100,13 +93,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Tiger Lilly"
-      performer: "Gloria Patrice"
-      person_id: "41124"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Mullins"
       performer: "Harry Allen"
       person_id: "43716"
@@ -121,37 +107,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Flash McCready"
-      performer: "Jay Riley"
-      person_id: "53344"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Jean Arthur"
-      person_id: "53420"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Joe E Marks"
-      person_id: "56309"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Noodles"
       performer: "John Dennis"
       person_id: "57261"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Indian"
-      performer: "Kenneth Davis"
-      person_id: "63327"
       billing: null
       start: null
       end: null
@@ -177,13 +135,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Performer"
-      performer: "Marcia Henderson"
-      person_id: "72155"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Cecco"
       performer: "Nehemiah Persoff"
       person_id: "84089"
@@ -194,13 +145,6 @@ people:
     - character: "Indian"
       performer: "Norman DeJoie"
       person_id: "85391"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Nana"
-      performer: "Norman Shelley"
-      person_id: "85493"
       billing: null
       start: null
       end: null
@@ -257,13 +201,6 @@ people:
     - character: "Jukes"
       performer: "Will Scholz"
       person_id: "110045"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Canary Robb"
-      performer: "William Sumner"
-      person_id: "111558"
       billing: null
       start: null
       end: null
@@ -767,17 +704,14 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Alf Mason; Indian | Kenneth Davis |
 | Big Chief Panther | Ronnie Aul |
-| Canary Robb | William Sumner |
 | Canary Robb; Indian | William Sumner |
 | Cecco | Nehemiah Persoff |
 | Cookson | William Marshall |
 | Curly | Philip Hepburn |
 | First Twin | Charles Brill |
-| Flash McCready | Jay Riley |
 | Flash McCready; Indian | Jay Riley |
 | Gentleman Starkey | David Kurlan |
 | Indian | Fred Neal |
-| Indian | Kenneth Davis |
 | Indian | Norman DeJoie |
 | James Hook; Mr. Darling | Boris Karloff |
 | John Napoleon Darling | Jack Dimond |
@@ -788,24 +722,18 @@ No pre-Broadway engagement recorded.
 | Mermaid | Eleanor Winter |
 | Mermaid | Lucy Hillary |
 | Michael Nicolas Darling | Charles Taylor |
-| Mr. Darling | Boris Karloff |
 | Mrs. Darling | Peg Hillias |
 | Mullins | Harry Allen |
-| Nana | Norman Shelley |
 | Nana | Norman Shelly |
 | Nana; The Crocodile | Norman Shelley |
 | Nibs | Buzzy Martin |
 | Noodles | John Dennis |
-| Performer | Jean Arthur |
-| Performer | Joe E Marks |
-| Performer | Marcia Henderson |
 | Peter Pan | Jean Arthur |
 | Peter Pan | Barbara Baxley |
 | Pirate | Kenneth Utt |
 | Second Twin | Edward Benjamin |
 | Slightly | Richard Knox |
 | Smee | Joe E Marks |
-| Tiger Lilly | Gloria Patrice |
 | Tootles | Lee Barnett |
 | Unnamed role | Jackson Perkins |
 | Wendy Moira Angela Darling | Marcia Henderson |

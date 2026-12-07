@@ -44,13 +44,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Marquis Milton"
-      performer: "Boris Aplon"
-      person_id: "12474"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Dancer"
       performer: "Carmen Gutierrez"
       person_id: "14621"
@@ -65,51 +58,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Very Old Inquisitor"
-      performer: "Charles Aschmann"
-      person_id: "15908"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Dancer"
       performer: "Charles Czarny"
       person_id: "16134"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dancer"
-      performer: "Charles Morrell"
-      person_id: "16763"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Captain"
-      performer: "Conrad Bain"
-      person_id: "19492"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Lady Cutely"
-      performer: "Dori Davis"
-      person_id: "24593"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Woman"
-      performer: "Doris Okerson"
-      person_id: "24730"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Singer"
-      performer: "Dorothy Krebill"
-      person_id: "25210"
       billing: null
       start: null
       end: null
@@ -124,20 +75,6 @@ people:
     - character: "Dancer"
       performer: "Frances Noble"
       person_id: "34774"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Lady Soothly"
-      performer: "Fred Jones"
-      person_id: "36483"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Lady Toothly"
-      performer: "George Blackwell"
-      person_id: "38387"
       billing: null
       start: null
       end: null
@@ -205,13 +142,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Dutch Lady"
-      performer: "Margaret Roy"
-      person_id: "72632"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Infant Casmira"
       performer: "Maria Novotna"
       person_id: "73127"
@@ -222,13 +152,6 @@ people:
     - character: "Dancer"
       performer: "Marvin Gordon"
       person_id: "75466"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Duchess"
-      performer: "Maud Scheerer"
-      person_id: "76913"
       billing: null
       start: null
       end: null
@@ -254,13 +177,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Prefect of Police"
-      performer: "Norman Roland"
-      person_id: "85482"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Singer"
       performer: "Peggyann Alderman"
       person_id: "88734"
@@ -268,44 +184,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Arab Conjurer"
-      performer: "Robert Barry"
-      person_id: "93745"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Beggar"
-      performer: "Robert Cosden"
-      person_id: "93916"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Baron/Prince Ivan"
-      performer: "Robert Mesrobian"
-      person_id: "94538"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Candide"
       performer: "Robert Rounseville"
       person_id: "94758"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Pilgrim Father"
-      performer: "Robert Rue"
-      person_id: "94761"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Wine-Seller"
-      performer: "Stanley Grover"
-      person_id: "100885"
       billing: null
       start: null
       end: null
@@ -318,22 +199,8 @@ people:
       end: null
       note: null
     - character: "Singer"
-      performer: "Tony Drake"
-      person_id: "105878"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Singer"
       performer: "Vivian Laurence"
       person_id: "108171"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ferone"
-      performer: "William Chapman"
-      person_id: "110381"
       billing: null
       start: null
       end: null
@@ -341,27 +208,6 @@ people:
     - character: "Governor of Buenos Aires"
       performer: "William Olvis"
       person_id: "111269"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dr. Pangloss; Martin"
-      performer: "Max Adrian"
-      person_id: "77289"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Cunegonde; Scrub Lady"
-      performer: "Barbara Cook"
-      person_id: "8186"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Madame Sofronia; Old Lady"
-      performer: "Irra Petina"
-      person_id: "48700"
       billing: null
       start: null
       end: null
@@ -929,60 +775,41 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Alchemist; Duke of Naples; Singer; Very Old Inquisitor | Charles Aschmann |
-| Arab Conjurer | Robert Barry |
 | Arab Conjurer; Croupier; Singer | Robert Barry |
 | Atheist; Bear Man; Pilgrim Father; Singer | Robert Rue |
-| Baron/Prince Ivan | Robert Mesrobian |
 | Baron; Prince Ivan; Singer | Robert Mesrobian |
 | Bear; Dancer | Charles Morrell |
-| Beggar | Robert Cosden |
 | Beggar; Dutch Lady; Grocery Lady; Singer | Margaret Roy |
 | Beggar; Junkman | Robert Cosden |
 | Beggar; Lady Richmond; Officer; Singer | Thomas Pyle |
 | Candide | Robert Rounseville |
-| Captain | Conrad Bain |
 | Captain; King of Hesse; Very, Very Old Insquisitor | Conrad Bain |
 | Cunegonde/Scrub Lady | Barbara Cook |
-| Cunegonde; Scrub Lady | Barbara Cook |
 | Dancer | Carmen Gutierrez |
 | Dancer | Charles Czarny |
-| Dancer | Charles Morrell |
 | Dancer | Frances Noble |
 | Dancer | Alvin Beam |
 | Dancer | Gloria Stevens |
 | Dancer | Liane Plane |
 | Dancer | Marvin Gordon |
 | Dr. Pangloss/Martin | Max Adrian |
-| Dr. Pangloss; Martin | Max Adrian |
-| Duchess | Maud Scheerer |
 | Duchess; French Lady | Maud Scheerer |
-| Dutch Lady | Margaret Roy |
 | Dutch Man; Officer; Singer | Tony Drake |
-| Ferone | William Chapman |
 | Ferone; Lawyer | William Chapman |
 | Governor of Buenos Aires | William Olvis |
 | Governor of Buenos Aires | William Edward Olvis |
 | Hesse's General; Prefect of Police | Norman Roland |
 | Infant Casmira | Maria Novotna |
-| Lady Cutely | Dori Davis |
 | Lady Cutely; Singer | Dori Davis |
-| Lady Soothly | Fred Jones |
 | Lady Soothly; Singer | Fred Jones |
-| Lady Toothly | George Blackwell |
 | Lady Toothly; Officer; Singer | George Blackwell |
-| Madame Sofronia; Old Lady | Irra Petina |
 | Man; Marquis Milton | Boris Aplon |
-| Marquis Milton | Boris Aplon |
 | Maximilian | Louis Edmonds |
 | Officers | Thomas Pyle |
 | Old Lady/Madame Sofronia | Irra Petina |
 | Performer | Carmen Mathews |
-| Pilgrim Father | Robert Rue |
 | Pilgrim Mother; Singer | Dorothy Krebill |
-| Prefect of Police | Norman Roland |
-| Singer | Tony Drake |
 | Singer | Vivian Laurence |
-| Singer | Dorothy Krebill |
 | Singer | Dorothy White |
 | Singer | Henry F Lawrence |
 | Singer | Henry Lawrence |
@@ -996,9 +823,6 @@ No pre-Broadway engagement recorded.
 | Singer; Wine-Seller | Stanley Grover |
 | Singer; Woman | Doris Okerson |
 | Sultan Milton | Joseph Bernard |
-| Very Old Inquisitor | Charles Aschmann |
-| Wine-Seller | Stanley Grover |
-| Woman | Doris Okerson |
 
 Roles are alphabetical; the source does not preserve billing order.
 

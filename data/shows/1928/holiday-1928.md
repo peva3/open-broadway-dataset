@@ -121,13 +121,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Unnamed role"
-      performer: "Beatrice Ames"
-      person_id: "8731"
-      billing: null
-      start: null
-      end: null
-      note: null
   understudies: []
   swings: []
   standbys: []
@@ -288,7 +281,6 @@ No pre-Broadway engagement recorded.
 | Nick Potter | Donald Ogden Stewart |
 | Seton Cram | Thaddeus Clancy |
 | Susan Potter | Barbara White |
-| Unnamed role | Beatrice Ames |
 | Unnamed role | Elizabeth Forrester |
 
 Roles are alphabetical; the source does not preserve billing order.

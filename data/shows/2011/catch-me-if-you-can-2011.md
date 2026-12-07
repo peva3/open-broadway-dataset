@@ -206,13 +206,6 @@ people:
       end: null
       note: null
     - character: "Ensemble"
-      performer: "Rachelle Rak"
-      person_id: "90894"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
       performer: "Sabrina Sloan"
       person_id: "97742"
       billing: null
@@ -229,13 +222,6 @@ people:
     - character: "Ensemble"
       performer: "Sarrah Strimel"
       person_id: "98845"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Timothy McCuen Piggee"
-      person_id: "105083"
       billing: null
       start: null
       end: null
@@ -1618,7 +1604,6 @@ No pre-Broadway engagement recorded.
 | Brenda Strong | Kerry Butler |
 | Carol Strong | Linda Hart |
 | Cheryl Ann; Ensemble | Rachelle Rak |
-| Ensemble | Timothy McCuen Piggee |
 | Ensemble | Bob Gaynor |
 | Ensemble | Candace Marie Woods |
 | Ensemble | Candice Marie Woods |
@@ -1633,7 +1618,6 @@ No pre-Broadway engagement recorded.
 | Ensemble | Kearran Giovanni |
 | Ensemble | Lisa Gajda |
 | Ensemble | Michael X Martin |
-| Ensemble | Rachelle Rak |
 | Ensemble | Sabrina Sloan |
 | Ensemble | Sarrah Strimel |
 | Ensemble | Aleksandr Ivan Pevec |

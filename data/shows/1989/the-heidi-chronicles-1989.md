@@ -37,30 +37,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Jill"
-      performer: "Anne Lange"
-      person_id: "5852"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Peter Patrone"
       performer: "Boyd Gaines"
       person_id: "12539"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Becky"
-      performer: "Cynthia Nixon"
-      person_id: "20224"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "TV Attendant"
-      performer: "Drew McVety"
-      person_id: "25827"
       billing: null
       start: null
       end: null
@@ -75,13 +54,6 @@ people:
     - character: "Heidi Holland"
       performer: "Joan Allen"
       person_id: "55811"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "April"
-      performer: "Joanne Camp"
-      person_id: "56116"
       billing: null
       start: null
       end: null
@@ -1201,21 +1173,17 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| April | Joanne Camp |
 | April; Betsy; Fran; Molly | Joanne Camp |
-| Becky | Cynthia Nixon |
 | Becky; Clara; Denise | Cynthia Nixon |
 | Chris Boxer | Stephen Stout |
 | Chris Boxer; Mark; Ray; TV Attendant; Waiter | Drew McVety |
 | Clara | Amanda Carlin |
 | Debbie; Jill; Lisa | Anne Lange |
 | Heidi Holland | Joan Allen |
-| Jill | Anne Lange |
 | Peter Patrone | Boyd Gaines |
 | Scoop Rosenbaum | Peter Friedman |
 | Susan Johnston | Ellen Parker |
 | Susan Johnston | Laura Hicks |
-| TV Attendant | Drew McVety |
 | Unnamed role | Tony Shalhoub |
 | Unnamed role | Brooke Adams |
 | Unnamed role | Christine Lahti |

@@ -136,13 +136,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Dancing ensemble"
-      performer: "George Young"
-      person_id: "39635"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Mr. Lung"
       performer: "Harry Shaw Lowe"
       person_id: "44392"
@@ -160,13 +153,6 @@ people:
     - character: "Frankie Wing"
       performer: "Jack Soo"
       person_id: "50667"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Linda Low in the ballet"
-      performer: "Jo Anne Miya"
-      person_id: "55749"
       billing: null
       start: null
       end: null
@@ -959,7 +945,6 @@ No pre-Broadway engagement recorded.
 | Dancing ensemble | Fumi Akimoto |
 | Dancing ensemble | George Li |
 | Dancing ensemble | George Minami |
-| Dancing ensemble | George Young |
 | Dancing ensemble | Helen Funai |
 | Dancing ensemble | Jose Ahumada |
 | Dancing ensemble | Mabel Wing |
@@ -979,7 +964,6 @@ No pre-Broadway engagement recorded.
 | Frankie Wing | Jack Soo |
 | Helen Chao | Arabella Hong |
 | Linda Low | Pat Suzuki |
-| Linda Low in the ballet | Jo Anne Miya |
 | Liu Ma | Rose Quong |
 | Madam Fong | Eileen NaKamura |
 | Madam Liang | Juanita Hall |

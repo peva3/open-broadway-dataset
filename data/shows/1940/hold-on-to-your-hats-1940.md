@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Rita"
-      performer: "\"Jinx\" Falkenburg"
-      person_id: "15"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Tanner Sister"
       performer: "\"Mickey\" Tanner"
       person_id: "18"
@@ -303,13 +296,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Radio Ace"
-      performer: "Joe Stoner"
-      person_id: "56521"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Radio Announcer"
       performer: "John Randolph"
       person_id: "58402"
@@ -376,13 +362,6 @@ people:
     - character: "Tanner Sister"
       performer: "Martha Tanner"
       person_id: "75170"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "\"Old Man\" Hawkins"
-      performer: "Marty Drake"
-      person_id: "75410"
       billing: null
       start: null
       end: null
@@ -697,7 +676,6 @@ No pre-Broadway engagement recorded.
 | "Concho" | Bert Gordon |
 | "Dinky" | Russ Brown |
 | "Lon" | George Church |
-| "Old Man" Hawkins | Marty Drake |
 | "Old Man" Hawkins; Radio Ace | Marty Drake |
 | "Shep" Martin; Radio Ace | Joe Stoner |
 | "Slim" | Gil Lamb |
@@ -741,14 +719,12 @@ No pre-Broadway engagement recorded.
 | Mamie | Martha Raye |
 | Pedro | Will Kuluva |
 | Pete | Jack Whiting |
-| Radio Ace | Joe Stoner |
 | Radio Ace | Lou Stoner |
 | Radio Announcer | John Randolph |
 | Ranchette | Iris Wayne |
 | Ranchette | Anita Jakobi |
 | Ranchette | Janis Williams |
 | Ranchette | Margie Greene |
-| Rita | "Jinx" Falkenburg |
 | Sheriff | Lew Eckles |
 | Shirley | Eunice Healey |
 | Sierra | Margaret Irving |

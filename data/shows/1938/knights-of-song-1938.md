@@ -44,13 +44,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Pitti-Sing"
-      performer: "Annamary Dickey"
-      person_id: "5765"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble"
       performer: "Anthony Ferrara"
       person_id: "6168"
@@ -68,13 +61,6 @@ people:
     - character: "Ensemble"
       performer: "Beulah Blake"
       person_id: "10889"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "James Caldwell Bradley"
-      performer: "Bruce Evans"
-      person_id: "13164"
       billing: null
       start: null
       end: null
@@ -100,13 +86,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Tribune Reporter"
-      performer: "David Showalter"
-      person_id: "22284"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble"
       performer: "Davie Gladstone"
       person_id: "22459"
@@ -115,22 +94,8 @@ people:
       end: null
       note: null
     - character: "Ensemble"
-      performer: "Dorothy Johnson"
-      person_id: "25174"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
       performer: "Earl Ashcroft"
       person_id: "26345"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Corcoran"
-      performer: "Earle MacVeigh"
-      person_id: "26478"
       billing: null
       start: null
       end: null
@@ -163,30 +128,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Singer"
-      performer: "Everett West"
-      person_id: "33081"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble"
       performer: "Freeman Bloodgood"
       person_id: "37133"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Singer"
-      performer: "George Vaughan"
-      person_id: "39520"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Gladstone Waldrip"
-      person_id: "40704"
       billing: null
       start: null
       end: null
@@ -219,13 +163,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Officer of the Deck"
-      performer: "Karl Holly"
-      person_id: "61895"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Singer"
       performer: "Laurence Siegel"
       person_id: "65143"
@@ -240,13 +177,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Flunkey"
-      performer: "Leonard Rocky"
-      person_id: "66438"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble"
       performer: "Lois Kirk"
       person_id: "68346"
@@ -254,30 +184,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Singer"
-      performer: "Martha Burnett"
-      person_id: "75051"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Sarah Burnside"
       performer: "Martha Roberts"
       person_id: "75156"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Buttercup"
-      performer: "Mary Dyer"
-      person_id: "75717"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Katisha"
-      performer: "Mary Hoppel"
-      person_id: "75876"
       billing: null
       start: null
       end: null
@@ -292,13 +201,6 @@ people:
     - character: "His Royal Highness, Albert Edward, Prince of Wales"
       performer: "Monty Woolley"
       person_id: "81761"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Clara"
-      performer: "Myrtis Jackson"
-      person_id: "83173"
       billing: null
       start: null
       end: null
@@ -325,29 +227,8 @@ people:
       end: null
       note: null
     - character: "Ensemble"
-      performer: "Norman Gray"
-      person_id: "85411"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Singer"
-      performer: "Orlo Rexford"
-      person_id: "86157"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
       performer: "Paul Davin"
       person_id: "87541"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Judge"
-      performer: "Ralph Bunker"
-      person_id: "91022"
       billing: null
       start: null
       end: null
@@ -376,13 +257,6 @@ people:
     - character: "Oscar Wilde"
       performer: "Robert Chisholm"
       person_id: "93877"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Robert Collins"
-      person_id: "93899"
       billing: null
       start: null
       end: null
@@ -418,13 +292,6 @@ people:
     - character: "Vera Tracy"
       performer: "Shannon Dean"
       person_id: "99487"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Mabel"
-      performer: "Shirley Dale"
-      person_id: "99901"
       billing: null
       start: null
       end: null
@@ -796,11 +663,8 @@ No pre-Broadway engagement recorded.
 | Arthur Seymour Sullivan | John Moore |
 | Bosum; Ensemble; Singer | George Vaughan |
 | Butler; Ensemble | Robert Collins |
-| Buttercup | Mary Dyer |
 | Buttercup; Ruth; Singer | Mary Dyer |
-| Clara | Myrtis Jackson |
 | Clara; Josephine; Kate; Patience; Singer | Myrtis Jackson |
-| Corcoran | Earle MacVeigh |
 | Corcoran; Samuel; Singer | Earle MacVeigh |
 | Cousin Hebe; Mabel; Singer; Three Little Maids; Yum-Yum | Shirley Dale |
 | Dame Carruthers; Katisha; Singer | Mary Hoppel |
@@ -812,22 +676,18 @@ No pre-Broadway engagement recorded.
 | Ensemble | Betty Sparks |
 | Ensemble | Beulah Blake |
 | Ensemble | Davie Gladstone |
-| Ensemble | Dorothy Johnson |
 | Ensemble | Earl Ashcroft |
 | Ensemble | Edward Hayes |
 | Ensemble | Emily Marsh |
 | Ensemble | Freeman Bloodgood |
-| Ensemble | Gladstone Waldrip |
 | Ensemble | Angus Cairns |
 | Ensemble | Ann Francis |
 | Ensemble | Jay Amiss |
 | Ensemble | Anthony Ferrara |
 | Ensemble | Lois Kirk |
 | Ensemble | Norman Crandall |
-| Ensemble | Norman Gray |
 | Ensemble | Paul Davin |
 | Ensemble | Remington Olmstead |
-| Ensemble | Robert Collins |
 | Ensemble | Ruth Wenton |
 | Ensemble | Sally Hadley |
 | Ensemble | Sandra Nova |
@@ -837,7 +697,6 @@ No pre-Broadway engagement recorded.
 | Ensemble; Officer of the Deck | Karl Holly |
 | Ensemble; Singer | Laurence Siegel |
 | Ensemble; Timer Reporter | Gladstone Waldrip |
-| Flunkey | Leonard Rocky |
 | Frederic; Marco; Nanki-Poo; Ralph; Singer; Thomas | Everett West |
 | George Bernard Shaw | Winston O'Keefe |
 | Harris | Victor Beecroft |
@@ -846,33 +705,22 @@ No pre-Broadway engagement recorded.
 | His Imperial Highness, Crown Prince Wilhelm | Rex Williams |
 | His Royal Highness, Albert Edward, Prince of Wales | Monty Woolley |
 | Isabelle; Midshipmate; Peep-Bo; Singer | Martha Burnett |
-| James Caldwell Bradley | Bruce Evans |
 | James Caldwell Bradley; Perkins | Bruce Evans |
 | James McNeil Whistler | Charles Atkin |
-| Judge | Ralph Bunker |
 | Judge; Major General; Singer; Sir Joseph Porter | Ralph Bunker |
-| Katisha | Mary Hoppel |
 | Lord Ansel; Tribune Reporter | David Showalter |
-| Mabel | Shirley Dale |
 | Maid | Carrie Glenn |
 | Mary Lou Simmons | Eva Paul |
 | McManus | John Adair |
 | Mrs. Cynthia Bradley | Natalie Hall |
 | Mrs. Gilbert | Rosalind Ivan |
-| Officer of the Deck | Karl Holly |
 | Organ Grinder | Burr Crandall |
 | Oscar Wilde | Robert Chisholm |
 | Pirate King | Lawrence Siegle |
-| Pitti-Sing | Annamary Dickey |
 | Richard D'Oyly Carte | Reginald Bach |
 | Sarah Burnside | Martha Roberts |
-| Singer | Everett West |
-| Singer | George Vaughan |
 | Singer | Laurence Siegel |
-| Singer | Martha Burnett |
-| Singer | Orlo Rexford |
 | Three Little Maids | Vera Deane |
-| Tribune Reporter | David Showalter |
 | Union Delegate | William Foran |
 | Vera Tracy | Shannon Dean |
 | Wardrobe Woman | Shirley Gale |

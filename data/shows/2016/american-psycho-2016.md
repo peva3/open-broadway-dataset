@@ -30,20 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Craig McDermott"
-      performer: "Alex Michael Stoll"
-      person_id: "2522"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Mrs. Wolfe"
-      performer: "Alice Ripley"
-      person_id: "3444"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Victoria"
       performer: "Anna Eilinsfeld"
       person_id: "5538"
@@ -96,13 +82,6 @@ people:
     - character: "Evelyn Williams"
       performer: "Helene Yorke"
       person_id: "45846"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Christine"
-      performer: "Holly James"
-      person_id: "47153"
       billing: null
       start: null
       end: null
@@ -1224,10 +1203,8 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Al; Detective Donald Kimball | Keith Randolph Smith |
 | ATM; Craig McDermott; Tom Cruise | Alex Michael Stoll |
-| Christine | Holly James |
 | Courtney Lawrence | Morgan Weed |
 | Courtney Lawrence | Morgan Weed Whitley |
-| Craig McDermott | Alex Michael Stoll |
 | David Van Patten | Dave Thomas Brown |
 | Detective Kimball | Keith Randolph Smith |
 | Evelyn Williams | Helene Yorke |
@@ -1235,7 +1212,6 @@ No pre-Broadway engagement recorded.
 | Jean | Jennifer Damiano |
 | Luis Carruthers | Brandon Kalm |
 | Luis Carruthers | Jordan Dean |
-| Mrs. Wolfe | Alice Ripley |
 | Patrick Bateman | Benjamin Walker |
 | Paul Owen | Drew Moerlein |
 | Sabrina | Ericka Hunter |

@@ -205,13 +205,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "A Trooper"
-      performer: "William Shea"
-      person_id: "111488"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Lieut. Grenzel"
       performer: "Francis Grover Cleveland"
       person_id: "35013"
@@ -360,7 +353,6 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | 1st Inspector | Albert Ward |
 | 2nd Inspector; A Trooper | William Shea |
-| A Trooper | William Shea |
 | Anton | Albert Bergh |
 | Cardinal von Urbas | John McKee |
 | Dahlmann | Frank Richards |

@@ -30,34 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Performer"
-      performer: "Curt Jurgens"
-      person_id: "20111"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Dolph Sweet"
-      person_id: "23848"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Geraldine Page"
-      person_id: "40003"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Rosetta LeNoire"
-      person_id: "96322"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Kurt Schonforn"
       performer: "Hans Gudegast"
       person_id: "pbp-hansgudegast"
@@ -363,10 +335,6 @@ No pre-Broadway engagement recorded.
 | Kurt Schonforn | Hans Gudegast |
 | Lila Sparrow | Joan Wetmore |
 | Oriane Brice | Geraldine Page |
-| Performer | Curt Jurgens |
-| Performer | Dolph Sweet |
-| Performer | Geraldine Page |
-| Performer | Rosetta LeNoire |
 | Willy Kane | Logan Ramsey |
 
 Roles are alphabetical; the source does not preserve billing order.

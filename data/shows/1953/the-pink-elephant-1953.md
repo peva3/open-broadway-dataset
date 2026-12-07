@@ -93,23 +93,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Second Bellhop"
-      performer: "Jon Richards"
-      person_id: "59059"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Bellhop"
       performer: "Lee Krieger"
       person_id: "65646"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "A Visitor"
-      performer: "Martin Tarby"
-      person_id: "75376"
       billing: null
       start: null
       end: null
@@ -331,7 +317,6 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| A Visitor | Martin Tarby |
 | A Visitor; Evans | Martin Tarby |
 | Bellhop | Lee Krieger |
 | Bubbles LeTroy | Roslyn Valero |
@@ -345,7 +330,6 @@ No pre-Broadway engagement recorded.
 | Peggy Boyd | Jean Casto |
 | Priscilla | Joel Wesley |
 | Reporter | John O'Hare |
-| Second Bellhop | Jon Richards |
 | Second Bellhop; Waiter | Jon Richards |
 | Sonny Bannerman | Bruce Gordon |
 | Two-Gun Anderson | Arthur Tell |

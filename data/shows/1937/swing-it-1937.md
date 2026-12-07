@@ -100,13 +100,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Su San"
-      performer: "Dorothy Turner"
-      person_id: "25442"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble"
       performer: "Edna Deas"
       person_id: "27413"
@@ -145,13 +138,6 @@ people:
     - character: "Sadie"
       performer: "Frances Everett"
       person_id: "34612"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Flatfut"
-      performer: "Frank Jackson"
-      person_id: "35608"
       billing: null
       start: null
       end: null
@@ -678,7 +664,6 @@ No pre-Broadway engagement recorded.
 | Ensemble; Flatfut | Frank Jackson |
 | Ensemble; Su San | Dorothy Turner |
 | Ethel | Marion Brantley |
-| Flatfut | Frank Jackson |
 | Gabby | George Booker |
 | Ginger | James Mordecai |
 | Gladys | Olena Williams |
@@ -695,7 +680,6 @@ No pre-Broadway engagement recorded.
 | Smoky | Leo Bailey |
 | Smoky | Richard Webb |
 | Steve | Sonny Thompson |
-| Su San | Dorothy Turner |
 | Swipes | Lawrence Lomax |
 
 Roles are alphabetical; the source does not preserve billing order.

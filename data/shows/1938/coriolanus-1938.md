@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "7th Citizen"
-      performer: "Allan Dailey"
-      person_id: "3661"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Junius Brutus"
       performer: "Charles Berre"
       person_id: "15975"
@@ -44,23 +37,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "1st Volscian Senator"
-      performer: "Dann Malloy"
-      person_id: "21139"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "3rd Serving Man"
       performer: "Douglas Campbell"
       person_id: "25644"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Messenger"
-      performer: "Edward Hankel"
-      person_id: "27951"
       billing: null
       start: null
       end: null
@@ -93,13 +72,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "1st Conspirator"
-      performer: "George McSweeney"
-      person_id: "39122"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Roman Senator"
       performer: "George Shields"
       person_id: "39399"
@@ -117,13 +89,6 @@ people:
     - character: "3rd Citizen"
       performer: "Harry Jenkins"
       person_id: "44096"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "2nd Citizen"
-      performer: "Henry Pemberton"
-      person_id: "46315"
       billing: null
       start: null
       end: null
@@ -201,20 +166,6 @@ people:
     - character: "Cominius"
       performer: "W O McWatters"
       person_id: "108559"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "1st Guard"
-      performer: "Wayland Strong"
-      person_id: "109582"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "1st Citizen"
-      performer: "Willard Foster"
-      person_id: "110094"
       billing: null
       start: null
       end: null
@@ -427,15 +378,10 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| 1st Citizen | Willard Foster |
 | 1st Citizen; 1st Lord | Willard Foster |
-| 1st Conspirator | George McSweeney |
 | 1st Conspirator; 4th Citizen | George McSweeney |
-| 1st Guard | Wayland Strong |
 | 1st Guard; 1st Serving Man | Wayland Strong |
-| 1st Volscian Senator | Dann Malloy |
 | 1st Volscian Senator; 3rd Conspirator | Dann Malloy |
-| 2nd Citizen | Henry Pemberton |
 | 2nd Citizen; 2nd Volscian Senator | Henry Pemberton |
 | 2nd Conspirator; 2nd Guard; 7th Citizen; Lieut. to Aufidius | Allan Dailey |
 | 2nd Lord | Frank Miller |
@@ -444,14 +390,12 @@ No pre-Broadway engagement recorded.
 | 3rd Serving Man | Douglas Campbell |
 | 5th Citizen | Victor Casmore |
 | 6th Citizen; Messenger | Edward Hankel |
-| 7th Citizen | Allan Dailey |
 | Aedile | Robert Youmans |
 | Cominius | W O McWatters |
 | Coriolanus | Erford Gage |
 | Gentlewoman | Rose Morison |
 | Junius Brutus | Charles Berre |
 | Menenius Agrippa | Gordon Burby |
-| Messenger | Edward Hankel |
 | Roman Herald | John Randolph |
 | Roman Senator | George Shields |
 | Sicinius Veluttus | Frank Daly |

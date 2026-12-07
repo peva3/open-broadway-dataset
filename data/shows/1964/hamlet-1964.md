@@ -44,13 +44,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Marcellus"
-      performer: "Barnard Hughes"
-      person_id: "8451"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble"
       performer: "Carol Teitel"
       person_id: "14835"
@@ -75,13 +68,6 @@ people:
     - character: "Rosencrantz"
       performer: "Clement Fowler"
       person_id: "18962"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Osric"
-      performer: "Dillon Evans"
-      person_id: "23581"
       billing: null
       start: null
       end: null
@@ -128,13 +114,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Second Gravedigger"
-      performer: "Hugh Alexander"
-      person_id: "47634"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Polonius"
       performer: "Hume Cronyn"
       person_id: "47793"
@@ -156,13 +135,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Player Prologue"
-      performer: "John Hetherington"
-      person_id: "57713"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ophelia"
       performer: "Linda Marsh"
       person_id: "67789"
@@ -173,13 +145,6 @@ people:
     - character: "Ensemble"
       performer: "Linda Seff"
       person_id: "67821"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Fortinbras"
-      performer: "Michael Ebert"
-      person_id: "78624"
       billing: null
       start: null
       end: null
@@ -201,13 +166,6 @@ people:
     - character: "Gentleman"
       performer: "Richard Sterne"
       person_id: "93169"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Bernardo"
-      performer: "Robert Burr"
-      person_id: "93825"
       billing: null
       start: null
       end: null
@@ -648,7 +606,6 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| Bernardo | Robert Burr |
 | Bernardo; Ensemble | Robert Burr |
 | Claudius | Alfred Drake |
 | Cornelius; English Ambassador; Second Gravedigger | Hugh Alexander |
@@ -660,7 +617,6 @@ No pre-Broadway engagement recorded.
 | Ensemble | Linda Seff |
 | Ensemble; Player Prologue | John Hetherington |
 | First Gravedigger | George Rose |
-| Fortinbras | Michael Ebert |
 | Fortinbras; Francisco | Michael Ebert |
 | Gentleman | Richard Sterne |
 | Gertrude | Eileen Herlie |
@@ -671,17 +627,13 @@ No pre-Broadway engagement recorded.
 | Horatio | Robert Milli |
 | Laertes | John Cullum |
 | Lucianus | Geoff Garland |
-| Marcellus | Barnard Hughes |
 | Marcellus; Priest | Barnard Hughes |
 | Ophelia | Linda Marsh |
-| Osric | Dillon Evans |
 | Osric; Osrica | Dillon Evans |
 | Player King | George Voskovec |
-| Player Prologue | John Hetherington |
 | Player Queen | Christopher Culkin |
 | Polonius | Hume Cronyn |
 | Rosencrantz | Clement Fowler |
-| Second Gravedigger | Hugh Alexander |
 | Unnamed role | Alex Giannini |
 | Unnamed role | Frederick Young |
 | Voltemand | Philip Coolidge |

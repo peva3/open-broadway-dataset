@@ -100,13 +100,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "George"
-      performer: "Martin Miller"
-      person_id: "75321"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Vincent"
       performer: "Peter Williams"
       person_id: "89481"
@@ -382,7 +375,6 @@ No pre-Broadway engagement recorded.
 | Bill WishforTh | Robin Lloyd |
 | Bob Kentish | Alexander Harris |
 | Ernest Piaste | John Van Dreelen |
-| George | Martin Miller |
 | George (the Waiter at Le Toit aux Porcs) | Martin Miller |
 | Helen Willis | Eileen O'Hara |
 | Lady Pitts | Edith Evans |

@@ -37,13 +37,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Philemus"
-      performer: "Alan Wilkinson"
-      person_id: "1961"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Scythians, Persians, Egyptians..."
       performer: "Alex de Naszody"
       person_id: "2564"
@@ -79,13 +72,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Turkish Concubine"
-      performer: "Barbara Kay"
-      person_id: "8273"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Scythians, Persians, Egyptians..."
       performer: "Barney Johnston"
       person_id: "8466"
@@ -100,20 +86,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "First Physician"
-      performer: "Bruce Swerdfager"
-      person_id: "13252"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Turkish Concubine"
-      performer: "Colleen Dewhurst"
-      person_id: "19352"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Zabina"
       performer: "Coral Browne"
       person_id: "19713"
@@ -121,51 +93,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Orcanes"
-      performer: "David Gardner"
-      person_id: "21756"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Anippe"
       performer: "Deborah Cass"
       person_id: "22670"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Agydas"
-      performer: "Donald Davis"
-      person_id: "24219"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Almeda"
-      performer: "Douglas Rain"
-      person_id: "25735"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "King of Argier"
-      performer: "Edward K Holmes"
-      person_id: "28031"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Second Physician"
-      performer: "Eric House"
-      person_id: "31165"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Virgin of Memphis"
-      performer: "Fay Tracey"
-      person_id: "33535"
       billing: null
       start: null
       end: null
@@ -199,27 +129,6 @@ people:
       end: null
       note: null
     - character: "Scythians, Persians, Egyptians..."
-      performer: "Harry McGirt"
-      person_id: "44228"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Virgin of Memphis"
-      performer: "Jacqueline Cecil"
-      person_id: "50935"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Scythians, Persians, Egyptians..."
-      performer: "James Manser"
-      person_id: "51862"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Scythians, Persians, Egyptians..."
       performer: "Jay Gerber"
       person_id: "53276"
       billing: null
@@ -233,37 +142,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Second Citizen"
-      performer: "John Hayes"
-      person_id: "57679"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Scythians, Persians, Egyptians..."
-      performer: "Julian Flett"
-      person_id: "61072"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Scythians, Persians, Egyptians..."
       performer: "Ken Ayers"
       person_id: "63134"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Soldan of Egypt"
-      performer: "Lloyd Bochner"
-      person_id: "68214"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Scythians, Persians, Egyptians..."
-      performer: "Louis Negin"
-      person_id: "69207"
       billing: null
       start: null
       end: null
@@ -275,30 +156,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Virgin of Memphis"
-      performer: "Margot Hartman"
-      person_id: "72878"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Scythians, Persians, Egyptians..."
       performer: "Murray Vines"
       person_id: "83070"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Turkish Concubine"
-      performer: "Myrna Aaron"
-      person_id: "83147"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Scythians, Persians, Egyptians..."
-      performer: "Neil Vipond"
-      person_id: "84174"
       billing: null
       start: null
       end: null
@@ -324,27 +184,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "First Citizen"
-      performer: "Peter Perehinczuk"
-      person_id: "89378"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Scythians, Persians, Egyptians..."
-      performer: "Peter Wylde"
-      person_id: "89488"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "First Egyptian Messenger"
-      performer: "Richard Howard"
-      person_id: "92830"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Theridamas"
       performer: "Robert Christie"
       person_id: "93880"
@@ -352,44 +191,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Governor of Babylon"
-      performer: "Robert Goodier"
-      person_id: "94161"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Scythians, Persians, Egyptians..."
-      performer: "Roland Bull"
-      person_id: "95484"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Scythians, Persians, Egyptians..."
-      performer: "Ted Follows"
-      person_id: "103204"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Scythians, Persians, Egyptians..."
       performer: "Thor Arngrim"
       person_id: "104840"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "King of Soria"
-      performer: "Tony Van Bridge"
-      person_id: "105984"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Egyptian Captain"
-      performer: "William Cole"
-      person_id: "110403"
       billing: null
       start: null
       end: null
@@ -844,9 +648,7 @@ No pre-Broadway engagement recorded.
 | A Messenger; A Persian Spy; First Citizen; Scythians, Persians, Egyptians... | Peter Perehinczuk |
 | A Persian Messenger; Calyphas; Scythians, Persians, Egyptians... | Neil Vipond |
 | A Scythian Messenger; Scythians, Persians, Egyptians... | Julian Flett |
-| Agydas | Donald Davis |
 | Agydas; King of Amasia | Donald Davis |
-| Almeda | Douglas Rain |
 | Almeda; Bajazeth; Maximus | Douglas Rain |
 | Amyras; Scythians, Persians, Egyptians... | Louis Negin |
 | Anippe | Deborah Cass |
@@ -855,28 +657,18 @@ No pre-Broadway engagement recorded.
 | Celebinus; Menaphon; Scythians, Persians, Egyptians... | Ted Follows |
 | Cosroe; King of Soria | Tony Van Bridge |
 | Ebea | Margaret Braidwood |
-| Egyptian Captain | William Cole |
 | Egyptian Captain; Scythians, Persians, Egyptians...; Second Citizen | William Cole |
-| First Citizen | Peter Perehinczuk |
 | First Citizen; Scythians, Persians, Egyptians... | James Manser |
-| First Egyptian Messenger | Richard Howard |
 | First Egyptian Messenger; Scythians, Persians, Egyptians... | Richard Howard |
-| First Physician | Bruce Swerdfager |
 | First Physician; A Basso; Perdicas | Bruce Swerdfager |
-| Governor of Babylon | Robert Goodier |
 | Governor of Babylon; Meander | Robert Goodier |
 | King of Arabia; King of Jerusalem; Scythians, Persians, Egyptians... | Roland Bull |
-| King of Argier | Edward K Holmes |
 | King of Argier; King of Trebizond; Ortygius | Edward K Holmes |
 | King of Fez; Scythians, Persians, Egyptians...; Second Citizen | John Hayes |
 | King of Morocco; Scythians, Persians, Egyptians... | Harry McGirt |
-| King of Soria | Tony Van Bridge |
-| Orcanes | David Gardner |
 | Orcanes; Prologue; Scythians, Persians, Egyptians...; Second Egyptian Messenger | David Gardner |
-| Philemus | Alan Wilkinson |
 | Philemus; Scythians, Persians, Egyptians... | Alan Wilkinson |
 | Scythian Solider; Scythians, Persians, Egyptians... | Peter Wylde |
-| Scythians, Persians, Egyptians... | Ted Follows |
 | Scythians, Persians, Egyptians... | Thor Arngrim |
 | Scythians, Persians, Egyptians... | Beverley Wilson |
 | Scythians, Persians, Egyptians... | William Nuss |
@@ -886,32 +678,19 @@ No pre-Broadway engagement recorded.
 | Scythians, Persians, Egyptians... | Gordon Hilstad |
 | Scythians, Persians, Egyptians... | Gordon Shearer |
 | Scythians, Persians, Egyptians... | Guy Belanger |
-| Scythians, Persians, Egyptians... | Harry McGirt |
-| Scythians, Persians, Egyptians... | James Manser |
 | Scythians, Persians, Egyptians... | Jay Gerber |
 | Scythians, Persians, Egyptians... | John Carter |
-| Scythians, Persians, Egyptians... | Julian Flett |
 | Scythians, Persians, Egyptians... | Ken Ayers |
 | Scythians, Persians, Egyptians... | Arne Markussen |
-| Scythians, Persians, Egyptians... | Louis Negin |
 | Scythians, Persians, Egyptians... | Adam Petroski |
 | Scythians, Persians, Egyptians... | Murray Vines |
-| Scythians, Persians, Egyptians... | Neil Vipond |
 | Scythians, Persians, Egyptians... | Barney Johnston |
 | Scythians, Persians, Egyptians... | Norman Wigutow |
 | Scythians, Persians, Egyptians... | Orest Ulan |
 | Scythians, Persians, Egyptians... | Peter Henderson |
-| Scythians, Persians, Egyptians... | Peter Wylde |
-| Scythians, Persians, Egyptians... | Roland Bull |
-| Second Citizen | John Hayes |
-| Second Physician | Eric House |
-| Soldan of Egypt | Lloyd Bochner |
 | Tamburlaine | Anthony Quayle |
 | Techelles | William Hutt |
 | Theridamas | Robert Christie |
-| Turkish Concubine | Colleen Dewhurst |
-| Turkish Concubine | Barbara Kay |
-| Turkish Concubine | Myrna Aaron |
 | Turkish Concubine; Virgin of Memphis | Colleen Dewhurst |
 | Turkish Concubine; Virgin of Memphis | Fay Tracey |
 | Turkish Concubine; Virgin of Memphis | Jacqueline Cecil |
@@ -919,9 +698,6 @@ No pre-Broadway engagement recorded.
 | Turkish Concubine; Virgin of Memphis | Barbara Kay |
 | Turkish Concubine; Virgin of Memphis | Myrna Aaron |
 | Usumcasane | William Shatner |
-| Virgin of Memphis | Fay Tracey |
-| Virgin of Memphis | Jacqueline Cecil |
-| Virgin of Memphis | Margot Hartman |
 | Zabina | Coral Browne |
 | Zenocrate | Barbara Chilcott |
 

@@ -38,50 +38,8 @@ people:
       end: null
       note: null
     - character: "Belgian Policeman"
-      performer: "Christopher Duva"
-      person_id: "18061"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Belgian Policeman"
-      performer: "Edmond Genest"
-      person_id: "27253"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ross"
-      performer: "Jack Gilpin"
-      person_id: "50273"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Pinhead Manager"
-      performer: "James Riordan"
-      person_id: "52091"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Duchess"
-      performer: "Jenna Stern"
-      person_id: "54421"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Belgian Policeman"
       performer: "Joe Vincent"
       person_id: "56534"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Pinhead"
-      performer: "Kate Burton"
-      person_id: "62001"
       billing: null
       start: null
       end: null
@@ -694,13 +652,10 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| Belgian Policeman | Christopher Duva |
-| Belgian Policeman | Edmond Genest |
 | Belgian Policeman | Joe Vincent |
 | Belgian Policeman; Carr Gomm | Edmond Genest |
 | Belgian Policeman; Conductor; Countess; Snork | Christopher Duva |
 | Bishop Walsham How; Ross | Jack Gilpin |
-| Duchess | Jenna Stern |
 | Duchess; Miss Sandwich; Pinhead; Princess Alexandra | Jenna Stern |
 | Frederick Treves | Stevie Ray Dallimore |
 | Frederick Treves | Rupert Graves |
@@ -708,10 +663,7 @@ No pre-Broadway engagement recorded.
 | London Policeman | Nick Toren |
 | London Policeman; Lord John; Pinhead Manager; Will | James Riordan |
 | Mrs. Kendal; Pinhead | Kate Burton |
-| Pinhead | Kate Burton |
 | Pinhead | Lynn Wright |
-| Pinhead Manager | James Riordan |
-| Ross | Jack Gilpin |
 
 Roles are alphabetical; the source does not preserve billing order.
 

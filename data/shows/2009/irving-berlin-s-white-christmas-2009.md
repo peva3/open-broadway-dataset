@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Ezekiel Foster"
-      performer: "Cliff Bemis"
-      person_id: "19019"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "General Henry Waverly"
       performer: "David Ogden Stiers"
       person_id: "22112"
@@ -82,13 +75,6 @@ people:
     - character: "Ralph Sheldrake"
       performer: "Peter Reardon"
       person_id: "89395"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Mike Nulty"
-      performer: "Remy Auberjonois"
-      person_id: "92110"
       billing: null
       start: null
       end: null
@@ -1404,7 +1390,6 @@ No pre-Broadway engagement recorded.
 | Ensemble; Quintet Member; Train Conductor | Drew Humphrey |
 | Ensemble; Rhoda | Beth Johnson Nicely |
 | Ensemble; Rita | Kiira Schmidt |
-| Ezekiel Foster | Cliff Bemis |
 | Ezekiel Foster; Mr. Snoring Man; Quintet Member | Cliff Bemis |
 | General Henry Waverly | Charles Dean |
 | General Henry Waverly | David Ogden Stiers |
@@ -1413,7 +1398,6 @@ No pre-Broadway engagement recorded.
 | Judy Haynes | Meredith Patterson |
 | Martha Watson | Susan Mansur |
 | Martha Watson | Ruth Williamson |
-| Mike Nulty | Remy Auberjonois |
 | Mike Nulty | Sheffield Chastain |
 | Phil Davis | Tony Yazbeck |
 | Phil Davis | Jeffry Denman |

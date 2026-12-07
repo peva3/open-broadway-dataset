@@ -170,13 +170,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ben; Lisa"
-      performer: "Baylee Littrell"
-      person_id: "8703"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Levora"
       performer: "Lacretta Nicole"
       person_id: "pbp-lacrettanicole"
@@ -865,7 +858,6 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Ben/Lisa | Baylee Littrell |
-| Ben; Lisa | Baylee Littrell |
 | Chad | Adam Pascal |
 | Ensemble | Travis Kent |
 | Ensemble | Casey Garvin |

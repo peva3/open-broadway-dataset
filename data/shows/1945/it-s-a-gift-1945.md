@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Prof. Theodore W. Herrmann"
-      performer: "Curt Goetz"
-      person_id: "20108"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Peter"
       performer: "David Greene"
       person_id: "21793"
@@ -107,13 +100,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Performer"
-      performer: "Julie Harris"
-      person_id: "61183"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Sandy"
       performer: "Kevin Mathews"
       person_id: "63672"
@@ -159,13 +145,6 @@ people:
     - character: "Madame de la Jardinerre"
       performer: "Suzanne Caubaye"
       person_id: "102312"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Matilda Herrmann"
-      performer: "Valerie Van Martens"
-      person_id: "106632"
       billing: null
       start: null
       end: null
@@ -441,18 +420,15 @@ No pre-Broadway engagement recorded.
 | Lewis | Roland Green |
 | Lupe | Doris Brent |
 | Madame de la Jardinerre | Suzanne Caubaye |
-| Matilda Herrmann | Valerie Van Martens |
 | Mayor Doubleday | G Swayne Gordon |
 | Mr. Flynn | Morton Da Costa |
 | Mr. Flynn | Morton DaCosta |
 | Otto | William Kinney |
-| Performer | Julie Harris |
 | Performer; Atlanta | Julie Harris |
 | Performer; Matilda Herrmann | Valerie Van Martens |
 | Performer; Prof. Theodore W. Herrmann | Curt Goetz |
 | Peter | David Greene |
 | Peter (their child) | David Green |
-| Prof. Theodore W. Herrmann | Curt Goetz |
 | Rev. Endicott | Whitford Kane |
 | Rosita | Elaine Carter |
 | Sandy | Kevin Mathews |

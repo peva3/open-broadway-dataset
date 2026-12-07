@@ -31,13 +31,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Ensemble"
-      performer: "Aiko Nakasone"
-      person_id: "1444"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Scrubwoman"
       performer: "Carla Renata Williams"
       person_id: "14436"
@@ -45,30 +38,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Twimble"
-      performer: "Gerry Vichi"
-      person_id: "40129"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Henchman"
-      performer: "Jack Hayes"
-      person_id: "50321"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble/Other Roles"
       performer: "\"i\" Jack Hayes"
       person_id: "50322"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Jay Aubrey Jones"
-      person_id: "53236"
       billing: null
       start: null
       end: null
@@ -87,30 +59,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble"
-      performer: "Jerome Vivona"
-      person_id: "54859"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Bert Bratt"
       performer: "Jonathan Freeman"
       person_id: "59132"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Kevin Bogue"
-      person_id: "63595"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Kristi Lynes"
-      person_id: "64148"
       billing: null
       start: null
       end: null
@@ -129,20 +80,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Maria Calabrese"
-      person_id: "73060"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Martin Moran"
-      person_id: "75325"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "J. Pierrepont Finch"
       performer: "Matthew Broderick"
       person_id: "76668"
@@ -157,30 +94,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Dance Soloist"
-      performer: "Nancy Lemenager"
-      person_id: "83527"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Performer"
       performer: "Pamela Gold"
       person_id: "86635"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ovington"
-      performer: "Randl Ask"
-      person_id: "91316"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Rebecca Holt"
-      person_id: "91872"
       billing: null
       start: null
       end: null
@@ -195,13 +111,6 @@ people:
     - character: "Performer"
       performer: "Tom Flagg"
       person_id: "105388"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Tom Flynn"
-      person_id: "105392"
       billing: null
       start: null
       end: null
@@ -223,13 +132,6 @@ people:
     - character: "Davis"
       performer: "William Ryall"
       person_id: "111426"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Martin Moran"
-      person_id: "75325"
       billing: null
       start: null
       end: null
@@ -1628,19 +1530,9 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Bert Bratt | Jonathan Freeman |
 | Bud Frump | Jeff Blumenkrantz |
-| Dance Soloist | Nancy Lemenager |
 | Dance Soloist; Ensemble; Wickette | Nancy Lemenager |
 | Davis | William Ryall |
-| Ensemble | Tom Flynn |
-| Ensemble | Aiko Nakasone |
-| Ensemble | Jerome Vivona |
-| Ensemble | Rebecca Holt |
 | Ensemble/Other Roles | "i" Jack Hayes |
-| Ensemble/Other Roles | Jay Aubrey Jones |
-| Ensemble/Other Roles | Kevin Bogue |
-| Ensemble/Other Roles | Kristi Lynes |
-| Ensemble/Other Roles | Maria Calabrese |
-| Ensemble/Other Roles | Martin Moran |
 | Ensemble; Henchman; Wicket | Jack Hayes |
 | Ensemble; Henchman; Wicket | Jerome Vivona |
 | Ensemble; Jenkins | Jay Aubrey Jones |
@@ -1655,18 +1547,15 @@ No pre-Broadway engagement recorded.
 | Ensemble; Wickette | Aiko Nakasone |
 | Ensemble; Wickette | Maria Calabrese |
 | Hedy La Rue | Luba Mason |
-| Henchman | Jack Hayes |
 | J. Pierrepont Finch | Matthew Broderick |
 | J.B. Biggley | Ronn Carroll |
 | Miss Jones | Lillias White |
-| Ovington | Randl Ask |
 | Performer | Tom Flagg |
 | Performer | Jeffry Denman |
 | Performer | Pamela Gold |
 | Rosemary Pilkington | Megan Mullally |
 | Scrubwoman | Carla Renata Williams |
 | Smitty | Victoria Clark |
-| Twimble | Gerry Vichi |
 | Twimble; Wally Womper | Gerry Vichi |
 | Unnamed role | Tina Fabrique |
 | Unnamed role | William Ryall |
@@ -1675,7 +1564,6 @@ No pre-Broadway engagement recorded.
 | Unnamed role | Jessica Stone |
 | Unnamed role | John Bolton |
 | Unnamed role | John Stamos |
-| Unnamed role | Martin Moran |
 | Unnamed role | Sarah Jessica Parker |
 | Voice of the Narrator | Walter Cronkite |
 

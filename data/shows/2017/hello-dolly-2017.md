@@ -186,22 +186,8 @@ people:
       end: null
       note: null
     - character: "Ensemble"
-      performer: "Kevin Ligon"
-      person_id: "63663"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
       performer: "Leslie Donna Flesner"
       person_id: "66677"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Linda Mugleston"
-      person_id: "67801"
       billing: null
       start: null
       end: null
@@ -216,13 +202,6 @@ people:
     - character: "Ensemble"
       performer: "Michael Hartung"
       person_id: "78754"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Michael McCormick"
-      person_id: "78958"
       billing: null
       start: null
       end: null
@@ -2281,11 +2260,8 @@ No pre-Broadway engagement recorded.
 | Ensemble | Jess LeProtto |
 | Ensemble | Jessica Lee Goldyn |
 | Ensemble | Jessica Sheridan |
-| Ensemble | Kevin Ligon |
 | Ensemble | Leslie Donna Flesner |
-| Ensemble | Linda Mugleston |
 | Ensemble | Michael Hartung |
-| Ensemble | Michael McCormick |
 | Ensemble | Nathan Madden |
 | Ensemble | Phillip Attmore |
 | Ensemble | Richard Riaz Yoder |

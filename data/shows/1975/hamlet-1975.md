@@ -30,44 +30,9 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Osric"
-      performer: "Bruce McGill"
-      person_id: "13217"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Claudius"
       performer: "Charles Cioffi"
       person_id: "16086"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "David Howard"
-      person_id: "21860"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "David Naughton"
-      person_id: "22095"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Reynaldo"
-      performer: "Erik Fredricksen"
-      person_id: "31339"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Ernest Austin"
-      person_id: "31444"
       billing: null
       start: null
       end: null
@@ -79,23 +44,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Captain"
-      performer: "Hannibal Penney Jr."
-      person_id: "43085"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble"
       performer: "Henson Keys"
       person_id: "46472"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Gravedigger"
-      performer: "Jack R Marks"
-      person_id: "50578"
       billing: null
       start: null
       end: null
@@ -135,37 +86,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Gravedigger"
-      performer: "Larry Gates"
-      person_id: "64701"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Player King"
-      performer: "Mandy Patinkin"
-      person_id: "71856"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ophelia"
       performer: "Maureen Anderman"
       person_id: "77056"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Michael Cutt"
-      person_id: "78571"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Apprentice Actor"
-      performer: "Nancy Campbell"
-      person_id: "83438"
       billing: null
       start: null
       end: null
@@ -184,13 +107,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Marcellus"
-      performer: "Richard Brestoff"
-      person_id: "92552"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble"
       performer: "Richard Sanders"
       person_id: "93116"
@@ -205,13 +121,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Stagehand"
-      performer: "Ronald Hunter"
-      person_id: "95770"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Gertrude"
       performer: "Ruby Holbrook"
       person_id: "96734"
@@ -222,20 +131,6 @@ people:
     - character: "Hamlet"
       performer: "Sam Waterston"
       person_id: "98226"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Priest"
-      performer: "Stephen Lang"
-      person_id: "101319"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Company Manager"
-      performer: "Vance Mizelle"
-      person_id: "106698"
       billing: null
       start: null
       end: null
@@ -691,19 +586,12 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| Apprentice Actor | Nancy Campbell |
 | Apprentice Actor; Player Prologue | Nancy Campbell |
 | Bernardo; Ensemble; Player; Priest | Stephen Lang |
-| Captain | Hannibal Penney Jr. |
 | Captain; Player Queen | Hannibal Penney Jr. |
 | Claudius | Charles Cioffi |
-| Company Manager | Vance Mizelle |
 | Company Manager; Ensemble | Vance Mizelle |
-| Ensemble | David Howard |
-| Ensemble | David Naughton |
-| Ensemble | Ernest Austin |
 | Ensemble | Henson Keys |
-| Ensemble | Michael Cutt |
 | Ensemble | Reginald Vel Johnson |
 | Ensemble | Richard Sanders |
 | Ensemble; Francisco; Player Queen | David Naughton |
@@ -720,22 +608,14 @@ No pre-Broadway engagement recorded.
 | Gertrude | Jane Alexander |
 | Gertrude | Ruby Holbrook |
 | Ghost | Robert Burr |
-| Gravedigger | Jack R Marks |
-| Gravedigger | Larry Gates |
 | Gravedigger; Polonius | Larry Gates |
 | Guildenstern | John Heard |
 | Hamlet | Sam Waterston |
 | Horatio | George Hearn |
 | Laertes | James Sutorius |
-| Marcellus | Richard Brestoff |
 | Ophelia | Maureen Anderman |
-| Osric | Bruce McGill |
 | Player King | James Hurdle |
-| Player King | Mandy Patinkin |
-| Priest | Stephen Lang |
-| Reynaldo | Erik Fredricksen |
 | Rosencrantz | Peter Ackroyd |
-| Stagehand | Ronald Hunter |
 | Voltemand | James Gallery |
 
 Roles are alphabetical; the source does not preserve billing order.

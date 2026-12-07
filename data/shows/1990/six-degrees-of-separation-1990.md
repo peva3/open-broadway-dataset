@@ -128,13 +128,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Eddie"
-      performer: "Philip LeStrange"
-      person_id: "89768"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ben"
       performer: "Ray Cochran"
       person_id: "91485"
@@ -173,13 +166,6 @@ people:
     - character: "Ouisa"
       performer: "Stockard Channing"
       person_id: "101777"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Kelly Bishop"
-      person_id: "63072"
       billing: null
       start: null
       end: null
@@ -1202,7 +1188,6 @@ No pre-Broadway engagement recorded.
 | Doug | Evan Handler |
 | Dr. Fine | Stephen Pearlman |
 | Dr. Fine | David Little |
-| Eddie | Philip LeStrange |
 | Eddie; Policeman | Philip LeStrange |
 | Elizabeth | Catherine Curtin |
 | Elizabeth | Mari Nelson |
@@ -1220,7 +1205,6 @@ No pre-Broadway engagement recorded.
 | Unnamed role | David Burke |
 | Unnamed role | David Little |
 | Unnamed role | Jon Matthews |
-| Unnamed role | Kelly Bishop |
 | Unnamed role | Laura Linney |
 | Unnamed role | Patricia Hodges |
 | Unnamed role | Paul McCrane |

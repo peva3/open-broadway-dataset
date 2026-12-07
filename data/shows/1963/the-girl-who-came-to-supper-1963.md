@@ -100,13 +100,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Singer"
-      performer: "Donna Monroe"
-      person_id: "24470"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Mary Morgan"
       performer: "Dran Seitz"
       person_id: "25807"
@@ -135,13 +128,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Dancer"
-      performer: "Ilona Murai"
-      person_id: "48149"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Queen Mother"
       performer: "Irene Browne"
       person_id: "48402"
@@ -152,13 +138,6 @@ people:
     - character: "Dancer"
       performer: "Ivan Allan"
       person_id: "49092"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Singer"
-      performer: "Jack Eddleman"
-      person_id: "50218"
       billing: null
       start: null
       end: null
@@ -226,23 +205,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Violetta Vines"
-      performer: "Maggie Worth"
-      person_id: "71660"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Dancer"
       performer: "Mari Shelton"
       person_id: "73047"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Singer"
-      performer: "Marian Haraldson"
-      person_id: "73208"
       billing: null
       start: null
       end: null
@@ -313,13 +278,6 @@ people:
     - character: "Peter Northbrook"
       performer: "Roderick Cook"
       person_id: "95283"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Singer"
-      performer: "Ruth Shepard"
-      person_id: "97414"
       billing: null
       start: null
       end: null
@@ -737,7 +695,6 @@ No pre-Broadway engagement recorded.
 | Dancer | Carmen Morales |
 | Dancer | Dan Siretta |
 | Dancer | Gloria Smith |
-| Dancer | Ilona Murai |
 | Dancer | Ivan Allan |
 | Dancer | Jami Landi |
 | Dancer | Jose Gutierrez |
@@ -771,21 +728,16 @@ No pre-Broadway engagement recorded.
 | Singer | Bruce Peyton |
 | Singer | Carol Glade |
 | Singer | Dell Hanley |
-| Singer | Donna Monroe |
 | Singer | Elaine Labour |
-| Singer | Jack Eddleman |
 | Singer | Jack Rains |
 | Singer | Jeremy Brown |
 | Singer | John Felton |
 | Singer | Kellie Brytt |
 | Singer | Art Matthews |
-| Singer | Marian Haraldson |
 | Singer | Mitchell Taylor |
 | Singer | Barney Johnston |
-| Singer | Ruth Shepard |
 | Singer; Tony Morelli | Jack Eddleman |
 | Singer; Violetta Vines | Maggie Worth |
-| Violetta Vines | Maggie Worth |
 
 Roles are alphabetical; the source does not preserve billing order.
 

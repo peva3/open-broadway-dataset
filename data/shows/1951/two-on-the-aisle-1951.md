@@ -30,37 +30,9 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Producer"
-      performer: "Alan LeRoy"
-      person_id: "1860"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Conductor"
-      performer: "Arthur Arney"
-      person_id: "6825"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Conductor"
       performer: "Arthur Rubin"
       person_id: "7274"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Bert Lahr"
-      person_id: "9880"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Lover"
-      performer: "Betty Buday"
-      person_id: "10515"
       billing: null
       start: null
       end: null
@@ -79,13 +51,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Dancing Ensemble"
-      performer: "Bob Emmett"
-      person_id: "11981"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Singer"
       performer: "Buford Jasper"
       person_id: "13457"
@@ -100,48 +65,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Showgirl"
-      performer: "Charlotte Van Lein"
-      person_id: "17390"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Girl"
-      performer: "Colette Marchand"
-      person_id: "19290"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Showgirl"
-      performer: "Dell Parker"
-      person_id: "22849"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "The Girl"
-      performer: "Dolores Gray"
-      person_id: "23809"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dalmatian"
-      performer: "Doris Goodwin"
-      person_id: "24684"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dancer"
-      performer: "Dorothy Etheridge"
-      person_id: "25067"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Performer"
       performer: "Elliot Reid"
       person_id: "30061"
@@ -149,58 +72,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Husband"
-      performer: "Elliott Reid"
-      person_id: "30083"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dancer"
-      performer: "Frank Reynolds"
-      person_id: "35893"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Specialty Singer"
-      performer: "Fred Bryan"
-      person_id: "36327"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Cocker Spaniel"
-      performer: "Gloria Danyl"
-      person_id: "41044"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Manager for Poodle"
-      performer: "Gordon Hamilton"
-      person_id: "41287"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Russian Wolfhound"
-      performer: "Gregg Evans"
-      person_id: "41934"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Performer"
       performer: "J C McCord"
       person_id: "49303"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "The American"
-      performer: "JC McCord"
-      person_id: "49876"
       billing: null
       start: null
       end: null
@@ -213,36 +87,8 @@ people:
       end: null
       note: null
     - character: "Dancer"
-      performer: "Jane Mason"
-      person_id: "52678"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Little Girl"
-      performer: "Jeanette Aquilina"
-      person_id: "53857"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Showgirl"
-      performer: "Jeanne Tyler"
-      person_id: "54048"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dancer"
       performer: "Jeannett Aquilina"
       person_id: "54057"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Trainer for Wolfhounds"
-      performer: "Jerry Fries"
-      person_id: "54926"
       billing: null
       start: null
       end: null
@@ -254,30 +100,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Singing Ensemble"
-      performer: "John Allen"
-      person_id: "56762"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Singer"
       performer: "\"i\" John Allen"
       person_id: "56763"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Urchin"
-      performer: "John Kelly"
-      person_id: "57872"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Singer"
-      performer: "John Raye"
-      person_id: "58411"
       billing: null
       start: null
       end: null
@@ -289,30 +114,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Miss Flaherty"
-      performer: "Kathryn Mylorie"
-      person_id: "62672"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Performer"
       performer: "Kathryne Mylroie"
       person_id: "62702"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Conductor"
-      performer: "Larry Laurence"
-      person_id: "64739"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Singing Ensemble"
-      performer: "Leila Martin"
-      person_id: "65848"
       billing: null
       start: null
       end: null
@@ -331,37 +135,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Rhine Maiden"
-      performer: "Margery Beddow"
-      person_id: "72765"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Singer"
       performer: "Marion Lauer"
       person_id: "74116"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Singing Ensemble"
-      performer: "Mira Stefan"
-      person_id: "80357"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Mrs. Higgleston"
-      performer: "Patricia Tobin"
-      person_id: "87117"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dancer"
-      performer: "Paul Lyday"
-      person_id: "87794"
       billing: null
       start: null
       end: null
@@ -376,55 +152,6 @@ people:
     - character: "Piper"
       performer: "Perry Bruskin"
       person_id: "88929"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Hodgkins"
-      performer: "Richard Gray"
-      person_id: "92774"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Inspector"
-      performer: "Robert Gallagher"
-      person_id: "94138"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Russian Wolfhound"
-      performer: "Rosemary Kittelton"
-      person_id: "96286"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Piper"
-      performer: "Stanley Prager"
-      person_id: "100933"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dancer"
-      performer: "Vera Lee"
-      person_id: "106882"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dancing Ensemble"
-      performer: "Victor Reilley"
-      person_id: "107224"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Passer-by"
-      performer: "Walter Kelvin"
-      person_id: "109148"
       billing: null
       start: null
       end: null
@@ -1284,87 +1011,48 @@ No pre-Broadway engagement recorded.
 | Clown's Assistant; Dancing Ensemble; Rhine Maiden; Specialty Dancer | Vera Lee |
 | Clown's Assistant; Russian Wolfhound; Showgirl | Dell Parker |
 | Clown's Assistant; Russian Wolfhound; Showgirl | Jeanne Tyler |
-| Cocker Spaniel | Gloria Danyl |
 | Cocker Spaniel; Dancing Ensemble | Jane Mason |
-| Conductor | Larry Laurence |
-| Conductor | Arthur Arney |
 | Conductor | Arthur Rubin |
 | Conductor; Denizen of Venus; Singing Ensemble | Arthur Arney |
 | Conductor; Higgins; Piper; The Dragon | Stanley Prager |
 | Conductor; Hotchkiss | Larry Laurence |
 | Conductor; Passer-by; Radio Voice; Singing Ensemble | Walter Kelvin |
-| Dalmatian | Doris Goodwin |
 | Dalmatian; Dancing Ensemble | Doris Goodwin |
 | Dalmatian; Dancing Ensemble; Lover | Betty Buday |
-| Dancer | Vera Lee |
-| Dancer | Dorothy Etheridge |
-| Dancer | Frank Reynolds |
-| Dancer | Jane Mason |
 | Dancer | Jeannett Aquilina |
-| Dancer | Paul Lyday |
-| Dancing Ensemble | Victor Reilley |
-| Dancing Ensemble | Bob Emmett |
 | Dancing Ensemble; Little Girl; Maid | Jeanette Aquilina |
 | Dancing Ensemble; Rhine Maiden | Margery Beddow |
 | Dancing Ensemble; Specialty Dancer; Trainer for Wolfhounds | Jerry Fries |
 | Dancing Ensemble; Trainer for Cocker Spaniels; Urchin | Victor Reilley |
 | Denizen of Venus; Singing Ensemble | John Raye |
 | French Poodle; Girl; Specialty Dancer | Colette Marchand |
-| Girl | Colette Marchand |
-| Hodgkins | Richard Gray |
-| Husband | Elliott Reid |
-| Inspector | Robert Gallagher |
-| Little Girl | Jeanette Aquilina |
-| Lover | Betty Buday |
 | Lover; Singing Ensemble; Trainer for Pekinese | Paul Lyday |
 | Man on Bench; Producer | Alan LeRoy |
-| Manager for Poodle | Gordon Hamilton |
 | Manager for Poodle; Singing Ensemble | Gordon Hamilton |
-| Miss Flaherty | Kathryn Mylorie |
 | Miss Flaherty; Queen Chlorophyl; Specialty Singer | Kathryn Mylorie |
-| Mrs. Higgleston | Patricia Tobin |
 | Mrs. Higgleston; Singing Ensemble | Patricia Tobin |
-| Passer-by | Walter Kelvin |
 | Passer-by; Singing Ensemble | John Allen |
 | Passer-by; Singing Ensemble | Leila Martin |
 | Pekinese; Specialty Dancer | Dorothy Etheridge |
 | Performer | Elliot Reid |
 | Performer | J C McCord |
 | Performer | Kathryne Mylroie |
-| Performer | Bert Lahr |
-| Piper | Stanley Prager |
 | Piper | Perry Bruskin |
-| Producer | Alan LeRoy |
-| Rhine Maiden | Margery Beddow |
-| Russian Wolfhound | Gregg Evans |
-| Russian Wolfhound | Rosemary Kittelton |
 | Russian Wolfhound; Showgirl | Charlotte Van Lein |
 | Russian Wolfhound; Showgirl | Gregg Evans |
 | Russian Wolfhound; Showgirl | Rosemary Kittelton |
 | Russian Wolfhound; Singing Ensemble | Mira Stefan |
 | She | Betty O'Neil |
-| Showgirl | Charlotte Van Lein |
-| Showgirl | Dell Parker |
-| Showgirl | Jeanne Tyler |
 | Singer | Beverly McFadden |
 | Singer | Buford Jasper |
 | Singer | Carol Sawyer |
 | Singer | Joanne Spiller |
 | Singer | "i" John Allen |
-| Singer | John Raye |
 | Singer | Julie Williams |
 | Singer | Leslie Parry |
 | Singer | Marion Lauer |
 | Singer | Peggy Reiss |
-| Singing Ensemble | John Allen |
-| Singing Ensemble | Leila Martin |
-| Singing Ensemble | Mira Stefan |
 | Singing Ensemble; Specialty Singer | Fred Bryan |
-| Specialty Singer | Fred Bryan |
-| The American | JC McCord |
-| The Girl | Dolores Gray |
-| Trainer for Wolfhounds | Jerry Fries |
-| Urchin | John Kelly |
 | Voice | James McCracken |
 
 Roles are alphabetical; the source does not preserve billing order.

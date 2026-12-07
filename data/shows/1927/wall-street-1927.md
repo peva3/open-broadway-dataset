@@ -72,13 +72,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "A Woman Customer"
-      performer: "Dorothy Libaire"
-      person_id: "25233"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Mrs. Templeton"
       performer: "Dorothy Rudd"
       person_id: "25367"
@@ -215,13 +208,6 @@ people:
     - character: "Mrs. de Coudret"
       performer: "Rita Vale"
       person_id: "93549"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Cyrus B. Tomlinson"
-      performer: "Robert Robson"
-      person_id: "94744"
       billing: null
       start: null
       end: null
@@ -411,7 +397,6 @@ No pre-Broadway engagement recorded.
 | A Newsboy | Mountford Adams |
 | A Trained Nurse; A Woman Customer | Dorothy Libaire |
 | A Visitor to the Stock Exchange | Marie Hobson |
-| A Woman Customer | Dorothy Libaire |
 | Anne Perry | Margaret Douglass |
 | Another Board Boy | Walter Ferrell |
 | Another Customer | Albert Henry |
@@ -420,7 +405,6 @@ No pre-Broadway engagement recorded.
 | Another Customers' Man | Frederic A Bryan |
 | Bishop Lincoln | Seth Kendall |
 | Burton | Jack Quigley |
-| Cyrus B. Tomlinson | Robert Robson |
 | Cyrus B. Tomlinson; Schuyler Bruce | Robert Robson |
 | John H. Perry | Arthur Hohl |
 | John Hewlett | John Warner |

@@ -65,20 +65,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "A street walker, Madame Rosita"
-      performer: "Estelle Parsons"
-      person_id: "31796"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "A park attendant, Miles, a policeman, and a doctor"
-      performer: "Henderson Forsythe"
-      person_id: "45874"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Melba"
       performer: "\"ii\" Jennifer West"
       person_id: "54625"
@@ -107,13 +93,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Various People"
-      performer: "Robert Viharo"
-      person_id: "94932"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Madame Girard"
       performer: "Ruth White"
       person_id: "97483"
@@ -124,13 +103,6 @@ people:
     - character: "Various People"
       performer: "Vicki Blankenship"
       person_id: "107090"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Heliodoro"
-      performer: "Victor Arnold"
-      person_id: "107127"
       billing: null
       start: null
       end: null
@@ -419,15 +391,12 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | A Man; Various People | William Callan |
-| A park attendant, Miles, a policeman, and a doctor | Henderson Forsythe |
 | A park attendant, Miles, a policeman, and a doctor; Cox | Henderson Forsythe |
-| A street walker, Madame Rosita | Estelle Parsons |
 | A street walker, Madame Rosita; Laureen | Estelle Parsons |
 | A Young Man; Heliodoro | Victor Arnold |
 | Eloisa Brace | Alice Drummond |
 | Girard Girard | Wyman Pendleton |
 | Gus | Alan Yorke |
-| Heliodoro | Victor Arnold |
 | Jerome Brace | Donald Hotton |
 | Jocko; Various People | Robert Viharo |
 | Kermit | William Callan |
@@ -441,7 +410,6 @@ No pre-Broadway engagement recorded.
 | Melba | Jennifer West |
 | Various People | Vicki Blankenship |
 | Various People | Joseph Cali |
-| Various People | Robert Viharo |
 
 Roles are alphabetical; the source does not preserve billing order.
 

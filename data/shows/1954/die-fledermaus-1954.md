@@ -213,13 +213,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Gabriel von Eisenstein"
-      performer: "Lloyd Thomas Leech"
-      person_id: "68267"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Guest"
       performer: "Marilyn Bladd"
       person_id: "73811"
@@ -300,20 +293,6 @@ people:
     - character: "Alfredo; Gabriel von Eisenstein [Alternate]"
       performer: "Lloyd Thomas Leech"
       person_id: "68267"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Alfredo [Alternate]"
-      performer: "Harold Brown"
-      person_id: "43225"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Rosalinda [Alternate]"
-      performer: "Guen Omeron"
-      person_id: "42140"
       billing: null
       start: null
       end: null
@@ -542,7 +521,6 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Adele | Adelaide Bishop |
 | Alfredo | Harold Brown |
-| Alfredo [Alternate] | Harold Brown |
 | Alfredo; Gabriel von Eisenstein [Alternate] | Lloyd Thomas Leech |
 | Blind | Carl Nicholas |
 | Boris | Robert Pagent |
@@ -550,7 +528,6 @@ No pre-Broadway engagement recorded.
 | Frank | Stanley Carlson |
 | Frosch | Colee Worth |
 | Gabriel von Eisenstein | Jack Russell |
-| Gabriel von Eisenstein | Lloyd Thomas Leech |
 | Guest | William W Reynolds |
 | Guest | Charles Kuestner |
 | Guest | Dawin Emanuel |
@@ -573,7 +550,6 @@ No pre-Broadway engagement recorded.
 | Prince Orlofsky | Donald Gramm |
 | Rosalinda | Gloria Lind |
 | Rosalinda | Guen Omeron |
-| Rosalinda [Alternate] | Guen Omeron |
 | Sally | Lidija Franklin |
 | Servant | Stanley Bakis |
 | Servant | Alan James |

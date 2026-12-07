@@ -79,13 +79,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Stanley Greenberg"
-      performer: "Brandon Uranowitz"
-      person_id: "12674"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Mary Jane Greenberg"
       performer: "Chelsea Morgan Stock"
       person_id: "17461"
@@ -107,23 +100,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Micki"
-      performer: "Erica Ash"
-      person_id: "31292"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Schoolyard Dancer"
       performer: "Erica Dorfler"
       person_id: "31294"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Jocko"
-      performer: "Geno Henderson"
-      person_id: "38160"
       billing: null
       start: null
       end: null
@@ -135,23 +114,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Mary Jane Greenberg"
-      performer: "Kelli Barrett"
-      person_id: "63054"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Drifter"
       performer: "Ken Robinson"
       person_id: "63224"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Beverly"
-      performer: "Kyra DaCosta"
-      person_id: "64291"
       billing: null
       start: null
       end: null
@@ -1157,7 +1122,6 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Bass Man | Barry Pearl |
 | Bernie Greenberg; Milt Gabler | Barry Pearl |
-| Beverly | Kyra DaCosta |
 | Beverly; Ruby | Kyra DaCosta |
 | Cascade | Zachary Prince |
 | Chuck Jackson; Gene Chandler; Jocko; Ronald Isley | Geno Henderson |
@@ -1166,13 +1130,10 @@ No pre-Broadway engagement recorded.
 | Drifter | Ken Robinson |
 | Florence Greenberg | Beth Leavel |
 | Florence Greenberg | Alison Cimmet |
-| Jocko | Geno Henderson |
 | Kingsman; Murray Schwartz; Stanley Greenberg | Brandon Uranowitz |
 | Lesley Gore; Mary Jane Greenberg | Kelli Barrett |
 | Luther Dixon | Allan Louis |
 | Mary Jane Greenberg | Chelsea Morgan Stock |
-| Mary Jane Greenberg | Kelli Barrett |
-| Micki | Erica Ash |
 | Millie | Erica Dorfler |
 | Milt Gabler | Adam Heller |
 | Romantic | Crystal Starr Knighton |
@@ -1181,7 +1142,6 @@ No pre-Broadway engagement recorded.
 | Schoolyard Dancer | Annette Moore |
 | Shirley | Christina Sajous |
 | Shirley | Berlando Drake |
-| Stanley Greenberg | Brandon Uranowitz |
 | Street Singer | Jahi Kearse |
 
 Roles are alphabetical; the source does not preserve billing order.

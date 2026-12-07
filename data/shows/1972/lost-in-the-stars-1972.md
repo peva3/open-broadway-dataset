@@ -72,13 +72,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Johannes Pafuri"
-      performer: "Autris Paige"
-      person_id: "7814"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Drummer"
       performer: "Babafumi Akunyun"
       person_id: "8019"
@@ -170,13 +163,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "William"
-      performer: "Harold Pierson"
-      person_id: "43397"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "James Jarvis"
       performer: "Jack Gwillim"
       person_id: "50292"
@@ -191,13 +177,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Mrs. Jarvis"
-      performer: "Karen Ford"
-      person_id: "61779"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Singer"
       performer: "Lana Caradimas"
       person_id: "64544"
@@ -208,13 +187,6 @@ people:
     - character: "Answerer"
       performer: "Lee Hooper"
       person_id: "65631"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "McRae"
-      performer: "Leonard Hayward"
-      person_id: "66386"
       billing: null
       start: null
       end: null
@@ -278,13 +250,6 @@ people:
     - character: "Singer"
       performer: "Raymond Frith"
       person_id: "91703"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Servant"
-      performer: "Richard Triggs"
-      person_id: "93210"
       billing: null
       start: null
       end: null
@@ -387,23 +352,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Foreman; Policeman"
-      performer: "Mark Dempsey"
-      person_id: "74613"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Mrs. Jarvis; Singer"
       performer: "Karen Ford"
       person_id: "61779"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Policeman; The Guard"
-      performer: "Roy Hausen"
-      person_id: "96548"
       billing: null
       start: null
       end: null
@@ -833,29 +784,23 @@ No pre-Broadway engagement recorded.
 | Eland | Alex Reed |
 | Eland | Peter Bailey Britton |
 | Foreman/Policeman | Mark Dempsey |
-| Foreman; Policeman | Mark Dempsey |
 | Grace Kumalo | Rosetta LeNoire |
 | Hlabeni | Garrett Saunders |
 | Irina | Margaret Cowie |
 | James Jarvis | Jack Gwillim |
-| Johannes Pafuri | Autris Paige |
 | Johannes Pafuri; Singer | Autris Paige |
 | John Kumalo | Leonard Jackson |
 | Leader | Rod Perry |
 | Linda | Marki Bey |
 | Matthew Kumalo | Damon Evans |
 | Matthew Kumalo | "i" Damon Evans |
-| McRae | Leonard Hayward |
 | McRae; Paulus; Singer | Leonard Hayward |
-| Mrs. Jarvis | Karen Ford |
 | Mrs. Jarvis; Singer | Karen Ford |
 | Mrs. M'kize | Alyce Elizabeth Webb |
 | Mrs. M'kize | Alyce Webb |
 | Performer | Don Coleman |
 | Policeman/The Guard | Roy Hausen |
-| Policeman; The Guard | Roy Hausen |
 | Rose | Judy Gibson |
-| Servant | Richard Triggs |
 | Servant; Singer | Richard Triggs |
 | Singer | Suzanne Cogan |
 | Singer | Therman Bailey |
@@ -875,7 +820,6 @@ No pre-Broadway engagement recorded.
 | Stephen Kumalo | Clyde Walker |
 | The Judge | Staats Cotsworth |
 | The Young Man | Sid Marshall |
-| William | Harold Pierson |
 
 Roles are alphabetical; the source does not preserve billing order.
 

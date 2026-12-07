@@ -72,23 +72,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Pablo Gonzales"
-      performer: "Frank Pando"
-      person_id: "35835"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Stanley Kowalski"
       performer: "John C Reilly"
       person_id: "57044"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Street Person"
-      performer: "John Carter"
-      person_id: "57094"
       billing: null
       start: null
       end: null
@@ -128,23 +114,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Mexican Woman"
-      performer: "Teresa Yenque"
-      person_id: "103459"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Negro Woman"
       performer: "Wanda Houston"
       person_id: "109396"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Young Collector"
-      performer: "Will Toale"
-      person_id: "110055"
       billing: null
       start: null
       end: null
@@ -163,23 +135,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "A Negro Woman"
-      performer: "Wanda Houston"
-      person_id: "109396"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Pablo Gonzales; Street Person"
       performer: "Frank Pando"
       person_id: "35835"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "A Nurse"
-      performer: "Barbara Sims"
-      person_id: "8388"
       billing: null
       start: null
       end: null
@@ -839,18 +797,14 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | A Doctor; Street Person | John Carter |
 | A Mexican Woman; Street Person | Teresa Yenque |
-| A Negro Woman | Wanda Houston |
-| A Nurse | Barbara Sims |
 | A Young Collector; Street Person | Will Toale |
 | Blanche Du Bois | Natasha Richardson |
 | Blanche DuBois | Natasha Richardson |
 | Eunice Hubbell | Kristine Nielsen |
 | Harold Mitchell | Charles Borland |
 | Harold Mitchell | Chris Bauer |
-| Mexican Woman | Teresa Yenque |
 | Negro Woman | Wanda Houston |
 | Nurse | Barbara Sims |
-| Pablo Gonzales | Frank Pando |
 | Pablo Gonzales; Street Person | Frank Pando |
 | Stanley Kowalski | John C Reilly |
 | Stella Kowalski | Amy Ryan |
@@ -859,8 +813,6 @@ No pre-Broadway engagement recorded.
 | Steve Hubbell | Scott Sowers |
 | Street Person | Starla Benford |
 | Street Person | Alfredo Narciso |
-| Street Person | John Carter |
-| Young Collector | Will Toale |
 
 Roles are alphabetical; the source does not preserve billing order.
 

@@ -219,13 +219,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "The Maestro"
-      performer: "Sam Lewis"
-      person_id: "98141"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "The Fireman"
       performer: "Sherman Dirkson"
       person_id: "99784"
@@ -481,7 +474,6 @@ No pre-Broadway engagement recorded.
 | The Fireman | Sherman Dirkson |
 | The Fox | Edward Lalor |
 | The General | Hans Schweng |
-| The Maestro | Sam Lewis |
 | Town Crier | Emil Hirsch |
 | Tumbler | Anthony J Salo |
 | Warrior Puppet | George Cohan |

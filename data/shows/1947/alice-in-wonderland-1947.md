@@ -30,44 +30,9 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Gentle Voice"
-      performer: "Angus Cairns"
-      person_id: "5049"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Eaglet"
       performer: "Arthur Keegan"
       person_id: "7106"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Bambi Linn"
-      person_id: "8095"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Marionette Operator"
-      performer: "Bart Henderson"
-      person_id: "8617"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Gnat Voice"
-      performer: "Cavada Humphrey"
-      person_id: "15536"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Back of Horse"
-      performer: "Charles Townley"
-      person_id: "17058"
       billing: null
       start: null
       end: null
@@ -79,30 +44,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Goat"
-      performer: "Don Allen"
-      person_id: "23898"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Beetle Voice"
-      performer: "Donald Keyes"
-      person_id: "24292"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Fish Footman"
       performer: "Ed Woodhead"
       person_id: "26648"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Other Voice"
-      performer: "Eli Wallach"
-      person_id: "29303"
       billing: null
       start: null
       end: null
@@ -150,22 +94,8 @@ people:
       end: null
       note: null
     - character: "Performer"
-      performer: "Henry Jones"
-      person_id: "46209"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
       performer: "Hugh Franklin"
       person_id: "47666"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Jack Manning"
-      person_id: "50461"
       billing: null
       start: null
       end: null
@@ -177,44 +107,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Performer"
-      performer: "John C Becher"
-      person_id: "57013"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Seven of Clubs"
-      performer: "John Straub"
-      person_id: "58619"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "White Rabbit"
       performer: "Julie Harris"
       person_id: "61183"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Cheshire Cat"
-      performer: "Margaret Webster"
-      person_id: "72713"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Marionette Operator"
-      performer: "Mary Alice Moore"
-      person_id: "75519"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Marionette Operator"
-      performer: "Michel Corhan"
-      person_id: "79335"
       billing: null
       start: null
       end: null
@@ -226,23 +121,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Marionette Operator"
-      performer: "James Rafferty"
-      person_id: "90514"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Singer"
       performer: "Rae Len"
       person_id: "90921"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Raymond Greenleaf"
-      person_id: "91711"
       billing: null
       start: null
       end: null
@@ -261,51 +142,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Marionette Operator"
-      performer: "Robert Leser"
-      person_id: "94412"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Frog Footman"
-      performer: "Robert Rawlings"
-      person_id: "94707"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Nine of Clubs"
       performer: "Thomas Grace"
       person_id: "99444"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Caterpillar"
-      performer: "Theodore Tenley"
-      person_id: "104204"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Heart"
-      performer: "Walter Neal"
-      person_id: "109225"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Heart"
-      performer: "Will Davis"
-      person_id: "109943"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "White Rabbit"
-      performer: "William Windom"
-      person_id: "111717"
       billing: null
       start: null
       end: null
@@ -707,13 +546,9 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Alice | Bambi Linn |
-| Back of Horse | Charles Townley |
 | Back of Horse; Heart; Marionette Operator | Charles Townley |
-| Beetle Voice | Donald Keyes |
 | Beetle Voice; Seven of Spades | Donald Keyes |
-| Caterpillar | Theodore Tenley |
 | Caterpillar; Dormouse; Sheep | Theodore Tenley |
-| Cheshire Cat | Margaret Webster |
 | Cheshire Cat; Red Queen | Margaret Webster |
 | Cook; Crab; Goat; Heart | Don Allen |
 | Dodo; Seven of Clubs; Train Guard | John Straub |
@@ -724,16 +559,10 @@ No pre-Broadway engagement recorded.
 | Fish Footman | Ed Woodhead |
 | Five of Clubs; Marionette Operator | Bart Henderson |
 | Five of Spades; Frog Footman; Tweedledum | Robert Rawlings |
-| Frog Footman | Robert Rawlings |
 | Front of Horse; Heart | Will Davis |
-| Gentle Voice | Angus Cairns |
 | Gentle Voice; Lory; Mock Turtle | Angus Cairns |
-| Gnat Voice | Cavada Humphrey |
 | Gnat Voice; Marionette Operator | Cavada Humphrey |
-| Goat | Don Allen |
 | Gryphon; Tweedledee | Jack Manning |
-| Heart | Walter Neal |
-| Heart | Will Davis |
 | Heart | Dan Scott |
 | Heart | Gerald McCormack |
 | Heart | Robert Eric Carlson |
@@ -748,32 +577,19 @@ No pre-Broadway engagement recorded.
 | Knave of Hearts | Frederic Hunter |
 | Mad Hatter | Richard Waring |
 | Man in White Paper; White Rabbit | William Windom |
-| Marionette Operator | Mary Alice Moore |
-| Marionette Operator | Michel Corhan |
-| Marionette Operator | Bart Henderson |
-| Marionette Operator | James Rafferty |
-| Marionette Operator | Robert Leser |
 | Marionette Operator; Nine of Clubs | Thomas Grace |
 | Marionette Operator; Other Voice | Mary Alice Moore |
 | Nine of Clubs | Thomas Grace |
 | Nine of Clubs | Sgt. Thomas Grace |
-| Other Voice | Eli Wallach |
 | Performer | Eugene Stuckman |
-| Performer | Henry Jones |
 | Performer | Hugh Franklin |
-| Performer | Jack Manning |
-| Performer | John C Becher |
-| Performer | Bambi Linn |
-| Performer | Raymond Greenleaf |
 | Queen of Hearts | John C Becher |
-| Seven of Clubs | John Straub |
 | Singer | Eloise Roehm |
 | Singer | Rae Len |
 | Three of Clubs | John Behney |
 | White Knight | Philip Bourneuf |
 | White Queen | Eva Le Gallienne |
 | White Queen | Eva LeGallienne |
-| White Rabbit | William Windom |
 | White Rabbit | Julie Harris |
 
 Roles are alphabetical; the source does not preserve billing order.

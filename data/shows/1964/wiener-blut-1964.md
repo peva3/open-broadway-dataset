@@ -37,13 +37,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Dancing Soloist"
-      performer: "Andreij Halasz"
-      person_id: "4631"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Singing Ensemble"
       performer: "Angelika Lignu"
       person_id: "5006"
@@ -100,13 +93,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "French Ambassador"
-      performer: "Erich Herg"
-      person_id: "31320"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Count Balduin Zedlau"
       performer: "Erwin von Gross"
       person_id: "31695"
@@ -114,23 +100,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Boy Waiter"
-      performer: "Eveline Kohlhammer"
-      person_id: "32794"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Dancing Soloist"
       performer: "Flora Lojekova"
       person_id: "33883"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Singing Ensemble"
-      performer: "Friedericke Mann"
-      person_id: "37175"
       billing: null
       start: null
       end: null
@@ -145,13 +117,6 @@ people:
     - character: "Prussian Ambassador"
       performer: "Gerhard Knee"
       person_id: "40054"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "The Prussian Ambassador"
-      performer: "Gerhard Kurz"
-      person_id: "40056"
       billing: null
       start: null
       end: null
@@ -247,13 +212,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Singing Ensemble"
-      performer: "Martino Stamos"
-      person_id: "75404"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble"
       performer: "Noca Zechner"
       person_id: "85074"
@@ -268,30 +226,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Lori"
-      performer: "Silvia Holzmayer"
-      person_id: "100245"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "The Russian Ambassador"
-      performer: "Werner Karman"
-      person_id: "109727"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Prince Ypsheim-Gindelbach"
       performer: "Wilhelm Popp"
       person_id: "109900"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Singing Ensemble"
-      performer: "Wolfgang Hackenberg"
-      person_id: "112080"
       billing: null
       start: null
       end: null
@@ -626,7 +563,6 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Anna | Friedericke Menu |
 | Anna; Lisi; Singing Ensemble | Friedericke Mann |
-| Boy Waiter | Eveline Kohlhammer |
 | Boy Waiter; Ensemble | Eveline Kohlhammer |
 | Coachman; Proprietor of Hietzing Casino; Singing Ensemble; The Russian Ambassador | Werner Karman |
 | Count Balduin Zedlau | Erwin von Gross |
@@ -634,7 +570,6 @@ No pre-Broadway engagement recorded.
 | Countess Bitowski | Else Petry |
 | Countess Zedlau | Maria Kowa |
 | Dancing Soloist | Flora Lojekova |
-| Dancing Soloist | Andreij Halasz |
 | Dancing Soloist | Iwa Slatewa |
 | Dancing Soloist | Kurt Schenker |
 | Dancing Soloist | Kurt Scheoker |
@@ -647,30 +582,23 @@ No pre-Broadway engagement recorded.
 | Ensemble | Noca Zechner |
 | Ensemble | Nora Zechner |
 | Franziska Cagliari | Clementine Mayer |
-| French Ambassador | Erich Herg |
 | Grenadier; Singing Ensemble; The French Ambassador | Erich Herg |
 | Josef | Helmut Wallner |
 | Kagler | Hugo Lindinger |
-| Lori | Silvia Holzmayer |
 | Lori; Singing Ensemble | Silvia Holzmayer |
 | Mistress of Ceremonies | Gita Rena |
 | Pepi Pleininger | Dagmar Koller |
 | Prince Ypsheim-Gindelbach | Wilhelm Popp |
 | Prussian Ambassador | Gerhard Knee |
-| Singing Ensemble | Wolfgang Hackenberg |
 | Singing Ensemble | Elfriede Knapp |
-| Singing Ensemble | Friedericke Mann |
 | Singing Ensemble | Angelika Lignu |
 | Singing Ensemble | Angelika Ligun |
 | Singing Ensemble | Katherina Stellaki |
 | Singing Ensemble | Achilles Talos |
 | Singing Ensemble | Maria Holoubeck |
-| Singing Ensemble | Martino Stamos |
 | Singing Ensemble; The English Ambassador; Watchman | Wolfgang Hackenberg |
 | Singing Ensemble; The Italian Ambassador | Martino Stamos |
 | Singing Ensemble; The Prussian Ambassador | Gerhard Kurz |
-| The Prussian Ambassador | Gerhard Kurz |
-| The Russian Ambassador | Werner Karman |
 | Watchman | Wolfgang Heckenberg |
 
 Roles are alphabetical; the source does not preserve billing order.

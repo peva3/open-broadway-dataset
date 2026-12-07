@@ -38,23 +38,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Alan Gilbert"
-      person_id: "1823"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Joe"
       performer: "Art Lund"
       person_id: "6788"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Arthur Arney"
-      person_id: "6825"
       billing: null
       start: null
       end: null
@@ -94,27 +80,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "All the Neighbors and All the Neighbors' Neighbors"
-      performer: "Beverly Gaines"
-      person_id: "10934"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Neighbor"
-      performer: "Bob Daley"
-      person_id: "11970"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Carolyn Maye"
-      person_id: "15041"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Gussie"
       performer: "Christopher Snell"
       person_id: "18153"
@@ -132,27 +97,6 @@ people:
     - character: "All the Neighbors and All the Neighbors' Neighbors"
       performer: "Genevieve Owens"
       person_id: "38120"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "All the Neighbors and All the Neighbors' Neighbors"
-      performer: "Helon Blount"
-      person_id: "45867"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "All the Neighbors and All the Neighbors' Neighbors"
-      performer: "Henry Director"
-      person_id: "46090"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "All the Neighbors and All the Neighbors' Neighbors"
-      performer: "Hunter Ross"
-      person_id: "47810"
       billing: null
       start: null
       end: null
@@ -178,13 +122,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble/Other Roles"
-      performer: "John Sharpe"
-      person_id: "58541"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "The Doctor"
       performer: "Keith Kaldenberg"
       person_id: "62989"
@@ -200,64 +137,8 @@ people:
       end: null
       note: null
     - character: "Ensemble/Other Roles"
-      performer: "Lanier Davis"
-      person_id: "64599"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
       performer: "Lee Cass"
       person_id: "65585"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "All the Neighbors and All the Neighbors' Neighbors"
-      performer: "Lillian Shelby"
-      person_id: "67538"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "All the Neighbors and All the Neighbors' Neighbors"
-      performer: "Lois Van Pelt"
-      person_id: "68387"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "All the Neighbors and All the Neighbors' Neighbors"
-      performer: "Louis Polacek"
-      person_id: "69226"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Neighbor's Lady"
-      performer: "Marjorie Smith"
-      person_id: "74495"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Marlyn Greer"
-      person_id: "74894"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Waitress"
-      performer: "Martha Mathes"
-      person_id: "75127"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Country Girl"
-      performer: "Meri Miller"
-      person_id: "78247"
       billing: null
       start: null
       end: null
@@ -270,29 +151,8 @@ people:
       end: null
       note: null
     - character: "All the Neighbors and All the Neighbors' Neighbors"
-      performer: "Myrna Aaron"
-      person_id: "83147"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "The Brakeman"
-      performer: "Norris Greer"
-      person_id: "85538"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "All the Neighbors and All the Neighbors' Neighbors"
       performer: "Patti Schmidt"
       person_id: "87366"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Ralph Farnworth"
-      person_id: "91056"
       billing: null
       start: null
       end: null
@@ -325,20 +185,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Roy Lazarus"
-      person_id: "96568"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "The Priest"
-      performer: "Russell Goodwin"
-      person_id: "96950"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Herman"
       performer: "Shorty Long"
       person_id: "99994"
@@ -356,27 +202,6 @@ people:
     - character: "Pasquale"
       performer: "Ted Thurston"
       person_id: "103295"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Thelma Dare"
-      person_id: "104018"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Theodora Brandon"
-      person_id: "104099"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Toba Sherwood"
-      person_id: "105178"
       billing: null
       start: null
       end: null
@@ -1103,24 +928,16 @@ No pre-Broadway engagement recorded.
 | All the Neighbors and All the Neighbors' Neighbors | Theodora Brandon |
 | All the Neighbors and All the Neighbors' Neighbors | Toba Sherwood |
 | All the Neighbors and All the Neighbors' Neighbors | Walter Kelvin |
-| All the Neighbors and All the Neighbors' Neighbors | Beverly Gaines |
 | All the Neighbors and All the Neighbors' Neighbors | Carolyn Maye |
 | All the Neighbors and All the Neighbors' Neighbors | Alan Gilbert |
 | All the Neighbors and All the Neighbors' Neighbors | Evans Thornton |
 | All the Neighbors and All the Neighbors' Neighbors | Genevieve Owens |
-| All the Neighbors and All the Neighbors' Neighbors | Helon Blount |
-| All the Neighbors and All the Neighbors' Neighbors | Henry Director |
-| All the Neighbors and All the Neighbors' Neighbors | Hunter Ross |
 | All the Neighbors and All the Neighbors' Neighbors | Jerry Kurland |
 | All the Neighbors and All the Neighbors' Neighbors | Ken Ayers |
 | All the Neighbors and All the Neighbors' Neighbors | Lanier Davis |
-| All the Neighbors and All the Neighbors' Neighbors | Lillian Shelby |
 | All the Neighbors and All the Neighbors' Neighbors | Arthur Arney |
-| All the Neighbors and All the Neighbors' Neighbors | Lois Van Pelt |
-| All the Neighbors and All the Neighbors' Neighbors | Louis Polacek |
 | All the Neighbors and All the Neighbors' Neighbors | Arthur Partington |
 | All the Neighbors and All the Neighbors' Neighbors | Athan Karras |
-| All the Neighbors and All the Neighbors' Neighbors | Myrna Aaron |
 | All the Neighbors and All the Neighbors' Neighbors | Patti Schmidt |
 | All the Neighbors and All the Neighbors' Neighbors | Richard Hermany |
 | All the Neighbors and All the Neighbors' Neighbors; City Boy | John Sharpe |
@@ -1142,38 +959,21 @@ No pre-Broadway engagement recorded.
 | All the Neighbors and All the Neighbors' Neighbors; Waitress | Marlyn Greer |
 | All the Neighbors and All the Neighbors' Neighbors; Waitress | Martha Mathes |
 | Cleo | Susan Johnson |
-| Country Girl | Meri Miller |
-| Ensemble/Other Roles | Thelma Dare |
-| Ensemble/Other Roles | Theodora Brandon |
-| Ensemble/Other Roles | Toba Sherwood |
-| Ensemble/Other Roles | Carolyn Maye |
-| Ensemble/Other Roles | Alan Gilbert |
 | Ensemble/Other Roles | John Henson |
-| Ensemble/Other Roles | John Sharpe |
-| Ensemble/Other Roles | Lanier Davis |
 | Ensemble/Other Roles | Lee Cass |
-| Ensemble/Other Roles | Arthur Arney |
-| Ensemble/Other Roles | Marlyn Greer |
-| Ensemble/Other Roles | Ralph Farnworth |
-| Ensemble/Other Roles | Roy Lazarus |
 | Giuseppe | Arthur Rubin |
 | Gussie | Christopher Snell |
 | Herman | Shorty Long |
 | Joe | Art Lund |
 | Marie | Mona Paulee |
-| Neighbor | Bob Daley |
-| Neighbor's Lady | Marjorie Smith |
 | Pasquale | Ted Thurston |
 | Pasquale | Rico Froehlich |
 | Rosabella | Jo Sullivan |
 | Tessie | Zina Bethune |
 | Tessie | Barbara Myers |
-| The Brakeman | Norris Greer |
 | The Doctor | Keith Kaldenberg |
-| The Priest | Russell Goodwin |
 | Tony | Richard Torigi |
 | Tony | Robert Weede |
-| Waitress | Martha Mathes |
 
 Roles are alphabetical; the source does not preserve billing order.
 

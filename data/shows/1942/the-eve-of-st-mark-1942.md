@@ -192,13 +192,6 @@ people:
       end: null
       note: null
     - character: "Unnamed role"
-      performer: "Charles Ellis"
-      person_id: "16250"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
       performer: "Ogden Miles"
       person_id: "pbp-ogdenmiles"
       billing: null
@@ -433,7 +426,6 @@ No pre-Broadway engagement recorded.
 | Sergeant Kriven | Robert Williams |
 | Sergeant Ruby | George Mathews |
 | Unnamed role | Walter Burke |
-| Unnamed role | Charles Ellis |
 | Unnamed role | Ogden Miles |
 | Waiter | Charles Ellis |
 | Zip West | Clifford Carpenter |

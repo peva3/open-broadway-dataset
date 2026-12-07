@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Ensemble/Other Roles"
-      performer: "Adele Goulding"
-      person_id: "992"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Young Lady of the Fordyce Drop Forge and Tool Factory"
       performer: "Alda Deery"
       person_id: "2350"
@@ -65,20 +58,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Bert Doughty"
-      person_id: "9843"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Billy Randall"
-      person_id: "11602"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Boy of the Fordyce Drop Forge and Tool Factory"
       performer: "Bob Long"
       person_id: "12071"
@@ -86,30 +65,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Bonnie Blackwood"
-      person_id: "12394"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Cara Gould"
-      person_id: "14173"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Young Lady of the Fordyce Drop Forge and Tool Factory"
       performer: "Carmen Morales"
       person_id: "14636"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Catherine Reynolds"
-      person_id: "15445"
       billing: null
       start: null
       end: null
@@ -170,44 +128,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Edna Abbey"
-      person_id: "27363"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Young Lady of the Fordyce Drop Forge and Tool Factory"
-      performer: "Eleanor Etheridge"
-      person_id: "29030"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Miss Hunter"
       performer: "Eleanor Powell"
       person_id: "29134"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Elene Ross"
-      person_id: "29266"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Eva Lewis"
-      person_id: "32629"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Flo Ward"
-      person_id: "33848"
       billing: null
       start: null
       end: null
@@ -240,34 +163,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Fifth Workman"
-      performer: "Frank Naldi"
-      person_id: "35802"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Fred Nay"
-      person_id: "36568"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Fritzie Deuss"
-      person_id: "37227"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Genevieve Irwin"
-      person_id: "38110"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Mr. Ellis"
       performer: "George A Schiller"
       person_id: "38268"
@@ -282,37 +177,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Glen Meyers"
-      person_id: "40931"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Gus Quinlan"
-      person_id: "42205"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Gypsy Hollis"
-      person_id: "42485"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Boy of the Fordyce Drop Forge and Tool Factory"
       performer: "Hal Clyne"
       person_id: "42868"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Herman Ergotti"
-      person_id: "46781"
       billing: null
       start: null
       end: null
@@ -324,44 +191,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Jack Burley"
-      person_id: "50111"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Jack Flaherty"
-      person_id: "50241"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Eukele Mike"
       performer: "Jack McClusky"
       person_id: "50480"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Jack Richardson"
-      person_id: "50602"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Jack Ross"
-      person_id: "50618"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "James Babbitt"
-      person_id: "51187"
       billing: null
       start: null
       end: null
@@ -376,13 +208,6 @@ people:
     - character: "Office Boy"
       performer: "Jimmy Hadreas"
       person_id: "55662"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Jimmy Mahr"
-      person_id: "55678"
       billing: null
       start: null
       end: null
@@ -415,13 +240,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Joe Riley"
-      person_id: "56488"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "George Ellis"
       performer: "Joe Wagstaff"
       person_id: "56536"
@@ -436,13 +254,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble/Other Roles"
-      performer: "John Hall"
-      person_id: "57638"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Edgar Little"
       performer: "John W Ehrle"
       person_id: "58755"
@@ -450,30 +261,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Harmonica Player"
-      performer: "Joseph Clayton"
-      person_id: "59492"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Kathleen VanNoy"
-      person_id: "62560"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Aunt Lucy"
       performer: "Laura Clairon"
       person_id: "64876"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Margaret Dixon"
-      person_id: "72380"
       billing: null
       start: null
       end: null
@@ -492,23 +282,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Marjorie Bailey"
-      person_id: "74313"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Merriel Abbot Specialty Dancer"
       performer: "May Hass"
       person_id: "77666"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Mildred Schroder"
-      person_id: "79873"
       billing: null
       start: null
       end: null
@@ -548,20 +324,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Odette Swan"
-      person_id: "85674"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "The Colt"
-      performer: "Pat Walshe"
-      person_id: "86880"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Young Lady of the Fordyce Drop Forge and Tool Factory"
       performer: "Patsy Schenck"
       person_id: "87323"
@@ -576,13 +338,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Peaches Dahl"
-      person_id: "88343"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Merriel Abbot Specialty Dancer"
       performer: "Pearl McKnight"
       person_id: "88391"
@@ -590,44 +345,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Peggy Timmons"
-      person_id: "88706"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Phyllis Cameron"
-      person_id: "90018"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Rheta Stone"
-      person_id: "92365"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Merriel Abbot Specialty Dancer"
       performer: "Rose Kirsner"
       person_id: "96143"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Scott Jensen"
-      person_id: "99002"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Teddy West"
-      person_id: "103366"
       billing: null
       start: null
       end: null
@@ -646,23 +366,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Violet Casey"
-      person_id: "107634"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "R. V. Wilkins"
       performer: "Walter Fehl"
       person_id: "109048"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Wanda Wood"
-      person_id: "109415"
       billing: null
       start: null
       end: null
@@ -691,13 +397,6 @@ people:
     - character: "Miss Hargrave; Young Lady of the Fordyce Drop Forge and Tool Factory"
       performer: "Eleanor Etheridge"
       person_id: "29030"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "John Hall"
-      person_id: "57638"
       billing: null
       start: null
       end: null
@@ -1261,55 +960,15 @@ No pre-Broadway engagement recorded.
 | Clergyman; The Four Horsemen | Jack Burley |
 | Edgar Little | John W Ehrle |
 | Eighth Workman | Scott Jensen |
-| Ensemble/Other Roles | Teddy West |
-| Ensemble/Other Roles | Violet Casey |
-| Ensemble/Other Roles | Wanda Wood |
 | Ensemble/Other Roles | William Powers |
-| Ensemble/Other Roles | Billy Randall |
-| Ensemble/Other Roles | Bonnie Blackwood |
-| Ensemble/Other Roles | Cara Gould |
-| Ensemble/Other Roles | Catherine Reynolds |
 | Ensemble/Other Roles | "ii" Chet O'Brien |
-| Ensemble/Other Roles | Edna Abbey |
-| Ensemble/Other Roles | Elene Ross |
-| Ensemble/Other Roles | Eva Lewis |
-| Ensemble/Other Roles | Flo Ward |
-| Ensemble/Other Roles | Fred Nay |
-| Ensemble/Other Roles | Fritzie Deuss |
-| Ensemble/Other Roles | Genevieve Irwin |
-| Ensemble/Other Roles | Glen Meyers |
-| Ensemble/Other Roles | Gus Quinlan |
-| Ensemble/Other Roles | Gypsy Hollis |
-| Ensemble/Other Roles | Herman Ergotti |
-| Ensemble/Other Roles | Jack Burley |
-| Ensemble/Other Roles | Jack Flaherty |
-| Ensemble/Other Roles | Jack Richardson |
-| Ensemble/Other Roles | Jack Ross |
-| Ensemble/Other Roles | James Babbitt |
-| Ensemble/Other Roles | Jimmy Mahr |
-| Ensemble/Other Roles | Joe Riley |
 | Ensemble/Other Roles | John Burgess |
-| Ensemble/Other Roles | John Hall |
-| Ensemble/Other Roles | Kathleen VanNoy |
-| Ensemble/Other Roles | Margaret Dixon |
 | Ensemble/Other Roles | Marian Herson |
-| Ensemble/Other Roles | Marjorie Bailey |
-| Ensemble/Other Roles | Mildred Schroder |
-| Ensemble/Other Roles | Odette Swan |
-| Ensemble/Other Roles | Peaches Dahl |
-| Ensemble/Other Roles | Peggy Timmons |
-| Ensemble/Other Roles | Phyllis Cameron |
-| Ensemble/Other Roles | Rheta Stone |
-| Ensemble/Other Roles | Bert Doughty |
-| Ensemble/Other Roles | Scott Jensen |
-| Ensemble/Other Roles | Adele Goulding |
 | Eukele Mike | Jack McClusky |
-| Fifth Workman | Frank Naldi |
 | First Workman | John Hall |
 | Foreman | David D Morris |
 | Fourth Workman | J Rousseaux |
 | George Ellis | Joe Wagstaff |
-| Harmonica Player | Joseph Clayton |
 | Hugo Giersdorf; The Colt | Herman Ergotti |
 | Insurance Agent | Joe Lyons |
 | J. Newton Wheer; The Colt | Pat Walshe |
@@ -1335,14 +994,12 @@ No pre-Broadway engagement recorded.
 | Second Workman | Dick Erskine |
 | Seventh Workman | Billy Randall |
 | Sixth Workman | Ben Bernard |
-| The Colt | Pat Walshe |
 | The Four Horsemen | Jack Flaherty |
 | The Four Horsemen | Joe Reilly |
 | The Four Horsemen | Murray Evans |
 | The Old Man | George Neville |
 | Third Workman | Joe Riley |
 | Unnamed role | Florence Earle |
-| Unnamed role | John Hall |
 | Wiffington | Dave Chasen |
 | Young Lady of the Fordyce Drop Forge and Tool Factory | Teddy West |
 | Young Lady of the Fordyce Drop Forge and Tool Factory | Violet Casey |
@@ -1354,7 +1011,6 @@ No pre-Broadway engagement recorded.
 | Young Lady of the Fordyce Drop Forge and Tool Factory | Claribel Skinner |
 | Young Lady of the Fordyce Drop Forge and Tool Factory | Alda Deery |
 | Young Lady of the Fordyce Drop Forge and Tool Factory | Edna Abbey |
-| Young Lady of the Fordyce Drop Forge and Tool Factory | Eleanor Etheridge |
 | Young Lady of the Fordyce Drop Forge and Tool Factory | Elene Ross |
 | Young Lady of the Fordyce Drop Forge and Tool Factory | Eva Lewis |
 | Young Lady of the Fordyce Drop Forge and Tool Factory | Flo Ward |

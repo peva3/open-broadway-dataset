@@ -72,13 +72,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Speed Jake"
-      performer: "C Russell Sage"
-      person_id: "13831"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble"
       performer: "Carolyn Hun"
       person_id: "15022"
@@ -121,13 +114,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Swede"
-      performer: "Einar Svalbe"
-      person_id: "28826"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble"
       performer: "Frank Baer"
       person_id: "35199"
@@ -152,13 +138,6 @@ people:
     - character: "Ensemble"
       performer: "Franklin Reber"
       person_id: "36191"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Curley"
-      performer: "George Lamar"
-      person_id: "39000"
       billing: null
       start: null
       end: null
@@ -226,23 +205,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "A Man"
-      performer: "Lester Lonergan III"
-      person_id: "66845"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Mother O'Brien"
       performer: "Lida Kane"
       person_id: "67158"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Another Woman"
-      performer: "Lillian Walker"
-      person_id: "67577"
       billing: null
       start: null
       end: null
@@ -282,13 +247,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "A Young Man"
-      performer: "Robert Kellard"
-      person_id: "94339"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Horace Fields"
       performer: "Robert Shayne"
       person_id: "94809"
@@ -317,13 +275,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Another Man"
-      performer: "Tex Ritter"
-      person_id: "103623"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Frank O'Malley"
       performer: "Thomas Chalmers"
       person_id: "104395"
@@ -334,13 +285,6 @@ people:
     - character: "Ensemble"
       performer: "Valerie Tempest"
       person_id: "106630"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Cassius"
-      performer: "William Franklin"
-      person_id: "110632"
       billing: null
       start: null
       end: null
@@ -561,21 +505,15 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | A Lieutenant; Swede | Einar Svalbe |
-| A Man | Lester Lonergan III |
 | A Man; Booth Ried; Little Breeches | Lester Lonergan III |
 | A Sailor; Cassius | William Franklin |
 | A Woman | Barbara O'Neil |
-| A Young Man | Robert Kellard |
 | A Young Man; Slim | Robert Kellard |
 | A Young Woman; Another Woman | Lillian Walker |
-| Another Man | Tex Ritter |
 | Another Man; Red Dog | Tex Ritter |
-| Another Woman | Lillian Walker |
 | Brutus | John Troughton |
 | Carey Ried | Melvyn Douglas |
-| Cassius | William Franklin |
 | Clarissa Ried | Lenore Lonergan |
-| Curley | George Lamar |
 | Curley; Dick Condon | George Lamar |
 | Ensemble | Valerie Tempest |
 | Ensemble | Willis Duncan |
@@ -610,8 +548,6 @@ No pre-Broadway engagement recorded.
 | Mrs. Thomas Carter | Edythe Elliott |
 | Pious Pete | Robert Thorne |
 | Sing | Arvid Paulson |
-| Speed Jake | C Russell Sage |
-| Swede | Einar Svalbe |
 | Thomas Carter | Frank Camp |
 | Thomas Carter | Frank E Camp |
 | Whiskey Truman | Clifford Dempsey |

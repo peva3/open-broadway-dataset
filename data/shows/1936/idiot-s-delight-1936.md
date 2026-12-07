@@ -241,13 +241,6 @@ people:
       end: null
       note: null
     - character: "Unnamed role"
-      performer: "Gilmore Bush"
-      person_id: "40572"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
       performer: "Joseph Della Malva"
       person_id: "pbp-josephdellamalva"
       billing: null
@@ -507,7 +500,6 @@ No pre-Broadway engagement recorded.
 | Signor Rossi | Le Roi Operti |
 | Signor Rossi | LeRoi Operti |
 | Signora Rossi | Ernestine De Becker |
-| Unnamed role | Gilmore Bush |
 | Unnamed role | Joseph Della Malva |
 
 Roles are alphabetical; the source does not preserve billing order.

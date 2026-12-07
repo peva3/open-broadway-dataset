@@ -59,13 +59,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Ann Ecklund"
-      person_id: "5259"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Gentleman of the Ensemble"
       performer: "Arthur Craig"
       person_id: "6934"
@@ -101,13 +94,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Bobby Shutta"
-      person_id: "12337"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Lady of the Ensemble"
       performer: "Boo Phelps"
       person_id: "12460"
@@ -118,13 +104,6 @@ people:
     - character: "Lady of the Ensemble"
       performer: "Dorothy Dawn"
       person_id: "24996"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Bell Hop"
-      performer: "Dorothy Jordan"
-      person_id: "25178"
       billing: null
       start: null
       end: null
@@ -158,13 +137,6 @@ people:
       end: null
       note: null
     - character: "Ensemble/Other Roles"
-      performer: "Edwin Hodge"
-      person_id: "28504"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
       performer: "Edwin Preble"
       person_id: "28565"
       billing: null
@@ -178,30 +150,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Elsie Frank"
-      person_id: "30336"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Lady of the Ensemble"
       performer: "Elsie Neal"
       person_id: "30407"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Estelle Mercier"
-      person_id: "31791"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Ethel Maye"
-      person_id: "32128"
       billing: null
       start: null
       end: null
@@ -276,27 +227,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Jean Carroll"
-      person_id: "53468"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Jo Navarro"
-      person_id: "55773"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Kay Annis"
-      person_id: "62807"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Lady of the Ensemble"
       performer: "Lillian Michel"
       person_id: "67480"
@@ -314,13 +244,6 @@ people:
     - character: "Ensemble/Other Roles"
       performer: "Lionel Maclyn"
       person_id: "67924"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Marcia Bell"
-      person_id: "72144"
       billing: null
       start: null
       end: null
@@ -367,23 +290,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Mildred Brower"
-      person_id: "79715"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Gentleman of the Ensemble"
       performer: "Norman Curtis"
       person_id: "85389"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Ona Hamilton"
-      person_id: "86070"
       billing: null
       start: null
       end: null
@@ -395,30 +304,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Pauline Mason"
-      person_id: "88280"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Lady of the Ensemble"
       performer: "Peggy Daubert"
       person_id: "88526"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Peggy Quinn"
-      person_id: "88668"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Polly Williams"
-      person_id: "90324"
       billing: null
       start: null
       end: null
@@ -437,23 +325,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Richard Neely"
-      person_id: "93003"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Lady of the Ensemble"
       performer: "Rita Romero"
       person_id: "93535"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Ruth Penery"
-      person_id: "97355"
       billing: null
       start: null
       end: null
@@ -468,13 +342,6 @@ people:
     - character: "Gentleman of the Ensemble"
       performer: "Sam Simpson"
       person_id: "98200"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Sherry Gale"
-      person_id: "99820"
       billing: null
       start: null
       end: null
@@ -517,13 +384,6 @@ people:
     - character: "Gentleman of the Ensemble"
       performer: "WL Mack"
       person_id: "108725"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Porter"
-      performer: "Walter Munroe"
-      person_id: "109217"
       billing: null
       start: null
       end: null
@@ -982,7 +842,6 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| Bell Hop | Dorothy Jordan |
 | Bell Hop; Lady of the Ensemble | Dorothy Jordan |
 | Chester | Earl Hampton |
 | Dora | Betty Compton |
@@ -990,35 +849,17 @@ No pre-Broadway engagement recorded.
 | Ensemble/Other Roles | Thomas Hodges |
 | Ensemble/Other Roles | Walter Wandell |
 | Ensemble/Other Roles | Bob Gebhardt |
-| Ensemble/Other Roles | Bobby Shutta |
 | Ensemble/Other Roles | Dorothy Jordon |
 | Ensemble/Other Roles | Edwin Bidwell |
-| Ensemble/Other Roles | Edwin Hodge |
 | Ensemble/Other Roles | Edwin Preble |
 | Ensemble/Other Roles | Elise Neal |
-| Ensemble/Other Roles | Elsie Frank |
-| Ensemble/Other Roles | Estelle Mercier |
-| Ensemble/Other Roles | Ethel Maye |
 | Ensemble/Other Roles | Gordon Merrick |
 | Ensemble/Other Roles | Jack Fraley |
-| Ensemble/Other Roles | Ann Ecklund |
-| Ensemble/Other Roles | Jean Carroll |
-| Ensemble/Other Roles | Jo Navarro |
-| Ensemble/Other Roles | Kay Annis |
 | Ensemble/Other Roles | Lillian Mitchell |
 | Ensemble/Other Roles | Lionel Maclyn |
-| Ensemble/Other Roles | Marcia Bell |
 | Ensemble/Other Roles | Marlon Tierney |
 | Ensemble/Other Roles | Marshall Scott |
 | Ensemble/Other Roles | Austin Clark |
-| Ensemble/Other Roles | Mildred Brower |
-| Ensemble/Other Roles | Ona Hamilton |
-| Ensemble/Other Roles | Pauline Mason |
-| Ensemble/Other Roles | Peggy Quinn |
-| Ensemble/Other Roles | Polly Williams |
-| Ensemble/Other Roles | Richard Neely |
-| Ensemble/Other Roles | Ruth Penery |
-| Ensemble/Other Roles | Sherry Gale |
 | Frankie | Adele Astaire |
 | Gentleman of the Ensemble | Thomas Hodges |
 | Gentleman of the Ensemble | Tom Martin |
@@ -1086,7 +927,6 @@ No pre-Broadway engagement recorded.
 | Lady of the Ensemble | Ruth Sato |
 | Lady of the Ensemble | Sherry Gale |
 | Peter Thurston | Allen Kearns |
-| Porter | Walter Munroe |
 | Sergeant of Police | Ted MacLean |
 
 Roles are alphabetical; the source does not preserve billing order.

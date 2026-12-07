@@ -44,13 +44,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Baudricourt's Steward"
-      performer: "Arthur Chatterton"
-      person_id: "6909"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "The Executioner"
       performer: "Barry Kelly"
       person_id: "8552"
@@ -61,13 +54,6 @@ people:
     - character: "Richard de Beauchamp"
       performer: "Brian Aherne"
       person_id: "12794"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "English Soldier"
-      performer: "Charles Dalton"
-      person_id: "16147"
       billing: null
       start: null
       end: null
@@ -156,13 +142,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Robert de Baudricourt"
-      performer: "Joseph Holland"
-      person_id: "59675"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Joan"
       performer: "Katharine Cornell"
       person_id: "62156"
@@ -191,13 +170,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Unnamed role"
-      performer: "Lois Jameson"
-      person_id: "68339"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "The Dauphin"
       performer: "Maurice Evans"
       person_id: "77141"
@@ -215,13 +187,6 @@ people:
     - character: "A Page"
       performer: "Robert Champlain"
       person_id: "93868"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Ruth March"
-      person_id: "97295"
       billing: null
       start: null
       end: null
@@ -484,7 +449,6 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | A Page | Robert Champlain |
-| Baudricourt's Steward | Arthur Chatterton |
 | Baudricourt's Steward; A Gentleman | Arthur Chatterton |
 | Bertrand de Poulengey | Tyrone Power Jr. |
 | Bertrand de Poulengey | Tyrone Power |
@@ -494,7 +458,6 @@ No pre-Broadway engagement recorded.
 | Duchesse de la Trémouille | Lois Jameson |
 | Duchesse de la Trémouille | Ruth March |
 | Dunois | Kent Smith |
-| English Soldier | Charles Dalton |
 | Ensemble | William Roehrick |
 | Ensemble | William Roerick |
 | Ensemble | David Orrick |
@@ -515,15 +478,12 @@ No pre-Broadway engagement recorded.
 | Page to Warwick | Walter Marquiss |
 | Peter Cauchon | Eduardo Ciannelli |
 | Richard de Beauchamp | Brian Aherne |
-| Robert de Baudricourt | Joseph Holland |
 | The Archbishop of Rheims | Charles Waldron |
 | The Dauphin | Maurice Evans |
 | The Executioner | Barry Kelly |
 | The Inquisitor | AS Byron |
 | The Inquisitor | Arthur Byron |
 | Thomas de Courcelles | Irving Morrow |
-| Unnamed role | Lois Jameson |
-| Unnamed role | Ruth March |
 
 Roles are alphabetical; the source does not preserve billing order.
 

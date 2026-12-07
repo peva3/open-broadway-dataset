@@ -38,13 +38,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Riverside Street Walker"
-      performer: "Beverly Britton"
-      person_id: "10923"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "The President and His Cabinet"
       performer: "Beverly Button"
       person_id: "10925"
@@ -83,13 +76,6 @@ people:
     - character: "The President & His Cabinet II"
       performer: "Carol Denise Smith"
       person_id: "14704"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Carol Denise Smith"
-      person_id: "14705"
       billing: null
       start: null
       end: null
@@ -150,20 +136,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble"
-      performer: "Jennifer Frankel"
-      person_id: "54524"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Herbie"
-      performer: "Jerold Goldstein"
-      person_id: "54777"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "The President and His Cabinet"
       performer: "Joe Istre"
       person_id: "56351"
@@ -188,13 +160,6 @@ people:
     - character: "Ensemble"
       performer: "Leslie Bell"
       person_id: "66655"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Luis Perez"
-      person_id: "70137"
       billing: null
       start: null
       end: null
@@ -248,13 +213,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble"
-      performer: "Patrick Wetzel"
-      person_id: "87275"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Dexter Leslie"
       performer: "Richard B Shull"
       person_id: "92483"
@@ -265,13 +223,6 @@ people:
     - character: "The President and His Cabinet"
       performer: "Rod McCune"
       person_id: "95264"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Scott Elliott"
-      person_id: "98959"
       billing: null
       start: null
       end: null
@@ -965,22 +916,16 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Bobby Clark | Gerry Vichi |
 | Dexter Leslie | Richard B Shull |
-| Ensemble | Carol Denise Smith |
 | Ensemble | Elizabeth Mills |
-| Ensemble | Jennifer Frankel |
 | Ensemble | Joe Istre |
 | Ensemble | Lauren Goler |
 | Ensemble | Leslie Bell |
-| Ensemble | Luis Perez |
 | Ensemble | Mimi Cichanowicz Quillin |
-| Ensemble | Patrick Wetzel |
-| Ensemble | Scott Elliott |
 | Floyd; Ensemble | Patrick Wetzel |
 | Frankie; The President & His Cabinet I "Of The People," Part I; Ensemble | Scott Fowler |
 | Gypsy Rose Lee | Debbie Gravitte |
 | Gypsy Rose Lee | Debbie Shapiro Gravitte |
 | Harriet Popkin | Alix Korey |
-| Herbie | Jerold Goldstein |
 | Herbie; Lindy's Waiter; The President & His Cabinet I "Of The People," Part I; Ensemble | Jerold Goldstein |
 | Jaeger | Merwin Goldsmith |
 | Joan Blondell | Maureen McNamara |
@@ -996,7 +941,6 @@ No pre-Broadway engagement recorded.
 | Performer | Kelli Barclay |
 | Performer | Lynn Sullivan |
 | Reuben Pelish | David Lipman |
-| Riverside Street Walker | Beverly Britton |
 | Riverside Street Walker; The President & His Cabinet II "Of The People," Part II; Ensemble | Beverly Britton |
 | Rocco; The President & His Cabinet I "Of The People," Part I; Ensemble | Luis Perez |
 | Sheryl; The President & His Cabinet II "Of The People," Part II; Ensemble | Jennifer Frankel |

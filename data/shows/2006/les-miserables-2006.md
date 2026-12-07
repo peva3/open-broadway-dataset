@@ -52,30 +52,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Cosette"
-      performer: "Ali Ewoldt"
-      person_id: "3105"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Gavroche"
       performer: "Austyn Myers"
       person_id: "7813"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Whore"
-      performer: "Becca Ayers"
-      person_id: "8961"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Feuilly"
-      performer: "Blake Ginther"
-      person_id: "11712"
       billing: null
       start: null
       end: null
@@ -87,44 +66,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Young Eponine"
-      performer: "Carly Rose Sonenclar"
-      person_id: "14581"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Eponine"
-      performer: "Celia Keenan Bolger"
-      person_id: "15725"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Combeferre"
-      performer: "Daniel Bogart"
-      person_id: "20867"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Fantine"
       performer: "Daphne Rubin Vega"
       person_id: "21244"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Farmer"
-      performer: "Doug Kreeger"
-      person_id: "25590"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Innkeeper"
-      performer: "Drew Sarich"
-      person_id: "25833"
       billing: null
       start: null
       end: null
@@ -143,27 +87,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Whore"
-      performer: "Haviland Stillwell"
-      person_id: "44664"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Whore"
-      performer: "Idara Victor"
-      person_id: "48085"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Pimp"
-      performer: "JD Goldblatt"
-      person_id: "49882"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Gavroche"
       performer: "Jacob Levine"
       person_id: "50885"
@@ -178,13 +101,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Constable"
-      performer: "Jeff Kready"
-      person_id: "54191"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Madame Thenardier"
       performer: "Jenny Galloway"
       person_id: "54651"
@@ -195,27 +111,6 @@ people:
     - character: "Worker"
       performer: "Justin Bohon"
       person_id: "61558"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Old Woman"
-      performer: "Karen Elliott"
-      person_id: "61777"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Madame"
-      performer: "Kate Chapman"
-      person_id: "62007"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Young Cosette"
-      performer: "Kylie Liya Goldstein"
-      person_id: "64284"
       billing: null
       start: null
       end: null
@@ -255,13 +150,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Whore"
-      performer: "Nikki Renee Daniels"
-      person_id: "84849"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Javert"
       performer: "Norm Lewis"
       person_id: "85263"
@@ -276,37 +164,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Courfeyrac"
-      performer: "Robert Hunt"
-      person_id: "94273"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Performer"
       performer: "Stephen Trafton"
       person_id: "101420"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Young Eponine"
-      performer: "Tess Adams"
-      person_id: "103595"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Sailor"
-      performer: "Victor W Hawks"
-      person_id: "107261"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Drew Sarich"
-      person_id: "25833"
       billing: null
       start: null
       end: null
@@ -333,13 +193,6 @@ people:
       end: null
       note: null
     - character: "Unnamed role"
-      performer: "Nikki Renee Daniels"
-      person_id: "84849"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
       performer: "Judy Kuhn"
       person_id: "60797"
       billing: null
@@ -349,13 +202,6 @@ people:
     - character: "Unnamed role"
       performer: "Chip Zien"
       person_id: "17640"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Gary Beach"
-      person_id: "37674"
       billing: null
       start: null
       end: null
@@ -1936,16 +1782,11 @@ No pre-Broadway engagement recorded.
 | Bishop of Digne; Claquesous; Factory Worker | James Chip Leonard |
 | Brujon; Factory Worker; Sailor | Victor W Hawks |
 | Champmathieu; Courfeyrac; Factory Foreman | Robert Hunt |
-| Combeferre | Daniel Bogart |
-| Constable | Jeff Kready |
 | Constable; Factory Worker; Lesgles; Sailor | Nehal Joshi |
-| Cosette | Ali Ewoldt |
 | Cosette; Whore | Ali Ewoldt |
-| Courfeyrac | Robert Hunt |
 | Crone; Factory Worker | Marya Grandy |
 | Enjolras | Aaron Lazar |
 | Ensemble | Farah Alvin |
-| Eponine | Celia Keenan Bolger |
 | Eponine; Whore | Celia Keenan Bolger |
 | Factory Girl; Whore | Haviland Stillwell |
 | Factory Worker; Farmer; Jean Prouvaire | Doug Kreeger |
@@ -1960,29 +1801,20 @@ No pre-Broadway engagement recorded.
 | Factory Worker; Whore | Megan McGinnis |
 | Factory Worker; Whore | Becca Ayers |
 | Fantine | Daphne Rubin Vega |
-| Farmer | Doug Kreeger |
-| Feuilly | Blake Ginther |
 | Gavroche | Brian D'Addario |
 | Gavroche | Jacob Levine |
 | Gavroche | Austyn Myers |
-| Innkeeper | Drew Sarich |
 | Javert | Norm Lewis |
 | Jean Valjean | Alexander Gemignani |
-| Madame | Kate Chapman |
 | Madame Thenardier | Jenny Galloway |
 | Madame Thénardier | Jenny Galloway |
 | Marius | Adam Jacobs |
-| Old Woman | Karen Elliott |
 | Performer | Stephen Trafton |
 | Performer | Marissa McGowan |
 | Performer | Matt Clemens |
 | Performer | Q Smith |
-| Pimp | JD Goldblatt |
-| Sailor | Victor W Hawks |
 | Thénardier | Gary Beach |
 | Unnamed role | Chip Zien |
-| Unnamed role | Drew Sarich |
-| Unnamed role | Gary Beach |
 | Unnamed role | Ann Harada |
 | Unnamed role | Jenny Galloway |
 | Unnamed role | Judy Kuhn |
@@ -1990,25 +1822,17 @@ No pre-Broadway engagement recorded.
 | Unnamed role | Leah Horowitz |
 | Unnamed role | Max von Essen |
 | Unnamed role | Megan McGinnis |
-| Unnamed role | Nikki Renee Daniels |
 | Unnamed role | Ben Davis |
 | Unnamed role | John Owen-Jones |
 | Unnamed role | Mandy Bruno |
-| Whore | Haviland Stillwell |
-| Whore | Idara Victor |
-| Whore | Nikki Renee Daniels |
-| Whore | Becca Ayers |
 | Woman Worker | Marya Grandy |
 | Woman Worker | Megan McGinnis |
 | Worker | James Chip Leonard |
 | Worker | Justin Bohon |
 | Worker | Nehal Joshi |
-| Young Cosette | Kylie Liya Goldstein |
 | Young Cosette [Alternate]; Young Eponine [Alternate] | Tess Adams |
 | Young Cosette [Alternate]; Young Eponine [Alternate] | Carly Rose Sonenclar |
 | Young Cosette [Alternate]; Young Eponine [Alternate] | Kylie Liya Goldstein |
-| Young Eponine | Tess Adams |
-| Young Eponine | Carly Rose Sonenclar |
 
 Roles are alphabetical; the source does not preserve billing order.
 

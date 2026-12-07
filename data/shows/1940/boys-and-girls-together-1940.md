@@ -30,65 +30,9 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Performer"
-      performer: "Adair Dollar"
-      person_id: "748"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Al Baron"
-      person_id: "1535"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Wynnsome Dancing Girl"
-      performer: "Betty Bartley"
-      person_id: "10476"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "\"Down Mexico Way\" Girl"
-      performer: "Billie Bernice"
-      person_id: "11343"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "One Boy"
-      performer: "Dave Apollon"
-      person_id: "21382"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Wynnsome Dancing Girl"
-      performer: "Davenie Watson"
-      person_id: "21462"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Dell Parker"
-      person_id: "22849"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "A Helping Boy"
       performer: "Dick Remy"
       person_id: "23516"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Dorothy Koster"
-      person_id: "25208"
       billing: null
       start: null
       end: null
@@ -100,30 +44,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Performer"
-      performer: "Drucilla Strain"
-      person_id: "25850"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Herself"
       performer: "Ebe Willy"
       person_id: "26505"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "The Boy"
-      performer: "Ed Wynn"
-      person_id: "26649"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "\"The Sun Will Be Up in the Morning\" Dancer"
-      performer: "Edna Sedgewick"
-      person_id: "27544"
       billing: null
       start: null
       end: null
@@ -135,79 +58,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Wynnsome Dancing Girl"
-      performer: "Eleanor Brown"
-      person_id: "28990"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Other Girl"
-      performer: "Eleanore Marek"
-      person_id: "29227"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Himself"
       performer: "Ersilio Willy"
       person_id: "31683"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Moving Boy"
-      performer: "Eugene Willy"
-      person_id: "32477"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "\"The Latin in Me\" Dancer"
-      performer: "Florence Foster"
-      person_id: "34040"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Another Boy"
-      performer: "Frank La Varre"
-      person_id: "35654"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "\"Down Mexico Way\" Girl"
-      performer: "Georgia Jarvis"
-      person_id: "39728"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Wynnsome Dancing Girl"
-      performer: "Gloria Costa"
-      person_id: "41041"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Gloria Gaffey"
-      person_id: "41063"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "\"Down Mexico Way\" Girl"
-      performer: "Hazel Nevin"
-      person_id: "44790"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Wynnsome Dancing Girl"
-      performer: "Helen Devlin"
-      person_id: "45130"
       billing: null
       start: null
       end: null
@@ -219,58 +72,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Miss \"Rainbow Room\""
-      performer: "Ione Smith"
-      person_id: "48343"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Miss \"Monte Carlo\""
-      performer: "Iris Marshall"
-      person_id: "48623"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "A Call Boy"
       performer: "Jack Connover"
       person_id: "50156"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "\"Down Mexico Way\" Girl"
-      performer: "Jane Petri"
-      person_id: "52716"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "\"Catsup on the Moon\" Singer"
-      performer: "Jane Pickens"
-      person_id: "52719"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Jerry Cooper"
-      person_id: "54906"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "John McManus"
-      person_id: "58129"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Another Girl"
-      performer: "Kay Paulsen"
-      person_id: "62873"
       billing: null
       start: null
       end: null
@@ -296,107 +100,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Miss \"Stork Club\""
-      performer: "Lynn Lawrence"
-      person_id: "70448"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "A Tom Boy"
-      performer: "Marjorie Knapp"
-      person_id: "74426"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Wynnsome Dancing Girl"
-      performer: "Mary Ann Parker"
-      person_id: "75550"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Wynnsome Dancing Girl"
-      performer: "Mary Joan Martin"
-      person_id: "75927"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Maude Carroll"
-      person_id: "76942"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Mira Stephans"
-      person_id: "80358"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Patricia Deering"
-      person_id: "86964"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Paul La Varre"
-      person_id: "87767"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Performer"
       performer: "Phyllis Colt"
       person_id: "90023"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "\"The Latin in Me\" Dancer"
-      performer: "Renee De Marco"
-      person_id: "92182"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "A Dancing Girl"
-      performer: "Sally Craven"
-      person_id: "97910"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "The Six Willys"
-      person_id: "103914"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Charming Boy"
-      performer: "Tony De+Marco"
-      person_id: "105872"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "\"Down Mexico Way\" Girl"
-      performer: "Trudy Burke"
-      person_id: "106248"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Walter Long"
-      person_id: "109179"
       billing: null
       start: null
       end: null
@@ -942,13 +648,7 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | "Catsup on the Moon" Player; The "Police" Boy; The Boy | Ed Wynn |
-| "Catsup on the Moon" Singer | Jane Pickens |
 | "Catsup on the Moon" Singer; "Such Stuff as Dreams Are Made Of" Singer; "The Latin in Me" Singer; "Tschaikowski" Singer; A Latin Girl; The Leading Girl | Jane Pickens |
-| "Down Mexico Way" Girl | Trudy Burke |
-| "Down Mexico Way" Girl | Billie Bernice |
-| "Down Mexico Way" Girl | Georgia Jarvis |
-| "Down Mexico Way" Girl | Hazel Nevin |
-| "Down Mexico Way" Girl | Jane Petri |
 | "Down Mexico Way" Girl; Other Girl; Wynnsome Dancing Girl | Billie Bernice |
 | "Down Mexico Way" Girl; Other Girl; Wynnsome Dancing Girl | Eleanor Brown |
 | "Down Mexico Way" Girl; Other Girl; Wynnsome Dancing Girl | Eleanore Marek |
@@ -970,73 +670,37 @@ No pre-Broadway engagement recorded.
 | "Liable to Catch On" Dancer; "The Latin in Me" Dancer; "The Sun Will Be Up in the Morning" Dancer; "Times Square Dance" Dancer; A Dancing Boy; A Rube Boy; A Sailor Boy; A Taxi Boy; Another Boy | Walter Long |
 | "Liable to Catch On" Dancer; "The Latin in Me" Dancer; "The Sun Will Be Up in the Morning" Dancer; "Times Square Dance" Dancer; A Dancing Girl; A Rube Girl; A Spicy Girl; The Dancing Girl | Edna Sedgewick |
 | "Liable to Catch On" Singer; "Times Square Dance" Singer; A Little Girl; A Singing Girl; A Tom Boy | Marjorie Knapp |
-| "The Latin in Me" Dancer | Florence Foster |
-| "The Latin in Me" Dancer | Renee De Marco |
 | "The Latin in Me" Dancer; "The Sun Will Be Up in the Morning" Dancer; "Times Square Dance" Dancer; A Bad Boy; A Blonde Girl; A Dream Girl; A Persistent Girl; Dazzling Dancing Girl | Florence Foster |
 | "The Latin in Me" Dancer; "The Sun Will Be Up in the Morning" Dancer; "Times Square Dance" Dancer; A Bad Girl; A Ballet Girl; A Dancing Girl; Dazzling Dancing Girl; Night Girl | Sally Craven |
 | "The Latin in Me" Dancer; "The Sun Will Be Up in the Morning" Dancer; "Times Square Dance" Dancer; A Boy; Charming Boy; Red Hot Pepper Boy; Some Boy; What Boy | Tony De+Marco |
 | "The Latin in Me" Dancer; "The Sun Will Be Up in the Morning" Dancer; "Times Square Dance" Dancer; A Girl; Charming Girl; Red Hot Pepper Girl; Some Girl; What Girl | Renee De Marco |
-| "The Sun Will Be Up in the Morning" Dancer | Edna Sedgewick |
 | A Call Boy | Jack Connover |
-| A Dancing Girl | Sally Craven |
 | A French Girl and Boy | Lucienne and Ashour |
 | A Girl; Cactus Flower Girl; Miss "El Morocco" | Mira Stephans |
 | A Great Boy; One Boy | Dave Apollon |
 | A Helping Boy | Dick Remy |
 | A Nurse Girl; Cactus Flower Girl; Miss "St. Regis" | Dorothy Koster |
 | A Stout Girl | Dot Remy |
-| A Tom Boy | Marjorie Knapp |
 | A Wise Boy; Express Boy | Al Baron |
-| Another Boy | Frank La Varre |
 | Another Boy; Helping Boy; Odd Boy | Frank La Varre |
-| Another Girl | Kay Paulsen |
 | Another Girl; Cactus Flower Girl; Miss "Twenty-one Club" | Kay Paulsen |
 | Cactus Flower Girl; Miss "Monte Carlo" | Iris Marshall |
 | Cactus Flower Girl; Miss "Persian Room" | Dell Parker |
 | Cactus Flower Girl; Miss "Rainbow Room" | Ione Smith |
 | Cactus Flower Girl; Miss "Stork Club"; One More Girl | Lynn Lawrence |
 | Cactus Flower Girl; Miss "Waldorf-Astoria"; One Girl | Drucilla Strain |
-| Charming Boy | Tony De+Marco |
 | Herself | Ebe Willy |
 | Herself | Hermina Willy |
 | Himself | Willie Willy |
 | Himself | Ersilio Willy |
 | Himself; Moving Boy | Eugene Willy |
-| Miss "Monte Carlo" | Iris Marshall |
-| Miss "Rainbow Room" | Ione Smith |
-| Miss "Stork Club" | Lynn Lawrence |
-| Moving Boy | Eugene Willy |
 | Odd Boy; Storage Boy | Paul La Varre |
-| One Boy | Dave Apollon |
 | One Boy | John McManus |
-| Other Girl | Eleanore Marek |
-| Performer | The Six Willys |
-| Performer | Walter Long |
-| Performer | Al Baron |
-| Performer | Dell Parker |
-| Performer | Dorothy Koster |
-| Performer | Drucilla Strain |
 | Performer | Edna Sedgwick |
-| Performer | Gloria Gaffey |
-| Performer | Jerry Cooper |
-| Performer | John McManus |
 | Performer | Kay Paulson |
 | Performer | Lucienne  Ashour |
-| Performer | Adair Dollar |
-| Performer | Maude Carroll |
-| Performer | Mira Stephans |
-| Performer | Patricia Deering |
-| Performer | Paul La Varre |
 | Performer | Phyllis Colt |
 | Performers | The Six Willys |
-| The Boy | Ed Wynn |
-| Wynnsome Dancing Girl | Betty Bartley |
-| Wynnsome Dancing Girl | Davenie Watson |
-| Wynnsome Dancing Girl | Eleanor Brown |
-| Wynnsome Dancing Girl | Gloria Costa |
-| Wynnsome Dancing Girl | Helen Devlin |
-| Wynnsome Dancing Girl | Mary Ann Parker |
-| Wynnsome Dancing Girl | Mary Joan Martin |
 
 Roles are alphabetical; the source does not preserve billing order.
 

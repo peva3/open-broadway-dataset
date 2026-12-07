@@ -30,41 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Performer"
-      performer: "Ann Harding"
-      person_id: "5287"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Dolores Sutton"
-      person_id: "23838"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "George C Scott"
-      person_id: "38473"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Lonny Chapman"
-      person_id: "68493"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Roscoe Lee Browne"
-      person_id: "96034"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Color Guard"
       performer: "Matt Bennett"
       person_id: "76550"
@@ -456,11 +421,6 @@ No pre-Broadway engagement recorded.
 | Lt. Colonel Bonney | Lonny Chapman |
 | Major General Seeger | George C Scott |
 | Major General Vohs | John Leslie |
-| Performer | Dolores Sutton |
-| Performer | George C Scott |
-| Performer | Ann Harding |
-| Performer | Lonny Chapman |
-| Performer | Roscoe Lee Browne |
 | Rena Seeger | Ann Harding |
 
 Roles are alphabetical; the source does not preserve billing order.

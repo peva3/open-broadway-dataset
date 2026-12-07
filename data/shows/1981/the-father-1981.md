@@ -72,13 +72,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Unnamed role"
-      performer: "Peter Crombie"
-      person_id: "89087"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "The Cavalry Captain"
       performer: "Ralph Waite"
       person_id: "91216"
@@ -89,13 +82,6 @@ people:
     - character: "The Pastor"
       performer: "Richard Woods"
       person_id: "93271"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "WB Brydon"
-      person_id: "108649"
       billing: null
       start: null
       end: null
@@ -390,8 +376,6 @@ No pre-Broadway engagement recorded.
 | Svaird | David Faulkner |
 | The Cavalry Captain | Ralph Waite |
 | The Pastor | Richard Woods |
-| Unnamed role | WB Brydon |
-| Unnamed role | Peter Crombie |
 
 Roles are alphabetical; the source does not preserve billing order.
 

@@ -170,13 +170,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "The Mick"
-      performer: "Nellie Burt"
-      person_id: "84259"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Jimmie Manhoff"
       performer: "Otto Hulett"
       person_id: "86355"
@@ -378,7 +371,6 @@ No pre-Broadway engagement recorded.
 | Spectator | Leon Rubin |
 | Spectator | Richard Mercer |
 | Stella | Emily Devine |
-| The Mick | Nellie Burt |
 | Tommy Wentworth | Alan Bunce |
 | Waiter | Charles Atkin |
 

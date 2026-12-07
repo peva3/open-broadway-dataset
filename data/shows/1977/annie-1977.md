@@ -37,20 +37,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble"
-      performer: "Barbara Erwin"
-      person_id: "8209"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Fred McCracken"
-      performer: "Bob Freschi"
-      person_id: "11993"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Molly"
       performer: "Danielle Brisebois"
       person_id: "21110"
@@ -93,27 +79,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble"
-      performer: "Edie Cowan"
-      person_id: "26976"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Drake"
-      performer: "Edwin Bordo"
-      person_id: "28438"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "James Hosbein"
-      person_id: "51665"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "July"
       performer: "Janine Ruane"
       person_id: "53024"
@@ -131,27 +96,6 @@ people:
     - character: "Cecille"
       performer: "Laurie Beechman"
       person_id: "65175"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "NBC Page"
-      performer: "Mari McMinn"
-      person_id: "73044"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ronnie Boylan"
-      performer: "Penny Worth"
-      person_id: "88791"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Harry"
-      performer: "Raymond Thorne"
-      person_id: "91810"
       billing: null
       start: null
       end: null
@@ -194,13 +138,6 @@ people:
     - character: "Kate"
       performer: "Shelley Bruce"
       person_id: "99710"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Honor Guard"
-      performer: "Steven Boockvor"
-      person_id: "101628"
       billing: null
       start: null
       end: null
@@ -292,20 +229,6 @@ people:
     - character: "Unnamed role"
       performer: "June Havoc"
       person_id: "61434"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Shelley Bruce"
-      person_id: "99710"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Diana Barrows"
-      person_id: "23246"
       billing: null
       start: null
       end: null
@@ -544,13 +467,6 @@ people:
     - character: "Unnamed role"
       performer: "Randall Ann Brooks"
       person_id: "pbp-randallannbrooks"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Donna Graham"
-      person_id: "24448"
       billing: null
       start: null
       end: null
@@ -2486,32 +2402,23 @@ No pre-Broadway engagement recorded.
 | Cecille | Laurie Beechman |
 | Connie Boylan; Ensemble; Mrs. Pugh | Edie Cowan |
 | Dog Catcher; Ensemble; Honor Guard; Jimmy Johnson | Steven Boockvor |
-| Drake | Edwin Bordo |
 | Drake; Ensemble | Edwin Bordo |
 | Duffy | Donna Graham |
-| Ensemble | Edie Cowan |
-| Ensemble | James Hosbein |
-| Ensemble | Barbara Erwin |
 | Ensemble; Fred McCracken; Hopkins | Bob Freschi |
 | Ensemble; Justice Brandeis; Lt. Ward; Morgenthau | Richard Ensslen |
 | Ensemble; Lily St. Regis | Barbara Erwin |
 | Ensemble; NBC Page | Mari McMinn |
 | F.D.R.; Harry | Raymond Thorne |
-| Fred McCracken | Bob Freschi |
 | Grace Farrell | Sandy Faison |
-| Harry | Raymond Thorne |
-| Honor Guard | Steven Boockvor |
 | July | Janine Ruane |
 | Kaltenbom's Voice | Donald Craig |
 | Kate | Shelley Bruce |
 | Lieutenant Ward | Richard Ensslen |
 | Miss Hannigan | Dorothy Loudon |
 | Molly | Danielle Brisebois |
-| NBC Page | Mari McMinn |
 | Oliver Warbucks | Reid Shelton |
 | Pepper | Robyn Finn |
 | Performer | Don Bonnell |
-| Ronnie Boylan | Penny Worth |
 | Rooster Hannigan | Robert Fitch |
 | Sandy | Sandy |
 | Tessie | Diana Barrows |
@@ -2521,9 +2428,7 @@ No pre-Broadway engagement recorded.
 | Unnamed role | Betty Hutton |
 | Unnamed role | Chris Jamison |
 | Unnamed role | Conrad John Schuck |
-| Unnamed role | Diana Barrows |
 | Unnamed role | Dolores Wilson |
-| Unnamed role | Donna Graham |
 | Unnamed role | Dorothy Stanley |
 | Unnamed role | Alice Ghostley |
 | Unnamed role | Gary Beach |
@@ -2545,7 +2450,6 @@ No pre-Broadway engagement recorded.
 | Unnamed role | Rita Rudner |
 | Unnamed role | Ruth Kobart |
 | Unnamed role | Sarah Jessica Parker |
-| Unnamed role | Shelley Bruce |
 | Unnamed role | Shelly Burch |
 | Unnamed role | Allison Smith |
 | Unnamed role | Becky Snyder |

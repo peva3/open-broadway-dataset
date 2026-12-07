@@ -282,13 +282,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Unnamed role"
-      performer: "John Maroney"
-      person_id: "58065"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Edwin M. Stanton"
       performer: "Royal Dana Tracey"
       person_id: "pbp-royaldanatracey"
@@ -453,7 +446,6 @@ No pre-Broadway engagement recorded.
 | Senator Wickers | William McRobie |
 | Tad Lincoln | Robert Ober |
 | Thaddeus Stevens | John Nicholson |
-| Unnamed role | John Maroney |
 | W. M. Evarts | Thomas Murphy |
 | William Dennison | George W Williams |
 | William H. Seward | Thurlow Bergen |

@@ -51,13 +51,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Blue Bird"
-      performer: "Beti Seay"
-      person_id: "10370"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Clowns"
       performer: "Bob Dixon"
       person_id: "11975"
@@ -107,20 +100,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Stilt-Walker"
-      performer: "Dean Crane"
-      person_id: "22562"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Roustabout"
-      performer: "George Marcy"
-      person_id: "39089"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Clown"
       performer: "Harry Lee Rogers"
       person_id: "44170"
@@ -142,30 +121,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Harem Girl"
-      performer: "Iva March"
-      person_id: "49084"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Marco the Magnificent"
       performer: "James Mitchell"
       person_id: "51925"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Blue Bird"
-      performer: "Jennifer Billingsley"
-      person_id: "54503"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Renardo"
-      performer: "Jerry Orbach"
-      person_id: "55001"
       billing: null
       start: null
       end: null
@@ -222,13 +180,6 @@ people:
     - character: "Jacquot"
       performer: "Michel Moinot"
       person_id: "79357"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Harem Girl"
-      performer: "Nicole Barth"
-      person_id: "84768"
       billing: null
       start: null
       end: null
@@ -325,22 +276,8 @@ people:
       end: null
       note: null
     - character: "Unnamed role"
-      performer: "Anita Gillette"
-      person_id: "5116"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
       performer: "Jane Kean"
       person_id: "52638"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Kaye Ballard"
-      person_id: "62903"
       billing: null
       start: null
       end: null
@@ -1030,8 +967,6 @@ No pre-Broadway engagement recorded.
 | Band | CB Bernard |
 | Band | Peter Lombard |
 | Bear Girl; Blue Bird | Jennifer Billingsley |
-| Blue Bird | Beti Seay |
-| Blue Bird | Jennifer Billingsley |
 | Blue Bird; Harem Girl | Beti Seay |
 | Blue Bird; Harem Girl | Iva March |
 | Blue Bird; Harem Girl | Nicole Barth |
@@ -1047,8 +982,6 @@ No pre-Broadway engagement recorded.
 | Greta Schlegel | June Meshonek |
 | Grobert | Will Lee |
 | Gypsy | Anita Gillette |
-| Harem Girl | Iva March |
-| Harem Girl | Nicole Barth |
 | Jacquot | Michel Moinot |
 | Jacquot | Pierre Olaf |
 | Jugglers | Martin Brothers |
@@ -1059,24 +992,19 @@ No pre-Broadway engagement recorded.
 | Mr. Schlegel | Henry Lascoe |
 | Princess Olga | Luba Lisa |
 | Princess Olga | Paula Lloyd |
-| Renardo | Jerry Orbach |
 | Roustabout | Tony Gomez |
 | Roustabout | Buff Shurr |
-| Roustabout | George Marcy |
 | Roustabout | Alvin Beam |
 | Roustabout | John Nola |
 | Roustabout | Johnny Nola |
-| Stilt-Walker | Dean Crane |
 | Strong Man | Pat Tolson |
 | Strongman | Pat Tolson |
 | The Incomparable Rosalie | Kaye Ballard |
 | Unnamed role | Susan Watson |
 | Unnamed role | Wendy Waring |
 | Unnamed role | Ed Ames |
-| Unnamed role | Anita Gillette |
 | Unnamed role | Jane Kean |
 | Unnamed role | Julia Migenes |
-| Unnamed role | Kaye Ballard |
 | Unnamed role | Mimi Turque |
 | Unnamed role | Rudy Tronto |
 | Unnamed role | Carla Alberghetti |

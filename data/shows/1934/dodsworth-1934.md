@@ -205,13 +205,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "An American Mother"
-      performer: "Marie Falls"
-      person_id: "73446"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "A Second Tourist"
       performer: "Marie Mallon"
       person_id: "73594"
@@ -264,13 +257,6 @@ people:
     - character: "Traveling Gentleman"
       performer: "William Morris"
       person_id: "111205"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Samuel Dodsworth; Samuel Dodsworth"
-      performer: "Walter Huston"
-      person_id: "109124"
       billing: null
       start: null
       end: null
@@ -504,7 +490,6 @@ No pre-Broadway engagement recorded.
 | A.B. Hurd | Hal K Dawson |
 | American Mother's Daughter | Georgette Spelvin |
 | An American Lady | Beatrice Maude |
-| An American Mother | Marie Falls |
 | An American Mother; Another American Lady | Marie Falls |
 | Another Steward | Ivan Miller |
 | Another Steward | John Roberts |
@@ -522,7 +507,6 @@ No pre-Broadway engagement recorded.
 | Passenger's Wife | Lucille Fenton |
 | Renee De Penable | Leonore Harris |
 | Samuel Dodsworth | Walter Huston |
-| Samuel Dodsworth; Samuel Dodsworth | Walter Huston |
 | Teresa | Flora Fransioli |
 | Thomas J. Pearson | Harlan Briggs |
 | Tourist's Wife | Frances Tannehill |

@@ -30,20 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Bank Manager"
-      performer: "Alan Brasington"
-      person_id: "1770"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Officer"
-      performer: "Alan Fudge"
-      person_id: "1820"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Soldier, Waiter, Juryman"
       performer: "Chet Leaming"
       person_id: "17573"
@@ -75,13 +61,6 @@ people:
     - character: "Generalissimo"
       performer: "Gordon Gould"
       person_id: "41282"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Soldier, Waiter, Juryman"
-      performer: "Harley Hackett"
-      person_id: "43184"
       billing: null
       start: null
       end: null
@@ -398,7 +377,6 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Anarchist | Keene Curtis |
 | Bamboola | Nat Simmons |
-| Bank Manager | Alan Brasington |
 | Bank Manager | George Addis |
 | Bank Manager | Kermit Brown |
 | Bank Manager; Soldier, Waiter, Juryman | Alan Brasington |
@@ -409,7 +387,6 @@ No pre-Broadway engagement recorded.
 | Generalissimo | Gordon Gould |
 | Innocenti | Sydney Walker |
 | Innocenti | James Greene |
-| Officer | Alan Fudge |
 | Officer; Soldier, Waiter, Juryman | Alan Fudge |
 | Pantagleize | Ellis Rabb |
 | Poet | Nicholas Martin |
@@ -421,7 +398,6 @@ No pre-Broadway engagement recorded.
 | Soldier, Waiter, Juryman | Drew Snyder |
 | Soldier, Waiter, Juryman | Gastone Rossilli |
 | Soldier, Waiter, Juryman | Gil Michaels |
-| Soldier, Waiter, Juryman | Harley Hackett |
 | Soldier, Waiter, Juryman | Michael Durrell |
 | Soldier, Waiter, Juryman | Reuben Greene |
 

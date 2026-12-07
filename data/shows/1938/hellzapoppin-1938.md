@@ -87,20 +87,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Chief Odessa"
-      performer: "Chic Johnson"
-      person_id: "17590"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Dorothy Thomas"
-      person_id: "25433"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Performer"
       performer: "Hal Sherman"
       person_id: "42937"
@@ -125,13 +111,6 @@ people:
     - character: "Performer"
       performer: "Mel Reed"
       person_id: "78020"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Singer"
-      performer: "Ole Olsen"
-      person_id: "85708"
       billing: null
       start: null
       end: null
@@ -762,7 +741,6 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Big Nick Gat; Ole; Paul Revere; Singer; Vladimir Mamlock | Ole Olsen |
 | Chic; Chief Odessa; Filthy McNaety; Ninatochka; Singer | Chic Johnson |
-| Chief Odessa | Chic Johnson |
 | Cycling Girl; Ensemble | Dorothy Thomas |
 | Dancer | Berg and Moore |
 | Performer | Syd Dean |
@@ -775,7 +753,6 @@ No pre-Broadway engagement recorded.
 | Performer | Whitey's Steppers |
 | Performer | Billy Adams |
 | Performer | Bonnie Reed |
-| Performer | Dorothy Thomas |
 | Performer | Aloha Maids |
 | Performer | Hal Sherman |
 | Performer | J C Olsen |
@@ -791,7 +768,6 @@ No pre-Broadway engagement recorded.
 | Singer | The Charioteers |
 | Singer | Bonnie Reed |
 | Singer | June Winters |
-| Singer | Ole Olsen |
 | Sit-Downer | Sidney Dean |
 | Unnamed role | Jay C Flippen |
 | Unnamed role | Happy Felton |

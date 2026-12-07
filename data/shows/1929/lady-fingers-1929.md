@@ -311,13 +311,6 @@ people:
       end: null
       note: null
     - character: "Ensemble"
-      performer: "Ruth Gordon"
-      person_id: "97178"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
       performer: "Sidney Kane"
       person_id: "100114"
       billing: null
@@ -583,7 +576,6 @@ No pre-Broadway engagement recorded.
 | Ensemble | Margaret Miller |
 | Ensemble | Martin Dennis |
 | Ensemble | Mildred Espy |
-| Ensemble | Ruth Gordon |
 | Hope Quayle | Louise Brown |
 | Horace Winfield | Al Sexton |
 | Jim Bailey | Eddie Buzzell |

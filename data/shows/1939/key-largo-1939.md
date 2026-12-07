@@ -212,20 +212,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Unnamed role"
-      performer: "Crahan Denton"
-      person_id: "19947"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Charles Ellis"
-      person_id: "16250"
-      billing: null
-      start: null
-      end: null
-      note: null
   understudies: []
   swings: []
   standbys: []
@@ -418,8 +404,6 @@ No pre-Broadway engagement recorded.
 | Second Woman Tourist | Helen Carroll |
 | Sherriff Gash | Ralph Theodore |
 | Unnamed role | Thomas Ewell |
-| Unnamed role | Charles Ellis |
-| Unnamed role | Crahan Denton |
 | Victor D'Alcala | José Ferrer |
 
 Roles are alphabetical; the source does not preserve billing order.

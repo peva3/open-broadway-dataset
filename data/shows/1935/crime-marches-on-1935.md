@@ -37,13 +37,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Photographer"
-      performer: "Bruce Evans"
-      person_id: "13164"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "J.J. Smith"
       performer: "Charles D Brown"
       person_id: "16136"
@@ -79,13 +72,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Bus Guide"
-      performer: "Edward Emerson"
-      person_id: "27847"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Orchestra Leader"
       performer: "Edward Lissman"
       person_id: "28084"
@@ -93,30 +79,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Magnolia"
-      performer: "Elaine Ivans"
-      person_id: "28887"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Russell Gibbons"
       performer: "Elisha Cook Jr."
       person_id: "29452"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dolan"
-      performer: "F Charles Keane"
-      person_id: "33160"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Tenant"
-      performer: "Foster J Williams"
-      person_id: "34466"
       billing: null
       start: null
       end: null
@@ -135,37 +100,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Mrs. Finkelstein"
-      performer: "Grace Mills"
-      person_id: "41637"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Clerk"
       performer: "Henry Brooks"
       person_id: "46026"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Mrs. Whetmore"
-      performer: "Jean Shelby"
-      person_id: "53748"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "John Gibbons"
-      performer: "John Kries"
-      person_id: "57907"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Radio Actor"
-      performer: "John M James"
-      person_id: "58018"
       billing: null
       start: null
       end: null
@@ -184,13 +121,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Lester Gibbons"
-      performer: "Lester Lonergan III"
-      person_id: "66845"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Phyllis"
       performer: "Mary Rogers"
       person_id: "76225"
@@ -198,23 +128,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Milly"
-      performer: "May Marshal"
-      person_id: "77717"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Second Woman"
       performer: "Minna Watts"
       person_id: "80271"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Third Woman"
-      performer: "Minnette Barrett"
-      person_id: "80276"
       billing: null
       start: null
       end: null
@@ -489,12 +405,10 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | B. Wellington Carlisle | Donald Randolph |
 | Bud Gibbons | R Birrell Rawls |
-| Bus Guide | Edward Emerson |
 | Bus Guide; Charlie | Edward Emerson |
 | Clancy; Tenant | Foster J Williams |
 | Claribel Gibbons | Claribel Bressel |
 | Clerk | Henry Brooks |
-| Dolan | F Charles Keane |
 | Dolan; Hank Gibbons | F Charles Keane |
 | Editor Fitch | Arling Alcine |
 | Elevator Starter | Walter Wagner |
@@ -504,33 +418,23 @@ No pre-Broadway engagement recorded.
 | Grace | Gay Seabrook |
 | Horace P. Swan | Charles Halton |
 | J.J. Smith | Charles D Brown |
-| John Gibbons | John Kries |
 | Jonathan Foster; Photographer | Bruce Evans |
 | Lenore Gibbons | Lenore Lonergan |
-| Lester Gibbons | Lester Lonergan III |
 | Lester Gibbons; Page Boy | Lester Lonergan III |
 | Lieutenant Fiore | Paul Huber |
-| Magnolia | Elaine Ivans |
 | Magnolia; Stenographer | Elaine Ivans |
 | Martha Gibbons; Mrs. Finkelstein | Grace Mills |
-| Milly | May Marshal |
 | Milly; Fourth Woman | May Marshal |
-| Mrs. Finkelstein | Grace Mills |
 | Mrs. Forsythe; Mrs. Whetmore | Jean Shelby |
-| Mrs. Whetmore | Jean Shelby |
 | Nonnie Gibbons | Nonnie Edwards |
 | Orchestra Leader | Edward Lissman |
-| Photographer | Bruce Evans |
 | Phyllis | Mary Rogers |
 | Professor Wheeler | Robert E Perry |
-| Radio Actor | John M James |
 | Russell Gibbons | Elisha Cook |
 | Russell Gibbons | Elisha Cook Jr. |
 | Second Business Man | Karl Kohrs |
 | Second Husband | Frank Watts |
 | Second Woman | Minna Watts |
-| Tenant | Foster J Williams |
-| Third Woman | Minnette Barrett |
 | Third Woman; Woman Visitor | Minnette Barrett |
 
 Roles are alphabetical; the source does not preserve billing order.

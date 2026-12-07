@@ -37,37 +37,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "An Infantryman"
-      performer: "Arthur P Keegan"
-      person_id: "7222"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Lt. Cover"
       performer: "Bill Hinnant"
       person_id: "11155"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Lt. Gardella"
-      performer: "Carl Albertson"
-      person_id: "14215"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Lt. Kendall"
-      performer: "Cecil Rutherford"
-      person_id: "15619"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Corporal, Manual Dexterity"
-      performer: "Don Knotts"
-      person_id: "24013"
       billing: null
       start: null
       end: null
@@ -121,20 +93,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Inductee"
-      performer: "Jules Racine"
-      person_id: "60884"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Rosabelle"
-      performer: "Maree Dow"
-      person_id: "72253"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Bus Driver"
       performer: "Michael Thoma"
       person_id: "79226"
@@ -145,27 +103,6 @@ people:
     - character: "Sergeant King"
       performer: "Myron McCormick"
       person_id: "83160"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "A Senator"
-      performer: "O Tolbert Hewitt"
-      person_id: "85621"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Aide to General Pollard"
-      performer: "Ray Johnson"
-      person_id: "91548"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Lt. Abel"
-      performer: "Rex Everhart"
-      person_id: "92318"
       billing: null
       start: null
       end: null
@@ -201,13 +138,6 @@ people:
     - character: "Inductee"
       performer: "Van Williams"
       person_id: "106690"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Capt. Charles"
-      performer: "Wynn Pearce"
-      person_id: "112163"
       billing: null
       start: null
       end: null
@@ -257,13 +187,6 @@ people:
     - character: "Aide to General Pollard; Classification Corporal"
       performer: "Ray Johnson"
       person_id: "91548"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Robert McQuade"
-      person_id: "94526"
       billing: null
       start: null
       end: null
@@ -594,40 +517,29 @@ No pre-Broadway engagement recorded.
 | A Lieutennant | Earle Hyman |
 | A Nurse; Cigarette Girl; Rosabelle | Maree Dow |
 | A Psychiatrist | James Millhollin |
-| A Senator | O Tolbert Hewitt |
 | A Senator; Draft Man | O Tolbert Hewitt |
-| Aide to General Pollard | Ray Johnson |
 | Aide to General Pollard; Classification Corporal | Ray Johnson |
 | Air Force Policeman; Inductee | Jules Racine |
-| An Infantryman | Arthur P Keegan |
 | An Infantryman; Inductee | Arthur P Keegan |
 | Ben Whitledge | Roddy McDowall |
 | Bus Driver | Michael Thoma |
-| Capt. Charles | Wynn Pearce |
 | Capt. Charles; Inductee | Wynn Pearce |
-| Corporal, Manual Dexterity | Don Knotts |
 | Corporal, Manual Dexterity; Preacher | Don Knotts |
 | General Bush | Howard Freeman |
 | General Pollard | Beal |
 | General Pollard | Royal Beal |
 | Inductee | Van Williams |
-| Inductee | Jules Racine |
 | Inductee | Robert McQuade |
 | Inductee; Lt. Gardella | Carl Albertson |
 | Inductee; Lt. Kendall | Cecil Rutherford |
 | Irvin Blanchard | Robert Webber |
-| Lt. Abel | Rex Everhart |
 | Lt. Baker | Edmund Johnston |
 | Lt. Bridges | Hazen Gifford |
 | Lt. Cover | Bill Hinnant |
-| Lt. Gardella | Carl Albertson |
-| Lt. Kendall | Cecil Rutherford |
 | Pa Stockdale | Floyd Buckley |
-| Rosabelle | Maree Dow |
 | Sergeant King | Myron McCormick |
 | Unnamed role | Elwood Smith |
 | Unnamed role | Louis Beachner |
-| Unnamed role | Robert McQuade |
 | Unnamed role | Elwood Thompson |
 | Unnamed role | John Topa |
 | Will Stockdale | Andy Griffith |

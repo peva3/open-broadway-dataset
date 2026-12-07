@@ -37,34 +37,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Lucy Allerton"
-      performer: "Ann Shoemaker"
-      person_id: "5423"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Luigi"
-      performer: "Arny Freeman"
-      person_id: "6764"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Mexican"
-      performer: "Don DeFore"
-      person_id: "23943"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Bert"
-      performer: "Donald Symington"
-      person_id: "24385"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "George Hand"
       performer: "Edmon Ryan"
       person_id: "27246"
@@ -72,30 +44,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Policeman"
-      performer: "J English Smith"
-      person_id: "49401"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Other Mexican"
-      performer: "Joseph Dooley"
-      person_id: "59549"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Georgina Allerton"
       performer: "Judy Holliday"
       person_id: "60792"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Miriam Allerton Lucas"
-      performer: "Marian Winters"
-      person_id: "73256"
       billing: null
       start: null
       end: null
@@ -121,30 +72,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Waiter"
-      performer: "Theodore Tenley"
-      person_id: "104204"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Jim Lucas"
       performer: "Walter Klavun"
       person_id: "109157"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "George Allerton"
-      performer: "William A Lee"
-      person_id: "110155"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Headwaiter"
-      performer: "William LeMassena"
-      person_id: "111054"
       billing: null
       start: null
       end: null
@@ -382,31 +312,21 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Antonio; Bert; Doctor | Donald Symington |
 | Arabella; Miriam Allerton Lucas | Marian Winters |
-| Bert | Donald Symington |
 | Chauffeur; Other Mexican | Joseph Dooley |
 | Claire Blakeley | Mary Welch |
 | Clark Redfield; Mexican | Don DeFore |
 | District Attorney; Headwaiter; Radio Announcer | William LeMassena |
 | Dr. J. Gilmore Percival; George Allerton; Judge; Justice of the Peace Billings; Obstetrician; Theatre Manager | William A Lee |
-| George Allerton | William A Lee |
 | George Hand | Edmon Ryan |
 | Georgina Allerton | Judy Holliday |
-| Headwaiter | William LeMassena |
 | Jim Lucas | Walter Klavun |
-| Lucy Allerton | Ann Shoemaker |
 | Lucy Allerton; Nurse | Ann Shoemaker |
-| Luigi | Arny Freeman |
 | Luigi; Other Mexican | Arny Freeman |
-| Mexican | Don DeFore |
-| Miriam Allerton Lucas | Marian Winters |
 | Miss Delehanty | Adrienne Moore |
-| Other Mexican | Joseph Dooley |
-| Policeman | J English Smith |
 | Policeman; Waiter | J English Smith |
 | Salarino; Waiter | Theodore Tenley |
 | Stout Woman | Sylvia Syms |
 | Usher | Sarah Marshall |
-| Waiter | Theodore Tenley |
 
 Roles are alphabetical; the source does not preserve billing order.
 

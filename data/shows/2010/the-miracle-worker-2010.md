@@ -65,13 +65,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Anagnos"
-      performer: "Daniel Oreskes"
-      person_id: "21029"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Aunt Ev"
       performer: "Elizabeth Franz"
       person_id: "29570"
@@ -709,7 +702,6 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| Anagnos | Daniel Oreskes |
 | Anagnos; Doctor | Daniel Oreskes |
 | Annie Sullivan | Alison Pill |
 | Annie Sullivan | Katrina Lenk |

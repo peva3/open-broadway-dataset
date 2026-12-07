@@ -107,13 +107,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Unnamed role"
-      performer: "Patricia Conolly"
-      person_id: "86953"
-      billing: null
-      start: null
-      end: null
-      note: null
   understudies:
     - character: "Charles; Doctor Bradman"
       performer: "Lewis Arlt"
@@ -485,7 +478,6 @@ No pre-Broadway engagement recorded.
 | Mrs. Bradman | Patricia Conolly |
 | Ruth | Judith Ivey |
 | Unnamed role | Jennifer Harmon |
-| Unnamed role | Patricia Conolly |
 
 Roles are alphabetical; the source does not preserve billing order.
 

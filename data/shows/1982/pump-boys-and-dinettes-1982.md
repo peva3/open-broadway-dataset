@@ -93,13 +93,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "L. M."
-      performer: "Mark Hardwick"
-      person_id: "74651"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Unnamed role"
       performer: "Ronee Blakley"
       person_id: "pbp-roneeblakley"
@@ -722,7 +715,6 @@ No pre-Broadway engagement recorded.
 | Jackson | John T Foley |
 | Jim | Jim Wann |
 | L. M. | Malcolm Ruhl |
-| L. M. | Mark Hardwick |
 | L.M. | Mark Hardwick |
 | Prudie Cupp | Debra Monk |
 | Rhetta Cupp | Cass Morgan |

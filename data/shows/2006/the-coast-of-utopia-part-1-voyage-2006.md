@@ -37,20 +37,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Cat"
-      performer: "Adam Dannheisser"
-      person_id: "767"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Amanda Leigh Cobb"
-      person_id: "4187"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Varvara"
       performer: "Amy Irving"
       person_id: "4378"
@@ -107,20 +93,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble"
-      performer: "Brian Sgambati"
-      person_id: "12950"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "David Christopher Wells"
-      person_id: "21617"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Peter Chaadaev"
       performer: "David Cromwell"
       person_id: "21646"
@@ -145,27 +117,6 @@ people:
     - character: "Nicholas Polevoy"
       performer: "David Pittu"
       person_id: "22143"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Denis Butkus"
-      person_id: "22934"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Eric Sheffer Stevens"
-      person_id: "31251"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Erika Rolfsrud"
-      person_id: "31361"
       billing: null
       start: null
       end: null
@@ -219,13 +170,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble"
-      performer: "Larry Bull"
-      person_id: "64659"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Varenka"
       performer: "Martha Plimpton"
       person_id: "75148"
@@ -233,23 +177,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble"
-      performer: "Matt Dickson"
-      person_id: "76569"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Natalie Beyer"
       performer: "Mia Barron"
       person_id: "78372"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Michael Carlsen"
-      person_id: "78520"
       billing: null
       start: null
       end: null
@@ -271,13 +201,6 @@ people:
     - character: "Stepan Shevyrev"
       performer: "Robert Stanton"
       person_id: "94836"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Scott Parkinson"
-      person_id: "99035"
       billing: null
       start: null
       end: null
@@ -1109,19 +1032,8 @@ No pre-Broadway engagement recorded.
 | Alexander Herzen | Brian F O'Byrne |
 | Alexandra | Annie Purcell |
 | Baron Renne | Andrew McGinn |
-| Cat | Adam Dannheisser |
 | Cat; Pushkin | Adam Dannheisser |
 | Dyakov | Anthony Cochrane |
-| Ensemble | Brian Sgambati |
-| Ensemble | David Christopher Wells |
-| Ensemble | Denis Butkus |
-| Ensemble | Eric Sheffer Stevens |
-| Ensemble | Erika Rolfsrud |
-| Ensemble | Amanda Leigh Cobb |
-| Ensemble | Larry Bull |
-| Ensemble | Matt Dickson |
-| Ensemble | Michael Carlsen |
-| Ensemble | Scott Parkinson |
 | Ivan Turgenev | Jason Butler Harner |
 | Katya | Jenn Lyon |
 | Katya | Jennifer Lyon |

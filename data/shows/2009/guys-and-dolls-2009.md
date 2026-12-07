@@ -37,30 +37,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble"
-      performer: "Andrea Chamberlain"
-      person_id: "4568"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Performer"
       performer: "Benjamin Magnuson"
       person_id: "9425"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Brian Shepard"
-      person_id: "12951"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Brooke Wendle"
-      person_id: "13078"
       billing: null
       start: null
       end: null
@@ -86,58 +65,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble"
-      performer: "Graham Rowat"
-      person_id: "41786"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "James Harkness"
-      person_id: "51620"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Jennifer Savelli"
-      person_id: "54601"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Hot Box Girl"
-      performer: "Jessica Rush"
-      person_id: "55201"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Arvide Abernathy"
       performer: "Jim Ortlieb"
       person_id: "55531"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Jim Walton"
-      person_id: "55585"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "John Selya"
-      person_id: "58531"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "The Greek"
-      performer: "Joseph Medeiros"
-      person_id: "59844"
       billing: null
       start: null
       end: null
@@ -149,23 +79,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Hot Box Girl"
-      performer: "Kearran Giovanni"
-      person_id: "62930"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Miss Adelaide"
       performer: "Lauren Graham"
       person_id: "65072"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Hot Box Girl"
-      performer: "Lorin Latarro"
-      person_id: "68668"
       billing: null
       start: null
       end: null
@@ -191,44 +107,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble"
-      performer: "Nick Adams"
-      person_id: "84634"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Nathan Detroit"
       performer: "Oliver Platt"
       person_id: "85987"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Raymond del Barrio"
-      person_id: "91827"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Hot Box Girl"
-      performer: "Rhea Patterson"
-      person_id: "92360"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Ron Todorowski"
-      person_id: "95701"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Spencer Moses"
-      person_id: "100686"
       billing: null
       start: null
       end: null
@@ -243,13 +124,6 @@ people:
     - character: "Nicely-Nicely Johnson"
       performer: "Tituss Burgess"
       person_id: "105174"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "William Ryall"
-      person_id: "111426"
       billing: null
       start: null
       end: null
@@ -1429,19 +1303,6 @@ No pre-Broadway engagement recorded.
 | Calvin; Ensemble | William Ryall |
 | Carmen; Ensemble; Hot Box Girl | Kearran Giovanni |
 | Damon; Ensemble | Raymond del Barrio |
-| Ensemble | Spencer Moses |
-| Ensemble | William Ryall |
-| Ensemble | Brian Shepard |
-| Ensemble | Brooke Wendle |
-| Ensemble | Graham Rowat |
-| Ensemble | Andrea Chamberlain |
-| Ensemble | James Harkness |
-| Ensemble | Jennifer Savelli |
-| Ensemble | Jim Walton |
-| Ensemble | John Selya |
-| Ensemble | Nick Adams |
-| Ensemble | Raymond del Barrio |
-| Ensemble | Ron Todorowski |
 | Ensemble; Harry the Horse | Jim Walton |
 | Ensemble; Hot Box Girl | Brooke Wendle |
 | Ensemble; Hot Box Girl | Jennifer Savelli |
@@ -1455,10 +1316,6 @@ No pre-Broadway engagement recorded.
 | Ensemble; Society Max | James Harkness |
 | Ensemble; The Greek | Joseph Medeiros |
 | General Matilda B. Cartwright | Mary Testa |
-| Hot Box Girl | Jessica Rush |
-| Hot Box Girl | Kearran Giovanni |
-| Hot Box Girl | Lorin Latarro |
-| Hot Box Girl | Rhea Patterson |
 | Lt. Brannigan | Adam LeFevre |
 | Miss Adelaide | Lauren Graham |
 | Nathan Detroit | Oliver Platt |
@@ -1469,7 +1326,6 @@ No pre-Broadway engagement recorded.
 | Performer | Benjamin Magnuson |
 | Sarah Brown | Kate Jennings Grant |
 | Sky Masterson | Craig Bierko |
-| The Greek | Joseph Medeiros |
 
 Roles are alphabetical; the source does not preserve billing order.
 

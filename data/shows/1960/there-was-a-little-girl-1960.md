@@ -72,13 +72,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Dancer"
-      performer: "Mark Slade"
-      person_id: "74806"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Harry Adams"
       performer: "Michael Vandever"
       person_id: "79258"
@@ -124,13 +117,6 @@ people:
     - character: "Tom Fraser"
       performer: "Tom Gilleran"
       person_id: "105403"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Waiter"
-      performer: "Val Ruffino"
-      person_id: "106537"
       billing: null
       start: null
       end: null
@@ -452,7 +438,6 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Bartender | Phillip Pruneau |
 | Dancer | Lorraine MacMartin |
-| Dancer | Mark Slade |
 | Dancer | Barbara Davis |
 | Dancer | Sharon Forsmoe |
 | Dancer; Policeman | Mark Slade |
@@ -468,7 +453,6 @@ No pre-Broadway engagement recorded.
 | Stan Walters | Dean Jones |
 | Tom Fraser | Tom Gilleran |
 | Toni Newton | Jane Fonda |
-| Waiter | Val Ruffino |
 
 Roles are alphabetical; the source does not preserve billing order.
 

@@ -30,27 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Ensemble"
-      performer: "Alexander Filipov"
-      person_id: "2616"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "A Woman Reporter"
-      performer: "Betty Ann Grove"
-      person_id: "10460"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Chris Peterson"
-      person_id: "17758"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Frankie Frayne"
       performer: "Christine Andreas"
       person_id: "17886"
@@ -58,23 +37,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble"
-      performer: "Dana Moore"
-      person_id: "20806"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Stage Doorman"
       performer: "David Goldstein"
       person_id: "21778"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Dean Badolato"
-      person_id: "22557"
       billing: null
       start: null
       end: null
@@ -93,27 +58,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ivan"
-      performer: "Don Steffy"
-      person_id: "24110"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Oscar"
-      performer: "Eugene J Anthony"
-      person_id: "32367"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "George Kmeck"
-      person_id: "38973"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Sergei Alexandrovitch"
       performer: "George S Irving"
       person_id: "39347"
@@ -124,13 +68,6 @@ people:
     - character: "Ensemble"
       performer: "James Walski"
       person_id: "52273"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Jerry Mitchell"
-      person_id: "54992"
       billing: null
       start: null
       end: null
@@ -159,13 +96,6 @@ people:
     - character: "Ensemble"
       performer: "Marcia Lynn Watkins"
       person_id: "72171"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Lola"
-      performer: "Mary C Robare"
-      person_id: "75642"
       billing: null
       start: null
       end: null
@@ -236,13 +166,6 @@ people:
     - character: "Young Phil Dolan III"
       performer: "Steven Ross"
       person_id: "101701"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Anushka"
-      performer: "Tamara Mark"
-      person_id: "102992"
       billing: null
       start: null
       end: null
@@ -1492,11 +1415,9 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | A Messenger Boy; Ensemble | Dean Badolato |
-| A Woman Reporter | Betty Ann Grove |
 | A Woman Reporter; Lil Dolan | Betty Ann Grove |
 | Ahmud Ben B'Du; Ensemble; Stage Doorman | David Gold |
 | Ali Shar; Oscar; Phil Dolan II | Eugene J Anthony |
-| Anushka | Tamara Mark |
 | Anushka; Ensemble | Tamara Mark |
 | Ballet leader | Starr Danias |
 | Ballet leader; Ensemble | Alexander Filipov |
@@ -1507,13 +1428,7 @@ No pre-Broadway engagement recorded.
 | Cop; Ensemble; Joe McCall | Jerry Mitchell |
 | Dimitri; Ensemble | Chris Peterson |
 | Ensemble | Wade Laboissonniere |
-| Ensemble | Chris Peterson |
-| Ensemble | Dana Moore |
-| Ensemble | Dean Badolato |
-| Ensemble | Alexander Filipov |
-| Ensemble | George Kmeck |
 | Ensemble | James Walski |
-| Ensemble | Jerry Mitchell |
 | Ensemble | Kirby Tepper |
 | Ensemble | Leslie Woodies |
 | Ensemble | Marcia Lynn Watkins |
@@ -1528,10 +1443,7 @@ No pre-Broadway engagement recorded.
 | Ensemble; Tap leader | Dana Moore |
 | Frankie Frayne | Christine Andreas |
 | Hoofer; Junior | Lara Teeter |
-| Ivan | Don Steffy |
-| Lola | Mary C Robare |
 | Miss Pinkerton | Michaela K Hughes |
-| Oscar | Eugene J Anthony |
 | Peggy Porterfield | Dina Merrill |
 | Phil Dolan III (Junior) | Lara Teeter |
 | Princess Zenobia (Ballet) | Natalia Makarova |

@@ -86,13 +86,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Unnamed role"
-      performer: "William Glover"
-      person_id: "pbp-williamglover"
-      billing: null
-      start: null
-      end: null
-      note: null
   understudies:
     - character: "Elyot Chase; Victor Prynne"
       performer: "Bob Beard"
@@ -401,7 +394,6 @@ No pre-Broadway engagement recorded.
 | Louise | J J Lewis |
 | Louise | Katherine Helmond |
 | Sybil Chase | Suzanne Grossman |
-| Unnamed role | William Glover |
 | Victor Prynne | Bob Beard |
 | Victor Prynne | David Glover |
 | Victor Prynne | William Glover |

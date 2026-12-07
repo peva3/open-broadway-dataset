@@ -65,13 +65,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Member of the Company"
-      performer: "John Horton"
-      person_id: "57750"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Young Actress' Understudy"
       performer: "Judith Doty"
       person_id: "60685"
@@ -114,23 +107,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Actor-Manager"
-      performer: "Rod Steiger"
-      person_id: "95270"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Serious Actor, later Starbuck"
       performer: "Roy Poole"
       person_id: "96602"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Stage Manager"
-      performer: "William Needles"
-      person_id: "111228"
       billing: null
       start: null
       end: null
@@ -382,20 +361,17 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Actor with Newspaper, later Stubb | Hugh Webster |
-| Actor-Manager | Rod Steiger |
 | Actor-Manager, later Father Mapple and Captain Ahab | Rod Steiger |
 | An Old "Pro," later the Carpenter | "ii" David Thomas |
 | An Old "Pro," later the Carpenter | David Thomas |
 | Cynical Actor, later Flask | Max Helpmann |
 | later Tashtego | Rex Partington |
-| Member of the Company | John Horton |
 | Member of the Company, later Daggoo | Melvin Scott |
 | Member of the Company, later Elijah | Bill Fletcher |
 | Member of the Company, later Queequeg | Lex Monson |
 | Member of the Company, later The Mastheader and Voice of the Bachelor | John Horton |
 | Middle-aged Actor, later Tashtego | Louis Zorich |
 | Serious Actor, later Starbuck | Roy Poole |
-| Stage Manager | William Needles |
 | Stage Manager, later Capt. Peleg and Voice of The Rachel | William Needles |
 | Young Actor, later Ishmael | Bruno Gerussi |
 | Young Actress' Understudy | Judith Doty |

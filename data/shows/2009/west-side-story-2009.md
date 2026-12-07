@@ -396,13 +396,6 @@ people:
       end: null
       note: null
     - character: "Unnamed role"
-      performer: "Jennifer Sanchez"
-      person_id: "54600"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
       performer: "John Arthur Greene"
       person_id: "56789"
       billing: null
@@ -424,20 +417,6 @@ people:
       end: null
       note: null
     - character: "Unnamed role"
-      performer: "Michael Rosen"
-      person_id: "79124"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Manuel Santos"
-      person_id: "71930"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
       performer: "Mikey Winslow"
       person_id: "79660"
       billing: null
@@ -447,13 +426,6 @@ people:
     - character: "Glad Hand"
       performer: "Michael Mastro"
       person_id: "78943"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Lee Sellars"
-      person_id: "65727"
       billing: null
       start: null
       end: null
@@ -2558,13 +2530,9 @@ No pre-Broadway engagement recorded.
 | Tony | Matthew Hydzik |
 | Unnamed role | Wes Hart |
 | Unnamed role | Brendon Stimson |
-| Unnamed role | Jennifer Sanchez |
 | Unnamed role | John Arthur Greene |
-| Unnamed role | Lee Sellars |
-| Unnamed role | Manuel Santos |
 | Unnamed role | Matthew Hydzik |
 | Unnamed role | Michael Mastro |
-| Unnamed role | Michael Rosen |
 | Unnamed role | Mikey Winslow |
 | Unnamed role | Natalie Cortez |
 | Unnamed role | Peter Maloney |

@@ -107,13 +107,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Unnamed role"
-      performer: "Lynn Fontanne"
-      person_id: "70432"
-      billing: null
-      start: null
-      end: null
-      note: null
   understudies: []
   swings: []
   standbys: []
@@ -271,7 +264,6 @@ No pre-Broadway engagement recorded.
 | Miss Hodge | Gladys Henson |
 | Otto | Alfred Lunt |
 | Photographer | Ward Bishop |
-| Unnamed role | Lynn Fontanne |
 
 Roles are alphabetical; the source does not preserve billing order.
 

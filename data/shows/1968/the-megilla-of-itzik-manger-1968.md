@@ -30,23 +30,9 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Second Interlocutor"
-      performer: "Ariel Furman"
-      person_id: "6535"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Vashti"
       performer: "Evelyn Kingsley"
       person_id: "32925"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Vashti"
-      performer: "Lillian Lux"
-      person_id: "67458"
       billing: null
       start: null
       end: null
@@ -75,27 +61,6 @@ people:
     - character: "Performer"
       performer: "Mike Burstein"
       person_id: "79573"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Pesach Burstein"
-      person_id: "88958"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Susan Walters"
-      person_id: "102216"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Zisha Gold"
-      person_id: "112602"
       billing: null
       start: null
       end: null
@@ -383,17 +348,12 @@ No pre-Broadway engagement recorded.
 | Assorted Characters; Ensemble; Fanfosso; Fastrigosso; Interlocutor | Mike Burstyn |
 | Characters of assorted sexes; Ensemble; Second Interlocutor; Vayzatha | Ariel Furman |
 | Different Jews; Ensemble; Fanfosso's Daughter; Haman; Tailor | Zisha Gold |
-| Ensemble | Susan Walters |
-| Ensemble | Zisha Gold |
 | Ensemble; Innkeeper; Various Mothers; Vashti; Zeresh | Lillian Lux |
 | Fastrigosso | Michael Burstein |
 | Performer | Lillizn Lux |
 | Performer | Mike Burstein |
-| Performer | Pesach Burstein |
-| Second Interlocutor | Ariel Furman |
 | Unnamed role | Evelyn Kingsley |
 | Vashti | Evelyn Kingsley |
-| Vashti | Lillian Lux |
 
 Roles are alphabetical; the source does not preserve billing order.
 

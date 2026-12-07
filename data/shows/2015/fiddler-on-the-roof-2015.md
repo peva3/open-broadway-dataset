@@ -73,13 +73,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble"
-      performer: "Brandt Martinez"
-      person_id: "12681"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Tevye"
       performer: "Danny Burstein"
       person_id: "21151"
@@ -88,22 +81,8 @@ people:
       end: null
       note: null
     - character: "Ensemble"
-      performer: "Eric Bourne"
-      person_id: "31119"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
       performer: "George Psomas"
       person_id: "39264"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Jacob Guzman"
-      person_id: "50873"
       billing: null
       start: null
       end: null
@@ -206,13 +185,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble"
-      performer: "Reed Luplau"
-      person_id: "91951"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Hodel"
       performer: "Samantha Massell"
       person_id: "98250"
@@ -293,13 +265,6 @@ people:
     - character: "Villager"
       performer: "Sarah Parker"
       person_id: "pbp-sarahparker"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Fruma-Sarah"
-      performer: "Jessica Vosk"
-      person_id: "55208"
       billing: null
       start: null
       end: null
@@ -1830,16 +1795,11 @@ No pre-Broadway engagement recorded.
 | Constable | Karl Kenzler |
 | Ensemble | Silvia Vrskova |
 | Ensemble | Tess Primack |
-| Ensemble | Brandt Martinez |
-| Ensemble | Eric Bourne |
 | Ensemble | George Psomas |
-| Ensemble | Jacob Guzman |
 | Ensemble | Jesse Kovarsky |
 | Ensemble | Jonathan Royse Windham |
 | Ensemble | Marla Phelan |
-| Ensemble | Reed Luplau |
 | Fruma Sarah | Jessica Vosk |
-| Fruma-Sarah | Jessica Vosk |
 | Fyedka | Nick Rehberger |
 | Golde | Jessica Hecht |
 | Grandma Tzeitel | Lori Wilner |

@@ -58,13 +58,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Judge"
-      performer: "Frederick Bryan"
-      person_id: "36880"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Clerk"
       performer: "Hallam Bosworth"
       person_id: "42982"
@@ -100,13 +93,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Lilian"
-      performer: "Joan Storm"
-      person_id: "56029"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Hon. Timothy Mulvahey"
       performer: "John Washburn"
       person_id: "58791"
@@ -124,13 +110,6 @@ people:
     - character: "Buckland Steele"
       performer: "Ralph Morgan"
       person_id: "91132"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Mr. Steele"
-      performer: "Reginald Barlow"
-      person_id: "92020"
       billing: null
       start: null
       end: null
@@ -312,12 +291,9 @@ No pre-Broadway engagement recorded.
 | Clerk | Halliam Bosworth |
 | Hon. Timothy Mulvahey | John Washburn |
 | Johnny O'Shay | Elmer Cornell |
-| Judge | Frederick Bryan |
 | Judge; Manager | Frederick Bryan |
 | Landlady; Lilian | Joan Storm |
-| Lilian | Joan Storm |
 | May | Jean Bourdelle |
-| Mr. Steele | Reginald Barlow |
 | Mr. Steele; Mr. Street | Reginald Barlow |
 | Mrs. Steele | Florence Rylander |
 | Odile | Eleanor Griffith |

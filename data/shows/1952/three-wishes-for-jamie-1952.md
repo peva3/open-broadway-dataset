@@ -262,13 +262,6 @@ people:
       end: null
       note: null
     - character: "Singer"
-      performer: "Marie Gibson"
-      person_id: "73478"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Singer"
       performer: "Marion Baird"
       person_id: "73954"
       billing: null
@@ -285,13 +278,6 @@ people:
     - character: "Dancer"
       performer: "Mary Haywood"
       person_id: "75853"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Nora"
-      performer: "Michele Burke"
-      person_id: "79375"
       billing: null
       start: null
       end: null
@@ -411,13 +397,6 @@ people:
     - character: "Power O'Malley"
       performer: "Walter Burke"
       person_id: "108960"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "McCaffrey"
-      performer: "Wilton Clary"
-      person_id: "111905"
       billing: null
       start: null
       end: null
@@ -826,8 +805,6 @@ No pre-Broadway engagement recorded.
 | Kevin | Billy Chapin |
 | Little Patrick (Child) | Martin Walker |
 | Maeve Harrigan | Anne Jeffreys |
-| McCaffrey | Wilton Clary |
-| Nora | Michele Burke |
 | Nora; Singer | Michele Burke |
 | Owen Roe Tavish | Bert Wheeler |
 | Power O'Malley | Walter Burke |
@@ -845,7 +822,6 @@ No pre-Broadway engagement recorded.
 | Singer | June Reimer |
 | Singer | Leigh Allen |
 | Singer | Marian Baird |
-| Singer | Marie Gibson |
 | Singer | Marion Baird |
 | Singer | Nancy Price |
 | Singer | Richard Scott |

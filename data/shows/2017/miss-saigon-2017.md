@@ -30,37 +30,9 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Ensemble"
-      performer: "Adam Kaokept"
-      person_id: "797"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Chris"
       performer: "Alistair Brammer"
       person_id: "3619"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Anna Lee Wright"
-      person_id: "5742"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Shultz"
-      performer: "Antoine L Smith"
-      person_id: "6292"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Moulin Club Owner"
-      performer: "Billy Bustamante"
-      person_id: "11474"
       billing: null
       start: null
       end: null
@@ -73,50 +45,8 @@ people:
       end: null
       note: null
     - character: "Ensemble"
-      performer: "Casey Garvin"
-      person_id: "15236"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Casey Lee Ross"
-      person_id: "15240"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Catherine Ricafort"
-      person_id: "15446"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
       performer: "Charlie Williams"
       person_id: "17246"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Christopher Vo"
-      person_id: "18168"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Colby Dezelick"
-      person_id: "19265"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Dan Horn"
-      person_id: "20664"
       billing: null
       start: null
       end: null
@@ -124,13 +54,6 @@ people:
     - character: "Thuy"
       performer: "Devin Ilaw"
       person_id: "23201"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Emily Bautista"
-      person_id: "30666"
       billing: null
       start: null
       end: null
@@ -149,13 +72,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble"
-      performer: "Graham Scott Fleming"
-      person_id: "41787"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Tam"
       performer: "Gregory Ye"
       person_id: "42019"
@@ -170,23 +86,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble"
-      performer: "Jason Sermonia"
-      person_id: "53187"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "The Engineer"
       performer: "Jon+Jon Briones"
       person_id: "59034"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Julian DeGuzman"
-      person_id: "61063"
       billing: null
       start: null
       end: null
@@ -205,30 +107,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble"
-      performer: "Kei Tsuruharatani"
-      person_id: "62947"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Kimberly Ann Truong"
-      person_id: "63868"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Kim"
       performer: "Lianah Sta Ana"
       person_id: "67122"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Lina Lee"
-      person_id: "67700"
       billing: null
       start: null
       end: null
@@ -240,13 +121,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble"
-      performer: "Minami Yusui"
-      person_id: "80221"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "John"
       performer: "Nicholas Christopher"
       person_id: "84545"
@@ -254,44 +128,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble"
-      performer: "Nkrumah Gatling"
-      person_id: "85048"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Paige Faure"
-      person_id: "86565"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Paul HeeSang Miller"
-      person_id: "87683"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Gigi"
       performer: "Rachelle Ann Go"
       person_id: "90891"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Robert Pendilla"
-      person_id: "94655"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Sam Strasfeld"
-      person_id: "98211"
       billing: null
       start: null
       end: null
@@ -310,44 +149,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble"
-      performer: "Taurean Everett"
-      person_id: "103128"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Tiffany Toh"
-      person_id: "104894"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Travis Ward Osborne"
-      person_id: "106110"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Performer"
       performer: "Viveca Chow"
       person_id: "108110"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Warren Yang"
-      person_id: "109560"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Kim [at certain performances]"
-      performer: "Lianah Sta Ana"
-      person_id: "67122"
       billing: null
       start: null
       end: null
@@ -1638,39 +1442,13 @@ No pre-Broadway engagement recorded.
 | Dominique; Patpong Street Worker | Catherine Ricafort |
 | Dragon Acrobat; Vietnamese Army Soldier; Patpong Street Worker | Jason Sermonia |
 | Ellen | Katie Rose Clarke |
-| Ensemble | Taurean Everett |
-| Ensemble | Tiffany Toh |
-| Ensemble | Travis Ward Osborne |
-| Ensemble | Warren Yang |
-| Ensemble | Casey Garvin |
-| Ensemble | Casey Lee Ross |
-| Ensemble | Catherine Ricafort |
 | Ensemble | Charlie Williams |
-| Ensemble | Christopher Vo |
-| Ensemble | Colby Dezelick |
-| Ensemble | Dan Horn |
-| Ensemble | Emily Bautista |
 | Ensemble | Ericka Hunter |
-| Ensemble | Graham Scott Fleming |
-| Ensemble | Jason Sermonia |
-| Ensemble | Anna Lee Wright |
-| Ensemble | Julian DeGuzman |
-| Ensemble | Kei Tsuruharatani |
-| Ensemble | Kimberly Ann Truong |
-| Ensemble | Lina Lee |
-| Ensemble | Adam Kaokept |
-| Ensemble | Minami Yusui |
-| Ensemble | Nkrumah Gatling |
-| Ensemble | Paige Faure |
-| Ensemble | Paul HeeSang Miller |
-| Ensemble | Robert Pendilla |
-| Ensemble | Sam Strasfeld |
 | Fifi; Patpong Street Worker | Tiffany Toh |
 | Gigi | Rachelle Ann Go |
 | John | Nicholas Christopher |
 | Kim | Eva Noblezada |
 | Kim | Lianah Sta Ana |
-| Kim [at certain performances] | Lianah Sta Ana |
 | Marine | Taurean Everett |
 | Marine | Travis Ward Osborne |
 | Marine | Casey Garvin |
@@ -1683,12 +1461,10 @@ No pre-Broadway engagement recorded.
 | Marine; Dragon Acrobat; Vietnamese Army Soldier | Warren Yang |
 | Marine; Shultz | Antoine L Smith |
 | Mimi; Moulin Rouge Club Dancer | Kimberly Ann Truong |
-| Moulin Club Owner | Billy Bustamante |
 | Performer | Viveca Chow |
 | Performer | Carol Angeli |
 | Performer | Julius Sermonia |
 | Performer | Mike Baerga |
-| Shultz | Antoine L Smith |
 | Tam | Suri Chen |
 | Tam | Gregory Ye |
 | Tam | Jace Chen |

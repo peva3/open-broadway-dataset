@@ -31,36 +31,8 @@ venues:
 people:
   cast:
     - character: "Performer"
-      performer: "Art Ostrin"
-      person_id: "6793"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Barbara Spiegel"
-      person_id: "8393"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Beryl Towbin"
-      person_id: "10129"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
       performer: "Biff McGuire"
       person_id: "11011"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Bob Daley"
-      person_id: "11970"
       billing: null
       start: null
       end: null
@@ -73,92 +45,8 @@ people:
       end: null
       note: null
     - character: "Performer"
-      performer: "Cherry Davis"
-      person_id: "17481"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Jay Garner"
-      person_id: "53274"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Leonard Frey"
-      person_id: "66374"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
       performer: "\"Bubba\" Les Gaines"
       person_id: "66593"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Luis Avalos"
-      person_id: "70118"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Michon Peacock"
-      person_id: "79466"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Ralph Drischell"
-      person_id: "91046"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Ray Fry"
-      person_id: "91512"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Robert Phalen"
-      person_id: "94663"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Robert Weil"
-      person_id: "94978"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Susan Watson"
-      person_id: "102218"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Tommy Breslin"
-      person_id: "105717"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Tresa Hughes"
-      person_id: "106122"
       billing: null
       start: null
       end: null
@@ -623,25 +511,9 @@ No pre-Broadway engagement recorded.
 | Neil McRae | Leonard Frey |
 | Newsboy | Arthur Sellers |
 | Newsboy | Clark Lewis |
-| Performer | Beryl Towbin |
-| Performer | Susan Watson |
-| Performer | Tommy Breslin |
-| Performer | Tresa Hughes |
 | Performer | Biff McGuire |
-| Performer | Bob Daley |
 | Performer | Bobby Lee |
-| Performer | Cherry Davis |
-| Performer | Jay Garner |
-| Performer | Leonard Frey |
 | Performer | "Bubba" Les Gaines |
-| Performer | Art Ostrin |
-| Performer | Luis Avalos |
-| Performer | Michon Peacock |
-| Performer | Barbara Spiegel |
-| Performer | Ralph Drischell |
-| Performer | Ray Fry |
-| Performer | Robert Phalen |
-| Performer | Robert Weil |
 | Person in Neil's Dream | Tommy Breslin |
 | Person in Neil's Dream | Vickie Thomas |
 | Person in Neil's Dream | John Beecher |

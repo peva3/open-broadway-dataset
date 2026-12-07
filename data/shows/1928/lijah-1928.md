@@ -58,13 +58,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "'Bama"
-      performer: "Martha Ordway"
-      person_id: "75142"
-      billing: null
-      start: null
-      end: null
-      note: null
   understudies: []
   swings: []
   standbys: []
@@ -184,7 +177,6 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| 'Bama | Martha Ordway |
 | Bama | Martha Ordway |
 | First Stranger | J N Yates |
 | Judge Holmstead | William T Warren |

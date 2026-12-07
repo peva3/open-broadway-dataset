@@ -45,13 +45,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Performer"
-      performer: "Allen Waterous"
-      person_id: "3830"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Chorus"
       performer: "Ann Johnson"
       person_id: "5310"
@@ -171,13 +164,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Performer"
-      performer: "Fred Patton"
-      person_id: "36587"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Chorus"
       performer: "Georgina Dieter"
       person_id: "39821"
@@ -270,13 +256,6 @@ people:
       end: null
       note: null
     - character: "Chorus"
-      performer: "John Eaton"
-      person_id: "57365"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Chorus"
       performer: "Julia Reed"
       person_id: "61016"
       billing: null
@@ -356,13 +335,6 @@ people:
     - character: "Chorus"
       performer: "Norma Edwards"
       person_id: "85289"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Pat Quinton"
-      person_id: "86855"
       billing: null
       start: null
       end: null
@@ -659,7 +631,6 @@ No pre-Broadway engagement recorded.
 | Chorus | Jeanne Adams |
 | Chorus | Anna May Coburn |
 | Chorus | John Cardini |
-| Chorus | John Eaton |
 | Chorus | Julia Reed |
 | Chorus | June Wilcox |
 | Chorus | Katherine Calle |
@@ -688,9 +659,6 @@ No pre-Broadway engagement recorded.
 | King's Herald; Chorus | John Eaton |
 | Little John | Allen Waterous |
 | Maid Marian | Charlotte Lansing |
-| Performer | Fred Patton |
-| Performer | Allen Waterous |
-| Performer | Pat Quinton |
 | Robin Hood | Howard Marsh |
 | Sexton; Chorus | Frank Clarke |
 | Sheriff of Nottingham | William Danforth |

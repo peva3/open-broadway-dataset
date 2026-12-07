@@ -44,13 +44,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Jane"
-      performer: "Clara Cordery"
-      person_id: "18470"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Sidney Gat"
       performer: "Erik Rhodes"
       person_id: "31349"
@@ -72,13 +65,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Barber"
-      performer: "Glen Tetley"
-      person_id: "40937"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Trumpeter"
       performer: "Howard Brockway"
       person_id: "47368"
@@ -89,13 +75,6 @@ people:
     - character: "Avery"
       performer: "Howard Wendell"
       person_id: "47563"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dancer"
-      performer: "John Eaton"
-      person_id: "57365"
       billing: null
       start: null
       end: null
@@ -180,13 +159,6 @@ people:
     - character: "Wallie P. Hale"
       performer: "Robert P Lieb"
       person_id: "94631"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dancer"
-      performer: "Ruth Rowen"
-      person_id: "97391"
       billing: null
       start: null
       end: null
@@ -408,13 +380,10 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Anna | Ann D'Autremont |
 | Avery | Howard Wendell |
-| Barber | Glen Tetley |
 | Barber; Dancer | Glen Tetley |
 | Dancer | Solvet Wiberg |
-| Dancer | John Eaton |
 | Dancer | Margaret McCallion |
 | Dancer | Richard Astor |
-| Dancer | Ruth Rowen |
 | Dancer; Jane | Clara Cordery |
 | Dancer; Paula | Ruth Rowen |
 | Dancer; Trivett | John Eaton |
@@ -422,7 +391,6 @@ No pre-Broadway engagement recorded.
 | Emily Trellis | Kay Loring |
 | Hamp | Paul Bain |
 | Henry | Alan Manson |
-| Jane | Clara Cordery |
 | Jeff Trellis | Thomas Coley |
 | John | William Roerick |
 | Kenneth | Ray Boyle |

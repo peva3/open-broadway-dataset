@@ -58,37 +58,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Singer"
-      performer: "Bert Sheldon"
-      person_id: "9915"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Singer"
-      performer: "Betty George"
-      person_id: "10608"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Butch"
-      performer: "Bill Hogue"
-      person_id: "11159"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Sailor"
       performer: "Billy Parsons"
       person_id: "11597"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Fannie Frobisher"
-      performer: "Caren Marsh"
-      person_id: "14192"
       billing: null
       start: null
       end: null
@@ -261,13 +233,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Radio Engineer"
-      performer: "Jack Russell"
-      person_id: "50622"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Dancer"
       performer: "Jack Whitney"
       person_id: "50750"
@@ -380,13 +345,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Florabelle Frobisher"
-      performer: "Ruth Merman"
-      person_id: "97320"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Sailor with Trumpet"
       performer: "Steve Condos"
       person_id: "101503"
@@ -411,13 +369,6 @@ people:
     - character: "Officer Blandings; Singer"
       performer: "Betty George"
       person_id: "10608"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "The Lover"
-      performer: "June Graham"
-      person_id: "61429"
       billing: null
       start: null
       end: null
@@ -702,7 +653,6 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| Butch | Bill Hogue |
 | Butch; Singer | Bill Hogue |
 | Commissioner Frobisher | Irwin Corey |
 | Dancer | Carol Lee |
@@ -730,8 +680,6 @@ No pre-Broadway engagement recorded.
 | Dancer; Florabelle Frobisher | Ruth Merman |
 | Dancer; Slim | Remi Martell |
 | Dippy; Radio Engineer; Singer | Jack Russell |
-| Fannie Frobisher | Caren Marsh |
-| Florabelle Frobisher | Ruth Merman |
 | Friday | Dorothy Jarnac |
 | H.H. Hutton | David Burns |
 | James Aloysius McCarthy | Peter Lind Hayes |
@@ -746,10 +694,8 @@ No pre-Broadway engagement recorded.
 | Officer Jonesy | Dorothy Keller |
 | Officer O'Brien; Singer | Bert Sheldon |
 | Punchy | Danny Drayson |
-| Radio Engineer | Jack Russell |
 | Sailor | Billy Parsons |
 | Sailor with Trumpet | Steve Condos |
-| Singer | Betty George |
 | Singer | Vincent Van Lynn |
 | Singer | Curt Stafford |
 | Singer | Dean Campbell |
@@ -762,8 +708,6 @@ No pre-Broadway engagement recorded.
 | Singer | Julie Curtis |
 | Singer | Lucille Udovick |
 | Singer | Pearl Hacker |
-| Singer | Bert Sheldon |
-| The Lover | June Graham |
 | The Lover | Richard D'Arcy |
 
 Roles are alphabetical; the source does not preserve billing order.

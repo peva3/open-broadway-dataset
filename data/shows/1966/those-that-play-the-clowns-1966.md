@@ -30,69 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Performer"
-      performer: "Alfred Drake"
-      person_id: "2918"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Alfred Toigo"
-      person_id: "3067"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Edgar Stehli"
-      person_id: "26954"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Jerry Dodge"
-      person_id: "54917"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Joan Greenwood"
-      person_id: "55915"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Leslie Litomy"
-      person_id: "66720"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Lloyd Battista"
-      person_id: "68212"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Stephen Joyce"
-      person_id: "101303"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Thayer David"
-      person_id: "103655"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "1st Drover; Captain"
       performer: "Lloyd Battista"
       person_id: "68212"
@@ -507,15 +444,6 @@ No pre-Broadway engagement recorded.
 | Judge Lander | Eduard Franz |
 | Kaj | Edgar Stehli |
 | King; Peddler | Leslie Litomy |
-| Performer | Stephen Joyce |
-| Performer | Thayer David |
-| Performer | Edgar Stehli |
-| Performer | Alfred Drake |
-| Performer | Alfred Toigo |
-| Performer | Jerry Dodge |
-| Performer | Joan Greenwood |
-| Performer | Leslie Litomy |
-| Performer | Lloyd Battista |
 | Priest; Sergeant | Taldo Kenyon |
 | Prince | Stephen Joyce |
 | Soren Brandes | Alfred Drake |

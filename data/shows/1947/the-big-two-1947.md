@@ -156,13 +156,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Gwendolyn; Gwendolyn"
-      performer: "Wauna Paul"
-      person_id: "109578"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Russian Soldier"
       performer: "Jack Palance"
       person_id: "pbp-jackpalance"
@@ -336,7 +329,6 @@ No pre-Broadway engagement recorded.
 | Guest | Kenneth Dobbs |
 | Guest | Phil Miller |
 | Gwendolyn | Wauna Paul |
-| Gwendolyn; Gwendolyn | Wauna Paul |
 | Karl | Martin Berliner |
 | Meissl | Eduard Franz |
 | Moser | E A Krumschmidt |

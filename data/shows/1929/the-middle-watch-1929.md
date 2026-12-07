@@ -65,13 +65,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Corporal Duckett"
-      performer: "George Carr"
-      person_id: "38496"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "A Sailor"
       performer: "James Carter"
       person_id: "51319"
@@ -267,7 +260,6 @@ No pre-Broadway engagement recorded.
 | Captain Randall | Robert Mawdesley |
 | Charlotte Hopkinson | Madge Whiteman |
 | Commander Baddeley | Michael Shepley |
-| Corporal Duckett | George Carr |
 | Fay Eaton | Dodo Watts |
 | Flag Lieutenant | TW Sleigh |
 | Lady Hewitt | Annie Esmond |

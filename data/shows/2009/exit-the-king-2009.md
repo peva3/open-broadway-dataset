@@ -93,20 +93,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "The Doctor"
-      performer: "William Sadler"
-      person_id: "111442"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "The Guard"
-      performer: "Brian Hutchison"
-      person_id: "12876"
-      billing: null
-      start: null
-      end: null
-      note: null
   understudies:
     - character: "King Berenger; The Doctor"
       performer: "Michael Hammond"
@@ -770,8 +756,6 @@ No pre-Broadway engagement recorded.
 | Queen Marguerite | Susan Sarandon |
 | Queen Marie | Erika Rolfsrud |
 | Queen Marie | Lauren Ambrose |
-| The Doctor | William Sadler |
-| The Guard | Brian Hutchison |
 
 Roles are alphabetical; the source does not preserve billing order.
 

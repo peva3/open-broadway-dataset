@@ -79,13 +79,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Julian Northrup"
-      performer: "George C Scott"
-      person_id: "38473"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Mr. Grimes"
       performer: "George DiCenzo"
       person_id: "38607"
@@ -145,13 +138,6 @@ people:
     - character: "Mr. Brink"
       performer: "Nathan Lane"
       person_id: "83930"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Nellie"
-      performer: "Teresa Wright"
-      person_id: "103458"
       billing: null
       start: null
       end: null
@@ -561,7 +547,6 @@ No pre-Broadway engagement recorded.
 | Demetria Riffle | Bette Henritze |
 | Dr. Evans | Conrad Bain |
 | Julian Northrup | Bill Severs |
-| Julian Northrup | George C Scott |
 | Julian Northrup (Gramps) | George C Scott |
 | Marcia Giles | Alice Haining |
 | Mr. Brink | John LaGioia |
@@ -570,7 +555,6 @@ No pre-Broadway engagement recorded.
 | Mr. Pilbeam | Allen Williams |
 | Mrs. Tritt | Jennie Ventriss |
 | Mrs. Tritt | Katie Finneran |
-| Nellie | Teresa Wright |
 | Nellie (Granny) | Teresa Wright |
 | Pud | Daniel Reifsnyder |
 | Pud | Matthew Porac |

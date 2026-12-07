@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Unnamed role"
-      performer: "Arny Freeman"
-      person_id: "6764"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Julian"
       performer: "Barry Nelson"
       person_id: "8578"
@@ -75,13 +68,6 @@ people:
     - character: "Botticelli's Springtime"
       performer: "Marjorie Battles"
       person_id: "74318"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Music Lover"
-      performer: "Michael Fairman"
-      person_id: "78649"
       billing: null
       start: null
       end: null
@@ -614,7 +600,6 @@ No pre-Broadway engagement recorded.
 | Igor | Burt Brinckerhoff |
 | Julian | Barry Nelson |
 | Mrs. Durant | Eileen Letchworth |
-| Music Lover | Michael Fairman |
 | Music Lover; Waiter | Michael Fairman |
 | Señor Sanchez | Arny Freeman |
 | Stephanie | Lauren Bacall |
@@ -626,7 +611,6 @@ No pre-Broadway engagement recorded.
 | Unnamed role | Ethelyne Dunfee |
 | Unnamed role | Joan Eastman |
 | Unnamed role | Lee Lawson |
-| Unnamed role | Arny Freeman |
 | Unnamed role | Lloyd Bridges |
 | Unnamed role | Rick Lenz |
 | Unnamed role | Kevin Mccarthy |

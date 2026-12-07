@@ -170,20 +170,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Dancer"
-      performer: "John Saltzman"
-      person_id: "58495"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Friar John"
-      performer: "Joseph Kramm"
-      person_id: "59738"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Page"
       performer: "Joyce Neitchie"
       person_id: "60541"
@@ -285,13 +271,6 @@ people:
     - character: "Friar Laurence"
       performer: "Sayre Crawley"
       person_id: "98901"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Drummer"
-      performer: "Sean Dillon"
-      person_id: "99124"
       billing: null
       start: null
       end: null
@@ -484,15 +463,12 @@ No pre-Broadway engagement recorded.
 | Dancer | Estelle Scheer |
 | Dancer | Allan Weaver |
 | Dancer | Jane Kim |
-| Dancer | John Saltzman |
 | Dancer | Mary Tartar |
 | Dancer | Peter Railey |
 | Dancer; Drummer | Sean Dillon |
 | Drummer | Gordon Wallace |
 | Drummer | Richard Waring |
-| Drummer | Sean Dillon |
 | Escalus | Jacob Ben Ami |
-| Friar John | Joseph Kramm |
 | Friar John; An Old Man | Joseph Kramm |
 | Friar Laurence | Sayre Crawley |
 | Gregory | Robert Lewis |

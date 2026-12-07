@@ -73,22 +73,8 @@ people:
       end: null
       note: null
     - character: "Dancer"
-      performer: "Carol Conte"
-      person_id: "14696"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dancer"
       performer: "Carole Bishop"
       person_id: "14858"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "First Reporter"
-      performer: "Charles Karel"
-      person_id: "16551"
       billing: null
       start: null
       end: null
@@ -96,13 +82,6 @@ people:
     - character: "Ally"
       performer: "Dewey Golkin"
       person_id: "23216"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Lead Dancer"
-      performer: "Diana Saunders"
-      person_id: "23317"
       billing: null
       start: null
       end: null
@@ -121,20 +100,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Sam"
-      performer: "Frank Pietri"
-      person_id: "35858"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Jerome Stone"
-      performer: "Gene Foote"
-      person_id: "37935"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Mr. Hausknecht"
       performer: "Howard Mann"
       person_id: "47479"
@@ -149,37 +114,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Nebuchandnezzar"
-      performer: "John Anania"
-      person_id: "56773"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Performer"
       performer: "Joseph Sirola"
       person_id: "60023"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Second Reporter"
-      performer: "Lanier Davis"
-      person_id: "64599"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Umbawa"
-      performer: "Larry Merritt"
-      person_id: "64753"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dancer"
-      performer: "Linda Jorgens"
-      person_id: "67771"
       billing: null
       start: null
       end: null
@@ -208,13 +145,6 @@ people:
     - character: "Dancer"
       performer: "Michael Shawn"
       person_id: "79168"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dancer"
-      performer: "Michael Vita"
-      person_id: "79264"
       billing: null
       start: null
       end: null
@@ -261,13 +191,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Stripper"
-      performer: "Thelma Sherr"
-      person_id: "104067"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Dancer"
       performer: "Tina Faye"
       person_id: "105126"
@@ -285,13 +208,6 @@ people:
     - character: "Dancer"
       performer: "Wayne Boyd"
       person_id: "109588"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Prospector"
-      performer: "Will Hussung"
-      person_id: "109982"
       billing: null
       start: null
       end: null
@@ -840,28 +756,22 @@ No pre-Broadway engagement recorded.
 | Dancer | Tom Rolla |
 | Dancer | Wayne Boyd |
 | Dancer | Blair Hammond |
-| Dancer | Carol Conte |
 | Dancer | Carole Bishop |
 | Dancer | Alice Glenn |
 | Dancer | Jean Preece |
-| Dancer | Linda Jorgens |
 | Dancer | Maralyn Miles |
 | Dancer | Michael Shawn |
-| Dancer | Michael Vita |
 | Dancer; Gambler | Michael Vita |
 | Dancer; Hero | Anthony De Vecchi |
 | Eloise; Dancer; Persian Girl | Linda Jorgens |
-| First Reporter | Charles Karel |
 | First Reporter; Laundryman; Stage Manager | Charles Karel |
 | Georgia; Dancer | Carol Conte |
 | Gordon; Nebuchandnezzar | John Anania |
 | Henry; Prospector | Will Hussung |
 | Hero | Antony De Vecci |
-| Jerome Stone | Gene Foote |
 | Jerome Stone; Dancer | Gene Foote |
 | Judy Harris | Eydie Gorme |
 | Larry Davis | Steve Lawrence |
-| Lead Dancer | Diana Saunders |
 | Lead Dancer; Virgin | Diana Saunders |
 | Lou Garrity | Joe Sirola |
 | Mr. Diamond | Sid Raymond |
@@ -869,19 +779,13 @@ No pre-Broadway engagement recorded.
 | Mr. Korngold | Sam Kressen |
 | Mr. Novotny | Alan Kass |
 | Mrs. Magruder | Fay Sappington |
-| Nebuchandnezzar | John Anania |
 | Performer | Joseph Sirola |
-| Prospector | Will Hussung |
 | Rosemary Garrity | Marilyn Cooper |
-| Sam | Frank Pietri |
 | Sam; Dancer | Frank Pietri |
-| Second Reporter | Lanier Davis |
 | Show Girl | Betty Jo Alvies |
 | Show Girl | Rae Samuels |
 | Show Girl | Bernadette Brookes |
 | Show Girl; Stripper | Thelma Sherr |
-| Stripper | Thelma Sherr |
-| Umbawa | Larry Merritt |
 | Umbawa; Dancer | Larry Merritt |
 | Victor; Second Reporter | Lanier Davis |
 

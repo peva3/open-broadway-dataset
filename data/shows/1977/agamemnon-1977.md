@@ -93,13 +93,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Aegisthus"
-      performer: "Jamil Zakkai"
-      person_id: "52371"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Chorus"
       performer: "Jerry Cunliffe"
       person_id: "54912"
@@ -180,13 +173,6 @@ people:
     - character: "Chorus"
       performer: "Peter Schlosser"
       person_id: "89422"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Cassandra"
-      performer: "Priscilla Smith"
-      person_id: "90441"
       billing: null
       start: null
       end: null
@@ -585,9 +571,7 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| Aegisthus | Jamil Zakkai |
 | Aegisthus; Agamemnon | Jamil Zakkai |
-| Cassandra | Priscilla Smith |
 | Cassandra; Clytemnestra | Priscilla Smith |
 | Chorus | Stuart Baker Bergen |
 | Chorus | Suzanne Collins |

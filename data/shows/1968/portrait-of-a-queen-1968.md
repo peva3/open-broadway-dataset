@@ -65,13 +65,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Gentleman of the Press"
-      performer: "Frederic Warriner"
-      person_id: "36842"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Footman"
       performer: "Harlan Cary Poe"
       person_id: "43170"
@@ -100,20 +93,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Lord Melbourne"
-      performer: "Michael Barrington"
-      person_id: "78449"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Footman"
-      performer: "Michael Bradshaw"
-      person_id: "78486"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "First Lady in Waiting to the Queen"
       performer: "Nancy Acly"
       person_id: "83406"
@@ -124,20 +103,6 @@ people:
     - character: "Balladsinger"
       performer: "Nicholas Smith"
       person_id: "84616"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Viscount Palmerston"
-      performer: "Richard Waring"
-      person_id: "93241"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Archbishop of Canterbury"
-      performer: "Thomas Barbour"
-      person_id: "104350"
       billing: null
       start: null
       end: null
@@ -390,7 +355,6 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| Archbishop of Canterbury | Thomas Barbour |
 | Archbishop of Canterbury; Editor of the "Times" | Thomas Barbour |
 | Balladsinger | Nicholas Smith |
 | Benjamin Disraeli | Dennis King |
@@ -399,17 +363,13 @@ No pre-Broadway engagement recorded.
 | Footman | Christopher Flavell |
 | Footman | Harlan Cary Poe |
 | Footman | John Milligan |
-| Footman | Michael Bradshaw |
 | Footman | Bernard Taylor |
 | Footman; Gentleman of the Press | Michael Bradshaw |
-| Gentleman of the Press | Frederic Warriner |
 | King Leopold of the Belgians; Viscount Palmerston | Richard Waring |
-| Lord Melbourne | Michael Barrington |
 | Lord Melbourne; Minister | Michael Barrington |
 | Prince Albert | Derek Waring |
 | Second Lady in Waiting to the Queen | Holly Brooke |
 | Victoria | Dorothy Tutin |
-| Viscount Palmerston | Richard Waring |
 | William Gladstone | James Cossins |
 
 Roles are alphabetical; the source does not preserve billing order.

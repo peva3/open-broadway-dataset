@@ -282,13 +282,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Singer"
-      performer: "Stan Grover"
-      person_id: "100789"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Don"
       performer: "Robert Bakanic"
       person_id: "93732"
@@ -811,7 +804,6 @@ No pre-Broadway engagement recorded.
 | Mrs. Parcher | Penny Bancroft |
 | Nan | Joan Bowman |
 | Porter | Joseph James |
-| Singer | Stan Grover |
 | Singer | Bill Nuss |
 | Singer | Jenne Shea |
 | Singer with the Orchestra | Stan Grover |

@@ -58,13 +58,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Performer"
-      performer: "Joe Silver"
-      person_id: "56509"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "David Grossman"
       performer: "John Pleshette"
       person_id: "58353"
@@ -100,13 +93,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Performer"
-      performer: "Norman Barrs"
-      person_id: "85358"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Johannes"
       performer: "Ossie Davis"
       person_id: "86291"
@@ -121,23 +107,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Performer"
-      performer: "Philip Vandervort"
-      person_id: "89869"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Groenwald"
       performer: "Robert Hewitt"
       person_id: "94243"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Nurse"
-      performer: "Sandra Kent"
-      person_id: "98488"
       billing: null
       start: null
       end: null
@@ -511,13 +483,9 @@ No pre-Broadway engagement recorded.
 | Mourner | Sholom Ludvinsky |
 | Mr. Lamene | Charles Moore |
 | Mrs. Lamene | Ella Thompson |
-| Nurse | Sandra Kent |
 | Nurse; Woman with Baby Carriage | Sandra Kent |
 | Paulus | Louis Gossett, Jr. |
-| Performer | Joe Silver |
 | Performer | Louis Gossett |
-| Performer | Norman Barrs |
-| Performer | Philip Vandervort |
 | Peter | Peter DeAnda |
 | Policeman | David Mogck |
 | Tommy Layton | Norman Barrs |

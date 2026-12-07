@@ -65,13 +65,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Performer"
-      performer: "Eartha Kitt"
-      person_id: "26495"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Sylvanus"
       performer: "Emory Richardson"
       person_id: "30991"
@@ -89,13 +82,6 @@ people:
     - character: "Aunt Matt Crossy"
       performer: "Estelle Hemsley"
       person_id: "31772"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Helen Dowdy"
-      person_id: "45144"
       billing: null
       start: null
       end: null
@@ -450,9 +436,7 @@ No pre-Broadway engagement recorded.
 | June Embree | Mary Ann Hoxworth |
 | Mr. D. | Avon Long |
 | Mrs. Patterson | Enid Markey |
-| Performer | Eartha Kitt |
 | Performer | Alonzo Bosan |
-| Performer | Helen Dowdy |
 | Performer | James Shelton |
 | Rose Embree | Mary Farrell |
 | Rose Embree | Mary Harmon |

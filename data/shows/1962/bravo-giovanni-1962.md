@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Helper"
-      performer: "Adolph Sambogna"
-      person_id: "1135"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Carlo"
       performer: "Al Lanti"
       person_id: "1623"
@@ -47,20 +40,6 @@ people:
     - character: "Nino"
       performer: "Al Sambogna"
       person_id: "1667"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dancer"
-      performer: "Alan Peterson"
-      person_id: "1907"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dancer"
-      performer: "Alvin Beam"
-      person_id: "4085"
       billing: null
       start: null
       end: null
@@ -94,22 +73,8 @@ people:
       end: null
       note: null
     - character: "Singer"
-      performer: "Barney Johnston"
-      person_id: "8466"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Singer"
       performer: "Betty Kent"
       person_id: "10676"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Head Chef"
-      performer: "Buzz Miller"
-      person_id: "13616"
       billing: null
       start: null
       end: null
@@ -135,13 +100,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Singer"
-      performer: "Ed Dumont"
-      person_id: "26551"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Dancer"
       performer: "Ellen Halpin"
       person_id: "29938"
@@ -149,30 +107,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Salad Chef"
-      performer: "Gene Gavin"
-      person_id: "37946"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Troubadour"
-      performer: "Gene Varrone"
-      person_id: "38047"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Signor Bellardi"
       performer: "George S Irving"
       person_id: "39347"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Furniture Dealer"
-      performer: "Harry Davis"
-      person_id: "43893"
       billing: null
       start: null
       end: null
@@ -185,36 +122,8 @@ people:
       end: null
       note: null
     - character: "Singer"
-      performer: "Joe McGrath"
-      person_id: "56420"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Singer"
-      performer: "John Taliaferro"
-      person_id: "58663"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Singer"
       performer: "Jyll Alexander"
       person_id: "61632"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Singer"
-      performer: "Lainie Kazan"
-      person_id: "64515"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Baker"
-      performer: "Larry Fuller"
-      person_id: "64698"
       billing: null
       start: null
       end: null
@@ -268,13 +177,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Baker"
-      performer: "Nino Banome"
-      person_id: "85002"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Singer"
       performer: "Norma Donaldson"
       person_id: "85285"
@@ -282,23 +184,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Signora Elli"
-      performer: "Penny Gaston"
-      person_id: "88779"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Singer"
       performer: "Richard Park"
       person_id: "93032"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Uriti Waiter"
-      performer: "Rico Froehlich"
-      person_id: "93389"
       billing: null
       start: null
       end: null
@@ -320,13 +208,6 @@ people:
     - character: "Dancer"
       performer: "Shellie Farrell"
       person_id: "99726"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Gino"
-      performer: "Thatcher Clarke"
-      person_id: "103654"
       billing: null
       start: null
       end: null
@@ -765,17 +646,13 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Amedeo | David Opatoshu |
-| Baker | Larry Fuller |
-| Baker | Nino Banome |
 | Baker; Dancer | Larry Fuller |
 | Baker; Dancer; Musician | Nino Banome |
 | Brigadiere; Musician; Pizza Maker; Troubadour | Gene Varrone |
 | Carlo | Al Lanti |
 | Celestina | Lu Leonard |
 | Dancer | Claude Thompson |
-| Dancer | Alan Peterson |
 | Dancer | Ellen Halpin |
-| Dancer | Alvin Beam |
 | Dancer | Herad Gruhn |
 | Dancer | Ann Barry |
 | Dancer | Michele Franchi |
@@ -789,42 +666,29 @@ No pre-Broadway engagement recorded.
 | Dancer; Helper; Nino | Adolph Sambogna |
 | Dancer; Salad Chef | Gene Gavin |
 | Dino; Head Chef; Night Club Manager | Buzz Miller |
-| Furniture Dealer | Harry Davis |
 | Furniture Dealer; Professor Panfredoni | Harry Davis |
-| Gino | Thatcher Clarke |
 | Giovanni Venturi | Cesare Siepi |
-| Head Chef | Buzz Miller |
-| Helper | Adolph Sambogna |
 | La Contessa; Singer | Lainie Kazan |
 | Miranda | Michele Lee |
 | Moscolito | Arnold Soboloff |
 | Musician; Professor Musa; Uriti Waiter | Rico Froehlich |
 | Nino | Al Sambogna |
 | Policeman; Singer; Uriti Waiter | Barney Johnston |
-| Salad Chef | Gene Gavin |
 | Signor Bellardi | George S Irving |
 | Signor Brancusi; Singer | John Taliaferro |
-| Signora Elli | Penny Gaston |
 | Signora Elli; Singer | Penny Gaston |
 | Signora Pandolfi | Maria Karnilova |
 | Singer | Tom Head |
 | Singer | Betty Kent |
-| Singer | Ed Dumont |
-| Singer | Joe McGrath |
-| Singer | John Taliaferro |
 | Singer | Jyll Alexander |
-| Singer | Lainie Kazan |
 | Singer | Marcia Gilford |
 | Singer | Maria Graziano |
-| Singer | Barney Johnston |
 | Singer | Norma Donaldson |
 | Singer | Richard Park |
 | Singer | Rita Metzger |
 | Singer | Ronald Knight |
 | Singer; Uriti Waiter | Ed Dumont |
 | Singer; Uriti Waiter | Joe McGrath |
-| Troubadour | Gene Varrone |
-| Uriti Waiter | Rico Froehlich |
 
 Roles are alphabetical; the source does not preserve billing order.
 

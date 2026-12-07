@@ -38,22 +38,8 @@ people:
       end: null
       note: null
     - character: "Ensemble"
-      performer: "Alfred Russ"
-      person_id: "3044"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
       performer: "Alphonso Iglesias"
       person_id: "4036"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Arthur Singer"
-      person_id: "7308"
       billing: null
       start: null
       end: null
@@ -117,13 +103,6 @@ people:
     - character: "Don Fernando"
       performer: "Clay Clement"
       person_id: "18894"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Gaucho Dancer"
-      performer: "Cortez and Peggy"
-      person_id: "19850"
       billing: null
       start: null
       end: null
@@ -359,13 +338,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Maca"
-      performer: "Judy Lane"
-      person_id: "60799"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble"
       performer: "Julia Barker"
       person_id: "60904"
@@ -376,13 +348,6 @@ people:
     - character: "Ensemble"
       performer: "Kate Blacker"
       person_id: "61991"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Katherine Skidmore"
-      person_id: "62386"
       billing: null
       start: null
       end: null
@@ -444,13 +409,6 @@ people:
       end: null
       note: null
     - character: "Ensemble"
-      performer: "Mona Soltis"
-      person_id: "81624"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
       performer: "Muriel Seely"
       person_id: "82990"
       billing: null
@@ -460,13 +418,6 @@ people:
     - character: "Ensemble"
       performer: "Nino Bonomo"
       person_id: "85003"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Paca"
-      performer: "Norma Leyland"
-      person_id: "85313"
       billing: null
       start: null
       end: null
@@ -499,20 +450,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Chinaman"
-      performer: "Richard Koch"
-      person_id: "92885"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Roy Vitalis"
-      person_id: "96646"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble"
       performer: "Ruth Bannon"
       person_id: "97050"
@@ -541,13 +478,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Enta"
-      performer: "Sybil Comer"
-      person_id: "102463"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Chico"
       performer: "Victor Casmore"
       person_id: "107142"
@@ -558,13 +488,6 @@ people:
     - character: "Ensemble"
       performer: "Vido Guido"
       person_id: "107346"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Walter Palm"
-      person_id: "109243"
       billing: null
       start: null
       end: null
@@ -894,7 +817,6 @@ No pre-Broadway engagement recorded.
 | Bob Wilson | "i" George Anderson |
 | Bob Wilson | George Anderson |
 | Chico | Victor Casmore |
-| Chinaman | Richard Koch |
 | Chinaman; Ensemble | Richard Koch |
 | Chiqita; Gaucho Dancer | Cortez and Peggy |
 | Choclo; Ensemble | Katherine Skidmore |
@@ -907,7 +829,6 @@ No pre-Broadway engagement recorded.
 | Ensemble | Betty Dair |
 | Ensemble | Betty Davis |
 | Ensemble | Vido Guido |
-| Ensemble | Walter Palm |
 | Ensemble | Walter Tarone |
 | Ensemble | Wilbur Demarest |
 | Ensemble | Zola Gray |
@@ -923,7 +844,6 @@ No pre-Broadway engagement recorded.
 | Ensemble | Elaine Melchior |
 | Ensemble | Elaine Shepard |
 | Ensemble | Eleanora Standish |
-| Ensemble | Alfred Russ |
 | Ensemble | Emmita Casanova |
 | Ensemble | Esther Orr |
 | Ensemble | Florence Powell |
@@ -944,44 +864,36 @@ No pre-Broadway engagement recorded.
 | Ensemble | Joan Neilan |
 | Ensemble | Julia Barker |
 | Ensemble | Kate Blacker |
-| Ensemble | Katherine Skidmore |
 | Ensemble | Lillian Duncan |
 | Ensemble | Louise Taylor |
 | Ensemble | Mae Muth |
 | Ensemble | Margaret Deane |
 | Ensemble | Margaret Samson |
-| Ensemble | Arthur Singer |
 | Ensemble | Marynia Apel |
 | Ensemble | May Muth |
 | Ensemble | Azeada Charkouie |
-| Ensemble | Mona Soltis |
 | Ensemble | Muriel Seely |
 | Ensemble | Nino Bonomo |
 | Ensemble | Norman Broderick |
 | Ensemble | Peter Dadoukin |
 | Ensemble | Rae Powell |
 | Ensemble | Richard Drake |
-| Ensemble | Roy Vitalis |
 | Ensemble | Ruth Bannon |
 | Ensemble | Serge Vino |
 | Ensemble; Gaucho | Walter Palm |
 | Ensemble; Gaucho | Arthur Singer |
 | Ensemble; Peddler | Alfred Russ |
-| Enta | Sybil Comer |
 | Enta; Ensemble | Sybil Comer |
 | Gaucho | Edwin Drake |
-| Gaucho Dancer | Cortez and Peggy |
 | Gaucho; Ensemble | Roy Vitalis |
 | Harry | Zachary Caully |
 | Jack Haines | Guy Robertson |
 | Jimmy Blakeley | Jack Sheehan |
 | John Craig | Stanley Jessup |
-| Maca | Judy Lane |
 | Maca; Ensemble | Judy Lane |
 | Mona; Ensemble | Mona Soltis |
 | Nina Rosa Stradella | Ethelind Terry |
 | Pablo | Leonard Ceeley |
-| Paca | Norma Leyland |
 | Paca; Ensemble | Norma Leyland |
 | Ramido | John Tomney |
 | Silvers | Don Barclay |

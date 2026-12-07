@@ -37,20 +37,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Lace Vendor"
-      performer: "Betty Carr"
-      person_id: "10530"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Bill Pope"
-      person_id: "11242"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Panisse"
       performer: "C K Alexander"
       person_id: "13772"
@@ -65,37 +51,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Colonial Soldier"
-      performer: "Charles Blackwell"
-      person_id: "15985"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Acolyte"
       performer: "Daniel Labielle"
       person_id: "20977"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Aerialist"
-      performer: "Dean Crane"
-      person_id: "22562"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Dolores Smith"
-      person_id: "23834"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Don Braswell"
-      person_id: "23917"
       billing: null
       start: null
       end: null
@@ -107,23 +65,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Dran Seitz"
-      person_id: "25807"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Honorine"
       performer: "Edna Preston"
       person_id: "27529"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Living Statue"
-      performer: "Ellen Matthews"
-      person_id: "29972"
       billing: null
       start: null
       end: null
@@ -149,23 +93,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Gary Wright"
-      person_id: "37788"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "The Admiral"
       performer: "Gerald Price"
       person_id: "39929"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Clown"
-      performer: "Henry Michel"
-      person_id: "46280"
       billing: null
       start: null
       end: null
@@ -184,13 +114,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Jack Washburn"
-      person_id: "50732"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Michellette"
       performer: "Jane House"
       person_id: "52622"
@@ -205,23 +128,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Lindsay Kirkpatrick"
-      person_id: "67857"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Cesario"
       performer: "Lloyd Reese"
       person_id: "68259"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Margaret Baxter"
-      person_id: "72291"
       billing: null
       start: null
       end: null
@@ -233,34 +142,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Michael Gugleotti"
-      person_id: "78737"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "An Arab"
-      performer: "Michael Scrittorale"
-      person_id: "79156"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Butler"
-      performer: "Mike Mason"
-      person_id: "79613"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Mohammed el Bakkar"
-      person_id: "81469"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Arab Dancing Girl"
       performer: "Nejla Ates"
       person_id: "84184"
@@ -268,37 +149,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Nanette"
-      performer: "Norma Doggett"
-      person_id: "85284"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Pat Finch"
-      person_id: "86792"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Fishwife"
       performer: "Patricia Finch"
       person_id: "86978"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Ray Dorian"
-      person_id: "91504"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Friend of Charles"
-      performer: "Ronald Cecill"
-      person_id: "95733"
       billing: null
       start: null
       end: null
@@ -318,36 +171,8 @@ people:
       end: null
       note: null
     - character: "Ensemble/Other Roles"
-      performer: "Steve Wiland"
-      person_id: "101608"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Trained Seal"
-      performer: "Tani Seitz"
-      person_id: "103039"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
       performer: "Tom Gleason"
       person_id: "105406"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Customer"
-      performer: "Toni Wheelis"
-      person_id: "105820"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Charles"
-      performer: "Wally Strauss"
-      person_id: "108884"
       billing: null
       start: null
       end: null
@@ -383,13 +208,6 @@ people:
     - character: "Unnamed role"
       performer: "June Roselle"
       person_id: "pbp-juneroselle"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Jack Washburn"
-      person_id: "50732"
       billing: null
       start: null
       end: null
@@ -1186,45 +1004,25 @@ No pre-Broadway engagement recorded.
 | Acrobat; Friend of Charles | Bill Pope |
 | Acrobat; Friend of Charles | Michael DeMarco |
 | Acrobat; Living Statue; Priest | Ray Dorian |
-| Aerialist | Dean Crane |
 | Aerialist; Friend of Charles | Dean Crane |
-| An Arab | Michael Scrittorale |
 | An Arab; Sailor | Michael Scrittorale |
 | Arab Dancing Girl | Nejla Ates |
 | Arab Rug Seller | Mohammed el Bakkar |
-| Butler | Mike Mason |
 | Butler; Clown | Mike Mason |
 | Cesar | Ezio Pinza |
 | Cesario | Lloyd Reese |
-| Charles | Wally Strauss |
 | Charles; Pony | Wally Strauss |
 | Claudette; Trained Seal | Dran Seitz |
 | Claudine; Trained Seal | Tani Seitz |
-| Clown | Henry Michel |
 | Clown; Sailmaker | Jack Washburn |
 | Clown; Sailor | Herbert Banke |
 | Clown; Second Mate | Henry Michel |
-| Colonial Soldier | Charles Blackwell |
-| Customer | Toni Wheelis |
 | Customer | Lindsay Kirkpatrick |
 | Customer | Ruth Kuzub |
 | Customer; Living Statue | Dolores Smith |
 | Customer; Oyster Fancier | Margaret Baxter |
-| Ensemble/Other Roles | Steve Wiland |
 | Ensemble/Other Roles | Tom Gleason |
-| Ensemble/Other Roles | Bill Pope |
-| Ensemble/Other Roles | Dolores Smith |
-| Ensemble/Other Roles | Don Braswell |
-| Ensemble/Other Roles | Dran Seitz |
-| Ensemble/Other Roles | Gary Wright |
 | Ensemble/Other Roles | Herb Banke |
-| Ensemble/Other Roles | Jack Washburn |
-| Ensemble/Other Roles | Lindsay Kirkpatrick |
-| Ensemble/Other Roles | Margaret Baxter |
-| Ensemble/Other Roles | Michael Gugleotti |
-| Ensemble/Other Roles | Mohammed el Bakkar |
-| Ensemble/Other Roles | Pat Finch |
-| Ensemble/Other Roles | Ray Dorian |
 | Escartifique | Alan Carney |
 | Fanny | Florence Henderson |
 | Fish-stall Woman | Florence Dunlap |
@@ -1233,12 +1031,9 @@ No pre-Broadway engagement recorded.
 | Fisherman; Pony Trainer | Steve Wiland |
 | Fishwife | Patricia Finch |
 | Friend of Charles | Michael De Marco |
-| Friend of Charles | Ronald Cecill |
 | Friend of Charles; Living Statue | Ronald Cecill |
 | Honorine | Edna Preston |
-| Lace Vendor | Betty Carr |
 | Lace Vendor; Living Statue | Betty Carr |
-| Living Statue | Ellen Matthews |
 | Living Statue; Marie | Ellen Matthews |
 | Living Statue; Nanette | Norma Doggett |
 | M. Brun | Don McHenry |
@@ -1247,15 +1042,12 @@ No pre-Broadway engagement recorded.
 | Marius | William Tabbert |
 | Michellette | Jane House |
 | Mimi | Carolyn Maye |
-| Nanette | Norma Doggett |
 | Nun | Ruth Schumacher |
 | Panisse | Walter Slezak |
 | Panisse | C K Alexander |
 | Sailor | Don Braswell |
 | The Admiral | Gerald Price |
-| Trained Seal | Tani Seitz |
 | Unnamed role | Billy Gilbert |
-| Unnamed role | Jack Washburn |
 | Unnamed role | Lawrence Tibbett |
 | Unnamed role | June Roselle |
 

@@ -37,13 +37,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Valerie King"
-      performer: "Ginger Rogers"
-      person_id: "40622"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Shirley"
       performer: "Helen Marcy"
       person_id: "45414"
@@ -250,7 +243,6 @@ No pre-Broadway engagement recorded.
 | Harlan | David Perkins |
 | Ruth Gage; Valerie King | Ginger Rogers |
 | Shirley | Helen Marcy |
-| Valerie King | Ginger Rogers |
 
 Roles are alphabetical; the source does not preserve billing order.
 

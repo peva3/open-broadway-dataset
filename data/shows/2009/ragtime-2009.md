@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Henry Ford"
-      performer: "Aaron Galligan Stierle"
-      person_id: "472"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Performer"
       performer: "Arbender J Robinson"
       person_id: "6434"
@@ -121,27 +114,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Grandfather"
-      performer: "Dan Manning"
-      person_id: "20693"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Emma Goldman"
-      performer: "Donna Migliaccio"
-      person_id: "24466"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Booker T. Washington"
-      performer: "Eric Jordan Young"
-      person_id: "31177"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Performer"
       performer: "James Moye"
       person_id: "51948"
@@ -150,36 +122,8 @@ people:
       end: null
       note: null
     - character: "Performer"
-      performer: "Jayden Brockington"
-      person_id: "53372"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Jennifer Evans"
-      person_id: "54519"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
       performer: "Jim Weaver"
       person_id: "55587"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Harry Houdini"
-      performer: "Jonathan Hammond"
-      person_id: "59146"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Harry K. Thaw"
-      performer: "Josh Walden"
-      person_id: "60329"
       billing: null
       start: null
       end: null
@@ -212,23 +156,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Willie Conklin"
-      performer: "Mark Aldrich"
-      person_id: "74559"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Stanford White"
       performer: "Michael McGowan"
       person_id: "78969"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "J.P. Morgan"
-      performer: "Michael X Martin"
-      person_id: "79304"
       billing: null
       start: null
       end: null
@@ -283,27 +213,6 @@ people:
       end: null
       note: null
     - character: "Performer"
-      performer: "Sumayya Ali"
-      person_id: "101980"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Terence Archie"
-      person_id: "103415"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Tracy Lynn Olivera"
-      person_id: "106079"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
       performer: "Valisia LeKae"
       person_id: "106651"
       billing: null
@@ -313,13 +222,6 @@ people:
     - character: "Performer"
       performer: "Wallace Smith"
       person_id: "108853"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Coalhouse Walker Jr."
-      performer: "Quentin Earl Darrington"
-      person_id: "90588"
       billing: null
       start: null
       end: null
@@ -1640,15 +1542,12 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Admiral Peary; Ensemble; J. P. Morgan | Michael X Martin |
-| Booker T. Washington | Eric Jordan Young |
 | Booker T. Washington; Ensemble | Eric Jordan Young |
 | Brigit; Ensemble | Tracy Lynn Olivera |
 | Charles S. Whitman; Ensemble; Stanford White | Mike McGowan |
 | Coalhouse Walker III [Alternate] | Jayden Brockington |
 | Coalhouse Walker III [Alternate] | Kylil Christopher Williams |
-| Coalhouse Walker Jr. | Quentin Earl Darrington |
 | Coalhouse Walker, Jr. | Quentin Earl Darrington |
-| Emma Goldman | Donna Migliaccio |
 | Emma Goldman; Ensemble | Donna Migliaccio |
 | Ensemble | Valisia LeKae |
 | Ensemble | Wallace Smith |
@@ -1671,16 +1570,8 @@ No pre-Broadway engagement recorded.
 | Ensemble; Willie Conklin | Mark Aldrich |
 | Evelyn Nesbitt | Savannah Wise |
 | Father | Ron Bohmer |
-| Grandfather | Dan Manning |
-| Harry Houdini | Jonathan Hammond |
-| Harry K. Thaw | Josh Walden |
-| Henry Ford | Aaron Galligan Stierle |
-| J.P. Morgan | Michael X Martin |
 | Mother | Christiane Noll |
 | Mother's Younger Brother | Bobby Steggert |
-| Performer | Sumayya Ali |
-| Performer | Terence Archie |
-| Performer | Tracy Lynn Olivera |
 | Performer | Valisia LeKae |
 | Performer | Wallace Smith |
 | Performer | Carey Brown |
@@ -1688,8 +1579,6 @@ No pre-Broadway engagement recorded.
 | Performer | Catherine Walker |
 | Performer | Corey Bradley |
 | Performer | James Moye |
-| Performer | Jayden Brockington |
-| Performer | Jennifer Evans |
 | Performer | Jim Weaver |
 | Performer | Kaylie Robinaccio |
 | Performer | Kylil Williams |
@@ -1706,7 +1595,6 @@ No pre-Broadway engagement recorded.
 | Tateh | Robert Petkoff |
 | The Little Boy | Christopher Cox |
 | The Little Girl | Sarah Rosenthal |
-| Willie Conklin | Mark Aldrich |
 
 Roles are alphabetical; the source does not preserve billing order.
 

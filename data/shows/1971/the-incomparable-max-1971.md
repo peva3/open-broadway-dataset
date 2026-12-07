@@ -37,13 +37,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Maid"
-      performer: "Christina Gillespie"
-      person_id: "17862"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Theatergoer"
       performer: "Claude Horton"
       person_id: "18788"
@@ -65,41 +58,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Uncle Sydney"
-      performer: "Donald Marye"
-      person_id: "24321"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Girl Library Attendant"
-      performer: "Fionnuala Flanagan"
-      person_id: "33779"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Young Man"
-      performer: "John Fitzgibbon"
-      person_id: "57456"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Lewis"
-      performer: "Louis Turenne"
-      person_id: "69291"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Col. Elbourne"
-      performer: "Martyn Green"
-      person_id: "75436"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "William Rothenstein"
       performer: "Michael Egan"
       person_id: "78628"
@@ -110,13 +68,6 @@ people:
     - character: "Mr. Blake"
       performer: "Rex Thompson"
       person_id: "92336"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Enoch Soames"
-      performer: "Richard Kiley"
-      person_id: "92876"
       billing: null
       start: null
       end: null
@@ -497,26 +448,19 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | A. V. Laider | Robert Stattel |
 | A. V. Laider; Enoch Soames | Richard Kiley |
-| Col. Elbourne | Martyn Green |
 | Col. Elbourne; The Man | Martyn Green |
-| Enoch Soames | Richard Kiley |
 | Frenchman; Lewis | Louis Turenne |
-| Girl Library Attendant | Fionnuala Flanagan |
 | Girl Library Attendant; Mrs. Blake; Usher | Fionnuala Flanagan |
 | Girl-in-a-Hurry; Maid; Usher | Christina Gillespie |
 | Hotel Clerk; Uncle Sydney | Donald Marye |
 | Lewis | Stephen Schnetzer |
-| Lewis | Louis Turenne |
 | Library Clerk; Young Man | John Fitzgibbon |
-| Maid | Christina Gillespie |
 | Max Beerbohm | Clive Revill |
 | Mr. Blake | Rex Thompson |
 | Mrs. Elbourne | Constance Carpenter |
 | Theatergoer | Claude Horton |
 | Theatergoer's wife | Betty Sinclair |
-| Uncle Sydney | Donald Marye |
 | William Rothenstein | Michael Egan |
-| Young Man | John Fitzgibbon |
 
 Roles are alphabetical; the source does not preserve billing order.
 

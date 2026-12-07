@@ -30,30 +30,9 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Kulygin"
-      performer: "Albert Paulson"
-      person_id: "2190"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Natalya Ivanovna"
       performer: "Barbara Baxley"
       person_id: "8128"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Carnival person"
-      performer: "Brooks Morton"
-      person_id: "13096"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Rode"
-      performer: "David Paulsen"
-      person_id: "22126"
       billing: null
       start: null
       end: null
@@ -65,30 +44,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Olga"
-      performer: "Geraldine Page"
-      person_id: "40003"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Baron Tuzenbach"
-      performer: "James Olson"
-      person_id: "51996"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Carnival person"
       performer: "James Tolkan"
       person_id: "52226"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Maid"
-      performer: "Janice Mars"
-      person_id: "52993"
       billing: null
       start: null
       end: null
@@ -100,30 +58,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Fedotik"
-      performer: "John Harkins"
-      person_id: "57659"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Vershinin"
       performer: "Kevin McCarthy"
       person_id: "63676"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Masha"
-      performer: "Kim Stanley"
-      person_id: "63824"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Chebutykin"
-      performer: "Luther Adler"
-      person_id: "70244"
       billing: null
       start: null
       end: null
@@ -142,37 +79,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Solyony"
-      performer: "Robert Loggia"
-      person_id: "94438"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ferapont"
-      performer: "Salem Ludwig"
-      person_id: "97843"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Carnival person"
       performer: "Sandra Kaufman"
       person_id: "98486"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Irina"
-      performer: "Shirley Knight"
-      person_id: "99925"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Anfisa"
-      performer: "Tamara Daykarhanova"
-      person_id: "102980"
       billing: null
       start: null
       end: null
@@ -201,13 +110,6 @@ people:
     - character: "Anfisa (the nanny)"
       performer: "Tamara Daykarhanova"
       person_id: "102980"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Janice Mars"
-      person_id: "52993"
       billing: null
       start: null
       end: null
@@ -292,13 +194,6 @@ people:
     - character: "Masha (Andrei's sister)"
       performer: "Kim Stanley"
       person_id: "63824"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Geraldine Page"
-      person_id: "40003"
       billing: null
       start: null
       end: null
@@ -591,44 +486,29 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Adjutant; Carnival person; Musician | Brooks Morton |
 | Andrei Prozorov | Gerald Hiken |
-| Anfisa | Tamara Daykarhanova |
 | Anfisa (the nanny) | Tamara Daykarhanova |
-| Baron Tuzenbach | James Olson |
 | Baron Tuzenbach (Lieutenant) | James Olson |
 | Carnival person | William Burns |
-| Carnival person | Brooks Morton |
 | Carnival person | James Tolkan |
 | Carnival person | Marcia Haufrecht |
 | Carnival person | Nadyne Turney |
 | Carnival person | Sandra Kaufman |
 | Carnival person | Sandra Seacat |
 | Carnival person | Delos V. Smith, Jr. |
-| Chebutykin | Luther Adler |
 | Chebutykin (Army doctor) | Luther Adler |
-| Fedotik | John Harkins |
 | Fedotik (Second Lieutenant) | John Harkins |
-| Ferapont | Salem Ludwig |
 | Ferapont (Courier for the City Council) | Salem Ludwig |
-| Irina | Shirley Knight |
 | Irina (Andrei's sister) | Shirley Knight |
-| Kulygin | Albert Paulson |
 | Kulygin (Masha's husband) | Albert Paulson |
 | Kulygin (Masha's husband) | Albert Paulsen |
-| Maid | Janice Mars |
 | Maid; Musician | Janice Mars |
 | Masha | Joan Potter |
-| Masha | Kim Stanley |
 | Masha (Andrei's sister) | Kim Stanley |
 | Natalya Ivanovna | Barbara Baxley |
 | Natalya Ivanovna (Andrei's fiancee/wife) | Barbara Baxley |
-| Olga | Geraldine Page |
 | Olga (Andrei's sister) | Geraldine Page |
-| Rode | David Paulsen |
 | Rode (Second Lieutenant) | David Paulsen |
-| Solyony | Robert Loggia |
 | Solyony (Captain) | Robert Loggia |
-| Unnamed role | Geraldine Page |
-| Unnamed role | Janice Mars |
 | Unnamed role | Michael Wager |
 | Unnamed role | Peggy Feury |
 | Vershinin | Kevin McCarthy |

@@ -37,30 +37,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "The Daughter"
-      performer: "Calista Flockhart"
-      person_id: "14002"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "The Gentleman Caller"
       performer: "Jordan Matter"
       person_id: "59261"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "The Mother"
-      performer: "Julie Harris"
-      person_id: "61183"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "The Gentleman Caller"
-      performer: "Kevin Kilner"
-      person_id: "63654"
       billing: null
       start: null
       end: null
@@ -75,13 +54,6 @@ people:
     - character: "The Mother"
       performer: "Martha Randall"
       person_id: "75152"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "The Son"
-      performer: "Željko Ivanek"
-      person_id: "112675"
       billing: null
       start: null
       end: null
@@ -512,17 +484,13 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| The Daughter | Calista Flockhart |
 | The Daughter | Laurel Holloman |
 | The Daughter (Laura Wingfield ) | Calista Flockhart |
 | The Gentleman Caller | Brett Rickaby |
 | The Gentleman Caller | Jordan Matter |
-| The Gentleman Caller | Kevin Kilner |
 | The Gentleman Caller (Jim O'Connor) | Kevin Kilner |
-| The Mother | Julie Harris |
 | The Mother | Martha Randall |
 | The Mother (Amanda Wingfield) | Julie Harris |
-| The Son | Željko Ivanek |
 | The Son (Tom Wingfield) | Željko Ivanek |
 
 Roles are alphabetical; the source does not preserve billing order.

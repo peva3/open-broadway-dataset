@@ -30,34 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Gene"
-      performer: "Alton Lathrop"
-      person_id: "4059"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dutch"
-      performer: "Anthony Whitehouse"
-      person_id: "6284"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "John Sage"
-      performer: "Avon Long"
-      person_id: "7851"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dutch's Girl"
-      performer: "Barbara Rubenstein"
-      person_id: "8371"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Charlie/Count"
       performer: "Barry Preston"
       person_id: "8584"
@@ -72,23 +44,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Carolyn"
-      performer: "Carolyn Byrd"
-      person_id: "14989"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Laura"
       performer: "Charlise Harris"
       person_id: "17253"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Jim"
-      performer: "Chip Garnett"
-      person_id: "17633"
       billing: null
       start: null
       end: null
@@ -142,13 +100,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "One of the Solitunes"
-      performer: "Lonnie McNeil"
-      person_id: "68491"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Dance Alternate"
       performer: "Millard Hurley"
       person_id: "79954"
@@ -170,13 +121,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "One of the Solitunes"
-      performer: "Newton Winters"
-      person_id: "84506"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Chorus"
       performer: "Stanley Ramsey"
       person_id: "100936"
@@ -184,23 +128,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Bill"
-      performer: "Vernon Washington"
-      person_id: "107024"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Marsha/Young Irene"
       performer: "Vivian Reed"
       person_id: "108203"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Checkers; Dusty"
-      performer: "Joseph Attles"
-      person_id: "59395"
       billing: null
       start: null
       end: null
@@ -226,13 +156,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Marsha; Young Irene"
-      performer: "Vivian Reed"
-      person_id: "108203"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Unnamed role"
       performer: "Ursuline Kairson"
       person_id: "106474"
@@ -250,13 +173,6 @@ people:
     - character: "Jim; Male Nightclub Singer"
       performer: "Chip Garnett"
       person_id: "17633"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Charlie; Count"
-      performer: "Barry Preston"
-      person_id: "8584"
       billing: null
       start: null
       end: null
@@ -1031,39 +947,27 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| Bill | Vernon Washington |
 | Bill; Bumpy; Emcee; Time Man | Vernon Washington |
-| Carolyn | Carolyn Byrd |
 | Carolyn; Female Nightclub Singer; Gospel Lady | Carolyn Byrd |
 | Charlie/Count | Barry Preston |
-| Charlie; Count | Barry Preston |
 | Checkers/Dusty | Joseph Attles |
-| Checkers; Dusty | Joseph Attles |
 | Chorus | Stanley Ramsey |
 | Chorus | Emme Kemp |
 | Chorus | Murphy Cross |
 | Chorus | Nedra Dixon |
 | Dance Alternate | Carol Pennyfeather |
 | Dance Alternate | Millard Hurley |
-| Dutch | Anthony Whitehouse |
-| Dutch's Girl | Barbara Rubenstein |
 | Dutch's Girl; Judy | Barbara Rubenstein |
 | Dutch; Tony; Waiter | Anthony Whitehouse |
 | Ella | Ethel Beatty |
-| Gene | Alton Lathrop |
 | Gene; Gospel Lady's Son; One of the Solitunes | Alton Lathrop |
 | Helen | Dyann Robinson |
 | Irene Paige | Josephine Premice |
-| Jim | Chip Garnett |
 | Jim; Male Nightclub Singer | Chip Garnett |
-| John Sage | Avon Long |
 | John Sage; Rusty | Avon Long |
 | Laura | Charlise Harris |
 | Marsha/Young Irene | Vivian Reed |
-| Marsha; Young Irene | Vivian Reed |
 | Norma | Karen Grannum |
-| One of the Solitunes | Lonnie McNeil |
-| One of the Solitunes | Newton Winters |
 | One of the Solitunes; Ray; Young Sage | Newton Winters |
 | One of the Solitunes; Skip; Young Checkers | Lonnie McNeil |
 | Tony | E Lynn Nickerson |

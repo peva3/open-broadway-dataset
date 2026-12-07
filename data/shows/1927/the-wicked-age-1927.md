@@ -114,23 +114,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "George Smith"
-      performer: "Harold Leonard"
-      person_id: "43348"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Lou Ginsberg"
       performer: "Harry W Carter"
       person_id: "44483"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ray Dempster"
-      performer: "Harry W Williams"
-      person_id: "44487"
       billing: null
       start: null
       end: null
@@ -412,7 +398,6 @@ No pre-Broadway engagement recorded.
 | Chauffeur | Pete Stegreto |
 | Dick Adams; Ray Dempster | Harry W Williams |
 | Evelyn ("Babe") Carson | Mae West |
-| George Smith | Harold Leonard |
 | George Smith; Henry Arthur | Harold Leonard |
 | Gladys Blake | Louise Kirtland |
 | Gloria Carson | Ruth Hunter |
@@ -429,7 +414,6 @@ No pre-Broadway engagement recorded.
 | Norma Faire | Wilva Davis |
 | Peggy McShane | Peggy Doran |
 | Polly Acker | Phoebe Otis |
-| Ray Dempster | Harry W Williams |
 | Robert Carson | Hal Clarendon |
 | Ruth Carson | Doris Haslett |
 | Stephany Joy | Veritza Winter |

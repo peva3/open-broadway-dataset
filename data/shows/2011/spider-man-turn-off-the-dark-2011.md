@@ -51,23 +51,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "The Lizard"
-      performer: "Brandon Rubendall"
-      person_id: "12670"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Meeks"
       performer: "Christopher Tierney"
       person_id: "18163"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Carnage"
-      performer: "Collin Baja"
-      person_id: "19372"
       billing: null
       start: null
       end: null
@@ -107,23 +93,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble"
-      performer: "Emmanuel Brown"
-      person_id: "30931"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Aerialist"
       performer: "Erin Elliott"
       person_id: "31375"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Gerald Avery"
-      person_id: "39848"
       billing: null
       start: null
       end: null
@@ -138,13 +110,6 @@ people:
     - character: "Aerialist"
       performer: "Heather Lang"
       person_id: "44868"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Maxie"
-      performer: "Isabel Keating"
-      person_id: "48910"
       billing: null
       start: null
       end: null
@@ -180,13 +145,6 @@ people:
     - character: "Professor Cobwell"
       performer: "Jonathan Schwartz"
       person_id: "59193"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Viper Executive"
-      performer: "Ken Marks"
-      person_id: "63192"
       billing: null
       start: null
       end: null
@@ -233,13 +191,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Marbles"
-      performer: "Laura Beth Wells"
-      person_id: "64858"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Aerialist"
       performer: "Luther Creek"
       person_id: "70246"
@@ -257,13 +208,6 @@ people:
     - character: "Grim Hunter"
       performer: "Mat Devine"
       person_id: "76503"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Flash"
-      performer: "Matt Caplan"
-      person_id: "76557"
       billing: null
       start: null
       end: null
@@ -303,13 +247,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Norman Osborn/The Green Goblin"
-      performer: "Patrick Page"
-      person_id: "87246"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Peter Parker/Spider Man"
       performer: "Reeve Carney"
       person_id: "91962"
@@ -317,23 +254,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Swiss Miss"
-      performer: "Sean Samuels"
-      person_id: "99172"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Miss Arrow"
       performer: "TV Carpio"
       person_id: "102905"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Peter Parker/Spider-Man"
-      performer: "Reeve Carney"
-      person_id: "91962"
       billing: null
       start: null
       end: null
@@ -401,20 +324,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Peter Parker/Spider-Man [at certain performances]"
-      performer: "Matthew James Thomas"
-      person_id: "76717"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Matt Caplan"
-      person_id: "76557"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Unnamed role"
       performer: "Jake Epstein"
       person_id: "51088"
@@ -444,13 +353,6 @@ people:
       end: null
       note: null
     - character: "Unnamed role"
-      performer: "Ken Marks"
-      person_id: "63192"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
       performer: "Dan Sharkey"
       person_id: "20748"
       billing: null
@@ -467,13 +369,6 @@ people:
     - character: "Unnamed role"
       performer: "Timothy Warmen"
       person_id: "105114"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Laura Beth Wells"
-      person_id: "64858"
       billing: null
       start: null
       end: null
@@ -3157,15 +3052,12 @@ No pre-Broadway engagement recorded.
 | Bud; Ensemble; Flash; Gangster | Matt Caplan |
 | Busker | Dwayne Clark |
 | Buttons; Ensemble; Uncle Ben; Viper Executive | Ken Marks |
-| Carnage | Collin Baja |
 | Carnage; Ensemble; Green Goblin Flyer | Collin Baja |
 | Electro; Ensemble | Emmanuel Brown |
 | Emily Osborn; Ensemble; Marbles | Laura Beth Wells |
 | Ensemble | Bethany Moore |
 | Ensemble | Dana Marie Ingraham |
 | Ensemble | Dollar Tan |
-| Ensemble | Emmanuel Brown |
-| Ensemble | Gerald Avery |
 | Ensemble | Jennifer Perry |
 | Ensemble | "ii" Jennifer Perry |
 | Ensemble | Jodi McFadden |
@@ -3184,28 +3076,20 @@ No pre-Broadway engagement recorded.
 | Ensemble; Purse Snatcher; Swiss Miss | Sean Samuels |
 | Ensemble; Swarm | Gerald Avery |
 | Ensemble; The Lizard | Brandon Rubendall |
-| Flash | Matt Caplan |
 | Grim Hunter | Mat Devine |
 | J. Jonah Jameson | Michael Mulheren |
 | Jimmy-6 | Gideon Glick |
-| Marbles | Laura Beth Wells |
 | Mary Jane Watson | Jennifer Damiano |
 | Mary Jane's Father | Jeb Brown |
-| Maxie | Isabel Keating |
 | Meeks | Christopher Tierney |
 | Miss Arrow | TV Carpio |
 | Norman Osborn/Green Goblin | Patrick Page |
-| Norman Osborn/The Green Goblin | Patrick Page |
 | Performer | America Olivo |
 | Performer | Kevin Loomis |
 | Performer | Kyle Post |
 | Peter Parker/Spider Man | Reeve Carney |
 | Peter Parker/Spider-Man | Matthew James Thomas |
-| Peter Parker/Spider-Man | Reeve Carney |
-| Peter Parker/Spider-Man [at certain performances] | Matthew James Thomas |
 | Professor Cobwell | Jonathan Schwartz |
-| Swiss Miss | Sean Samuels |
-| The Lizard | Brandon Rubendall |
 | Unnamed role | Stephen Lee Anderson |
 | Unnamed role | Timothy Warmen |
 | Unnamed role | Christina DeCicco |
@@ -3215,15 +3099,11 @@ No pre-Broadway engagement recorded.
 | Unnamed role | Jason Gotay |
 | Unnamed role | Justin Matthew Sargent |
 | Unnamed role | Katrina Lenk |
-| Unnamed role | Ken Marks |
-| Unnamed role | Laura Beth Wells |
-| Unnamed role | Matt Caplan |
 | Unnamed role | Natalie Mendoza |
 | Unnamed role | Rebecca Faulkenberry |
 | Unnamed role | Robert Cuccioli |
 | Unnamed role | Emily Shoolin |
 | Unnamed role | Matt Wilkas |
-| Viper Executive | Ken Marks |
 
 Roles are alphabetical; the source does not preserve billing order.
 

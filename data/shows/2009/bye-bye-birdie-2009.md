@@ -38,13 +38,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Fan Club Girl"
-      performer: "Allison Strong"
-      person_id: "3886"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Performer"
       performer: "Bethany Ann Tesarck"
       person_id: "10355"
@@ -73,13 +66,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Teenager"
-      performer: "Catherine Blades"
-      person_id: "15313"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Parent/Reporter"
       performer: "Colleen Fitzpatrick"
       person_id: "19355"
@@ -87,37 +73,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Teenager"
-      performer: "Daniel Quadrino"
-      person_id: "21043"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Parent/Reporter"
-      performer: "David McDonald"
-      person_id: "22051"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Teenager"
-      performer: "Deanna Cipolla"
-      person_id: "22610"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Mrs. MacAfee"
       performer: "Dee Hoty"
       person_id: "22768"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Teenager"
-      performer: "Emma Rowley"
-      person_id: "30897"
       billing: null
       start: null
       end: null
@@ -150,20 +108,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Teenager"
-      performer: "Jess LeProtto"
-      person_id: "55081"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Teenager"
-      performer: "Jillian Mueller"
-      person_id: "55427"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Charles F. Maude"
       performer: "Jim Walton"
       person_id: "55585"
@@ -174,34 +118,6 @@ people:
     - character: "Albert Peterson"
       performer: "John Stamos"
       person_id: "58592"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Bar Quartet"
-      performer: "John Treacy Egan"
-      person_id: "58692"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Fan Club Girl"
-      performer: "Julia Knitel"
-      person_id: "60979"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "TV Quartet"
-      performer: "Kevin Shotwell"
-      person_id: "63717"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Hugo Peabody"
-      performer: "Matt Doyle"
-      person_id: "76572"
       billing: null
       start: null
       end: null
@@ -234,23 +150,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Mrs. Edna Garfein"
-      performer: "Patty Goble"
-      person_id: "87390"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Teenager"
       performer: "Paul Pilcz"
       person_id: "87909"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Gloria Rasputin"
-      performer: "Paula Leggett Chase"
-      person_id: "88150"
       billing: null
       start: null
       end: null
@@ -265,13 +167,6 @@ people:
     - character: "Performer"
       performer: "Robert Hager"
       person_id: "94197"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Mrs. Merkle"
-      performer: "Suzanne Grodner"
-      person_id: "102339"
       billing: null
       start: null
       end: null
@@ -354,13 +249,6 @@ people:
       end: null
       note: null
     - character: "Parent; Reporter"
-      performer: "Colleen Fitzpatrick"
-      person_id: "19355"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Parent; Reporter"
       performer: "Todd Gearhart"
       person_id: "105225"
       billing: null
@@ -377,13 +265,6 @@ people:
     - character: "Mrs. Merkle; Parent; Reporter"
       performer: "Suzanne Grodner"
       person_id: "102339"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Parent; Reporter"
-      performer: "Natalie Hill"
-      person_id: "83819"
       billing: null
       start: null
       end: null
@@ -1333,7 +1214,6 @@ No pre-Broadway engagement recorded.
 | Albert Peterson | Todd Gearhart |
 | Albert Peterson | John Stamos |
 | Bar Quartet | Tim Shew |
-| Bar Quartet | John Treacy Egan |
 | Bar Quartet; Mayor Garfein; Parent; Reporter | Timothy Shew |
 | Bar Quartet; Parent; Reporter | JC Montgomery |
 | Bar Quartet; Parent; Reporter | John Treacy Egan |
@@ -1342,34 +1222,25 @@ No pre-Broadway engagement recorded.
 | Charles Maude | Jim Walton |
 | Conrad Birdie | Nolan Gerard Funk |
 | Ed Sullivan | Will Jordan |
-| Fan Club Girl | Allison Strong |
-| Fan Club Girl | Julia Knitel |
 | Fan Club Girl; Teenager | Catherine Blades |
 | Fan Club Girl; Teenager | Deanna Cipolla |
 | Fan Club Girl; Teenager | Emma Rowley |
 | Fan Club Girl; Teenager | Allison Strong |
 | Fan Club Girl; Teenager | Jillian Mueller |
 | Fan Club Girl; Teenager | Julia Knitel |
-| Gloria Rasputin | Paula Leggett Chase |
 | Gloria Rasputin; Parent; Reporter | Paula Leggett Chase |
 | Harry MacAfee | Bill Irwin |
-| Hugo Peabody | Matt Doyle |
 | Hugo Peabody; TV Quartet | Matt Doyle |
 | Kim MacAfee | Allie Trimm |
 | Mae Peterson | Jayne Houdyshell |
-| Mrs. Edna Garfein | Patty Goble |
 | Mrs. Edna Garfein; Parent; Reporter | Patty Goble |
 | Mrs. MacAfee | Dee Hoty |
-| Mrs. Merkle | Suzanne Grodner |
 | Mrs. Merkle; Parent; Reporter | Suzanne Grodner |
 | Parent/Reporter | Todd Gearheart |
 | Parent/Reporter | Colleen Fitzpatrick |
-| Parent/Reporter | David McDonald |
 | Parent/Reporter | J C Montgomery |
 | Parent/Reporter | Natalie Hill |
 | Parent; Reporter | Todd Gearhart |
-| Parent; Reporter | Colleen Fitzpatrick |
-| Parent; Reporter | Natalie Hill |
 | Performer | Bethany Ann Tesarck |
 | Performer | Branch Woodman |
 | Performer | Nina Hennessey |
@@ -1378,15 +1249,8 @@ No pre-Broadway engagement recorded.
 | Randolph MacAfee | Neil McCaffrey |
 | Randolph MacAfee | Jake Evan Schwencke |
 | Rose Alvarez | Gina Gershon |
-| Teenager | Catherine Blades |
-| Teenager | Daniel Quadrino |
-| Teenager | Deanna Cipolla |
-| Teenager | Emma Rowley |
-| Teenager | Jess LeProtto |
-| Teenager | Jillian Mueller |
 | Teenager | Paul Pilcz |
 | Teenager | Riley Costello |
-| TV Quartet | Kevin Shotwell |
 | TV Quartet; Teenager | Daniel Quadrino |
 | TV Quartet; Teenager | Jess LeProtto |
 | TV Quartet; Teenager | Kevin Shotwell |

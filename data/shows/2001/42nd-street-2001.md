@@ -37,13 +37,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Thug"
-      performer: "Allen Fitzpatrick"
-      person_id: "3761"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Partial Swing"
       performer: "Becky Berstler"
       person_id: "8973"
@@ -65,23 +58,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Waiter"
-      performer: "Brad Aspel"
-      person_id: "12557"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Performer"
       performer: "Brian J Marcum"
       person_id: "12879"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Phyllis"
-      performer: "Catherine Wreford"
-      person_id: "15487"
       billing: null
       start: null
       end: null
@@ -254,13 +233,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Lorraine"
-      performer: "Megan Sikora"
-      person_id: "77974"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Performer"
       performer: "Melissa Giattino"
       person_id: "78100"
@@ -324,13 +296,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Waiter"
-      performer: "Mike Warshaw"
-      person_id: "79654"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Annie"
       performer: "Mylinda Hull"
       person_id: "83108"
@@ -355,13 +320,6 @@ people:
     - character: "Pat Denning"
       performer: "Richard Muenz"
       person_id: "92996"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Waiter"
-      performer: "Shonn Wiley"
-      person_id: "99991"
       billing: null
       start: null
       end: null
@@ -444,13 +402,6 @@ people:
       end: null
       note: null
     - character: "Unnamed role"
-      performer: "Kate Levering"
-      person_id: "62070"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
       performer: "Meredith Patterson"
       person_id: "78240"
       billing: null
@@ -493,22 +444,8 @@ people:
       end: null
       note: null
     - character: "Unnamed role"
-      performer: "Jonathan Freeman"
-      person_id: "59132"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
       performer: "Joel Newsome"
       person_id: "pbp-joelnewsome"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Brad Aspel"
-      person_id: "12557"
       billing: null
       start: null
       end: null
@@ -3390,7 +3327,6 @@ No pre-Broadway engagement recorded.
 | Ensemble; Waiter | Mike Warshaw |
 | Ensemble; Waiter | Shonn Wiley |
 | Julian Marsh | Michael Cumpsty |
-| Lorraine | Megan Sikora |
 | Maggie Jones | Beth Leavel |
 | Maggie Jones | Mary Testa |
 | Oscar | Billy Stritch |
@@ -3404,17 +3340,12 @@ No pre-Broadway engagement recorded.
 | Performer | Luke Walrath |
 | Performer | Melissa Giattino |
 | Performer | Renée Feder |
-| Phyllis | Catherine Wreford |
-| Thug | Allen Fitzpatrick |
 | Unnamed role | Beth Leavel |
 | Unnamed role | Tom Wopat |
 | Unnamed role | Blair Ross |
 | Unnamed role | Bob Walton |
-| Unnamed role | Brad Aspel |
 | Unnamed role | Frank Root |
-| Unnamed role | Jonathan Freeman |
 | Unnamed role | Karen Murphy |
-| Unnamed role | Kate Levering |
 | Unnamed role | Lena Hall |
 | Unnamed role | Meredith Patterson |
 | Unnamed role | Michael Dantuono |
@@ -3430,9 +3361,6 @@ No pre-Broadway engagement recorded.
 | Unnamed role | Greg Beck |
 | Unnamed role | Joel Newsome |
 | Unnamed role | Steve Luker |
-| Waiter | Brad Aspel |
-| Waiter | Mike Warshaw |
-| Waiter | Shonn Wiley |
 
 Roles are alphabetical; the source does not preserve billing order.
 

@@ -37,23 +37,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Newsgirl"
-      performer: "Amelia Marshall"
-      person_id: "4266"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Mrs. Annie Yeamons"
       performer: "Armelia McQueen"
       person_id: "6657"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Elsie Fay"
-      performer: "Barbara Moroz"
-      person_id: "8332"
       billing: null
       start: null
       end: null
@@ -65,27 +51,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Alfred J. Dugan"
-      performer: "Christopher Wells"
-      person_id: "18173"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Uncle Albert"
-      performer: "Clent Bowers"
-      person_id: "18983"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Billy Gross"
-      performer: "Cleve Asbury"
-      person_id: "19007"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Edward Harrigan"
       performer: "Harry Groener"
       person_id: "44009"
@@ -93,30 +58,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Newspaperman"
-      performer: "Kenston Ames"
-      person_id: "63517"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "William Gill"
-      performer: "Mark Fotopoulos"
-      person_id: "74632"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Tony Hart"
       performer: "Mark Hamill"
       person_id: "74648"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Nurse"
-      performer: "Merilee Magnuson"
-      person_id: "78254"
       billing: null
       start: null
       end: null
@@ -131,13 +75,6 @@ people:
     - character: "Martin Hanley"
       performer: "Oliver Woodall"
       person_id: "86003"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ada Lewis"
-      performer: "Roxie Lucas"
-      person_id: "96470"
       billing: null
       start: null
       end: null
@@ -728,32 +665,23 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| Ada Lewis | Roxie Lucas |
 | Ada Lewis; Eleanor | Roxie Lucas |
 | Adelaide Harrigan; Lily Fay; Nurse | Merilee Magnuson |
-| Alfred J. Dugan | Christopher Wells |
 | Alfred J. Dugan; Doctor; Harry Mack; Judge Hilton | Christopher Wells |
 | Andrew LeCouvrier; Captain; Johnny Wild; Judge; Stetson; William Gill | Mark Fotopoulos |
 | Annie Braham Harrigan | Tudi Roche |
 | Archie White; Felix Barker; Sam Nichols; Uncle Albert | Clent Bowers |
 | Belle; Elsie Fay; The Colonel's Wife | Barbara Moroz |
-| Billy Gross | Cleve Asbury |
 | Billy Gross; Nat Goodwin; Old Colonel | Cleve Asbury |
 | Chester Fox; Newsboy; Newspaperman; Photographer | Kenston Ames |
 | Edward Harrigan | Harry Groener |
-| Elsie Fay | Barbara Moroz |
 | Gerta Granville | Christine Ebersole |
 | Jennie Yeamons; Newsgirl | Amelia Marshall |
 | Martin Hanley | Oliver Woodall |
 | Mrs. Annie Yeamons | Armelia McQueen |
-| Newsgirl | Amelia Marshall |
-| Newspaperman | Kenston Ames |
-| Nurse | Merilee Magnuson |
 | Performer | Alison Mann |
 | Performer | Michael Gorman |
 | Tony Hart | Mark Hamill |
-| Uncle Albert | Clent Bowers |
-| William Gill | Mark Fotopoulos |
 
 Roles are alphabetical; the source does not preserve billing order.
 

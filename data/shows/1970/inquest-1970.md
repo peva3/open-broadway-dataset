@@ -30,76 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Performer"
-      performer: "Abe Vigoda"
-      person_id: "576"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Anne Jackson"
-      person_id: "5840"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Charles Kindl"
-      person_id: "16567"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "David Clarke"
-      person_id: "21619"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Edwin Bordo"
-      person_id: "28438"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "George Grizzard"
-      person_id: "38820"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Hildy Brooks"
-      person_id: "47056"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Jack Hollander"
-      person_id: "50337"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "James Whitmore"
-      person_id: "52296"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Phil Leeds"
-      person_id: "89594"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Irving Saypol"
       performer: "Mason Adams"
       person_id: "76425"
@@ -474,16 +404,6 @@ No pre-Broadway engagement recorded.
 | Judge Kaufman | Michael Lipton |
 | Julius Rosenberg | George Grizzard |
 | Man in the Street; Reporter | Charles Kindl |
-| Performer | Charles Kindl |
-| Performer | David Clarke |
-| Performer | Edwin Bordo |
-| Performer | George Grizzard |
-| Performer | Hildy Brooks |
-| Performer | Jack Hollander |
-| Performer | James Whitmore |
-| Performer | Abe Vigoda |
-| Performer | Anne Jackson |
-| Performer | Phil Leeds |
 | Roy Cohn | Mike Bursten |
 | Ruth Greenglass | Hildy Brooks |
 | Tessie Greenglass | Sylvie Straus |

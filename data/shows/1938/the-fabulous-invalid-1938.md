@@ -135,13 +135,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ethel Barrymore"
-      performer: "Dora Sayers"
-      person_id: "24550"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Paula Kingsley"
       performer: "Doris Dalton"
       person_id: "24646"
@@ -775,7 +768,6 @@ No pre-Broadway engagement recorded.
 | Ensemble | Robert Regent |
 | Ensemble | Roy Johnson |
 | Ensemble | Ruth Strome |
-| Ethel Barrymore | Dora Sayers |
 | Ethel Barrymore; Eva Le Galilienne | Dora Sayers |
 | George Haskell | William E Blake |
 | Goldie | Ruth Clayton |

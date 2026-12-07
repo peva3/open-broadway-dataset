@@ -44,13 +44,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Wakdemar"
-      performer: "Bernie Sager"
-      person_id: "9795"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble"
       performer: "Bert Melrose"
       person_id: "9895"
@@ -73,22 +66,8 @@ people:
       end: null
       note: null
     - character: "Performer"
-      performer: "Charlotte Woodruff"
-      person_id: "17400"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
       performer: "Dene Dickens"
       person_id: "22922"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Detmar Poppen"
-      person_id: "23193"
       billing: null
       start: null
       end: null
@@ -103,13 +82,6 @@ people:
     - character: "Ensemble"
       performer: "Dorothy Wadleigh"
       person_id: "25462"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Second Detective"
-      performer: "Edward Taylor"
-      person_id: "28335"
       billing: null
       start: null
       end: null
@@ -178,13 +150,6 @@ people:
       end: null
       note: null
     - character: "Ensemble"
-      performer: "Francesco Yannelli"
-      person_id: "34928"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
       performer: "George Koenig"
       person_id: "38975"
       billing: null
@@ -194,13 +159,6 @@ people:
     - character: "Ensemble"
       performer: "George Plummer"
       person_id: "39254"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Harry Hermsden"
-      person_id: "44045"
       billing: null
       start: null
       end: null
@@ -227,22 +185,8 @@ people:
       end: null
       note: null
     - character: "Ensemble"
-      performer: "Hobson Young"
-      person_id: "47107"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
       performer: "Ione Haals"
       person_id: "48332"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "James Carwin"
-      person_id: "51322"
       billing: null
       start: null
       end: null
@@ -303,23 +247,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Performer"
-      performer: "Roy Cropper"
-      person_id: "96504"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble"
       performer: "Sally Galbreaith"
       person_id: "97921"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Musette"
-      performer: "Tessa Kosta"
-      person_id: "103603"
       billing: null
       start: null
       end: null
@@ -334,13 +264,6 @@ people:
     - character: "Ensemble"
       performer: "William Burbank"
       person_id: "110313"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "William J McCarthy"
-      person_id: "110924"
       billing: null
       start: null
       end: null
@@ -598,13 +521,11 @@ No pre-Broadway engagement recorded.
 | Ensemble | Florine Lacluyze |
 | Ensemble | Frances Baviello |
 | Ensemble | Frances Moore |
-| Ensemble | Francesco Yannelli |
 | Ensemble | George Koenig |
 | Ensemble | George Plummer |
 | Ensemble | Harry Knabenshue |
 | Ensemble | Helen Etheridge |
 | Ensemble | Helen Rae |
-| Ensemble | Hobson Young |
 | Ensemble | Ione Haals |
 | Ensemble | Lillian Wallace |
 | Ensemble | Lisette Braddock |
@@ -625,19 +546,10 @@ No pre-Broadway engagement recorded.
 | General Korbay | Leslie McLeod |
 | Irma; Lieutenant Fedor; Musette | Tessa Kosta |
 | Mlle. Pompom | Charlotte Woodruff |
-| Musette | Tessa Kosta |
-| Performer | William J McCarthy |
-| Performer | Charlotte Woodruff |
 | Performer | Dene Dickens |
-| Performer | Detmar Poppen |
 | Performer | Amy Alexander |
-| Performer | Harry Hermsden |
-| Performer | James Carwin |
-| Performer | Roy Cropper |
 | Sandor | Charles E Galagher |
-| Second Detective | Edward Taylor |
 | Vaninka | Dean Dickens |
-| Wakdemar | Bernie Sager |
 
 Roles are alphabetical; the source does not preserve billing order.
 

@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Young Seyward"
-      performer: "Ben Carpenter"
-      person_id: "9154"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Angus"
       performer: "Bill Nash"
       person_id: "11221"
@@ -44,44 +37,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Duncan"
-      performer: "Byron Jennings"
-      person_id: "13638"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Old Seyward"
-      performer: "Christopher Knott"
-      person_id: "18104"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Seton"
-      performer: "Christopher Patrick Nolan"
-      person_id: "18130"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Fleance"
-      performer: "Emmett White"
-      person_id: "30970"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Macduff's Daughter"
       performer: "Gabrielle Piacentile"
       person_id: "37468"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Macduff's Son"
-      performer: "Henry Hodges"
-      person_id: "46185"
       billing: null
       start: null
       end: null
@@ -149,13 +107,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Gentlewoman"
-      performer: "Polly Frame"
-      person_id: "90287"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Lady Macduff"
       performer: "Rachel Ticotin"
       person_id: "90881"
@@ -187,13 +138,6 @@ people:
     - character: "Ross"
       performer: "Tim Treloar"
       person_id: "105005"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Lady Macbeth's Servant"
-      performer: "Oliver Birch"
-      person_id: "85947"
       billing: null
       start: null
       end: null
@@ -243,13 +187,6 @@ people:
     - character: "Seton, a Porter"
       performer: "Christopher Patrick Nolan"
       person_id: "18130"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Macduff's Son [at certain performances]"
-      performer: "Jacob Rosenbaum"
-      person_id: "50897"
       billing: null
       start: null
       end: null
@@ -860,34 +797,25 @@ No pre-Broadway engagement recorded.
 | Banquo | Martin Turner |
 | Bloody Sergeant; First Murderer | Hywel John |
 | Donalbain; Young Seyward | Ben Carpenter |
-| Duncan | Byron Jennings |
-| Fleance | Emmett White |
-| Gentlewoman | Polly Frame |
 | Gentlewoman; Witch | Polly Frame |
 | Lady Macbeth | Kate Fleetwood |
 | Lady Macbeth's servant | Oliver Birch |
-| Lady Macbeth's Servant | Oliver Birch |
 | Lady Macduff | Rachel Ticotin |
 | Lennox | Mark Rawlings |
 | Macbeth | Patrick Stewart |
 | Macduff | Michael Feast |
 | Macduff's Daughter | Gabrielle Piacentile |
 | Macduff's Daughter | Phoebe Keeling VanDusen |
-| Macduff's Son | Henry Hodges |
 | Macduff's Son | Jacob Rosenbaum |
-| Macduff's Son [at certain performances] | Jacob Rosenbaum |
 | Macduff's Son, Fleance [Alternate] | Emmett White |
 | Macduff's Son, Fleance [Alternate] | Henry Hodges |
 | Malcolm | Scott Handy |
 | Murderer | Hywel John |
 | Murderer; Old Seyward | Christopher Knott |
-| Old Seyward | Christopher Knott |
 | Ross | Tim Treloar |
-| Seton | Christopher Patrick Nolan |
 | Seton, a Porter | Christopher Patrick Nolan |
 | Witch | Sophie Hunter |
 | Witch | Niamh McGrady |
-| Young Seyward | Ben Carpenter |
 
 Roles are alphabetical; the source does not preserve billing order.
 

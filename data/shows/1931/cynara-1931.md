@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Mr. Boot"
-      performer: "A P Kaye"
-      person_id: "302"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Doris Lea"
       performer: "Adrianne Allen"
       person_id: "1192"
@@ -61,20 +54,6 @@ people:
     - character: "Olive Day"
       performer: "Edna Bennett"
       person_id: "27379"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Mrs. Mott"
-      performer: "Gladys Bell"
-      person_id: "40720"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Rev. Harold Dringer"
-      performer: "Hannam Clark"
-      person_id: "43083"
       billing: null
       start: null
       end: null
@@ -135,13 +114,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Mrs. Day"
-      performer: "Mary Scott Seton"
-      person_id: "76245"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Polly"
       performer: "Mary Williamson"
       person_id: "76341"
@@ -159,13 +131,6 @@ people:
     - character: "Sergeant of Police"
       performer: "Paul Hanson"
       person_id: "87669"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Waiter"
-      performer: "Peter Barbier"
-      person_id: "89009"
       billing: null
       start: null
       end: null
@@ -396,19 +361,14 @@ No pre-Broadway engagement recorded.
 | Merton; Miss Dringer; Mrs. Mott | Gladys Bell |
 | Mildred Miles | Mary Newham Davis |
 | Miss Trix | Shirley Gale |
-| Mr. Boot | A P Kaye |
 | Mr. Boot; Coroner | A P Kaye |
 | Mr. Caraway | Thomas Bate |
 | Mr. Small | Mario Majeroni |
-| Mrs. Day | Mary Scott Seton |
 | Mrs. Day; Juryman | Mary Scott Seton |
-| Mrs. Mott | Gladys Bell |
 | Olive Day | Edna Bennett |
 | Polly | Mary Williamson |
-| Rev. Harold Dringer | Hannam Clark |
 | Rev. Harold Dringer; Foreman of the Jury | Hannam Clark |
 | Sergeant of Police | Paul Hanson |
-| Waiter | Peter Barbier |
 
 Roles are alphabetical; the source does not preserve billing order.
 

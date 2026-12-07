@@ -101,27 +101,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Thurio"
-      performer: "Frank O'Brien"
-      person_id: "35815"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Antonio"
-      performer: "Frederic Warriner"
-      person_id: "36842"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Citizen of Verona & Milan"
-      performer: "Georgyn Geetlein"
-      person_id: "39842"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Citizen of Verona & Milan"
       performer: "Jane Jaffe"
       person_id: "52630"
@@ -153,13 +132,6 @@ people:
     - character: "Speed"
       performer: "Jose Perez"
       person_id: "59318"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Citizen of Verona & Milan"
-      performer: "Kenneth Lowry"
-      person_id: "63393"
       billing: null
       start: null
       end: null
@@ -241,20 +213,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Milkmaid"
-      performer: "Sheila Gibbs"
-      person_id: "99628"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Citizen of Verona and Milan"
-      performer: "Signa Joy"
-      person_id: "100219"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Citizen of Verona and Milan"
       performer: "Stockard Channing"
       person_id: "101777"
@@ -311,34 +269,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Citizen of Verona and Milan"
-      performer: "Loretta Abbott"
-      person_id: "68579"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Citizen of Verona and Milan"
-      performer: "Paul DeJohn"
-      person_id: "87548"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Citizen of Verona and Milan"
-      performer: "Nancy Denning"
-      person_id: "83459"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Citizen of Verona and Milan"
-      performer: "Arthur Erickson"
-      person_id: "6982"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Citizen of Verona and Milan; Vissi D'Amore"
       performer: "Georgyn Geetlein"
       person_id: "39842"
@@ -349,20 +279,6 @@ people:
     - character: "Citizen of Verona and Milan; Member of Quartet; Milkmaid"
       performer: "Sheila Gibbs"
       person_id: "99628"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Citizen of Verona and Milan"
-      performer: "Edward Henkel"
-      person_id: "27966"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Citizen of Verona and Milan"
-      performer: "Jane Jaffe"
-      person_id: "52630"
       billing: null
       start: null
       end: null
@@ -398,13 +314,6 @@ people:
     - character: "Crab"
       performer: "Phineas"
       person_id: "pbp-phineas"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Citizen of Verona and Milan"
-      performer: "Madeleine Swift"
-      person_id: "71279"
       billing: null
       start: null
       end: null
@@ -1341,32 +1250,21 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| Antonio | Frederic Warriner |
 | Antonio | Phil Leeds |
 | Antonio; Tavern Host | Frederic Warriner |
 | Citizen of Verona & Milan | Edward Henkel |
-| Citizen of Verona & Milan | Georgyn Geetlein |
 | Citizen of Verona & Milan | Jane Jaffe |
-| Citizen of Verona & Milan | Kenneth Lowry |
 | Citizen of Verona & Milan | Loretta Abbott |
 | Citizen of Verona & Milan | Arthur Erickson |
 | Citizen of Verona & Milan | Madeleine Swift |
 | Citizen of Verona & Milan | Nancy Denning |
 | Citizen of Verona & Milan | Paul DeJohn |
-| Citizen of Verona and Milan | Signa Joy |
 | Citizen of Verona and Milan | Stockard Channing |
 | Citizen of Verona and Milan | Christopher Alden |
 | Citizen of Verona and Milan | Albert Insinnia |
 | Citizen of Verona and Milan | Douglas Brickhouse |
-| Citizen of Verona and Milan | Edward Henkel |
-| Citizen of Verona and Milan | Jane Jaffe |
 | Citizen of Verona and Milan | Jeff Goldblum |
-| Citizen of Verona and Milan | Loretta Abbott |
-| Citizen of Verona and Milan | Arthur Erickson |
-| Citizen of Verona and Milan | Madeleine Swift |
-| Citizen of Verona and Milan | Nancy Denning |
 | Citizen of Verona and Milan | Otis Sallid |
-| Citizen of Verona and Milan | Paul DeJohn |
 | Citizen of Verona and Milan | Richard De Russo |
 | Citizen of Verona and Milan | Roger Briant |
 | Citizen of Verona and Milan; Member of Quartet | Signa Joy |
@@ -1382,12 +1280,10 @@ No pre-Broadway engagement recorded.
 | Launce | John Bottoms |
 | Lucetta | Alix Elias |
 | Member of Quartet | La La Brooks |
-| Milkmaid | Sheila Gibbs |
 | Proteus | Raul Julia |
 | Silvia | Jonelle Allen |
 | Speed | Jose Perez |
 | Sylvia | Jonelle Allen |
-| Thurio | Frank O'Brien |
 | Thurio; Vissi D'Amore | Frank O'Brien |
 | Unnamed role | Chris Sarandon |
 | Unnamed role | Hattie Winston |

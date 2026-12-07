@@ -37,13 +37,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Penelope Sycamore"
-      performer: "Anita Dangler"
-      person_id: "5098"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Olga"
       performer: "Anne Francine"
       person_id: "5820"
@@ -86,13 +79,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Martin Vanderhof"
-      performer: "Donald Moffat"
-      person_id: "24336"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Boris Kolenkhov"
       performer: "Ellis Rabb"
       person_id: "30110"
@@ -100,30 +86,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ed Carmichael"
-      performer: "George Pentecost"
-      person_id: "39236"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Mr. Kirby"
-      performer: "Gordon Gould"
-      person_id: "41282"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Gay Wellington"
       performer: "Gwyda DonHowe"
       person_id: "42465"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Paul Sycamore"
-      performer: "James Greene"
-      person_id: "51580"
       billing: null
       start: null
       end: null
@@ -138,20 +103,6 @@ people:
     - character: "Essie"
       performer: "Jennifer Harmon"
       person_id: "54538"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Wilbur C. Henderson"
-      performer: "Joel Stuart"
-      person_id: "56621"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Martin Vanderhof"
-      performer: "Joseph Bird"
-      person_id: "59426"
       billing: null
       start: null
       end: null
@@ -198,20 +149,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Gay Wellington"
-      performer: "Olivia Cole"
-      person_id: "86013"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Alice Sycamore"
-      performer: "Patricia Conolly"
-      person_id: "86953"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Rheba"
       performer: "Paulette Waters"
       person_id: "88211"
@@ -254,13 +191,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "G-Man [Alternate]"
-      performer: "Dan Bly"
-      person_id: "20601"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Gay Wellington [Alternate]; Rheba [Alternate]"
       performer: "Olivia Cole"
       person_id: "86013"
@@ -271,13 +201,6 @@ people:
     - character: "Alice Sycamore [Alternate]; Essie [Alternate]; Gay Wellington [Alternate]"
       performer: "Patricia Conolly"
       person_id: "86953"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Tony Kirby [Alternate]"
-      performer: "Clayton Corzatte"
-      person_id: "18929"
       billing: null
       start: null
       end: null
@@ -303,34 +226,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Essie [Alternate]"
-      performer: "Jennifer Harmon"
-      person_id: "54538"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "G-Man [Alternate]"
-      performer: "Nikos Kafkalis"
-      person_id: "84878"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "G-Man [Alternate]"
-      performer: "Michael Alan MacDonald"
-      person_id: "78408"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Boris Kolenkhov [Alternate]"
-      performer: "Nicholas Martin"
-      person_id: "84592"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Martin Vanderhof (Grandpa)"
       performer: "Donald Moffat"
       person_id: "24336"
@@ -345,23 +240,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "G-Man [Alternate]"
-      performer: "Stephen Peters"
-      person_id: "101367"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Essie"
       performer: "Christina Pickles"
       person_id: "17872"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Boris Kolenkhov [Alternate]"
-      performer: "Ellis Rabb"
-      person_id: "30110"
       billing: null
       start: null
       end: null
@@ -814,22 +695,17 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| Alice Sycamore | Patricia Conolly |
 | Alice Sycamore | Rosemary Harris |
 | Alice Sycamore [Alternate]; Essie [Alternate]; Gay Wellington [Alternate] | Patricia Conolly |
 | Boris Kolenkhov | Ellis Rabb |
 | Boris Kolenkhov | Keene Curtis |
 | Boris Kolenkhov | Nicholas Martin |
-| Boris Kolenkhov [Alternate] | Ellis Rabb |
-| Boris Kolenkhov [Alternate] | Nicholas Martin |
 | Donald | Nat Simmons |
-| Ed Carmichael | George Pentecost |
 | Ed Carmichael [Alternate]; G-Man; Wilbur C. Henderson [Alternate] | George Pentecost |
 | Ed Carmichael; Mr. Kirby; Mr. Kirby [Alternate] | Gordon Gould |
 | Essie | Christina Pickles |
 | Essie | Christine Pickles |
 | Essie | Jennifer Harmon |
-| Essie [Alternate] | Jennifer Harmon |
 | G-Man | Stephen Peters |
 | G-Man | Alan Fudge |
 | G-Man | Chuck Daniel |
@@ -838,34 +714,22 @@ No pre-Broadway engagement recorded.
 | G-Man | Michael Alan MacDonald |
 | G-Man | Nikos Kafkalis |
 | G-Man | Robert Moss |
-| G-Man [Alternate] | Stephen Peters |
-| G-Man [Alternate] | Dan Bly |
-| G-Man [Alternate] | Michael Alan MacDonald |
-| G-Man [Alternate] | Nikos Kafkalis |
 | G-Man [Alternate]; Wilbur C. Henderson [Alternate] | Joel Stuart |
 | Gay Wellington | Gwyda DonHowe |
-| Gay Wellington | Olivia Cole |
 | Gay Wellington [Alternate]; Olga [Alternate]; Penelope Sycamore [Alternate] | Anita Dangler |
 | Gay Wellington [Alternate]; Rheba [Alternate] | Olivia Cole |
-| Martin Vanderhof | Donald Moffat |
-| Martin Vanderhof | Joseph Bird |
 | Martin Vanderhof (Grandpa) | Donald Moffat |
 | Martin Vanderhof (Grandpa) [Alternate]; Mr. DePinna | Joseph Bird |
 | Mr. DePinna; Mr. DePinna [Alternate]; Paul Sycamore; Paul Sycamore [Alternate]; Wilbur C. Henderson | James Greene |
-| Mr. Kirby | Gordon Gould |
 | Mr. Kirby | Richard Woods |
 | Mrs. Kirby | Betty Miller |
 | Olga | Claribel Baird |
 | Olga | Anne Francine |
 | Paul Sycamore | Sydney Walker |
-| Paul Sycamore | James Greene |
 | Penelope Sycamore | Dee Victor |
-| Penelope Sycamore | Anita Dangler |
 | Rheba | Paulette Waters |
 | Tony Kirby | Clayton Corzatte |
 | Tony Kirby | Marco St John |
-| Tony Kirby [Alternate] | Clayton Corzatte |
-| Wilbur C. Henderson | Joel Stuart |
 
 Roles are alphabetical; the source does not preserve billing order.
 

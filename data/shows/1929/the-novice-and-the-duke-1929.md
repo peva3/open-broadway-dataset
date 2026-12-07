@@ -121,13 +121,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Francisca"
-      performer: "Thais Lawton"
-      person_id: "103640"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Froth"
       performer: "Wynn Young"
       person_id: "112167"
@@ -265,7 +258,6 @@ No pre-Broadway engagement recorded.
 | Claudio | Leonard Mudie |
 | Elbow | James S Barrett |
 | Escalus | Maurice Cass |
-| Francisca | Thais Lawton |
 | Francisca; Mistress Overdone | Thais Lawton |
 | Friar Peter | George Coulouris |
 | Froth | Wynn Young |

@@ -58,13 +58,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Albany"
-      performer: "Jerome Collamore"
-      person_id: "54788"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Gloucester"
       performer: "Leslie Barrett"
       person_id: "66651"
@@ -110,13 +103,6 @@ people:
     - character: "Her Ladyship"
       performer: "Rachel Gurney"
       person_id: "90842"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Knight 2"
-      performer: "Richard Frank"
-      person_id: "92730"
       billing: null
       start: null
       end: null
@@ -655,7 +641,6 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| Albany | Jerome Collamore |
 | Albany; Knight 1 | Jerome Collamore |
 | Electrician | Geoff Garland |
 | Gentleman; Knight 2 | Richard Frank |
@@ -665,7 +650,6 @@ No pre-Broadway engagement recorded.
 | Irene | Lisabeth Bartlett |
 | Irene | Michelle Seyler |
 | Kent | Jeffrey Alan Chandler |
-| Knight 2 | Richard Frank |
 | Madge | Marge Redmond |
 | Norman | Tom Courtenay |
 | Oxenby | Don McAllen Leslie |

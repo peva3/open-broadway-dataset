@@ -44,13 +44,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "A Page, Maudelyn"
-      performer: "Andrew Cruickshank"
-      person_id: "4680"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Lord Derby's Page"
       performer: "Charles Bellin"
       person_id: "15966"
@@ -117,13 +110,6 @@ people:
     - character: "Duke of Gloucester"
       performer: "Hugh Buckler"
       person_id: "47641"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "First Page"
-      performer: "Jack Benwell"
-      person_id: "50076"
       billing: null
       start: null
       end: null
@@ -349,7 +335,6 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| A Page, Maudelyn | Andrew Cruickshank |
 | A Page, Maudelyn; John Maudelyn | Andrew Cruickshank |
 | A Waiting Woman | Virginia Pierce |
 | Agnes Launcekron | Elizabeth Cerf |
@@ -361,7 +346,6 @@ No pre-Broadway engagement recorded.
 | Duke of York | Alexander Frank |
 | Earl of Arundel | Montagu Love |
 | Edward | Michael Pearman |
-| First Page | Jack Benwell |
 | Henry | Henry Mollison |
 | Lord Derby's Page | Charles Bellin |
 | Mary Bohun | Olive Reeves Smith |

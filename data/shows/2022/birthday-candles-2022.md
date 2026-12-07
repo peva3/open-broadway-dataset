@@ -86,27 +86,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Joan; Alex; Beth"
-      performer: "Crystal Finn"
-      person_id: "20076"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Alice; Madeline; Ernie"
-      performer: "Susannah Flood"
-      person_id: "102237"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Billy; John"
-      performer: "Christopher Livingston"
-      person_id: "18108"
-      billing: null
-      start: null
-      end: null
-      note: null
   understudies:
     - character: "Ernestine"
       performer: "Kate Hampton"
@@ -519,13 +498,10 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Alice/Madeline/Ernie | Susannah Flood |
-| Alice; Madeline; Ernie | Susannah Flood |
 | Billy/John | Christopher Livingston |
-| Billy; John | Christopher Livingston |
 | Ernestine | Debra Messing |
 | Ernestine Ashworth | Debra Messing |
 | Joan/Alex/Beth | Crystal Finn |
-| Joan; Alex; Beth | Crystal Finn |
 | Kenneth | Enrico Colantoni |
 | Matt | Andre Braugher |
 | Matt; William | John Earl Jelks |

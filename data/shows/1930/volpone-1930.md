@@ -219,13 +219,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Singer"
-      performer: "Vincent Sherman"
-      person_id: "107470"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Sbirri"
       performer: "Walter Coy"
       person_id: "108994"
@@ -421,7 +414,6 @@ No pre-Broadway engagement recorded.
 | Sbirri | Fred DeVeau |
 | Sbirri | George Cotton |
 | Sbirri | Harry Wise |
-| Singer | Vincent Sherman |
 | Singer | Walter Franklyn |
 | Singer | Donald Smith |
 | Singer | Paul Yost |

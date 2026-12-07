@@ -30,34 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Le Vicomte de Valvert"
-      performer: "Anthony Jordan"
-      person_id: "6192"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "A Porter"
-      performer: "Benedict McQuarrie"
-      person_id: "9363"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Brisaille"
-      performer: "Bert Whitley"
-      person_id: "9935"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Charles Summers"
-      person_id: "17024"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Christian De Neuvillette"
       performer: "Ernest Graves"
       person_id: "31504"
@@ -79,20 +51,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "A Meddler"
-      performer: "Francis Letton"
-      person_id: "35043"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "George B Oliver"
-      person_id: "38324"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ragueneau"
       performer: "Hiram Sherman"
       person_id: "47087"
@@ -103,20 +61,6 @@ people:
     - character: "Bellerose"
       performer: "Howard Wierum"
       person_id: "47569"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "A Comedienne"
-      performer: "Jacqueline Soans"
-      person_id: "50986"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "A Marquis"
-      performer: "John O'Connor"
-      person_id: "58250"
       billing: null
       start: null
       end: null
@@ -135,13 +79,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble"
-      performer: "Leonardo Cimino"
-      person_id: "66476"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Montfleury"
       performer: "Leopold Badia"
       person_id: "66562"
@@ -156,51 +93,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "A Soubrette"
-      performer: "Mary Jane Kersey"
-      person_id: "75905"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Mother Marguerite"
-      performer: "Nan McFarland"
-      person_id: "83369"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "A Cut Purse"
-      performer: "Nick Dennis"
-      person_id: "84660"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "An Orange Girl"
-      performer: "Patricia Wheel"
-      person_id: "87124"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "A Cadet"
-      performer: "Paul Wilson"
-      person_id: "88093"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Roxane's Duenna"
       performer: "Paula Laurence"
       person_id: "88147"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Sister Claire"
-      performer: "Phyllis Hill"
-      person_id: "90053"
       billing: null
       start: null
       end: null
@@ -212,65 +107,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Another Lackey"
-      performer: "Ralph Meeker"
-      person_id: "91123"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Robert Carroll"
-      person_id: "93858"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Jodelet"
-      performer: "Robinson Stone"
-      person_id: "95208"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Samuel N Kirkham"
-      person_id: "98394"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "A Lackey"
-      performer: "Stewart Long"
-      person_id: "101757"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble"
       performer: "Toni Brown"
       person_id: "105787"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Vincent Donahue"
-      person_id: "107412"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Wallace Widdecombe"
-      person_id: "108855"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Walter Kelly"
-      person_id: "109147"
       billing: null
       start: null
       end: null
@@ -292,13 +131,6 @@ people:
     - character: "The Duenna"
       performer: "Paula Laurence"
       person_id: "88147"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Carbon de Castel-Jaloux"
-      performer: "Francis Compton"
-      person_id: "34979"
       billing: null
       start: null
       end: null
@@ -783,68 +615,44 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| A Cadet | Paul Wilson |
 | A Cadet; Ensemble | Paul Wilson |
 | A Cavalier; Ensemble | Samuel N Kirkham |
 | A Citizen; Ensemble | Wallace Widdecombe |
-| A Comedienne | Jacqueline Soans |
 | A Comedienne; Sister Marthe | Jacqueline Soans |
-| A Cut Purse | Nick Dennis |
 | A Cut Purse; Ensemble | Nick Dennis |
 | A Guardsman; Ensemble | Charles Summers |
-| A Lackey | Stewart Long |
 | A Lackey; Ensemble | Stewart Long |
-| A Marquis | John O'Connor |
 | A Marquis; Ensemble | John O'Connor |
-| A Meddler | Francis Letton |
 | A Meddler; Ensemble | Francis Letton |
 | A Musketeer; Ensemble | George B Oliver |
 | A Nun; Orange Girl | Patricia Wheel |
 | A Poet; Ensemble | Vincent Donahue |
-| A Porter | Benedict McQuarrie |
 | A Porter; Ensemble | Benedict McQuarrie |
-| A Soubrette | Mary Jane Kersey |
 | A Soubrette; Ensemble | Mary Jane Kersey |
-| An Orange Girl | Patricia Wheel |
-| Another Lackey | Ralph Meeker |
 | Another Lackey; Ensemble | Ralph Meeker |
 | Another Poet; Ensemble | Leonardo Cimino |
 | Bellerose | Howard Wierum |
 | Bellrose; Ensemble | Howard Wierum |
-| Brisaille | Bert Whitley |
 | Brisaille; Ensemble | Bert Whitley |
 | Carbon de Castel Jaloux | Francis Compton |
-| Carbon de Castel-Jaloux | Francis Compton |
 | Christian De Neuvillette | Ernest Graves |
 | Citizen's Son; Ensemble | Walter Kelly |
 | Comte de Guiche | Ralph Clanton |
 | Cyrano de Bergerac | José Ferrer |
 | Ensemble | Toni Brown |
-| Ensemble | Vincent Donahue |
-| Ensemble | Wallace Widdecombe |
-| Ensemble | Walter Kelly |
-| Ensemble | Charles Summers |
-| Ensemble | George B Oliver |
 | Ensemble | Lee Baxter |
-| Ensemble | Leonardo Cimino |
 | Ensemble | Marion Clements |
-| Ensemble | Robert Carroll |
-| Ensemble | Samuel N Kirkham |
-| Jodelet | Robinson Stone |
 | Jodelet; A Capuchin | Robinson Stone |
 | Le Bret | William Woodson |
 | Le Comte de Guiche | Ralph Clanton |
 | Le Vicomte de Valvert | Dean Cetrulo |
-| Le Vicomte de Valvert | Anthony Jordan |
 | Le Vicomte de Valvert [Alternate]; Ensemble | Anthony Jordan |
 | Lignière; Ensemble | Robert Carroll |
 | Lise; Mother Marguerite | Nan McFarland |
 | Montfleury | Leopold Badia |
-| Mother Marguerite | Nan McFarland |
 | Ragueneau | Hiram Sherman |
 | Roxane | Frances Reid |
 | Roxane's Duenna | Paula Laurence |
-| Sister Claire | Phyllis Hill |
 | Sister Claire; A Flower Girl | Phyllis Hill |
 | The Duenna | Paula Laurence |
 

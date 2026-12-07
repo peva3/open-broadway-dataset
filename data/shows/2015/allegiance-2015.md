@@ -31,22 +31,8 @@ venues:
 people:
   cast:
     - character: "Ensemble"
-      performer: "Aaron J Albano"
-      person_id: "481"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
       performer: "Belinda Allyn"
       person_id: "9024"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Catherine Ricafort"
-      person_id: "15446"
       billing: null
       start: null
       end: null
@@ -54,27 +40,6 @@ people:
     - character: "Tatsuo Kimura"
       performer: "Christopheren Nomura"
       person_id: "18183"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Dan Horn"
-      person_id: "20664"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Darren Lee"
-      person_id: "21328"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Elena Wang"
-      person_id: "29261"
       billing: null
       start: null
       end: null
@@ -121,13 +86,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble"
-      performer: "Marcus Choi"
-      person_id: "72220"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Frankie Suzuki"
       performer: "Michael K Lee"
       person_id: "78826"
@@ -136,36 +94,8 @@ people:
       end: null
       note: null
     - character: "Ensemble"
-      performer: "Momoko Sugai"
-      person_id: "81579"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
       performer: "Owen Johnston"
       person_id: "86413"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Rumi Oyama"
-      person_id: "96862"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Scott Watanabe"
-      person_id: "99080"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Scott Wise"
-      person_id: "99089"
       billing: null
       start: null
       end: null
@@ -1061,21 +991,11 @@ No pre-Broadway engagement recorded.
 | Betsy Tanaka; Ensemble | Catherine Ricafort |
 | Dr. Tanaka; Ben Masaoka; Ensemble | Darren Lee |
 | Ensemble | Cary Tedder |
-| Ensemble | Catherine Ricafort |
-| Ensemble | Dan Horn |
-| Ensemble | Darren Lee |
-| Ensemble | Elena Wang |
-| Ensemble | Aaron J Albano |
 | Ensemble | Janelle Dote |
 | Ensemble | Manna Nichols |
-| Ensemble | Marcus Choi |
 | Ensemble | Autumn Ogawa |
-| Ensemble | Momoko Sugai |
 | Ensemble | Owen Johnston |
 | Ensemble | Belinda Allyn |
-| Ensemble | Rumi Oyama |
-| Ensemble | Scott Watanabe |
-| Ensemble | Scott Wise |
 | Federal Agent; Private Knight; Tule Lake Guard; The Victory Trio; Ensemble | Kevin Munhall |
 | Frankie Suzuki | Michael K Lee |
 | Grocer; Director Dillon; Photographer; The Victory Trio; Ensemble | Scott Wise |

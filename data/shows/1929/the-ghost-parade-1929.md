@@ -142,13 +142,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Native; Native"
-      performer: "C White"
-      person_id: "13869"
-      billing: null
-      start: null
-      end: null
-      note: null
   understudies: []
   swings: []
   standbys: []
@@ -274,7 +267,6 @@ No pre-Broadway engagement recorded.
 | Native | KP Howwa |
 | Native | L Boucari |
 | Native | Lou Kintum |
-| Native; Native | C White |
 | Suma Singhi | Clarence Derwent |
 
 Roles are alphabetical; the source does not preserve billing order.

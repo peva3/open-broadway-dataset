@@ -93,13 +93,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Propman"
-      performer: "Kenji Nakao"
-      person_id: "63270"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Chu Chem"
       performer: "Mark Zeller"
       person_id: "74850"
@@ -121,27 +114,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Propman"
-      performer: "Nephi Jay Wimmer"
-      person_id: "84418"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Nu-Wo"
-      performer: "Paul Nakauchi"
-      person_id: "87867"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Concubine"
-      performer: "Simone Gee"
-      person_id: "100316"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "The Prince"
       performer: "Thom Sesma"
       person_id: "104314"
@@ -152,13 +124,6 @@ people:
     - character: "The Prompter"
       performer: "Timm Fujii"
       person_id: "105018"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Villager"
-      performer: "Zoie Lam"
-      person_id: "112625"
       billing: null
       start: null
       end: null
@@ -676,7 +641,6 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Chu Chem | Mark Zeller |
 | Chueh-Wu; Guard; Propman | Nephi Jay Wimmer |
-| Concubine | Simone Gee |
 | Concubine | Christine Toy Johnson |
 | Concubine | Keelee Seetoo |
 | Concubine; Daf-ah-Dil; Villager | Zoie Lam |
@@ -688,19 +652,15 @@ No pre-Broadway engagement recorded.
 | Hong Ho (The Governor) | Shev Rodgers |
 | Lotte | Emily Zacharias |
 | Lotte | Mary Munger |
-| Nu-Wo | Paul Nakauchi |
 | Nu-Wo; Propman; Villager | Paul Nakauchi |
 | Propman | David Stoll |
 | Propman | "i" Jason Ma |
-| Propman | Kenji Nakao |
-| Propman | Nephi Jay Wimmer |
 | Propman; Shu-Wo; Villager | Kenji Nakao |
 | The Elder | Alvin Lum |
 | The Prince | Thom Sesma |
 | The Prince's Brother | Hechter Ubarry |
 | The Prompter | Timm Fujii |
 | Unnamed role | Kevin Gray |
-| Villager | Zoie Lam |
 | Yakob | Irving Burton |
 
 Roles are alphabetical; the source does not preserve billing order.

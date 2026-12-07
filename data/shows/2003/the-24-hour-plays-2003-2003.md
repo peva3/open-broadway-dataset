@@ -149,13 +149,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Voice of Mr. Dugan"
-      performer: "Ned Eisenberg"
-      person_id: "84039"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Nancy"
       performer: "Rachel Dratch"
       person_id: "90837"
@@ -414,7 +407,6 @@ No pre-Broadway engagement recorded.
 | Ray | Anthony Mackie |
 | Ricky | Justin Long |
 | Sam | Liev Schreiber |
-| Voice of Mr. Dugan | Ned Eisenberg |
 | Voice of Mr. Dugan; Max | Ned Eisenberg |
 
 Roles are alphabetical; the source does not preserve billing order.

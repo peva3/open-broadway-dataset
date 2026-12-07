@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Frank"
-      performer: "Angus Cairns"
-      person_id: "5049"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Jean MacLaren"
       performer: "Ann Deasy"
       person_id: "5240"
@@ -94,13 +87,6 @@ people:
       end: null
       note: null
     - character: "Singer"
-      performer: "Douglas Rideout"
-      person_id: "25738"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Singer"
       performer: "Earl Redding"
       person_id: "26424"
       billing: null
@@ -117,13 +103,6 @@ people:
     - character: "Singer"
       performer: "Elizabeth Early"
       person_id: "29553"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Fishmonger"
-      performer: "Elizabeth Logue"
-      person_id: "29656"
       billing: null
       start: null
       end: null
@@ -159,13 +138,6 @@ people:
     - character: "Bagpiper"
       performer: "James McFadden"
       person_id: "51893"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Singer"
-      performer: "James Schlader"
-      person_id: "52135"
       billing: null
       start: null
       end: null
@@ -355,13 +327,6 @@ people:
     - character: "Dancer; Fishmonger"
       performer: "Elizabeth Logue"
       person_id: "29656"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dancer; Dancer"
-      performer: "Glenn Olson"
-      person_id: "40985"
       billing: null
       start: null
       end: null
@@ -601,12 +566,9 @@ No pre-Broadway engagement recorded.
 | Dancer | Barbara Davenport |
 | Dancer | Barbara McClarin |
 | Dancer | Robert Scoble |
-| Dancer; Dancer | Glenn Olson |
 | Dancer; Fishmonger | Elizabeth Logue |
 | Fiona MacLaren | Virginia Oswald |
 | Fiona MacLaren | Virginia Richardson |
-| Fishmonger | Elizabeth Logue |
-| Frank | Angus Cairns |
 | Harry Beaton | James Jamieson |
 | Jane Ashton | Winifred Ainslee |
 | Jean MacLaren | Ann Deasy |
@@ -619,12 +581,10 @@ No pre-Broadway engagement recorded.
 | Singer | Walter Kelvin |
 | Singer | Bobra Suiter |
 | Singer | Dorothy Zurn |
-| Singer | Douglas Rideout |
 | Singer | Earl Redding |
 | Singer | Eileen Turner |
 | Singer | Elizabeth Early |
 | Singer | Grayce Spence |
-| Singer | James Schlader |
 | Singer | Lorraine Waldman |
 | Singer | Arthur Carroll |
 | Singer | Louis Polacek |

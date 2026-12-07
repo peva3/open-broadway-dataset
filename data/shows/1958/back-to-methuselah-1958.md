@@ -37,23 +37,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Conrad Barnabas"
-      performer: "Arthur Treacher"
-      person_id: "7352"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "The Newly-Born"
       performer: "Deirdre Owen"
       person_id: "22806"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Zoo"
-      performer: "Faye Emerson"
-      person_id: "33550"
       billing: null
       start: null
       end: null
@@ -65,23 +51,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Cain"
-      performer: "Richard Easton"
-      person_id: "92686"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Adam"
       performer: "Tyrone Power Jr."
       person_id: "106373"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Fusima"
-      performer: "Valerie Bettis"
-      person_id: "106579"
       billing: null
       start: null
       end: null
@@ -323,15 +295,11 @@ No pre-Broadway engagement recorded.
 | Adam; Reverend William Haslam; The Archbishop of York; The He-Ancient; Zozim | Tyrone Power |
 | Barnabas, the Accountant General; Conrad Barnabas; The Elderly Gentleman | Arthur Treacher |
 | Bernard Shaw | Arnold Moss |
-| Cain | Richard Easton |
 | Cain; Strephon | Richard Easton |
 | Chloe; Fusima; The Serpent | Valerie Bettis |
-| Conrad Barnabas | Arthur Treacher |
 | Eve; Mrs. Lutestring, the Domestic Minister; The Parlor Maid; Zoo | Faye Emerson |
-| Fusima | Valerie Bettis |
 | Lilith | M'el Dowd |
 | The Newly-Born | Deirdre Owen |
-| Zoo | Faye Emerson |
 
 Roles are alphabetical; the source does not preserve billing order.
 

@@ -30,20 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Le Roy"
-      performer: "Alan Weeks"
-      person_id: "1956"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Singer"
-      performer: "Anna Pagan"
-      person_id: "5664"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Harry Stone"
       performer: "Barry Nelson"
       person_id: "8578"
@@ -54,13 +40,6 @@ people:
     - character: "Dancer"
       performer: "Charlene Ryan"
       person_id: "15845"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Singer"
-      performer: "Darrell Sandeen"
-      person_id: "21318"
       billing: null
       start: null
       end: null
@@ -93,13 +72,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Dancer"
-      performer: "Frank DeSal"
-      person_id: "35375"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Mother-in-Law"
       performer: "Helon Blount"
       person_id: "45867"
@@ -121,37 +93,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Marlene"
-      performer: "Jean Even"
-      person_id: "53541"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Pookie Chapman"
       performer: "Jenny O'Hara"
       person_id: "54667"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Singer"
-      performer: "Jocelyn McKay"
-      person_id: "56170"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Hodgekins"
-      performer: "Joe McGrath"
-      person_id: "56420"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Singer"
-      performer: "John Joy"
-      person_id: "57849"
       billing: null
       start: null
       end: null
@@ -170,23 +114,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Dancer"
-      performer: "Lathan Sanford"
-      person_id: "64843"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Cecelia"
       performer: "Louise Quick"
       person_id: "69585"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Singer"
-      performer: "Mara Landi"
-      person_id: "71956"
       billing: null
       start: null
       end: null
@@ -208,20 +138,6 @@ people:
     - character: "Dancer"
       performer: "Michael Misita"
       person_id: "78995"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dancer"
-      performer: "Pat Trott"
-      person_id: "86876"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dancer"
-      performer: "Patrick Spohn"
-      person_id: "87260"
       billing: null
       start: null
       end: null
@@ -685,13 +601,9 @@ No pre-Broadway engagement recorded.
 | Cynthia; Singer | Jocelyn McKay |
 | Dancer | Tony Stevens |
 | Dancer | Charlene Ryan |
-| Dancer | Frank DeSal |
 | Dancer | John Medeiros |
-| Dancer | Lathan Sanford |
 | Dancer | Mary Jane Houdina |
 | Dancer | Michael Misita |
-| Dancer | Pat Trott |
-| Dancer | Patrick Spohn |
 | Dancer | Pi Douglass |
 | Dancer | Renata Powers |
 | Dancer | Sally Ransone |
@@ -702,26 +614,18 @@ No pre-Broadway engagement recorded.
 | Dancer; Tough Guy | Lathan Sanford |
 | Grace; Singer | Mara Landi |
 | Harry Stone | Barry Nelson |
-| Hodgekins | Joe McGrath |
 | Hodgekins; Singer | Joe McGrath |
-| Le Roy | Alan Weeks |
 | Le Roy; Singer | Alan Weeks |
 | Lillian Stone | Dorothy Loudon |
 | Lillian Stone | Ellen Hanley |
 | Mao-Tse; Singer | John Joy |
-| Marlene | Jean Even |
 | Mary Queen of Scots; Singer | Anna Pagan |
 | Mimsy | Marilyne Mason |
 | Mother-in-Law | Helon Blount |
 | Mr. Mittleman | Jay Barney |
 | Pookie Chapman | Jenny O'Hara |
 | Rev. Walters; Singer | Darrell Sandeen |
-| Singer | Darrell Sandeen |
 | Singer | Edmund Gaynes |
-| Singer | Jocelyn McKay |
-| Singer | Anna Pagan |
-| Singer | John Joy |
-| Singer | Mara Landi |
 | Singer | Rosemary McNamara |
 | Singer | Sherry Lambert |
 

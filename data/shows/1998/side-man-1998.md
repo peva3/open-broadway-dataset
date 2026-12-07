@@ -108,20 +108,6 @@ people:
       end: null
       note: null
     - character: "Unnamed role"
-      performer: "Angelica Page"
-      person_id: "pbp-angelicapage"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Robert Sella"
-      person_id: "94792"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
       performer: "Christian Slater"
       person_id: "17837"
       billing: null
@@ -1029,8 +1015,6 @@ No pre-Broadway engagement recorded.
 | Unnamed role | Andrew McCarthy |
 | Unnamed role | Marissa Matrone |
 | Unnamed role | Michael O'Keefe |
-| Unnamed role | Robert Sella |
-| Unnamed role | Angelica Page |
 | Unnamed role | Scott Wolf |
 | Ziggy | Jeff Binder |
 | Ziggy | Michael Mastro |

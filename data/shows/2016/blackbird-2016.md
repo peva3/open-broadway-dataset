@@ -65,13 +65,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "The Girl [uncredited]"
-      performer: "Sophia Anne Caruso"
-      person_id: "100593"
-      billing: null
-      start: null
-      end: null
-      note: null
   understudies:
     - character: "Ray"
       performer: "Tony Ward"
@@ -642,7 +635,6 @@ No pre-Broadway engagement recorded.
 | Girl | Sophia Anne Caruso |
 | Ray | Tony Ward |
 | Ray | Jeff Daniels |
-| The Girl [uncredited] | Sophia Anne Caruso |
 | Una | Jo Armeniox |
 | Una | Michelle Williams |
 

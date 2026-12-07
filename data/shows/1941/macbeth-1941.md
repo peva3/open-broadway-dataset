@@ -31,22 +31,8 @@ venues:
 people:
   cast:
     - character: "Ensemble"
-      performer: "Abby Lewis"
-      person_id: "537"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
       performer: "Ada McFarland"
       person_id: "707"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Fleance"
-      performer: "Alex Courtnay"
-      person_id: "2470"
       billing: null
       start: null
       end: null
@@ -79,13 +65,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "First Witch"
-      performer: "Grace Coppin"
-      person_id: "41450"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Siward"
       performer: "Gregory Morton"
       person_id: "41995"
@@ -100,13 +79,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Duncan"
-      performer: "Harry Irvine"
-      person_id: "44079"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Macduff"
       performer: "Herbert Rudley"
       person_id: "46709"
@@ -117,34 +89,6 @@ people:
     - character: "Seton"
       performer: "Irving Morrow"
       person_id: "48787"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Jackie Ayers"
-      person_id: "50784"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Sergeant"
-      performer: "John Ireland"
-      person_id: "57782"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Old Man"
-      performer: "John Parish"
-      person_id: "58300"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Second Murderer"
-      performer: "John Straub"
-      person_id: "58619"
       billing: null
       start: null
       end: null
@@ -212,20 +156,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Porter"
-      performer: "William Hansen"
-      person_id: "110801"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "William Nichols"
-      person_id: "111238"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Page; Ensemble"
       performer: "Jackie Ayers"
       person_id: "50784"
@@ -271,13 +201,6 @@ people:
     - character: "Second Witch; Ensemble"
       performer: "Abby Lewis"
       person_id: "537"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "John Parish"
-      person_id: "58300"
       billing: null
       start: null
       end: null
@@ -508,18 +431,12 @@ No pre-Broadway engagement recorded.
 | Caithness | Walter Williams |
 | Doctor; Duncan | Harry Irvine |
 | Donalbain; Ensemble | William Nichols |
-| Duncan | Harry Irvine |
-| Ensemble | William Nichols |
 | Ensemble | Alfred Paschall |
 | Ensemble | Evelyn Helmore |
-| Ensemble | Jackie Ayers |
-| Ensemble | Abby Lewis |
 | Ensemble | Ada McFarland |
 | Ensemble | Melvin Parks |
 | First Murderer; Sergeant | John Ireland |
-| First Witch | Grace Coppin |
 | First Witch; Gentlewoman | Grace Coppin |
-| Fleance | Alex Courtnay |
 | Fleance; Soldier | Alex Courtnay |
 | Lady Macbeth | Judith Anderson |
 | Lady Macduff | Viola Keats |
@@ -529,18 +446,13 @@ No pre-Broadway engagement recorded.
 | Malcolm | Ralph Clanton |
 | Menteith | Ernest Graves |
 | Messenger; Second Murderer | John Straub |
-| Old Man | John Parish |
 | Old Man; Ensemble | John Parish |
 | Page; Ensemble | Jackie Ayers |
-| Porter | William Hansen |
 | Porter; Third Witch | William Hansen |
 | Ross Aide | Harry Brandon |
-| Second Murderer | John Straub |
 | Second Witch; Ensemble | Abby Lewis |
-| Sergeant | John Ireland |
 | Seton | Irving Morrow |
 | Siward | Gregory Morton |
-| Unnamed role | John Parish |
 
 Roles are alphabetical; the source does not preserve billing order.
 

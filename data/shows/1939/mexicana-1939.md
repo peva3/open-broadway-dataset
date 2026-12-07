@@ -44,13 +44,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Scene/Costume Designer"
-      performer: "Augustin Lazo"
-      person_id: "7715"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Performer"
       performer: "Beatriz Ramos"
       person_id: "8934"
@@ -145,13 +138,6 @@ people:
     - character: "Performer"
       performer: "Enrique Pastor"
       person_id: "31066"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Eva Perez Caro"
-      person_id: "32659"
       billing: null
       start: null
       end: null
@@ -593,7 +579,6 @@ No pre-Broadway engagement recorded.
 | Performer | Cuates Castilla |
 | Performer | Eduardo Moncada |
 | Performer | Enrique Pastor |
-| Performer | Eva Perez Caro |
 | Performer | Gustavo Aponte |
 | Performer | Amparo Arozamena |
 | Performer | Juan Luis Tapia |
@@ -615,7 +600,6 @@ No pre-Broadway engagement recorded.
 | Scene/Costume Designer | Gabriel Fernandez Ledesma |
 | Scene/Costume Designer | Julio Castellanos |
 | Scene/Costume Designer | Manuel Fontanels |
-| Scene/Costume Designer | Augustin Lazo |
 
 Roles are alphabetical; the source does not preserve billing order.
 

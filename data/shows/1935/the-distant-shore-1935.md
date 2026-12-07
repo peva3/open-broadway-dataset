@@ -177,13 +177,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Buttons"
-      performer: "Roy Le May"
-      person_id: "96569"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Elsie Hallett"
       performer: "Ruth Vivian"
       person_id: "97464"
@@ -397,7 +390,6 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| Buttons | Roy Le May |
 | Buttons; In the Street Scene | Roy Le May |
 | Captain Graham | Francis Compton |
 | Doctor Nichols | Kenneth Treseder |

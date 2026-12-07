@@ -185,20 +185,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Rudolph"
-      performer: "Herman Magidson"
-      person_id: "46818"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Jack Richards"
-      person_id: "50601"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble"
       performer: "Jacqueline Max"
       person_id: "50973"
@@ -228,22 +214,8 @@ people:
       end: null
       note: null
     - character: "Ensemble"
-      performer: "John McCarthy"
-      person_id: "58095"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
       performer: "Judy Turnbull"
       person_id: "60819"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Larry O'Dell"
-      person_id: "64764"
       billing: null
       start: null
       end: null
@@ -272,13 +244,6 @@ people:
     - character: "Ensemble"
       performer: "Marvel Conheeny"
       person_id: "75445"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Sixth Lackey"
-      performer: "Merrill Moorman"
-      person_id: "78288"
       billing: null
       start: null
       end: null
@@ -349,13 +314,6 @@ people:
     - character: "Ensemble"
       performer: "Shirley Gordon"
       person_id: "99914"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Stanley Turner"
-      person_id: "100969"
       billing: null
       start: null
       end: null
@@ -708,7 +666,6 @@ No pre-Broadway engagement recorded.
 | Countess Leyden; Ensemble | Helena LeBerthon |
 | Detlef | Roy Barnes |
 | Dr. Engel | Everett Marshall |
-| Ensemble | Stanley Turner |
 | Ensemble | Stanton Barrett |
 | Ensemble | Steve Wilson |
 | Ensemble | Warren Dunning |
@@ -725,12 +682,9 @@ No pre-Broadway engagement recorded.
 | Ensemble | Harriet Williams |
 | Ensemble | "ii" Harriet Williams |
 | Ensemble | Andrew Thurston |
-| Ensemble | Jack Richards |
 | Ensemble | Jacqueline Max |
 | Ensemble | James Growner |
-| Ensemble | John McCarthy |
 | Ensemble | Judy Turnbull |
-| Ensemble | Larry O'Dell |
 | Ensemble | Lewis Pierce |
 | Ensemble | Marilyn Merkt |
 | Ensemble | Marvel Conheeny |
@@ -755,10 +709,8 @@ No pre-Broadway engagement recorded.
 | Prince Karl Franz | Frank Hornaday |
 | Princess Margaret | Helene Arthur |
 | Ruder | Walter Johnson |
-| Rudolph | Herman Magidson |
 | Rudolph; Ensemble | Herman Magidson |
 | Second Lackey; Ensemble | Larry O'Dell |
-| Sixth Lackey | Merrill Moorman |
 | Sixth Lackey; Ensemble | Merrill Moorman |
 | Third Lackey; Ensemble | Jonathan Reed |
 | Toni | Nathaniel Sack |

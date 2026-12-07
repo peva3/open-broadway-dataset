@@ -30,41 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Performer"
-      performer: "Anthony Holland"
-      person_id: "6180"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Doris Belack"
-      person_id: "24618"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Estelle Winwood"
-      person_id: "31823"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Sam Levene"
-      person_id: "98139"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Zohra Lampert"
-      person_id: "112624"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Harry Wang"
       performer: "Robert Barend"
       person_id: "pbp-robertbarend"
@@ -397,11 +362,6 @@ No pre-Broadway engagement recorded.
 | Man Patient | Michael Beckett |
 | Mrs. Snow | Estelle Winwood |
 | Nathan Weinstein | Sam Levene |
-| Performer | Zohra Lampert |
-| Performer | Doris Belack |
-| Performer | Estelle Winwood |
-| Performer | Anthony Holland |
-| Performer | Sam Levene |
 | Rachel Weinstein | Zohra Lampert |
 
 Roles are alphabetical; the source does not preserve billing order.

@@ -163,13 +163,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Gratiano"
-      performer: "Robert E Perry"
-      person_id: "94032"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble"
       performer: "Ronald Bishop"
       person_id: "95728"
@@ -439,7 +432,6 @@ No pre-Broadway engagement recorded.
 | Ensemble | Ronald Bishop |
 | First Cypriot Soldier | Sam Banham |
 | First Senator | Jack de Shay |
-| Gratiano | Robert E Perry |
 | Iago | José Ferrer |
 | Lodovico | Philip Huston |
 | Messenger | Henry Barnard |

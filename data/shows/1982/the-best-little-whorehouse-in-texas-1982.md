@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Ensemble/Other Roles"
-      performer: "Beau Allen"
-      person_id: "8936"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Reporter #1"
       performer: "Becky Gelke"
       person_id: "8980"
@@ -54,13 +47,6 @@ people:
     - character: "Shy"
       performer: "Cheryl Ebarb"
       person_id: "17498"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Townsperson"
-      performer: "Clare Fields"
-      person_id: "18563"
       billing: null
       start: null
       end: null
@@ -86,58 +72,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Diana Broderick"
-      person_id: "23252"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Photographer"
-      performer: "Don Bernhardt"
-      person_id: "23910"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Reporter #2"
-      performer: "Eric Aaron"
-      person_id: "31097"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "A Dogette"
-      performer: "George Dvorsky"
-      person_id: "38637"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Sheriff Ed Earl Dodd"
       performer: "Gil Rogers"
       person_id: "40448"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Mayor Rufus Poindexter"
-      performer: "J Frank Lucas"
-      person_id: "49430"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "A Dogette"
-      performer: "Joel Anderson"
-      person_id: "56561"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Melvin Thorpe Singer"
-      performer: "Karen Sutherland"
-      person_id: "61840"
       billing: null
       start: null
       end: null
@@ -156,34 +93,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Marilyn J Johnson"
-      person_id: "73846"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Girl"
-      performer: "Merilee Magnuson"
-      person_id: "78254"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Photographer"
-      performer: "Michael Boyd"
-      person_id: "78483"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Angelette Imogene Charlene"
-      performer: "Mimi Bessette"
-      person_id: "80168"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Traveling Salesman"
       performer: "Patrick Hamilton"
       person_id: "87188"
@@ -198,13 +107,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Patti D'Beck"
-      person_id: "87343"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Edsel Mackey"
       performer: "Robert Moyer"
       person_id: "94575"
@@ -212,23 +114,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Slick Dude"
-      performer: "Roger Berdahl"
-      person_id: "95352"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ginger"
       performer: "Roxie Lucas"
       person_id: "96470"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Ruth Gottschall"
-      person_id: "97182"
       billing: null
       start: null
       end: null
@@ -243,13 +131,6 @@ people:
     - character: "Aggie Specialty Dancer"
       performer: "Tom Cashin"
       person_id: "105325"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Girl"
-      performer: "Valerie Leigh Bixler"
-      person_id: "106608"
       billing: null
       start: null
       end: null
@@ -362,13 +243,6 @@ people:
     - character: "Choir"
       performer: "Marilyn J Johnson"
       person_id: "73846"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "T.V. Announcer"
-      performer: "Larry L King"
-      person_id: "64735"
       billing: null
       start: null
       end: null
@@ -841,8 +715,6 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| A Dogette | George Dvorsky |
-| A Dogette | Joel Anderson |
 | A Dogette; Aggie #11; Governor's Aide | Joel Anderson |
 | A Dogette; Aggie #12; Choir | George Dvorsky |
 | A Dogette; Aggie #77; Farmer | Andy Parker |
@@ -853,7 +725,6 @@ No pre-Broadway engagement recorded.
 | Aggie Specialty Dancer | Tom Cashin |
 | Alternate Dancer; Townsperson | Patti D'Beck |
 | Angel | Susann Fletcher |
-| Angelette Imogene Charlene | Mimi Bessette |
 | Angelette Imogene Charlene; Dawn; Girl | Mimi Bessette |
 | Angelette; Choir; Eloise; Melvin Thorpe Singer; Townsperson | Karen Sutherland |
 | Angelette; Choir; Melvin Thorpe Singer; Ruby Rae | Diana Broderick |
@@ -865,34 +736,19 @@ No pre-Broadway engagement recorded.
 | Choir | Marilyn J Johnson |
 | Doatsey Mae; Reporter #1 | Becky Ann Baker |
 | Edsel Mackey | Robert Moyer |
-| Ensemble/Other Roles | Diana Broderick |
-| Ensemble/Other Roles | Marilyn J Johnson |
 | Ensemble/Other Roles | "ii" Patrick Hamilton |
-| Ensemble/Other Roles | Patti D'Beck |
-| Ensemble/Other Roles | Beau Allen |
-| Ensemble/Other Roles | Ruth Gottschall |
 | Ginger | Roxie Lucas |
-| Girl | Valerie Leigh Bixler |
-| Girl | Merilee Magnuson |
 | Jewel | Delores Hall |
 | Leroy Sliney; Scandinavian Placekicker - Aggie #1; Slick Dude; Soundman | Roger Berdahl |
-| Mayor Rufus Poindexter | J Frank Lucas |
 | Mayor Rufus Poindexter; Senator Wingwoah | J Frank Lucas |
 | Melvin P. Thorpe | Clinton Allmon |
-| Melvin Thorpe Singer | Karen Sutherland |
 | Miss Wulla Jean | Louise Quick |
 | Mona Stangley | Carlin Glynn |
 | Narrator | Craig Chambers |
-| Photographer | Don Bernhardt |
-| Photographer | Michael Boyd |
 | Reporter #1 | Becky Gelke |
-| Reporter #2 | Eric Aaron |
 | Sheriff Ed Earl Dodd | Gil Rogers |
 | Shy | Cheryl Ebarb |
-| Slick Dude | Roger Berdahl |
-| T.V. Announcer | Larry L King |
 | T.V. Announcer [recorded voice only] | Larry L King |
-| Townsperson | Clare Fields |
 | Traveling Salesman | Patrick Hamilton |
 
 Roles are alphabetical; the source does not preserve billing order.

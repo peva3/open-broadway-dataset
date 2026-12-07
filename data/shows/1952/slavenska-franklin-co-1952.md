@@ -30,37 +30,9 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Danse de la Fee Dragee"
-      performer: "Alexandra Danilova"
-      person_id: "2743"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Maestro"
-      performer: "Frederic Franklin"
-      person_id: "36800"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Figure of Desire"
-      performer: "Gene Gavin"
-      person_id: "37946"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Vendor of Flowers for the Dead"
       performer: "Jamie Bauer"
       person_id: "52334"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "The Mother (Epilogue)"
-      performer: "Karel Williams"
-      person_id: "61748"
       billing: null
       start: null
       end: null
@@ -72,13 +44,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Stella"
-      performer: "Lois Ellyn"
-      person_id: "68317"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Figure of Desire"
       performer: "Lolita San Miguel"
       person_id: "68448"
@@ -86,72 +51,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "The Mother"
-      performer: "Marvin Krauter"
-      person_id: "75472"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Portrait of a Ballerina (Epilogue)"
-      performer: "Mia Slavenska"
-      person_id: "78386"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Mask"
-      performer: "Naomi Boneck"
-      person_id: "83660"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Waltz of the Flowers"
       performer: "Peter Bonura"
       person_id: "89034"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "A Young Collector"
-      performer: "Robert Morrow"
-      person_id: "94568"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Prince"
-      performer: "Roland Vazquez"
-      person_id: "95523"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Trepak"
-      performer: "Ronald Colton"
-      person_id: "95737"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "The Woman From Upstairs"
-      performer: "Sally Seven"
-      person_id: "97983"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Waltz of the Flowers"
-      performer: "Sally Streets"
-      person_id: "97991"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Figure of Death"
-      performer: "Shirley Weaver"
-      person_id: "99968"
       billing: null
       start: null
       end: null
@@ -485,37 +387,23 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | A Doctor; Finale; Grand Pas de Deux; Prince; Young Husband's Friend | Roland Vazquez |
 | A Neighbor; Danse Arabe; Mask; Pupil | Naomi Boneck |
-| A Young Collector | Robert Morrow |
 | A Young Collector; Blanche's Young Husband; Maestro (Epilogue); Mask; Waltz of the Flowers | Robert Morrow |
 | Blanche; Portrait of a Ballerina (Epilogue); Young Dancer | Mia Slavenska |
 | Danse Chinoise; Figure of Desire | Gene Gavin |
 | Danse Chinoise; Mask; Mitch; The Mother; Waltz of the Flowers | Marvin Krauter |
-| Danse de la Fee Dragee | Alexandra Danilova |
 | Danse de la Fee Dragee; Finale; Grand Pas de Deux; Portrait of a Ballerina; Sugar Plum Fairy | Alexandra Danilova |
-| Figure of Death | Shirley Weaver |
 | Figure of Death; Figure of Desire; Mask; Miriltons; Pupil | Shirley Weaver |
 | Figure of Death; Figure of Desire; The Mother (Epilogue) | Karel Williams |
-| Figure of Desire | Gene Gavin |
 | Figure of Desire | Lee Theodore |
 | Figure of Desire | Lolita San Miguel |
 | Figure of Desire ("A Streetcar Named Desire") | Lee Becker |
 | Figure of Desire; Mask; The Man From Upstairs; Trepak | Ronald Colton |
 | Figure of Desire; Waltz of the Flowers | Sally Streets |
-| Maestro | Frederic Franklin |
 | Maestro; Stanley | Frederic Franklin |
-| Mask | Naomi Boneck |
 | Mask; Miriltons; Pupil; The Woman From Upstairs; Waltz of the Flowers | Sally Seven |
-| Portrait of a Ballerina (Epilogue) | Mia Slavenska |
-| Prince | Roland Vazquez |
-| Stella | Lois Ellyn |
 | Stella; Waltz of the Flowers; Young Dancer (Epilogue) | Lois Ellyn |
-| The Mother | Marvin Krauter |
-| The Mother (Epilogue) | Karel Williams |
-| The Woman From Upstairs | Sally Seven |
-| Trepak | Ronald Colton |
 | Vendor of Flowers for the Dead | Jamie Bauer |
 | Waltz of the Flowers | Peter Bonura |
-| Waltz of the Flowers | Sally Streets |
 
 Roles are alphabetical; the source does not preserve billing order.
 

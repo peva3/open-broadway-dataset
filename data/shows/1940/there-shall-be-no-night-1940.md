@@ -149,34 +149,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Dr. Kaarlo Valkonen; Dr. Kaarlo Valkonen"
-      performer: "Alfred Lunt"
-      person_id: "3008"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ilma; Ilma"
-      performer: "Charva Chester"
-      person_id: "17421"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Erik Valkonen; Erik Valkonen"
-      performer: "Montgomery Clift"
-      person_id: "81750"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dr. Ziemssen; Dr. Ziemssen"
-      performer: "Maurice Colbourne"
-      person_id: "77121"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Unnamed role"
       performer: "Donald Fox"
       person_id: "24243"
@@ -187,69 +159,6 @@ people:
     - character: "Unnamed role"
       performer: "John O'Connor"
       person_id: "58250"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Kaatri Alquist; Kaatri Alquist"
-      performer: "Elisabeth Fraser"
-      person_id: "29395"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ben Gichner; Ben Gichner"
-      performer: "Thomas Gomez"
-      person_id: "104488"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Uncle Waldemar; Uncle Waldemar"
-      performer: "Sydney Greenstreet"
-      person_id: "102541"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Sergeant Gosden; Sergeant Gosden"
-      performer: "Claude Horton"
-      person_id: "18788"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Frank Olmstead; Frank Olmstead"
-      performer: "William LeMassena"
-      person_id: "111054"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Major Rutkowski; Major Rutkowski"
-      performer: "Edward Raquello"
-      person_id: "28238"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Lempi; Lempi"
-      performer: "Phyllis Thaxter"
-      person_id: "90114"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Ralph Nelson"
-      person_id: "91139"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dave Corween; Dave Corween"
-      performer: "Richard Whorf"
-      person_id: "93261"
       billing: null
       start: null
       end: null
@@ -440,37 +349,24 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Ben Gichner | Thomas Gomez |
-| Ben Gichner; Ben Gichner | Thomas Gomez |
 | Dave Corween | Richard Whorf |
-| Dave Corween; Dave Corween | Richard Whorf |
 | Dr. Kaarlo Valkonen | Alfred Lunt |
-| Dr. Kaarlo Valkonen; Dr. Kaarlo Valkonen | Alfred Lunt |
 | Dr. Ziemssen | Maurice Colbourne |
-| Dr. Ziemssen; Dr. Ziemssen | Maurice Colbourne |
 | Erik Valkonen | Montgomery Clift |
-| Erik Valkonen; Erik Valkonen | Montgomery Clift |
 | Frank Olmstead | William LeMassena |
-| Frank Olmstead; Frank Olmstead | William LeMassena |
 | Gus Shuman | Brooks West |
 | Ilma | Charva Chester |
-| Ilma; Ilma | Charva Chester |
 | Joe Burnett | Charles Ansley |
 | Kaatri Alquist | Elisabeth Fraser |
-| Kaatri Alquist; Kaatri Alquist | Elisabeth Fraser |
 | Lempi | Phyllis Thaxter |
-| Lempi; Lempi | Phyllis Thaxter |
 | Major Rutkowski | Edward Raquello |
-| Major Rutkowski; Major Rutkowski | Edward Raquello |
 | Miranda Valkonen | Lynn Fontanne |
 | Photographer | Ralph Nelson |
 | Photographer | Robert Downing |
 | Sergeant Gosden | Claude Horton |
-| Sergeant Gosden; Sergeant Gosden | Claude Horton |
 | Uncle Waldemar | Sydney Greenstreet |
-| Uncle Waldemar; Uncle Waldemar | Sydney Greenstreet |
 | Unnamed role | Donald Fox |
 | Unnamed role | John O'Connor |
-| Unnamed role | Ralph Nelson |
 
 Roles are alphabetical; the source does not preserve billing order.
 

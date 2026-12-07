@@ -95,13 +95,6 @@ people:
       end: null
       note: null
     - character: "Chorus"
-      performer: "Donald Black"
-      person_id: "24176"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Chorus"
       performer: "Dorothy Johnson"
       person_id: "25174"
       billing: null
@@ -150,13 +143,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ghost of Sir Lionel Murgatroyd"
-      performer: "Henry Riebeselle"
-      person_id: "46347"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Chorus"
       performer: "Herbert Rothwell"
       person_id: "46707"
@@ -179,13 +165,6 @@ people:
       end: null
       note: null
     - character: "Chorus"
-      performer: "Hugh Sorenson"
-      person_id: "47736"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Chorus"
       performer: "Jack Edmunds"
       person_id: "50219"
       billing: null
@@ -195,13 +174,6 @@ people:
     - character: "Chorus"
       performer: "John Jendrick"
       person_id: "57839"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Chorus"
-      performer: "John Russell"
-      person_id: "58467"
       billing: null
       start: null
       end: null
@@ -248,23 +220,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ghost of Sir Desmond Murgatroyd"
-      performer: "Noel Harlan"
-      person_id: "85098"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Chorus"
       performer: "Patricia Johnson"
       person_id: "87017"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Chorus"
-      performer: "Paul Shorran"
-      person_id: "87985"
       billing: null
       start: null
       end: null
@@ -284,22 +242,8 @@ people:
       end: null
       note: null
     - character: "Chorus"
-      performer: "Robert Willard"
-      person_id: "95001"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Chorus"
       performer: "Rose Host"
       person_id: "96130"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Zorah"
-      performer: "Ruth Ramsey"
-      person_id: "97366"
       billing: null
       start: null
       end: null
@@ -598,7 +542,6 @@ No pre-Broadway engagement recorded.
 | Chorus | Carolyn Ferree |
 | Chorus | Cassandra Brown |
 | Chorus | Alan Moray |
-| Chorus | Donald Black |
 | Chorus | Dorothy Johnson |
 | Chorus | Edward Hoffman |
 | Chorus | Eva Syfert |
@@ -609,10 +552,8 @@ No pre-Broadway engagement recorded.
 | Chorus | Herbert Rothwell |
 | Chorus | Hilda Withers |
 | Chorus | Hilda Withes |
-| Chorus | Hugh Sorenson |
 | Chorus | Jack Edmunds |
 | Chorus | John Jendrick |
-| Chorus | John Russell |
 | Chorus | Lee Burroughs |
 | Chorus | Leona Mourton |
 | Chorus | Madeline Biltmore |
@@ -621,19 +562,15 @@ No pre-Broadway engagement recorded.
 | Chorus | Basil Kirk |
 | Chorus | Patricia Johnson |
 | Chorus | Beatrice Clark |
-| Chorus | Paul Shorran |
 | Chorus | Peggy Thomas |
 | Chorus | Robert Bennett |
-| Chorus | Robert Willard |
 | Chorus | Rose Host |
 | Chorus | Sally Coakley |
 | Dame Hannah | Dorothy Pilzer |
 | Ghost of Sir Conrad Murgatroyd; Chorus | Hugh Sorenson |
-| Ghost of Sir Desmond Murgatroyd | Noel Harlan |
 | Ghost of Sir Desmond Murgatroyd; Chorus | Noel Harlan |
 | Ghost of Sir Gilbert Murgatroyd; Chorus | Donald Black |
 | Ghost of Sir Joseph Murgatroyd; Chorus | John Russell |
-| Ghost of Sir Lionel Murgatroyd | Henry Riebeselle |
 | Ghost of Sir Lionel Murgatroyd; Chorus | Henry Riebeselle |
 | Ghost of Sir Mervyn Murgatroyd; Chorus | Paul Shorran |
 | Ghost of Sir Roderic Murgatroyd | Herbert Waterous |
@@ -646,7 +583,6 @@ No pre-Broadway engagement recorded.
 | Ruth | Juliet Buell |
 | Ruth Bence; Chorus | Juliet Buell |
 | Sir Despard Murgatroyd | William Danforth |
-| Zorah | Ruth Ramsey |
 | Zorah; Chorus | Ruth Ramsey |
 
 Roles are alphabetical; the source does not preserve billing order.

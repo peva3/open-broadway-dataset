@@ -149,13 +149,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Sailor"
-      performer: "Richard Kline"
-      person_id: "92881"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Valentine"
       performer: "Robert Christian"
       person_id: "93879"
@@ -461,7 +454,6 @@ No pre-Broadway engagement recorded.
 | Olivia | Martha Henry |
 | Orsino | Moses Gunn |
 | Priest | Ray Fry |
-| Sailor | Richard Kline |
 | Sailor; Soldier | Richard Kline |
 | Sea Captain | Richard Greene |
 | Sebastian | Stephen McHattie |

@@ -58,13 +58,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Wolf"
-      performer: "Christopher Sieber"
-      person_id: "18151"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Cinderella's Father"
       performer: "Dennis Kelly"
       person_id: "23045"
@@ -72,23 +65,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Wolf"
-      performer: "Gregg Edelman"
-      person_id: "41933"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Horse"
       performer: "Jennifer Malenke"
       person_id: "54566"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Narrator"
-      performer: "John McMartin"
-      person_id: "58130"
       billing: null
       start: null
       end: null
@@ -152,13 +131,6 @@ people:
     - character: "Little Red Riding Hood"
       performer: "Molly Ephraim"
       person_id: "81532"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Cinderella's Stepmother"
-      performer: "Pamela Myers"
-      person_id: "86664"
       billing: null
       start: null
       end: null
@@ -236,13 +208,6 @@ people:
     - character: "Rapunzel's Prince; Wolf"
       performer: "Christopher Sieber"
       person_id: "18151"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Giant [Recorded Voice]"
-      performer: "Judi Dench"
-      person_id: "60654"
       billing: null
       start: null
       end: null
@@ -1623,11 +1588,9 @@ No pre-Broadway engagement recorded.
 | Cinderella's Father | Dennis Kelly |
 | Cinderella's Prince; Wolf | Gregg Edelman |
 | Cinderella's Stepmother | Kristin Carbone |
-| Cinderella's Stepmother | Pamela Myers |
 | Cinderella's Stepmother; Grandmother | Pamela Myers |
 | Florinda | Tracy Nicole Chapman |
 | Giant | Judi Dench |
-| Giant [Recorded Voice] | Judi Dench |
 | Horse | Jennifer Malenke |
 | Jack | Adam Wylie |
 | Jack's Mother | Linda Mugleston |
@@ -1636,7 +1599,6 @@ No pre-Broadway engagement recorded.
 | Lucinda | Amanda Naughton |
 | Milky White | Chad Kimball |
 | Mysterious Man; Narrator | John McMartin |
-| Narrator | John McMartin |
 | Rapunzel | Kate Reinders |
 | Rapunzel | Melissa Dye |
 | Rapunzel's Prince; Wolf | Christopher Sieber |
@@ -1646,8 +1608,6 @@ No pre-Broadway engagement recorded.
 | Unnamed role | Linda Mugleston |
 | Unnamed role | Nora Mae Lyng |
 | Witch | Vanessa Williams |
-| Wolf | Christopher Sieber |
-| Wolf | Gregg Edelman |
 
 Roles are alphabetical; the source does not preserve billing order.
 

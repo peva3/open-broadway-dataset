@@ -58,20 +58,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Jenna"
-      performer: "Cynthia Onrubia"
-      person_id: "20226"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Cast of Richard III"
-      performer: "Darlesia Cearcy"
-      person_id: "21302"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Cast of Richard III"
       performer: "Denise Faye"
       person_id: "22962"
@@ -82,13 +68,6 @@ people:
     - character: "Cast of Richard III"
       performer: "Dennis Daniels"
       person_id: "23023"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Erin Torpey"
-      person_id: "31395"
       billing: null
       start: null
       end: null
@@ -114,20 +93,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ricky Simpson"
-      performer: "John Christopher Jones"
-      person_id: "57120"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "First Man at Theatre"
-      performer: "Larry Sousa"
-      person_id: "64801"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Cast of Richard III"
       performer: "Linda Talcott"
       person_id: "67828"
@@ -138,20 +103,6 @@ people:
     - character: "Melanie"
       performer: "Lisa Molina"
       person_id: "68033"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Martin Short"
-      person_id: "75363"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Audience at Richard III"
-      performer: "Mary Ann Lamb"
-      person_id: "75541"
       billing: null
       start: null
       end: null
@@ -184,13 +135,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ricky Simpson Announcer"
-      performer: "Rick Crom"
-      person_id: "93314"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Cast of Richard III"
       performer: "Rick Manning"
       person_id: "93339"
@@ -199,29 +143,8 @@ people:
       end: null
       note: null
     - character: "Audience at Richard III"
-      performer: "Ruth Gottschall"
-      person_id: "97182"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Cast of Richard III"
-      performer: "Scott Wise"
-      person_id: "99089"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Audience at Richard III"
       performer: "Sean Grant"
       person_id: "99136"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Susann Fletcher"
-      person_id: "102229"
       billing: null
       start: null
       end: null
@@ -1331,15 +1254,12 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| Audience at Richard III | Mary Ann Lamb |
-| Audience at Richard III | Ruth Gottschall |
 | Audience at Richard III | Sean Grant |
 | Audience at Richard III; First Man at Theatre | Larry Sousa |
 | Audience at Richard III; Mark's Mother | Ruth Gottschall |
 | Audience at Richard III; Ricky Simpson Announcer; Second Man at Theatre; TV Stage Manager | Rick Crom |
 | Audience at Richard III; Woman at Theatre | Mary Ann Lamb |
 | Billy; Cast of Richard III | Scott Wise |
-| Cast of Richard III | Darlesia Cearcy |
 | Cast of Richard III | Denise Faye |
 | Cast of Richard III | Dennis Daniels |
 | Cast of Richard III | Jamie Beth Chandler |
@@ -1349,7 +1269,6 @@ No pre-Broadway engagement recorded.
 | Cast of Richard III | Nancy Hess |
 | Cast of Richard III | Barry Bernal |
 | Cast of Richard III | Rick Manning |
-| Cast of Richard III | Scott Wise |
 | Cast of Richard III | Rick Negron |
 | Cast of Richard III; Jenna | Cynthia Onrubia |
 | Cast of Richard III; Stage Manager | Darlesia Cearcy |
@@ -1358,21 +1277,14 @@ No pre-Broadway engagement recorded.
 | Donna | Susann Fletcher |
 | Elliot | Martin Short |
 | Elliot | Michael McGrath |
-| First Man at Theatre | Larry Sousa |
-| Jenna | Cynthia Onrubia |
 | Lucy | Tammy Minoff |
 | Mark; Ricky Simpson | John Christopher Jones |
 | Melanie | Lisa Molina |
 | Mrs. Crosby | Carol Woods |
 | Paula | Betsy Joslyn |
 | Paula | Bernadette Peters |
-| Performer | Susann Fletcher |
-| Performer | Erin Torpey |
-| Performer | Martin Short |
 | Performer | Michele Pigliavento |
 | Performer | Ned Hannah |
-| Ricky Simpson | John Christopher Jones |
-| Ricky Simpson Announcer | Rick Crom |
 | Unnamed role | Harrison Beal |
 | Unnamed role | Malinda Farrington |
 

@@ -149,13 +149,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Judge"
-      performer: "Joseph Smiley"
-      person_id: "60029"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Henry"
       performer: "Montgomery Clift"
       person_id: "81750"
@@ -184,13 +177,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Professor"
-      performer: "Ralph Kellard"
-      person_id: "91096"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Dinosaur"
       performer: "Remo Bufano"
       person_id: "92106"
@@ -208,13 +194,6 @@ people:
     - character: "Conveener"
       performer: "Seumas Flynn"
       person_id: "99354"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Conveener"
-      performer: "Stanley Prager"
-      person_id: "100933"
       billing: null
       start: null
       end: null
@@ -553,7 +532,6 @@ No pre-Broadway engagement recorded.
 | Announcer; Broadcast Official | Morton DaCosta |
 | Chair Pusher | Carroll Clark |
 | Chair Pusher | Earl Sydnor |
-| Conveener | Stanley Prager |
 | Conveener | Stanley Weede |
 | Conveener | Stephan Cole |
 | Conveener | Aubrey Fassett |
@@ -573,7 +551,6 @@ No pre-Broadway engagement recorded.
 | Hester | Eulabelle Moore |
 | Homer | Ralph Cullinan |
 | Ivy | Viola Dean |
-| Judge | Joseph Smiley |
 | Mammoth | Andrew Ratousheff |
 | Miss E. Muse | Edith Faversham |
 | Miss M. Muse | Eva Mudge Nelson |
@@ -583,7 +560,6 @@ No pre-Broadway engagement recorded.
 | Mr. Fitzpatrick | EG Marshall |
 | Mr. Tremayne; Professor | Ralph Kellard |
 | Mrs. Antrobus | Florence Eldridge |
-| Professor | Ralph Kellard |
 | Sabina | Tallulah Bankhead |
 | Telegraph Boy | Dick Van Patten |
 | Telegraph Boy | Dickie Van Patten |

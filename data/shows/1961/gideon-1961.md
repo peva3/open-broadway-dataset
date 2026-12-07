@@ -79,13 +79,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ozni"
-      performer: "David Hooks"
-      person_id: "21857"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Gideon"
       performer: "Douglas Campbell"
       person_id: "25644"
@@ -212,13 +205,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Unnamed role"
-      performer: "Douglas Campbell"
-      person_id: "25644"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Jahleel; Ozni"
       performer: "David Hooks"
       person_id: "21857"
@@ -229,13 +215,6 @@ people:
     - character: "Unnamed role"
       performer: "Ivor Francis"
       person_id: "49162"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Alan Bergmann"
-      person_id: "1764"
       billing: null
       start: null
       end: null
@@ -640,7 +619,6 @@ No pre-Broadway engagement recorded.
 | Malchiel | Marc Lenard |
 | Malchiel | Mark Lenard |
 | Orpah | Lorraine Egypt |
-| Ozni | David Hooks |
 | Purah | George Segal |
 | Shethulah | Edward K Holmes |
 | Shillem | Eric Berry |
@@ -648,8 +626,6 @@ No pre-Broadway engagement recorded.
 | Soldier | Amnon Meskin |
 | Soldier | Meir Ovadia |
 | Soldier | Bernard Chessler |
-| Unnamed role | Alan Bergmann |
-| Unnamed role | Douglas Campbell |
 | Unnamed role | Gerald Hiken |
 | Unnamed role | Ivor Francis |
 | Woman of Manasseh and Succoth | Florence Anglin |

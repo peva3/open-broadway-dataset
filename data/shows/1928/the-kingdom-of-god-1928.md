@@ -79,13 +79,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Sister Gracia, age 70"
-      performer: "Ethel Barrymore"
-      person_id: "31938"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Don Lorenzo"
       performer: "George Alison"
       person_id: "38284"
@@ -142,13 +135,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Sister Manuela"
-      performer: "Lenore Chippendale"
-      person_id: "66003"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ramon"
       performer: "Leslie Orleans"
       person_id: "66742"
@@ -187,20 +173,6 @@ people:
     - character: "The Dumb Girl"
       performer: "Patrice Amati"
       person_id: "86901"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Cecilia"
-      performer: "Phyllis Blake"
-      person_id: "90010"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Policarpo"
-      performer: "Ralph Roberts"
-      person_id: "91164"
       billing: null
       start: null
       end: null
@@ -379,7 +351,6 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Alphonse | Edward Teene |
 | Candelas | Ernestine Gaines |
-| Cecilia | Phyllis Blake |
 | Cecilia; Sister Juliana | Phyllis Blake |
 | Don Lorenzo | George Alison |
 | Engracia | Jane Towneley |
@@ -395,15 +366,12 @@ No pre-Broadway engagement recorded.
 | Maria Isabela; Sister Manuela | Lenore Chippendale |
 | Morenito | Charles Powers |
 | Paquita | Eleanor Powers |
-| Policarpo | Ralph Roberts |
 | Quica | Georgia Harvey |
 | Ramon | Leslie Orleans |
 | Sister Cristina | Gertrude Maitland |
 | Sister Dionisia | Jeannette Sherwin |
 | Sister Gracia, age 19; Sister Gracia, age 29; Sister Gracia, age 70 | Ethel Barrymore |
-| Sister Gracia, age 70 | Ethel Barrymore |
 | Sister Manuela | Anita Rothe |
-| Sister Manuela | Lenore Chippendale |
 | The Dumb Girl | Patrice Amati |
 | The Innocent | Georgie Drew Mendum |
 | Trajano | Harry Plimmer |

@@ -72,13 +72,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Lew"
-      performer: "Dan Poole"
-      person_id: "20725"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Simpkins"
       performer: "Edwin E Vickery"
       person_id: "28468"
@@ -89,13 +82,6 @@ people:
     - character: "Miss Brady"
       performer: "Ethel Griffies"
       person_id: "32048"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Stolper"
-      performer: "Frank Barnes"
-      person_id: "35205"
       billing: null
       start: null
       end: null
@@ -333,7 +319,6 @@ No pre-Broadway engagement recorded.
 | Jim Fales | Joseph Mackin Nerney |
 | Kurtz; Lew | Dan Poole |
 | Laboratory Assistant | Martin Perkins |
-| Lew | Dan Poole |
 | MacManus | Thomas Findlay |
 | Martin Brady | Arthur Byron |
 | Mary Brady | Anita Kerry |
@@ -343,7 +328,6 @@ No pre-Broadway engagement recorded.
 | Robert Graham | Russell Hardie |
 | Runch | William Franklin |
 | Simpkins | Edwin E Vickery |
-| Stolper | Frank Barnes |
 
 Roles are alphabetical; the source does not preserve billing order.
 

@@ -37,44 +37,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "The Creeper's Gal"
-      performer: "Alice Gorgas"
-      person_id: "3285"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Alice Sampson"
-      person_id: "3456"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "An Author"
-      performer: "Andrew Bishop"
-      person_id: "4648"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble"
       performer: "Anita Warton"
       person_id: "5161"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "August Golden"
-      person_id: "7669"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "The Dancer's Friend"
-      performer: "Billy Andrews"
-      person_id: "11448"
       billing: null
       start: null
       end: null
@@ -100,13 +65,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Specialty"
-      performer: "Charles Ridley"
-      person_id: "16901"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble"
       performer: "Cherokee Thornton"
       person_id: "17479"
@@ -121,23 +79,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Boss"
-      performer: "Columbus Jackson"
-      person_id: "19395"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Sailors"
       performer: "Cutout  Leonard"
       person_id: "20156"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Bridesmaid"
-      performer: "Dorothy Walker"
-      person_id: "25465"
       billing: null
       start: null
       end: null
@@ -170,34 +114,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "The Porter"
-      performer: "George Whittington"
-      person_id: "39609"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Haly"
-      performer: "Gertrude Gardeen"
-      person_id: "40235"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Crow Jane"
-      performer: "Harriet Williams"
-      person_id: "43604"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Bridesmaid"
-      performer: "Helen Wallace"
-      person_id: "45676"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Jelly Bean"
       performer: "Homer Tutt"
       person_id: "47191"
@@ -205,37 +121,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Dancing Dan"
-      performer: "Howard Elmore"
-      person_id: "47398"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble"
       performer: "Inez Glover"
       person_id: "48250"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Specialty"
-      performer: "Ivy Black"
-      person_id: "49170"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Bridesmaid"
-      performer: "Jean Wallace"
-      person_id: "53792"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Prophet"
-      performer: "Jimmie Baskette"
-      person_id: "55602"
       billing: null
       start: null
       end: null
@@ -254,72 +142,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Jethro"
-      performer: "John Mason"
-      person_id: "58075"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Princess Lulu"
-      performer: "Juanita Stinette"
-      person_id: "60630"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Entertainer"
-      performer: "Lena Wilson"
-      person_id: "65955"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Louise Williams"
-      person_id: "69659"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Colored Picnicker"
-      performer: "Lucy Yarborough"
-      person_id: "70068"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "High Yaller"
-      performer: "Mabel Ridley"
-      person_id: "71088"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble"
       performer: "Marie Fraine"
       person_id: "73464"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Specialty"
-      performer: "Marietta Warren"
-      person_id: "73798"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Mary King"
-      person_id: "75960"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Mary Welch"
-      person_id: "76328"
       billing: null
       start: null
       end: null
@@ -345,30 +170,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "The Dancer"
-      performer: "Neeka Shaw"
-      person_id: "84084"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Neil Bridges"
-      person_id: "84103"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble"
       performer: "Palm Roberts"
       person_id: "86577"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Pearl"
-      performer: "Pearl McCormack"
-      person_id: "88390"
       billing: null
       start: null
       end: null
@@ -401,13 +205,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "That"
-      performer: "Rosa White"
-      person_id: "95929"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble"
       performer: "Rose Anderson"
       person_id: "96044"
@@ -422,58 +219,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "The Orator"
-      performer: "Salem Whitney"
-      person_id: "97844"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Haly's Boy Friend"
-      performer: "Sterling Grant"
-      person_id: "101449"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Thomas R Hall"
-      person_id: "104715"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble"
       performer: "Thula Oryiz"
       person_id: "104859"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Tony Gaytzera"
-      person_id: "105892"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Lulia"
-      performer: "Virginia Branum"
-      person_id: "107806"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Detective"
-      performer: "William Edmonson"
-      person_id: "110559"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Bridesmaid"
-      performer: "Winifred Walker"
-      person_id: "111986"
       billing: null
       start: null
       end: null
@@ -943,35 +691,23 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | African Native; Ensemble | August Golden |
 | Africana; Temptress; The Dancer | Neeka Shaw |
-| An Author | Andrew Bishop |
 | An Author; Auctioneer; Slave Trader | Andrew Bishop |
 | Billy; Citizen; Slave Trader; The Dancer's Friend | Billy Andrews |
-| Boss | Columbus Jackson |
 | Boss; Nebo | Columbus Jackson |
-| Bridesmaid | Winifred Walker |
-| Bridesmaid | Dorothy Walker |
-| Bridesmaid | Helen Wallace |
-| Bridesmaid | Jean Wallace |
 | Bridesmaid; Ensemble | Winifred Walker |
 | Bridesmaid; Ensemble | Dorothy Walker |
 | Bridesmaid; Ensemble | Helen Wallace |
 | Bridesmaid; Ensemble | Jean Wallace |
-| Colored Picnicker | Lucy Yarborough |
 | Colored Picnicker; Ensemble | Lucy Yarborough |
 | Colored Picnicker; Ensemble; Specialty | Marietta Warren |
 | Congo-Lulu | Rookie Davis |
-| Crow Jane | Harriet Williams |
 | Crow Jane; Ensemble | Harriet Williams |
 | Crown Prince; Jelly Bean; The Creeper | J Homer Tutt |
-| Dancing Dan | Howard Elmore |
 | Dancing Dan; It | Howard Elmore |
 | Dancing Ivy; Ensemble; Specialty | Ivy Black |
-| Detective | William Edmonson |
 | Detective; Officer; Slave Trader | William Edmonson |
 | Elder Toots; King; The Orator | Salem Whitney |
-| Ensemble | Thomas R Hall |
 | Ensemble | Thula Oryiz |
-| Ensemble | Tony Gaytzera |
 | Ensemble | Bobby Johns |
 | Ensemble | Carrie Huff |
 | Ensemble | Cherokee Thornton |
@@ -980,20 +716,14 @@ No pre-Broadway engagement recorded.
 | Ensemble | Elmira Britt |
 | Ensemble | Emily Malloy |
 | Ensemble | Felix Northern |
-| Ensemble | Alice Sampson |
 | Ensemble | Frances Johnson |
 | Ensemble | Inez Glover |
 | Ensemble | Anita Warton |
 | Ensemble | Joe Northern |
 | Ensemble | Joe Robinson |
-| Ensemble | Louise Williams |
 | Ensemble | Marie Fraine |
-| Ensemble | Mary King |
-| Ensemble | Mary Welch |
-| Ensemble | August Golden |
 | Ensemble | May King |
 | Ensemble | Ausbrook |
-| Ensemble | Neil Bridges |
 | Ensemble | Palm Roberts |
 | Ensemble | Ralph Northern |
 | Ensemble | Rebecca Braxton |
@@ -1008,42 +738,24 @@ No pre-Broadway engagement recorded.
 | Ensemble; Specialty | Louise Williams |
 | Ensemble; Specialty | Mary King |
 | Ensemble; Specialty | Mary Welch |
-| Entertainer | Lena Wilson |
 | Entertainer; Mrs. Jenkins | Lena Wilson |
 | Glory; Haly; Soft-Stepper; Ensemble | Gertrude Gardeen |
 | Hally; Ensemble | Alice Sampson |
-| Haly | Gertrude Gardeen |
-| Haly's Boy Friend | Sterling Grant |
 | Haly's Boy Friend; Red; Slave Trader | Sterling Grant |
-| High Yaller | Mabel Ridley |
 | High Yaller; Pianist; Princess Ola; Ticket Girl | Mabel Ridley |
 | Jelly Bean | Homer Tutt |
 | Jen; Pearl | Pearl McCormack |
-| Jethro | John Mason |
 | Jethro; The Real Boss | John Mason |
-| Lulia | Virginia Branum |
 | Lulia; Soft-Stepper; Ensemble; Specialty | Virginia Branum |
 | Miranda; Princess Lulu | Juanita Stinette |
 | Officer; Prophet | Jimmie Baskette |
 | Officer; Specialty | Charles Ridley |
-| Pearl | Pearl McCormack |
-| Princess Lulu | Juanita Stinette |
 | Princess of Bataboula | Chappy Chapelle |
-| Prophet | Jimmie Baskette |
 | Quartette | Keys |
 | Queen; That | Rosa White |
 | Sailors | Cutout  Leonard |
 | Sailors; Specialty | Cutout &amp; Leonard |
-| Specialty | Charles Ridley |
-| Specialty | Ivy Black |
-| Specialty | Marietta Warren |
-| That | Rosa White |
-| The Creeper's Gal | Alice Gorgas |
 | The Creeper's Gal; Specialty | Alice Gorgas |
-| The Dancer | Neeka Shaw |
-| The Dancer's Friend | Billy Andrews |
-| The Orator | Salem Whitney |
-| The Porter | George Whittington |
 | The Porter; Specialty | George Whittington |
 
 Roles are alphabetical; the source does not preserve billing order.

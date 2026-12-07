@@ -66,13 +66,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble"
-      performer: "Catherine Cale"
-      person_id: "15325"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Sailors, Sisters, etc."
       performer: "Donald Smith"
       person_id: "24375"
@@ -596,7 +589,6 @@ No pre-Broadway engagement recorded.
 | Ensemble | Adele Story |
 | Ensemble | Vera Muller |
 | Ensemble | Victoria Menou |
-| Ensemble | Catherine Cale |
 | Ensemble | Frances Baviello |
 | Ensemble | Frances Moore |
 | Ensemble | Geraldine Olive |

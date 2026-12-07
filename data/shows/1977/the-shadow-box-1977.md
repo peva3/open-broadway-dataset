@@ -122,13 +122,6 @@ people:
       end: null
       note: null
     - character: "Unnamed role"
-      performer: "Josef Sommer"
-      person_id: "59351"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
       performer: "Thomas Hill"
       person_id: "104531"
       billing: null
@@ -693,7 +686,6 @@ No pre-Broadway engagement recorded.
 | Unnamed role | Clifton James |
 | Unnamed role | David Rasche |
 | Unnamed role | Gwyda DonHowe |
-| Unnamed role | Josef Sommer |
 | Unnamed role | Mary Carver |
 | Unnamed role | Dai Stockton |
 | Unnamed role | Georgia Southcotte |

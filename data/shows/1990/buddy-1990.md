@@ -44,93 +44,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Jingle Singer"
-      performer: "Caren Cole"
-      person_id: "14189"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "The Big Bopper"
-      performer: "David Mucci"
-      person_id: "22084"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Musician at Apollo"
-      performer: "Demo Cates"
-      person_id: "22916"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Jingle Singer, WWOL"
-      performer: "Denese Matthews"
-      person_id: "22925"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Clearlake MC"
-      performer: "Don Stitt"
-      person_id: "24113"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Hipockets Duncan"
       performer: "Fred Sanders"
       person_id: "36627"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer at Apollo"
-      performer: "Jerome Smith Jr."
-      person_id: "54846"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Bopper"
-      performer: "Jill Hennessy"
-      person_id: "55384"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Vi Petty"
-      performer: "Jo Lynn Burks"
-      person_id: "55766"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Buddy Holly"
-      performer: "Ken Triwush"
-      person_id: "63240"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "A Hayrider"
-      performer: "Kevin Fox"
-      person_id: "63637"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Norman Petty"
-      performer: "Kurt Ziskie"
-      person_id: "64244"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Woman in Woods"
-      performer: "Liliane Stilwell"
-      person_id: "67248"
       billing: null
       start: null
       end: null
@@ -156,58 +72,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "A Hayrider"
-      performer: "Melanie Doane"
-      person_id: "78037"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Buddy Holly"
       performer: "Paul Hipp"
       person_id: "87695"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "English DJ"
-      performer: "Paul McQuillan"
-      person_id: "87835"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Engineer (KDAV)"
-      performer: "Philip Anthony"
-      person_id: "89653"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "A Belmont"
-      performer: "Russ Jolly"
-      person_id: "96904"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Apollo Singer"
-      performer: "Sandra Caldwell"
-      person_id: "98468"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Jack Daw"
-      performer: "Steve Steiner"
-      person_id: "101599"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Decca Session Musician"
-      performer: "Tom Nash"
-      person_id: "105531"
       billing: null
       start: null
       end: null
@@ -983,11 +850,8 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| A Belmont | Russ Jolly |
 | A Belmont; A Hayrider; Decca Session Musician | Tom Nash |
 | A Belmont; Jerry Allison | Russ Jolly |
-| A Hayrider | Kevin Fox |
-| A Hayrider | Melanie Doane |
 | A Hayrider; A Snowbird; Candy; Peggy Sue | Melanie Doane |
 | A Hayrider; Clearlake MC; DJ (KPST); DJ at Apollo; Decca Engineer | Don Stitt |
 | A Hayrider; Decca Session Musician; Jack Daw; Murray Deutch | Steve Steiner |
@@ -997,38 +861,22 @@ No pre-Broadway engagement recorded.
 | A Snowbird; Jingle Singer; Mary Lou Sokoloff; Shirley; Woman in Woods | Caren Cole |
 | A Snowbird; Jingle Singer; Vi Petty; Woman in Woods | Jo Lynn Burks |
 | Apollo Singer | Lorene Scott |
-| Apollo Singer | Sandra Caldwell |
 | Apollo Singer; Jingle Singer, WWOL | Denese Matthews |
 | Apollo Singer; Jingle Singer, WWOL | Sandra Caldwell |
 | Autograph Hunter; Bopper; Buddy Holly; Decca Session Musician; Fourth Cricket; Man in Woods; Tommy | Ken Triwush |
 | Autograph Hunter; Bopper; Decca Engineer; Dion; English DJ | Paul McQuillan |
-| Bopper | Jill Hennessy |
-| Buddy Holly | Ken Triwush |
 | Buddy Holly | Paul Hipp |
-| Clearlake MC | Don Stitt |
-| Decca Session Musician | Tom Nash |
 | DJ (KRWP); Norman Petty | Kurt Ziskie |
 | DJ (WCLS); Decca Producer; The Big Bopper | David Mucci |
 | DJ (WDAS); Man at Apollo; Musician at Apollo | Demo Cates |
 | DJ (WWOL); Engineer (KDAV); Ritchie Valens | Philip Anthony |
-| Engineer (KDAV) | Philip Anthony |
-| English DJ | Paul McQuillan |
 | Ensemble | Louis Tucci |
 | Hipockets Duncan | Fred Sanders |
-| Jack Daw | Steve Steiner |
-| Jingle Singer | Caren Cole |
-| Jingle Singer, WWOL | Denese Matthews |
 | Jingle Singer, WWOL | Lorraine Scott |
 | Joe B. Mauldin | Bobby Prochaska |
-| Musician at Apollo | Demo Cates |
 | Musician at Apollo | Alvin Crawford |
 | Musician at Apollo | James H. Wiggins, Jr. |
 | Musician at Apollo; Performer at Apollo | Jerome Smith Jr. |
-| Norman Petty | Kurt Ziskie |
-| Performer at Apollo | Jerome Smith Jr. |
-| The Big Bopper | David Mucci |
-| Vi Petty | Jo Lynn Burks |
-| Woman in Woods | Liliane Stilwell |
 
 Roles are alphabetical; the source does not preserve billing order.
 

@@ -128,13 +128,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Officer Blum"
-      performer: "Roderick Maybee"
-      person_id: "95287"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Newcome"
       performer: "Ross Chetwynd"
       person_id: "96386"
@@ -152,13 +145,6 @@ people:
     - character: "Myrtle Tracey"
       performer: "Toni Gilman"
       person_id: "105796"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Victor Francen"
-      person_id: "107157"
       billing: null
       start: null
       end: null
@@ -342,8 +328,6 @@ No pre-Broadway engagement recorded.
 | Mrs. Shriver | Margery Maude |
 | Myrtle Tracey | Toni Gilman |
 | Newcome | Ross Chetwynd |
-| Officer Blum | Roderick Maybee |
-| Performer | Victor Francen |
 | Poole | A J Herbert |
 | Sam Hertz | Clarence Derwent |
 | Savage | Clay Clement |

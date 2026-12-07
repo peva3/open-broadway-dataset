@@ -45,22 +45,8 @@ people:
       end: null
       note: null
     - character: "Singer"
-      performer: "Burt Bier"
-      person_id: "13539"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Singer"
       performer: "Casper Roos"
       person_id: "15258"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Second Woman Customer"
-      performer: "Ceil Delli"
-      person_id: "15694"
       billing: null
       start: null
       end: null
@@ -75,13 +61,6 @@ people:
     - character: "Singer"
       performer: "Christian Gray"
       person_id: "17819"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Singer"
-      performer: "Christian Grey"
-      person_id: "17820"
       billing: null
       start: null
       end: null
@@ -142,30 +121,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Singer"
-      performer: "Georgia Creighton"
-      person_id: "39701"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Singer"
-      performer: "John Anania"
-      person_id: "56773"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Georgina"
       performer: "Julie Harris"
       person_id: "61183"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Singer"
-      performer: "Ken Ayers"
-      person_id: "63134"
       billing: null
       start: null
       end: null
@@ -269,13 +227,6 @@ people:
       end: null
       note: null
     - character: "Dancer"
-      performer: "Richard Korthaze"
-      person_id: "92889"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dancer"
       performer: "Suzanne France"
       person_id: "102334"
       billing: null
@@ -285,13 +236,6 @@ people:
     - character: "Dancer"
       performer: "Trudy Carson"
       person_id: "106251"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Jazz Musician"
-      performer: "Walter P Brown"
-      person_id: "109239"
       billing: null
       start: null
       end: null
@@ -827,7 +771,6 @@ No pre-Broadway engagement recorded.
 | Dancer | Ray Chabeau |
 | Dancer | Ray Kirchner |
 | Dancer | Renata Powers |
-| Dancer | Richard Korthaze |
 | Dancer | Eugene Kelton |
 | Dancer; Doctor | Richard Korthaze |
 | Francesco (Appeared in film sequence only) | Paul Sorvino |
@@ -835,7 +778,6 @@ No pre-Broadway engagement recorded.
 | Georgina | Julie Harris |
 | Harry the Waiter; Singer | John Anania |
 | Herbert Bushman | Dick O'Neill |
-| Jazz Musician | Walter P Brown |
 | Jazz Musician; Singer | Walter P Brown |
 | Mr. Allerton | Donald Burr |
 | Mrs. Allerton | Nancy Cushman |
@@ -843,16 +785,10 @@ No pre-Broadway engagement recorded.
 | Paola (Film Sequence) | Pola Chapelle |
 | Photographer; Singer | Christian Grey |
 | Roger Summerhill | Charles Nelson Reilly |
-| Second Woman Customer | Ceil Delli |
 | Second Woman Customer; Singer | Ceil Delli |
-| Singer | Burt Bier |
 | Singer | Casper Roos |
 | Singer | Christian Gray |
-| Singer | Christian Grey |
 | Singer | Eleanor Bergquist |
-| Singer | Georgia Creighton |
-| Singer | John Anania |
-| Singer | Ken Ayers |
 | Singer | Maryann Kerrick |
 | Singer | Randy Phillips |
 | Singer; Woman Customer | Georgia Creighton |

@@ -30,41 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Performer"
-      performer: "Betty Garde"
-      person_id: "10601"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Corbett Monica"
-      person_id: "19720"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Lee Lawson"
-      person_id: "65650"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Ray Walston"
-      person_id: "91647"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Renée Taylor"
-      person_id: "92273"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Agatha Sue"
       performer: "Lee Lawson"
       person_id: "65650"
@@ -274,11 +239,6 @@ No pre-Broadway engagement recorded.
 | Eddie | Ray Walston |
 | Jack | Corbett Monica |
 | Mrs. Gordon | Betty Garde |
-| Performer | Betty Garde |
-| Performer | Corbett Monica |
-| Performer | Lee Lawson |
-| Performer | Ray Walston |
-| Performer | Renée Taylor |
 | Sheila | Renée Taylor |
 
 Roles are alphabetical; the source does not preserve billing order.

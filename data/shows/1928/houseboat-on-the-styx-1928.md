@@ -65,20 +65,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Noah"
-      performer: "Clifford Heckinger"
-      person_id: "19082"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Specialty Dancer"
-      performer: "Dorothy Humphreys"
-      person_id: "25154"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Anne Boleyn"
       performer: "Edith Britton"
       person_id: "27017"
@@ -156,13 +142,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Napoleon"
-      performer: "Johnny Fields"
-      person_id: "58931"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Katherine Parr"
       performer: "Katharine Porter"
       person_id: "62172"
@@ -208,13 +187,6 @@ people:
     - character: "Specialty Dancer"
       performer: "Petra Olsen"
       person_id: "89504"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "A Servant"
-      performer: "Richard Macaleese"
-      person_id: "92941"
       billing: null
       start: null
       end: null
@@ -416,7 +388,6 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| A Servant | Richard Macaleese |
 | Adam | Norva |
 | Anne Boleyn | Edith Britton |
 | Anne of Cleves | Gloria Clare |
@@ -437,9 +408,7 @@ No pre-Broadway engagement recorded.
 | Lucretia Borgia | Mary McDonald |
 | Morgan; A Servant | Richard Macaleese |
 | Mrs. Noah | Jessie Graham |
-| Napoleon | Johnny Fields |
 | Nero | Harry Hermsen |
-| Noah | Clifford Heckinger |
 | P.T. Barnum | Harry Bates |
 | Ponce de Leon | Sam Ash |
 | Queen Elizabeth | Blanche Ring |
@@ -452,7 +421,6 @@ No pre-Broadway engagement recorded.
 | Sir Walter Raleigh | Hal Forde |
 | Specialty Dancer | Vera Clarke |
 | Specialty Dancer | Al Jordan |
-| Specialty Dancer | Dorothy Humphreys |
 | Specialty Dancer | Petra Olsen |
 
 Roles are alphabetical; the source does not preserve billing order.

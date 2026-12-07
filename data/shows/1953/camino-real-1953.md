@@ -30,37 +30,9 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Ensemble at the Fiesta"
-      performer: "Antony Vorno"
-      person_id: "6397"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Street Vendor"
-      performer: "Aza Bard"
-      person_id: "7883"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Esmeralda"
       performer: "Barbara Baxley"
       person_id: "8128"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble at the Fiesta"
-      performer: "Charlotte Jones"
-      person_id: "17320"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "The Instructor"
-      performer: "David J Stewart"
-      person_id: "21880"
       billing: null
       start: null
       end: null
@@ -72,30 +44,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Abdullah"
-      performer: "Ernesto Gonzalez"
-      person_id: "31630"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Gutman"
       performer: "Frank Silvera"
       person_id: "35959"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "2nd Street Cleaner"
-      performer: "Fred Sadoff"
-      person_id: "36624"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble at the Fiesta"
-      performer: "Gluck Sandor"
-      person_id: "41175"
       billing: null
       start: null
       end: null
@@ -114,13 +65,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "A Romantic Poet"
-      performer: "Hurd Hatfield"
-      person_id: "47819"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "The Gypsy"
       performer: "Jennie Goldstein"
       person_id: "54459"
@@ -135,65 +79,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Guest"
-      performer: "Joanna Vischer"
-      person_id: "56105"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "A Gentleman of Fortune"
       performer: "Joseph Anthony"
       person_id: "59389"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Lady Mulligan"
-      performer: "Lucille Patton"
-      person_id: "69937"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble at the Fiesta"
-      performer: "Martin Balsam"
-      person_id: "75212"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Guest"
-      performer: "Mary Grey"
-      person_id: "75823"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble at the Fiesta"
-      performer: "Mike Gazzo"
-      person_id: "79597"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "1st Street Cleaner"
-      performer: "Nehemiah Persoff"
-      person_id: "84089"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Passenger"
-      performer: "Page Johnson"
-      person_id: "86558"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Lord Mulligan"
-      performer: "Parker Wilson"
-      person_id: "86745"
       billing: null
       start: null
       end: null
@@ -205,37 +93,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Lobo"
-      performer: "Ronnie Aul"
-      person_id: "95848"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Street Vendor"
-      performer: "Ruth Volner"
-      person_id: "97466"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Passenger"
-      performer: "Salem Ludwig"
-      person_id: "97843"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "La Madrecita de los Perdidos"
       performer: "Vivian Nathan"
       person_id: "108192"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Passenger"
-      performer: "William Lennard"
-      person_id: "111062"
       billing: null
       start: null
       end: null
@@ -598,27 +458,18 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | 1st Officer | Henry Silva |
-| 1st Street Cleaner | Nehemiah Persoff |
 | 1st Street Cleaner; Ensemble at the Fiesta | Nehemiah Persoff |
 | 2nd Market Woman; Ensemble at the Fiesta; Guest; Passenger; Street Vendor | Joanna Vischer |
 | 2nd Officer; Ensemble at the Fiesta; Passenger | William Lennard |
-| 2nd Street Cleaner | Fred Sadoff |
 | 2nd Street Cleaner; Ensemble at the Fiesta | Fred Sadoff |
 | A Bum in a Window; Ensemble at the Fiesta; Guest; Pilot of the Fugitivo | Martin Balsam |
 | A Gentleman of Fortune | Joseph Anthony |
 | A Grotesque Mummer; Ensemble at the Fiesta; Street Vendor | Gluck Sandor |
 | A Lady of Legend | Jo Van Fleet |
-| A Romantic Poet | Hurd Hatfield |
 | A Romantic Poet; An Ancient Knight | Hurd Hatfield |
 | A. Ratt; Ensemble at the Fiesta; Passenger | Mike Gazzo |
-| Abdullah | Ernesto Gonzalez |
 | Abdullah; Ensemble at the Fiesta; Street Vendor | Ernesto Gonzalez |
 | Assistant Instructor; Ensemble at the Fiesta; Guest; Lord Mulligan | Parker Wilson |
-| Ensemble at the Fiesta | Charlotte Jones |
-| Ensemble at the Fiesta | Gluck Sandor |
-| Ensemble at the Fiesta | Antony Vorno |
-| Ensemble at the Fiesta | Martin Balsam |
-| Ensemble at the Fiesta | Mike Gazzo |
 | Ensemble at the Fiesta; Eva; Guest; Passenger | Mary Grey |
 | Ensemble at the Fiesta; Lobo | Ronnie Aul |
 | Ensemble at the Fiesta; Market Woman; Passenger; Street Vendor | Charlotte Jones |
@@ -626,28 +477,17 @@ No pre-Broadway engagement recorded.
 | Ensemble at the Fiesta; Passenger; Street Vendor | Ruth Volner |
 | Ensemble at the Fiesta; Rosita; Street Vendor | Aza Bard |
 | Esmeralda | Barbara Baxley |
-| Guest | Joanna Vischer |
-| Guest | Mary Grey |
 | Guest; Lady Mulligan | Lucille Patton |
 | Gutman | Frank Silvera |
 | Kilroy | Eli Wallach |
 | La Madrecita de los Perdidos | Vivian Nathan |
-| Lady Mulligan | Lucille Patton |
-| Lobo | Ronnie Aul |
-| Lord Mulligan | Parker Wilson |
 | Medical Student; Passenger; Waiter | Page Johnson |
 | Nursie; Passenger; The Loan Shark | Salem Ludwig |
-| Passenger | William Lennard |
-| Passenger | Page Johnson |
-| Passenger | Salem Ludwig |
 | Son of La Madrecita de los Perdidos | Rolando Valdez |
-| Street Vendor | Aza Bard |
-| Street Vendor | Ruth Volner |
 | Survivor | Guy Thomajan |
 | Survivor | Guy Edward Thomajan |
 | The Baron; The Instructor | David J Stewart |
 | The Gypsy | Jennie Goldstein |
-| The Instructor | David J Stewart |
 
 Roles are alphabetical; the source does not preserve billing order.
 

@@ -199,13 +199,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Lt. Davergne"
-      performer: "Kent Cottam"
-      person_id: "63520"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble"
       performer: "Kita Bouroff+de+Sesa"
       person_id: "63961"
@@ -237,13 +230,6 @@ people:
     - character: "Ali Ben Ali"
       performer: "Michael Kermoyan"
       person_id: "78847"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Mindar"
-      performer: "Nicholas Scarpinati"
-      person_id: "84613"
       billing: null
       start: null
       end: null
@@ -649,11 +635,9 @@ No pre-Broadway engagement recorded.
 | General Birabeau | Shepperd Strudwick |
 | Hadji | Dick Ensslen |
 | Hassi | Mandingo Shaka |
-| Lt. Davergne | Kent Cottam |
 | Margot Bonvalet | Chris Callan |
 | Margot Bonvalet Alternate on Wednesday and Saturday matinees | Carol Jeanne Tenney |
 | Margot Vonvalet | Christopher Callen |
-| Mindar | Nicholas Scarpinati |
 | Neri | Ruby Greene |
 | Neri | Ruby Greene Aspinall |
 | Palace Guard | Frederick Sampson III |

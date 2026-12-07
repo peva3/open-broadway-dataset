@@ -121,13 +121,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Josh"
-      performer: "Tony Gillan"
-      person_id: "105896"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Charlie"
       performer: "Tony Shalhoub"
       person_id: "105966"
@@ -949,7 +942,6 @@ No pre-Broadway engagement recorded.
 | Hannah Di Blindeh | Marilyn Sokol |
 | Jimmy Scalso | John Procaccino |
 | Joey; Josh | Tony Gillan |
-| Josh | Tony Gillan |
 | Josh | Robert Canaan |
 | Nick | William Biff McGuire |
 | Nick | Michael M Ryan |

@@ -156,13 +156,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Unnamed role"
-      performer: "Tom Nelis"
-      person_id: "105533"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Karl Schell"
       performer: "George Abud"
       person_id: "38275"
@@ -1137,7 +1130,6 @@ No pre-Broadway engagement recorded.
 | Peter Dummermut | David Garrison |
 | Peter Dummermut, Father Josef, Otto, Hans Nusselin, Rudi | Ken Krugman |
 | Rudi | Tom Nelis |
-| Unnamed role | Tom Nelis |
 | Young Anton | John Riddle |
 | Young Anton, Karl, Jacob Chicken, Louis Perch | Matt Dengler |
 | Young Claire | Michelle Veintimilla |

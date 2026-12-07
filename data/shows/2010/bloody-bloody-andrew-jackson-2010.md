@@ -51,23 +51,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Black Fox"
-      performer: "Bryce Pinkham"
-      person_id: "13335"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Lyncoya"
       performer: "Cameron Ocasio"
       person_id: "14051"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Andrew Sr."
-      performer: "Darren Goldstein"
-      person_id: "21324"
       billing: null
       start: null
       end: null
@@ -79,23 +65,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Naomi"
-      performer: "Emily Young"
-      person_id: "30812"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Performer"
       performer: "Erin Felgar"
       person_id: "31376"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Red Eagle"
-      performer: "Greg Hildreth"
-      person_id: "41885"
       billing: null
       start: null
       end: null
@@ -107,20 +79,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Citizen"
-      performer: "James Barry"
-      person_id: "51204"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Cobbler"
-      performer: "Jeff Hiller"
-      person_id: "54184"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Performer"
       performer: "Joe Jung"
       person_id: "56358"
@@ -128,30 +86,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Erica"
-      performer: "Kate Cullen Roberts"
-      person_id: "62014"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "The Storyteller"
       performer: "Kristine Nielsen"
       person_id: "64183"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Keokuk"
-      performer: "Lucas Near Verbrugghe"
-      person_id: "69743"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Florida Woman"
-      performer: "Maria Elena Ramirez"
-      person_id: "73082"
       billing: null
       start: null
       end: null
@@ -924,33 +861,24 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Andrew Jackson | Benjamin Walker |
-| Andrew Sr. | Darren Goldstein |
 | Andrew Sr.; Calhoun | Darren Goldstein |
 | Announcer; Female Soloist; Naomi | Emily Young |
-| Black Fox | Bryce Pinkham |
 | Black Fox; Clay | Bryce Pinkham |
-| Citizen | James Barry |
 | Citizen; Male Soloist; Phil | James Barry |
-| Cobbler | Jeff Hiller |
 | Cobbler; Florida Man; John Quincy Adams; Messenger; Tour Guide | Jeff Hiller |
 | Elizabeth; Erica | Kate Cullen Roberts |
-| Erica | Kate Cullen Roberts |
 | Female Ensemble; Toula | Nadia Quinn |
-| Florida Woman | Maria Elena Ramirez |
 | Florida Woman; Rachel | Maria Elena Ramirez |
 | James Monroe | Ben Steinfeld |
-| Keokuk | Lucas Near Verbrugghe |
 | Keokuk; Van Buren | Lucas Near Verbrugghe |
 | Lyncoya | Cameron Ocasio |
 | Lyncoya | Aiden Eyrick |
 | Monroe | Ben Steinfeld |
-| Naomi | Emily Young |
 | Performer | Eli James |
 | Performer | Erin Felgar |
 | Performer | Heath Calvert |
 | Performer | Joe Jung |
 | Performer | Maria Christina Oliveras |
-| Red Eagle | Greg Hildreth |
 | Red Eagle; University President | Greg Hildreth |
 | The Storyteller | Kristine Nielsen |
 | Woman | Nadia Quinn |

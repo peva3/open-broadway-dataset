@@ -45,20 +45,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "The Peasant"
-      performer: "Andrew Fitch"
-      person_id: "4697"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Player"
-      performer: "Anthony Wayne"
-      person_id: "6280"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Theo"
       performer: "Ashton Woerz"
       person_id: "7502"
@@ -87,30 +73,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Player"
-      performer: "Colin Cunliffe"
-      person_id: "19308"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Lewis"
       performer: "Erik Altemus"
       person_id: "31333"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Player"
-      performer: "Gregory Arsenal"
-      person_id: "41947"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Player"
-      performer: "Lolita Costet"
-      person_id: "68444"
       billing: null
       start: null
       end: null
@@ -136,23 +101,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Player"
-      performer: "Orion Griffiths"
-      person_id: "86140"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Leading Player"
       performer: "Patina Miller"
       person_id: "86897"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Player"
-      performer: "Philip Rosenberg"
-      person_id: "89833"
       billing: null
       start: null
       end: null
@@ -171,13 +122,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "The Noble"
-      performer: "Stephanie Pope"
-      person_id: "101163"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Charles"
       performer: "Terrence Mann"
       person_id: "103492"
@@ -188,13 +132,6 @@ people:
     - character: "Player"
       performer: "Viktoria Grimmy"
       person_id: "107358"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Bolero"
-      performer: "Yannick Thomas"
-      person_id: "112230"
       billing: null
       start: null
       end: null
@@ -2342,7 +2279,6 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Berthe | Andrea Martin |
-| Bolero | Yannick Thomas |
 | Catherine | Rachel Bay Jones |
 | Charles | Terrence Mann |
 | Fastrada | Charlotte d'Amboise |
@@ -2353,14 +2289,8 @@ No pre-Broadway engagement recorded.
 | Pippin | Matthew James Thomas |
 | Player | Bethany Moore |
 | Player | Viktoria Grimmy |
-| Player | Colin Cunliffe |
-| Player | Gregory Arsenal |
-| Player | Anthony Wayne |
-| Player | Lolita Costet |
 | Player | Molly Tynes |
 | Player | Olga Karmansky |
-| Player | Orion Griffiths |
-| Player | Philip Rosenberg |
 | Player; Bolero | Lolita Costet |
 | Player; Bolero; Á l’aveugle | Yannick Thomas |
 | Player; Head | Colin Cunliffe |
@@ -2370,8 +2300,6 @@ No pre-Broadway engagement recorded.
 | Player; The Manson Trio | Anthony Wayne |
 | Player; “With You Hand Balancing | Philip Rosenberg |
 | Player; “With You Hand Balancing; Á l’aveugle | Gregory Arsenal |
-| The Noble | Stephanie Pope |
-| The Peasant | Andrew Fitch |
 | Theo | Andrew Cekala |
 | Theo | Ashton Woerz |
 | Unnamed role | Tovah Feldshuh |

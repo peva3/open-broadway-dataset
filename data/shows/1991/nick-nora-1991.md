@@ -31,36 +31,8 @@ venues:
 people:
   cast:
     - character: "Performer"
-      performer: "Barry Bostwick"
-      person_id: "8512"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Chris Sarandon"
-      person_id: "17769"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Christine Baranski"
-      person_id: "17891"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
       performer: "Cynthia Thole"
       person_id: "20236"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Debra Monk"
-      person_id: "22741"
       billing: null
       start: null
       end: null
@@ -75,20 +47,6 @@ people:
     - character: "Selznick"
       performer: "Hal Robinson"
       person_id: "42930"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Jeff Brooks"
-      person_id: "54148"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Joanna Gleason"
-      person_id: "56082"
       billing: null
       start: null
       end: null
@@ -128,13 +86,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Waitress"
-      performer: "Kristen Wilson"
-      person_id: "64146"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Performer"
       performer: "Mark S Hoebee"
       person_id: "74784"
@@ -166,13 +117,6 @@ people:
     - character: "Victor Moisa"
       performer: "Richard Muenz"
       person_id: "92996"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Thom Sesma"
-      person_id: "104314"
       billing: null
       start: null
       end: null
@@ -257,13 +201,6 @@ people:
     - character: "Delli; Waitress"
       performer: "Kristen Wilson"
       person_id: "64146"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Yvette Lawrence"
-      person_id: "112380"
       billing: null
       start: null
       end: null
@@ -721,24 +658,15 @@ No pre-Broadway engagement recorded.
 | Nick Charles | Barry Bostwick |
 | Nora Charles | Joanna Gleason |
 | Nora Charles | Kay McClelland |
-| Performer | Thom Sesma |
-| Performer | Chris Sarandon |
-| Performer | Christine Baranski |
 | Performer | Cynthia Thole |
-| Performer | Debra Monk |
-| Performer | Jeff Brooks |
-| Performer | Joanna Gleason |
 | Performer | Mark S Hoebee |
 | Performer | Michael Lombardi |
-| Performer | Barry Bostwick |
 | Selznick | Hal Robinson |
 | Spider Malloy | Jeff Brooks |
 | Tracy Gardner | Christine Baranski |
-| Unnamed role | Yvette Lawrence |
 | Unnamed role | Josie de+Guzman |
 | Victor Moisa | Chris Sarandon |
 | Victor Moisa | Richard Muenz |
-| Waitress | Kristen Wilson |
 | Yukido | Thom Sesma |
 
 Roles are alphabetical; the source does not preserve billing order.

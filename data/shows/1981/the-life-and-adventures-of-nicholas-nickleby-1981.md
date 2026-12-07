@@ -30,72 +30,9 @@ venues:
   tours: []
 people:
   cast:
-    - character: "George"
-      performer: "Alan Gill"
-      person_id: "1825"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Mr. Wagstaff"
-      performer: "Alun Armstrong"
-      person_id: "4068"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Mr. Bonney"
-      performer: "Andrew Hawkins"
-      person_id: "4717"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "John Browdie"
-      performer: "Bob Peck"
-      person_id: "12114"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Performer"
       performer: "Catherine Brandon"
       person_id: "15315"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Tilda Price"
-      performer: "Cathryn Harrison"
-      person_id: "15507"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Walter Bray"
-      performer: "Christopher Benjamin"
-      person_id: "18015"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Mr. Snobb"
-      performer: "Christopher Ravenscroft"
-      person_id: "18139"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Coachman"
-      performer: "Clyde Pollitt"
-      person_id: "19221"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Sir Matthew Pupker"
-      performer: "David Lloyd Meredith"
-      person_id: "21999"
       billing: null
       start: null
       end: null
@@ -107,135 +44,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Hawk's Rival"
-      performer: "Edward Petherbridge"
-      person_id: "28205"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Kate Nickleby"
-      performer: "Emily Richard"
-      person_id: "30771"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "The Infant Phenomenon"
-      performer: "Hilary Townley"
-      person_id: "46966"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ned Cheeryble"
-      performer: "Hubert Rees"
-      person_id: "47618"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Roberts"
-      performer: "Ian East"
-      person_id: "47910"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Scaley"
-      performer: "Ian McNeice"
-      person_id: "47945"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Mrs. Wititterley"
-      performer: "Janet Dale"
-      person_id: "52849"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Mr. Cutler"
-      performer: "Jeffery Dench"
-      person_id: "54259"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "William"
-      performer: "John McEnery"
-      person_id: "58112"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Opera Singer"
-      performer: "John Woodvine"
-      person_id: "58860"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Performer"
       performer: "Katherine Levy"
       person_id: "62318"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Mrs. Crummles"
-      performer: "Lila Kaye"
-      person_id: "67199"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Madeline Bray"
-      performer: "Lucy Gutteridge"
-      person_id: "70022"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Policeman"
-      performer: "Mark Tandy"
-      person_id: "74819"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Jackson"
-      performer: "Nicholas Gecks"
-      person_id: "84563"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Mr. Kenwigs"
-      performer: "Patrick Godfrey"
-      person_id: "87183"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Mrs. Nickleby"
-      performer: "Priscilla Morgan"
-      person_id: "90431"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Flunkey"
-      performer: "Richard Simpson"
-      person_id: "93152"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Pugstyles"
-      performer: "Roderick Horn"
-      person_id: "95286"
       billing: null
       start: null
       end: null
@@ -247,79 +58,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Miss La Creevy"
-      performer: "Rose Hill"
-      person_id: "96128"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Milliner"
-      performer: "Sally Nesbitt"
-      person_id: "97964"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Pitcher"
-      performer: "Sharon Bower"
-      person_id: "99514"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Mrs. Kenwigs"
-      performer: "Shirley King"
-      person_id: "99924"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Belling"
-      performer: "Stephen Rashbrook"
-      person_id: "101379"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Fanny Squeers"
-      performer: "Suzanne Bertish"
-      person_id: "102304"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Master Percy Crummles"
-      performer: "Teddy Kempner"
-      person_id: "103343"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Mrs. Snevellicci"
-      performer: "Thelma Whiteley"
-      person_id: "104077"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Mr. Lillyvick"
-      performer: "Timothy Kightley"
-      person_id: "105074"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Performer"
       performer: "Wilfred Grove"
       person_id: "109871"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Mr. Snawley"
-      performer: "William Maxwell"
-      person_id: "111136"
       billing: null
       start: null
       end: null
@@ -1215,39 +956,27 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Alphonse; Belling; Milliner; Mr. Bane | Stephen Rashbrook |
 | Arthur Gride; Landlord; Mr. Blightey; Mr. Cutler | Jeffery Dench |
-| Belling | Stephen Rashbrook |
 | Benjamin; Master Percy Crummles; Mr. Pluck; Peters; Tix | Teddy Kempner |
 | Bolder; Master Crummles; Mr. Pyke; Policeman | Mark Tandy |
 | Brooker; Coachman; Mr. Folair | Clyde Pollitt |
 | Captain Adams; Coates; Mr. Bonney; Mr. Hetherington; Opera Singer; Policeman | Andrew Hawkins |
 | Casino Proprietor; Irate Gentleman; Jennings; Mr. Kenwigs; The Man Next Door | Patrick Godfrey |
 | Charles Cheeryble; Sir Matthew Pupker | David Lloyd Meredith |
-| Coachman | Clyde Pollitt |
 | Cobbey; Mr. Mantalini; Mr. Snevellicci; William | John McEnery |
 | Colonel Chowser; Flunkey; Mr. Lillyvick; Surgeon | Timothy Kightley |
 | Croupier; Scaley; Young Wackford Squeers | Ian McNeice |
-| Fanny Squeers | Suzanne Bertish |
 | Fanny Squeers; Milliner; Miss Snevellicci; Peg Sliderskew | Suzanne Bertish |
-| Flunkey | Richard Simpson |
 | Flunkey; Mr. Fluggers; Old Lord; Tim Linkinwater | Richard Simpson |
 | Frank Cheeryble; Mobbs; Mr. Lenville; Mr. Snobb | Christopher Ravenscroft |
-| George | Alan Gill |
 | George; Graymarsh; Keeper; Westwood | Alan Gill |
 | Hannah; Milliner; Morleena Kenwigs; Snawley Minor; The Infant Phenomenon; Young Woman | Hilary Townley |
-| Hawk's Rival | Edward Petherbridge |
 | Hawk's Rival; Newman Noggs | Edward Petherbridge |
-| Jackson | Nicholas Gecks |
 | Jackson; Lord Frederick Verisopht | Nicholas Gecks |
-| John Browdie | Bob Peck |
 | John Browdie; Sir Mulberry Hawk | Bob Peck |
-| Kate Nickleby | Emily Richard |
 | Kate Nickleby; Mrs. Curdle | Emily Richard |
 | Lady From Downstairs; Miss La Creevy; Mrs. Grudden | Rose Hill |
 | Madame Mantalini; Mrs. Snevellicci; Nurse | Thelma Whiteley |
-| Madeline Bray | Lucy Gutteridge |
 | Madeline Bray; Milliner; Miss Ledrock; Sprouter; Young Fiancée | Lucy Gutteridge |
-| Master Percy Crummles | Teddy Kempner |
-| Milliner | Sally Nesbitt |
 | Milliner; Miss Bravassa; Mrs. Kenwigs' Sister; Opera Singer; Pitcher; Rich Lady; Waitress | Sharon Bower |
 | Milliner; Miss Ganzingi; Phib; Waitress | Sally Nesbitt |
 | Milliner; Miss Henrietta Petowker; Tilda Price | Cathryn Harrison |
@@ -1255,43 +984,18 @@ No pre-Broadway engagement recorded.
 | Milliner; Mr. Pailey; Mr. Snawley; Tomkins | William Maxwell |
 | Miss Belvawney; Miss Knag; Mrs. Cutler; Mrs. Snawley; Mrs. Wititterley; Snawley Major | Janet Dale |
 | Miss Green; Mrs. Nickleby | Priscilla Morgan |
-| Miss La Creevy | Rose Hill |
-| Mr. Bonney | Andrew Hawkins |
 | Mr. Curdle; Ned Cheeryble | Hubert Rees |
-| Mr. Cutler | Jeffery Dench |
-| Mr. Kenwigs | Patrick Godfrey |
-| Mr. Lillyvick | Timothy Kightley |
-| Mr. Snawley | William Maxwell |
-| Mr. Snobb | Christopher Ravenscroft |
 | Mr. Squeers; Mr. Wagstaff | Alun Armstrong |
 | Mr. Vincent Crummles; Walter Bray | Christopher Benjamin |
-| Mr. Wagstaff | Alun Armstrong |
 | Mr. Wititterley; Pugstyles; Umpire | Roderick Horn |
-| Mrs. Crummles | Lila Kaye |
 | Mrs. Crummles; Mrs. Squeers | Lila Kaye |
-| Mrs. Kenwigs | Shirley King |
 | Mrs. Kenwigs; Mrs. Lenville; Rich Lady | Shirley King |
-| Mrs. Nickleby | Priscilla Morgan |
-| Mrs. Snevellicci | Thelma Whiteley |
-| Mrs. Wititterley | Janet Dale |
-| Ned Cheeryble | Hubert Rees |
 | Nicholas Nickleby | Roger Rees |
-| Opera Singer | John Woodvine |
 | Opera Singer; Ralph Nickleby | John Woodvine |
 | Performer | Wilfred Grove |
 | Performer | Catherine Brandon |
 | Performer | Katherine Levy |
-| Pitcher | Sharon Bower |
-| Policeman | Mark Tandy |
-| Pugstyles | Roderick Horn |
-| Roberts | Ian East |
-| Scaley | Ian McNeice |
-| Sir Matthew Pupker | David Lloyd Meredith |
 | Smike | David Threlfall |
-| The Infant Phenomenon | Hilary Townley |
-| Tilda Price | Cathryn Harrison |
-| Walter Bray | Christopher Benjamin |
-| William | John McEnery |
 
 Roles are alphabetical; the source does not preserve billing order.
 

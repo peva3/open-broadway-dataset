@@ -79,13 +79,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Danny"
-      performer: "Patrick Garner"
-      person_id: "87180"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Danny; Marty"
       performer: "Patrick Garner"
       person_id: "87180"
@@ -509,7 +502,6 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Danny | James Mountcastle |
-| Danny | Patrick Garner |
 | Danny; Marty | Patrick Garner |
 | Debra | Claudia Shear |
 | Debra | Julie Boyd |

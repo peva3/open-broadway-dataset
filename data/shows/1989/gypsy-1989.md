@@ -44,23 +44,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Miss Cratchitt"
-      performer: "Barbara Erwin"
-      person_id: "8209"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Hollywood Blonde"
       performer: "Barbara Folts"
       person_id: "8219"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Newsboy"
-      performer: "Bobby John Carter"
-      person_id: "12295"
       billing: null
       start: null
       end: null
@@ -142,20 +128,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Bougeron-Cochon"
-      performer: "Jim Bracchitta"
-      person_id: "55445"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "George"
-      performer: "John Remme"
-      person_id: "58426"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Herbie"
       performer: "Jonathan Hadary"
       person_id: "59144"
@@ -180,13 +152,6 @@ people:
     - character: "Agnes"
       performer: "Lori Ann Mahl"
       person_id: "68635"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Phil"
-      performer: "Mace Barrett"
-      person_id: "71176"
       billing: null
       start: null
       end: null
@@ -233,23 +198,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Cigar"
-      performer: "Ronn Carroll"
-      person_id: "95839"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Hollywood Blonde"
       performer: "Teri Furr"
       person_id: "103469"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Uncle Jocko"
-      performer: "Tony Hoty"
-      person_id: "105905"
       billing: null
       start: null
       end: null
@@ -262,13 +213,6 @@ people:
       end: null
       note: null
     - character: "Rose"
-      performer: "Tyne Daly"
-      person_id: "106355"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
       performer: "Tyne Daly"
       person_id: "106355"
       billing: null
@@ -1736,14 +1680,11 @@ No pre-Broadway engagement recorded.
 | Baby June | Christen Tassin |
 | Baby Louise | Kristen Mahon |
 | Balloon Girl | Jeana Haege |
-| Bougeron-Cochon | Jim Bracchitta |
 | Bougeron-Cochon; Pastey | Jim Bracchitta |
-| Cigar | Ronn Carroll |
 | Cigar; Pop | Ronn Carroll |
 | Clarence (and his classic clarinet); Newsboy | Bobby John Carter |
 | Electra | Anna McNeely |
 | Flagstaff | Paul Geraci |
-| George | John Remme |
 | George; Mr. Goldstone | John Remme |
 | Herbie | Jonathan Hadary |
 | Hollywood Blonde | Teri Furr |
@@ -1758,21 +1699,16 @@ No pre-Broadway engagement recorded.
 | Louise | Crista Moore |
 | Maid | Ginger Prince |
 | Mazeppa | Jana Robbins |
-| Miss Cratchitt | Barbara Erwin |
 | Miss Cratchitt; Tessie Tura | Barbara Erwin |
-| Newsboy | Bobby John Carter |
 | Newsboy | Danny Cistone |
 | Newsboy | Demetri Callas |
 | Newsboy | Jason Minor |
 | Performer | Eric H Kaufman |
 | Performer | Julie Graves |
-| Phil | Mace Barrett |
 | Phil; Weber | Mace Barrett |
 | Rose | Tyne Daly |
 | St. Paul | Alec Timerman |
 | Tulsa | Robert Lambert |
-| Uncle Jocko | Tony Hoty |
-| Unnamed role | Tyne Daly |
 | Unnamed role | Jamie Ross |
 | Unnamed role | Linda Lavin |
 | Yonkers | Bruce Moore |

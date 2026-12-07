@@ -65,13 +65,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ward Heeler"
-      performer: "Charles O'Connor"
-      person_id: "16795"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Saxophone Player"
       performer: "Charles Thompson"
       person_id: "17048"
@@ -103,13 +96,6 @@ people:
     - character: "Page"
       performer: "Edward Craven"
       person_id: "27792"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Second Girl"
-      performer: "Frances Simon"
-      person_id: "34823"
       billing: null
       start: null
       end: null
@@ -278,13 +264,6 @@ people:
     - character: "Bogelman"
       performer: "Stuart Brown"
       person_id: "101813"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "First Girl"
-      performer: "Tallulah Wesley"
-      person_id: "102965"
       billing: null
       start: null
       end: null
@@ -484,7 +463,6 @@ No pre-Broadway engagement recorded.
 | Dr. Hammerhoch | Maurice Cass |
 | Dr. Podmore | Bertram Marburgh |
 | Elderly Lady | Virginia Tracy |
-| First Girl | Tallulah Wesley |
 | Girl; Second Girl | Frances Simon |
 | Gus | Horace McMahon |
 | Harold | Richard Huey |
@@ -512,11 +490,9 @@ No pre-Broadway engagement recorded.
 | Saxophone Player | Charles P Thompson |
 | Saxophone Player | Charles Thompson |
 | Scrub Woman | Jessie Graham |
-| Second Girl | Frances Simon |
 | Soprano | Mary Kemble |
 | Tony | Jack Rigo |
 | Tragedian | William Friend |
-| Ward Heeler | Charles O'Connor |
 | Whelpley | St Clair Bayfield |
 
 Roles are alphabetical; the source does not preserve billing order.

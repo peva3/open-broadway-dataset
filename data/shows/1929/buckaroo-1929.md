@@ -51,13 +51,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Performer"
-      performer: "Charles Hannan"
-      person_id: "16443"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Benny Morris"
       performer: "Clyde Dilson"
       person_id: "19202"
@@ -382,7 +375,6 @@ No pre-Broadway engagement recorded.
 | Maxine Madison | Ruth Easton |
 | Nosebag | Harold Moffet |
 | Pecos Kid (Indian Hill, Wyoming) | J S Boatsman |
-| Performer | Charles Hannan |
 | Rita Arnaldo (Taos, New Mexico) | Violet Dunn |
 | Sam Sundown (Mexico City, Mexico) | Augie Gomez |
 | Shorty Scott (Ocmulgee, Oklahoma) | Fred Miller |

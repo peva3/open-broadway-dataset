@@ -51,23 +51,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Eugene Charlier"
-      performer: "Francis Lister"
-      person_id: "35045"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Monsieur Paulet"
       performer: "Frederick Graham"
       person_id: "36926"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Gerald Oliver Smith"
-      person_id: "39924"
       billing: null
       start: null
       end: null
@@ -295,7 +281,6 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Baron Fernand Cassini; Eugene Charlier | Francis Lister |
-| Eugene Charlier | Francis Lister |
 | François | Gerald Oliver Smith |
 | Gabrielle | Marianne Davis |
 | Genevieve | Ruth Weston |
@@ -310,7 +295,6 @@ No pre-Broadway engagement recorded.
 | Perishot | Wylie Adams |
 | Second Servant | Lewis Dayton |
 | Tillie | Lorraine Hayes |
-| Unnamed role | Gerald Oliver Smith |
 | Victor | Louis Tanno |
 
 Roles are alphabetical; the source does not preserve billing order.

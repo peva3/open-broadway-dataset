@@ -177,13 +177,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Louise"
-      performer: "Irma Friend"
-      person_id: "48666"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble"
       performer: "Jack Greenburg"
       person_id: "50286"
@@ -547,7 +540,6 @@ No pre-Broadway engagement recorded.
 | Jean Laffite | Robert Rhodes |
 | Jean Lafitte | Robert Rhodes |
 | Jules Le Blanc | R A Rose |
-| Louise | Irma Friend |
 | Louise; Ensemble | Irma Friend |
 | Madame Le Blanc | Nanette Flack |
 | Major Villere | Robert Hobbs |

@@ -37,27 +37,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Singing Ensemble"
-      performer: "Angela Carabella"
-      person_id: "4943"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Singing Ensemble"
-      performer: "Ann Lay"
-      person_id: "5326"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Yvonne"
-      performer: "Ann Viola"
-      person_id: "5451"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ballet Ensemble"
       performer: "Anzia Kubicek"
       person_id: "6405"
@@ -65,23 +44,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Judge Morgan"
-      performer: "Bert Wilcox"
-      person_id: "9936"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Celeste"
       performer: "Bertha Powell"
       person_id: "10025"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Singing Ensemble"
-      performer: "Berton Davis"
-      person_id: "10072"
       billing: null
       start: null
       end: null
@@ -107,13 +72,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Janet"
-      performer: "Frances Keyes"
-      person_id: "34703"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Merluche"
       performer: "George Baxter"
       person_id: "38355"
@@ -121,23 +79,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Drunk"
-      performer: "George Roberts"
-      person_id: "39319"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Singing Ensemble"
       performer: "Gerald Griffin Jr."
       person_id: "39885"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Pierre"
-      performer: "Gil Cass"
-      person_id: "40435"
       billing: null
       start: null
       end: null
@@ -152,13 +96,6 @@ people:
     - character: "Charley"
       performer: "Howard Blaine"
       person_id: "47360"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Geneveive"
-      performer: "Isabella Wilson"
-      person_id: "48963"
       billing: null
       start: null
       end: null
@@ -226,20 +163,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Singing Ensemble"
-      performer: "Patrick Meany"
-      person_id: "87232"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Singing Ensemble"
-      performer: "Patti Hall"
-      person_id: "87347"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Suzanne"
       performer: "Patti Kingsley"
       person_id: "87353"
@@ -275,13 +198,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Marquet"
-      performer: "Robert Kimberly"
-      person_id: "94350"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ballet Ensemble"
       performer: "Ruth Ostrander"
       person_id: "97349"
@@ -296,23 +212,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Singing Ensemble"
-      performer: "Tina Prescott"
-      person_id: "105143"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ballet Ensemble"
       performer: "Tony Matthews"
       person_id: "105932"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Michel"
-      performer: "Val Buttignol"
-      person_id: "106524"
       billing: null
       start: null
       end: null
@@ -666,41 +568,27 @@ No pre-Broadway engagement recorded.
 | Charley | Howard Blaine |
 | Christophe; Judge Morgan | Bert Wilcox |
 | Corrine; Singing Ensemble | Ann Lay |
-| Drunk | George Roberts |
 | Drunk; Singing Ensemble | George Roberts |
 | El Gato | Ray Jacquemot |
-| Geneveive | Isabella Wilson |
 | Geneveive; Singing Ensemble | Isabella Wilson |
 | Germaine; Singing Ensemble | Patti Hall |
 | Golondrina | Victoria Cordova |
 | Hoskins; Singing Ensemble | Berton Davis |
 | Hugo | Lee Kerry |
-| Janet | Frances Keyes |
 | Janet; Singing Ensemble | Frances Keyes |
 | Joe | Lou Wills Jr. |
-| Judge Morgan | Bert Wilcox |
 | Lieutenant Mason; Singing Ensemble | Patrick Meany |
 | Madame Corday | Monica Moore |
 | Marie-Louise | Edith Fellows |
-| Marquet | Robert Kimberly |
 | Marquet; Singing Ensemble | Robert Kimberly |
 | Merluche | George Baxter |
-| Michel | Val Buttignol |
-| Pierre | Gil Cass |
 | Pierre; Singing Ensemble | Gil Cass |
 | Sarah; Singing Ensemble | Tina Prescott |
-| Singing Ensemble | Berton Davis |
-| Singing Ensemble | Tina Prescott |
 | Singing Ensemble | Gerald Griffin Jr. |
-| Singing Ensemble | Angela Carabella |
-| Singing Ensemble | Ann Lay |
 | Singing Ensemble | Ken Emery |
 | Singing Ensemble | Michael Landau |
-| Singing Ensemble | Patrick Meany |
-| Singing Ensemble | Patti Hall |
 | Singing Ensemble; Yvonne | Ann Viola |
 | Suzanne | Patti Kingsley |
-| Yvonne | Ann Viola |
 
 Roles are alphabetical; the source does not preserve billing order.
 

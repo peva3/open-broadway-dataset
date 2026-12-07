@@ -44,27 +44,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "McFadden"
-      performer: "Dana Elcar"
-      person_id: "20786"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Radio Announcer"
-      performer: "Edward Fuller"
-      person_id: "27897"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "U.S. Storage Vault Director"
-      performer: "Hugh Evans"
-      person_id: "47659"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "McDougal"
       performer: "John Harkins"
       person_id: "57659"
@@ -89,13 +68,6 @@ people:
     - character: "Barbara"
       performer: "Loretta Leversee"
       person_id: "68598"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Pilsudski"
-      performer: "Lou Gilbert"
-      person_id: "68887"
       billing: null
       start: null
       end: null
@@ -392,14 +364,10 @@ No pre-Broadway engagement recorded.
 | Fredrica | Juleen Compton |
 | Jail Officer | Tom Ahearne |
 | McDougal | John Harkins |
-| McFadden | Dana Elcar |
 | McFadden; Policeman | Dana Elcar |
 | Photographer | Todd Patterson |
-| Pilsudski | Lou Gilbert |
-| Radio Announcer | Edward Fuller |
 | Radio Engineer | Joseph Dooley |
 | Reporter | Clarence Stemler |
-| U.S. Storage Vault Director | Hugh Evans |
 
 Roles are alphabetical; the source does not preserve billing order.
 

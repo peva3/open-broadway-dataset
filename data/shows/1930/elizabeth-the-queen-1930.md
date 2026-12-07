@@ -65,20 +65,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Heming"
-      performer: "Charles Brokaw"
-      person_id: "16011"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Courtier, Guard, Man-at-Arms"
-      performer: "Curtis Arnall"
-      person_id: "20123"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Tressa"
       performer: "Edla Frankau"
       person_id: "27244"
@@ -445,7 +431,6 @@ No pre-Broadway engagement recorded.
 | Captain Armin | Philip Foster |
 | Courtier, Guard, Man-at-Arms | Stanley Ruth |
 | Courtier, Guard, Man-at-Arms | Thomas Eyre |
-| Courtier, Guard, Man-at-Arms | Curtis Arnall |
 | Courtier, Guard, Man-at-Arms | George Fleming |
 | Courtier, Guard, Man-at-Arms | Guy Moore |
 | Courtier, Guard, Man-at-Arms | Henry Lase |
@@ -457,7 +442,6 @@ No pre-Broadway engagement recorded.
 | Elizabeth | Lynn Fontanne |
 | Ellen | Phoebe Brand |
 | Francis Bacon | Morris Carnovsky |
-| Heming | Charles Brokaw |
 | Heming; A Courier | Charles Brokaw |
 | Lady-in-Waiting | Annabelle Williams |
 | Lady-in-Waiting | Louise Huntington |

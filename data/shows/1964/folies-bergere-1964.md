@@ -156,13 +156,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Dancer"
-      performer: "Francoise Gres"
-      person_id: "35151"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Performer"
       performer: "Georges Ulmer"
       person_id: "39670"
@@ -732,7 +725,6 @@ No pre-Broadway engagement recorded.
 | Dancer | Edmee Redouin |
 | Dancer | Flavio Bennati |
 | Dancer | Francis Ciampi |
-| Dancer | Francoise Gres |
 | Dancer | Gerry Atkins |
 | Dancer | Gordana Pechitch |
 | Dancer | Anik David |

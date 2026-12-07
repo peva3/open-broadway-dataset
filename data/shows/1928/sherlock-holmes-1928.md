@@ -58,13 +58,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Unnamed role"
-      performer: "Fritzi Scheff"
-      person_id: "37225"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Sir Edward Leighton"
       performer: "George Alison"
       person_id: "38284"
@@ -337,7 +330,6 @@ No pre-Broadway engagement recorded.
 | Sir Edward Leighton | George Alison |
 | Thomas Leary | John Littell |
 | Thérèse | Fritzi Scheff |
-| Unnamed role | Fritzi Scheff |
 
 Roles are alphabetical; the source does not preserve billing order.
 

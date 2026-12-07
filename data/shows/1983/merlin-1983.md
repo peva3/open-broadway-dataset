@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Acolyte"
-      performer: "Alan Brasington"
-      person_id: "1770"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble"
       performer: "Andrea Handler"
       person_id: "4583"
@@ -58,30 +51,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Arthur"
-      performer: "Christian Slater"
-      person_id: "17837"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Claudia Shell"
-      person_id: "18862"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble"
       performer: "David Asher"
       person_id: "21505"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Merlin's Vision"
-      performer: "Debby Henning"
-      person_id: "22650"
       billing: null
       start: null
       end: null
@@ -107,37 +79,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Old Soldier"
-      performer: "George Lee Andrews"
-      person_id: "39020"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "The Queen's Companion"
-      performer: "Gregory Mitchell"
-      person_id: "41993"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Iris Revson"
-      person_id: "48633"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble"
       performer: "Joe Locarro"
       person_id: "56385"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Leslie Hicks"
-      person_id: "66699"
       billing: null
       start: null
       end: null
@@ -156,27 +100,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Lady of the Court"
-      performer: "Pat Gorman"
-      person_id: "86799"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Lady of the Court"
-      performer: "Peggy Parten"
-      person_id: "88652"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Ramon Galindo"
-      person_id: "91245"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Philomena"
       performer: "Rebecca Wright"
       person_id: "91914"
@@ -184,30 +107,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Creature of the Glade"
-      performer: "Robert Tanna"
-      person_id: "94878"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble"
       performer: "Robert Warners"
       person_id: "94964"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Creature of the Glade"
-      performer: "Robin Cleaver"
-      person_id: "95125"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Robyn Lee"
-      person_id: "95219"
       billing: null
       start: null
       end: null
@@ -222,20 +124,6 @@ people:
     - character: "Ensemble"
       performer: "Sandy Laufer"
       person_id: "98548"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Spence Ford"
-      person_id: "100667"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Creature of the Glade"
-      performer: "Todd Lester"
-      person_id: "105241"
       billing: null
       start: null
       end: null
@@ -1104,34 +992,23 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| Acolyte | Alan Brasington |
 | Acolyte; Manservant | Alan Brasington |
 | Air; Ensemble; Lady of the Court | Robyn Lee |
 | Ariadne | Michelle Nicastro |
-| Arthur | Christian Slater |
 | Arthur | Ron Meier |
 | Arthur; Young Merlin | Christian Slater |
-| Creature of the Glade | Todd Lester |
-| Creature of the Glade | Robert Tanna |
-| Creature of the Glade | Robin Cleaver |
 | Creature of the Glade; Ensemble | Todd Lester |
 | Creature of the Glade; Ensemble | Claudia Shell |
 | Creature of the Glade; Ensemble | Ramon Galindo |
 | Creature of the Glade; Ensemble | Robert Tanna |
 | Creature of the Glade; Ensemble | Robin Cleaver |
 | Earth; Ensemble; Lady of the Court | Peggy Parten |
-| Ensemble | Spence Ford |
-| Ensemble | Claudia Shell |
 | Ensemble | David Asher |
 | Ensemble | Eric Roach |
 | Ensemble | Andrea Handler |
 | Ensemble | Andrew Hill Newman |
-| Ensemble | Iris Revson |
 | Ensemble | Joe Locarro |
-| Ensemble | Leslie Hicks |
-| Ensemble | Ramon Galindo |
 | Ensemble | Robert Warners |
-| Ensemble | Robyn Lee |
 | Ensemble | Sandy Laufer |
 | Ensemble | Fred C. Mann III |
 | Ensemble; Fire | Spence Ford |
@@ -1140,16 +1017,11 @@ No pre-Broadway engagement recorded.
 | Ensemble; Lady of the Court | Pat Gorman |
 | Ensemble; Merlin's Vision; Water | Debby Henning |
 | Ensemble; The Queen's Companion | Gregory Mitchell |
-| Lady of the Court | Pat Gorman |
-| Lady of the Court | Peggy Parten |
 | Merlin | Doug Henning |
-| Merlin's Vision | Debby Henning |
 | Old Merlin; Old Soldier | George Lee Andrews |
-| Old Soldier | George Lee Andrews |
 | Philomena | Rebecca Wright |
 | Prince Fergus | Nathan Lane |
 | The Queen | Chita Rivera |
-| The Queen's Companion | Gregory Mitchell |
 | Wizard | Edmund Lyndeck |
 
 Roles are alphabetical; the source does not preserve billing order.

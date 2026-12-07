@@ -30,30 +30,9 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Performer"
-      performer: "Deirdre O’Connell"
-      person_id: "22808"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Francois Battiste"
-      person_id: "35138"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Magic Johnson"
       performer: "Kevin Daniels"
       person_id: "63625"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Peter Scolari"
-      person_id: "89426"
       billing: null
       start: null
       end: null
@@ -560,9 +539,6 @@ No pre-Broadway engagement recorded.
 | Larry Bird | Tug Coker |
 | Magic Johnson | Kevin Daniels |
 | Pat Riley/Red Auerbach/Jerry Buss/Tom/Bob Woolf | Peter Scolari |
-| Performer | Deirdre O’Connell |
-| Performer | Francois Battiste |
-| Performer | Peter Scolari |
 | Performer | Rob Ray Manning, Jr. |
 | Willy/Bryant Gumbel/Jon Lennox/Ron Baxter | Francois Battiste |
 

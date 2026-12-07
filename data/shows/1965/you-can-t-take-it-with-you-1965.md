@@ -72,13 +72,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Martin Vanderhof"
-      performer: "Donald Moffat"
-      person_id: "24336"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "G-Man"
       performer: "George Pentecost"
       person_id: "39236"
@@ -547,7 +540,6 @@ No pre-Broadway engagement recorded.
 | G-Man | Robert Moss |
 | G-Man | Sean Gillespie |
 | Gay Wellington | Patricia Conolly |
-| Martin Vanderhof | Donald Moffat |
 | Martin Vanderhof (Grandpa) | Donald Moffat |
 | Mr. DePinna | Joseph Bird |
 | Mr. Kirby | Richard Woods |

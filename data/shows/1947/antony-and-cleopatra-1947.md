@@ -51,13 +51,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Old Soldier"
-      performer: "Bruce Gordon"
-      person_id: "13173"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble"
       performer: "Charles Holt"
       person_id: "16481"
@@ -205,13 +198,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Menas"
-      performer: "Martin Kingsley"
-      person_id: "75290"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Iras"
       performer: "Maureen Stapleton"
       person_id: "77092"
@@ -222,13 +208,6 @@ people:
     - character: "Ensemble"
       performer: "Milfred Hull"
       person_id: "79949"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Alexas"
-      performer: "Oliver Cliff"
-      person_id: "85954"
       billing: null
       start: null
       end: null
@@ -556,7 +535,6 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Agrippa | David Orrick |
-| Alexas | Oliver Cliff |
 | Alexas; Clown | Oliver Cliff |
 | Antony | Godfrey Tearle |
 | Canidius | Dayton Lummis |
@@ -581,11 +559,9 @@ No pre-Broadway engagement recorded.
 | Iras | Maureen Stapleton |
 | Lepidus | Ivan Simpson |
 | Mardian | Joseph Wiseman |
-| Menas | Martin Kingsley |
 | Messenger | David J Stewart |
 | Octavia | Betty Low |
 | Octavius Caesar | Ralph Clanton |
-| Old Soldier | Bruce Gordon |
 | Old Soldier; Ventidius | Bruce Gordon |
 | Philo Canidius | Alan Shayne |
 | Pompey | Joseph Holland |

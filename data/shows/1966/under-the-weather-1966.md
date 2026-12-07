@@ -37,27 +37,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Harry Faufill"
-      performer: "Harry Towb"
-      person_id: "44463"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "A Cop"
-      performer: "Hazen Gifford"
-      person_id: "44835"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Hilda"
-      performer: "Shelley Winters"
-      person_id: "99724"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "A Cop (Part I)"
       performer: "Hazen Gifford"
       person_id: "44835"
@@ -255,13 +234,10 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| A Cop | Hazen Gifford |
 | A Cop (Part I) | Hazen Gifford |
 | Flora Sharkey (Part I); Hilda (Part III); Marcella Vankuchen (Part II) | Shelley Winters |
-| Harry Faufill | Harry Towb |
 | Harry Faufill (Part I); Pennington (Part III); Solomon Ithimar (Part II) | Harry Towb |
 | Hilda | Doris Roberts |
-| Hilda | Shelley Winters |
 
 Roles are alphabetical; the source does not preserve billing order.
 

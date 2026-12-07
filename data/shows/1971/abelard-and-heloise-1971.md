@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Sister Laura"
-      performer: "Barbara Lester"
-      person_id: "8291"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Fulbert"
       performer: "Barnard Hughes"
       person_id: "8451"
@@ -544,7 +537,6 @@ No pre-Broadway engagement recorded.
 | Robert de Montboissier | Peter Coffield |
 | Sister Constance | Jennifer Moore |
 | Sister Godric | Beulah Garrick |
-| Sister Laura | Barbara Lester |
 
 Roles are alphabetical; the source does not preserve billing order.
 

@@ -30,30 +30,9 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Child"
-      performer: "Ado Sato"
-      person_id: "1104"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Dancer"
       performer: "Antony De Vecci"
       person_id: "6387"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Boy"
-      performer: "Augie Rios"
-      person_id: "7663"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Servant"
-      performer: "Bill Jason"
-      person_id: "11168"
       billing: null
       start: null
       end: null
@@ -86,27 +65,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "May"
-      performer: "Connie Burnett"
-      person_id: "19435"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Child"
-      performer: "Constance Di Giovanni"
-      person_id: "19545"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Boy"
-      performer: "Delphino De Arco"
-      person_id: "22905"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Jane"
       performer: "Diana Baffa"
       person_id: "23242"
@@ -128,20 +86,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Singer"
-      performer: "Doris Galiber"
-      person_id: "24682"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Mana, Prince of Hawaii"
-      performer: "Ed Kenney"
-      person_id: "26585"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Prime Minister"
       performer: "George Hirose"
       person_id: "38893"
@@ -149,23 +93,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Keoki, King of Hawaii"
-      performer: "George Lipton"
-      person_id: "39042"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Isabel"
       performer: "Gina Viglione"
       person_id: "40608"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dancer"
-      performer: "Gloria Gabriel"
-      person_id: "41062"
       billing: null
       start: null
       end: null
@@ -184,13 +114,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Singer"
-      performer: "Irving Barnes"
-      person_id: "48719"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Cecilia"
       performer: "Isabelle Farrell"
       person_id: "48978"
@@ -198,37 +121,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Governor"
-      performer: "Jack Mathers"
-      person_id: "50469"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Governor"
-      performer: "Jack Murray"
-      person_id: "50522"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dancer"
-      performer: "Jeanne Armin"
-      person_id: "53926"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Dancer"
       performer: "Jerome Michael"
       person_id: "54827"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Cora"
-      performer: "Jo Anne Leeds"
-      person_id: "55748"
       billing: null
       start: null
       end: null
@@ -241,50 +136,8 @@ people:
       end: null
       note: null
     - character: "Servant"
-      performer: "Jose Ahumada"
-      person_id: "59296"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Servant"
       performer: "Kalani Cockett"
       person_id: "61711"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Child"
-      performer: "Karen Lynn Reed"
-      person_id: "61811"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Singer"
-      performer: "Kelli Scott"
-      person_id: "63062"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Chanter"
-      performer: "Keola Beamer"
-      person_id: "63541"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "David Scott, Attorney General"
-      performer: "Konrad Matthaei"
-      person_id: "64098"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Governor's Wife"
-      performer: "Lynn Barrett"
-      person_id: "70406"
       billing: null
       start: null
       end: null
@@ -299,13 +152,6 @@ people:
     - character: "Dancer"
       performer: "Michael Maurer"
       person_id: "78948"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Child"
-      performer: "Miki Lamont"
-      person_id: "79667"
       billing: null
       start: null
       end: null
@@ -331,20 +177,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Mary"
-      performer: "Nikki Sowinski"
-      person_id: "84853"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Kahuna"
-      performer: "Paul Michael"
-      person_id: "87844"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Sir Cyril"
       performer: "Peter Pagan"
       person_id: "89370"
@@ -366,13 +198,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Dancer"
-      performer: "Shirley de Burgh"
-      person_id: "99974"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Willoughby"
       performer: "Stanley Grover"
       person_id: "100885"
@@ -380,30 +205,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Boy"
-      performer: "Steve Curry"
-      person_id: "101506"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Kinau"
       performer: "Sylvia Syms"
       person_id: "102730"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Singer"
-      performer: "Veronica McCormick"
-      person_id: "107037"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Child"
-      performer: "Vivian Hernandez"
-      person_id: "108159"
       billing: null
       start: null
       end: null
@@ -908,35 +712,23 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Assistant Consul | Nathaniel White |
-| Boy | Steve Curry |
-| Boy | Delphino De Arco |
-| Boy | Augie Rios |
 | Boy; Child | Steve Curry |
 | Boy; Child | Ado Sato |
 | Boy; Child | Delphino De Arco |
 | Boy; Child | Augie Rios |
 | Boy; Child | Miki Lamont |
 | Cecilia | Isabelle Farrell |
-| Chanter | Keola Beamer |
 | Chanter; Dancer; Young Kahuna | Keola Beamer |
-| Child | Vivian Hernandez |
-| Child | Ado Sato |
-| Child | Constance Di Giovanni |
-| Child | Karen Lynn Reed |
-| Child | Miki Lamont |
 | Child; Maude | Karen Lynn Reed |
 | Child; Sally | Vivian Hernandez |
 | Child; Susie | Constance Di Giovanni |
 | Chun | Don Ameche |
-| Cora | Jo Anne Leeds |
 | Cora; Dancer | Jo Anne Leeds |
 | Dancer | Blair Hammond |
 | Dancer | Candy Recla |
 | Dancer | Carlos Bas |
 | Dancer | Carlos Macri |
-| Dancer | Gloria Gabriel |
 | Dancer | Humberto D'Elia |
-| Dancer | Jeanne Armin |
 | Dancer | Jerome Michael |
 | Dancer | Anthony De Vecchi |
 | Dancer | Antony De Vecci |
@@ -944,7 +736,6 @@ No pre-Broadway engagement recorded.
 | Dancer | Michael Maurer |
 | Dancer | Mitchell Nutick |
 | Dancer | Roger Le Page |
-| Dancer | Shirley de Burgh |
 | Dancer; Desdemona | Shirley de Burgh |
 | Dancer; Jane | Diana Brill |
 | Dancer; Mary | Nikki Sowinski |
@@ -952,11 +743,7 @@ No pre-Broadway engagement recorded.
 | Dancer; Millie Lee | Gloria Gabriel |
 | Dancer; Minnie Lou | Jeanne Armin |
 | David Scott | Konrad Matthaei |
-| David Scott, Attorney General | Konrad Matthaei |
 | Emmaloa | Monica Boyar |
-| Governor | Jack Mathers |
-| Governor | Jack Murray |
-| Governor's Wife | Lynn Barrett |
 | Governor's Wife; Singer | Veronica McCormick |
 | Governor's Wife; Singer | Doris Galiber |
 | Governor's Wife; Singer | Kelli Scott |
@@ -970,24 +757,13 @@ No pre-Broadway engagement recorded.
 | Isabel | Gina Viglione |
 | Jacques | Richard Tone |
 | Jane | Diana Baffa |
-| Kahuna | Paul Michael |
 | Kamakia | Honey Sanders |
 | Keoki | George Lipton |
-| Keoki, King of Hawaii | George Lipton |
 | Kinau | Sylvia Syms |
 | Malia | Diana Corto |
 | Mana | Ed Kenney |
-| Mana, Prince of Hawaii | Ed Kenney |
-| Mary | Nikki Sowinski |
-| May | Connie Burnett |
 | Prime Minister | George Hirose |
-| Servant | Bill Jason |
-| Servant | Jose Ahumada |
 | Servant | Kalani Cockett |
-| Singer | Veronica McCormick |
-| Singer | Doris Galiber |
-| Singer | Irving Barnes |
-| Singer | Kelli Scott |
 | Sir Cyril | Peter Pagan |
 | William | John Battles |
 | Willoughby | Stanley Grover |

@@ -30,20 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "\"Those Sons O' Fun\" Performer"
-      performer: "Al Ganz"
-      person_id: "1581"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Pitchman"
-      performer: "Al Meyers"
-      person_id: "1638"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble"
       performer: "Albert Ruiz"
       person_id: "2223"
@@ -86,20 +72,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "\"Happy In Love\" Performer"
-      performer: "Blackburn Twins"
-      person_id: "11683"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "\"Those Sons O' Fun\" Performer"
-      performer: "Bruce Evans"
-      person_id: "13164"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble"
       performer: "Carl Trees"
       person_id: "14404"
@@ -128,37 +100,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Lena"
-      performer: "Catherine Johnson"
-      person_id: "15397"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Poopdeck"
-      performer: "Chic Johnson"
-      person_id: "17590"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "\"Happy In Love\" Performer"
       performer: "Crystal Twins"
       person_id: "20083"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Couple"
-      performer: "Diane Sinclair"
-      person_id: "23410"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Paw"
-      performer: "Don Gautier"
-      person_id: "23969"
       billing: null
       start: null
       end: null
@@ -170,13 +114,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "\"Happy In Love\" Performer"
-      performer: "Eddie Davis"
-      person_id: "26719"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Biltmorette"
       performer: "Edna Isenburg"
       person_id: "27460"
@@ -184,37 +121,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble"
-      performer: "Eileen Shirley"
-      person_id: "28809"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "\"Those Sons O' Fun\" Performer"
-      performer: "Eleanor Parr"
-      person_id: "29128"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Principal"
       performer: "Ella Logan"
       person_id: "29853"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Valet"
-      performer: "Ernie D'Amato"
-      person_id: "31640"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Head Usher"
-      performer: "Frank Libuse"
-      person_id: "35680"
       billing: null
       start: null
       end: null
@@ -247,13 +156,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "\"More Fun In One\" Performer"
-      performer: "Helen Magna"
-      person_id: "45403"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble"
       performer: "Henning Irgens"
       person_id: "45885"
@@ -275,44 +177,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "\"Happy In Love\" Performer"
-      performer: "Jack Whitney"
-      person_id: "50750"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Sergeant"
-      performer: "James Little"
-      person_id: "51819"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "\"Finale\" Dancer"
-      performer: "Jean Moorehead"
-      person_id: "53675"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Biltmorette"
-      performer: "Joan Baker"
-      person_id: "55815"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble"
       performer: "Joan Martin"
       person_id: "55978"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "\"Those Umbrella Men\" Performer"
-      performer: "Joe Besser"
-      person_id: "56235"
       billing: null
       start: null
       end: null
@@ -324,23 +191,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "\"Some More Fun In One\" Performer"
-      performer: "John Keno"
-      person_id: "57876"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble"
       performer: "Kay Lazell"
       person_id: "62848"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Maid"
-      performer: "Kitty Murray"
-      person_id: "64038"
       billing: null
       start: null
       end: null
@@ -373,13 +226,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Black Mike"
-      performer: "Milton Charleston"
-      person_id: "80063"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Prospector"
       performer: "Moran  Wiser"
       person_id: "81772"
@@ -390,13 +236,6 @@ people:
     - character: "\"Happy In Love\" Performer"
       performer: "Mullen Twins"
       person_id: "82874"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Gentleman Jim"
-      performer: "Ole Olsen"
-      person_id: "85708"
       billing: null
       start: null
       end: null
@@ -436,30 +275,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "\"Finale\" Singer"
-      performer: "Richard Craig"
-      person_id: "92627"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble"
       performer: "Ronda Dale"
       person_id: "95833"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Divorcee"
-      performer: "Shannon Dean"
-      person_id: "99487"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Mexican Pete"
-      performer: "Shorty Renna"
-      person_id: "99995"
       billing: null
       start: null
       end: null
@@ -485,23 +303,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble"
-      performer: "Trudy Burke"
-      person_id: "106248"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Principal"
       performer: "Vilma Josey"
       person_id: "107366"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Virginia McCurdy"
-      person_id: "107962"
       billing: null
       start: null
       end: null
@@ -516,20 +320,6 @@ people:
     - character: "Ensemble"
       performer: "William Hawley"
       person_id: "110828"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Winifred Seeley"
-      person_id: "111979"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "\"Happy In Love\" Performer"
-      performer: "Wynn Murray"
-      person_id: "112162"
       billing: null
       start: null
       end: null
@@ -1184,16 +974,10 @@ No pre-Broadway engagement recorded.
 | "A Quiet Night In The Country" Performer; "Some More Fun In One" Performer; "Those Sons O' Fun" Performer; "Those Umbrella Men" Performer; Cowboy Joe; Rookie | Joe Besser |
 | "A Quiet Night In The Country" Performer; "Those Sons O' Fun" Performer; "Those Umbrella Men" Performer; At the Baby Grand; Call Boy; Head Usher; Maestro | Frank Libuse |
 | "A Quiet Night In The Country" Performer; Jiver; "Finale" Dancer; Ensemble | Jean Moorehead |
-| "Finale" Dancer | Jean Moorehead |
 | "Finale" Performer; "Happy in Love" Performer; Bandit; Couple; Fighter; The Dancer | Valentinoff |
-| "Finale" Singer | Richard Craig |
 | "Finale" Singer; Ensemble | Trudy Burke |
 | "Happy In Love" Performer | Statler Twins |
-| "Happy In Love" Performer | Wynn Murray |
-| "Happy In Love" Performer | Blackburn Twins |
 | "Happy In Love" Performer | Crystal Twins |
-| "Happy In Love" Performer | Eddie Davis |
-| "Happy In Love" Performer | Jack Whitney |
 | "Happy In Love" Performer | Mullen Twins |
 | "Happy in Love" Performer | The Crystal Twins |
 | "Happy in Love" Performer | The Mullen Twins |
@@ -1209,17 +993,12 @@ No pre-Broadway engagement recorded.
 | "Lena" Performer; "More Fun In One" Performer; "Some More Fun In One" Performer; Lena | Catherine Johnson |
 | "Los Chavalilos" Performer; Gypsy | Antonio |
 | "Los Chavalilos" Performer; Gypsy | Rosario |
-| "More Fun In One" Performer | Helen Magna |
 | "More Fun In One" Performer; "Finale" Singer | Richard Craig |
 | "More Fun In One" Performer; "Some More Fun In One" Performer; "Those Sons O' Fun" Performer; Black Mike; Navy Man | Milton Charleston |
 | "Some More Fun In One" Performer | Gloria Crystal |
-| "Some More Fun In One" Performer | John Keno |
 | "Some More Fun In One" Performer; Bowler | John Keno |
 | "Some More Fun In One" Performer; Ensemble | Virginia McCurdy |
 | "Those Sons O' Fun" Performer | Bill Moran |
-| "Those Sons O' Fun" Performer | Bruce Evans |
-| "Those Sons O' Fun" Performer | Al Ganz |
-| "Those Sons O' Fun" Performer | Eleanor Parr |
 | "Those Sons O' Fun" Performer | Gene Winchester |
 | "Those Sons O' Fun" Performer | John Howes |
 | "Those Sons O' Fun" Performer | Martha Rawlins |
@@ -1231,25 +1010,16 @@ No pre-Broadway engagement recorded.
 | "Those Sons O' Fun" Performer; Pitchman | Al Meyers |
 | "Those Sons O' Fun" Performer; Scrubladies | Bruce Evans |
 | "Those Sons O' Fun" Performer; Valet | Ernie D'Amato |
-| "Those Umbrella Men" Performer | Joe Besser |
 | Admiral; Scrubladies; Volunteer | Don Tomkins |
 | Army Hostess; Ensemble | Eileen Shirley |
 | Biltmorette | Beverly Sweet |
 | Biltmorette | Edna Isenburg |
-| Biltmorette | Joan Baker |
 | Biltmorette; Ensemble | Joan Baker |
-| Black Mike | Milton Charleston |
-| Couple | Diane Sinclair |
-| Divorcee | Shannon Dean |
 | Ensemble | Tony Barrett |
-| Ensemble | Trudy Burke |
-| Ensemble | Virginia McCurdy |
 | Ensemble | William Hawley |
-| Ensemble | Winifred Seeley |
 | Ensemble | Carl Trees |
 | Ensemble | Carol Murphy |
 | Ensemble | Albert Ruiz |
-| Ensemble | Eileen Shirley |
 | Ensemble | Georgia Francis |
 | Ensemble | Gloria Koster |
 | Ensemble | Amelia Gentry |
@@ -1264,15 +1034,7 @@ No pre-Broadway engagement recorded.
 | Ensemble | Phil Clavadetscher |
 | Ensemble | Ronda Dale |
 | Ensemble | Al Anthony |
-| Gentleman Jim | Ole Olsen |
-| Head Usher | Frank Libuse |
-| Lena | Catherine Johnson |
-| Maid | Kitty Murray |
 | Maw; Ensemble | Winifred Seeley |
-| Mexican Pete | Shorty Renna |
-| Paw | Don Gautier |
-| Pitchman | Al Meyers |
-| Poopdeck | Chic Johnson |
 | Principal | Stanley Ross |
 | Principal | Vilma Josey |
 | Principal | Watson  O'Rourke |
@@ -1290,10 +1052,8 @@ No pre-Broadway engagement recorded.
 | Prospector | Moran  Wiser |
 | Prospector | Moran &amp; Wiser |
 | Scrubladies | Don Tompkins |
-| Sergeant | James Little |
 | Soloist | Margot Brander |
 | The Daffy Auctioneer | Lionel Kaye |
-| Valet | Ernie D'Amato |
 
 Roles are alphabetical; the source does not preserve billing order.
 

@@ -44,13 +44,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Joe"
-      performer: "C K Alexander"
-      person_id: "13772"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Sam Weller"
       performer: "Clive Revill"
       person_id: "19190"
@@ -359,7 +352,6 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| Joe | C K Alexander |
 | Joe; Twinkey | C K Alexander |
 | Justice | William Podmore |
 | Mary | Sarah Marshall |

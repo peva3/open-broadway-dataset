@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Charlotte von Mahlsdorf"
-      performer: "Jefferson Mays"
-      person_id: "54255"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Charlotte von Mahlsdorf, et al."
       performer: "Jefferson Mays"
       person_id: "54255"
@@ -853,7 +846,6 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| Charlotte von Mahlsdorf | Jefferson Mays |
 | Charlotte von Mahlsdorf, et al. | Jefferson Mays |
 
 Roles are alphabetical; the source does not preserve billing order.

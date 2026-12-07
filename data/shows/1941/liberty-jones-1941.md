@@ -38,13 +38,6 @@ people:
       end: null
       note: null
     - character: "One of the Eleven Friends"
-      performer: "Alyce Carter"
-      person_id: "4125"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "One of the Eleven Friends"
       performer: "Barbara Brown"
       person_id: "8154"
       billing: null
@@ -94,22 +87,8 @@ people:
       end: null
       note: null
     - character: "One of the Eleven Friends"
-      performer: "Elise Reiman"
-      person_id: "29438"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "One of the Eleven Friends"
       performer: "Ellen Morgan"
       person_id: "29981"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "One of the Eleven Friends"
-      performer: "Eva Burton"
-      person_id: "32579"
       billing: null
       start: null
       end: null
@@ -170,13 +149,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "One of the Seven Friends"
-      performer: "Lew Christensen"
-      person_id: "66926"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "A Shirt"
       performer: "Louis Polan"
       person_id: "69227"
@@ -219,20 +191,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "One of the Seven Friends"
-      performer: "Roy Johnston"
-      person_id: "96557"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Singer"
-      performer: "Ruth Gibbs"
-      person_id: "97166"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Dick Brown"
       performer: "Tom Ewell"
       person_id: "105380"
@@ -250,13 +208,6 @@ people:
     - character: "One of the Seven Friends"
       performer: "Vincent Gardner"
       person_id: "107426"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Singer"
-      performer: "William Castle"
-      person_id: "110372"
       billing: null
       start: null
       end: null
@@ -526,10 +477,7 @@ No pre-Broadway engagement recorded.
 | Nurse Maggie | Ivy Scott |
 | One of the Eleven Friends | Caryl Smith |
 | One of the Eleven Friends | Constance Dowling |
-| One of the Eleven Friends | Elise Reiman |
 | One of the Eleven Friends | Ellen Morgan |
-| One of the Eleven Friends | Eva Burton |
-| One of the Eleven Friends | Alyce Carter |
 | One of the Eleven Friends | Helen Kramer |
 | One of the Eleven Friends | Honora Harwood |
 | One of the Eleven Friends | Barbara Brown |
@@ -541,14 +489,10 @@ No pre-Broadway engagement recorded.
 | One of the Seven Friends | Craig Mitchell |
 | One of the Seven Friends | Jack Parsons |
 | One of the Seven Friends | Joseph Anthony |
-| One of the Seven Friends | Lew Christensen |
-| One of the Seven Friends | Roy Johnston |
 | One of the Seven Friends; Singer | William Castle |
 | One of the Seven Friends; Singer | Roy Johnston |
 | Reporter | Crahan Denton |
 | Reporter | Don Glenn |
-| Singer | William Castle |
-| Singer | Ruth Gibbs |
 
 Roles are alphabetical; the source does not preserve billing order.
 

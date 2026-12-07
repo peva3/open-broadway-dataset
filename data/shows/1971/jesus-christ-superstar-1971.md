@@ -38,13 +38,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Reporter"
-      performer: "Anita Morris"
-      person_id: "5144"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Pontius Pilate"
       performer: "Barry Dennen"
       person_id: "8523"
@@ -66,51 +59,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Reporter"
-      performer: "Bonnie Schon"
-      person_id: "12446"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Soul Girl"
-      performer: "Cecelia Norfleet"
-      person_id: "15556"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Apostle Woman"
-      performer: "Celia Brin"
-      person_id: "15718"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Leper"
-      performer: "Charlotte Crossley"
-      person_id: "17286"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Apostle"
       performer: "Cliff Lipson"
       person_id: "19041"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Apostle Woman"
-      performer: "Denise Delapenha"
-      person_id: "22957"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Leper"
-      performer: "Dennis Buckley"
-      person_id: "23009"
       billing: null
       start: null
       end: null
@@ -122,41 +73,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Reporter"
-      performer: "Doug Lucas"
-      person_id: "25595"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Soldier"
-      performer: "Eddie Barton"
-      person_id: "26688"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Reporter"
-      performer: "Ferne Bork"
-      person_id: "33717"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Cured Leper"
-      performer: "James Sbano"
-      person_id: "52133"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Leper"
-      performer: "Janet Powell"
-      person_id: "52929"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Jesus of Nazareth"
       performer: "Jeff Fenholt"
       person_id: "54170"
@@ -164,51 +80,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Reporter"
-      performer: "Kay Cole"
-      person_id: "62820"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Reporter"
-      performer: "Kurt Yaghjian"
-      person_id: "64243"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Temple Lady"
-      performer: "Laura Michaels"
-      person_id: "64976"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Maid by the Fire"
-      performer: "Linda Rios"
-      person_id: "67814"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Leper"
-      performer: "Margaret Warncke"
-      person_id: "72710"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Performer"
       performer: "Marsha Faye"
       person_id: "74942"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Leper"
-      performer: "Michael Jason"
-      person_id: "78811"
       billing: null
       start: null
       end: null
@@ -227,27 +101,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "King Herod"
-      performer: "Paul Ainsley"
-      person_id: "87416"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Soldier"
-      performer: "Paul Sylvan"
-      person_id: "88036"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Leper"
-      performer: "Peter Schlosser"
-      person_id: "89422"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Annas"
       performer: "Phil Jethro"
       person_id: "89584"
@@ -262,65 +115,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Apostle"
-      performer: "Pi Douglass"
-      person_id: "90131"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Merchant"
-      performer: "Robalee Barnes"
-      person_id: "93635"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Cured Leper"
-      performer: "Robin Grean"
-      person_id: "95132"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Apostle"
-      performer: "Samuel E Wright"
-      person_id: "98331"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Third Priest"
       performer: "Steven Bell"
       person_id: "101621"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Leper"
-      performer: "Ted Neeley"
-      person_id: "103256"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Soldier"
-      performer: "Tom Stovall"
-      person_id: "105629"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Soldier"
-      performer: "Tony Gardner"
-      person_id: "105891"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Reporter"
-      performer: "Willie Windsor"
-      person_id: "111789"
       billing: null
       start: null
       end: null
@@ -1355,10 +1152,6 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Annas | Phil Jethro |
 | Apostle | Cliff Lipson |
-| Apostle | Pi Douglass |
-| Apostle | Samuel E Wright |
-| Apostle Woman | Celia Brin |
-| Apostle Woman | Denise Delapenha |
 | Apostle Woman | Dennis Cooley |
 | Apostle Woman; Cured Leper; Temple Lady | Celia Brin |
 | Apostle Woman; Leper; Reporter; Temple Lady | Ferne Bork |
@@ -1374,8 +1167,6 @@ No pre-Broadway engagement recorded.
 | Apostle; Leper; Reporter | Doug Lucas |
 | Apostle; Leper; Reporter | Samuel E Wright |
 | Caiaphas | Bob Bingham |
-| Cured Leper | James Sbano |
-| Cured Leper | Robin Grean |
 | Cured Leper; Reporter; Temple Lady | Bonnie Schon |
 | Cured Leper; Temple Lady | Laura Michaels |
 | Cured Leper; Temple Lady | Robin Grean |
@@ -1386,15 +1177,7 @@ No pre-Broadway engagement recorded.
 | Judas' Tormentor; Soldier | Tony Gardner |
 | Judas' Tormentor; Soldier | Eddie Barton |
 | Judas' Tormentor; Soldier | Paul Sylvan |
-| King Herod | Paul Ainsley |
 | King Herod; Leper; Merchant | Paul Ainsley |
-| Leper | Ted Neeley |
-| Leper | Charlotte Crossley |
-| Leper | Dennis Buckley |
-| Leper | Janet Powell |
-| Leper | Margaret Warncke |
-| Leper | Michael Jason |
-| Leper | Peter Schlosser |
 | Leper; Maid by the Fire | Linda Rios |
 | Leper; Merchant; Peter | Michael Jason |
 | Leper; Merchant; Simon Zealotes | Dennis Buckley |
@@ -1404,28 +1187,13 @@ No pre-Broadway engagement recorded.
 | Leper; Soul Girl | Cecelia Norfleet |
 | Leper; Soul Girl | Charlotte Crossley |
 | Leper; Soul Girl | Janet Powell |
-| Maid by the Fire | Linda Rios |
 | Mary Magdalene | Yvonne Elliman |
-| Merchant | Robalee Barnes |
 | Performer | Marsha Faye |
 | Performer | Nat Morris |
 | Pontius Pilate | Barry Dennen |
-| Reporter | Willie Windsor |
-| Reporter | Bonnie Schon |
-| Reporter | Doug Lucas |
-| Reporter | Ferne Bork |
-| Reporter | Anita Morris |
-| Reporter | Kay Cole |
-| Reporter | Kurt Yaghjian |
 | Reporter | Pi Douglas |
 | Reporter; Apostle; Cured Leper | Pi Douglass |
 | Second Priest | Michael Meadows |
-| Soldier | Tom Stovall |
-| Soldier | Tony Gardner |
-| Soldier | Eddie Barton |
-| Soldier | Paul Sylvan |
-| Soul Girl | Cecelia Norfleet |
-| Temple Lady | Laura Michaels |
 | Third Priest | Steven Bell |
 | Unnamed role | Dennis Cooley |
 | Unnamed role | Kate Dezina |

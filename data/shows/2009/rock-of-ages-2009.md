@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Record Company Man"
-      performer: "Adam Dannheisser"
-      person_id: "767"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble"
       performer: "Alyssa Herrara"
       person_id: "4159"
@@ -47,20 +40,6 @@ people:
     - character: "Sherrie"
       performer: "Amy Spanger"
       person_id: "4439"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Andre Ward"
-      person_id: "4559"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Angel Reed"
-      person_id: "4930"
       billing: null
       start: null
       end: null
@@ -86,13 +65,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Stacee Jaxx"
-      performer: "James Carpinello"
-      person_id: "51314"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Performer"
       performer: "Jeremy Jordan"
       person_id: "54737"
@@ -100,44 +72,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Sleazy Producer"
-      performer: "Jeremy Woodard"
-      person_id: "54764"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Katherine Tokarz"
-      person_id: "62399"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Candi"
-      performer: "Lauren Molina"
-      person_id: "65084"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Performer"
       performer: "Michael Minarik"
       person_id: "78991"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Justice"
-      performer: "Michele Mais"
-      person_id: "79388"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Lonny"
-      performer: "Mitchell Jarvis"
-      person_id: "81197"
       billing: null
       start: null
       end: null
@@ -156,30 +93,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Waitress #1"
-      performer: "Savannah Wise"
-      person_id: "98883"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Offstage Voice"
-      performer: "Tad Wilson"
-      person_id: "102925"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Franz"
       performer: "Wesley Taylor"
       person_id: "109761"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Constantine Maroulis"
-      person_id: "19632"
       billing: null
       start: null
       end: null
@@ -234,13 +150,6 @@ people:
       end: null
       note: null
     - character: "Unnamed role"
-      performer: "Ericka Hunter Yang"
-      person_id: "pbp-erickahunteryang"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
       performer: "Kate Rockwell"
       person_id: "62118"
       billing: null
@@ -282,23 +191,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Unnamed role"
-      performer: "Savannah Wise"
-      person_id: "98883"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Father; Stacee Jaxx"
       performer: "James Carpinello"
       person_id: "51314"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Mitchell Jarvis"
-      person_id: "81197"
       billing: null
       start: null
       end: null
@@ -318,13 +213,6 @@ people:
       end: null
       note: null
     - character: "Unnamed role"
-      performer: "Jeremy Woodard"
-      person_id: "54764"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
       performer: "MiG Ayesa"
       person_id: "pbp-migayesa"
       billing: null
@@ -332,13 +220,6 @@ people:
       end: null
       note: null
     - character: "Dennis; Record Company Man"
-      performer: "Adam Dannheisser"
-      person_id: "767"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
       performer: "Adam Dannheisser"
       person_id: "767"
       billing: null
@@ -425,13 +306,6 @@ people:
     - character: "Unnamed role"
       performer: "Randi Zuckerberg"
       person_id: "pbp-randizuckerberg"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Paul Schoeffler"
-      person_id: "87975"
       billing: null
       start: null
       end: null
@@ -3268,14 +3142,10 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| Candi | Lauren Molina |
 | Candi; Regina | Lauren Molina |
 | Dennis; Record Company Man | Adam Dannheisser |
 | Drew | Constantine Maroulis |
 | Ensemble | Alyssa Herrara |
-| Ensemble | Andre Ward |
-| Ensemble | Angel Reed |
-| Ensemble | Katherine Tokarz |
 | Ensemble | Rebecca Riker |
 | Ensemble; Ja'Keith Gill; Mayor | Andre Ward |
 | Ensemble; Joey Primo; Sleazy Producer | Jeremy Woodard |
@@ -3285,28 +3155,20 @@ No pre-Broadway engagement recorded.
 | Father; Stacee Jaxx | James Carpinello |
 | Franz | Wesley Taylor |
 | Hertz | Paul Schoeffler |
-| Justice | Michele Mais |
 | Justice; Mother | Michele Mais |
-| Lonny | Mitchell Jarvis |
 | Lonny; Record Company Man | Mitchell Jarvis |
-| Offstage Voice | Tad Wilson |
 | Offstage Voice | Ericka Hunter |
 | Offstage Voice | Ericka Hunter Yang |
 | Offstage Voice; Strip Club DJ | Tad Wilson |
 | Performer | Jeremy Jordan |
 | Performer | Michael Minarik |
 | Performer | Bahiyah Sayyed Gaines |
-| Record Company Man | Adam Dannheisser |
 | Sherrie | Amy Spanger |
-| Sleazy Producer | Jeremy Woodard |
-| Stacee Jaxx | James Carpinello |
 | Unnamed role | Tony LePage |
-| Unnamed role | Constantine Maroulis |
 | Unnamed role | Don Stephenson |
 | Unnamed role | Emily Padgett |
 | Unnamed role | Genson Blimline |
 | Unnamed role | Jay Klaitz |
-| Unnamed role | Jeremy Woodard |
 | Unnamed role | Joey Calveri |
 | Unnamed role | Josephine Rose Roberts |
 | Unnamed role | Justin Matthew Sargent |
@@ -3315,13 +3177,9 @@ No pre-Broadway engagement recorded.
 | Unnamed role | Kerry Butler |
 | Unnamed role | Lauren Zakrin |
 | Unnamed role | Ashley Spencer |
-| Unnamed role | Adam Dannheisser |
 | Unnamed role | Matthew Stocke |
-| Unnamed role | Mitchell Jarvis |
 | Unnamed role | Nick Cordero |
-| Unnamed role | Paul Schoeffler |
 | Unnamed role | Rebecca Faulkenberry |
-| Unnamed role | Savannah Wise |
 | Unnamed role | Aaron C. Finley |
 | Unnamed role | Amma Osei |
 | Unnamed role | Bret Tuomi |
@@ -3331,7 +3189,6 @@ No pre-Broadway engagement recorded.
 | Unnamed role | Dan Domenech |
 | Unnamed role | Dee Snider |
 | Unnamed role | Derek St. Pierre |
-| Unnamed role | Ericka Hunter Yang |
 | Unnamed role | Frankie Grande |
 | Unnamed role | Joey Taranto |
 | Unnamed role | Matt Ban |
@@ -3339,7 +3196,6 @@ No pre-Broadway engagement recorded.
 | Unnamed role | Randi Zuckerberg |
 | Unnamed role | Teresa Stanley |
 | Unnamed role | Tom Lenk |
-| Waitress #1 | Savannah Wise |
 
 Roles are alphabetical; the source does not preserve billing order.
 

@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Watchman"
-      performer: "Alan Furlan"
-      person_id: "1821"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Sampson"
       performer: "Buck Kartalian"
       person_id: "13358"
@@ -649,7 +642,6 @@ No pre-Broadway engagement recorded.
 | Sampson | Buck Kartalian |
 | Tybalt | William Smithers |
 | Unnamed role | Marshall Flaum |
-| Watchman | Alan Furlan |
 
 Roles are alphabetical; the source does not preserve billing order.
 

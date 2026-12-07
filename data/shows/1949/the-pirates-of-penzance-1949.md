@@ -101,13 +101,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Major General Stanley"
-      performer: "Ralph Riggs"
-      person_id: "91162"
-      billing: null
-      start: null
-      end: null
-      note: null
   understudies: []
   swings: []
   standbys: []
@@ -284,7 +277,6 @@ No pre-Broadway engagement recorded.
 | Isabel | Marie Petek |
 | Kate | Beverly Janis |
 | Mabel | Kathleen Roche |
-| Major General Stanley | Ralph Riggs |
 | Major-General Stanley | Ralph Riggs |
 | Richard | Joseph Macauley |
 | Ruth | Jean Handzlik |

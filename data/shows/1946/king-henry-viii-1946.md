@@ -72,20 +72,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Griffith"
-      performer: "Donald Keyes"
-      person_id: "24292"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Ed Woodhead"
-      person_id: "26648"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Duke of Suffolk"
       performer: "Efrem Zimbalist Jr."
       person_id: "28702"
@@ -103,13 +89,6 @@ people:
     - character: "Sir Thomas Lovell"
       performer: "Emery Battis"
       person_id: "30564"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Second Chronicler"
-      performer: "Eugene Stuckmann"
-      person_id: "32454"
       billing: null
       start: null
       end: null
@@ -185,13 +164,6 @@ people:
       end: null
       note: null
     - character: "Ensemble"
-      performer: "Mary Alice Moore"
-      person_id: "75519"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
       performer: "Michel Corhan"
       person_id: "79335"
       billing: null
@@ -222,27 +194,6 @@ people:
     - character: "Ensemble"
       performer: "Robert Leser"
       person_id: "94412"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "A Messenger"
-      performer: "Robert Rawlings"
-      person_id: "94707"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Ruth Neal"
-      person_id: "97337"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Theodore Tenley"
-      person_id: "104204"
       billing: null
       start: null
       end: null
@@ -278,13 +229,6 @@ people:
     - character: "Ensemble"
       performer: "Will Davis"
       person_id: "109943"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Sergeant of the Guard"
-      performer: "William Windom"
-      person_id: "111717"
       billing: null
       start: null
       end: null
@@ -613,7 +557,6 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| A Messenger | Robert Rawlings |
 | A Messenger; Lord Abergavenny | Robert Rawlings |
 | An Old Lady | Margaret Webster |
 | Ann Bullen | June Duprez |
@@ -627,28 +570,23 @@ No pre-Broadway engagement recorded.
 | Duke of Norfolk | Raymond Greenleaf |
 | Duke of Suffolk | Efrem Zimbalist Jr. |
 | Earl of Surrey; Sergeant of the Guard | William Windom |
-| Ensemble | Theodore Tenley |
 | Ensemble | Thomas Grace |
 | Ensemble | Walter Neal |
 | Ensemble | Will Davis |
 | Ensemble | Cavada Humphrey |
 | Ensemble | Don Allen |
-| Ensemble | Ed Woodhead |
 | Ensemble | Frederic Hunter |
 | Ensemble | Gerald McCormack |
 | Ensemble | James Rafferty |
 | Ensemble | John Behney |
 | Ensemble | Anne Jackson |
-| Ensemble | Mary Alice Moore |
 | Ensemble | Michel Corhan |
 | Ensemble | Bart Henderson |
 | Ensemble | Robert Leser |
-| Ensemble | Ruth Neal |
 | Ensemble; Lady in Waiting to Katherine | Ruth Neal |
 | Ensemble; Surveyor | Ed Woodhead |
 | First Chronicler; The Prologue | Philip Bourneuf |
 | Garter King of Arms; Sir Harry Guildford | Arthur P Keegan |
-| Griffith | Donald Keyes |
 | Griffith; Sir Nicholas Vaux | Donald Keyes |
 | Henry VIII | Victor Jory |
 | Katherine of Aragon | Eva Le Gallienne |
@@ -658,8 +596,6 @@ No pre-Broadway engagement recorded.
 | Lord Sands | John C Becher |
 | Patience | Marion Evensen |
 | Patience | Marion Evenson |
-| Second Chronicler | Eugene Stuckmann |
-| Sergeant of the Guard | William Windom |
 | Sir Harry Guildford | Arthur Keegan |
 | Sir Thomas Lovell | Emery Battis |
 | The Prologue | Philip Bourneuf |

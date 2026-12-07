@@ -79,23 +79,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Astrologer"
-      performer: "Frederic Downs"
-      person_id: "36796"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Doctor"
       performer: "Guy Spaull"
       person_id: "42378"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Roderigo"
-      performer: "Jack Cook"
-      person_id: "50158"
       billing: null
       start: null
       end: null
@@ -124,13 +110,6 @@ people:
     - character: "Antonio's Son"
       performer: "Maurice Cavell"
       person_id: "77116"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Lawyer"
-      performer: "Michael Bey"
-      person_id: "78468"
       billing: null
       start: null
       end: null
@@ -437,7 +416,6 @@ No pre-Broadway engagement recorded.
 | Antonio Bologna | Whitfield Connor |
 | Antonio's Daughter | Kathleen Moran |
 | Antonio's Son | Maurice Cavell |
-| Astrologer | Frederic Downs |
 | Astrologer; Second Guard | Frederic Downs |
 | Cariola | Patricia Calvert |
 | Daniel de Bosola | Canada Lee |
@@ -450,7 +428,6 @@ No pre-Broadway engagement recorded.
 | Julia | Sonia Sorel |
 | Lady Attending on the Duchess | Beth Holland |
 | Lady Attending on the Duchess | Diana Kemble |
-| Lawyer | Michael Bey |
 | Lawyer; Monk | Michael Bey |
 | Officer Attending on the Duchess | Elma Scheuer |
 | Officer Attending on the Duchess | Lawrence Ryle |
@@ -459,7 +436,6 @@ No pre-Broadway engagement recorded.
 | Old Lady | Michelette Burani |
 | Pilgrim; Roderigo | Jack Cook |
 | Priest | Walter Peterson |
-| Roderigo | Jack Cook |
 | The Cardinal | John Carradine |
 
 Roles are alphabetical; the source does not preserve billing order.

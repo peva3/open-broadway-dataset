@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Baghawi Quereshi"
-      performer: "Ahmed Aly Elsayed"
-      person_id: "1409"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Waxy Bush"
       performer: "Alexandra Billings"
       person_id: "2736"
@@ -58,13 +51,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Referee"
-      performer: "Ethan Hova"
-      person_id: "31915"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Eleanor Lavery"
       performer: "Heather Lind"
       person_id: "44872"
@@ -82,13 +68,6 @@ people:
     - character: "Bobby Spokes"
       performer: "John Ellison+Conlee"
       person_id: "57384"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "MC"
-      performer: "Max Gordon Moore"
-      person_id: "77338"
       billing: null
       start: null
       end: null
@@ -579,14 +558,11 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Abdul Fattah; Baghawi Quereshi | Ahmed Aly Elsayed |
-| Baghawi Quereshi | Ahmed Aly Elsayed |
 | Bobby Spokes | John Ellison+Conlee |
 | Danny Killeen | Thomas Jay Ryan |
 | Dylan Spokes | Ben Schnetzer |
 | Eleanor Lavery | Heather Lind |
-| MC | Max Gordon Moore |
 | Mohammad Butt | Bhavesh Patel |
-| Referee | Ethan Hova |
 | Referee; Seth | Ethan Hova |
 | Security Guard | John Wojda |
 | Stella Spokes | Johanna Day |

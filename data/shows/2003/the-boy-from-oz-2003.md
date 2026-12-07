@@ -39,13 +39,6 @@ people:
       end: null
       note: null
     - character: "Ensemble/Other Roles"
-      performer: "Brad Anderson"
-      person_id: "12556"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
       performer: "Brian J Marcum"
       person_id: "12879"
       billing: null
@@ -55,13 +48,6 @@ people:
     - character: "Ensemble/Other Roles"
       performer: "Christopher Freeman"
       person_id: "18072"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Colleen Hawks"
-      person_id: "19357"
       billing: null
       start: null
       end: null
@@ -94,13 +80,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Alice the Rockette"
-      performer: "Jennifer Savelli"
-      person_id: "54601"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble/Other Roles"
       performer: "Jessica Hartman"
       person_id: "55165"
@@ -111,13 +90,6 @@ people:
     - character: "Mark Herron"
       performer: "John Hill"
       person_id: "57723"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "John Hill"
-      person_id: "57724"
       billing: null
       start: null
       end: null
@@ -139,13 +111,6 @@ people:
     - character: "Ensemble/Other Roles"
       performer: "Leslie Alexander"
       person_id: "66639"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Matthew Stocke"
-      person_id: "76780"
       billing: null
       start: null
       end: null
@@ -220,13 +185,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Member of Trio"
-      performer: "Stephanie Kurtzuba"
-      person_id: "101149"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble/Other Roles"
       performer: "Stephanie Kurutzuba"
       person_id: "101150"
@@ -234,23 +192,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Member of Trio"
-      performer: "Tari Kelly"
-      person_id: "103097"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Chris Bell"
       performer: "Timothy A Fitz gerald"
       person_id: "105028"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Timothy A Fitzgerald"
-      person_id: "105029"
       billing: null
       start: null
       end: null
@@ -279,13 +223,6 @@ people:
     - character: "Young Peter"
       performer: "Mitchel Federan"
       person_id: "pbp-mitchelfederan"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dee Anthony; Dick Woolnough"
-      performer: "Michael Mulheren"
-      person_id: "79006"
       billing: null
       start: null
       end: null
@@ -1750,19 +1687,16 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| Alice the Rockette | Jennifer Savelli |
 | Alice the Rockette; Ensemble | Jennifer Savelli |
 | Boy | Mitchel David Federan |
 | Boy | P J Verhoest |
 | Chris Bell | Timothy A Fitz gerald |
 | Chris Bell; Ensemble | Timothy A Fitzgerald |
-| Dee Anthony; Dick Woolnough | Michael Mulheren |
 | Dick Woolnough/Dee Anthony | Michael Mulheren |
 | Ensemble | Tyler Hanes |
 | Ensemble | Victoria Lecta Cave |
 | Ensemble | Brian J Marcum |
 | Ensemble | Christopher Freeman |
-| Ensemble | Colleen Hawks |
 | Ensemble | Heather Laws |
 | Ensemble | Kelly Crandall |
 | Ensemble | Leslie Alexander |
@@ -1770,16 +1704,12 @@ No pre-Broadway engagement recorded.
 | Ensemble | Nicolas Dromard |
 | Ensemble | Pamela Jordan |
 | Ensemble/Other Roles | Stephanie Kurutzuba |
-| Ensemble/Other Roles | Timothy A Fitzgerald |
 | Ensemble/Other Roles | Todd Anderson |
-| Ensemble/Other Roles | Brad Anderson |
 | Ensemble/Other Roles | Brian J Marcum |
 | Ensemble/Other Roles | Christopher Freeman |
 | Ensemble/Other Roles | Jessica Hartman |
-| Ensemble/Other Roles | John Hill |
 | Ensemble/Other Roles | Kelly Crandall |
 | Ensemble/Other Roles | Leslie Alexander |
-| Ensemble/Other Roles | Matthew Stocke |
 | Ensemble/Other Roles | Nicholas Dromard |
 | Ensemble; George Woolnough | Matthew Stocke |
 | Ensemble; Mark Herron | John Hill |
@@ -1792,8 +1722,6 @@ No pre-Broadway engagement recorded.
 | Liza Minnelli | Stephanie J Block |
 | Marion Woolnough | Beth Fowler |
 | Mark Herron | John Hill |
-| Member of Trio | Stephanie Kurtzuba |
-| Member of Trio | Tari Kelly |
 | Peter Allen | Hugh Jackman |
 | Peter Allen | Kevin Spirtas |
 | Peter Allen | Michael Evan Halling |

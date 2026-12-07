@@ -108,27 +108,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Major General Stanley"
-      performer: "Florenz Ames"
-      person_id: "34329"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Frederic [Alternate]"
-      performer: "James Gerard"
-      person_id: "51557"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Frederic [Alternate]"
-      performer: "Allen Stewart"
-      person_id: "3820"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Chorus"
       performer: "Tom Bennett"
       person_id: "105295"
@@ -512,12 +491,9 @@ No pre-Broadway engagement recorded.
 | Edith | Kathryn Reece |
 | Frederic | Allen Stewart |
 | Frederic | James Gerard |
-| Frederic [Alternate] | Allen Stewart |
-| Frederic [Alternate] | James Gerard |
 | Isabel | Mary Lundon |
 | Kate | Marie Valdez |
 | Mabel | Kathleen Roche |
-| Major General Stanley | Florenz Ames |
 | Major-General Stanley | Florenz Ames |
 | Ruth | Catherine Judah |
 | Samuel | Bertram Peacock |

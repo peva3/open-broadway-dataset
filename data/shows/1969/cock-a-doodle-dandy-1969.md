@@ -37,13 +37,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "The Cock"
-      performer: "Barry Bostwick"
-      person_id: "8512"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Julia"
       performer: "Betty Miller"
       person_id: "10739"
@@ -313,7 +306,6 @@ No pre-Broadway engagement recorded.
 | Sailor Mahan | Donald Moffat |
 | Sergeant | Keene Curtis |
 | Shanaar | Ellis Rabb |
-| The Cock | Barry Bostwick |
 
 Roles are alphabetical; the source does not preserve billing order.
 

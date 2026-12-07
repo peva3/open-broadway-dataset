@@ -65,13 +65,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Sammy"
-      performer: "David McDaniel"
-      person_id: "22050"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Lamplighter"
       performer: "David Ryan"
       person_id: "22230"
@@ -493,7 +486,6 @@ No pre-Broadway engagement recorded.
 | Old Woman | Beatrice Seckler |
 | Rev. E. Clinton | Michael Clarke Laurence |
 | Roory O'Balacaun | Eamon Flynn |
-| Sammy | David McDaniel |
 | Sammy; Third Railwayman | David McDaniel |
 | Samuel | Whitford Kane |
 | Second Neighbor | Page Johnson |

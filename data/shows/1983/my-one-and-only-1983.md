@@ -32,13 +32,6 @@ venues:
 people:
   cast:
     - character: "Dancing Gentleman"
-      performer: "Adrian Bailey"
-      person_id: "1153"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dancing Gentleman"
       performer: "Alde Lewis Jr."
       person_id: "2352"
       billing: null
@@ -55,13 +48,6 @@ people:
     - character: "Dancing Gentleman"
       performer: "Bernard Manners"
       person_id: "9646"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Prince Nicolai Erraclyovitch Tchatchavadze"
-      performer: "Bruce McGill"
-      person_id: "13217"
       billing: null
       start: null
       end: null
@@ -87,13 +73,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "New Rhythm Boy"
-      performer: "David Jackson"
-      person_id: "21882"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Mickey"
       performer: "Denny Dillon"
       person_id: "23093"
@@ -101,23 +80,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Reporter"
-      performer: "Jill Cook"
-      person_id: "55375"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Anchovie"
       performer: "Karen Tamburrelli"
       person_id: "61842"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Mrs. O'Malley"
-      performer: "Ken Leigh Rogers"
-      person_id: "63184"
       billing: null
       start: null
       end: null
@@ -153,13 +118,6 @@ people:
     - character: "Kipper"
       performer: "Niki Harris"
       person_id: "84835"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Policeman"
-      performer: "Paul David Richards"
-      person_id: "88109"
       billing: null
       start: null
       end: null
@@ -248,13 +206,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Unnamed role"
-      performer: "Stephanie Eley"
-      person_id: "101133"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Rt. Rev. J.D. Montgomery"
       performer: "Roscoe Lee Browne"
       person_id: "96034"
@@ -293,13 +244,6 @@ people:
     - character: "Unnamed role"
       performer: "Don Amendolia"
       person_id: "23900"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Bruce McGill"
-      person_id: "13217"
       billing: null
       start: null
       end: null
@@ -1745,7 +1689,6 @@ No pre-Broadway engagement recorded.
 | Captain Billy Buck Chandler | Tommy Tune |
 | Captain Billy Buck Chandler | Ronald Young |
 | Conductor; Dancing Gentleman | Adrian Bailey |
-| Dancing Gentleman | Adrian Bailey |
 | Dancing Gentleman | Alde Lewis Jr. |
 | Dancing Gentleman | Bardell Conner |
 | Dancing Gentleman | Bernard Manners |
@@ -1760,22 +1703,15 @@ No pre-Broadway engagement recorded.
 | Minnow | Stephanie Eley |
 | Mr. Magix | "Honi" Charles Coles |
 | Mr. Magix | Charles "Honi" Coles |
-| Mrs. O'Malley | Ken Leigh Rogers |
-| New Rhythm Boy | David Jackson |
 | Performer | Melvin Washington |
 | Performer | Merilee Magnuson |
-| Policeman | Paul David Richards |
 | Prawn; Reporter | Jill Cook |
-| Prince Nicolai Erraclyovitch Tchatchavadze | Bruce McGill |
-| Reporter | Jill Cook |
 | Right Rev. J.D. Montgomery | Roscoe Lee Browne |
 | Ritz Quartette | Will Blankenship |
 | Rt. Rev. J.D. Montgomery | Leon Morenzie |
 | Rt. Rev. J.D. Montgomery | Roscoe Lee Browne |
 | Sturgeon | Susan Hartley |
-| Unnamed role | Stephanie Eley |
 | Unnamed role | Tiger Haynes |
-| Unnamed role | Bruce McGill |
 | Unnamed role | Don Amendolia |
 | Unnamed role | Don Correia |
 | Unnamed role | Georgia Engel |

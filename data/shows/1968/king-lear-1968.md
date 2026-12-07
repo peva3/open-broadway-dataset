@@ -93,13 +93,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble"
-      performer: "Jean Pierre Stewart"
-      person_id: "53846"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Curan"
       performer: "Jerome Dempsey"
       person_id: "54795"
@@ -124,13 +117,6 @@ people:
     - character: "Ensemble"
       performer: "Joseph Attles"
       person_id: "59395"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Joseph Schroer"
-      person_id: "60003"
       billing: null
       start: null
       end: null
@@ -163,13 +149,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble"
-      performer: "Mervyn Haines"
-      person_id: "78317"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Doctor"
       performer: "Michael Egan"
       person_id: "78628"
@@ -180,13 +159,6 @@ people:
     - character: "Regan"
       performer: "Patricia Elliott"
       person_id: "86973"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Herald"
-      performer: "Paul Rudd"
-      person_id: "87956"
       billing: null
       start: null
       end: null
@@ -222,13 +194,6 @@ people:
     - character: "Ensemble"
       performer: "Robert Molock"
       person_id: "94559"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "King of France"
-      performer: "Robert Phalen"
-      person_id: "94663"
       billing: null
       start: null
       end: null
@@ -687,12 +652,9 @@ No pre-Broadway engagement recorded.
 | Ensemble | Douglas Hayle |
 | Ensemble | Gerry Black |
 | Ensemble | James Cook |
-| Ensemble | Jean Pierre Stewart |
 | Ensemble | Joseph Attles |
-| Ensemble | Joseph Schroer |
 | Ensemble | Judith Mihalyi |
 | Ensemble | Martin Herzer |
-| Ensemble | Mervyn Haines |
 | Ensemble | Barnett Epstein |
 | Ensemble | Robert Levine |
 | Ensemble | Robert Molock |
@@ -705,9 +667,7 @@ No pre-Broadway engagement recorded.
 | Gentleman | Ronald Weyand |
 | Goneril | Joan Jeffri |
 | Goneril | Marilyn Lightstone |
-| Herald | Paul Rudd |
 | King Lear of Britain | Lee J Cobb |
-| King of France | Robert Phalen |
 | King of France; Soldier | Robert Phalen |
 | Old Man | Don McHenry |
 | Oswald | Tom Sawyer |

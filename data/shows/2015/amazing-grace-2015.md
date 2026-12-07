@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Ensemble"
-      performer: "Allen Kendall"
-      person_id: "3779"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Performer"
       performer: "Bret Shuford"
       person_id: "12772"
@@ -54,13 +47,6 @@ people:
     - character: "Major Archibald Gray"
       performer: "Chris Hoch"
       person_id: "17717"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Christopher Gurr"
-      person_id: "18086"
       billing: null
       start: null
       end: null
@@ -107,13 +93,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble"
-      performer: "Gavriel Savit"
-      person_id: "37820"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Princess Peyai"
       performer: "Harriett D Foy"
       person_id: "43612"
@@ -145,20 +124,6 @@ people:
     - character: "Ensemble"
       performer: "Leslie Becker"
       person_id: "66654"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Michael Dean Morgan"
-      person_id: "78599"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Mike Evariste"
-      person_id: "79589"
       billing: null
       start: null
       end: null
@@ -199,13 +164,6 @@ people:
       end: null
       note: null
     - character: "Ensemble"
-      performer: "Savannah Frazier"
-      person_id: "98882"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
       performer: "Sean Ewing"
       person_id: "99127"
       billing: null
@@ -227,22 +185,8 @@ people:
       end: null
       note: null
     - character: "Ensemble"
-      performer: "Toni Elizabeth White"
-      person_id: "105793"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
       performer: "Uyoata Udi"
       person_id: "106480"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Vince Oddo"
-      person_id: "107384"
       billing: null
       start: null
       end: null
@@ -1209,24 +1153,16 @@ No pre-Broadway engagement recorded.
 | Briggs; Ensemble | Gavriel Savit |
 | Broadway debut Ensemble | Miguel Edson |
 | Captain Newton | Tom Hewitt |
-| Ensemble | Toni Elizabeth White |
 | Ensemble | Uyoata Udi |
-| Ensemble | Vince Oddo |
 | Ensemble | Charles E Wallace |
-| Ensemble | Christopher Gurr |
 | Ensemble | Clifton Samuels |
 | Ensemble | Dan Sharkey |
 | Ensemble | Evan Alexander Smith |
-| Ensemble | Allen Kendall |
-| Ensemble | Gavriel Savit |
 | Ensemble | Leslie Becker |
-| Ensemble | Michael Dean Morgan |
-| Ensemble | Mike Evariste |
 | Ensemble | Miquel Edson |
 | Ensemble | Oneika Phillips |
 | Ensemble | Rheaume Crenshaw |
 | Ensemble | Sara Brophy |
-| Ensemble | Savannah Frazier |
 | Ensemble | Sean Ewing |
 | John Newton | Josh Young |
 | Major Archibald Gray | Chris Hoch |

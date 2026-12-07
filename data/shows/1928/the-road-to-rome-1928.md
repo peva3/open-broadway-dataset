@@ -30,23 +30,9 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Maherbal"
-      performer: "Alfred Webster"
-      person_id: "3074"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Mago"
       performer: "Barry Jones"
       person_id: "8546"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Cato"
-      performer: "Ben Lackland"
-      person_id: "9238"
       billing: null
       start: null
       end: null
@@ -145,13 +131,6 @@ people:
     - character: "Corporal"
       performer: "Lewis Martin"
       person_id: "67040"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Thotmes"
-      performer: "Lionel Hogarth"
-      person_id: "67912"
       billing: null
       start: null
       end: null
@@ -344,7 +323,6 @@ No pre-Broadway engagement recorded.
 | Amytis | Jane Cowl |
 | Bala | Gert Pouncy |
 | Carthalo | George Tobias |
-| Cato | Ben Lackland |
 | Cato; Second Guard | Ben Lackland |
 | Corporal | Lewis Martin |
 | Drusus | William R Randall |
@@ -356,14 +334,12 @@ No pre-Broadway engagement recorded.
 | Hannibal | Guy Standing |
 | Hasdrubal | Hale Norcross |
 | Mago | Barry Jones |
-| Maherbal | Alfred Webster |
 | Meta | Joyce Carey |
 | Scipio | Charles Brokaw |
 | Sergeant | John T McNulty |
 | Sertorius; Thotmes | Lionel Hogarth |
 | Third Guard | Walter A Kinsella |
 | Third Guard | Walter Kinsella |
-| Thotmes | Lionel Hogarth |
 | Tibullus; Maherbal | Alfred Webster |
 | Varius | Fairfax Burgher |
 

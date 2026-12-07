@@ -121,13 +121,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Unnamed role"
-      performer: "Nan McFarland"
-      person_id: "83369"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Gentleman"
       performer: "O Tolbert Hewitt"
       person_id: "85621"
@@ -381,7 +374,6 @@ No pre-Broadway engagement recorded.
 | Mrs. Sörby | Nan McFarland |
 | Petterson | Wendell Whitten |
 | Relling | David Lewis |
-| Unnamed role | Nan McFarland |
 | Waiter | Wyman Kane |
 | Waiter | George Sullivan |
 | Werle | Robert Middleton |

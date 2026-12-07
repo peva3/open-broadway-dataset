@@ -108,13 +108,6 @@ people:
       end: null
       note: null
     - character: "Unnamed role"
-      performer: "Jeff Daniels"
-      person_id: "54162"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
       performer: "Christine Lahti"
       person_id: "17936"
       billing: null
@@ -975,7 +968,6 @@ No pre-Broadway engagement recorded.
 | Unnamed role | Christine Lahti |
 | Unnamed role | Dylan Baker |
 | Unnamed role | Janet McTeer |
-| Unnamed role | Jeff Daniels |
 | Unnamed role | Jimmy Smits |
 | Unnamed role | Annie Potts |
 | Unnamed role | Ken Stott |

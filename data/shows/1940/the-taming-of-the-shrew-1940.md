@@ -37,23 +37,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Biondello"
-      performer: "Alex Courtnay"
-      person_id: "2470"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Petruchio"
       performer: "Alfred Lunt"
       person_id: "3008"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Servant to Petruchio"
-      performer: "Brooks West"
-      person_id: "13100"
       billing: null
       start: null
       end: null
@@ -65,30 +51,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Huntsman"
-      performer: "Cameron Mitchell"
-      person_id: "14050"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Pantaloon"
-      performer: "Charles Bowden"
-      person_id: "15994"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Dwarf"
       performer: "Charles Silvers"
       person_id: "16983"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Horse"
-      performer: "Don Morrell"
-      person_id: "24049"
       billing: null
       start: null
       end: null
@@ -103,13 +68,6 @@ people:
     - character: "Acrobat"
       performer: "Eddo Porto"
       person_id: "26842"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Curtis"
-      performer: "Edith King"
-      person_id: "27110"
       billing: null
       start: null
       end: null
@@ -136,13 +94,6 @@ people:
       end: null
       note: null
     - character: "Servant to Petruchio"
-      performer: "Gilmore Bush"
-      person_id: "40572"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Servant to Petruchio"
       performer: "Gordon Mills"
       person_id: "41322"
       billing: null
@@ -159,13 +110,6 @@ people:
     - character: "Maid"
       performer: "Grace McGrath"
       person_id: "41622"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Acrobat"
-      performer: "Harry Be Gar"
-      person_id: "43750"
       billing: null
       start: null
       end: null
@@ -187,13 +131,6 @@ people:
     - character: "A Lord"
       performer: "Philip Bourneuf"
       person_id: "89671"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Officer"
-      performer: "Ralph Nelson"
-      person_id: "91139"
       billing: null
       start: null
       end: null
@@ -488,16 +425,13 @@ No pre-Broadway engagement recorded.
 | A Prisoner; Haberdasher; Huntsman | Cameron Mitchell |
 | Acrobat | Eddo Porto |
 | Acrobat | Freddie Goodrow |
-| Acrobat | Harry Be Gar |
 | Acrobat; Horse | Don Morrell |
 | Acrobat; Horse | Harry Be Gar |
 | Baptista | Sydney Greenstreet |
 | Bartholomew | Donald Buka |
 | Bianca | Fay Baker |
-| Biondello | Alex Courtnay |
 | Biondello; A Singer | Alex Courtnay |
 | Christopher Sly | Richard Whorf |
-| Curtis | Edith King |
 | Curtis; Widow | Edith King |
 | Dwarf | Thomas F Keenan |
 | Dwarf | Thomas Keenan |
@@ -506,21 +440,15 @@ No pre-Broadway engagement recorded.
 | Gremio | Francis Compton |
 | Grumio | Thomas Gomez |
 | Grumio | S Thomas Gomez |
-| Horse | Don Morrell |
 | Hortensio | Byron McGrath |
-| Huntsman | Cameron Mitchell |
 | Huntsman; Servant to Petruchio | Brooks West |
 | Huntsman; Servant to Petruchio | Gilmore Bush |
 | Katharina | Lynn Fontanne |
 | Lucentio | Alan Hewitt |
 | Maid | Grace McGrath |
-| Officer | Ralph Nelson |
 | Officer; Servant to Petruchio | Ralph Nelson |
-| Pantaloon | Charles Bowden |
 | Pantaloon; Tailor | Charles Bowden |
 | Petruchio | Alfred Lunt |
-| Servant to Petruchio | Brooks West |
-| Servant to Petruchio | Gilmore Bush |
 | Servant to Petruchio | Gordon Mills |
 | Servant to Petruchio | Robert Downing |
 | Townswoman | Grace Coppin |

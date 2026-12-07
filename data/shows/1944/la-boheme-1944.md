@@ -44,13 +44,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Benoit"
-      performer: "Hamilton Benz"
-      person_id: "43006"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Mimi"
       performer: "Irma Gonzalez"
       person_id: "48667"
@@ -271,7 +264,6 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Alcindoro; Benoit | Hamilton Benz |
-| Benoit | Hamilton Benz |
 | Colline | Sidor Belarsky |
 | Colline | Ralph Leonard |
 | Marcello | John DeSurra |

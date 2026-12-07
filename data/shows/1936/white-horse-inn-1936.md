@@ -38,13 +38,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Cook's Guide"
-      performer: "Albert Mahler"
-      person_id: "2154"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Singing Ensemble"
       performer: "Alfred Drake"
       person_id: "2918"
@@ -62,13 +55,6 @@ people:
     - character: "Singing Ensemble"
       performer: "Anne Francis"
       person_id: "5821"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Proprietor of The Black Bull"
-      performer: "Anthony Marvin"
-      person_id: "6213"
       billing: null
       start: null
       end: null
@@ -263,13 +249,6 @@ people:
       end: null
       note: null
     - character: "Boy in the Ensemble"
-      performer: "Ed Smith"
-      person_id: "26633"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Boy in the Ensemble"
       performer: "Edward Brown"
       person_id: "27728"
       billing: null
@@ -293,13 +272,6 @@ people:
     - character: "Boy in the Ensemble"
       performer: "Edwin Sims"
       person_id: "28578"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Zenzi"
-      performer: "Eleanor Bauman"
-      person_id: "28978"
       billing: null
       start: null
       end: null
@@ -370,13 +342,6 @@ people:
     - character: "Girl in the Ensemble"
       performer: "Florence Menges"
       person_id: "34169"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Boy in the Ensemble"
-      performer: "Floyd Cornaby"
-      person_id: "34383"
       billing: null
       start: null
       end: null
@@ -521,23 +486,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Proprietor of Esplanade Hotel"
-      performer: "Howard Warriner"
-      person_id: "47560"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Boy in the Ensemble"
       performer: "Jack Barnes"
       person_id: "50063"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Boy in the Ensemble"
-      performer: "Jack Millard"
-      person_id: "50504"
       billing: null
       start: null
       end: null
@@ -573,13 +524,6 @@ people:
     - character: "Child"
       performer: "Joe Brown Jr."
       person_id: "56251"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Singing Ensemble"
-      performer: "John Albert"
-      person_id: "56752"
       billing: null
       start: null
       end: null
@@ -732,22 +676,8 @@ people:
       end: null
       note: null
     - character: "Girl in the Ensemble"
-      performer: "Mary Sutherland"
-      person_id: "76284"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Girl in the Ensemble"
       performer: "Maude Carroll"
       person_id: "76942"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Singing Ensemble"
-      performer: "Maurice Carr"
-      person_id: "77114"
       billing: null
       start: null
       end: null
@@ -832,13 +762,6 @@ people:
     - character: "Singing Ensemble"
       performer: "Nina Verde"
       person_id: "84988"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Singing Ensemble"
-      performer: "Norman Van Emburgh"
-      person_id: "85514"
       billing: null
       start: null
       end: null
@@ -1409,12 +1332,10 @@ No pre-Broadway engagement recorded.
 | Boy in the Ensemble | Carl Trees |
 | Boy in the Ensemble | Charles Chavez |
 | Boy in the Ensemble | Clark Leston |
-| Boy in the Ensemble | Ed Smith |
 | Boy in the Ensemble | Edward Brown |
 | Boy in the Ensemble | Edwin Gale |
 | Boy in the Ensemble | Edwin Hackett |
 | Boy in the Ensemble | Edwin Sims |
-| Boy in the Ensemble | Floyd Cornaby |
 | Boy in the Ensemble | Gene Gally |
 | Boy in the Ensemble | Gene Kavanaugh |
 | Boy in the Ensemble | George Gorst |
@@ -1423,7 +1344,6 @@ No pre-Broadway engagement recorded.
 | Boy in the Ensemble | Harry Quinn |
 | Boy in the Ensemble | Herbert Rissman |
 | Boy in the Ensemble | Jack Barnes |
-| Boy in the Ensemble | Jack Millard |
 | Boy in the Ensemble | Jack Rogers |
 | Boy in the Ensemble | Jack Voeth |
 | Boy in the Ensemble | James Babbitt |
@@ -1458,7 +1378,6 @@ No pre-Broadway engagement recorded.
 | Child | Marvin Atkin |
 | Child | Babs Rossiter |
 | Child | Myra Green |
-| Cook's Guide | Albert Mahler |
 | Cook's Guide; Serenader | Albert Mahler |
 | Donald Hutton | Robert Halliday |
 | Farmer Christensen; Boy in the Ensemble | Ed Smith |
@@ -1494,7 +1413,6 @@ No pre-Broadway engagement recorded.
 | Girl in the Ensemble | Margie Evans |
 | Girl in the Ensemble | Marion Harvey |
 | Girl in the Ensemble | Audrey Elliott |
-| Girl in the Ensemble | Mary Sutherland |
 | Girl in the Ensemble | Maude Carroll |
 | Girl in the Ensemble | Maxine Martin |
 | Girl in the Ensemble | Mildred Patterson |
@@ -1520,9 +1438,7 @@ No pre-Broadway engagement recorded.
 | Piccolo | Tommy Gavin |
 | Professor Hinzelman | Frederick Graham |
 | Proprietor of Alpine Rose Inn; Singing Ensemble | Norman Van Emburgh |
-| Proprietor of Esplanade Hotel | Howard Warriner |
 | Proprietor of Esplanade Hotel; Singing Ensemble | Howard Warriner |
-| Proprietor of The Black Bull | Anthony Marvin |
 | Proprietor of The Black Bull; Singing Ensemble | Anthony Marvin |
 | Proprietor of The Golden Beer; Boy in the Ensemble | Jack Millard |
 | Schoolmaster Pimperl | Nelson Clifford |
@@ -1535,18 +1451,15 @@ No pre-Broadway engagement recorded.
 | Singing Ensemble | Geraldine Bork |
 | Singing Ensemble | Gertrude Hamilton |
 | Singing Ensemble | Gladys Haverty |
-| Singing Ensemble | John Albert |
 | Singing Ensemble | "ii" John Barry |
 | Singing Ensemble | Anne Francis |
 | Singing Ensemble | Lillian Sullivan |
 | Singing Ensemble | Mae Muth |
 | Singing Ensemble | Arthur Vann |
 | Singing Ensemble | Arthur de+Voss |
-| Singing Ensemble | Maurice Carr |
 | Singing Ensemble | May Muth |
 | Singing Ensemble | Morrie Siegel |
 | Singing Ensemble | Nina Verde |
-| Singing Ensemble | Norman Van Emburgh |
 | Singing Ensemble | Penny Banks |
 | Singing Ensemble | Ruth Dawson |
 | Sylvester S. Somerset, Jr. | Buster West |
@@ -1554,7 +1467,6 @@ No pre-Broadway engagement recorded.
 | The Mayor | Robert Williamson |
 | The Shepherd Boy | Willi Lichtenberger |
 | William McGonigle | Billy House |
-| Zenzi | Eleanor Bauman |
 | Zenzi; Child | Eleanor Bauman |
 
 Roles are alphabetical; the source does not preserve billing order.

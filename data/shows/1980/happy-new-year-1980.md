@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Gloria"
-      performer: "Bobbie Nord"
-      person_id: "12222"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Patrick"
       performer: "J Thomas Smith"
       person_id: "49788"
@@ -65,30 +58,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Victor"
-      performer: "Lara Teeter"
-      person_id: "64614"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Rose"
-      performer: "Lauren Goler"
-      person_id: "65070"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Linda Seton"
       performer: "Leslie Denniston"
       person_id: "66675"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Miss Madden"
-      performer: "Mary Sue Finnerty"
-      person_id: "76281"
       billing: null
       start: null
       end: null
@@ -100,30 +72,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Bridget"
-      performer: "Michelle Marshall"
-      person_id: "79432"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Anderson"
-      performer: "Morgan Ensminger"
-      person_id: "81790"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Edward Seton, Jr."
       performer: "Richard Bekins"
       person_id: "92511"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Harrison"
-      performer: "Richard Christopher"
-      person_id: "92597"
       billing: null
       start: null
       end: null
@@ -138,13 +89,6 @@ people:
     - character: "Performer"
       performer: "Terry Rieser"
       person_id: "103578"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Thompson"
-      performer: "Tim Flavin"
-      person_id: "104945"
       billing: null
       start: null
       end: null
@@ -654,10 +598,8 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| Anderson | Morgan Ensminger |
 | Anderson; Charles | Morgan Ensminger |
 | Annie; Gloria | Bobbie Nord |
-| Bridget | Michelle Marshall |
 | Bridget; Joan | Michelle Marshall |
 | Dixon; Victor | Lara Teeter |
 | Edward Seton | William Roerick |
@@ -665,21 +607,15 @@ No pre-Broadway engagement recorded.
 | Frazer | Ken Mitchell |
 | Frazer | Roger Hamilton |
 | George; Thompson | Tim Flavin |
-| Gloria | Bobbie Nord |
-| Harrison | Richard Christopher |
 | Harrison; Steven | Richard Christopher |
 | Johnny Case | Michael Scott |
 | Julia Seton | Kimberly Farr |
 | Linda Seton | Leslie Denniston |
 | Mary; Maude; Miss Madden | Mary Sue Finnerty |
-| Miss Madden | Mary Sue Finnerty |
 | Nancy; Rose | Lauren Goler |
 | Patrick | J Thomas Smith |
 | Performer | Terry Rieser |
-| Rose | Lauren Goler |
 | The Narrator | John McMartin |
-| Thompson | Tim Flavin |
-| Victor | Lara Teeter |
 
 Roles are alphabetical; the source does not preserve billing order.
 

@@ -30,27 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Performer"
-      performer: "Irene Papas"
-      person_id: "48524"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Jon Voight"
-      person_id: "59072"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Tyne Daly"
-      person_id: "106355"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Victor"
       performer: "Richard Castellano"
       person_id: "92587"
@@ -281,9 +260,6 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Angelina Capuano | Irene Papas |
 | Josie | Tyne Daly |
-| Performer | Tyne Daly |
-| Performer | Irene Papas |
-| Performer | Jon Voight |
 | Steve | Jon Voight |
 | Victor | Richard Castellano |
 | Zia | Elena Karam |

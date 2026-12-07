@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Handmaiden Charisma"
-      performer: "Bryn Dowling"
-      person_id: "13338"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Herakles"
       performer: "Burke Moses"
       person_id: "13499"
@@ -51,13 +44,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble"
-      performer: "David Lowenstein"
-      person_id: "22010"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Performer"
       performer: "Eric Michael Gillett"
       person_id: "31208"
@@ -65,30 +51,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Shavian"
-      performer: "Francesca Harper"
-      person_id: "34908"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Performer"
       performer: "James Brown III"
       person_id: "51260"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Jay Brian Winnick"
-      person_id: "53250"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "One of Pluto's Hellraisers"
-      performer: "Jessica Howard"
-      person_id: "55169"
       billing: null
       start: null
       end: null
@@ -107,34 +72,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ariadne"
-      performer: "Kathy Voytko"
-      person_id: "62738"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Kenway Hon Wai+K+Kua"
-      person_id: "63532"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Fire Belly Bouncing Frog"
-      performer: "Luke Longacre"
-      person_id: "70166"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Shavian"
-      performer: "Meg Gillentine"
-      person_id: "77941"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Performer"
       performer: "Mia Price"
       person_id: "78383"
@@ -145,13 +82,6 @@ people:
     - character: "William Shakespeare"
       performer: "Michael Siberry"
       person_id: "79178"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "One of Pluto's Hellraisers"
-      performer: "Naomi Kakuk"
-      person_id: "83673"
       billing: null
       start: null
       end: null
@@ -177,20 +107,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Shavian"
-      performer: "Rebecca Eichenberger"
-      person_id: "91861"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Rod Harrelson"
-      person_id: "95256"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Xanthias"
       performer: "Roger Bart"
       person_id: "95350"
@@ -205,23 +121,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble"
-      performer: "Steve Wilson"
-      person_id: "101609"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Performer"
       performer: "Timothy Gulan"
       person_id: "105060"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Tyler Hanes"
-      person_id: "106344"
       billing: null
       start: null
       end: null
@@ -1147,19 +1049,11 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| Ariadne | Kathy Voytko |
 | Ariadne; Greek Chorus/Frog/Dionysian | Kathy Voytko |
 | Charon / Aekos | John Byner |
 | Charon/Aeakos | John Byner |
 | Dionysos | Nathan Lane |
-| Ensemble | Steve Wilson |
-| Ensemble | Tyler Hanes |
-| Ensemble | David Lowenstein |
-| Ensemble | Jay Brian Winnick |
-| Ensemble | Kenway Hon Wai+K+Kua |
-| Ensemble | Rod Harrelson |
 | Ensemble; Greek Chorus/Frog/Dionysian | Ryan L Ball |
-| Fire Belly Bouncing Frog | Luke Longacre |
 | Fire Belly Bouncing Frog | Ryan L Ball |
 | Fire Belly Bouncing Frog; Greek Chorus/Frog/Dionysian | Luke Longacre |
 | George Bernard Shaw | Daniel Davis |
@@ -1176,19 +1070,13 @@ No pre-Broadway engagement recorded.
 | Greek Chorus/Frog/Dionysian; Shavian | Jay Brian Winnick |
 | Greek Chorus/Frog/Dionysian; Shavian | Rebecca Eichenberger |
 | Greek Chorus/Frog/Dionysian; Virilla, the Amazon | Pia Glenn |
-| Handmaiden Charisma | Bryn Dowling |
 | Herakles | Burke Moses |
-| One of Pluto's Hellraisers | Jessica Howard |
-| One of Pluto's Hellraisers | Naomi Kakuk |
 | Performer | Timothy Gulan |
 | Performer | Eric Michael Gillett |
 | Performer | James Brown III |
 | Performer | Joanne Manning |
 | Performer | Mia Price |
 | Pluto | Peter Bartlett |
-| Shavian | Francesca Harper |
-| Shavian | Meg Gillentine |
-| Shavian | Rebecca Eichenberger |
 | Unnamed role | Chris Kattan |
 | Virilla | Pia C Glenn |
 | William Shakespeare | Michael Siberry |

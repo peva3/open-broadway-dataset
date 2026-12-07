@@ -191,13 +191,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Singer"
-      performer: "Karen Shepard"
-      person_id: "61834"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Dinky"
       performer: "Lew Parker"
       person_id: "66967"
@@ -268,13 +261,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Singer"
-      performer: "Nancy Walters"
-      person_id: "83613"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Dancer"
       performer: "Nina Starkey"
       person_id: "84981"
@@ -296,23 +282,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Singer"
-      performer: "Ray Mason"
-      person_id: "91576"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Dancer"
       performer: "Sandi Bonner"
       person_id: "98449"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dancer"
-      performer: "Skeet Guenther"
-      person_id: "100378"
       billing: null
       start: null
       end: null
@@ -362,13 +334,6 @@ people:
     - character: "Unnamed role"
       performer: "Virginia Martin"
       person_id: "107955"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Ray Mason"
-      person_id: "91576"
       billing: null
       start: null
       end: null
@@ -796,7 +761,6 @@ No pre-Broadway engagement recorded.
 | Captain Zimmerman | Mark Allen |
 | Captain Zimmerman | "I" Mark Allen |
 | Chipolata | Thelma Carpenter |
-| Dancer | Skeet Guenther |
 | Dancer | Dick Alderson |
 | Dancer | Don Emmons |
 | Dancer | Ethel Winter |
@@ -833,17 +797,13 @@ No pre-Broadway engagement recorded.
 | Singer | Hobe Streiford |
 | Singer | Jack Rains |
 | Singer | Janet Pavek |
-| Singer | Karen Shepard |
 | Singer | Marilynn Bradley |
 | Singer | Michael King |
-| Singer | Nancy Walters |
-| Singer | Ray Mason |
 | Singer; The Duchess | Karen Shepard |
 | Singer; Tony | Herbert Fields |
 | Spud | Gabriel Dell |
 | Tommy | Bill Costin |
 | Unnamed role | Virginia Martin |
-| Unnamed role | Ray Mason |
 | Unnamed role | Georgia Reed |
 | Wynne | Jane Kean |
 

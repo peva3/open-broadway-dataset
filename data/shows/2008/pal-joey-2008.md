@@ -38,22 +38,8 @@ people:
       end: null
       note: null
     - character: "Performer"
-      performer: "Anthony Holds"
-      person_id: "6179"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
       performer: "Bahiyah Sayyed Gaines"
       person_id: "8077"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Brian Barry"
-      person_id: "12800"
       billing: null
       start: null
       end: null
@@ -65,30 +51,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Performer"
-      performer: "Eric Sciotto"
-      person_id: "31248"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Hayley Podschun"
-      person_id: "44689"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Linda English"
       performer: "Jenny Fellner"
       person_id: "54649"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Kathryn Mowat Murphy"
-      person_id: "62669"
       billing: null
       start: null
       end: null
@@ -107,20 +72,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Performer"
-      performer: "Lisa Gajda"
-      person_id: "67984"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Mark Morettini"
-      person_id: "74738"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Gladys Bumps"
       performer: "Martha Plimpton"
       person_id: "75148"
@@ -131,13 +82,6 @@ people:
     - character: "Joey Evans"
       performer: "Matthew Risch\\"
       person_id: "76761"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Nadine Isenegger"
-      person_id: "83306"
       billing: null
       start: null
       end: null
@@ -159,13 +103,6 @@ people:
     - character: "Vera Simpson"
       performer: "Stockard Channing"
       person_id: "101777"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Timothy J Alex"
-      person_id: "105069"
       billing: null
       start: null
       end: null
@@ -1138,19 +1075,10 @@ No pre-Broadway engagement recorded.
 | Ludlow Lowell | Daniel Marcus |
 | Mike | Robert Clohessy |
 | Mike Spears | Robert Clohessy |
-| Performer | Timothy J Alex |
-| Performer | Brian Barry |
-| Performer | Eric Sciotto |
-| Performer | Hayley Podschun |
 | Performer | Abbey O'Brien |
-| Performer | Anthony Holds |
-| Performer | Kathryn Mowat Murphy |
 | Performer | Krista Saab |
 | Performer | Kurt Froman |
-| Performer | Lisa Gajda |
-| Performer | Mark Morettini |
 | Performer | Bahiyah Sayyed Gaines |
-| Performer | Nadine Isenegger |
 | Unnamed role | Christian Hoff |
 | Vera Simpson | Stockard Channing |
 

@@ -149,13 +149,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Unnamed role"
-      performer: "Pierre De Ramey"
-      person_id: "90160"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Leo Berry"
       performer: "Reed McClelland"
       person_id: "91952"
@@ -380,7 +373,6 @@ No pre-Broadway engagement recorded.
 | Rose Malloy | Franks Rowan |
 | Señor Alvarez | Pierre De Ramey |
 | Sonia Markoff | Czarr Romanyi |
-| Unnamed role | Pierre De Ramey |
 | Val Owens | Jack Klendon |
 
 Roles are alphabetical; the source does not preserve billing order.

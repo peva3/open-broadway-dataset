@@ -30,20 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Sailor"
-      performer: "Alan Weeks"
-      person_id: "1956"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Angela Martin"
-      person_id: "4970"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Josie Cohan"
       performer: "Bernadette Peters"
       person_id: "9560"
@@ -58,13 +44,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Pushcart Boy"
-      performer: "Bill Brandon"
-      person_id: "11053"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Swing Boy"
       performer: "Bob Becker"
       person_id: "11930"
@@ -72,51 +51,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Templeton Manager"
-      performer: "Danny Carroll"
-      person_id: "21153"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Sharpshooter"
-      performer: "Gene Castle"
-      person_id: "37912"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Violinist"
-      performer: "Harvey Evans"
-      person_id: "44563"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Jacqueline Alloway"
-      person_id: "50922"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Congressman"
-      performer: "James Dybas"
-      person_id: "51437"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ethel Levey"
       performer: "Jamie Donnelly"
       person_id: "52341"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Janie Sell"
-      person_id: "53017"
       billing: null
       start: null
       end: null
@@ -142,27 +79,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Man on Street"
-      performer: "John Mineo"
-      person_id: "58173"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Living Statue"
-      performer: "Jonelle Allen"
-      person_id: "59224"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Living Statue"
-      performer: "Karin Baker"
-      person_id: "61862"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Swing Girl"
       performer: "Katherine Hull"
       person_id: "62291"
@@ -170,51 +86,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Kathie Savage"
-      person_id: "62430"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Loni Ackerman"
-      person_id: "68476"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Second Little Girl"
-      performer: "Patti Mariano"
-      person_id: "87356"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dr. Webb"
-      performer: "Roger Braun"
-      person_id: "95357"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Ronald Young"
-      person_id: "95829"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Acrobat"
       performer: "Scotty Salmon"
       person_id: "99101"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Little Girl in Templeton scene"
-      performer: "Susan Batson"
-      person_id: "102027"
       billing: null
       start: null
       end: null
@@ -852,42 +726,24 @@ No pre-Broadway engagement recorded.
 | Bell Ringer; Louis Behman; Templeton Manager; Vendor | Danny Carroll |
 | Ben; Dr. Webb; E.F. Albee; Living Statue; Mayor | Roger Braun |
 | Buck and Winger; Designer's Assistant; Frankie; Sailor | Alan Weeks |
-| Congressman | James Dybas |
 | Dockhand; Draper; Drummer; First Policeman; Judge Anspacher; Man on Street | John Mineo |
-| Dr. Webb | Roger Braun |
-| Ensemble/Other Roles | Angela Martin |
-| Ensemble/Other Roles | Jacqueline Alloway |
-| Ensemble/Other Roles | Janie Sell |
-| Ensemble/Other Roles | Kathie Savage |
-| Ensemble/Other Roles | Loni Ackerman |
-| Ensemble/Other Roles | Ronald Young |
 | Ethel Levey | Jamie Donnelly |
 | Fay Templeteon; Draper's Assistant; Wardrobe Lady | Jacqueline Alloway |
 | George M. Cohan | Joel Grey |
 | Jerry Cohan | Jerry Dodge |
 | Josie Cohan | Bernadette Peters |
-| Little Girl in Templeton scene | Susan Batson |
-| Living Statue | Jonelle Allen |
-| Living Statue | Karin Baker |
 | Living Statue; Pushcart Girl | Karin Baker |
 | Living Statue; Pushcart Girl | Kathie Savage |
 | Living Statue; Secretary | Jonelle Allen |
 | Ma Templeton; Ventriloquist | Angela Martin |
-| Man on Street | John Mineo |
 | Mme. Grimaldi; Mrs. Baker; Flamethrower's Assistant | Janie Sell |
 | Mrs. Red Deer; First Little Girl; Little Girl in Templeton scene; Sharpshooter's Assistant | Susan Batson |
 | Nellie Cohan | Betty Ann Grove |
 | Nellie Grove | Betty Ann Grove |
-| Pushcart Boy | Bill Brandon |
 | Rose; Dog Trainer; Second Pianist | Loni Ackerman |
-| Sailor | Alan Weeks |
 | Sam Harris; Bell Ringer; Violinist | Harvey Evans |
-| Second Little Girl | Patti Mariano |
-| Sharpshooter | Gene Castle |
 | Swing Boy | Bob Becker |
 | Swing Girl | Katherine Hull |
-| Templeton Manager | Danny Carroll |
-| Violinist | Harvey Evans |
 | Willie; Sharpshooter; Stage Manager | Gene Castle |
 
 Roles are alphabetical; the source does not preserve billing order.

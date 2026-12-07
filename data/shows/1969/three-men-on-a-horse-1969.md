@@ -142,20 +142,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Unnamed role"
-      performer: "John Svar"
-      person_id: "58627"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Gloria Bleezarde"
-      person_id: "41027"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Harry"
       performer: "Wallace Engelhardt"
       person_id: "108820"
@@ -439,8 +425,6 @@ No pre-Broadway engagement recorded.
 | Mr. Carver | Paul Ford |
 | Patsy | Sam Levene |
 | The Tailor | D Brian Wallach |
-| Unnamed role | Gloria Bleezarde |
-| Unnamed role | John Svar |
 | Unnamed role | Mary K Wells |
 
 Roles are alphabetical; the source does not preserve billing order.

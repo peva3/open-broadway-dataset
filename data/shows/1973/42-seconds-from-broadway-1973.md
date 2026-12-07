@@ -51,13 +51,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Joey"
-      performer: "Bob Dermer"
-      person_id: "11973"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Mr. Marveltine"
       performer: "Edward Kovens"
       person_id: "28047"
@@ -320,7 +313,6 @@ No pre-Broadway engagement recorded.
 | Brenda | Judith Cohen |
 | Delivery Boy | John Branon |
 | Dr. Marrow | James Tolkan |
-| Joey | Bob Dermer |
 | Joey; Richard | Bob Dermer |
 | John | Henry Winkler |
 | Leo | Anthony Spina |

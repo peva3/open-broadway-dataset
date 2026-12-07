@@ -37,20 +37,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble"
-      performer: "Agnes Gildea"
-      person_id: "1315"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble in Prologues and Epilogue"
-      performer: "Alan MacAteer"
-      person_id: "1870"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble in Prologues and Epilogue"
       performer: "Aldeah Wise"
       person_id: "2354"
@@ -107,37 +93,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "First Sheriff"
-      performer: "Charles P Thompson"
-      person_id: "16819"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Drury Doyle"
-      performer: "Cortell Ramey"
-      person_id: "19849"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Bill Larkin"
       performer: "Curtis Parker"
       person_id: "20142"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "John Cook"
-      performer: "David Palmer"
-      person_id: "22120"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Rev. Romney"
-      performer: "Donald Barrie"
-      person_id: "24172"
       billing: null
       start: null
       end: null
@@ -254,13 +212,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Bill Doyle"
-      performer: "James J Coyle"
-      person_id: "51688"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble"
       performer: "Jeffrey Warnick"
       person_id: "54364"
@@ -299,20 +250,6 @@ people:
     - character: "David Thoreau"
       performer: "Lee Hillery"
       person_id: "65628"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Gerrit Smith"
-      performer: "Leslie Hunt"
-      person_id: "66702"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble in Prologues and Epilogue"
-      performer: "Lewis Paul"
-      person_id: "67050"
       billing: null
       start: null
       end: null
@@ -387,13 +324,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Charles Tidd"
-      performer: "Philip Woodward"
-      person_id: "89876"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Joshua Larkin"
       performer: "R Henry Handon"
       person_id: "90680"
@@ -401,23 +331,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble in Prologues and Epilogue"
-      performer: "Richard Huett"
-      person_id: "92833"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Slave Woman"
       performer: "Ringgold Watts"
       person_id: "93426"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dolly Thompson"
-      performer: "Robin Radin"
-      person_id: "95170"
       billing: null
       start: null
       end: null
@@ -713,19 +629,14 @@ No pre-Broadway engagement recorded.
 | Aaron Stevens; First Sheriff | Charles P Thompson |
 | Albert Hazlett; Bill Doyle; Ensemble in Prologues and Epilogue | James J Coyle |
 | August Bondi | Mony Ash |
-| Bill Doyle | James J Coyle |
 | Bill Larkin | Curtis Parker |
 | Captain Hugh Forbes | William Burbridge |
 | Captain Hugh Forbes | Margery Christian |
-| Charles Tidd | Philip Woodward |
 | Charles Tidd; Dutch Sherman | Philip Woodward |
 | David Thoreau | Lee Hillery |
-| Dolly Thompson | Robin Radin |
 | Dolly Thompson; Ensemble in Prologues and Epilogue | Robin Radin |
-| Drury Doyle | Cortell Ramey |
 | Drury Doyle; Ensemble in Prologues and Epilogue | Cortell Ramey |
 | Ensemble | Agnes Delano |
-| Ensemble | Agnes Gildea |
 | Ensemble | Florence Warren |
 | Ensemble | Georgia Graham |
 | Ensemble | Gerald Stone |
@@ -741,7 +652,6 @@ No pre-Broadway engagement recorded.
 | Ensemble | Ruth Forst |
 | Ensemble | Ann Peters |
 | Ensemble in Prologues and Epilogue | Brandt Peters |
-| Ensemble in Prologues and Epilogue | Alan MacAteer |
 | Ensemble in Prologues and Epilogue | Aldeah Wise |
 | Ensemble in Prologues and Epilogue | Alfreda Sill |
 | Ensemble in Prologues and Epilogue | George Yessner |
@@ -749,22 +659,17 @@ No pre-Broadway engagement recorded.
 | Ensemble in Prologues and Epilogue | Harry Bonnick |
 | Ensemble in Prologues and Epilogue | Hilda Reis |
 | Ensemble in Prologues and Epilogue | Katherine Arden |
-| Ensemble in Prologues and Epilogue | Lewis Paul |
 | Ensemble in Prologues and Epilogue | Lucia Lull |
 | Ensemble in Prologues and Epilogue | Arthur Spenser |
 | Ensemble in Prologues and Epilogue | Arthur W Shackett |
-| Ensemble in Prologues and Epilogue | Richard Huett |
 | Ensemble in Prologues and Epilogue | Rose Cooper |
 | Ensemble in Prologues and Epilogue; Second Sheriff | Richard Huett |
-| First Sheriff | Charles P Thompson |
 | Frank Sandborn | Herbert Rudley |
 | Frederick Brown | Edward Segal |
-| Gerrit Smith | Leslie Hunt |
 | Gerrit Smith; Ensemble in Prologues and Epilogue | Leslie Hunt |
 | Jason Brown | William Triest |
 | Joe | Philip Hilton |
 | John Brown | Grover Burgess |
-| John Cook | David Palmer |
 | John Cook; Ensemble in Prologues and Epilogue | David Palmer |
 | John Kagi | Arthur Spencer |
 | Joshua Larkin | R Henry Handon |
@@ -776,7 +681,6 @@ No pre-Broadway engagement recorded.
 | Oliver Brown | Joseph Pevney |
 | Owen Brown | Michael Cisney |
 | Ralph Waldo Emerson; Ensemble in Prologues and Epilogue | Alan MacAteer |
-| Rev. Romney | Donald Barrie |
 | Rev. Romney; Ensemble in Prologues and Epilogue | Donald Barrie |
 | Ruth Scott | Mary Morrison |
 | Salmon Brown | George Ward |

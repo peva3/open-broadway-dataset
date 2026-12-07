@@ -37,72 +37,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "\"An Apartment in 1980\" Ensemble"
-      performer: "Andrew Ratousheff"
-      person_id: "4781"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "\"This Is As Far As I Go\" Singer"
-      performer: "Betty Garrett"
-      person_id: "10603"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "\"Hooray for Anywhere\" Singer"
-      performer: "Betty Gilpatrick"
-      person_id: "10610"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Neighbor"
-      performer: "Bill Young"
-      person_id: "11326"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "\"The Ghost Train\" Performer"
-      performer: "Billy West"
-      person_id: "11634"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "\"In a Radio Station\" Ensemble"
-      performer: "Bruce Evans"
-      person_id: "13164"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "\"This Is As Far As I Go\" Singer"
-      performer: "Buddy Rogers"
-      person_id: "13438"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Anna"
       performer: "Catherine Johnson"
       person_id: "15397"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "\"In a Radio Station\" Ensemble"
-      performer: "Charles Senna"
-      person_id: "16972"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "The Sound Man"
-      performer: "Chic Johnson"
-      person_id: "17590"
       billing: null
       start: null
       end: null
@@ -114,13 +51,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "In the lobby"
-      performer: "Dippy Diers"
-      person_id: "23638"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "\"Hooray for Anywhere\" Dancer"
       performer: "Dolores Goodman"
       person_id: "23806"
@@ -128,142 +58,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "\"The Hellzapoppin Polka\" Dancer"
-      performer: "Doris Sward"
-      person_id: "24759"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Guest/Tourist"
-      performer: "Doris York"
-      person_id: "24775"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Girl Patriot"
-      performer: "Dorothy DeMolina"
-      person_id: "25004"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "\"Hooray for Anywhere\" Singer"
       performer: "Edward Sanders"
       person_id: "28270"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "\"Hooray for Anywhere\" Dancer"
-      performer: "Elana Keller"
-      person_id: "28939"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "On Broadway"
-      performer: "Eleanor Leaman"
-      person_id: "29097"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Son"
-      performer: "Ernie D'Amato"
-      person_id: "31640"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "\"The Hellzapoppin Polka\" Dancer"
-      performer: "Frances Henderson"
-      person_id: "34664"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "\"Hooray for Anywhere\" Singer"
-      performer: "Francis Cooke"
-      person_id: "34982"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Guest/Tourist"
-      performer: "Frank Libuse"
-      person_id: "35680"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Conspirator"
-      performer: "Fred W Peters"
-      person_id: "36691"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Girl Patriot"
-      performer: "Gae Hess"
-      person_id: "37489"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "\"Hooray for Anywhere\" Singer"
-      performer: "Gene Bone"
-      person_id: "37903"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "\"Hooray for Anywhere\" Singer"
-      performer: "George Beach"
-      person_id: "38358"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "\"Hooray for Anywhere\" Dancer"
-      performer: "Gretchen Houser"
-      person_id: "42073"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Son"
-      performer: "Harry Burns"
-      person_id: "43809"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "British Soldier"
-      performer: "Herbert Ross"
-      person_id: "46704"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "\"Go Down To Boston Harbor\" Dancer"
-      performer: "JC McCord"
-      person_id: "49876"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "On Broadway"
-      performer: "Jack Allen"
-      person_id: "50044"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Guest/Tourist"
-      performer: "Jack Pierce"
-      person_id: "50562"
       billing: null
       start: null
       end: null
@@ -282,30 +79,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "\"In a Radio Station\" Ensemble"
-      performer: "Jean Moorhead"
-      person_id: "53676"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ma McCoy"
       performer: "Jennie Lewis"
       person_id: "54468"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "\"Hooray for Anywhere\" Dancer"
-      performer: "June Walker"
-      person_id: "61514"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Daughter"
-      performer: "Kathryn Lee"
-      person_id: "62651"
       billing: null
       start: null
       end: null
@@ -317,13 +93,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "British Soldier"
-      performer: "Kenneth Petersen"
-      person_id: "63418"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "\"Hooray for Anywhere\" Dancer"
       performer: "Kenneth Peterson"
       person_id: "63419"
@@ -331,107 +100,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Juvenile Star"
-      performer: "Kenny Buffett"
-      person_id: "63494"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "In Harlem"
-      performer: "Lee Joyce"
-      person_id: "65636"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "\"Hooray for Anywhere\" Dancer"
-      performer: "Lee Michel"
-      person_id: "65672"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Girl Patriot"
-      performer: "Lillion Cross"
-      person_id: "67625"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Guest/Tourist"
-      performer: "Lou Wills Jr."
-      person_id: "68952"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Soprano"
       performer: "Margaret Brander"
       person_id: "72312"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "In the box"
-      performer: "Margot Brander"
-      person_id: "72871"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "At El Morocco"
-      performer: "Mariane Oliphant"
-      person_id: "73263"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "\"Hooray for Anywhere\" Dancer"
-      performer: "Marjorie Johnstone"
-      person_id: "74419"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Sonya"
-      performer: "Mary La Roche"
-      person_id: "75967"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "\"Hooray for Anywhere\" Dancer"
-      performer: "May Block"
-      person_id: "77567"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "British Soldier"
-      performer: "Norman Drew"
-      person_id: "85394"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Guest/Tourist"
-      performer: "O'Donnell Blair"
-      person_id: "85591"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Real Estate Agent"
-      performer: "Ole Olsen"
-      person_id: "85708"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "In Greenwich Village"
-      performer: "Olive Nicolsen"
-      person_id: "85894"
       billing: null
       start: null
       end: null
@@ -457,34 +128,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "\"The Ghost Train\" Performer"
-      performer: "Penny Edwards"
-      person_id: "88776"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "In Central Park"
-      performer: "Penny Holt"
-      person_id: "88783"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "\"This Is As Far As I Go\" Singer"
-      performer: "Ray Arnett"
-      person_id: "91465"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Count Dimitri Resluvsky"
-      performer: "Robert Breton"
-      person_id: "93795"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "\"Hooray for Anywhere\" Singer"
       performer: "Roy Russell"
       person_id: "96624"
@@ -499,27 +142,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Guest/Tourist"
-      performer: "Shannon Dean"
-      person_id: "99487"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "\"The Hellzapoppin Polka\" Dancer"
-      performer: "Susan West"
-      person_id: "102219"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "\"An Apartment in 1980\" Ensemble"
-      performer: "Ted McGinty"
-      person_id: "103248"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "\"The Ghost Train\" Performer"
       performer: "Tom Fletcher"
       person_id: "105391"
@@ -527,37 +149,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "\"The Ghost Train\" Performer"
-      performer: "Tom McKee"
-      person_id: "105510"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "\"Hooray for Anywhere\" Singer"
-      performer: "Tommy Thompson"
-      person_id: "105768"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Guest/Tourist"
-      performer: "Tony Anzy"
-      person_id: "105834"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "\"Hooray for Anywhere\" Dancer"
       performer: "Vicki Barrett"
       person_id: "107086"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "\"The Ghost Train\" Performer"
-      performer: "Virginia Barrett"
-      person_id: "107788"
       billing: null
       start: null
       end: null
@@ -1305,8 +899,6 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| "An Apartment in 1980" Ensemble | Ted McGinty |
-| "An Apartment in 1980" Ensemble | Andrew Ratousheff |
 | "An Apartment in 1980" Ensemble; "Hooray for Anywhere" Dancer; "The Ghost Train" Performer; Girl Patriot; In Greenwich Village | Gae Hess |
 | "An Apartment in 1980" Ensemble; "Hooray for Anywhere" Dancer; "This Is As Far As I Go" Singer | Buddy Rogers |
 | "An Apartment in 1980" Ensemble; "Hooray for Anywhere" Dancer; "This Is As Far As I Go" Singer; Guest/Tourist; In Central Park | Jack Pierce |
@@ -1326,7 +918,6 @@ No pre-Broadway engagement recorded.
 | "Fussin', Feudin' and Fightin'" Singer; "In a Radio Station" Ensemble; "The Ghost Train" Performer; Child; Guest/Tourist; Mrs. Tenant | Jean Moorhead |
 | "Fussin', Feudin' and Fightin'" Singer; Guest/Tourist | Lou Wills Jr. |
 | "Go Down To Boston Harbor" Dancer | William Archibald |
-| "Go Down To Boston Harbor" Dancer | JC McCord |
 | "Go Down To Boston Harbor" Dancer; "Hooray for Anywhere" Dancer; "This Is As Far As I Go" Singer; Conspirator; In Greenwich Village | JC McCord |
 | "Go Down To Boston Harbor" Singer; "Stop That Dancing" Singer; "Sunny California" Singer; "The Steps of the Capitol" Singer; "This Is As Far As I Go" Singer | Betty Garrett |
 | "Got That Good Time Feelin'" Singer; "In a Radio Station" Ensemble; "The Hellzapoppin Polka" Dancer; Sonya | Mary La Roche |
@@ -1334,13 +925,7 @@ No pre-Broadway engagement recorded.
 | "Hooray for Anywhere" Dancer | Virginia Gorski |
 | "Hooray for Anywhere" Dancer | Dody Goodman |
 | "Hooray for Anywhere" Dancer | Dolores Goodman |
-| "Hooray for Anywhere" Dancer | Elana Keller |
-| "Hooray for Anywhere" Dancer | Gretchen Houser |
-| "Hooray for Anywhere" Dancer | June Walker |
 | "Hooray for Anywhere" Dancer | Kenneth Peterson |
-| "Hooray for Anywhere" Dancer | Lee Michel |
-| "Hooray for Anywhere" Dancer | Marjorie Johnstone |
-| "Hooray for Anywhere" Dancer | May Block |
 | "Hooray for Anywhere" Dancer | Patricia Lenn |
 | "Hooray for Anywhere" Dancer; "In a Radio Station" Ensemble; "The Ghost Train" Performer; "The Hellzapoppin Polka" Dancer; Guest/Tourist; In Greenwich Village | Frances Henderson |
 | "Hooray for Anywhere" Dancer; "The Ghost Train" Performer; "The Hellzapoppin Polka" Dancer; Girl Patriot; Mother Hatfield; On Broadway | Eleanor Leaman |
@@ -1363,13 +948,8 @@ No pre-Broadway engagement recorded.
 | "Hooray for Anywhere" Dancer; Girl Patriot; On Broadway | Lillion Cross |
 | "Hooray for Anywhere" Dancer; Guest/Tourist; In Harlem | Lee Joyce |
 | "Hooray for Anywhere" Dancer; In Greenwich Village | Olive Nicolsen |
-| "Hooray for Anywhere" Singer | Tommy Thompson |
-| "Hooray for Anywhere" Singer | Betty Gilpatrick |
 | "Hooray for Anywhere" Singer | Edward Sanders |
-| "Hooray for Anywhere" Singer | Francis Cooke |
-| "Hooray for Anywhere" Singer | Gene Bone |
 | "Hooray for Anywhere" Singer | Allen Stewart |
-| "Hooray for Anywhere" Singer | George Beach |
 | "Hooray for Anywhere" Singer | James Kovach |
 | "Hooray for Anywhere" Singer | Jean Lawrence |
 | "Hooray for Anywhere" Singer | Otto Simanek |
@@ -1381,71 +961,27 @@ No pre-Broadway engagement recorded.
 | "Hooray for Anywhere" Singer; Firing Squad | Gene Bone |
 | "Hooray for Anywhere" Singer; Firing Squad; Juvenile Star | Tommy Thompson |
 | "Hooray for Anywhere" Singer; Firing Squad; The Cameraman | Francis Cooke |
-| "In a Radio Station" Ensemble | Bruce Evans |
-| "In a Radio Station" Ensemble | Charles Senna |
 | "In a Radio Station" Ensemble | Cliff Crist |
-| "In a Radio Station" Ensemble | Jean Moorhead |
 | "In a Radio Station" Ensemble; "The Ghost Train" Performer; Flutist | Tom McKee |
 | "Pocatello, Idaho" Performer; "The Ghost Train" Performer; "The Piano Movers" Performer; A Radio Announcer; Bridegroom; Real Estate Agent | Ole Olsen |
 | "Pocatello, Idaho" Performer; "The Ghost Train" Performer; "The Piano Movers" Performer; Bride; General Duquesne; Mr. Tenant; The Sound Man | Chic Johnson |
 | "The Ghost Train" Performer | Tom Fletcher |
-| "The Ghost Train" Performer | Tom McKee |
-| "The Ghost Train" Performer | Virginia Barrett |
-| "The Ghost Train" Performer | Billy West |
-| "The Ghost Train" Performer | Penny Edwards |
 | "The Ghost Train" Performer; At El Morocco; Guest/Tourist; The Hollywood Star | Penny Edwards |
 | "The Ghost Train" Performer; Guest/Tourist | Tony Anzy |
 | "The Ghost Train" Performer; Guest/Tourist; Son | Ernie D'Amato |
 | "The Ghost Train" Performer; In the lobby | Billy West |
-| "The Hellzapoppin Polka" Dancer | Susan West |
-| "The Hellzapoppin Polka" Dancer | Doris Sward |
-| "The Hellzapoppin Polka" Dancer | Frances Henderson |
 | "The Piano Movers" Performer; Guest/Tourist | O'Donnell Blair |
-| "This Is As Far As I Go" Singer | Betty Garrett |
-| "This Is As Far As I Go" Singer | Buddy Rogers |
 | "This Is As Far As I Go" Singer | Ken Petersen |
-| "This Is As Far As I Go" Singer | Ray Arnett |
 | Anna | Catherine Johnson |
-| At El Morocco | Mariane Oliphant |
-| British Soldier | Herbert Ross |
-| British Soldier | Kenneth Petersen |
-| British Soldier | Norman Drew |
 | Cellist | Sam Kramer |
-| Conspirator | Fred W Peters |
-| Count Dimitri Resluvsky | Robert Breton |
 | Count Dimitri Resluvsky; Hollywood Announcer; Son | Robert Breton |
-| Daughter | Kathryn Lee |
-| Girl Patriot | Dorothy DeMolina |
-| Girl Patriot | Gae Hess |
-| Girl Patriot | Lillion Cross |
-| Guest/Tourist | Tony Anzy |
-| Guest/Tourist | Doris York |
-| Guest/Tourist | Frank Libuse |
-| Guest/Tourist | Jack Pierce |
-| Guest/Tourist | Lou Wills Jr. |
-| Guest/Tourist | O'Donnell Blair |
 | Guest/Tourist | Olsen  Johnson |
-| Guest/Tourist | Shannon Dean |
 | Guest/Tourist | Olsen &amp; Johnson |
 | Guest/Tourist; Harpist; In the audience; In the box; The Conductor | Frank Libuse |
 | Guest/Tourist; In the box | Margot Brander |
-| In Central Park | Penny Holt |
-| In Greenwich Village | Olive Nicolsen |
-| In Harlem | Lee Joyce |
-| In the box | Margot Brander |
 | In the box; In the lobby | Dippy Diers |
-| In the lobby | Dippy Diers |
-| Juvenile Star | Kenny Buffett |
 | Ma McCoy | Jennie Lewis |
-| Neighbor | Bill Young |
-| On Broadway | Eleanor Leaman |
-| On Broadway | Jack Allen |
-| Real Estate Agent | Ole Olsen |
-| Son | Ernie D'Amato |
-| Son | Harry Burns |
-| Sonya | Mary La Roche |
 | Soprano | Margaret Brander |
-| The Sound Man | Chic Johnson |
 
 Roles are alphabetical; the source does not preserve billing order.
 

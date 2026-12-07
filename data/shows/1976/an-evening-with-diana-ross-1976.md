@@ -79,13 +79,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "A Mime"
-      performer: "Hayward Coleman"
-      person_id: "44694"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Performer (\"The Jones Girls\")"
       performer: "Valerie Denise Jones"
       person_id: "106587"
@@ -314,7 +307,6 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | A Mime | Stewart Fischer |
 | A Mime | Don MacLeod |
-| A Mime | Hayward Coleman |
 | Mime | Hayward Coleman |
 | Performer | Diana Ross |
 | Performer ("The Jones Girls") | Valerie Denise Jones |

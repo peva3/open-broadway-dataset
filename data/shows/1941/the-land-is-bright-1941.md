@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Count Waldemar Czarniko II"
-      performer: "Arnold Moss"
-      person_id: "6727"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Bart Hilliard"
       performer: "Charles McClelland"
       person_id: "16717"
@@ -460,7 +453,6 @@ No pre-Broadway engagement recorded.
 | Blake | Herbert Duffy |
 | Chauffeur | Norman Stuart |
 | Clare Caron | KT Stevens |
-| Count Waldemar Czarniko II | Arnold Moss |
 | Count Waldemar Czarniko; Count Waldemar Czarniko II | Arnold Moss |
 | Dan Frawley | G Albert Smith |
 | Deborah Hawks | Ruth Findlay |

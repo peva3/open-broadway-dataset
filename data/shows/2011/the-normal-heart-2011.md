@@ -86,13 +86,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Grady"
-      performer: "Luke MacFarlane"
-      person_id: "70167"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ben Weeks"
       performer: "Mark Harelik"
       person_id: "74653"
@@ -103,13 +96,6 @@ people:
     - character: "Mickey Marcus"
       performer: "Patrick Breen"
       person_id: "87152"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Hiram Keebler"
-      performer: "Richard Topol"
-      person_id: "93205"
       billing: null
       start: null
       end: null
@@ -837,8 +823,6 @@ No pre-Broadway engagement recorded.
 | Examining Doctor; Hiram Keebler | Richard Topol |
 | Felix Turner | Wayne Wilcox |
 | Felix Turner | John Benjamin Hickey |
-| Grady | Luke MacFarlane |
-| Hiram Keebler | Richard Topol |
 | Mickey Marcus | Patrick Breen |
 | Ned Weeks | Joe Mantello |
 | Ned Weeks | Jon Levenson |

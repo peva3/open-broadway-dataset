@@ -37,13 +37,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Gwendolin"
-      performer: "Ann Rachel"
-      person_id: "5391"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Mrs. Walsingham"
       performer: "Ann Shoemaker"
       person_id: "5423"
@@ -96,13 +89,6 @@ people:
     - character: "Laura"
       performer: "Eleonore Treiber"
       person_id: "29276"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Singer"
-      performer: "Fred Cline"
-      person_id: "36351"
       billing: null
       start: null
       end: null
@@ -198,20 +184,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Singer"
-      performer: "Reid Klein"
-      person_id: "92079"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Photographer Asst."
-      performer: "Robert Gorman"
-      person_id: "94164"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Dancer"
       performer: "Robert Karl"
       person_id: "94329"
@@ -222,13 +194,6 @@ people:
     - character: "Dancer"
       performer: "Ron Schwinn"
       person_id: "95685"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Singer"
-      performer: "Rosanna Huffman"
-      person_id: "96020"
       billing: null
       start: null
       end: null
@@ -250,13 +215,6 @@ people:
     - character: "Photographer"
       performer: "\"i\" Sean Allan"
       person_id: "99111"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dancer"
-      performer: "Sterling Clark"
-      person_id: "101448"
       billing: null
       start: null
       end: null
@@ -1231,7 +1189,6 @@ No pre-Broadway engagement recorded.
 | Buggins | Norman Allen |
 | Carshot | William Larsen |
 | Chitterlow | James Grout |
-| Dancer | Sterling Clark |
 | Dancer | Bill Stanton |
 | Dancer | Alan Peterson |
 | Dancer | Diane Blair |
@@ -1242,7 +1199,6 @@ No pre-Broadway engagement recorded.
 | Emma | Reby Howells |
 | Flo | Michele Hardy |
 | Girl Student; Singer | Rosanna Huffman |
-| Gwendolin | Ann Rachel |
 | Gwendolin; Singer | Ann Rachel |
 | Helen Walsingham | Carrie Nye |
 | Kate | Louise Quick |
@@ -1252,19 +1208,15 @@ No pre-Broadway engagement recorded.
 | Mrs. Walsingham | Ann Shoemaker |
 | Pearce | Grover Dale |
 | Photographer | "i" Sean Allan |
-| Photographer Asst. | Robert Gorman |
 | Photographer Asst.; Singer | Robert Gorman |
 | Photographer; Singer | Sean Allan |
 | Sid Pornick | Will Mackenzie |
 | Singer | Carol Richards |
 | Singer | "ii" Carol Richards |
 | Singer | Constance Moffit |
-| Singer | Fred Cline |
 | Singer | Glenn Kezer |
 | Singer | John Knapp |
 | Singer | Max Norman |
-| Singer | Reid Klein |
-| Singer | Rosanna Huffman |
 | Unnamed role | Tony Tanner |
 | Unnamed role | Dick Kallman |
 | Unnamed role | Joel Grey |

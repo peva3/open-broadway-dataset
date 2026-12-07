@@ -170,13 +170,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Unnamed role"
-      performer: "Edward Binns"
-      person_id: "27702"
-      billing: null
-      start: null
-      end: null
-      note: null
   understudies: []
   swings: []
   standbys: []
@@ -478,7 +471,6 @@ No pre-Broadway engagement recorded.
 | N.C.O. Photographer | Ed Binns |
 | N.C.O. Photographer | Edward Binns |
 | Tech Sergeant Harold Evans | James Whitmore |
-| Unnamed role | Edward Binns |
 | Unnamed role | Leonard Patrick |
 | War Correspondent Elmer Brockhurst | Edmon Ryan |
 

@@ -58,23 +58,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble"
-      performer: "Caren Browning"
-      person_id: "14188"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Second Immigration Officer"
       performer: "Christian Lincoln"
       person_id: "17830"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Crispin Freeman"
-      person_id: "20041"
       billing: null
       start: null
       end: null
@@ -122,13 +108,6 @@ people:
       end: null
       note: null
     - character: "Ensemble"
-      performer: "Elaine Formicola"
-      person_id: "28869"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
       performer: "Faith Whitehall"
       person_id: "33389"
       billing: null
@@ -166,20 +145,6 @@ people:
     - character: "Ensemble"
       performer: "James Gunn"
       person_id: "51588"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Jason Raftopoulos"
-      person_id: "53175"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Jerry Marino Jr."
-      person_id: "54980"
       billing: null
       start: null
       end: null
@@ -264,13 +229,6 @@ people:
     - character: "Unnamed role"
       performer: "Tony Danza"
       person_id: "105871"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Caren Browning"
-      person_id: "14188"
       billing: null
       start: null
       end: null
@@ -1234,21 +1192,16 @@ No pre-Broadway engagement recorded.
 | Eddie | Anthony LaPaglia |
 | Ensemble | Tricia Paoluccio |
 | Ensemble | Vincent Pugliese |
-| Ensemble | Caren Browning |
-| Ensemble | Crispin Freeman |
 | Ensemble | David Petrolle |
 | Ensemble | Dayna Frongillo |
 | Ensemble | Debbie D'Amore |
 | Ensemble | Diana Marie Jensen |
 | Ensemble | Dianna Mango |
-| Ensemble | Elaine Formicola |
 | Ensemble | Faith Whitehall |
 | Ensemble | Glenn Zarr |
 | Ensemble | Gloria Kahn |
 | Ensemble | Gregory Esposito |
 | Ensemble | James Gunn |
-| Ensemble | Jason Raftopoulos |
-| Ensemble | Jerry Marino Jr. |
 | Ensemble | Jill Vinci |
 | Ensemble | Lea Pinsky |
 | Ensemble | Lou Patane |
@@ -1268,7 +1221,6 @@ No pre-Broadway engagement recorded.
 | Second Immigration Officer | Christian Lincoln |
 | Submarine | Crispin Freeman |
 | Unnamed role | Tony Danza |
-| Unnamed role | Caren Browning |
 | Unnamed role | Chelsea Altman |
 | Unnamed role | Gregory Esposito |
 | Unnamed role | Peter Rini |

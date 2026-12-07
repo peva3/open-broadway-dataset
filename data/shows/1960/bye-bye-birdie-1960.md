@@ -31,37 +31,9 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Ensemble/Other Roles"
-      performer: "Allen Knowles"
-      person_id: "3781"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Amelia Haas"
-      person_id: "4257"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ursula Merkel"
       performer: "Barbara Doherty"
       person_id: "8200"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Bob Spencer"
-      person_id: "12155"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Bud Fleming"
-      person_id: "13375"
       billing: null
       start: null
       end: null
@@ -73,23 +45,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Charles Nelson Reilly"
-      person_id: "16781"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Rose Alvarez"
       performer: "Chita Rivera"
       person_id: "17643"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Dean Stolber"
-      person_id: "22595"
       billing: null
       start: null
       end: null
@@ -115,30 +73,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Reporter"
-      performer: "Don Farnworth"
-      person_id: "23957"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Old Woman"
       performer: "Dori Davis"
       person_id: "24593"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Neighbor"
-      performer: "Ed Becker"
-      person_id: "26530"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Ed Kresley"
-      person_id: "26588"
       billing: null
       start: null
       end: null
@@ -150,65 +87,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Neighbor"
-      performer: "George Blackwell"
-      person_id: "38387"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Jeannine Masterson"
-      person_id: "54113"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Jerry Dodge"
-      person_id: "54917"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Deborah Sue"
-      performer: "Jessica Albright"
-      person_id: "55145"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Reporter"
-      performer: "Jimmy Sisco"
-      person_id: "55703"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "John Coyle"
-      person_id: "57178"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Randolph MacAfee"
       performer: "Johnny Borden"
       person_id: "58907"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Linda"
-      performer: "Judy Keirn"
-      person_id: "60796"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Another Sad Girl"
-      performer: "Karin Wolfe"
-      person_id: "61866"
       billing: null
       start: null
       end: null
@@ -227,37 +108,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Kenny Burrell"
-      person_id: "63495"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Penelope Ann"
       performer: "Lada Edmund"
       person_id: "64489"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Lee Howard"
-      person_id: "65633"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Louise Quick"
-      person_id: "69585"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Suzie"
-      performer: "Lynn Bowin"
-      person_id: "70411"
       billing: null
       start: null
       end: null
@@ -297,13 +150,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Bar Customer"
-      performer: "Oran Osburn"
-      person_id: "86105"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Mrs. Merkle"
       performer: "Pat McEnnis"
       person_id: "86832"
@@ -318,44 +164,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Penny Ann Green"
-      person_id: "88767"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Sad Girl"
-      performer: "Sharon Lerit"
-      person_id: "99533"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Kim MacAfee"
       performer: "Susan Watson"
       person_id: "102218"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Tony Mordente"
-      person_id: "105939"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Tracy Everitt"
-      person_id: "106070"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Vicki Belmonte"
-      person_id: "107089"
       billing: null
       start: null
       end: null
@@ -1263,10 +1074,8 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Albert Peterson | Dick Van+Dyke |
 | Alice; Sad Girl | Sharon Lerit |
-| Another Sad Girl | Karin Wolfe |
 | Another Sad Girl; Helen | Karin Wolfe |
 | Arthur | Bob Spencer |
-| Bar Customer | Oran Osburn |
 | Bar Customer; Neighbor | Oran Osburn |
 | Bar Customer; Neighbor; Reporter | Lee Howard |
 | Carol | Penny Ann Green |
@@ -1276,28 +1085,10 @@ No pre-Broadway engagement recorded.
 | Conductor | Kasimir Kokich |
 | Conductor; Shriner | Kazimir Kokic |
 | Conrad Birdie | Dick Gautier |
-| Deborah Sue | Jessica Albright |
 | Deborah Sue; Teen Trio | Jessica Albright |
 | Dish Washer; Neighbor | Ed Becker |
 | Ed Sullivan's Voice | Will Jordan |
 | Ed Sullivan's Voice | William Jordan |
-| Ensemble/Other Roles | Tony Mordente |
-| Ensemble/Other Roles | Tracy Everitt |
-| Ensemble/Other Roles | Vicki Belmonte |
-| Ensemble/Other Roles | Bob Spencer |
-| Ensemble/Other Roles | Bud Fleming |
-| Ensemble/Other Roles | Charles Nelson Reilly |
-| Ensemble/Other Roles | Dean Stolber |
-| Ensemble/Other Roles | Ed Kresley |
-| Ensemble/Other Roles | Allen Knowles |
-| Ensemble/Other Roles | Amelia Haas |
-| Ensemble/Other Roles | Jeannine Masterson |
-| Ensemble/Other Roles | Jerry Dodge |
-| Ensemble/Other Roles | John Coyle |
-| Ensemble/Other Roles | Kenny Burrell |
-| Ensemble/Other Roles | Lee Howard |
-| Ensemble/Other Roles | Louise Quick |
-| Ensemble/Other Roles | Penny Ann Green |
 | Freddie | Tracy Everitt |
 | Gloria Rasputin | Norma Richardson |
 | Guitar Man | Kenny Burrell |
@@ -1307,7 +1098,6 @@ No pre-Broadway engagement recorded.
 | Hugo Peabody | Michael J Pollard |
 | Karl | Jerry Dodge |
 | Kim MacAfee | Susan Watson |
-| Linda | Judy Keirn |
 | Mae Peterson | Kay Medford |
 | Margie Ann; Teen Trio | Louise Quick |
 | Martha Louise; Teen Trio | Vicki Belmonte |
@@ -1318,15 +1108,11 @@ No pre-Broadway engagement recorded.
 | Mrs. MacAfee | Marijane Maricle |
 | Mrs. Merkle | Pat McEnnis |
 | Nancy | Marissa Mason |
-| Neighbor | Ed Becker |
-| Neighbor | George Blackwell |
 | Neighbor | Jeannine Masterson |
 | Old Woman | Dori Davis |
 | Penelope Ann | Lada Edmund |
 | Peyton | Gary Howe |
 | Randolph MacAfee | Johnny Borden |
-| Reporter | Don Farnworth |
-| Reporter | Jimmy Sisco |
 | Reporter | Jim Sisco |
 | Reporter; Shriner | Don Farnworth |
 | Reporter; Shriner | Jimmy Sisco |
@@ -1334,10 +1120,8 @@ No pre-Broadway engagement recorded.
 | Rose Alvarez | Chita Rivera |
 | Rose Grant | Carmen Alvarez |
 | Rose Grant | Chita Rivera |
-| Sad Girl | Sharon Lerit |
 | Shriner | Bud Fleming |
 | Shriner | Dick Crowley |
-| Suzie | Lynn Bowin |
 | TV Stage Manager | Tony Mordente |
 | Unnamed role | Dick Patterson |
 | Unnamed role | Gretchen Wyler |

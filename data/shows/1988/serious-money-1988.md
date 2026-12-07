@@ -30,20 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Billy Corman"
-      performer: "Alec Baldwin"
-      person_id: "2379"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Soat"
-      performer: "Allan Corduner"
-      person_id: "3657"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "LIFFE Member and Trader"
       performer: "Christine Dunford"
       person_id: "17915"
@@ -79,13 +65,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Mrs. Etherington"
-      performer: "Kate Nelligan"
-      person_id: "62097"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "LIFFE Member and Trader"
       performer: "Liann Pattison"
       person_id: "67130"
@@ -93,23 +72,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Scilla Todd"
-      performer: "Melinda Mullins"
-      person_id: "78080"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "LIFFE Member and Trader"
       performer: "Michael Rudko"
       person_id: "79133"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Frosby"
-      performer: "Michael Wincott"
-      person_id: "79299"
       billing: null
       start: null
       end: null
@@ -131,13 +96,6 @@ people:
     - character: "LIFFE Member and Trader"
       performer: "Valerie Bahakel"
       person_id: "106576"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "T. K."
-      performer: "Wendell Pierce"
-      person_id: "109677"
       billing: null
       start: null
       end: null
@@ -535,11 +493,9 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| Billy Corman | Alec Baldwin |
 | Billy Corman; Grimes | Alec Baldwin |
 | Dolcie Starr; Marylou Baines; Mrs. Etherington | Kate Nelligan |
 | Duckett; Durkfeld; Gleason; Greville Todd; Soat | Allan Corduner |
-| Frosby | Michael Wincott |
 | Frosby; Grevett; Jake Todd | Michael Wincott |
 | Jacinta Condor | Cordelia González |
 | LIFFE Member and Trader | Stephen Rowe |
@@ -551,11 +507,7 @@ No pre-Broadway engagement recorded.
 | LIFFE Member and Trader | Michael Rudko |
 | LIFFE Member and Trader | Olivia Negrón |
 | Merrison; Nigel Ajibala; T. K. | Wendell Pierce |
-| Mrs. Etherington | Kate Nelligan |
 | Ms. Biddulph; Scilla Todd | Melinda Mullins |
-| Scilla Todd | Melinda Mullins |
-| Soat | Allan Corduner |
-| T. K. | Wendell Pierce |
 | Zackerman | John Pankow |
 
 Roles are alphabetical; the source does not preserve billing order.

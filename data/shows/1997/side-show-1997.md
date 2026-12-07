@@ -37,30 +37,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Performer"
-      performer: "Alicia Irving"
-      person_id: "3530"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Andy Gale"
-      person_id: "4868"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Reptile Man"
       performer: "Barry Finkel"
       person_id: "8530"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Billy Hartung"
-      person_id: "11531"
       billing: null
       start: null
       end: null
@@ -79,13 +58,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Performer"
-      performer: "David McDonald"
-      person_id: "22051"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Fakir"
       performer: "Devanand N Janki"
       person_id: "23197"
@@ -93,23 +65,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Performer"
-      performer: "Emily Hsu"
-      person_id: "30721"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Daisy Hilton"
       performer: "Emily Skinner"
       person_id: "30782"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Hugh Panaro"
-      person_id: "47723"
       billing: null
       start: null
       end: null
@@ -124,20 +82,6 @@ people:
     - character: "Terry Connor"
       performer: "Jeff McCarthy"
       person_id: "54203"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Jenny Lynn Suckling"
-      person_id: "54682"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Jim T Ruttman"
-      person_id: "55571"
       billing: null
       start: null
       end: null
@@ -212,30 +156,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Performer"
-      performer: "Susan Taylor"
-      person_id: "102206"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Timothy Warmen"
-      person_id: "105114"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Jake"
       performer: "Todd Hunter"
       person_id: "105232"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Verna Pierce"
-      person_id: "106975"
       billing: null
       start: null
       end: null
@@ -1190,18 +1113,7 @@ No pre-Broadway engagement recorded.
 | Harem Girl | Jenny Lynn Suckling |
 | Jake | Todd Hunter |
 | Jake | Norm Lewis |
-| Performer | Susan Taylor |
-| Performer | Timothy Warmen |
-| Performer | Verna Pierce |
-| Performer | Billy Hartung |
-| Performer | David McDonald |
-| Performer | Emily Hsu |
-| Performer | Alicia Irving |
-| Performer | Hugh Panaro |
-| Performer | Andy Gale |
 | Performer | J Robert Spencer |
-| Performer | Jenny Lynn Suckling |
-| Performer | Jim T Ruttman |
 | Performer | John Frenzer |
 | Performer | John Paul Almon |
 | Performer | Kelly Cole |

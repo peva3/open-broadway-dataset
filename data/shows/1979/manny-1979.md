@@ -37,13 +37,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Harry"
-      performer: "Hy Anzell"
-      person_id: "47826"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Eddie, Jr."
       performer: "Loren Haynes"
       person_id: "68540"
@@ -61,13 +54,6 @@ people:
     - character: "Debbie"
       performer: "Myra Chason"
       person_id: "83119"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Voice of Award Presenter"
-      performer: "Paul Guskin"
-      person_id: "87657"
       billing: null
       start: null
       end: null
@@ -331,14 +317,12 @@ No pre-Broadway engagement recorded.
 | Debbie | Myra Chason |
 | Eddie, Jr. | Loren Haynes |
 | Gladys | Frances Helm |
-| Harry | Hy Anzell |
 | Harry; Voice of Hon. Francis Walters | Hy Anzell |
 | Manny | Raymond Serra |
 | Margarita | Maxine Taylor Morris |
 | Performer | Suni Castrilli |
 | Sam | Pierre Epstein |
 | Thalberg; Voice of Award Presenter | Paul Guskin |
-| Voice of Award Presenter | Paul Guskin |
 
 Roles are alphabetical; the source does not preserve billing order.
 

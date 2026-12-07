@@ -44,13 +44,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Snake"
-      performer: "Dillon Evans"
-      person_id: "23581"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Sir Harry Bumper"
       performer: "Donald Pickering"
       person_id: "24350"
@@ -124,13 +117,6 @@ people:
     - character: "Joseph's Servant"
       performer: "Michael Kent"
       person_id: "78846"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Careless"
-      performer: "Peter Barkworth"
-      person_id: "89011"
       billing: null
       start: null
       end: null
@@ -459,7 +445,6 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| Careless | Peter Barkworth |
 | Careless; Sir Benjamin Backbite | Peter Barkworth |
 | Charles Surface | Richard Easton |
 | Gentleman | Jonathan Newth |
@@ -477,7 +462,6 @@ No pre-Broadway engagement recorded.
 | Sir Harry Bumper | Donald Pickering |
 | Sir Oliver Surface | Laurence Naismith |
 | Sir Peter Teazle | Ralph Richardson |
-| Snake | Dillon Evans |
 | Snake; Trip | Dillon Evans |
 
 Roles are alphabetical; the source does not preserve billing order.

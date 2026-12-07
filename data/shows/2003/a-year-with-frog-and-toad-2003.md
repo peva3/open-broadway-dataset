@@ -30,20 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Mother Frog"
-      performer: "Danielle Ferland"
-      person_id: "21117"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Lizard"
-      performer: "Frank Vlastnik"
-      person_id: "36048"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Frog"
       performer: "Jay Goede"
       person_id: "53278"
@@ -703,9 +689,7 @@ No pre-Broadway engagement recorded.
 | Bird; Mole; Mother Frog; Squirrel; Turtle | Danielle Ferland |
 | Bird; Mole; Mouse; Squirrel; Young Frog | Jenn Gambatese |
 | Frog | Jay Goede |
-| Lizard | Frank Vlastnik |
 | Mole | Jonathan Rayson |
-| Mother Frog | Danielle Ferland |
 | Mouse | Jennifer Gambatese |
 | Toad | Mark Linn Baker |
 

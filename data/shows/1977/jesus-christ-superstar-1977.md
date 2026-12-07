@@ -73,23 +73,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Soldier"
-      performer: "D Bradley Jones"
-      person_id: "20305"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Apostle"
       performer: "David Cahn"
       person_id: "21589"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Apostle"
-      performer: "Doug Lucas"
-      person_id: "25595"
       billing: null
       start: null
       end: null
@@ -167,13 +153,6 @@ people:
     - character: "Pontius Pilate"
       performer: "Randy Wilson"
       person_id: "91394"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Second Priest"
-      performer: "Richard Tolin"
-      person_id: "93201"
       billing: null
       start: null
       end: null
@@ -468,7 +447,6 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Annas | Steve Schochet |
 | Apostle | David Cahn |
-| Apostle | Doug Lucas |
 | Apostle | Ken Samuels |
 | Apostle | Lennie Del Duca |
 | Apostle; First Priest | Doug Lucas |
@@ -483,9 +461,7 @@ No pre-Broadway engagement recorded.
 | Mary Magdalene | Barbara Niles |
 | Peter | Randy Martin |
 | Pontius Pilate | Randy Wilson |
-| Second Priest | Richard Tolin |
 | Simon Zealotes | Bobby London |
-| Soldier | D Bradley Jones |
 | Soldier/Tormenter | George Bernhard |
 | Soldier; Tormentor | D Bradley Jones |
 | Soldier; Tormentor | George Bernhard |

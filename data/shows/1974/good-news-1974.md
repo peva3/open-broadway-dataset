@@ -58,37 +58,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Happy Days Quartet"
-      performer: "David Thomé"
-      person_id: "22343"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Colton Player"
-      performer: "Ernie Pysher"
-      person_id: "31650"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Bill Johnson"
       performer: "Gene Nelson"
       person_id: "37999"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Pat"
-      performer: "Jana Robbins"
-      person_id: "52445"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Acrobat"
-      performer: "Jeff Spielman"
-      person_id: "54227"
       billing: null
       start: null
       end: null
@@ -114,20 +86,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Acrobat"
-      performer: "Lisa Guignard"
-      person_id: "67989"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Baton Twirler"
-      performer: "Lynda Goodfriend"
-      person_id: "70372"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Coed"
       performer: "Marcia Lynn Watkins"
       person_id: "72171"
@@ -142,30 +100,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Acrobat"
-      performer: "Mary Ann Lipson"
-      person_id: "75542"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Boy"
       performer: "Michael Austin"
       person_id: "78429"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Millie"
-      performer: "Paula Cinko"
-      person_id: "88122"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Happy Days Quartet"
-      performer: "Randall Robbins"
-      person_id: "91303"
       billing: null
       start: null
       end: null
@@ -191,30 +128,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Tom Marlowe"
-      performer: "Scott Stevensen"
-      person_id: "99067"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Pooch Kearney"
       performer: "Stubby Kaye"
       person_id: "101888"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Tap Dancer"
-      performer: "Terry Eno"
-      person_id: "103534"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Boy"
-      performer: "Tim Cassidy"
-      person_id: "104928"
       billing: null
       start: null
       end: null
@@ -798,20 +714,15 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| Acrobat | Jeff Spielman |
-| Acrobat | Lisa Guignard |
-| Acrobat | Mary Ann Lipson |
 | Acrobat; Baton Twirler; Coed | Lisa Guignard |
 | Acrobat; Boy; Colton Player | Ernie Pysher |
 | Acrobat; Coed | Mary Ann Lipson |
 | Babe O'Day | Barbara Lail |
-| Baton Twirler | Lynda Goodfriend |
 | Baton Twirler; Boy; Happy Days Quartet | Tim Cassidy |
 | Baton Twirler; Coed | Lynda Goodfriend |
 | Beef Saunders | Joseph Burke |
 | Bill Johnson | Gene Nelson |
 | Bobby Randall | Wayne Bryan |
-| Boy | Tim Cassidy |
 | Boy | Jimmy Brennan |
 | Boy | Michael Austin |
 | Boy; Acrobat | Jeff Spielman |
@@ -825,22 +736,15 @@ No pre-Broadway engagement recorded.
 | Coed | Sally O'Donnell |
 | Coed; Flo | Rebecca York |
 | Coed; Millie | Paula Cinko |
-| Colton Player | Ernie Pysher |
 | Connie Lane | Marti Rolph |
-| Happy Days Quartet | David Thomé |
-| Happy Days Quartet | Randall Robbins |
 | Happy Days Quartet; Tom Marlowe | Scott Stevensen |
-| Millie | Paula Cinko |
-| Pat | Jana Robbins |
 | Pat; Professor Kenyon | Jana Robbins |
 | Performer | David Fredericks |
 | Performer | Kathel Carson |
 | Pooch Kearney | Stubby Kaye |
 | Professor Kenyon | Alice Faye |
 | Sylvester | Tommy Breslin |
-| Tap Dancer | Terry Eno |
 | Tap Dancer; Windy | Terry Eno |
-| Tom Marlowe | Scott Stevensen |
 
 Roles are alphabetical; the source does not preserve billing order.
 

@@ -52,13 +52,6 @@ people:
       end: null
       note: null
     - character: "Townsperson"
-      performer: "Bill Moor"
-      person_id: "11217"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Townsperson"
       performer: "Billie Allen"
       person_id: "11336"
       billing: null
@@ -93,13 +86,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Townsperson"
-      performer: "Grachan Moncur III"
-      person_id: "41738"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Mother Henry"
       performer: "Hilda Haynes"
       person_id: "46991"
@@ -124,20 +110,6 @@ people:
     - character: "Pete"
       performer: "Lincoln Kilpatrick"
       person_id: "67709"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Counsel for the Beareaved"
-      performer: "Otis Young"
-      person_id: "86329"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Townsperson"
-      performer: "Pat Corley"
-      person_id: "86780"
       billing: null
       start: null
       end: null
@@ -173,13 +145,6 @@ people:
     - character: "Rev. Meridian Henry"
       performer: "Percy Rodrigues"
       person_id: "88887"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ralph"
-      performer: "Ralph Waite"
-      person_id: "91216"
       billing: null
       start: null
       end: null
@@ -600,7 +565,6 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Arthur | Clyde Williams |
-| Counsel for the Beareaved | Otis Young |
 | Counsel for the Beareaved; Ken | Otis Young |
 | Court Stenographer; Townsperson | Pat Corley |
 | Disc Jockey | Frankie (Downbeat) Brown |
@@ -619,7 +583,6 @@ No pre-Broadway engagement recorded.
 | Papa D | John McCurry |
 | Parnell | Pat Hingle |
 | Pete | Lincoln Kilpatrick |
-| Ralph | Ralph Waite |
 | Rev. Meridian Henry | Percy Rodrigues |
 | Rev. Meridian Henry | Richard Ward |
 | Rev. Phelps; Townsperson | Bill Moor |
@@ -627,10 +590,7 @@ No pre-Broadway engagement recorded.
 | Susan | Patricia Quinn |
 | The State | Dick Bradford |
 | Tom | Wayne Grice |
-| Townsperson | Bill Moor |
 | Townsperson | Billie Allen |
-| Townsperson | Grachan Moncur III |
-| Townsperson | Pat Corley |
 | Townsperson | Pearl Reynolds |
 | Townsperson; Trombonist | Grachan Moncur III |
 

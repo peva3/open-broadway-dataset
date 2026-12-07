@@ -30,76 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Performer"
-      performer: "Claude Brasseur"
-      person_id: "18755"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Claude Lochy"
-      person_id: "18793"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Gérard Guillaumat"
-      person_id: "42492"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Isabelle Sadoyan"
-      person_id: "48995"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Jean Bouise"
-      person_id: "53446"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Julia Dancourt"
-      person_id: "60934"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Julien Mallier"
-      person_id: "61263"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Michel Robin"
-      person_id: "79361"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Pierre Meyrand"
-      person_id: "90179"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "René Morard"
-      person_id: "92266"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Cahusac"
       performer: "Martin-Barbaz"
       person_id: "pbp-martinbarbaz"
@@ -425,16 +355,6 @@ No pre-Broadway engagement recorded.
 | Lady's Maid | Elizabeth Rosner |
 | Louis XIII | Claude Lochy |
 | Milady de Winter | Julia Dancourt |
-| Performer | Claude Brasseur |
-| Performer | Claude Lochy |
-| Performer | Gérard Guillaumat |
-| Performer | Isabelle Sadoyan |
-| Performer | Jean Bouise |
-| Performer | Julia Dancourt |
-| Performer | Julien Mallier |
-| Performer | Michel Robin |
-| Performer | Pierre Meyrand |
-| Performer | René Morard |
 | Porthos | Armand Meffre |
 | Rochefort | Pierre Le Rumeur |
 | Tréville | Pierre Meyrand |

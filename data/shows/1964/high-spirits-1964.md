@@ -72,13 +72,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Beth Howland"
-      person_id: "10309"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Madame Arcati"
       performer: "Beulah Garrick"
       person_id: "10896"
@@ -110,13 +103,6 @@ people:
     - character: "Charles Condomine"
       performer: "Edward Woodward"
       person_id: "28398"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Gene Castle"
-      person_id: "37912"
       billing: null
       start: null
       end: null
@@ -226,13 +212,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble"
-      performer: "Robert Lenn"
-      person_id: "94407"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble/Other Roles"
       performer: "Ronnie Walken"
       person_id: "95877"
@@ -320,13 +299,6 @@ people:
     - character: "Ensemble"
       performer: "Altovise Gore"
       person_id: "4066"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "\"Forever and a Day\" Singer [Recorded voice]"
-      performer: "Timothy Gray"
-      person_id: "105059"
       billing: null
       start: null
       end: null
@@ -978,7 +950,6 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | "Forever and a Day" Singer | Timothy Gray |
-| "Forever and a Day" Singer [Recorded voice] | Timothy Gray |
 | Beth; Ensemble | Beth Howland |
 | Bob; Ensemble | Robert Lenn |
 | Charles Condomine | Edward Woodward |
@@ -997,7 +968,6 @@ No pre-Broadway engagement recorded.
 | Ensemble | Christopher Walken |
 | Ensemble | Don Percassi |
 | Ensemble | Alex MacKay |
-| Ensemble | Gene Castle |
 | Ensemble | Altovise Gore |
 | Ensemble | Jack Kauflin |
 | Ensemble | Jackie Cronin |
@@ -1009,9 +979,7 @@ No pre-Broadway engagement recorded.
 | Ensemble | Kathy Preston |
 | Ensemble | Miriam Lawrence |
 | Ensemble | Renee Lee |
-| Ensemble | Robert Lenn |
 | Ensemble/Other Roles | Syndee Balaber |
-| Ensemble/Other Roles | Beth Howland |
 | Ensemble/Other Roles | Tom Thornton |
 | Ensemble/Other Roles | Adrienne Angel |
 | Ensemble/Other Roles | Al Lanti |

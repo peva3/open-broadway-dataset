@@ -79,20 +79,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Billy"
-      performer: "Jack Root"
-      person_id: "50613"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Samuel Lovejoy"
-      performer: "John C Carlyle"
-      person_id: "57015"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Susan Western"
       performer: "Josephine Morse"
       person_id: "60235"
@@ -114,13 +100,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Swami Vyasa Sidhenta"
-      performer: "Maxwell Sholes"
-      person_id: "77538"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Kasha"
       performer: "Olga Petrova"
       person_id: "85789"
@@ -131,13 +110,6 @@ people:
     - character: "Ernestine Fox"
       performer: "Suzanne Bennett"
       person_id: "102302"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Pearl du Barrie"
-      performer: "Wilma Thompson"
-      person_id: "111856"
       billing: null
       start: null
       end: null
@@ -285,7 +257,6 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Ah Sing | Hoi Poi Kee |
 | Ben Pederson | Jack Leslie |
-| Billy | Jack Root |
 | Billy; Mr. Potter | Jack Root |
 | Ephraim Swiggles; Swami Vyasa Sidhenta | Maxwell Sholes |
 | Ernestine Fox | Suzanne Bennett |
@@ -297,13 +268,10 @@ No pre-Broadway engagement recorded.
 | Mrs. Wills | Mabel Wright |
 | Myra Winslow | Gladys Feldman |
 | Olivia Herford; Pearl du Barrie | Wilma Thompson |
-| Pearl du Barrie | Wilma Thompson |
 | Philip Herford | Chester Erskine |
-| Samuel Lovejoy | John C Carlyle |
 | Sara Peabody | Lillian Kemble |
 | Sara Peabody | Lillian Kemble Cooper |
 | Susan Western | Josephine Morse |
-| Swami Vyasa Sidhenta | Maxwell Sholes |
 
 Roles are alphabetical; the source does not preserve billing order.
 

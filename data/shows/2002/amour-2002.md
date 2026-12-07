@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Policeman"
-      performer: "Bill Nolte"
-      person_id: "11226"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Bertrand"
       performer: "Christian Borle"
       person_id: "17807"
@@ -44,30 +37,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Bertrand"
-      performer: "Christopher Fitzgerald"
-      person_id: "18069"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Madeleine"
       performer: "Jessica Hendy"
       person_id: "55167"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Policeman"
-      performer: "John Cunningham"
-      person_id: "57197"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Prosecutor"
-      performer: "Lewis Cleale"
-      person_id: "67007"
       billing: null
       start: null
       end: null
@@ -89,13 +61,6 @@ people:
     - character: "Isabelle"
       performer: "Melissa Errico"
       person_id: "78097"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Whore"
-      performer: "Nora Mae Lyng"
-      person_id: "85203"
       billing: null
       start: null
       end: null
@@ -964,7 +929,6 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Advocate; Bertrand; Newsvendor | Christopher Fitzgerald |
 | Bertrand | Christian Borle |
-| Bertrand | Christopher Fitzgerald |
 | Boss; Policeman | Bill Nolte |
 | Charles; Prosecutor | Lewis Cleale |
 | Claire; Whore | Nora Mae Lyng |
@@ -975,11 +939,7 @@ No pre-Broadway engagement recorded.
 | Madeleine | Sarah Litzsinger |
 | Madeleine | Sarah E. Litzsinger |
 | Painter | Norm Lewis |
-| Policeman | Bill Nolte |
-| Policeman | John Cunningham |
 | Policeman | Matthew Bennett |
-| Prosecutor | Lewis Cleale |
-| Whore | Nora Mae Lyng |
 
 Roles are alphabetical; the source does not preserve billing order.
 

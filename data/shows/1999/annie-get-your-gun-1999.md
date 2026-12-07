@@ -58,20 +58,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble"
-      performer: "Brad Bradley"
-      person_id: "12560"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Carlos Lopez"
-      person_id: "14517"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Jessie"
       performer: "Cassidy Ladden"
       person_id: "15269"
@@ -135,13 +121,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Mrs. Schyler Adams"
-      performer: "Julia Fowler"
-      person_id: "60945"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble"
       performer: "Kelli Bond Severson"
       person_id: "63055"
@@ -152,13 +131,6 @@ people:
     - character: "Ensemble"
       performer: "Keri Lee"
       person_id: "63546"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Running Deer"
-      performer: "Kevin Bailey"
-      person_id: "63588"
       billing: null
       start: null
       end: null
@@ -205,13 +177,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble"
-      performer: "Patrick Wetzel"
-      person_id: "87275"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Performer"
       performer: "Patti D'Beck"
       person_id: "87343"
@@ -243,13 +208,6 @@ people:
     - character: "Col. Wm. F. Cody"
       performer: "Ron Holgate"
       person_id: "95631"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Foster Wilson/Pawnee Bill"
-      performer: "Ronn Carroll"
-      person_id: "95839"
       billing: null
       start: null
       end: null
@@ -313,13 +271,6 @@ people:
     - character: "Unnamed role"
       performer: "Susan Lucci"
       person_id: "102133"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Tom Wopat"
-      person_id: "105682"
       billing: null
       start: null
       end: null
@@ -2596,8 +2547,6 @@ No pre-Broadway engagement recorded.
 | Ensemble | Timothy Edward Smith |
 | Ensemble | Adrienne Hurd |
 | Ensemble | Adrienne Hurd Sharlein |
-| Ensemble | Brad Bradley |
-| Ensemble | Carlos Lopez |
 | Ensemble | David Villela |
 | Ensemble | David Villella |
 | Ensemble | Desiree Parkman |
@@ -2608,10 +2557,8 @@ No pre-Broadway engagement recorded.
 | Ensemble | Kisha Howard |
 | Ensemble | Leason Beth Almquist |
 | Ensemble | Madeleine Ehlert |
-| Ensemble | Patrick Wetzel |
 | Ensemble | Randy Donaldson |
 | Ensemble | Shaun Amyot |
-| Foster Wilson/Pawnee Bill | Ronn Carroll |
 | Foster Wilson; Pawnee Bill (Major Gordon Lillie) | Ronn Carroll |
 | Frank Butler | Tom Wopat |
 | Jessie | Blair Goldberg |
@@ -2619,20 +2566,17 @@ No pre-Broadway engagement recorded.
 | Jessie Oakley | Cassidy Ladden |
 | Little Jake | Trevor McQueen Eaton |
 | Mac, The Propman; Running Deer; Ensemble; Messenger | Kevin Bailey |
-| Mrs. Schyler Adams | Julia Fowler |
 | Mrs. Schyler Adams; Ensemble | Julia Fowler |
 | Nellie Oakley | Mia Walker |
 | Performer | Cleve Asbury |
 | Performer | Leason Beth Almquist |
 | Performer | Patti D'Beck |
 | Performer | Rick Spaans |
-| Running Deer | Kevin Bailey |
 | Silvia Potter-Porter | Jenny Lynn Suckling |
 | Sleeping Car Porter; Ensemble | Patrick Wetzel |
 | Sylvia Potter-Porter; Ensemble | Jenny Lynn Suckling |
 | Tommy Keeler | Andrew Palermo |
 | Unnamed role | Susan Lucci |
-| Unnamed role | Tom Wopat |
 | Unnamed role | Brent Barrett |
 | Unnamed role | Christopher Councill |
 | Unnamed role | Conrad John Schuck |

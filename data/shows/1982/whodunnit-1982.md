@@ -129,13 +129,6 @@ people:
       end: null
       note: null
     - character: "Unnamed role"
-      performer: "Ronald Drake"
-      person_id: "95746"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
       performer: "Frank Gorshin"
       person_id: "35497"
       billing: null
@@ -626,7 +619,6 @@ No pre-Broadway engagement recorded.
 | Sergeant | Robert Nadir |
 | Silas Bazeby | Jerome Dempsey |
 | Unnamed role | Frank Gorshin |
-| Unnamed role | Ronald Drake |
 
 Roles are alphabetical; the source does not preserve billing order.
 

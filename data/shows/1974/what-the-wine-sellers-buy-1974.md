@@ -37,13 +37,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Coach"
-      performer: "Bill Wintersole"
-      person_id: "11324"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Helen"
       performer: "Debbie Morgan"
       person_id: "22637"
@@ -58,23 +51,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Old Bob"
-      performer: "Frank Adu"
-      person_id: "35164"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Black Cop"
       performer: "Garrett Morris"
       person_id: "37636"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Mrs. Copeland"
-      performer: "Gloria Edwards"
-      person_id: "41052"
       billing: null
       start: null
       end: null
@@ -96,13 +75,6 @@ people:
     - character: "Bill"
       performer: "Herbert Rice"
       person_id: "46699"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Voice"
-      performer: "Jean Du Shon"
-      person_id: "53525"
       billing: null
       start: null
       end: null
@@ -149,13 +121,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Tate"
-      performer: "Ron Rayford"
-      person_id: "95678"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Marilyn"
       performer: "Sheilah Goldsmith"
       person_id: "99662"
@@ -173,13 +138,6 @@ people:
     - character: "Make-up"
       performer: "Starletta Depaur"
       person_id: "100999"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Slim"
-      performer: "Steve Laws"
-      person_id: "101540"
       billing: null
       start: null
       end: null
@@ -670,7 +628,6 @@ No pre-Broadway engagement recorded.
 | Black Cop | Garrett Morris |
 | Cab Driver; Slim | Steve Laws |
 | Candy; Mrs. Copeland | Gloria Edwards |
-| Coach | Bill Wintersole |
 | Coach; White Cop | Bill Wintersole |
 | Francis | Berlinda Tolbert |
 | George | Kirk Kirksey |
@@ -684,19 +641,14 @@ No pre-Broadway engagement recorded.
 | Make-up; Phyllis | Starletta DuPois |
 | Marilyn | Sheilah Goldsmith |
 | Melvin | Lonny Stevens |
-| Mrs. Copeland | Gloria Edwards |
 | Mrs. Harris; Voice | Jean Du Shon |
 | Mrs. Laura Carlton | Marilyn B Coleman |
 | Mrs. Laura Carlton | Marilyn Coleman |
-| Old Bob | Frank Adu |
 | Pete; Tate | Ron Rayford |
 | Red | Kyle Duncan |
 | Rico | Dick A Williams |
 | Rico | Dick Anthony Williams |
-| Slim | Steve Laws |
 | Steve Carlton | Glynn Turman |
-| Tate | Ron Rayford |
-| Voice | Jean Du Shon |
 
 Roles are alphabetical; the source does not preserve billing order.
 

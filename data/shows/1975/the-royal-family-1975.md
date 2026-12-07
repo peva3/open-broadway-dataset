@@ -65,13 +65,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Hall boy"
-      performer: "James C Burge"
-      person_id: "51276"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Jo"
       performer: "John Remme"
       person_id: "58426"
@@ -110,13 +103,6 @@ people:
     - character: "Kitty Dean"
       performer: "Mary Louise Wilson"
       person_id: "76021"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Hall boy"
-      performer: "Miller Lide"
-      person_id: "79962"
       billing: null
       start: null
       end: null
@@ -609,9 +595,7 @@ No pre-Broadway engagement recorded.
 | Gilbert Marshall | Donald Barton |
 | Gunga; Hall boy | James C Burge |
 | Gwen Cavendish | Mary Layne |
-| Hall boy | James C Burge |
 | Hall boy | Mark Fleischman |
-| Hall boy | Miller Lide |
 | Herbert Dean | Joseph Maher |
 | Jo | John Remme |
 | Julie Cavendish | Rosemary Harris |

@@ -58,44 +58,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Pat"
-      performer: "Debi Monahan"
-      person_id: "22653"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ramona"
-      performer: "Deborah Dotson"
-      person_id: "22677"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Factory Girl"
-      performer: "Dooba Wilkins"
-      person_id: "24511"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Camera Man"
-      performer: "Ed Forsyth"
-      person_id: "26561"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble"
       performer: "Eileen Casey"
       person_id: "28730"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Gary Michael Davies"
-      person_id: "37791"
       billing: null
       start: null
       end: null
@@ -121,13 +86,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Factory Girl"
-      performer: "Jodi Marzorati"
-      person_id: "56189"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble"
       performer: "Kevin Cort"
       person_id: "63618"
@@ -138,13 +96,6 @@ people:
     - character: "Young Norma Jean"
       performer: "Kristi Coombs"
       person_id: "64147"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Babs"
-      performer: "Lise Lang"
-      person_id: "68075"
       billing: null
       start: null
       end: null
@@ -177,13 +128,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Hedda"
-      performer: "Mary Testa"
-      person_id: "76296"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Performer"
       performer: "Maryellen Scilla"
       person_id: "76390"
@@ -191,23 +135,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble"
-      performer: "Melissa Bailey"
-      person_id: "78087"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Destiny"
       performer: "Michael Kubala"
       person_id: "78866"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Michael Rivera"
-      person_id: "79113"
       billing: null
       start: null
       end: null
@@ -240,23 +170,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Strasberg"
-      performer: "Steve Shocket"
-      person_id: "101592"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Destiny"
       performer: "T A Stephens"
       person_id: "102753"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Acting Coach"
-      performer: "Ty Crowley"
-      person_id: "106331"
       billing: null
       start: null
       end: null
@@ -271,13 +187,6 @@ people:
     - character: "Tommy"
       performer: "Willy Falk"
       person_id: "111826"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Norma Jean / Marilyn Monroe"
-      performer: "Alyson Reed"
-      person_id: "4154"
       billing: null
       start: null
       end: null
@@ -1008,13 +917,10 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| Acting Coach | Ty Crowley |
 | Acting Coach; Asistant Director; Ensemble | Ty Crowley |
 | Agent | Mitchell Greenberg |
 | Arthur Miller | Will Gerard |
-| Babs | Lise Lang |
 | Babs; Sis | Lise Lang |
-| Camera Man | Ed Forsyth |
 | Camera Man; Ensemble | Ed Forsyth |
 | Coach; Companion; Ensemble; Factory Girl; Madge | Dooba Wilkins |
 | Designer; Ensemble | Michael Rivera |
@@ -1026,34 +932,24 @@ No pre-Broadway engagement recorded.
 | Elda; Ensemble; Factory Girl; Louella | Melissa Bailey |
 | Ensemble | Christine Gradl |
 | Ensemble | Eileen Casey |
-| Ensemble | Gary Michael Davies |
 | Ensemble | Andrew Charles |
 | Ensemble | Kevin Cort |
 | Ensemble | Marcial Gonzalez |
 | Ensemble | Marguerite Lowell |
 | Ensemble | Mark Esposito |
-| Ensemble | Melissa Bailey |
-| Ensemble | Michael Rivera |
 | Ensemble; Factory Girl; Hairdresser; Ramona | Deborah Dotson |
 | Ensemble; Factory Girl; Virginia | Jodi Marzorati |
 | Ensemble; Pat | Debi Monahan |
 | Ensemble; Serviceman | Mark Ziebell |
 | Ensemble; Strasberg | Steve Shocket |
-| Factory Girl | Dooba Wilkins |
-| Factory Girl | Jodi Marzorati |
-| Hedda | Mary Testa |
 | Jim Dougherty | George Dvorsky |
 | Joe DiMaggio | Scott Bakula |
-| Norma Jean / Marilyn Monroe | Alyson Reed |
 | Norma Jean/Marilyn Monroe | Alyson Reed |
-| Pat | Debi Monahan |
 | Performer | Ivson Polk |
 | Performer | Maryellen Scilla |
 | Photographer | James Haskins |
 | Photographer | Jamie Haskins |
-| Ramona | Deborah Dotson |
 | Servicemen | Mark Ziebell |
-| Strasberg | Steve Shocket |
 | Studio Head | Alan North |
 | Tommy | Willy Falk |
 | Young Norma Jean | Kristi Coombs |

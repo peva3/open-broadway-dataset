@@ -86,13 +86,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble"
-      performer: "Dirk Lumbard"
-      person_id: "23641"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Jemima Potts"
       performer: "Ellen Marlow"
       person_id: "29968"
@@ -145,13 +138,6 @@ people:
     - character: "Ensemble"
       performer: "J B Adams"
       person_id: "49267"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "JB Adams"
-      person_id: "49851"
       billing: null
       start: null
       end: null
@@ -219,23 +205,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Lord Scrumptious"
-      performer: "Kenneth Kantor"
-      person_id: "63371"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Childcatcher"
       performer: "Kevin Cahoon"
       person_id: "63605"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Kurt von+Schmittou"
-      person_id: "64245"
       billing: null
       start: null
       end: null
@@ -296,13 +268,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Toby"
-      performer: "Michael Herwitz"
-      person_id: "78760"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Grandpa Potts"
       performer: "Philip Bosco"
       person_id: "89670"
@@ -324,13 +289,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Inventor"
-      performer: "Rick Faugno"
-      person_id: "93319"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Performer"
       performer: "Rick Hilsabeck"
       person_id: "93328"
@@ -338,23 +296,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble"
-      performer: "Robert Creighton"
-      person_id: "93932"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Boris"
       performer: "Robert Sella"
       person_id: "94792"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Robyn Hurder"
-      person_id: "95215"
       billing: null
       start: null
       end: null
@@ -383,20 +327,6 @@ people:
     - character: "Ensemble"
       performer: "Troy Edward Bowles"
       person_id: "106229"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "William Ryall"
-      person_id: "111426"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Kenneth Kantor"
-      person_id: "63371"
       billing: null
       start: null
       end: null
@@ -1901,17 +1831,14 @@ No pre-Broadway engagement recorded.
 | Ensemble | Struan Erlenborn |
 | Ensemble | Tolan Aman |
 | Ensemble | Troy Edward Bowles |
-| Ensemble | William Ryall |
 | Ensemble | Bret Shuford |
 | Ensemble | Brynn Williams |
 | Ensemble | Craig Ramsay |
-| Ensemble | Dirk Lumbard |
 | Ensemble | Alex Sanchez |
 | Ensemble | Emily Fletcher |
 | Ensemble | Emma Wahl |
 | Ensemble | Heather Parcells |
 | Ensemble | J B Adams |
-| Ensemble | JB Adams |
 | Ensemble | Jaclyn Neidenthal |
 | Ensemble | Janelle Viscomi |
 | Ensemble | Jeffrey Broadhurst |
@@ -1919,7 +1846,6 @@ No pre-Broadway engagement recorded.
 | Ensemble | Julie Barnes |
 | Ensemble | Kearran Giovanni |
 | Ensemble | Antonio D'Amato |
-| Ensemble | Kurt von+Schmittou |
 | Ensemble | Libbie Jacobson |
 | Ensemble | Lurie Poston |
 | Ensemble | Malcolm Morano |
@@ -1929,8 +1855,6 @@ No pre-Broadway engagement recorded.
 | Ensemble | Merritt Hawkins |
 | Ensemble | Merritt Tyler Hawkins |
 | Ensemble | Ben Hartley |
-| Ensemble | Robert Creighton |
-| Ensemble | Robyn Hurder |
 | Ensemble | Rod Harrelson |
 | Ensemble | Bret Hanna-Shuford |
 | Ensemble; Inventor | William Ryall |
@@ -1943,19 +1867,15 @@ No pre-Broadway engagement recorded.
 | Ensemble; Violet | Robyn Hurder |
 | Goran | Chip Zien |
 | Grandpa Potts | Philip Bosco |
-| Inventor | Rick Faugno |
 | Jemima Potts | Ellen Marlow |
 | Jeremy Potts | Henry Hodges |
-| Lord Scrumptious | Kenneth Kantor |
 | Performer | Jeff Siebert |
 | Performer | Joanne Manning |
 | Performer | Julie Tolivar |
 | Performer | Phillip Attmore |
 | Performer | Rick Hilsabeck |
-| Toby | Michael Herwitz |
 | Toymaker | Frank Raiter |
 | Truly Scrumptious | Erin Dilly |
-| Unnamed role | Kenneth Kantor |
 
 Roles are alphabetical; the source does not preserve billing order.
 

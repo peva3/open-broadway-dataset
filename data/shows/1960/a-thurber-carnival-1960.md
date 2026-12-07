@@ -30,48 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Jeanette Gaines"
-      performer: "Alice Ghostley"
-      person_id: "3278"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Clothes Moth"
-      performer: "Charles Braswell"
-      person_id: "16004"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Visitor"
-      performer: "John McGiver"
-      person_id: "58117"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Red Fox"
-      performer: "Margo Lungreen"
-      person_id: "72857"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Preble"
-      performer: "Paul Ford"
-      person_id: "87607"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Mrs. Mitty"
-      performer: "Peggy Cass"
-      person_id: "88506"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "\"If Grant Had Been Drinking at Appomattox\" Narrator"
       performer: "Peter Turgeon"
       person_id: "89450"
@@ -82,13 +40,6 @@ people:
     - character: "Performer"
       performer: "Tom Ewell"
       person_id: "105380"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Daughter"
-      performer: "Wynne Miller"
-      person_id: "112173"
       billing: null
       start: null
       end: null
@@ -115,22 +66,8 @@ people:
       end: null
       note: null
     - character: "Unnamed role"
-      performer: "Paul Ford"
-      person_id: "87607"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
       performer: "Eddie Mayehoff"
       person_id: "26783"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "John McGiver"
-      person_id: "58117"
       billing: null
       start: null
       end: null
@@ -145,13 +82,6 @@ people:
     - character: "Jeanette Gaines; Miss Whittaker; Narrator; Nellie; Salesgirl; She"
       performer: "Alice Ghostley"
       person_id: "3278"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Peggy Cass"
-      person_id: "88506"
       billing: null
       start: null
       end: null
@@ -414,26 +344,16 @@ No pre-Broadway engagement recorded.
 | Announcer; Dr. Remington; Lt. Berg; Mole; Narrator; Officer | Peter Turgeon |
 | Bailey; Clint Jordan; Darrel Darke; John; Lee; Man; Mr. Pritchard-Mitford; Mr. Sheep; Preble; Secretary Bird; The Leader; Wolf | Paul Ford |
 | Bargirl; Daughter; Girl; Little Girl; Luna Moth; Miss Daley; Miss Wynne; Nurse | Wynne Miller |
-| Clothes Moth | Charles Braswell |
 | Clothes Moth; Dr. Benbow; First Voice; Mole; Policeman; Schultz; Wolf | Charles Braswell |
-| Daughter | Wynne Miller |
 | Dr. Renshaw; H. F. Cluffman; Lee's Staff Man; Owl; Psychiatrist; Visitor; Westwater | John McGiver |
-| Jeanette Gaines | Alice Ghostley |
 | Jeanette Gaines; Miss Whittaker; Narrator; Nellie; Salesgirl; She | Alice Ghostley |
 | Lou; Miss Alma Winege; Mrs. Mitty; Mrs. Preble; Mrs. Sheep; Narrator; She | Peggy Cass |
 | Miss Bagley; Red Fox | Margo Lungreen |
-| Mrs. Mitty | Peggy Cass |
 | Performer | Tom Ewell |
-| Preble | Paul Ford |
-| Red Fox | Margo Lungreen |
 | Unnamed role | Eddie Mayehoff |
 | Unnamed role | Elinor Wright |
-| Unnamed role | John McGiver |
 | Unnamed role | Patricia Bright |
-| Unnamed role | Paul Ford |
-| Unnamed role | Peggy Cass |
 | Unnamed role | Joan Anderson |
-| Visitor | John McGiver |
 
 Roles are alphabetical; the source does not preserve billing order.
 

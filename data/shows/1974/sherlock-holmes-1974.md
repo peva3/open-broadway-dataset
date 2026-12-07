@@ -65,13 +65,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "\"Lightfoot\" McTague"
-      performer: "Joe Marcell"
-      person_id: "56403"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Count Von Stahlburg"
       performer: "John Bott"
       person_id: "56935"
@@ -142,23 +135,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Unnamed role"
-      performer: "Pamela Miles"
-      person_id: "86662"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Professor Moriarty"
       performer: "Philip Locke"
       person_id: "89776"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Robert Cook"
-      person_id: "93907"
       billing: null
       start: null
       end: null
@@ -966,7 +945,6 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| "Lightfoot" McTague | Joe Marcell |
 | "Lightfoot" McTague; Ensemble | Joe Marcell |
 | Alfred Bassick | Martin Milman |
 | Alice Faulkner | Mel Martin |
@@ -977,7 +955,6 @@ No pre-Broadway engagement recorded.
 | Ensemble | Alan Coates |
 | Ensemble | Joseph Charles |
 | Ensemble | Michael Walker |
-| Ensemble | Robert Cook |
 | Ensemble; Newsboy | Robert Cook |
 | James Larrabee | Nicholas Selby |
 | Jim Craigin | Morgan Sheppard |
@@ -998,7 +975,6 @@ No pre-Broadway engagement recorded.
 | Unnamed role | Dennis Cooney |
 | Unnamed role | Geoff Garland |
 | Unnamed role | John Neville |
-| Unnamed role | Pamela Miles |
 | Unnamed role | Patrick Horgan |
 | Unnamed role | Richard Lupino |
 | Unnamed role | Robert Stattel |

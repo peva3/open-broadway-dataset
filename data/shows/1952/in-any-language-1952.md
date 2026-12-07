@@ -58,13 +58,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Porter"
-      performer: "Fred Porcelli"
-      person_id: "36597"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Second Porter"
       performer: "Giorgio Spelvino"
       person_id: "40655"
@@ -408,7 +401,6 @@ No pre-Broadway engagement recorded.
 | Lorenzo | Robert Ottaviano |
 | Mama Carmenelli | Rossana San Marco |
 | Marchesa Del Veccio Sporenza | Nita Naldi |
-| Porter | Fred Porcelli |
 | Porter; Waiter | Fred Porcelli |
 | Second Porter | George Spelvin |
 | Second Porter | Giorgio Spelvino |

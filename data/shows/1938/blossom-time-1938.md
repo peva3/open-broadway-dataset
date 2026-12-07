@@ -37,20 +37,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Emmy"
-      performer: "Alyce Chapelle"
-      person_id: "4126"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Betti Davis"
-      person_id: "10428"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Binder"
       performer: "Burt Raeburn"
       person_id: "13557"
@@ -61,13 +47,6 @@ people:
     - character: "Bella Bruna"
       performer: "Charlotte Lansing"
       person_id: "17337"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Douglas Leavitt"
-      person_id: "25703"
       billing: null
       start: null
       end: null
@@ -100,37 +79,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Performer"
-      performer: "John Wheeler"
-      person_id: "58825"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Joseph Toner"
-      person_id: "60064"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Fritzi"
       performer: "Marjorie Ford"
       person_id: "74388"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Mary McCoy"
-      person_id: "76083"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Neville Landor"
-      person_id: "84475"
       billing: null
       start: null
       end: null
@@ -152,13 +103,6 @@ people:
     - character: "Rose"
       performer: "Virginia Vonne"
       person_id: "108059"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Wheeler Dryden"
-      person_id: "109782"
       billing: null
       start: null
       end: null
@@ -430,7 +374,6 @@ No pre-Broadway engagement recorded.
 | Count Sharntoff | Wheeler Dryden |
 | Danseuse; Emmy | Alyce Chapelle |
 | Domeyer | John Wheeler |
-| Emmy | Alyce Chapelle |
 | Erkmann | Ernest Goodhart |
 | Flower Girl | Betti Davis |
 | Fritzi | Marjorie Ford |
@@ -441,13 +384,6 @@ No pre-Broadway engagement recorded.
 | Mrs. Coberg | Ruth Lockwood |
 | Mrs. Kranz | Zella Russell |
 | Novotny | Harry K Morton |
-| Performer | Betti Davis |
-| Performer | Wheeler Dryden |
-| Performer | Douglas Leavitt |
-| Performer | John Wheeler |
-| Performer | Joseph Toner |
-| Performer | Mary McCoy |
-| Performer | Neville Landor |
 | Rose | Virginia Vonne |
 | Schubert | Everett Marshall |
 | Vogel | Allen Raymond |

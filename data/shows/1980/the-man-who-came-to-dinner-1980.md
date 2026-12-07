@@ -65,23 +65,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Member of The Choir"
-      performer: "Dorothy Stinnette"
-      person_id: "25416"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Sheridan Whiteside"
       performer: "Ellis Rabb"
       person_id: "30110"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Deputy"
-      performer: "George Spelvin"
-      person_id: "39424"
       billing: null
       start: null
       end: null
@@ -114,13 +100,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Luncheon Guest"
-      performer: "Jeffrey Rodman"
-      person_id: "54341"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Expressman"
       performer: "John Hallow"
       person_id: "57641"
@@ -131,13 +110,6 @@ people:
     - character: "Richard Stanley"
       performer: "Josh Clark"
       person_id: "60295"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Harriet Stanley"
-      performer: "Kate Wilkinson"
-      person_id: "62141"
       billing: null
       start: null
       end: null
@@ -159,13 +131,6 @@ people:
     - character: "Maggie Cutler"
       performer: "Maureen Anderman"
       person_id: "77056"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Professor Metz"
-      performer: "Nicholas Martin"
-      person_id: "84592"
       billing: null
       start: null
       end: null
@@ -194,13 +159,6 @@ people:
     - character: "Dr. Bradley"
       performer: "Robert Nichols"
       person_id: "94594"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Mr. Baker"
-      performer: "Robert O'Rourke"
-      person_id: "94616"
       billing: null
       start: null
       end: null
@@ -657,31 +615,25 @@ No pre-Broadway engagement recorded.
 | Banjo | Leonard Frey |
 | Bert Jefferson | Peter Coffield |
 | Beverly Carlton | Roderick Cook |
-| Deputy | George Spelvin |
 | Deputy; Luncheon Guest | George Spelvin |
 | Deputy; Mr. Baker | Robert O'Rourke |
 | Dr. Bradley | Robert Nichols |
 | Expressman | John Hallow |
 | Expressman; Luncheon Guest; Radio Technician | Jeffrey Rodman |
-| Harriet Stanley | Kate Wilkinson |
 | Harriet Stanley; Member of The Choir | Kate Wilkinson |
 | John | Bill McCutcheon |
 | June Stanley | Amanda Carlin |
 | Lorraine Sheldon | Carrie Nye |
 | Lorraine Sheldon | Gwyn Gilliss |
 | Luncheon Guest | Jason Jerrold |
-| Luncheon Guest | Jeffrey Rodman |
 | Maggie Cutler | Maureen Anderman |
-| Member of The Choir | Dorothy Stinnette |
 | Member of The Choir | Lilli Syng |
 | Member of The Choir; Mrs. McCutcheon | Dorothy Stinnette |
 | Miss Preen | Anita Dangler |
-| Mr. Baker | Robert O'Rourke |
 | Mr. Stanley | Richard Woods |
 | Mrs. Ernest W. Stanley | Patricia O'Connell |
 | Mrs. Ernest W. Stanley | Patricia O’Connell |
 | Plainclothesman | Charles Hardin |
-| Professor Metz | Nicholas Martin |
 | Professor Metz; Westcott | Nicholas Martin |
 | Richard Stanley | Josh Clark |
 | Sandy | Jamey Sheridan |

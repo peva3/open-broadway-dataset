@@ -184,13 +184,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Man in The Auditorium"
-      performer: "Steven E Goldstein"
-      person_id: "101640"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Baseball Player"
       performer: "Todd Weeks"
       person_id: "105259"
@@ -854,7 +847,6 @@ No pre-Broadway engagement recorded.
 | Joe Crowell | Joey Shea |
 | Joe Stoddard | William Preston |
 | Lady in the Box | Katharine Houghton |
-| Man in The Auditorium | Steven E Goldstein |
 | Mr. Carter | John Griesemer |
 | Mr. Greenbough | Michael Barrett |
 | Mr. Webb | Peter Maloney |

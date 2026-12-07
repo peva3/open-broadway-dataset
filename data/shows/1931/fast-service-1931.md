@@ -58,13 +58,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Second French Reporter"
-      performer: "Howard Lane"
-      person_id: "47460"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "John Blair"
       performer: "J C Nugent"
       person_id: "49307"
@@ -117,13 +110,6 @@ people:
     - character: "Neila Anderson"
       performer: "Muriel Kirkland"
       person_id: "82951"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "A French Reporter"
-      performer: "Rene Roberti"
-      person_id: "92163"
       billing: null
       start: null
       end: null
@@ -272,7 +258,6 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | "Bing" Allen | Elliott Nugent |
 | "Flaming" Varick | Millicent Hanley |
-| A French Reporter | Rene Roberti |
 | A Man | Jed Cogut |
 | Bell Boy; Second French Reporter | Howard Lane |
 | Doris Borden | Florence Shirley |
@@ -284,7 +269,6 @@ No pre-Broadway engagement recorded.
 | Neila Anderson | Muriel Kirkland |
 | Pablo | Joey Montague |
 | Pedro | Tino Valenti |
-| Second French Reporter | Howard Lane |
 | Tommy Mullen | Edmond Breon |
 | Waiter | Kenneth Dana |
 

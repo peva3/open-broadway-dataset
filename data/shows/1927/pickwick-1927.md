@@ -37,13 +37,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Betsy"
-      performer: "Alice Southern"
-      person_id: "3466"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Chairbearer"
       performer: "Arthur Hains"
       person_id: "7043"
@@ -51,30 +44,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "The Gentleman in Black"
-      performer: "Basil Hanbury"
-      person_id: "8661"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Sergeant Buzfuz"
-      performer: "Bruce Winston"
-      person_id: "13269"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Sam Weller"
       performer: "Charles McNaughton"
       person_id: "16733"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "The Elderly Gallant"
-      performer: "Claude Gouraud"
-      person_id: "18782"
       billing: null
       start: null
       end: null
@@ -114,23 +86,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Mr. Dodson"
-      performer: "Fred Monti"
-      person_id: "36561"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "A Poor Debtor"
       performer: "George Spelvin"
       person_id: "39424"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Mr. Ben Allen"
-      performer: "Guido Alexander"
-      person_id: "42147"
       billing: null
       start: null
       end: null
@@ -159,13 +117,6 @@ people:
     - character: "Miss Isabella Wardle"
       performer: "Jill Willis"
       person_id: "55418"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Roker"
-      performer: "John A Regan"
-      person_id: "56727"
       billing: null
       start: null
       end: null
@@ -205,30 +156,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Mr. Trundle"
-      performer: "Malcolm Duffield"
-      person_id: "71755"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Mary"
       performer: "Marie Paxton"
       person_id: "73643"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Waiter"
-      performer: "Marshall Hale"
-      person_id: "74985"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Old Mrs. Wardle"
-      performer: "Maureen Dillon"
-      person_id: "77065"
       billing: null
       start: null
       end: null
@@ -261,23 +191,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Mrs. Cluppins"
-      performer: "Ruby Hallier"
-      person_id: "96728"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Miss Arabella Allen"
       performer: "Sheelagh Hayes"
       person_id: "99606"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Coach Guard"
-      performer: "Sol Solomon"
-      person_id: "100480"
       billing: null
       start: null
       end: null
@@ -499,7 +415,6 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | A Poor Debtor | George Spelvin |
 | Augustus Snodgrass, Esq | MacKenzie Ward |
-| Betsy | Alice Southern |
 | Betsy; First Housemaid | Alice Southern |
 | Butler | Albert Somers |
 | Cabman; Mr. Dodson | Fred Monti |
@@ -507,7 +422,6 @@ No pre-Broadway engagement recorded.
 | Chairbearer | Henry Waters |
 | Chairbearer | Arthur Hains |
 | Clerk of the Court; Martin; The Elderly Gallant | Claude Gouraud |
-| Coach Guard | Sol Solomon |
 | Coach Guard; Link-Boy; Mr. Justice Starleigh | Sol Solomon |
 | First Usher; Mr. Ben Allen | Guido Alexander |
 | Gamekeeper's Boy; Old Mrs. Wardle; The Debtor's Granddaughter; The Lady in the Sedan Chair | Maureen Dillon |
@@ -520,33 +434,23 @@ No pre-Broadway engagement recorded.
 | Miss Isabella Wardle | Jill Willis |
 | Miss Rachael Wardle | Olga Katzin |
 | Mr. Alfred Jingle | Hugh Miller |
-| Mr. Ben Allen | Guido Alexander |
-| Mr. Dodson | Fred Monti |
 | Mr. Perker | John Rogers |
 | Mr. Phunky; Waiter | Marshall Hale |
 | Mr. Skimpin | Edward Jephson |
-| Mr. Trundle | Malcolm Duffield |
 | Mr. Trundle; Second Usher | Malcolm Duffield |
 | Mr. Wardle | Walter Edwin |
-| Mrs. Cluppins | Ruby Hallier |
 | Mrs. Martha Bardell | Katherine Stewart |
 | Mrs. Sanders | Pauline Porter |
 | Nathaniel Winkle, Esq | Ralph Bunker |
-| Old Mrs. Wardle | Maureen Dillon |
 | Organ Grinder; Roker | John A Regan |
-| Roker | John A Regan |
 | Sam Weller | Charles McNaughton |
 | Samuel Pickwick, Esq | John Cumberland |
 | Second Housemaid | Josephine Dunn |
-| Sergeant Buzfuz | Bruce Winston |
 | Sergeant Buzfuz; Tony Weller | Bruce Winston |
 | Sergeant Snubbin | Frank Andrews |
 | Stable-Boy | Tom McKay |
 | The 'Ead "Ostler at the White Hart | Edward Garbett |
-| The Elderly Gallant | Claude Gouraud |
-| The Gentleman in Black | Basil Hanbury |
 | Tracy Tupman, Esq | Harry Plimmer |
-| Waiter | Marshall Hale |
 
 Roles are alphabetical; the source does not preserve billing order.
 

@@ -37,13 +37,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble"
-      performer: "Andy Kelso"
-      person_id: "4879"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Lauren"
       performer: "Annaleigh Ashford"
       person_id: "5763"
@@ -68,13 +61,6 @@ people:
     - character: "Nicola"
       performer: "Celina Carvajal"
       person_id: "15742"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Angel"
-      performer: "Charlie Sutton"
-      person_id: "17243"
       billing: null
       start: null
       end: null
@@ -114,27 +100,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Simon Sr."
-      performer: "Eugene Barry Hill"
-      person_id: "32310"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Trish"
-      performer: "Jennifer Perry"
-      person_id: "54582"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "John Jeffrey Martin"
-      person_id: "57837"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Young Charlie"
       performer: "Jonah Halperin"
       person_id: "59082"
@@ -142,23 +107,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Angel"
-      performer: "Kevin Smith Kirkwood"
-      person_id: "63720"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Harry"
       performer: "Kyle Post"
       person_id: "64275"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Angel"
-      performer: "Kyle Taylor Parker"
-      person_id: "64280"
       billing: null
       start: null
       end: null
@@ -226,30 +177,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Mr. Price"
-      performer: "Stephen Berger"
-      person_id: "101200"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Performer"
       performer: "Timothy Ware"
       person_id: "105113"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Pat"
-      performer: "Tory Ross"
-      person_id: "106020"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Andy Kelso"
-      person_id: "4879"
       billing: null
       start: null
       end: null
@@ -346,13 +276,6 @@ people:
       end: null
       note: null
     - character: "Unnamed role"
-      performer: "Kyle Taylor Parker"
-      person_id: "64280"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
       performer: "Carrie St. Louis"
       person_id: "pbp-carriestlouis"
       billing: null
@@ -425,13 +348,6 @@ people:
     - character: "Unnamed role"
       performer: "Tiki Barber"
       person_id: "pbp-tikibarber"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Marcus Neville"
-      person_id: "72231"
       billing: null
       start: null
       end: null
@@ -4092,9 +4008,6 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| Angel | Charlie Sutton |
-| Angel | Kevin Smith Kirkwood |
-| Angel | Kyle Taylor Parker |
 | Angel | Pierce Cassedy |
 | Angel; Ensemble | Charlie Sutton |
 | Angel; Ensemble | Kevin Smith Kirkwood |
@@ -4108,19 +4021,15 @@ No pre-Broadway engagement recorded.
 | Ensemble | Ellyn Marie Marsh |
 | Ensemble | Eric Anderson |
 | Ensemble | Eric Leviton |
-| Ensemble | Andy Kelso |
-| Ensemble | John Jeffrey Martin |
 | George | Marcus Neville |
 | Harry | Kyle Post |
 | Harry; Ensemble | Andy Kelso |
 | Lauren | Annaleigh Ashford |
 | Lola | Billy Porter |
 | Milan Stage Manager; Ensemble | Adinah Alexander |
-| Mr. Price | Stephen Berger |
 | Mr. Price; Ensemble | Stephen Berger |
 | Nicola | Celina Carvajal |
 | Nicola | Lena Hall |
-| Pat | Tory Ross |
 | Pat | Adinah Alexander |
 | Pat; Ensemble | Tory Ross |
 | Performer | Timothy Ware |
@@ -4129,9 +4038,7 @@ No pre-Broadway engagement recorded.
 | Performer | Robert Pendilla |
 | Performer | Sandra DeNise |
 | Richard Bailey; Ensemble | John Jeffrey Martin |
-| Simon Sr. | Eugene Barry Hill |
 | Simon Sr.; Ensemble | Eugene Barry Hill |
-| Trish | Jennifer Perry |
 | Trish; Ensemble | Jennifer Perry |
 | Unnamed role | Taylor Louderman |
 | Unnamed role | Caroline Bowman |
@@ -4139,10 +4046,7 @@ No pre-Broadway engagement recorded.
 | Unnamed role | Alan Mingo Jr. |
 | Unnamed role | DeLaney Westfall |
 | Unnamed role | Haven Burton |
-| Unnamed role | Andy Kelso |
 | Unnamed role | Jeanna de+Waal |
-| Unnamed role | Kyle Taylor Parker |
-| Unnamed role | Marcus Neville |
 | Unnamed role | Aaron C. Finley |
 | Unnamed role | Brendon Urie |
 | Unnamed role | Callum Francis |

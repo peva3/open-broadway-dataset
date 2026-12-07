@@ -30,20 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Performer"
-      performer: "Aaron Clifton Moten"
-      person_id: "462"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Amelia Campbell"
-      person_id: "4249"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Stanley Kowalski"
       performer: "Blair Underwood"
       person_id: "11701"
@@ -75,13 +61,6 @@ people:
     - character: "Performer"
       performer: "Jacino Taras Riddick"
       person_id: "50036"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Matthew Saldivar"
-      person_id: "76764"
       billing: null
       start: null
       end: null
@@ -760,10 +739,7 @@ No pre-Broadway engagement recorded.
 | Neighbour | Carmen DeLavallade |
 | Pablo Gonzalez | Jacinto Taras Riddick |
 | Performer | Stovall |
-| Performer | Amelia Campbell |
-| Performer | Aaron Clifton Moten |
 | Performer | Jacino Taras Riddick |
-| Performer | Matthew Saldivar |
 | Stanley | Blair Underwood |
 | Stanley Kowalski | Blair Underwood |
 | Stella | Daphne Rubin Vega |

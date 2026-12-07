@@ -72,13 +72,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Military Police"
-      performer: "Frank Geraci"
-      person_id: "35478"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Edward Roundhouse"
       performer: "Jerome Dempsey"
       person_id: "54795"
@@ -145,13 +138,6 @@ people:
     - character: "Lucy Lake"
       performer: "Mercedes McCambridge"
       person_id: "78212"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Mime"
-      performer: "Michael Landrum"
-      person_id: "78875"
       billing: null
       start: null
       end: null
@@ -430,11 +416,9 @@ No pre-Broadway engagement recorded.
 | Major Cassidy | John P Ryan |
 | Master Sgt. Bates | Ralph Roberts |
 | Military Police | Edmund Williams |
-| Military Police | Frank Geraci |
 | Military Police | John Straub |
 | Military Police; Mime | Frank Geraci |
 | Military Police; Mime; Voice | Michael Landrum |
-| Mime | Michael Landrum |
 | Mrs. Norvel Bates | Del Green |
 | Patricia Bates | Katherine De Hetre |
 | Pfc. Bowers | David Yanowitz |

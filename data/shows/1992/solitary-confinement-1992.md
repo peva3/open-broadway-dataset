@@ -72,13 +72,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Richard Jannings"
-      performer: "Stacy Keach"
-      person_id: "100766"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Girard"
       performer: "Yves Konstantine"
       person_id: "112366"
@@ -415,7 +408,6 @@ No pre-Broadway engagement recorded.
 | Girard | Yves Konstantine |
 | Miss Davis | Jane Rollins |
 | Performer | Bruce Gooch |
-| Richard Jannings | Stacy Keach |
 | Richard Jannings; Eldridge; Conroy; Fleischer; Girard; Miss Davis; Fillip | Stacy Keach |
 
 Roles are alphabetical; the source does not preserve billing order.

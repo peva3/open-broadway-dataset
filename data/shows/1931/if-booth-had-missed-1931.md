@@ -51,13 +51,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Chief Justice Chase"
-      performer: "E H Hartzell"
-      person_id: "26104"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "John Hay"
       performer: "Earl J Currie"
       person_id: "26397"
@@ -96,13 +89,6 @@ people:
     - character: "Andrew Johnson"
       performer: "Harold B Putney"
       person_id: "43207"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Lloyd"
-      performer: "Joseph Marra"
-      person_id: "59819"
       billing: null
       start: null
       end: null
@@ -159,13 +145,6 @@ people:
     - character: "Tad Lincoln"
       performer: "Sidney A Diamond"
       person_id: "100053"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Payne"
-      performer: "TD Du Plantier"
-      person_id: "102877"
       billing: null
       start: null
       end: null
@@ -337,7 +316,6 @@ No pre-Broadway engagement recorded.
 | Benjamin Butler | George U Denny |
 | Benjamin F. Wade | Samuel R Moore |
 | Call Boy | Franklin Irving |
-| Chief Justice Chase | E H Hartzell |
 | Chief Justice Chase; George H. Pendleton | E H Hartzell |
 | Edwin M. Stanton | Richard E Lambert |
 | Edwin M. Stanton | Richard Lambert |
@@ -349,10 +327,8 @@ No pre-Broadway engagement recorded.
 | John Hay | Earl J Currie |
 | John Nicholas | William Lovejoy |
 | John Wilkes Booth | M Manisoff |
-| Lloyd | Joseph Marra |
 | Major Rathbone | William Raphael |
 | Mrs. Lincoln | Mary Lou Plugge |
-| Payne | TD Du Plantier |
 | Sambo | Arthur Goodman |
 | Tad Lincoln | Sidney A Diamond |
 | Thaddeus Stevens | George Glascow |

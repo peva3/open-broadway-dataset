@@ -31,13 +31,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Performer"
-      performer: "Aileen Poe"
-      person_id: "1464"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Singer"
       performer: "Betty Kent"
       person_id: "10676"
@@ -80,13 +73,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Dancer"
-      performer: "Charlene Mehl"
-      person_id: "15842"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Custer Corkley"
       performer: "Dan Resin"
       person_id: "20733"
@@ -94,37 +80,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Rex"
-      performer: "Darrell J Askey"
-      person_id: "21315"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Woman"
       performer: "Diana Ede"
       person_id: "23271"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Seamstress"
-      performer: "Diane Arnold"
-      person_id: "23338"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Dick Patterson"
-      person_id: "23510"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Don Crichton"
-      person_id: "23933"
       billing: null
       start: null
       end: null
@@ -157,37 +115,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Waiter"
-      performer: "Fred Cline"
-      person_id: "36351"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Convict"
       performer: "Gene Kelton"
       person_id: "37971"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Harold Governor"
-      performer: "Gene Varrone"
-      person_id: "38047"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Billy Vespers"
-      performer: "Glenn Kezer"
-      person_id: "40975"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Singer"
-      performer: "Howard Kahl"
-      person_id: "47450"
       billing: null
       start: null
       end: null
@@ -206,65 +136,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Dancer"
-      performer: "James Von Weiss"
-      person_id: "52252"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Miss Mallory"
-      performer: "Jo Tract"
-      person_id: "55784"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dancer"
-      performer: "Jody Perselle"
-      person_id: "56209"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Lyman"
-      performer: "John Dorrin"
-      person_id: "57294"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dancer"
-      performer: "Judy Cassmore"
-      person_id: "60769"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Teenager"
-      performer: "Judy Newman"
-      person_id: "60806"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Lou Jacobi"
-      person_id: "68898"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Singer"
       performer: "Mari Nettum"
       person_id: "73046"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Mitchell Jason"
-      person_id: "81198"
       billing: null
       start: null
       end: null
@@ -279,27 +153,6 @@ people:
     - character: "Madame Barrymore"
       performer: "Penny Egelston"
       person_id: "88777"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Reuben Singer"
-      person_id: "92294"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Singer"
-      performer: "Richard Frisch"
-      person_id: "92736"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Singer"
-      performer: "Roger Allan Raby"
-      person_id: "95343"
       billing: null
       start: null
       end: null
@@ -353,27 +206,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Performer"
-      performer: "Virginia Payne"
-      person_id: "107988"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "First Girl"
-      performer: "Wendy Taylor"
-      person_id: "109714"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Convict"
-      performer: "William Louther"
-      person_id: "111094"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Unnamed role"
       performer: "Betty Hutton"
       person_id: "10648"
@@ -398,13 +230,6 @@ people:
     - character: "Lionel Z. Governor"
       performer: "Lou Jacobi"
       person_id: "68898"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Judy Cassmore"
-      person_id: "60769"
       billing: null
       start: null
       end: null
@@ -905,11 +730,9 @@ No pre-Broadway engagement recorded.
 | Arnold Governor; First Cowboy Extra; Singer | Steve Elmore |
 | Autograph Kid; Dancer | Charlene Mehl |
 | Autograph Kid; Singer; Waiter | Roger Allan Raby |
-| Billy Vespers | Glenn Kezer |
 | Billy Vespers; Singer | Glenn Kezer |
 | Byron Prong | Jack Cassidy |
 | Chauffeur; Convict; Dancer | William Louther |
-| Convict | William Louther |
 | Convict | Gene Kelton |
 | Convict; Dancer | Edward Pfeiffer |
 | Convict; Dancer | James Von Weiss |
@@ -918,12 +741,8 @@ No pre-Broadway engagement recorded.
 | Dancer | Virginia Allen |
 | Dancer | Bill Stanton |
 | Dancer | Carolsue Shaer |
-| Dancer | Charlene Mehl |
 | Dancer | Eddie Pfeiffer |
 | Dancer | Ernie Horvath |
-| Dancer | James Von Weiss |
-| Dancer | Jody Perselle |
-| Dancer | Judy Cassmore |
 | Dancer | Patricia Sigris |
 | Dancer | Roy Smith |
 | Dancer; First Girl | Wendy Taylor |
@@ -934,58 +753,39 @@ No pre-Broadway engagement recorded.
 | Dancer; Woman | Diana Eden |
 | Dora Dailey | Aileen Poe |
 | Dr. Anton Traurig | Reuben Singer |
-| First Girl | Wendy Taylor |
 | Frank Governor; Lyman; Singer | John Dorrin |
 | Gangster Extra; Harold Governor; Singer | Gene Varrone |
 | George Governor; Singer | Howard Kahl |
 | Gloria Curie | Tina Louise |
-| Harold Governor | Gene Varrone |
 | Hope Springfield | Carol Burnett |
 | Lead Dancer | Don Crichton |
 | Lionel Z. Governor | Lou Jacobi |
 | Lou Williams | Tiger Haynes |
-| Lyman | John Dorrin |
 | Madame Barrymore | Penny Egelston |
 | Man; Publicity Man; Rex; Singer | Darrell J Askey |
 | Max Welch; Singer; Waiter | Richard Frisch |
-| Miss Mallory | Jo Tract |
 | Miss Mallory; Singer | Jo Tract |
 | Myra May Melrose | Virginia Payne |
-| Performer | Virginia Payne |
-| Performer | Aileen Poe |
-| Performer | Dick Patterson |
-| Performer | Don Crichton |
 | Performer | Frank Tewddell |
-| Performer | Lou Jacobi |
-| Performer | Mitchell Jason |
-| Performer | Reuben Singer |
 | Photographer; Publicity Man; Singer | Sean Allan |
 | Pops | Frank Tweddell |
 | Publicity Man | "i" Sean Allan |
 | Ralph Governor | Mitchell Jason |
-| Rex | Darrell J Askey |
 | Rosco; Singer | Robert Neukum |
 | Rudolf Governor | Dick Patterson |
-| Seamstress | Diane Arnold |
 | Second Cowboy Extra; Singer; Waiter | Fred Cline |
 | Singer | Stephen Elmore |
 | Singer | Trish Dwelley |
 | Singer | Betty Kent |
 | Singer | Bob Neukum |
 | Singer | Carolyn Kemp |
-| Singer | Howard Kahl |
 | Singer | Jackie Alloway |
 | Singer | Jacqueline Alloway |
 | Singer | Mari Nettum |
 | Singer | Mary Nettum |
-| Singer | Richard Frisch |
-| Singer | Roger Allan Raby |
-| Teenager | Judy Newman |
 | Unnamed role | Betty Hutton |
-| Unnamed role | Judy Cassmore |
 | Unnamed role | Mitzi Welch |
 | Unnamed role | Richy Shawn |
-| Waiter | Fred Cline |
 | Woman | Diana Ede |
 
 Roles are alphabetical; the source does not preserve billing order.

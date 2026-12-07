@@ -30,30 +30,9 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Page"
-      performer: "Alexander Sovronsky"
-      person_id: "2704"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Gascony Cadet"
       performer: "Amefika El Amin"
       person_id: "4242"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Gascony Cadet"
-      performer: "Baylen Thomas"
-      person_id: "8704"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Gascony Cadet"
-      performer: "Carman Lacivita"
-      person_id: "14593"
       billing: null
       start: null
       end: null
@@ -65,51 +44,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Roxane's Duenna"
-      performer: "Concetta Tomei"
-      person_id: "19420"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "A Musketeer"
-      performer: "Daniel Stewart Sherman"
-      person_id: "21068"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Christian De Neuvillette"
       performer: "Daniel Sunjata"
       person_id: "21073"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Gascony Cadet"
-      performer: "Davis Duffield"
-      person_id: "22462"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Théophraste Renaudot"
-      performer: "Euan Morton"
-      person_id: "32297"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Poet"
-      performer: "Fred Rose"
-      person_id: "36619"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Sister Claire"
-      performer: "Ginifer King"
-      person_id: "40627"
       billing: null
       start: null
       end: null
@@ -128,20 +65,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "A Nun"
-      performer: "Kate Guyton"
-      person_id: "62045"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Gascony Cadet"
-      performer: "Keith Eric Chappelle"
-      person_id: "62976"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Cyrano de Bergerac"
       performer: "Kevin Kline"
       person_id: "63655"
@@ -149,37 +72,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "A Lady"
-      performer: "Leenya Rideout"
-      person_id: "65778"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Page"
-      performer: "Lucas Papaelias"
-      person_id: "69744"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Jodelet"
-      performer: "MacIntyre Dixon"
-      person_id: "71171"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ragueneau"
       performer: "Max Baker"
       person_id: "77293"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Mother Marguerite"
-      performer: "Nance Williamson"
-      person_id: "83398"
       billing: null
       start: null
       end: null
@@ -192,29 +87,8 @@ people:
       end: null
       note: null
     - character: "Gascony Cadet"
-      performer: "Piter Marek"
-      person_id: "90239"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Gascony Cadet"
       performer: "Stephen Balantzian"
       person_id: "101195"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Gascony Cadet"
-      performer: "Thomas Schall"
-      person_id: "104739"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "A Porter"
-      performer: "Tom Bloom"
-      person_id: "105300"
       billing: null
       start: null
       end: null
@@ -257,13 +131,6 @@ people:
     - character: "Gascony Cadet; Theatregoer's Son"
       performer: "Davis Duffield"
       person_id: "22462"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Carbon de Castel-Jaloux"
-      performer: "Peter Jay Fernandez"
-      person_id: "89247"
       billing: null
       start: null
       end: null
@@ -1018,28 +885,17 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | A Capuchin; Gascony Cadet; Jodelet | MacIntyre Dixon |
-| A Lady | Leenya Rideout |
 | A Lady; Nun; Singer | Leenya Rideout |
-| A Musketeer | Daniel Stewart Sherman |
-| A Nun | Kate Guyton |
-| A Porter | Tom Bloom |
 | Actress; Sister Claire | Ginifer King |
 | Cadet; Cook; Page | Alexander Sovronsky |
 | Cadet; Cook; Page | Lucas Papaelias |
 | Carbon de Castel Jaloux | Peter Jay Fernandez |
-| Carbon de Castel-Jaloux | Peter Jay Fernandez |
 | Christian De Neuvillette | Daniel Sunjata |
 | Comte de Guiche | Chris Sarandon |
 | Cyrano de Bergerac | Kevin Kline |
 | Food Seller; Nun | Kate Guyton |
 | Gascony Cadet | Stephen Balantzian |
-| Gascony Cadet | Thomas Schall |
-| Gascony Cadet | Carman Lacivita |
-| Gascony Cadet | Davis Duffield |
 | Gascony Cadet | Amefika El Amin |
-| Gascony Cadet | Keith Eric Chappelle |
-| Gascony Cadet | Baylen Thomas |
-| Gascony Cadet | Piter Marek |
 | Gascony Cadet; Guard; Poet | Keith Eric Chappelle |
 | Gascony Cadet; Marquis de Brissaille | Piter Marek |
 | Gascony Cadet; Marquis de Cuigy | Baylen Thomas |
@@ -1049,20 +905,12 @@ No pre-Broadway engagement recorded.
 | Gascony Cadet; Poet; Theatregoer | Thomas Schall |
 | Gascony Cadet; Theatregoer's Son | Davis Duffield |
 | Gascony Cadet; Vicomte de Valvert | Carman Lacivita |
-| Jodelet | MacIntyre Dixon |
 | Le Bret | John Douglas Thompson |
 | Lignière; Théophraste Renaudot | Euan Morton |
 | Lise; Mother Marguerite | Nance Williamson |
-| Mother Marguerite | Nance Williamson |
-| Page | Alexander Sovronsky |
-| Page | Lucas Papaelias |
-| Poet | Fred Rose |
 | Ragueneau | Max Baker |
 | Roxane | Jennifer Garner |
-| Roxane's Duenna | Concetta Tomei |
 | Roxane's Duenna; Sister Marthe | Concetta Tomei |
-| Sister Claire | Ginifer King |
-| Théophraste Renaudot | Euan Morton |
 
 Roles are alphabetical; the source does not preserve billing order.
 

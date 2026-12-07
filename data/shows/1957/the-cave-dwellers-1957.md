@@ -65,37 +65,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "An Arab Chief"
-      performer: "Ivan Dixon"
-      person_id: "49101"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "A Young Man"
-      performer: "John Alderman"
-      person_id: "56756"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "The Factory Foreman"
-      performer: "Ronald Weyand"
-      person_id: "95822"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "The Girl"
       performer: "Susan Harrison"
       person_id: "102105"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "The Mother"
-      performer: "Vergel Cook"
-      person_id: "106957"
       billing: null
       start: null
       end: null
@@ -362,18 +334,14 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| A Young Man | John Alderman |
 | A Young Man; The Silent Boy | John Alderman |
-| An Arab Chief | Ivan Dixon |
 | An Arab Chief; Jamie; The Young Opponent | Ivan Dixon |
 | Gorky; The Factory Foreman | Ronald Weyand |
 | Negrita | Negrita |
 | The Duke | Wayne Morris |
-| The Factory Foreman | Ronald Weyand |
 | The Father | Gerald Hiken |
 | The Girl | Susan Harrison |
 | The King | Barry Jones |
-| The Mother | Vergel Cook |
 | The Mother; Woman with Dog | Vergel Cook |
 | The Queen | Eugenie Leontovich |
 | The Young Queen | Francine Amdur |

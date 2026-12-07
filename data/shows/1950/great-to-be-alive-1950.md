@@ -72,13 +72,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Dancer"
-      performer: "David Nillo"
-      person_id: "22103"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "O'Brien"
       performer: "Don Kennedy"
       person_id: "24008"
@@ -184,13 +177,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "The Minister"
-      performer: "Ken Carroll"
-      person_id: "63145"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Singer"
       performer: "Leigh Allen"
       person_id: "65798"
@@ -254,13 +240,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Freddie"
-      performer: "Russell Nype"
-      person_id: "96984"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Singer"
       performer: "Ruth McVayne"
       person_id: "97317"
@@ -292,13 +271,6 @@ people:
     - character: "Kitty"
       performer: "Valerie Bettis"
       person_id: "106579"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Sandra"
-      performer: "Virginia Curtis"
-      person_id: "107843"
       billing: null
       start: null
       end: null
@@ -679,7 +651,6 @@ No pre-Broadway engagement recorded.
 | Dancer | Swen Swenson |
 | Dancer | Ted Cappy |
 | Dancer | Chuck Brunner |
-| Dancer | David Nillo |
 | Dancer | Eleanor Fairchild |
 | Dancer | Eleanore Gregory |
 | Dancer | Harry Lee Rogers |
@@ -688,7 +659,6 @@ No pre-Broadway engagement recorded.
 | Dancer | Barbara Heath |
 | Dancer | Norma Kaiser |
 | Dancer | Roscoe French |
-| Freddie | Russell Nype |
 | Freddie; Singer | Russell Nype |
 | Jake | JC McCord |
 | Jonathan; Dancer | David Nillo |
@@ -700,7 +670,6 @@ No pre-Broadway engagement recorded.
 | O'Brien | Don Kennedy |
 | Prudence | Betty Low |
 | Rafferty | Paul Reed |
-| Sandra | Virginia Curtis |
 | Sandra; Singer | Virginia Curtis |
 | Singer | Ed Gombos |
 | Singer | Fred Bryan |
@@ -712,7 +681,6 @@ No pre-Broadway engagement recorded.
 | Singer | Robert Wallace |
 | Singer | Ruth McVayne |
 | Singer; The Minister | Ken Carroll |
-| The Minister | Ken Carroll |
 | Vince | Mark Dawson |
 | Woodrow Twig | Stuart Erwin |
 

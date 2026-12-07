@@ -79,13 +79,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Valerius"
-      performer: "George Macready"
-      person_id: "39077"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Sidonia"
       performer: "Harriet Ingersoll"
       person_id: "43556"
@@ -342,7 +335,6 @@ No pre-Broadway engagement recorded.
 | Tarquin | Brian Aherne |
 | Third Servant | Charles R Thorne |
 | Third Servant | Charles Thorne |
-| Valerius | George Macready |
 | Valerius; Second Solider | George Macready |
 
 Roles are alphabetical; the source does not preserve billing order.

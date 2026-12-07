@@ -30,41 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Performer"
-      performer: "Alexandra Berlin"
-      person_id: "2735"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Hildy Brooks"
-      person_id: "47056"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "John McGiver"
-      person_id: "58117"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Marvin Lichterman"
-      person_id: "75478"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Pat Harrington"
-      person_id: "86803"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Phil Gorshin"
       performer: "Lee Bergere"
       person_id: "65564"
@@ -353,11 +318,6 @@ No pre-Broadway engagement recorded.
 | Jerry Ramsey | Ray Fulmer |
 | Karen Kinsey | Phoebe Dorin |
 | Myra Bagley | Hildy Brooks |
-| Performer | Alexandra Berlin |
-| Performer | Hildy Brooks |
-| Performer | John McGiver |
-| Performer | Marvin Lichterman |
-| Performer | Pat Harrington |
 | Phil Gorshin | Lee Bergere |
 | Sanford Rutchik | Shimen Ruskin |
 | Walter Bagley | Pat Harrington |

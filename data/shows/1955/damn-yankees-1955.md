@@ -31,13 +31,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Dancer"
-      performer: "Al Lanti"
-      person_id: "1623"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Yemen"
       performer: "Albert Linville"
       person_id: "2147"
@@ -48,27 +41,6 @@ people:
     - character: "Dancer"
       performer: "Betty Carr"
       person_id: "10530"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Teen-Ager"
-      performer: "Cherry Davis"
-      person_id: "17481"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Commissioner"
-      performer: "Del Horstmann"
-      person_id: "22820"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Sohovik"
-      performer: "Eddie Phillips"
-      person_id: "26799"
       billing: null
       start: null
       end: null
@@ -90,13 +62,6 @@ people:
     - character: "Singer"
       performer: "Fred Bryan"
       person_id: "36327"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Guard"
-      performer: "George Marcy"
-      person_id: "39089"
       billing: null
       start: null
       end: null
@@ -125,13 +90,6 @@ people:
     - character: "Singer"
       performer: "Janet Hayes"
       person_id: "52874"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Miss Weston"
-      performer: "Janie Janvier"
-      person_id: "53015"
       billing: null
       start: null
       end: null
@@ -349,13 +307,6 @@ people:
     - character: "Unnamed role"
       performer: "Devra Korwin"
       person_id: "pbp-devrakorwin"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Nathaniel Frey"
-      person_id: "83963"
       billing: null
       start: null
       end: null
@@ -1038,14 +989,12 @@ No pre-Broadway engagement recorded.
 | Child | Jack Scholle |
 | Child | Ronn Cummins |
 | Child | Jackie Scholle |
-| Commissioner | Del Horstmann |
 | Commissioner; Lynch; Singer | Del Horstmann |
 | Dancer | Svetlana McLee |
 | Dancer | Tim Everett |
 | Dancer | Timmy Everett |
 | Dancer | Betty Carr |
 | Dancer | William Joyce |
-| Dancer | Al Lanti |
 | Dancer | Harvey Jung |
 | Dancer | Julia Marlowe |
 | Dancer | Marie Kolin |
@@ -1062,13 +1011,11 @@ No pre-Broadway engagement recorded.
 | Gloria | Rae Allen |
 | Gloria Thorpe | Susan Lovell |
 | Gloria Thorpe | Rae Allen |
-| Guard | George Marcy |
 | Joe Boyd | Robert Shafer |
 | Joe Hardy | Stephen Douglass |
 | Lola | Gwen Verdon |
 | Meg | Shannon Bolin |
 | Meg Boyd | Shannon Bolin |
-| Miss Weston | Janie Janvier |
 | Miss Weston; Singer | Janie Janvier |
 | Postmaster; Singer; Vernon | Albert Linville |
 | Rocky | Jimmie Komack |
@@ -1083,10 +1030,7 @@ No pre-Broadway engagement recorded.
 | Singer; Teen-Ager | Cherry Davis |
 | Sister | Jean Stapleton |
 | Smokey | Nathaniel Frey |
-| Sohovik | Eddie Phillips |
-| Teen-Ager | Cherry Davis |
 | Unnamed role | Gretchen Wyler |
-| Unnamed role | Nathaniel Frey |
 | Unnamed role | Ralph Lowe |
 | Unnamed role | Devra Korwin |
 | Van Buren | Russ Brown |

@@ -38,48 +38,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Indian"
-      performer: "Andy Ferrara"
-      person_id: "4864"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Liza"
-      performer: "Anne McVey"
-      person_id: "5874"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Pirate"
-      performer: "Barry Ramsey"
-      person_id: "8586"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Nana"
-      performer: "Bill Bateman"
-      person_id: "11036"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Pirate"
-      performer: "Calvin Smith"
-      person_id: "14024"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Gentleman Starkey"
-      performer: "Carl Packard"
-      person_id: "14352"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Peter Pan"
       performer: "Cathy Rigby"
       person_id: "15527"
@@ -101,13 +59,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Jane"
-      performer: "Cindy Robinson"
-      person_id: "18268"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "2d Twin"
       performer: "Courtney Wyn"
       person_id: "19916"
@@ -118,13 +69,6 @@ people:
     - character: "John Darling"
       performer: "David Burdick"
       person_id: "21572"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Indian"
-      performer: "David Thomé"
-      person_id: "22343"
       billing: null
       start: null
       end: null
@@ -185,23 +129,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Wendy (Grown Up)"
-      performer: "Lauren Thompson"
-      person_id: "65100"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Tiger Lily"
       performer: "Michelle Schumacher"
       person_id: "79450"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Captain Hook; Mr. Darling"
-      performer: "J K Simmons"
-      person_id: "49568"
       billing: null
       start: null
       end: null
@@ -262,13 +192,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Indian; Pirate"
-      performer: "Joseph Savant"
-      person_id: "59995"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Cecco; Indian; Pirate"
       performer: "Calvin Smith"
       person_id: "14024"
@@ -286,13 +209,6 @@ people:
     - character: "Mrs. Darling; Wendy (Grown Up)"
       performer: "Lauren Thompson"
       person_id: "65100"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Indian; Pirate"
-      performer: "John Wilkerson"
-      person_id: "58833"
       billing: null
       start: null
       end: null
@@ -783,40 +699,28 @@ No pre-Broadway engagement recorded.
 | 2d Twin | Courtney Wyn |
 | 2nd Twin | Courtney Wyn |
 | Captain Hook/Mr. Darling | J K Simmons |
-| Captain Hook; Mr. Darling | J K Simmons |
 | Cecco; Indian; Pirate | Calvin Smith |
 | Crocodile; Indian; Pirate | Barry Ramsey |
 | Curly | Alon Williams |
-| Gentleman Starkey | Carl Packard |
 | Gentleman Starkey; Indian; Pirate | Carl Packard |
-| Indian | David Thomé |
-| Indian | Andy Ferrara |
 | Indian; Liza; Pirate | Anne McVey |
 | Indian; Nana; Pirate | Bill Bateman |
 | Indian; Peter Pan | Charlie Marcus |
 | Indian; Pirate | David Thomé |
 | Indian; Pirate | Andy Ferrara |
-| Indian; Pirate | John Wilkerson |
-| Indian; Pirate | Joseph Savant |
-| Jane | Cindy Robinson |
 | Jane; Wendy Darling | Cindy Robinson |
 | John Darling | David Burdick |
-| Liza | Anne McVey |
 | Michael Darling | Joey Cee |
 | Mr. Smee | Don Potter |
 | Mrs. Darling; Wendy (Grown Up) | Lauren Thompson |
-| Nana | Bill Bateman |
 | Performer | Jim Alexander |
 | Peter Pan | Cathy Rigby |
-| Pirate | Calvin Smith |
-| Pirate | Barry Ramsey |
 | Pirate/Indian | Charlie Marcus |
 | Pirate/Indian | John Wilkerson |
 | Pirate/Indian | Joseph Savant |
 | Slightly | Christopher Ayres |
 | Tiger Lily | Michelle Schumacher |
 | Tootles | Julian Brightman |
-| Wendy (Grown Up) | Lauren Thompson |
 
 Roles are alphabetical; the source does not preserve billing order.
 

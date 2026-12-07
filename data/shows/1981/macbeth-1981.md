@@ -30,55 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Macbeth's Shield Bearer"
-      performer: "Conal O'Brien"
-      person_id: "19415"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Witch"
-      performer: "Cordis Heard"
-      person_id: "19734"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Witch"
-      performer: "Dana Ivey"
-      person_id: "20792"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Gentlewoman"
-      performer: "Ellen Gould"
-      person_id: "29933"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Scottish Soldier"
-      performer: "Esquire Jauchem"
-      person_id: "31710"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Menteith"
-      performer: "Eugene Pressman"
-      person_id: "32420"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Caithness"
-      performer: "Ivar Brogger"
-      person_id: "49145"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Macduff"
       performer: "J Kenneth Campbell"
       person_id: "49573"
@@ -93,23 +44,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Captain"
-      performer: "Jarlath Conroy"
-      person_id: "53078"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Malcolm"
       performer: "John Vickery"
       person_id: "58735"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Macduff's Son"
-      performer: "Jonathan Ward"
-      person_id: "59216"
       billing: null
       start: null
       end: null
@@ -163,30 +100,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Murderer"
-      performer: "Peter Van Norden"
-      person_id: "89456"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Macbeth"
       performer: "Philip Anglim"
       person_id: "89652"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Attendant"
-      performer: "Randy Kovitz"
-      person_id: "91377"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Siward"
-      performer: "Robert Burns"
-      person_id: "93824"
       billing: null
       start: null
       end: null
@@ -201,13 +117,6 @@ people:
     - character: "Siward"
       performer: "Sam Stoneburner"
       person_id: "98210"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Fleance"
-      performer: "William Morrison"
-      person_id: "111206"
       billing: null
       start: null
       end: null
@@ -661,20 +570,15 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Acolyte; Macduff's Son | Jonathan Ward |
 | Angus | Kevin McClarnon |
-| Attendant | Randy Kovitz |
 | Attendant; Macbeth's Shield Bearer | Conal O'Brien |
 | Attendant; Messenger to Lady Macduff; Scottish Soldier | Randy Kovitz |
 | Banquo | Norman Snow |
-| Caithness | Ivar Brogger |
 | Caithness; Murderer | Ivar Brogger |
-| Captain | Jarlath Conroy |
 | Captain; Seton | Jarlath Conroy |
 | Doctor; Murderer; Old Man | Peter Van Norden |
 | Donalbain; Menteith | Eugene Pressman |
 | Duncan | Neil Vipond |
-| Fleance | William Morrison |
 | Fleance; Macduff's Son | William Morrison |
-| Gentlewoman | Ellen Gould |
 | Gentlewoman; Witch | Cordis Heard |
 | Gentlewoman; Witch | Dana Ivey |
 | Gentlewoman; Witch | Ellen Gould |
@@ -682,21 +586,13 @@ No pre-Broadway engagement recorded.
 | Lady Macduff | Kaiulani Lee |
 | Lennox | Kelsey Grammer |
 | Macbeth | Philip Anglim |
-| Macbeth's Shield Bearer | Conal O'Brien |
 | Macduff | J Kenneth Campbell |
-| Macduff's Son | Jonathan Ward |
 | Malcolm | John Vickery |
-| Menteith | Eugene Pressman |
-| Murderer | Peter Van Norden |
 | Porter | Roy K Stevens |
 | Ross | James Hurdle |
 | Ross Aide; Siward | Robert Burns |
-| Scottish Soldier | Esquire Jauchem |
 | Scottish Soldier; Siward | Esquire Jauchem |
-| Siward | Robert Burns |
 | Siward | Sam Stoneburner |
-| Witch | Cordis Heard |
-| Witch | Dana Ivey |
 | Witch | Michael Dash |
 
 Roles are alphabetical; the source does not preserve billing order.

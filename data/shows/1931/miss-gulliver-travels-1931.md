@@ -107,13 +107,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Norman Guffy"
-      performer: "James Mullin"
-      person_id: "51950"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Lily Dale"
       performer: "Josie Heather"
       person_id: "60392"
@@ -324,7 +317,6 @@ No pre-Broadway engagement recorded.
 | Lily Dale | Josie Heather |
 | Ned Gulliver | P J Kelly |
 | Ned Gulliver | PJ Kelly |
-| Norman Guffy | James Mullin |
 | Norman Guffy; Matthew Bottlejohn | James Mullin |
 | Peter Dracey | Vernon Rich |
 | Robert Smythe | Donald MacMillan |

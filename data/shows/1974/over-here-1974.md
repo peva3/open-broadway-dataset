@@ -72,13 +72,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Performer"
-      performer: "Douglass Watson"
-      person_id: "25774"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Sam"
       performer: "Edmond Wesley"
       person_id: "27268"
@@ -89,13 +82,6 @@ people:
     - character: "Father"
       performer: "Jack Naughton"
       person_id: "50527"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Janie Sell"
-      person_id: "53017"
       billing: null
       start: null
       end: null
@@ -128,13 +114,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Performer"
-      performer: "John Mineo"
-      person_id: "58173"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Misfit"
       performer: "John Travolta"
       person_id: "58691"
@@ -142,37 +121,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Performer"
-      performer: "MacIntyre Dixon"
-      person_id: "71171"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Marilu Henner"
-      person_id: "73808"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Pauline de Paul"
       performer: "Maxene Andrews"
       person_id: "77449"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Patty Andrews"
-      person_id: "87381"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Phyllis Somerville"
-      person_id: "90112"
       billing: null
       start: null
       end: null
@@ -1023,14 +974,7 @@ No pre-Broadway engagement recorded.
 | Paulette de Paul | Patty Andrews |
 | Pauline de Paul | Maxene Andrews |
 | Performer | Betty Henritze |
-| Performer | Douglass Watson |
-| Performer | Janie Sell |
 | Performer | "ii" John Driver |
-| Performer | John Mineo |
-| Performer | MacIntyre Dixon |
-| Performer | Marilu Henner |
-| Performer | Patty Andrews |
-| Performer | Phyllis Somerville |
 | Performer | Samuel Wright |
 | Rankin | William Griffis |
 | Sam | Edmond Wesley |

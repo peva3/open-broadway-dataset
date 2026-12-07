@@ -86,37 +86,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "A Deacon"
-      performer: "Clark Morgan"
-      person_id: "18724"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Brother Clyde"
-      performer: "Clyde Williams"
-      person_id: "19233"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Tambourine Temple Choir, Passerby, Cabaret Patron, etc."
       performer: "Dorothy Drake"
       person_id: "25041"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "A Marshall"
-      performer: "Garwood Perkins"
-      person_id: "37667"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Tambourine Temple Choir, Passerby, Cabaret Patron, etc."
-      performer: "Helen Ferguson"
-      person_id: "45182"
       billing: null
       start: null
       end: null
@@ -149,13 +121,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "A Deacon"
-      performer: "Laurence Watson"
-      person_id: "65149"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Big-Eyed Buddy Lomax"
       performer: "Louis Gossett"
       person_id: "69100"
@@ -184,13 +149,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Tambourine Temple Choir, Passerby, Cabaret Patron, etc."
-      performer: "Rosalie King"
-      person_id: "95949"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Essie Belle Johnson"
       performer: "Rosetta LeNoire"
       person_id: "96322"
@@ -198,23 +156,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Windus"
-      performer: "Rudy Challenger"
-      person_id: "96816"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Tambourine Temple Choir, Passerby, Cabaret Patron, etc."
       performer: "Theresa Merritt"
       person_id: "104254"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "A Glorietta"
-      performer: "Tina Sattin"
-      person_id: "105147"
       billing: null
       start: null
       end: null
@@ -521,21 +465,16 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | A Deacon | John Sellers |
-| A Deacon | Clark Morgan |
-| A Deacon | Laurence Watson |
 | A Deacon; A Marshall; Bartender; Prison Warden; Tambourine Temple Choir, Passerby, Cabaret Patron, etc. | Garwood Perkins |
 | A Deacon; Brother Bud | Brother John Sellers |
 | A Deacon; Tambourine Temple Choir, Passerby, Cabaret Patron, etc. | Clark Morgan |
 | A Deacon; Tambourine Temple Choir, Passerby, Cabaret Patron, etc. | Laurence Watson |
-| A Glorietta | Tina Sattin |
 | A Glorietta; Tambourine Temple Choir, Passerby, Cabaret Patron, etc. | Tina Sattin |
 | A Glorietta; Tambourine Temple Choir, Passerby, Cabaret Patron, etc. | Helen Ferguson |
-| A Marshall | Garwood Perkins |
 | A Marshall; Policeman; Tambourine Temple Choir, Passerby, Cabaret Patron, etc.; Windus | Rudy Challenger |
 | Big-Eyed Buddy Lomax | Louis Gossett |
 | Big-Eyed Buddy Lomax | Louis Gossett, Jr. |
 | Birdie Lee | Clara Ward |
-| Brother Clyde | Clyde Williams |
 | Brother Clyde; Minister of Music; Youth | Clyde Williams |
 | C.J. Moore | Robert Guillaume |
 | Chicken-Crow-for-Day | Joseph Attles |
@@ -554,11 +493,8 @@ No pre-Broadway engagement recorded.
 | Tambourine Temple Choir, Passerby, Cabaret Patron, etc. | Dorothy Drake |
 | Tambourine Temple Choir, Passerby, Cabaret Patron, etc. | Alma Hubbard |
 | Tambourine Temple Choir, Passerby, Cabaret Patron, etc. | Alma L Hubbard |
-| Tambourine Temple Choir, Passerby, Cabaret Patron, etc. | Helen Ferguson |
 | Tambourine Temple Choir, Passerby, Cabaret Patron, etc. | Judd Jones |
 | Tambourine Temple Choir, Passerby, Cabaret Patron, etc. | Julie Merrell |
-| Tambourine Temple Choir, Passerby, Cabaret Patron, etc. | Rosalie King |
-| Windus | Rudy Challenger |
 
 Roles are alphabetical; the source does not preserve billing order.
 

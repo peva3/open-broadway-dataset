@@ -219,13 +219,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "From the Beacon"
-      performer: "Rudolf Brooks"
-      person_id: "96773"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Pa Hardy"
       performer: "Royal C. Stout"
       person_id: "pbp-royalcstout"
@@ -387,7 +380,6 @@ No pre-Broadway engagement recorded.
 | Camera Man | Al Waldron |
 | Elly Jordan | Frank Parker |
 | From The Beacon | Rudolf Brooks |
-| From the Beacon | Rudolf Brooks |
 | From The Chronicle | Peter Van Buren |
 | From The Star | Arthur Uttry |
 | From The Transcript | Joseph Kleema |

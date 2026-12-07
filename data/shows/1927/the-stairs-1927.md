@@ -114,13 +114,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Motorcyclist"
-      performer: "Joseph Baird"
-      person_id: "59402"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Janitor"
       performer: "Lance Burritt"
       person_id: "64550"
@@ -365,7 +358,6 @@ No pre-Broadway engagement recorded.
 | Janitor | Lance Burritt |
 | Manuel Barritos | Luis Alberni |
 | Martha Vitalbi | Ethel Cunningham |
-| Motorcyclist | Joseph Baird |
 | Mrs. Cordella | Eleanor Wesselhoeft |
 | Mrs. Demetti | Claire Townshend |
 | Nina | Nadea Hall |

@@ -79,13 +79,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Performer"
-      performer: "Charles Meakins"
-      person_id: "16736"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble"
       performer: "Cherry Hodgson"
       person_id: "17484"
@@ -159,13 +152,6 @@ people:
     - character: "Ensemble"
       performer: "Ernest Ehler"
       person_id: "31485"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Ethel Louise Wright"
-      person_id: "32106"
       billing: null
       start: null
       end: null
@@ -261,13 +247,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Performer"
-      performer: "Karyl Kunkel"
-      person_id: "61959"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble"
       performer: "Lea Lake"
       person_id: "65470"
@@ -345,13 +324,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Performer"
-      performer: "Neil Moore"
-      person_id: "84153"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble"
       performer: "Nellie Gurney"
       person_id: "84294"
@@ -362,13 +334,6 @@ people:
     - character: "Ensemble"
       performer: "Patsey Watkins"
       person_id: "87288"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Paul Donah"
-      person_id: "87561"
       billing: null
       start: null
       end: null
@@ -715,12 +680,7 @@ No pre-Broadway engagement recorded.
 | Hard-Boiled Herman | Houston Richards |
 | Jim Kenyon | Paul Donah |
 | Lady Jane | Peggy Pates |
-| Performer | Charles Meakins |
-| Performer | Ethel Louise Wright |
 | Performer | "ii" James Moore |
-| Performer | Karyl Kunkel |
-| Performer | Neil Moore |
-| Performer | Paul Donah |
 | Rose-Marie La Flamme | Ethel Louise Wright |
 | Sergeant Malone | Charles Meakins |
 | Wanda | Grace Wells |

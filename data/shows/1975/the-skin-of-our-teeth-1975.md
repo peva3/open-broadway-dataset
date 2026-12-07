@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Mr. Tremayne"
-      performer: "Alexander Reed"
-      person_id: "2687"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Mr. Antrobus"
       performer: "Alfred Drake"
       person_id: "2918"
@@ -44,44 +37,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ass't Broadcast Official"
-      performer: "Barry Livingston"
-      person_id: "8558"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Miss M. Muse"
-      performer: "Betty Lynd"
-      person_id: "10712"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Fortune Teller"
       performer: "Charlotte Jones"
       person_id: "17320"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Mammoth"
-      performer: "Denny Dillon"
-      person_id: "23093"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Conveener"
-      performer: "Douglas Fisher"
-      person_id: "25662"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Miss E. Muse"
-      performer: "Eda Seasongood"
-      person_id: "26669"
       billing: null
       start: null
       end: null
@@ -121,13 +79,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Conveener"
-      performer: "Joseph C Davies"
-      person_id: "59455"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Miss T. Muse"
       performer: "Josephine Nichols"
       person_id: "60239"
@@ -149,23 +100,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Doctor"
-      performer: "Lee Sherman"
-      person_id: "65729"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Mrs. Antrobus"
       performer: "Martha Scott"
       person_id: "75159"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Broadcast Official"
-      performer: "Norman Michael Chase"
-      person_id: "85455"
       billing: null
       start: null
       end: null
@@ -184,13 +121,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Dinosaur"
-      performer: "Roi Petersen"
-      person_id: "95479"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Henry"
       performer: "Steve Railsback"
       person_id: "101572"
@@ -201,13 +131,6 @@ people:
     - character: "Conveener"
       performer: "Steven Kelly"
       person_id: "101667"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Hester"
-      performer: "Yuye Fernandes"
-      person_id: "112359"
       billing: null
       start: null
       end: null
@@ -596,23 +519,17 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Announcer; Conveener; Mr. Tremayne; Professor | Alexander Reed |
-| Ass't Broadcast Official | Barry Livingston |
 | Ass't Broadcast Official; Conveener; Telegraph Boy | Barry Livingston |
-| Broadcast Official | Norman Michael Chase |
 | Broadcast Official; Homer | Norman Michael Chase |
 | Chair Pusher | Philip Lindsay |
 | Chair Pusher; Dinosaur | Roi Petersen |
 | Conveener | Steven Kelly |
-| Conveener | Douglas Fisher |
 | Conveener | J F Hall |
-| Conveener | Joseph C Davies |
 | Conveener | Richard DeFabees |
 | Conveener's Wife; Miss E. Muse | Eda Seasongood |
 | Conveener; Defeated Candidate | Douglas Fisher |
 | Conveener; Doctor; Fred Bailey | Lee Sherman |
 | Conveener; Judge | Joseph C Davies |
-| Dinosaur | Roi Petersen |
-| Doctor | Lee Sherman |
 | Drum Majorette | Kate Kellery |
 | Drum Majorette | Kristina Callahan |
 | Drum Majorette; Hester | Yuye Fernandes |
@@ -621,16 +538,11 @@ No pre-Broadway engagement recorded.
 | Gladys | Jane Grey |
 | Gladys | Janet Grey |
 | Henry | Steve Railsback |
-| Hester | Yuye Fernandes |
 | Ivy | Gertrude Jeannette |
-| Mammoth | Denny Dillon |
 | Mammoth; Monkey Man | Denny Dillon |
-| Miss E. Muse | Eda Seasongood |
-| Miss M. Muse | Betty Lynd |
 | Miss T. Muse | Josephine Nichols |
 | Mr. Antrobus | Alfred Drake |
 | Mr. Fitzpatrick | FJ O'Neil |
-| Mr. Tremayne | Alexander Reed |
 | Mrs. Antrobus | Martha Scott |
 | Sabina | Elizabeth Ashley |
 

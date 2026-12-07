@@ -149,13 +149,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Man"
-      performer: "Warren Finnerty"
-      person_id: "109502"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Harold"
       performer: "Will Hare"
       person_id: "109975"
@@ -557,7 +550,6 @@ No pre-Broadway engagement recorded.
 | Helen | Sloane Shelton |
 | Helen | Charlotte Rae |
 | LeRoy; Man | Warren Finnerty |
-| Man | Warren Finnerty |
 | Melissa | Barbara Monte Britton |
 | Ralphie | Frederick Coffin |
 | Sally | Cissy Colpitts |

@@ -198,13 +198,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Policeman"
-      performer: "Stephen Macht"
-      person_id: "101332"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Commissioner"
       performer: "Phil Bruns"
       person_id: "pbp-philbruns"
@@ -549,7 +542,6 @@ No pre-Broadway engagement recorded.
 | Omega | Joseph Palmieri |
 | Omicron | Emory Bass |
 | Phi-Chi | Gordon Connell |
-| Policeman | Stephen Macht |
 | Policeman | Charles E Siegel |
 | Policeman; Spartan Herald | Stephen Macht |
 | Policewoman | Marilou Sirinek |

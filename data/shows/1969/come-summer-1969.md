@@ -31,13 +31,6 @@ venues:
 people:
   cast:
     - character: "Performer"
-      performer: "Barbara Sharma"
-      person_id: "8385"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
       performer: "Ben Kapen"
       person_id: "9228"
       billing: null
@@ -59,36 +52,8 @@ people:
       end: null
       note: null
     - character: "Performer"
-      performer: "Cathryn Damon"
-      person_id: "15506"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "David Cryer"
-      person_id: "21649"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
       performer: "Del Horstmann"
       person_id: "22820"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Dorothy Sands"
-      person_id: "25374"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "John Gerstad"
-      person_id: "57545"
       billing: null
       start: null
       end: null
@@ -115,13 +80,6 @@ people:
       end: null
       note: null
     - character: "Performer"
-      performer: "Margaret Hamilton"
-      person_id: "72447"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
       performer: "Mary Ann Rydzeski"
       person_id: "75552"
       billing: null
@@ -131,13 +89,6 @@ people:
     - character: "Performer"
       performer: "Paul Berné"
       person_id: "87458"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Ray Bolger"
-      person_id: "91473"
       billing: null
       start: null
       end: null
@@ -159,20 +110,6 @@ people:
     - character: "Performer"
       performer: "Walter Hook"
       person_id: "109117"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "William Cottrell"
-      person_id: "110431"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "William LeMassena"
-      person_id: "111054"
       billing: null
       start: null
       end: null
@@ -787,23 +724,14 @@ No pre-Broadway engagement recorded.
 | Performer | Tanny McDonald |
 | Performer | Toodie Wittmer |
 | Performer | Walter Hook |
-| Performer | William Cottrell |
-| Performer | William LeMassena |
 | Performer | Bjarne Buchtrup |
 | Performer | Britt Swanson |
-| Performer | Cathryn Damon |
-| Performer | David Cryer |
 | Performer | Del Horstmann |
-| Performer | Dorothy Sands |
-| Performer | John Gerstad |
 | Performer | Leonard John Crofoot |
 | Performer | Lucia Lambert |
 | Performer | Marcia Brushingham |
-| Performer | Margaret Hamilton |
 | Performer | Mary Ann Rydzeski |
-| Performer | Barbara Sharma |
 | Performer | Paul Berné |
-| Performer | Ray Bolger |
 | Performer | Ben Kapen |
 | Phineas Sharp | Ray Bolger |
 | Submit Pratt (Mitty) | Cathryn Damon |

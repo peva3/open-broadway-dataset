@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Kalidah"
-      performer: "Andy Torres"
-      person_id: "4911"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Dorothy"
       performer: "Arnetia Walker"
       person_id: "6684"
@@ -47,13 +40,6 @@ people:
     - character: "Addaperle"
       performer: "Butterfly McQueen"
       person_id: "13611"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Munchkin"
-      performer: "Carl Weaver"
-      person_id: "14410"
       billing: null
       start: null
       end: null
@@ -86,34 +72,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Emerald City Citizen"
-      performer: "Eleanor McCoy"
-      person_id: "29117"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Yellow Brick Road"
-      performer: "Eugene Little"
-      person_id: "32385"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Kalidah"
-      performer: "Evelyn Thomas"
-      person_id: "33018"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Poppy"
-      performer: "Frances Morgan"
-      person_id: "34762"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Pit Singer"
       performer: "Frank Floyd"
       person_id: "35454"
@@ -135,44 +93,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Yellow Brick Road"
-      performer: "John Parks"
-      person_id: "58302"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Emerald City Citizen"
-      performer: "Joni Palmer"
-      person_id: "59233"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Pit Singer"
       performer: "Jozella Reed"
       person_id: "60573"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Yellow Brick Road"
-      performer: "Kenneth Scott"
-      person_id: "63448"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Emerald City Citizen"
-      performer: "Leslie Butler"
-      person_id: "66662"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Poppy"
-      performer: "Lettie Battle"
-      person_id: "66897"
       billing: null
       start: null
       end: null
@@ -191,44 +114,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Emerald City Citizen"
-      performer: "Phillip Bond"
-      person_id: "89897"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Field Mouse"
       performer: "Phylicia Ayers Allen"
       person_id: "89990"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Kalidah"
-      performer: "Pi Douglass"
-      person_id: "90131"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Uncle Henry"
-      performer: "Ralph Wilcox"
-      person_id: "91227"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Emerald City Citizen"
-      performer: "Rodney Green"
-      person_id: "95309"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Yellow Brick Road"
-      performer: "Ronald Dunham"
-      person_id: "95749"
       billing: null
       start: null
       end: null
@@ -247,13 +135,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Aunt Em"
-      performer: "Tasha Thomas"
-      person_id: "103106"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Lion"
       performer: "Ted Ross"
       person_id: "103269"
@@ -264,13 +145,6 @@ people:
     - character: "Tinman"
       performer: "Tiger Haynes"
       person_id: "104897"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Crow"
-      performer: "Wendy Edmead"
-      person_id: "109690"
       billing: null
       start: null
       end: null
@@ -1462,18 +1336,11 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Addaperle | Butterfly McQueen |
 | Addaperle | Clarice Taylor |
-| Aunt Em | Tasha Thomas |
 | Aunt Em; Pit Singer | Tasha Thomas |
-| Crow | Wendy Edmead |
 | Crow; Emerald City Citizen | Wendy Edmead |
 | Crow; Emerald City Citizen; Poppy | Frances Morgan |
 | Dorothy | Stephanie Mills |
 | Dorothy | Arnetia Walker |
-| Emerald City Citizen | Eleanor McCoy |
-| Emerald City Citizen | Joni Palmer |
-| Emerald City Citizen | Leslie Butler |
-| Emerald City Citizen | Phillip Bond |
-| Emerald City Citizen | Rodney Green |
 | Emerald City Citizen; Kalidah | Phillip Bond |
 | Emerald City Citizen; Kalidah | Rodney Green |
 | Emerald City Citizen; Kalidah; Munchkin; Winged Monkey | Andy Torres |
@@ -1493,26 +1360,19 @@ No pre-Broadway engagement recorded.
 | Field Mouse; Munchkin | Phylicia Rashad |
 | Field Mouse; Munchkin; Soldier Messenger | Carl Weaver |
 | Glinda | Dee Dee Bridgewater |
-| Kalidah | Evelyn Thomas |
-| Kalidah | Andy Torres |
-| Kalidah | Pi Douglass |
 | Lion | Ted Ross |
-| Munchkin | Carl Weaver |
 | Munchkin | Howard Porter |
 | Performer | Cynthia Ashby |
 | Performer | Otis Sallid |
 | Pit Singer | Frank Floyd |
 | Pit Singer | Jozella Reed |
 | Pit Singer | Sam Harkness |
-| Poppy | Frances Morgan |
-| Poppy | Lettie Battle |
 | Royal Gatekeeper | Danny Beard |
 | Scarecrow | Hinton Battle |
 | The Wiz | Andre De Shields |
 | Tinman | Tiger Haynes |
 | Toto | Megs |
 | Toto | Nancy |
-| Uncle Henry | Ralph Wilcox |
 | Unnamed role | Theresa Merritt |
 | Unnamed role | Alan Weeks |
 | Unnamed role | Deborah Burrell |
@@ -1524,10 +1384,6 @@ No pre-Broadway engagement recorded.
 | Unnamed role | Ben Harney |
 | Unnamed role | Ruth Brisbane |
 | Unnamed role | Irene Reid |
-| Yellow Brick Road | Eugene Little |
-| Yellow Brick Road | John Parks |
-| Yellow Brick Road | Kenneth Scott |
-| Yellow Brick Road | Ronald Dunham |
 
 Roles are alphabetical; the source does not preserve billing order.
 

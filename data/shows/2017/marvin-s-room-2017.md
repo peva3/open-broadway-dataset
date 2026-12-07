@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Marvin"
-      performer: "Carman Lacivita"
-      person_id: "14593"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ruth"
       performer: "Celia Weston"
       person_id: "15740"
@@ -561,7 +554,6 @@ No pre-Broadway engagement recorded.
 | Dr. Wally | Triney Sandoval |
 | Hank | Jack DiFalco |
 | Lee | Janeane Garofalo |
-| Marvin | Carman Lacivita |
 | Ruth | Celia Weston |
 
 Roles are alphabetical; the source does not preserve billing order.

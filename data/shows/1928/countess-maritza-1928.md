@@ -31,20 +31,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Performer"
-      performer: "Alexandra Dagmar"
-      person_id: "2742"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Arthur Geary"
-      person_id: "7013"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Stefan"
       performer: "Clarence Tolman"
       person_id: "18659"
@@ -66,27 +52,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Performer"
-      performer: "Hugh Chilvers"
-      person_id: "47646"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "James C Morton"
-      person_id: "51290"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Jules Waldeck"
-      person_id: "60894"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Lisa"
       performer: "Julianne Boyd"
       person_id: "61126"
@@ -94,23 +59,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Performer"
-      performer: "Leonard Ceeley"
-      person_id: "66357"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Bela Torek"
       performer: "Louis E Miller"
       person_id: "69052"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Mitzi Kish"
-      person_id: "81236"
       billing: null
       start: null
       end: null
@@ -125,13 +76,6 @@ people:
     - character: "Prince Populescu"
       performer: "Robert Greig"
       person_id: "94175"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Robert Roltner"
-      person_id: "94750"
       billing: null
       start: null
       end: null
@@ -373,14 +317,6 @@ No pre-Broadway engagement recorded.
 | Lisa | Julianne Boyd |
 | Lisa | Marjorie Peterson |
 | Manja | Odette Myrtil |
-| Performer | Alexandra Dagmar |
-| Performer | Hugh Chilvers |
-| Performer | James C Morton |
-| Performer | Jules Waldeck |
-| Performer | Leonard Ceeley |
-| Performer | Arthur Geary |
-| Performer | Mitzi Kish |
-| Performer | Robert Roltner |
 | Performer | Anna Balton |
 | Prince Populescu | Robert Greig |
 | Princess Bozena Klopensheim | Alexandra Dagmar |

@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Performer"
-      performer: "Aldo Fabrizi"
-      person_id: "2367"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Dancer and Singer"
       performer: "Angelo Infanti"
       person_id: "5025"
@@ -54,13 +47,6 @@ people:
     - character: "A Gentleman"
       performer: "Angelo Pericet"
       person_id: "5028"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Chief Bandit"
-      performer: "Armando Silverini"
-      person_id: "6654"
       billing: null
       start: null
       end: null
@@ -110,13 +96,6 @@ people:
     - character: "Chorus of Nora Orlandi"
       performer: "Ercole Vulpiani"
       person_id: "31090"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dancer and Singer"
-      performer: "Fernando Martino"
-      person_id: "33709"
       billing: null
       start: null
       end: null
@@ -177,27 +156,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "The Barber"
-      performer: "Giorgio Zaffaroni"
-      person_id: "40657"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Rubastracci"
-      performer: "Giuseppe Pennesse"
-      person_id: "40697"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dancer and Singer"
-      performer: "Goffredo Spinedi"
-      person_id: "41201"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Dancer and Singer"
       performer: "Josephine Spinedi"
       person_id: "60266"
@@ -226,13 +184,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Brother Tappetto"
-      performer: "Lino Benedetti"
-      person_id: "67886"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "The Goat Keeper"
       performer: "Lucianno Bonanni"
       person_id: "69776"
@@ -247,13 +198,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "The Lover"
-      performer: "Marcello Serrallonga"
-      person_id: "72135"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Chorus of Nora Orlandi"
       performer: "Margherita Brancucci"
       person_id: "72802"
@@ -264,13 +208,6 @@ people:
     - character: "Dancer and Singer"
       performer: "Maurizia Camilli"
       person_id: "77269"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Nino Manfredi"
-      person_id: "85007"
       billing: null
       start: null
       end: null
@@ -327,20 +264,6 @@ people:
     - character: "Don Nicolo Paritelli"
       performer: "Toni Ucci"
       person_id: "105817"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dancer and Singer"
-      performer: "Toni Ventura"
-      person_id: "105818"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "The Brigadier"
-      performer: "Willy Colombini"
-      person_id: "111825"
       billing: null
       start: null
       end: null
@@ -721,25 +644,20 @@ No pre-Broadway engagement recorded.
 | A Gentleman | Angelo Pericet |
 | Bellachioma; Dancer and Singer | Toni Ventura |
 | Bojetto | Carlo Delle Piane |
-| Brother Tappetto | Lino Benedetti |
 | Brother Tappetto; Dancer and Singer | Lino Benedetti |
 | Cardinal Severini | Gino Mucci |
-| Chief Bandit | Armando Silverini |
 | Chief Bandit; Chorus of Nora Orlandi | Armando Silverini |
 | Chorus of Nora Orlandi | Ercole Vulpiani |
 | Chorus of Nora Orlandi | Margherita Brancucci |
 | Chorus of Nora Orlandi | Raffaella Caratelli |
-| Dancer and Singer | Toni Ventura |
 | Dancer and Singer | Yvonne De Vintar |
 | Dancer and Singer | Brigitte Kirfel |
 | Dancer and Singer | Carla Russo |
-| Dancer and Singer | Fernando Martino |
 | Dancer and Singer | Franco Di Toro |
 | Dancer and Singer | Gabriele Villa |
 | Dancer and Singer | Gabriella Panenti |
 | Dancer and Singer | Gianna Zorini |
 | Dancer and Singer | Gina Sampieri |
-| Dancer and Singer | Goffredo Spinedi |
 | Dancer and Singer | Angelo Infanti |
 | Dancer and Singer | Josephine Spinedi |
 | Dancer and Singer | Lettie Zaffaroni |
@@ -761,16 +679,10 @@ No pre-Broadway engagement recorded.
 | Gnecco | Renzo Palmer |
 | Mastro Titta | Aldo Fabrizi |
 | Old Lady of the Cats | Simona Sorlisi |
-| Performer | Aldo Fabrizi |
 | Performer | Lando Fiorini |
-| Performer | Nino Manfredi |
 | Rosetta | Ornella Vanoni |
-| Rubastracci | Giuseppe Pennesse |
 | Rugantino | Nino Manfredi |
-| The Barber | Giorgio Zaffaroni |
-| The Brigadier | Willy Colombini |
 | The Goat Keeper | Lucianno Bonanni |
-| The Lover | Marcello Serrallonga |
 | The Troubador | Nunzio Gallo |
 | Thorwaldsen | Cesare Gelli |
 

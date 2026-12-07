@@ -107,13 +107,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Daniels"
-      performer: "Jock Munro"
-      person_id: "56179"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Dan Puffy"
       performer: "Mervin Williams"
       person_id: "78314"
@@ -322,7 +315,6 @@ No pre-Broadway engagement recorded.
 | Badger | Romney Brent |
 | Captain Fairweather | A P Kaye |
 | Dan Puffy | Mervin Williams |
-| Daniels | Jock Munro |
 | Daniels; Ensemble | Jock Munro |
 | Edwards | Robert Turney |
 | Ensemble | Cecilia Lenihan |

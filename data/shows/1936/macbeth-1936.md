@@ -44,13 +44,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "The Duchess"
-      performer: "Alma Dickson"
-      person_id: "3923"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Siward"
       performer: "Archie Savage"
       person_id: "6482"
@@ -459,7 +452,6 @@ No pre-Broadway engagement recorded.
 | Second Witch | Josephine Williams |
 | Seton | Larri Lauria |
 | Siward | Archie Savage |
-| The Duchess | Alma Dickson |
 | The Nurse | Virginia Girvin |
 | The Priest | Al Watts |
 | Third Witch | Zola King |

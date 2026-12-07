@@ -164,13 +164,6 @@ people:
       end: null
       note: null
     - character: "Singing Ensemble"
-      performer: "John Dorrin"
-      person_id: "57294"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Singing Ensemble"
       performer: "Judith Hastings"
       person_id: "60700"
       billing: null
@@ -247,13 +240,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Singing Ensemble"
-      performer: "Ralph Vucci"
-      person_id: "91213"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Tracy Clark"
       performer: "Richard France"
       person_id: "92728"
@@ -313,13 +299,6 @@ people:
     - character: "Al Manheim"
       performer: "Robert Alda"
       person_id: "93680"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Bernice Massi"
-      person_id: "9755"
       billing: null
       start: null
       end: null
@@ -872,18 +851,15 @@ No pre-Broadway engagement recorded.
 | Sidney Fineman | Arny Freeman |
 | Singing Ensemble | Darrell J Askey |
 | Singing Ensemble | Jamie Simmons |
-| Singing Ensemble | John Dorrin |
 | Singing Ensemble | Judith Hastings |
 | Singing Ensemble | Judy Hastings |
 | Singing Ensemble | Lillian Bozinoff |
 | Singing Ensemble | Natalie Costa |
-| Singing Ensemble | Ralph Vucci |
 | Singing Ensemble | Richard Terry |
 | Technical Advisor | Bob Maxwell |
 | Tracy Clark | Grant Lashley |
 | Tracy Clark | Richard France |
 | Unnamed role | Paula Stewart |
-| Unnamed role | Bernice Massi |
 | Unnamed role | Paul Anka |
 
 Roles are alphabetical; the source does not preserve billing order.

@@ -44,20 +44,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Judy's Friend"
-      performer: "Bonnie West"
-      person_id: "12454"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Claire Gunderman"
-      person_id: "18352"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Chief of Oblivia"
       performer: "Clayton Coots"
       person_id: "18927"
@@ -65,44 +51,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Weird One"
-      performer: "Doris Lorenz"
-      person_id: "24715"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Rumple"
       performer: "Eddie Foy Jr."
       person_id: "26731"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Reporter"
-      performer: "Eddie Weston"
-      person_id: "26832"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Weird One"
-      performer: "Elliott Gould"
-      person_id: "30074"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Weird One"
-      performer: "Gail Kuhr"
-      person_id: "37525"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "The Dissenter"
-      performer: "George Martin"
-      person_id: "39096"
       billing: null
       start: null
       end: null
@@ -142,30 +93,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Lt. Mallory"
-      performer: "Ken Harvey"
-      person_id: "63162"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble"
       performer: "Larry Howard"
       person_id: "64724"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Larry Stevens"
-      person_id: "64807"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Girl on a Bench"
-      performer: "Lila Popper"
-      person_id: "67207"
       billing: null
       start: null
       end: null
@@ -184,13 +114,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Weird One"
-      performer: "Patricia White"
-      person_id: "87126"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble"
       performer: "Roy Palmer"
       person_id: "96596"
@@ -198,37 +121,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Judy's Friend"
-      performer: "Sally Wile"
-      person_id: "98001"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Sari Clymas"
-      person_id: "98836"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Nelson Crandal"
       performer: "Stephen Douglass"
       person_id: "101249"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Weird One"
-      performer: "William Milié"
-      person_id: "111185"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "J.B. Conway"
-      performer: "Milo Boulton"
-      person_id: "80032"
       billing: null
       start: null
       end: null
@@ -595,12 +490,9 @@ No pre-Broadway engagement recorded.
 | Chief of Oblivia | Clayton Coots |
 | Dr. Wellington Winslow | Jerome Cowan |
 | Ensemble | Bill Carter |
-| Ensemble | Claire Gunderman |
 | Ensemble | Janyce Wagner |
 | Ensemble | Larry Howard |
-| Ensemble | Larry Stevens |
 | Ensemble | Roy Palmer |
-| Ensemble | Sari Clymas |
 | Ensemble; Girl on a Bench; Weird One | Doris Lorenz |
 | Ensemble; Girl on a Bench; Weird One | Lila Popper |
 | Ensemble; He Who Gets Slapped; Photographer; Weird One | Elliott Gould |
@@ -616,23 +508,11 @@ No pre-Broadway engagement recorded.
 | Ensemble; Weird One | William Milié |
 | Ensemble; Weird One | Gail Kuhr |
 | Ginny | Ginny Perlowin |
-| Girl on a Bench | Lila Popper |
 | J. B. Conway | Milo Boulton |
-| J.B. Conway | Milo Boulton |
 | Judy Marlowe | Lois O'Brien |
-| Judy's Friend | Bonnie West |
-| Judy's Friend | Sally Wile |
 | Kate Drew | Gretchen Wyler |
-| Lt. Mallory | Ken Harvey |
 | Nelson Crandal | Stephen Douglass |
-| Reporter | Eddie Weston |
 | Rumple | Eddie Foy Jr. |
-| The Dissenter | George Martin |
-| Weird One | William Milié |
-| Weird One | Doris Lorenz |
-| Weird One | Elliott Gould |
-| Weird One | Gail Kuhr |
-| Weird One | Patricia White |
 
 Roles are alphabetical; the source does not preserve billing order.
 

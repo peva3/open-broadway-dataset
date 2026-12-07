@@ -156,13 +156,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "First Policeman"
-      performer: "Jim Oyster"
-      person_id: "55533"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Little Man"
       performer: "Lamont Washington"
       person_id: "64541"
@@ -447,7 +440,6 @@ No pre-Broadway engagement recorded.
 | Cowboy | George Gatlin |
 | Duke Custis | Billy Dee Williams |
 | Father Christmas | Wardell Saunders |
-| First Policeman | Jim Oyster |
 | First Policeman; Old Man | Jim Oyster |
 | Foxy | Clebert Ford |
 | Girl | Cicely Tyson |

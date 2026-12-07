@@ -44,13 +44,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Second Gothic Soldier"
-      performer: "Dolph Sweet"
-      person_id: "23848"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Other Gothic Soldiers"
       performer: "Drew Elliot"
       person_id: "25816"
@@ -500,7 +493,6 @@ No pre-Broadway engagement recorded.
 | Rea | Suzanne Osborne |
 | Rea | Marcia Stillman |
 | Romulus | Cyril Ritchard |
-| Second Gothic Soldier | Dolph Sweet |
 | Theodoric | Edwin Sherin |
 | Titus | James Olson |
 | Tullius | William LeMassena |

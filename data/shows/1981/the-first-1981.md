@@ -30,27 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Dodger Coach"
-      performer: "Bill Buell"
-      person_id: "11058"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Passenger"
-      performer: "Bob Morrisey"
-      person_id: "12099"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Fan"
-      performer: "Boncellia Lewis"
-      person_id: "12372"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Cool Minnie Edwards"
       performer: "Clent Bowers"
       person_id: "18983"
@@ -100,13 +79,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Huey/Sheriff"
-      performer: "Jack Hallett"
-      person_id: "50301"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Performer"
       performer: "Jacqueline Lowe"
       person_id: "50969"
@@ -114,44 +86,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Passenger"
-      performer: "Janet Hubert"
-      person_id: "52880"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Girl"
-      performer: "Kim Criswell"
-      person_id: "63786"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Rachel Isum"
       performer: "Lonette McKee"
       person_id: "68471"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Junkyard Jones"
-      performer: "Luther Fontaine"
-      person_id: "70248"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Girl at the Bar"
-      performer: "Margaret Lamée"
-      person_id: "72509"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Bucky"
-      performer: "Michael Edward Stevens"
-      person_id: "78625"
       billing: null
       start: null
       end: null
@@ -177,13 +114,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Sorrentino/Umpire/Trainer"
-      performer: "Paul Forrest"
-      person_id: "87608"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Clyde Sukeforth"
       performer: "Ray Gill"
       person_id: "91518"
@@ -198,20 +128,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Cuban Reporter"
-      performer: "Rodney Saulsberry"
-      person_id: "95319"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Passenger"
-      performer: "Sam Stoneburner"
-      person_id: "98210"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Dodger Fan"
       performer: "Stephen Crain"
       person_id: "101232"
@@ -219,23 +135,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Equipment Manager"
-      performer: "Steven Bland"
-      person_id: "101625"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Swanee Rivers"
       performer: "Steven Boockvor"
       person_id: "101628"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Pittsburgh Pirate"
-      performer: "Thomas Griffith"
-      person_id: "104496"
       billing: null
       start: null
       end: null
@@ -1015,47 +917,33 @@ No pre-Broadway engagement recorded.
 | Brian Waterhouse; Dodger Coach; Frog | Bill Buell |
 | Brooklyn Eagle Photographer; Dodger Rookie; Passenger; Pittsburgh Pirate | Thomas Griffith |
 | Brooklyn Trainer; Eddie Stanky; Passenger; Pittsburgh Pirate; Reds Fan | Stephen Crain |
-| Bucky | Michael Edward Stevens |
 | Bucky; Catcher; Fan; Minister; Redcap | Michael Edward Stevens |
 | Casey Higgins | Court Miller |
 | Clyde Sukeforth | Ray Gill |
 | Cool Minnie | Clent Bowers |
 | Cool Minnie Edwards | Clent Bowers |
-| Cuban Reporter | Rodney Saulsberry |
 | Cuban Reporter; Fan; Jo-Jo; Minister; Passenger | Rodney Saulsberry |
-| Dodger Coach | Bill Buell |
 | Dodger Coach; Huey; Philadelphia Reporter; Sheriff | Jack Hallett |
 | Dodger Fan | Stephen Crain |
 | Dodger Fan | Tom Griffith |
 | Dr. Johnson; Junkyard Jones | Luther Fontaine |
-| Equipment Manager | Steven Bland |
 | Eunice | Patricia Drylie |
-| Fan | Boncellia Lewis |
 | Fan; Opal; Passenger | Janet Hubert |
 | Fan; Passenger; Ruby | Boncellia Lewis |
-| Girl | Kim Criswell |
-| Girl at the Bar | Margaret Lamée |
 | Hatrack Harris | D Peter Samuel |
-| Huey/Sheriff | Jack Hallett |
 | Jackie Robinson | David Alan Grier |
 | Jimmy Powers; Passenger; Reds Fan | Sam Stoneburner |
-| Junkyard Jones | Luther Fontaine |
 | Leo Durocher | Trey Wilson |
 | Minister; Softball | Paul Cook'Tartt |
 | Noonan | George D Wallace |
 | Noonan | George Wallace |
-| Passenger | Bob Morrisey |
-| Passenger | Janet Hubert |
-| Passenger | Sam Stoneburner |
 | Passenger; Pee Wee Reese; Soldier | Bob Morrisey |
 | Performer | Jacqueline Lowe |
 | Performer | Neal Ben Ari |
 | Philadelphia Reporter; Sorrentino; Trainer; Umpire | Paul Forrest |
-| Pittsburgh Pirate | Thomas Griffith |
 | Rachel Isum | Lonette McKee |
 | Red Barber | Red Barber |
 | Softball | Paul Cook Tartt |
-| Sorrentino/Umpire/Trainer | Paul Forrest |
 | Swanee Rivers | Steven Boockvor |
 
 Roles are alphabetical; the source does not preserve billing order.

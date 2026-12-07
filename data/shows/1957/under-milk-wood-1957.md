@@ -30,51 +30,9 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Mog Edwards"
-      performer: "Alastair Duncan"
-      person_id: "1979"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Mrs. Ogmore-Pritchard"
       performer: "Audrey Ridgwell"
       person_id: "7643"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Mrs. Cherry Owen"
-      performer: "Buddug Mair Powell"
-      person_id: "13402"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Little Boy Waldo"
-      performer: "Carson Woods"
-      person_id: "15189"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Fourth Neighbor"
-      performer: "Catherine Dolan"
-      person_id: "15358"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Organ Morgan"
-      performer: "Charles Tyner"
-      person_id: "17068"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Mrs. Dai Bread One"
-      performer: "Christine Thomas"
-      person_id: "17980"
       billing: null
       start: null
       end: null
@@ -86,23 +44,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Jack Black"
-      performer: "Donald Ewer"
-      person_id: "24235"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Onlooker"
       performer: "Donald Houston"
       person_id: "24276"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Nogood Boyo"
-      performer: "Donald Moffat"
-      person_id: "24336"
       billing: null
       start: null
       end: null
@@ -121,27 +65,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Butcher Benyon"
-      performer: "Guy Spaull"
-      person_id: "42378"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "One of Mr. Waldo's"
-      performer: "Ina Beth Cummins"
-      person_id: "48197"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Mrs. Willy Nilly"
-      performer: "Joan Newell"
-      person_id: "55993"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Child"
       performer: "Katharine Dunfee"
       person_id: "62159"
@@ -156,44 +79,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Mary Ann Sailors"
-      performer: "Muriel Ault"
-      person_id: "82891"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Myfawny Price"
       performer: "Olive Dunbar"
       person_id: "85849"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Lily Smalls"
-      performer: "Patricia Devon"
-      person_id: "86966"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Mrs. Pugh"
-      performer: "Pauline Flanagan"
-      person_id: "88248"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Second Woman"
-      performer: "Peggy Turnley"
-      person_id: "88709"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "First Drowned"
-      performer: "Pirie MacDonald"
-      person_id: "90235"
       billing: null
       start: null
       end: null
@@ -212,20 +100,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Second Drowned"
-      performer: "Richard Longman"
-      person_id: "92928"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Jackie with the Sniff"
-      performer: "Suzanne Shell"
-      person_id: "102385"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Maggy Richards"
       performer: "Toby Stevens"
       person_id: "105200"
@@ -233,23 +107,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Mr. Pritchard"
-      performer: "Tom Clancy"
-      person_id: "105333"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Nasty Humphrey"
       performer: "Tony Atkins"
       person_id: "105836"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Willy Nilly"
-      performer: "Walter Thomson"
-      person_id: "109332"
       billing: null
       start: null
       end: null
@@ -605,7 +465,6 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Bessie Bighead; Mrs. Cherry Owen; Second Neighbor | Buddug Mair Powell |
 | Billy Swansea; Little Boy Waldo | Carson Woods |
-| Butcher Benyon | Guy Spaull |
 | Butcher Benyon; Mr. Waldo | Guy Spaull |
 | Captain Cat | Francis Compton |
 | Cherry Owen; Dai Bread; Fisherman; Mr. Pritchard | Tom Clancy |
@@ -613,50 +472,31 @@ No pre-Broadway engagement recorded.
 | Child; Our Sal | KC Ligon |
 | Evans the Death; Organ Morgan; Third Drowned | Charles Tyner |
 | Fifth Drowned; Fisherman; Jack Black; P.C. Atilla Rees | Donald Ewer |
-| First Drowned | Pirie MacDonald |
 | First Drowned; Sinbad Sailors | Pirie MacDonald |
 | First Neighbor; Mrs. Benyon; Mrs. Willy Nilly | Joan Newell |
 | First Woman; Lily Smalls | Patricia Devon |
 | Fourth Drowned; Willy Nilly | Walter Thomson |
-| Fourth Neighbor | Catherine Dolan |
 | Fourth Neighbor; Mrs. Dai Bread Two; Rosie Probert | Catherine Dolan |
 | Gossamer Benyon | Lisa Daniels |
 | Gwenny; One of Mr. Waldo's | Ina Beth Cummins |
-| Jack Black | Donald Ewer |
-| Jackie with the Sniff | Suzanne Shell |
 | Jackie with the Sniff; Matti Richards | Suzanne Shell |
-| Lily Smalls | Patricia Devon |
-| Little Boy Waldo | Carson Woods |
 | Lord Cut-Glass; Mog Edwards; The Guide Book; Utah Watkins | Alastair Duncan |
 | Mae Rose Cottage | Dorothy Rice |
 | Maggy Richards | Toby Stevens |
-| Mary Ann Sailors | Muriel Ault |
 | Mary Ann Sailors; Mrs. Utah Watkins; Third Woman; Waldo's Mother | Muriel Ault |
 | Matti's Mother; Second Woman | Peggy Turnley |
-| Mog Edwards | Alastair Duncan |
 | Mr. Ogmore; Nogood Boyo | Donald Moffat |
-| Mr. Pritchard | Tom Clancy |
-| Mrs. Cherry Owen | Buddug Mair Powell |
-| Mrs. Dai Bread One | Christine Thomas |
 | Mrs. Dai Bread One; Mrs. Organ Morgan; Waldo's Wife | Christine Thomas |
 | Mrs. Ogmore-Pritchard | Audrey Ridgewell |
 | Mrs. Ogmore-Pritchard | Audrey Ridgwell |
-| Mrs. Pugh | Pauline Flanagan |
 | Mrs. Pugh; Third Neighbor | Pauline Flanagan |
-| Mrs. Willy Nilly | Joan Newell |
 | Myfawny Price | Olive Dunbar |
 | Nasty Humphrey | Tony Atkins |
-| Nogood Boyo | Donald Moffat |
 | Ocky Milkman; Second Drowned; Mr. Pugh | Richard Longman |
-| One of Mr. Waldo's | Ina Beth Cummins |
 | Onlooker | Donald Houston |
-| Organ Morgan | Charles Tyner |
 | Polly Garter | Diana Maddox |
 | Rev. Eli Jenkins | Powys Thomas |
 | Ricky Rees | Raymond McHugh |
-| Second Drowned | Richard Longman |
-| Second Woman | Peggy Turnley |
-| Willy Nilly | Walter Thomson |
 
 Roles are alphabetical; the source does not preserve billing order.
 

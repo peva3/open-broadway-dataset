@@ -95,13 +95,6 @@ people:
       end: null
       note: null
     - character: "Ensemble/Other Roles"
-      performer: "Florence Dunlap"
-      person_id: "34015"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
       performer: "Ginee Richardson"
       person_id: "40610"
       billing: null
@@ -172,13 +165,6 @@ people:
       end: null
       note: null
     - character: "Ensemble/Other Roles"
-      performer: "Johnny Stearns"
-      person_id: "58974"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
       performer: "Julie Jefferson"
       person_id: "61197"
       billing: null
@@ -227,13 +213,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Dancing Ensemble"
-      performer: "Lou Wills Jr."
-      person_id: "68952"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble/Other Roles"
       performer: "Lynn Alden"
       person_id: "70401"
@@ -244,13 +223,6 @@ people:
     - character: "Venus"
       performer: "Mary Martin"
       person_id: "76066"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Singing Ensemble"
-      performer: "Matthew Farrar"
-      person_id: "76687"
       billing: null
       start: null
       end: null
@@ -318,20 +290,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Store Manager"
-      performer: "Sam Bonnell"
-      person_id: "98037"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Sono Osato"
-      person_id: "100576"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Taxi Black"
       performer: "Teddy Hart"
       person_id: "103339"
@@ -356,13 +314,6 @@ people:
     - character: "Ensemble/Other Roles"
       performer: "William Weber"
       person_id: "111691"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Zachary A Charles"
-      person_id: "112466"
       billing: null
       start: null
       end: null
@@ -863,7 +814,6 @@ No pre-Broadway engagement recorded.
 | Dancing Ensemble | Kevin Smith |
 | Dancing Ensemble | Kirsten Valbor |
 | Dancing Ensemble | Lavina Nielsen |
-| Dancing Ensemble | Lou Wills Jr. |
 | Dancing Ensemble | Nelle Fisher |
 | Dancing Ensemble | Parker Wilson |
 | Dancing Ensemble | Patricia Schaeffer |
@@ -872,13 +822,10 @@ No pre-Broadway engagement recorded.
 | Dancing Ensemble | Ruth Harte |
 | Dancing Ensemble | William Garrett |
 | Dr. Rook | Johnny Stearns |
-| Ensemble/Other Roles | Sono Osato |
 | Ensemble/Other Roles | Betty Spain |
 | Ensemble/Other Roles | Willa Rollins |
 | Ensemble/Other Roles | William Weber |
-| Ensemble/Other Roles | Zachary A Charles |
 | Ensemble/Other Roles | Carle Erbele |
-| Ensemble/Other Roles | Florence Dunlap |
 | Ensemble/Other Roles | Ginee Richardson |
 | Ensemble/Other Roles | Harold J Stone |
 | Ensemble/Other Roles | "i" Harry Clark |
@@ -886,7 +833,6 @@ No pre-Broadway engagement recorded.
 | Ensemble/Other Roles | Jean Houloose |
 | Ensemble/Other Roles | Jeffrey Warren |
 | Ensemble/Other Roles | Jinx Heffelfinger |
-| Ensemble/Other Roles | Johnny Stearns |
 | Ensemble/Other Roles | Julie Jefferson |
 | Ensemble/Other Roles | Kevin Smith |
 | Ensemble/Other Roles | Lavina Nielsen |
@@ -913,11 +859,9 @@ No pre-Broadway engagement recorded.
 | Singing Ensemble | Julie Jefferson |
 | Singing Ensemble | Arthur Davies |
 | Singing Ensemble | Lynn Alden |
-| Singing Ensemble | Matthew Farrar |
 | Singing Ensemble | Beatrice Hudson |
 | Singing Ensemble | Rose Marie Elliot |
 | Stanley | Harry Clark |
-| Store Manager | Sam Bonnell |
 | Taxi Black | Teddy Hart |
 | Unnamed role | Jack Mann |
 | Unnamed role | Arthur Davies |

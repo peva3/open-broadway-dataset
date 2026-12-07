@@ -58,23 +58,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "A Speaker"
-      performer: "Edwin Philips"
-      person_id: "28561"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Marie"
       performer: "Ethel Everett"
       person_id: "32018"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Stretcher Bearer"
-      performer: "Floyd Curtis"
-      person_id: "34385"
       billing: null
       start: null
       end: null
@@ -187,13 +173,6 @@ people:
     - character: "Anna Roosevelt"
       performer: "Roni Dengel"
       person_id: "95837"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Senator Walsh"
-      performer: "Vincent Dowling"
-      person_id: "107414"
       billing: null
       start: null
       end: null
@@ -707,7 +686,6 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| A Speaker | Edwin Philips |
 | A Speaker; Stretcher Bearer | Edwin Philips |
 | Anna Roosevelt | Joanna Brown |
 | Anna Roosevelt | Roni Dengel |
@@ -732,9 +710,7 @@ No pre-Broadway engagement recorded.
 | Mr. Lassiter | Richard Robbins |
 | Mrs. Sara Delano Roosevelt | Anne Seymour |
 | Policeman; Stretcher Bearer | Floyd Curtis |
-| Senator Walsh | Vincent Dowling |
 | Senator Walsh; Stretcher Bearer | Vincent Dowling |
-| Stretcher Bearer | Floyd Curtis |
 
 Roles are alphabetical; the source does not preserve billing order.
 

@@ -93,13 +93,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Unnamed role"
-      performer: "Jean François Calvé"
-      person_id: "53825"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Joseph"
       performer: "Jean Louis Barrault"
       person_id: "53829"
@@ -316,7 +309,6 @@ No pre-Broadway engagement recorded.
 | Leni | Madeleine Renaud |
 | Madame Grubach | Simone Matil |
 | Mademoiselle Burstner | Anne Carrère |
-| Unnamed role | Jean François Calvé |
 | Wilhelm | Jean Claude Michel |
 
 Roles are alphabetical; the source does not preserve billing order.

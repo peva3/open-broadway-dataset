@@ -177,13 +177,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Policeman"
-      performer: "Howard Wendell"
-      person_id: "47563"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Janette"
       performer: "Iva Withers"
       person_id: "49087"
@@ -769,7 +762,6 @@ No pre-Broadway engagement recorded.
 | Janette | Nanette Fabray |
 | Marius Frigo | Melville Cooper |
 | Paul Dumont | Stephen Douglass |
-| Policeman | Howard Wendell |
 | Policeman; Sales Manager | Howard Wendell |
 | Poupette | Helen Gallagher |
 | Ricky | Harold Lang |

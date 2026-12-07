@@ -277,13 +277,6 @@ people:
       end: null
       note: null
     - character: "Unnamed role"
-      performer: "Walter Charles"
-      person_id: "108975"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
       performer: "Keene Curtis"
       person_id: "62943"
       billing: null
@@ -342,13 +335,6 @@ people:
     - character: "Unnamed role"
       performer: "Peter Reardon"
       person_id: "89395"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Jennifer Smith"
-      person_id: "54606"
       billing: null
       start: null
       end: null
@@ -2560,13 +2546,11 @@ No pre-Broadway engagement recorded.
 | Tabarro | Mark Waldrop |
 | Unnamed role | Steve Arlen |
 | Unnamed role | Van Johnson |
-| Unnamed role | Walter Charles |
 | Unnamed role | Bill Burns |
 | Unnamed role | Darcy Pulliam |
 | Unnamed role | David Jackson |
 | Unnamed role | Jack Davison |
 | Unnamed role | Jamie Ross |
-| Unnamed role | Jennifer Smith |
 | Unnamed role | Juliette Kurth |
 | Unnamed role | Keene Curtis |
 | Unnamed role | Keith Michell |

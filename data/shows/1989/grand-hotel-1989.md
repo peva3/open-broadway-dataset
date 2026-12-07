@@ -129,13 +129,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Trudie"
-      performer: "Jennifer Lee Andrews"
-      person_id: "54561"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Colonel Doctor Otternschlag"
       performer: "John Wylie"
       person_id: "58867"
@@ -153,13 +146,6 @@ people:
     - character: "Madame Peepee"
       performer: "Kathi Moss"
       person_id: "62425"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Keith Crowningshield"
-      person_id: "62971"
       billing: null
       start: null
       end: null
@@ -255,13 +241,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Other Roles"
-      performer: "Suzanne Henderson"
-      person_id: "102342"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "General Director Preysing, Saxonia Mills"
       performer: "Timothy Jerome"
       person_id: "105071"
@@ -272,13 +251,6 @@ people:
     - character: "Gunther Gustafsson"
       performer: "Walter Willison"
       person_id: "109369"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "The Detective"
-      performer: "William Ryall"
-      person_id: "111426"
       billing: null
       start: null
       end: null
@@ -300,13 +272,6 @@ people:
     - character: "Hildegarde Bratts; Trudie"
       performer: "Jennifer Lee Andrews"
       person_id: "54561"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Walter Willison"
-      person_id: "109369"
       billing: null
       start: null
       end: null
@@ -384,13 +349,6 @@ people:
     - character: "Unnamed role"
       performer: "Austin Pendleton"
       person_id: "7797"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Lynnette Perry"
-      person_id: "70523"
       billing: null
       start: null
       end: null
@@ -2332,7 +2290,6 @@ No pre-Broadway engagement recorded.
 | Madame Peepee | Kathi Moss |
 | One of The Jimmys | Danny Strayhorn |
 | One of The Jimmys | David Jackson |
-| Other Roles | Suzanne Henderson |
 | Otto Kringelein | Michael Jeter |
 | Performer | Glenn Turner |
 | Performer | Michael DeVries |
@@ -2344,19 +2301,14 @@ No pre-Broadway engagement recorded.
 | Sigfriede Holzhiem; The Hotel Courtesan | Suzanne Henderson |
 | The Chauffeur | Ben George |
 | The Countess | Yvonne Marceau |
-| The Detective | William Ryall |
 | The Doorman | Charles Mandracchia |
 | The Gigolo | Pierre Dulaine |
 | The Jimmys | Danny Strayhorn |
-| Trudie | Jennifer Lee Andrews |
-| Unnamed role | Walter Willison |
 | Unnamed role | Zina Bethune |
 | Unnamed role | Brent Barrett |
 | Unnamed role | Carlos Lopez |
 | Unnamed role | Chip Zien |
 | Unnamed role | Gregory North |
-| Unnamed role | Keith Crowningshield |
-| Unnamed role | Lynnette Perry |
 | Unnamed role | Meg Tolin |
 | Unnamed role | Austin Pendleton |
 | Unnamed role | Merwin Goldsmith |

@@ -72,13 +72,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Performer"
-      performer: "Keira Knightley"
-      person_id: "62952"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Suzanne"
       performer: "Mary Wiseman"
       person_id: "76345"
@@ -607,7 +600,6 @@ No pre-Broadway engagement recorded.
 | Madame Raquin | Judith Light |
 | Michaud | David Patrick Kelly |
 | Monsieur Grivet | Jeff Still |
-| Performer | Keira Knightley |
 | Superintendent Michaud | David Patrick Kelly |
 | Suzanne | Mary Wiseman |
 | Thérèse Raquin | Keira Knightley |

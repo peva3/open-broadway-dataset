@@ -73,13 +73,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Mrs. Duncan"
-      performer: "Carolyn Nolte"
-      person_id: "15050"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Will Vodery Singer"
       performer: "Charles Lawrence"
       person_id: "16627"
@@ -136,13 +129,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "\"Strike Me Pink\" Performer"
-      performer: "Dorothy Dare"
-      person_id: "24988"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Show Girl"
       performer: "Dorothy Dodge"
       person_id: "25025"
@@ -153,13 +139,6 @@ people:
     - character: "Concert Singer"
       performer: "Earl Mason"
       person_id: "26411"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "\"An Old Hollywood Custom\" Performer"
-      performer: "Eddie Garr"
-      person_id: "26735"
       billing: null
       start: null
       end: null
@@ -262,13 +241,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "\"An Old Hollywood Custom\" Performer"
-      performer: "Hope Williams"
-      person_id: "47259"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Concert Singer"
       performer: "Jack Harcourt"
       person_id: "50307"
@@ -297,13 +269,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Butler in \"Design for Loving\""
-      performer: "James Brown"
-      person_id: "51259"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Dancer"
       performer: "Jean Ryan"
       person_id: "53735"
@@ -311,30 +276,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Dancer"
-      performer: "Jewel Morse"
-      person_id: "55344"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Professor"
-      performer: "Jimmy Durante"
-      person_id: "55655"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Boy"
       performer: "Jimmy Ryan"
       person_id: "55698"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Pat"
-      performer: "Johnny Downs"
-      person_id: "58926"
       billing: null
       start: null
       end: null
@@ -395,13 +339,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "\"Dinner at Ten\" Performer"
-      performer: "Lupe Velez"
-      person_id: "70228"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Show Girl"
       performer: "Mabel Ellis"
       person_id: "70983"
@@ -444,13 +381,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "\"Strike Me Pink\" Performer"
-      performer: "Mary Joan Martin"
-      person_id: "75927"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Concert Singer"
       performer: "Mary Moore"
       person_id: "76126"
@@ -461,20 +391,6 @@ people:
     - character: "\"Strike Me Pink\" Performer"
       performer: "Matthew Vodnoy"
       person_id: "76786"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Conductor"
-      performer: "Milton Watson"
-      person_id: "80158"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "\"Strike Me Pink\" Performer"
-      performer: "Norma Butler"
-      person_id: "85272"
       billing: null
       start: null
       end: null
@@ -496,13 +412,6 @@ people:
     - character: "Show Girl"
       performer: "Peggy Fish"
       person_id: "88552"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dancer"
-      performer: "Peggy Gallimore"
-      person_id: "88562"
       billing: null
       start: null
       end: null
@@ -531,13 +440,6 @@ people:
     - character: "Dancer"
       performer: "Rosalie McCallion"
       person_id: "95954"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Husband in \"Ultra Modern\""
-      performer: "Roy Atwell"
-      person_id: "96482"
       billing: null
       start: null
       end: null
@@ -573,13 +475,6 @@ people:
     - character: "Dancer"
       performer: "Vicky Belling"
       person_id: "107118"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Professor's Secretary"
-      performer: "Wilma Cox"
-      person_id: "111840"
       billing: null
       start: null
       end: null
@@ -920,9 +815,6 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| "An Old Hollywood Custom" Performer | Eddie Garr |
-| "An Old Hollywood Custom" Performer | Hope Williams |
-| "Dinner at Ten" Performer | Lupe Velez |
 | "Home to Harlem" Performer | George Dewey Washington |
 | "I Hate to Think..." Dancer | Hal Le Roy |
 | "I Hate to Think..." Dancer | Aber Twins |
@@ -931,10 +823,7 @@ No pre-Broadway engagement recorded.
 | "Restless" Dancer | Alex Fisher |
 | "Restless" Dancer | Ruth Harrison |
 | "Strike Me Pink" Dancer | Barbara MacDonald |
-| "Strike Me Pink" Performer | Dorothy Dare |
-| "Strike Me Pink" Performer | Mary Joan Martin |
 | "Strike Me Pink" Performer | Matthew Vodnoy |
-| "Strike Me Pink" Performer | Norma Butler |
 | "Strike Me Pink" Performer; Dancer | Jewel Morse |
 | "Strike Me Pink" Performer; Dancer | Mary Joan Martin |
 | "Strike Me Pink" Performer; Dancer | Norma Butler |
@@ -953,7 +842,6 @@ No pre-Broadway engagement recorded.
 | Boy | Jack Moore |
 | Boy | Jack Ross |
 | Boy | Jimmy Ryan |
-| Butler in "Design for Loving" | James Brown |
 | Butler in "Design for Loving"; Will Vodery Singer | James Brown |
 | Butler in "The Trip"; Ernest; Husband in "Ultra Modern"; "An Old Hollywood Custom" Performer | Roy Atwell |
 | Concert Singer | David Johns |
@@ -964,7 +852,6 @@ No pre-Broadway engagement recorded.
 | Concert Singer | Mary Moore |
 | Concert Singer | Olaf Olson |
 | Concert Singer | Roberta West |
-| Conductor | Milton Watson |
 | Dancer | Betty Lee |
 | Dancer | Vicky Belling |
 | Dancer | Charlotte Joslin |
@@ -976,7 +863,6 @@ No pre-Broadway engagement recorded.
 | Dancer | Helane Brown |
 | Dancer | Jackie Sherman |
 | Dancer | Jean Ryan |
-| Dancer | Jewel Morse |
 | Dancer | June McNulty |
 | Dancer | Leoda Knapp |
 | Dancer | Leslie Laurence |
@@ -987,22 +873,16 @@ No pre-Broadway engagement recorded.
 | Dancer | Mary Ann |
 | Dancer | Barbara Caswell |
 | Dancer | Pearl Harris |
-| Dancer | Peggy Gallimore |
 | Dancer | Phyllis Lynd |
 | Dancer | Rosalie McCallion |
 | Dancer | Ruth Grady |
 | Gilda; Mrs. Laura Thomas; Wife in "Ultra Modern"; "An Old Hollywood Custom" Performer; "Dinner at Ten" Performer; "Hollywood, Park Avenue and Broadway" Performer | Hope Williams |
 | Hawker; Leo; "An Old Hollywood Custom" Performer; Man | Eddie Garr |
 | Husband in "External Triangle"; Mr. Duncan; Otto; Professor; "A Bit of Temperment" Performer; "An Old Hollywood Custom" Performer; "Dinner at Ten" Performer; "Hollywood, Park Avenue and Broadway" Performer; "On Any Street" Performer; "Ooh, I'm Thinking" Performer | Jimmy Durante |
-| Husband in "Ultra Modern" | Roy Atwell |
 | Jerry; Wife in "External Triangle"; "A Bit of Temperment" Performer; "An Old Hollywood Custom" Performer; "Dinner at Ten" Performer; "Hollywood, Park Avenue and Broadway" Performer; "Love and Rhythm" Performer; "Ooh, I'm Thinking" Performer; Woman | Lupe Velez |
 | Maid; Nurse; Professor's Secretary | Wilma Cox |
-| Mrs. Duncan | Carolyn Nolte |
 | Mrs. Duncan; "Let's Call It a Day" Performer; "Restless" Performer | Carolyn Nolte |
-| Pat | Johnny Downs |
 | Pat; The Duncans' Son; "I Hate to Think..." Performer; "Strike Me Pink" Performer | Johnny Downs |
-| Professor | Jimmy Durante |
-| Professor's Secretary | Wilma Cox |
 | Show Girl | Claiborne Arms |
 | Show Girl | Dorothy Dodge |
 | Show Girl | Geraldine Dvorak |

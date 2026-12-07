@@ -93,13 +93,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Louis"
-      performer: "Cullen Clewis"
-      person_id: "20089"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble"
       performer: "Don DeFrancis"
       person_id: "23944"
@@ -136,13 +129,6 @@ people:
       end: null
       note: null
     - character: "Ensemble"
-      performer: "Erma Chase"
-      person_id: "31408"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
       performer: "Eugene Gnotow"
       person_id: "32359"
       billing: null
@@ -173,13 +159,6 @@ people:
     - character: "Ensemble"
       performer: "George Crouth"
       person_id: "38556"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Jules"
-      performer: "Gerald Moore"
-      person_id: "39916"
       billing: null
       start: null
       end: null
@@ -348,13 +327,6 @@ people:
     - character: "Ensemble"
       performer: "Rita Crane"
       person_id: "93460"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Ruth Matlock"
-      person_id: "97305"
       billing: null
       start: null
       end: null
@@ -667,7 +639,6 @@ No pre-Broadway engagement recorded.
 | Ensemble | Elizabeth Ussher |
 | Ensemble | Elva Trede |
 | Ensemble | Emil Coti |
-| Ensemble | Erma Chase |
 | Ensemble | Eugene Gnotow |
 | Ensemble | Alice Francis |
 | Ensemble | Filemo Lavaly |
@@ -694,12 +665,9 @@ No pre-Broadway engagement recorded.
 | Ensemble | Nancy Trevelyn |
 | Ensemble | Regina Beck |
 | Ensemble | Rita Crane |
-| Ensemble | Ruth Matlock |
-| Jules | Gerald Moore |
 | Jules; Ensemble | Gerald Moore |
 | Leontine Pantard | Stella Mayhew |
 | Lisette; Ensemble | Ruth Matlock |
-| Louis | Cullen Clewis |
 | Louis; Ensemble | Cullen Clewis |
 | Mammy Dinah | Mercedes Gilbert |
 | Marie; Ensemble | Erma Chase |

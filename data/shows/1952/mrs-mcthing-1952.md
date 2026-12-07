@@ -37,13 +37,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Boy"
-      performer: "Brandon de+Wilde"
-      person_id: "12679"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Crone"
       performer: "Elsa Freed"
       person_id: "30237"
@@ -440,7 +433,6 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| Boy | Brandon de+Wilde |
 | Boy; Howay | Brandon de+Wilde |
 | Carrie | Mary Michael |
 | Chef | Iggie Wolfington |

@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Marjorie May"
-      performer: "Alicia Sable"
-      person_id: "3540"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Tessie Tura"
       performer: "Alison Fraser"
       person_id: "3592"
@@ -51,44 +44,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Boy Scout"
-      performer: "Andy Richardson"
-      person_id: "4897"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Betsy Ann"
-      performer: "Beckley Andrews"
-      person_id: "8970"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Bougeron-Cochon"
-      performer: "Bill Bateman"
-      person_id: "11036"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Cigar"
-      performer: "Bill Raymond"
-      person_id: "11247"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Herbie"
       performer: "Boyd Gaines"
       person_id: "12539"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Phil"
-      performer: "Brian Reddy"
-      person_id: "12936"
       billing: null
       start: null
       end: null
@@ -114,41 +72,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Waitress"
-      performer: "Jessica Rush"
-      person_id: "55201"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Uncle Jocko"
-      performer: "Jim Bracchitta"
-      person_id: "55445"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Kansas"
-      performer: "John James Scacchetti"
-      person_id: "57831"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Balloon Girl"
-      performer: "Katie Micha"
-      person_id: "62770"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Vladimir"
-      performer: "Kyrian Friedenberg"
-      person_id: "64294"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Louise"
       performer: "Laura Benanti"
       person_id: "64856"
@@ -159,13 +82,6 @@ people:
     - character: "Dainty June"
       performer: "Leigh Ann Larkin"
       person_id: "65799"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Miss Cratchitt"
-      performer: "Lenora Nemetz"
-      person_id: "65993"
       billing: null
       start: null
       end: null
@@ -191,13 +107,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Tap Dancer"
-      performer: "Matthew Lobenhofer"
-      person_id: "76728"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "East St. Louis"
       performer: "Matty Price"
       person_id: "76836"
@@ -219,13 +128,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Agnes"
-      performer: "Nicole Mangi"
-      person_id: "84788"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Rose"
       performer: "Patti LuPone"
       person_id: "87355"
@@ -233,37 +135,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Yonkers"
-      performer: "Pearce Wegener"
-      person_id: "88347"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Hopalong"
-      performer: "Rider Quentin Stanton"
-      person_id: "93394"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Baby June"
       performer: "Sami Gayle"
       person_id: "98262"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Carol Ann"
-      performer: "Sarah Marie Hicks"
-      person_id: "98767"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "L.A."
-      performer: "Steve Konopelski"
-      person_id: "101536"
       billing: null
       start: null
       end: null
@@ -317,30 +191,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Unnamed role"
-      performer: "Bill Bateman"
-      person_id: "11036"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Phil; Weber"
       performer: "Brian Reddy"
       person_id: "12936"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "John James Scacchetti"
-      person_id: "57831"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Katie Micha"
-      person_id: "62770"
       billing: null
       start: null
       end: null
@@ -1867,22 +1720,15 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| Agnes | Nicole Mangi |
 | Agnes; Ensemble | Nicole Mangi |
 | Baby June | Sami Gayle |
 | Baby June; Balloon Girl; Ensemble | Katie Micha |
 | Baby Louise | Emma Rowley |
-| Balloon Girl | Katie Micha |
-| Betsy Ann | Beckley Andrews |
 | Betsy Ann; Ensemble | Beckley Andrews |
-| Bougeron-Cochon | Bill Bateman |
 | Bougeron-Cochon; Georgie; Mr. Goldstone | Bill Bateman |
-| Boy Scout | Andy Richardson |
 | Boy Scout; Ensemble | Andy Richardson |
-| Carol Ann | Sarah Marie Hicks |
 | Carol Ann; Ensemble | Sarah Marie Hicks |
 | Charlie; Ensemble; Tap Dancer | Matthew Lobenhofer |
-| Cigar | Bill Raymond |
 | Cigar; Pop | Bill Raymond |
 | Dainty June | Leigh Ann Larkin |
 | Driver; Ensemble; Yonkers | Pearce Wegener |
@@ -1897,34 +1743,20 @@ No pre-Broadway engagement recorded.
 | Ensemble; Rich Boy; Vladimir | Kyrian Friedenberg |
 | Geraldine | Mindy Dougherty |
 | Herbie | Boyd Gaines |
-| Hopalong | Rider Quentin Stanton |
-| Kansas | John James Scacchetti |
-| L.A. | Steve Konopelski |
 | Little Rock | Geo Seery |
 | Louise | Laura Benanti |
-| Marjorie May | Alicia Sable |
 | Mazeppa | Dorothy Stanley |
 | Mazeppa; Miss Cratchitt | Lenora Nemetz |
-| Miss Cratchitt | Lenora Nemetz |
 | Pastey | Matt Gibson |
 | Pastey; Uncle Jocko | Jim Bracchitta |
-| Phil | Brian Reddy |
 | Phil; Weber | Brian Reddy |
 | Renée | Lisa Rohinsky |
 | Renée; Waitress | Jessica Rush |
 | Rose | Patti LuPone |
-| Tap Dancer | Matthew Lobenhofer |
 | Tessie Tura | Alison Fraser |
 | Tulsa | Tony Yazbeck |
-| Uncle Jocko | Jim Bracchitta |
-| Unnamed role | Bill Bateman |
-| Unnamed role | John James Scacchetti |
-| Unnamed role | Katie Micha |
 | Unnamed role | Sami Gayle |
-| Vladimir | Kyrian Friedenberg |
-| Waitress | Jessica Rush |
 | Weber | Andrew Boyer |
-| Yonkers | Pearce Wegener |
 
 Roles are alphabetical; the source does not preserve billing order.
 

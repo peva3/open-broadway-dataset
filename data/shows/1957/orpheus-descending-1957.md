@@ -163,13 +163,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Unnamed role"
-      performer: "Warren Kemmerling"
-      person_id: "109520"
-      billing: null
-      start: null
-      end: null
-      note: null
   understudies: []
   swings: []
   standbys: []
@@ -465,7 +458,6 @@ No pre-Broadway engagement recorded.
 | Sheriff Talbott | R G Armstrong |
 | Sister Temple | Mary Farrell |
 | Uncle Pleasant | John Marriott |
-| Unnamed role | Warren Kemmerling |
 | Val Xavier | Cliff Robertson |
 | Vee Talbott | Joanna Roos |
 | Woman | Janice Mars |

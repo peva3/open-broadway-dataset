@@ -30,44 +30,9 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Performer"
-      performer: "Armie Hammer"
-      person_id: "6659"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Josh Charles"
-      person_id: "60294"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Kate Bornstein"
-      person_id: "61995"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Paul Schneider"
-      person_id: "87974"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ed"
       performer: "Stephen Payne"
       person_id: "101364"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Ty Defoe"
-      person_id: "106332"
       billing: null
       start: null
       end: null
@@ -568,11 +533,6 @@ No pre-Broadway engagement recorded.
 | Ed | Stephen Payne |
 | Jake | Josh Charles |
 | Matt | Paul Schneider |
-| Performer | Ty Defoe |
-| Performer | Josh Charles |
-| Performer | Kate Bornstein |
-| Performer | Armie Hammer |
-| Performer | Paul Schneider |
 | Person in Charge 1 | Kate Bornstein |
 | Person in Charge 2 | Ty Defoe |
 

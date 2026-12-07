@@ -44,30 +44,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Performer"
-      performer: "Arthur Maxwell"
-      person_id: "7178"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Arthur Treacher"
-      person_id: "7352"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ziegfeld Follies Show Girl"
       performer: "Bea Bailey"
       person_id: "8710"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "\"Prologue\" Performers"
-      performer: "Ben Yost's Vi Kings"
-      person_id: "9348"
       billing: null
       start: null
       end: null
@@ -82,20 +61,6 @@ people:
     - character: "Ziegfeld Follies Show Girl"
       performer: "Betty Stuart"
       person_id: "10827"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Bil Baird"
-      person_id: "11019"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Men"
-      performer: "Bob Copsy"
-      person_id: "11964"
       billing: null
       start: null
       end: null
@@ -121,23 +86,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Another Character"
-      performer: "Charles Senna"
-      person_id: "16972"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Performer"
       performer: "Christine Ayers"
       person_id: "17889"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "\"Prologue\" Performer"
-      performer: "Christine Ayres"
-      person_id: "17890"
       billing: null
       start: null
       end: null
@@ -156,20 +107,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Performer"
-      performer: "Dean Murphy"
-      person_id: "22581"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "\"This Is It\" Dancer"
-      performer: "Dixie Roberts"
-      person_id: "23666"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "A Rhythmaire"
       performer: "Don Weissmuller"
       person_id: "24138"
@@ -177,23 +114,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "\"Swing Your Lady, Mr. Hemingway\" Singer/Dancer"
-      performer: "Doris Brent"
-      person_id: "24628"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Dancing Girl"
       performer: "Doris York"
       person_id: "24775"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "\"Prologue\" Performer"
-      performer: "Earle McVeigh"
-      person_id: "26480"
       billing: null
       start: null
       end: null
@@ -247,13 +170,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Men"
-      performer: "Howard Ludwig"
-      person_id: "47473"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Dancing Girl"
       performer: "Ila Marie Wilson"
       person_id: "48118"
@@ -261,30 +177,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Gertrude Olsen"
-      performer: "Ilona Massey"
-      person_id: "48148"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "\"Hold That Smile\" Singer"
-      performer: "Imogen Carpenter"
-      person_id: "48179"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Dancing Boy"
       performer: "Jack Allen"
       person_id: "50044"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "The Groom"
-      performer: "Jack Cole"
-      person_id: "50150"
       billing: null
       start: null
       end: null
@@ -310,13 +205,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Performer"
-      performer: "Jay Martin"
-      person_id: "53319"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "The Bellringer"
       performer: "Jerry Jansley"
       person_id: "54949"
@@ -338,30 +226,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Dancing Boy"
-      performer: "Jim Barron"
-      person_id: "55437"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ziegfeld Follies Show Girl"
       performer: "Josine Cagle"
       person_id: "60409"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "His Wife"
-      performer: "Katherine Meskill"
-      person_id: "62342"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ziegfeld Follies Dancing Girl"
-      performer: "Kay Lewis"
-      person_id: "62850"
       billing: null
       start: null
       end: null
@@ -381,13 +248,6 @@ people:
       end: null
       note: null
     - character: "Ziegfeld Follies Dancing Girl"
-      performer: "Marilyn Hightower"
-      person_id: "73844"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ziegfeld Follies Dancing Girl"
       performer: "Mary Alice Bigham"
       person_id: "75514"
       billing: null
@@ -401,20 +261,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "\"This Is It\" Dancer"
-      performer: "Mary Ganley"
-      person_id: "75796"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Congregation"
-      performer: "Mary McDonnell"
-      person_id: "76085"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Dancing Girl"
       performer: "\"i\" Mary Mcdonnell"
       person_id: "76086"
@@ -422,51 +268,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Dancing Boy"
-      performer: "Michael Pober"
-      person_id: "79069"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Cecil"
-      performer: "Milton Berle"
-      person_id: "80054"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ziegfeld Follies Dancing Girl"
-      performer: "Mimi Walthers"
-      person_id: "80200"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "\"Prologue\" Performer"
-      performer: "Nadine Gae"
-      person_id: "83304"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "\"Prologue\" Performer"
       performer: "Oliver Boersma"
       person_id: "85949"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "\"This Is It\" Dancer"
-      performer: "Patricia Hall"
-      person_id: "86999"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Penny Edwards"
-      person_id: "88776"
       billing: null
       start: null
       end: null
@@ -488,20 +292,6 @@ people:
     - character: "Men"
       performer: "\"i\" Ray Cook"
       person_id: "91492"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "A Smuggler"
-      performer: "Ray Long"
-      person_id: "91571"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Rebecca Lee"
-      person_id: "91879"
       billing: null
       start: null
       end: null
@@ -548,13 +338,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "\"Hindu Serenade\" Dancer"
-      performer: "Ruth Rowan"
-      person_id: "97390"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Dancing Boy"
       performer: "Tom Smith"
       person_id: "99445"
@@ -569,23 +352,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "\"Back to the Farm\" Singer"
-      performer: "Sue Ryan"
-      person_id: "101946"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Performer"
       performer: "The Jansleys"
       person_id: "103803"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "\"Swing Your Lady, Mr. Hemingway\" Singers/Dancers"
-      performer: "The Rhythmaires"
-      person_id: "103893"
       billing: null
       start: null
       end: null
@@ -600,13 +369,6 @@ people:
     - character: "Men"
       performer: "Tom Smith"
       person_id: "105620"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Tommy Wonder"
-      person_id: "105778"
       billing: null
       start: null
       end: null
@@ -635,13 +397,6 @@ people:
     - character: "Dancing Girl"
       performer: "Virginia Cheneval"
       person_id: "107830"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Virginia Miller"
-      person_id: "107970"
       billing: null
       start: null
       end: null
@@ -1461,7 +1216,6 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| "Back to the Farm" Singer | Sue Ryan |
 | "Back to the Farm" Singer; "Love Songs are Made in the Night" Dancer; "Prologue" Performer; "Swing Your Lady, Mr. Hemingway" Singer/Dancer; A Fortune Teller | Christine Ayres |
 | "Back to the Farm" Singer; "Swing Your Lady, Mr. Hemingway" Singer/Dancer; "The Saga of Carmen" Singer; Carmen; Mrs. Andrews | Sue Ryan |
 | "Carmen in Zoot" Prologue Performer; "Hindu Serenade" Singer; "Hold That Smile" Singer; "Love Songs are Made in the Night" Singer; "Prologue" Performer | Jay Martin |
@@ -1476,7 +1230,6 @@ No pre-Broadway engagement recorded.
 | "Come Up and Have a Cup of Coffee" Singer; "Prologue" Performer; "This Is It" Dancer | Penny Edwards |
 | "Come Up and Have a Cup of Coffee" Singer; "This Is It" Singer | Arthur Maxwell |
 | "Come Up and Have a Cup of Coffee" Singers; "Come Up and Have a Cup of Coffee" Singers; "Prologue" Performers; Picadors | Ben Yost's Vi Kings |
-| "Hindu Serenade" Dancer | Ruth Rowan |
 | "Hindu Serenade" Dancer; Bridesmaid | Virginia Miller |
 | "Hindu Serenade" Dancer; Bridesmaid | Ruth Rowan |
 | "Hindu Serenade" Dancer; The Bride | Rebecca Lee |
@@ -1484,26 +1237,16 @@ No pre-Broadway engagement recorded.
 | "Hindu Serenade" Singer; "Hold That Smile" Dancer; "Love Songs are Made in the Night" Singer; "Thirty-Five Summers Ago" Singer; Gertrude Olsen; Michala | Ilona Massey |
 | "Hold That Smile" Dancer; "The Micromaniac" Singer; "The Micromaniac" Singer; Cecil; Charlie Grant; Escamillio; J. Pierswift Armour; Perry Johnson | Milton Berle |
 | "Hold That Smile" Dancer; Crumpet; Don Jose; Godfrey; Himself | Arthur Treacher |
-| "Hold That Smile" Singer | Imogen Carpenter |
 | "Love Songs are Made in the Night" Dancer; "Swing Your Lady, Mr. Hemingway" Singer/Dancer; A Smuggler | Ray Long |
 | "Love Songs are Made in the Night" Singer | Jay Martin |
-| "Prologue" Performer | Christine Ayres |
-| "Prologue" Performer | Earle McVeigh |
-| "Prologue" Performer | Nadine Gae |
 | "Prologue" Performer | Oliver Boersma |
 | "Prologue" Performer; A Character | Earle McVeigh |
 | "Prologue" Performer; Dancing Boy | Bob Copsy |
 | "Prologue" Performer; Dancing Boy | Jim Barron |
 | "Prologue" Performer; Dancing Boy | Michael Pober |
-| "Prologue" Performers | Ben Yost's Vi Kings |
-| "Swing Your Lady, Mr. Hemingway" Singer/Dancer | Doris Brent |
 | "Swing Your Lady, Mr. Hemingway" Singer/Dancer; Congregation; Ziegfeld Follies Dancing Girl | Marilyn Hightower |
 | "Swing Your Lady, Mr. Hemingway" Singer/Dancer; Hotel Manager; Mr. Andrews; Mr. Smith; Mr. Tappen; The Hero | John McCauley |
 | "Swing Your Lady, Mr. Hemingway" Singer/Dancer; Ziegfeld Follies Show Girl | Doris Brent |
-| "Swing Your Lady, Mr. Hemingway" Singers/Dancers | The Rhythmaires |
-| "This Is It" Dancer | Dixie Roberts |
-| "This Is It" Dancer | Mary Ganley |
-| "This Is It" Dancer | Patricia Hall |
 | A Ben Yost's Vi-King | Theodore Teddick |
 | A Ben Yost's Vi-King | Edmund Lyndeck |
 | A Ben Yost's Vi-King | Edward Hayes |
@@ -1516,11 +1259,7 @@ No pre-Broadway engagement recorded.
 | A Rhythmaire | Robert Bay |
 | A Rhythmaire | Robert Shaw |
 | A Rhythmaire | "v" Robert Shaw |
-| A Smuggler | Ray Long |
-| Another Character | Charles Senna |
 | Another Character; Bell Boy | Charles Senna |
-| Cecil | Milton Berle |
-| Congregation | Mary McDonnell |
 | Congregation; Ziegfeld Follies Dancing Girl | Carolyn Ayres |
 | Congregation; Ziegfeld Follies Dancing Girl | Mary McDonnell |
 | Congregation; Ziegfeld Follies Dancing Girl | Mimi Walthers |
@@ -1528,9 +1267,7 @@ No pre-Broadway engagement recorded.
 | Dancing Boy | David Gray |
 | Dancing Boy | Howard Ludwig |
 | Dancing Boy | Jack Allen |
-| Dancing Boy | Jim Barron |
 | Dancing Boy | Arthur Grahl |
-| Dancing Boy | Michael Pober |
 | Dancing Boy | Ray Arnett |
 | Dancing Boy | Ray Cook |
 | Dancing Boy | Tom Smith |
@@ -1547,30 +1284,16 @@ No pre-Broadway engagement recorded.
 | Dancing Girl | Jerry Koban |
 | Dancing Girl | Mary Alice Bingham |
 | Dancing Girl | "i" Mary Mcdonnell |
-| Gertrude Olsen | Ilona Massey |
-| His Wife | Katherine Meskill |
 | His Wife; Mary Grant; Mrs. Tappen | Katherine Meskill |
 | Men | Tom Smith |
-| Men | Bob Copsy |
-| Men | Howard Ludwig |
 | Men | Jim Barren |
 | Men | "i" Ray Cook |
 | Mime | Dean Murphy |
 | Performer | The Jansleys |
-| Performer | Tommy Wonder |
-| Performer | Virginia Miller |
-| Performer | Bil Baird |
 | Performer | Christine Ayers |
 | Performer | Cora Baird |
-| Performer | Dean Murphy |
-| Performer | Jay Martin |
-| Performer | Arthur Maxwell |
-| Performer | Arthur Treacher |
-| Performer | Penny Edwards |
-| Performer | Rebecca Lee |
 | Still Another Character | Bil Baird |
 | The Bellringer | Jerry Jansley |
-| The Groom | Jack Cole |
 | The Hero | Jack McCauley |
 | Ziegfeld Follies Dancing Girl | Skippy Cekan |
 | Ziegfeld Follies Dancing Girl | Virginia Cheneval |
@@ -1582,12 +1305,9 @@ No pre-Broadway engagement recorded.
 | Ziegfeld Follies Dancing Girl | Ila Marie Wilson |
 | Ziegfeld Follies Dancing Girl | Janie New |
 | Ziegfeld Follies Dancing Girl | Jerry Koban |
-| Ziegfeld Follies Dancing Girl | Kay Lewis |
 | Ziegfeld Follies Dancing Girl | Marianne O'Brien |
-| Ziegfeld Follies Dancing Girl | Marilyn Hightower |
 | Ziegfeld Follies Dancing Girl | Mary Alice Bigham |
 | Ziegfeld Follies Dancing Girl | Mary Alice Bingham |
-| Ziegfeld Follies Dancing Girl | Mimi Walthers |
 | Ziegfeld Follies Dancing Girl | Rosaleen Simpson |
 | Ziegfeld Follies Show Girl | Betty Douglas |
 | Ziegfeld Follies Show Girl | Veronica Burnes |

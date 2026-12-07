@@ -282,13 +282,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Brudenell"
-      performer: "Somer Alberg"
-      person_id: "100508"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Anthony Anderson"
       performer: "Victor Jory"
       person_id: "107185"
@@ -584,7 +577,6 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Anthony Anderson | Victor Jory |
-| Brudenell | Somer Alberg |
 | Brudenell; Lawyer Hawkins | Somer Alberg |
 | Christie | Logan Ramsey |
 | Essie | Betty Lou Holland |

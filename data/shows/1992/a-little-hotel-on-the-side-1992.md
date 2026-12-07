@@ -37,23 +37,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Porter"
-      performer: "Andrew Hubatsek"
-      person_id: "4721"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Hotel Guest"
       performer: "Angela Baker"
       person_id: "4938"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ernest"
-      performer: "Brian Reddy"
-      person_id: "12936"
       billing: null
       start: null
       end: null
@@ -86,23 +72,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Porter"
-      performer: "Danny Burstein"
-      person_id: "21151"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Hotel Guest"
       performer: "Dennis Pressey"
       person_id: "23071"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Constable"
-      performer: "Doug Adair"
-      person_id: "25571"
       billing: null
       start: null
       end: null
@@ -152,13 +124,6 @@ people:
     - character: "Hotel Guest"
       performer: "Leslie Anderson"
       person_id: "66641"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Porter"
-      performer: "Liam Leone"
-      person_id: "67110"
       billing: null
       start: null
       end: null
@@ -222,13 +187,6 @@ people:
     - character: "Mathieu"
       performer: "Paxton Whitehead"
       person_id: "88339"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Second Constable"
-      performer: "Richard Ferrone"
-      person_id: "92714"
       billing: null
       start: null
       end: null
@@ -700,11 +658,9 @@ No pre-Broadway engagement recorded.
 | Benoit Pinglet | Tony Randall |
 | Boulot | Alec Mapa |
 | Chervet | Zane Lasky |
-| Constable | Doug Adair |
 | Constable; Porter | Danny Burstein |
 | Constable; Porter | Doug Adair |
 | Constable; Porter | Andrew Hubatsek |
-| Ernest | Brian Reddy |
 | Ernest; Hotel Guest | Brian Reddy |
 | First Constable | Bruce Katzman |
 | Head Porter | John Beal |
@@ -730,11 +686,7 @@ No pre-Broadway engagement recorded.
 | Maxime | Rob Lowe |
 | Paquerette | Kia Graves |
 | Pervenche | Danielle Ferland |
-| Porter | Danny Burstein |
-| Porter | Andrew Hubatsek |
-| Porter | Liam Leone |
 | Porter; Second Constable | Richard Ferrone |
-| Second Constable | Richard Ferrone |
 | Victoire | Madeleine Potter |
 | Violette | Siobhan Tull |
 

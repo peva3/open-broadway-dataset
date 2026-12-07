@@ -79,13 +79,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Jeremy"
-      performer: "José Ferrer"
-      person_id: "60417"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "2nd Officer"
       performer: "Leonardo Cimino"
       person_id: "66476"
@@ -145,13 +138,6 @@ people:
     - character: "Ananias"
       performer: "Robinson Stone"
       person_id: "95208"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "1st Officer"
-      performer: "Stanley Carlson"
-      person_id: "100851"
       billing: null
       start: null
       end: null
@@ -368,7 +354,6 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| 1st Officer | Stanley Carlson |
 | 1st Officer; Cook | Stanley Carlson |
 | 2nd Officer | Leonardo Cimino |
 | Ananias | Robinson Stone |
@@ -377,7 +362,6 @@ No pre-Broadway engagement recorded.
 | Doll Common | Nan McFarland |
 | Drugger | Ray Walston |
 | Face; Jeremy | José Ferrer |
-| Jeremy | José Ferrer |
 | Kastril | Hiram Sherman |
 | Lovewit | Bertram Thorn |
 | Maid | Tyler Winn |

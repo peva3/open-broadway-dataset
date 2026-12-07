@@ -38,44 +38,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Barton Mumaw"
-      person_id: "8641"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dancing Ensemble"
-      performer: "Carl Jeffrey"
-      person_id: "14308"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Mrs. Higgins"
       performer: "Cathleen Nesbitt"
       person_id: "15502"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dancing Ensemble"
-      performer: "Cathy Conklin"
-      person_id: "15516"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Bystander"
-      performer: "Christopher Hewett"
-      person_id: "18091"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Servant"
-      performer: "Colleen O'Connor"
-      person_id: "19362"
       billing: null
       start: null
       end: null
@@ -122,34 +87,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Singing Ensemble"
-      performer: "Glenn Kezer"
-      person_id: "40975"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Singing Ensemble"
-      performer: "Gloria Van Dorpe"
-      person_id: "41152"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Harry"
-      performer: "Gordon Dilworth"
-      person_id: "41266"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Footman"
-      performer: "Gordon Ewing"
-      person_id: "41275"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble/Other Roles"
       performer: "Herb Surface"
       person_id: "46504"
@@ -164,23 +101,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Imelda De Martin"
-      person_id: "48175"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Third Cockney"
       performer: "James Morris"
       person_id: "51941"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "James Morris"
-      person_id: "51942"
       billing: null
       start: null
       end: null
@@ -192,23 +115,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Busker"
-      performer: "Joe Rocco"
-      person_id: "56492"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Freddy Eynsford-Hill"
       performer: "John Michael King"
       person_id: "58158"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Mrs. Higgins' Maid"
-      performer: "Judith Williams"
-      person_id: "60746"
       billing: null
       start: null
       end: null
@@ -242,22 +151,8 @@ people:
       end: null
       note: null
     - character: "Singing Ensemble"
-      performer: "Maribel Hammer"
-      person_id: "73298"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Singing Ensemble"
       performer: "Melisande Congdon"
       person_id: "78085"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Muriel Shaw"
-      person_id: "82992"
       billing: null
       start: null
       end: null
@@ -265,13 +160,6 @@ people:
     - character: "Dancing Ensemble"
       performer: "Nancy Lynch"
       person_id: "83533"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Mrs. Hopkins"
-      performer: "Olive Reeves Smith"
-      person_id: "85913"
       billing: null
       start: null
       end: null
@@ -297,13 +185,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Singing Ensemble"
-      performer: "Paul Brown"
-      person_id: "87481"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble/Other Roles"
       performer: "\"i\" Paul Brown"
       person_id: "87482"
@@ -321,13 +202,6 @@ people:
     - character: "Mrs. Pearce"
       performer: "Philippa Bevans"
       person_id: "89881"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Reid Shelton"
-      person_id: "92080"
       billing: null
       start: null
       end: null
@@ -353,13 +227,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Singing Ensemble"
-      performer: "Rosemary Gaines"
-      person_id: "96278"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Alfred P. Doolittle"
       performer: "Stanley Holloway"
       person_id: "100894"
@@ -377,13 +244,6 @@ people:
     - character: "Mrs. Eynsford-Hill"
       performer: "Viola Roache"
       person_id: "107596"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "William Krach"
-      person_id: "111012"
       billing: null
       start: null
       end: null
@@ -487,13 +347,6 @@ people:
       end: null
       note: null
     - character: "Unnamed role"
-      performer: "Gordon Dilworth"
-      person_id: "41266"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
       performer: "Ronald Radd"
       person_id: "95796"
       billing: null
@@ -503,13 +356,6 @@ people:
     - character: "Unnamed role"
       performer: "Margery Maude"
       person_id: "72782"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Viola Roache"
-      person_id: "107596"
       billing: null
       start: null
       end: null
@@ -1776,19 +1622,15 @@ No pre-Broadway engagement recorded.
 | Alfred P. Doolittle | Stanley Holloway |
 | Bartender; Flunkey; Singing Ensemble | Paul Brown |
 | Bartender; Hoxton Man; Singing Ensemble | David Thomas |
-| Busker | Joe Rocco |
 | Busker; Dancing Ensemble | Carl Jeffrey |
 | Busker; Dancing Ensemble | Imelda De Martin |
 | Busker; Dancing Ensemble | Joe Rocco |
 | Butler; First Cockney; Singing Ensemble | Reid Shelton |
-| Bystander | Christopher Hewett |
 | Bystander; Zoltan Karpathy | Christopher Hewett |
 | Chauffeur; Constable; Dancing Ensemble | Barton Mumaw |
 | Colonel Pickering | Robert Coote |
 | Dancing Ensemble | Thatcher Clarke |
 | Dancing Ensemble | Vera Lee |
-| Dancing Ensemble | Carl Jeffrey |
-| Dancing Ensemble | Cathy Conklin |
 | Dancing Ensemble | Crandall Diehl |
 | Dancing Ensemble | David Evans |
 | Dancing Ensemble | Estelle Aza |
@@ -1807,27 +1649,19 @@ No pre-Broadway engagement recorded.
 | Dancing Ensemble; Mrs. Higgins' Maid | Judith Williams |
 | Eliza Doolittle | Julie Andrews |
 | Ensemble/Other Roles | Thatcher Clarke |
-| Ensemble/Other Roles | William Krach |
 | Ensemble/Other Roles | Crandall Diehl |
 | Ensemble/Other Roles | "iv" David Evans |
 | Ensemble/Other Roles | Herb Surface |
-| Ensemble/Other Roles | Imelda De Martin |
-| Ensemble/Other Roles | James Morris |
 | Ensemble/Other Roles | Lola Fisher |
 | Ensemble/Other Roles | Barbara Heath |
-| Ensemble/Other Roles | Muriel Shaw |
-| Ensemble/Other Roles | Barton Mumaw |
 | Ensemble/Other Roles | Patti Spangler |
 | Ensemble/Other Roles | "i" Paul Brown |
 | Ensemble/Other Roles | Paul Olson |
-| Ensemble/Other Roles | Reid Shelton |
 | Ensemble/Other Roles | Rod McLennan |
-| Footman | Gordon Ewing |
 | Footman; Singing Ensemble | William Krach |
 | Footman; Singing Ensemble | Gordon Ewing |
 | Fourth Cockney | Herbert Surface |
 | Freddy Eynsford-Hill | John Michael King |
-| Harry | Gordon Dilworth |
 | Harry; Lord Boxington; Selsey Man | Gordon Dilworth |
 | Henry Higgins | Rex Harrison |
 | Hoxton Man | "ii" David Thomas |
@@ -1835,31 +1669,21 @@ No pre-Broadway engagement recorded.
 | Lady Boxington; Mrs. Hopkins | Olive Reeves Smith |
 | Mrs. Eynsford-Hill | Viola Roache |
 | Mrs. Higgins | Cathleen Nesbitt |
-| Mrs. Higgins' Maid | Judith Williams |
-| Mrs. Hopkins | Olive Reeves Smith |
 | Mrs. Pearce | Philippa Bevans |
 | Queen of Transylvania; Singing Ensemble | Maribel Hammer |
 | Second Cockney; Servant; Singing Ensemble | Glenn Kezer |
-| Servant | Colleen O'Connor |
 | Servant; Singing Ensemble | Colleen O'Connor |
 | Servant; Singing Ensemble | Gloria Van Dorpe |
 | Servant; Singing Ensemble | Muriel Shaw |
 | Servant; Singing Ensemble | Rosemary Gaines |
 | Singing Ensemble | Cynthia Meryl |
-| Singing Ensemble | Glenn Kezer |
-| Singing Ensemble | Gloria Van Dorpe |
 | Singing Ensemble | Lola Fisher |
-| Singing Ensemble | Maribel Hammer |
 | Singing Ensemble | Melisande Congdon |
 | Singing Ensemble | Patti Spangler |
-| Singing Ensemble | Paul Brown |
-| Singing Ensemble | Rosemary Gaines |
 | Singing Ensemble; Third Cockney | James Morris |
 | Third Cockney | James Morris |
-| Unnamed role | Viola Roache |
 | Unnamed role | Bramwell Fletcher |
 | Unnamed role | Edward Mulhare |
-| Unnamed role | Gordon Dilworth |
 | Unnamed role | Larry Keith |
 | Unnamed role | Lola Fisher |
 | Unnamed role | Margaret Moser |

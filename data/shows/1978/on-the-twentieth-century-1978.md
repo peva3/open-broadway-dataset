@@ -30,37 +30,9 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Anita"
-      performer: "Carol Lugenbeal"
-      person_id: "14771"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Female Singer"
-      performer: "Carol Lurie"
-      person_id: "14773"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Male Singer"
-      performer: "Charles Rule"
-      person_id: "16922"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Male Singer"
       performer: "Craig Lucas"
       person_id: "19977"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Maxwell Finch"
-      performer: "David Horwitz"
-      person_id: "21859"
       billing: null
       start: null
       end: null
@@ -96,13 +68,6 @@ people:
     - character: "Performer"
       performer: "Gerald Teijelo"
       person_id: "39949"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Male Singer"
-      performer: "Hal Norman"
-      person_id: "42921"
       billing: null
       start: null
       end: null
@@ -156,13 +121,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Male Singer"
-      performer: "Ken Hilliard"
-      person_id: "63164"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Bruce Granit"
       performer: "Kevin Kline"
       person_id: "63655"
@@ -180,13 +138,6 @@ people:
     - character: "Lily Garland"
       performer: "Madeline Kahn"
       person_id: "71322"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Female Singer"
-      performer: "Maris Clement"
-      person_id: "74258"
       billing: null
       start: null
       end: null
@@ -219,13 +170,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Stage Manager"
-      performer: "Ray Gill"
-      person_id: "91518"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Porter"
       performer: "Ray Stephens"
       person_id: "91628"
@@ -236,13 +180,6 @@ people:
     - character: "Congressman Lockwood"
       performer: "Rufus Smith"
       person_id: "96853"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Hospital Attendant"
-      performer: "Sal Mistretta"
-      person_id: "97834"
       billing: null
       start: null
       end: null
@@ -268,23 +205,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Dr. Johnson"
-      performer: "Willi Burke"
-      person_id: "110142"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Unnamed role"
       performer: "Betty Comden"
       person_id: "10545"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Judy Kaye"
-      person_id: "60795"
       billing: null
       start: null
       end: null
@@ -1096,37 +1019,28 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Actor; Male Singer | Hal Norman |
 | Agnes | Judy Kaye |
-| Anita | Carol Lugenbeal |
 | Anita; Female Singer | Carol Lugenbeal |
 | Bishop; Male Singer | Charles Rule |
 | Bruce Granit | Kevin Kline |
 | Conductor Flanagan | Thomas Batten |
 | Conductor Flanagan | Tom Batten |
 | Congressman Lockwood | Rufus Smith |
-| Dr. Johnson | Willi Burke |
 | Dr. Johnson; Imelda | Willi Burke |
 | Female Singer | Susan Cella |
-| Female Singer | Carol Lurie |
 | Female Singer | Karen Gibson |
-| Female Singer | Maris Clement |
 | Female Singer | Melanie Vaughan |
 | Female Singer | Peggy Cooper |
 | Female Singer; Hospital Attendant; Wardrobe Mistress | Carol Lurie |
 | Female Singer; Joan | Maris Clement |
-| Hospital Attendant | Sal Mistretta |
 | Hospital Attendant; Male Singer; Otto Von Bismark | Sal Mistretta |
 | Letitia Primrose | Imogene Coca |
 | Lily Garland | Madeline Kahn |
-| Male Singer | Charles Rule |
 | Male Singer | Craig Lucas |
 | Male Singer | David Vogel |
-| Male Singer | Hal Norman |
-| Male Singer | Ken Hilliard |
 | Male Singer; Maxwell Finch | David Horwitz |
 | Male Singer; Priest | Ken Hilliard |
 | Male Singer; Stage Manager | Ray Gill |
 | Max Jacobs | George Lee Andrews |
-| Maxwell Finch | David Horwitz |
 | Oliver Webb | Dean Dittman |
 | Oscar Jaffee | John Cullum |
 | Owen O'Malley | George Coe |
@@ -1138,10 +1052,8 @@ No pre-Broadway engagement recorded.
 | Porter | Quitman Fludd III |
 | Porter | Ray Stephens |
 | Redcap | Mel Johnson Jr. |
-| Stage Manager | Ray Gill |
 | Train Secretary Rogers | Stanley Simmonds |
 | Unnamed role | Betty Comden |
-| Unnamed role | Judy Kaye |
 
 Roles are alphabetical; the source does not preserve billing order.
 

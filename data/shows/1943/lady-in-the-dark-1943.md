@@ -44,13 +44,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Dancer"
-      performer: "Alla Shishkina"
-      person_id: "3645"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Child"
       performer: "Anne Bracken"
       person_id: "5778"
@@ -61,13 +54,6 @@ people:
     - character: "Alberta Rasch Group Dancer"
       performer: "Anne Helm"
       person_id: "5834"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Soloist"
-      performer: "Arthur Davies"
-      person_id: "6945"
       billing: null
       start: null
       end: null
@@ -86,37 +72,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Soloist"
-      performer: "Byron Milligan"
-      person_id: "13646"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Marcia"
-      performer: "Christine Horn"
-      person_id: "17928"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Alberta Rasch Group Dancer"
-      performer: "Edward Browne"
-      person_id: "27729"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Child"
       performer: "Edward Tappa"
       person_id: "28334"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dancer"
-      performer: "Edwin Ziegler"
-      person_id: "28610"
       billing: null
       start: null
       end: null
@@ -194,13 +152,6 @@ people:
     - character: "Mapleton High Glee Club"
       performer: "Jack Collins"
       person_id: "50153"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Barbara"
-      performer: "Jane Irving"
-      person_id: "52629"
       billing: null
       start: null
       end: null
@@ -289,23 +240,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Mapleton High Glee Club"
-      performer: "Lynn Alden"
-      person_id: "70401"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Maggie Grant"
       performer: "Margaret Dale"
       person_id: "72361"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dancer"
-      performer: "Margaret Gibson"
-      person_id: "72432"
       billing: null
       start: null
       end: null
@@ -345,13 +282,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Dancer"
-      performer: "Richard D'Arcy"
-      person_id: "92638"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Dr. Brooks"
       performer: "Richard Hale"
       person_id: "92789"
@@ -383,27 +313,6 @@ people:
     - character: "Child"
       performer: "Sally Ferguson"
       person_id: "97917"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dancer"
-      performer: "Scott Merrill"
-      person_id: "99025"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dancer"
-      performer: "Walter Stane"
-      person_id: "109318"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Mapleton High Glee Club"
-      performer: "Warren Jones"
-      person_id: "109517"
       billing: null
       start: null
       end: null
@@ -830,7 +739,6 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| Alberta Rasch Group Dancer | Edward Browne |
 | Alberta Rasch Group Dancer | Alla Shishkina |
 | Alberta Rasch Group Dancer | George Martin |
 | Alberta Rasch Group Dancer | Joan Lee |
@@ -845,7 +753,6 @@ No pre-Broadway engagement recorded.
 | Alberta Rasch Group Dancer; Joe | Edward Browne |
 | Alberta Rasch Group Dancer; Tom | Walter Stane |
 | Alison Du Bois | Ann Lee |
-| Barbara | Jane Irving |
 | Barbara; Mapleton High Glee Club | Jane Irving |
 | Ben Butler | Lee Bergere |
 | Charley Johnson | Hugh Marlowe |
@@ -859,13 +766,7 @@ No pre-Broadway engagement recorded.
 | Child | Phyllis De Bus |
 | Child | Robert Allen |
 | Child | Sally Ferguson |
-| Dancer | Walter Stane |
-| Dancer | Edwin Ziegler |
-| Dancer | Alla Shishkina |
 | Dancer | "i" John Scott |
-| Dancer | Margaret Gibson |
-| Dancer | Richard D'Arcy |
-| Dancer | Scott Merrill |
 | Dr. Brooks | Richard Hale |
 | Helen | Helene Young |
 | Jack; Mapleton High Glee Club | Lynn Alden |
@@ -873,7 +774,6 @@ No pre-Broadway engagement recorded.
 | Liza Elliott | Gertrude Lawrence |
 | Liza's Father | Nicholas Saunders |
 | Maggie Grant | Margaret Dale |
-| Mapleton High Glee Club | Warren Jones |
 | Mapleton High Glee Club | Edwin Ziegler |
 | Mapleton High Glee Club | Florence White |
 | Mapleton High Glee Club | Florence Wyman |
@@ -883,7 +783,6 @@ No pre-Broadway engagement recorded.
 | Mapleton High Glee Club | Jean Cumming |
 | Mapleton High Glee Club | Joyce Doncaster |
 | Mapleton High Glee Club | Ken Black |
-| Mapleton High Glee Club | Lynn Alden |
 | Mapleton High Glee Club | Matthew Farrugio |
 | Mapleton High Glee Club | Matthew Ferrugio |
 | Mapleton High Glee Club | Adelaide Abbot |
@@ -892,7 +791,6 @@ No pre-Broadway engagement recorded.
 | Mapleton High Glee Club; Soloist | Warren Jones |
 | Mapleton High Glee Club; Soloist | Byron Milligan |
 | Mapleton High Glee Club; Soloist | Arthur Davies |
-| Marcia | Christine Horn |
 | Marcia; Alberta Rasch Group Dancer | Christine Horn |
 | Miss Bowers | Jeanne Shelby |
 | Miss Foster | Gedda Petry |
@@ -900,8 +798,6 @@ No pre-Broadway engagement recorded.
 | Musical Staging | Hassard Short |
 | Randy Curtis | Willard Parker |
 | Russell Paxton | Eric Brotherson |
-| Soloist | Byron Milligan |
-| Soloist | Arthur Davies |
 | Unnamed role | Jane Davies |
 
 Roles are alphabetical; the source does not preserve billing order.

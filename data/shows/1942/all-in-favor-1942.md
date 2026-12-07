@@ -65,13 +65,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Myron"
-      performer: "Freddie Geffen"
-      person_id: "36748"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Raymond"
       performer: "George Spelvin Jr."
       person_id: "39425"
@@ -82,13 +75,6 @@ people:
     - character: "Helen"
       performer: "Gloria Mann"
       person_id: "41101"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Sasha"
-      performer: "Hank Wolf"
-      person_id: "43055"
       billing: null
       start: null
       end: null
@@ -114,23 +100,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Young Lady"
-      performer: "Joy Geffen"
-      person_id: "60444"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Marco (Lover)"
       performer: "Leslie Barrett"
       person_id: "66651"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "The Professor"
-      performer: "Milton Herman"
-      person_id: "80083"
       billing: null
       start: null
       end: null
@@ -349,20 +321,16 @@ No pre-Broadway engagement recorded.
 | Jean | Claire Frances |
 | Marco (Lover) | Leslie Barrett |
 | Mr. Piper | Frank Conlan |
-| Myron | Freddie Geffen |
 | Myron (Radio Voice) | Freddie Geffen |
 | Officer Callahan | Harry Antrim |
 | Peewee (Edgar McDougal) | Tommy Lewis |
 | Raymond | George Spelvin Jr. |
 | Raymond (Radio Voice) | George Spelvin |
-| Sasha | Hank Wolf |
 | Sasha (Radio Voice) | Hank Wolf |
-| The Professor | Milton Herman |
 | The Professor (Radio Voice) | Milton Herman |
 | Tony | Ralph Brooke |
 | Wack Wack (Harry McDougal) | Raymond Roe |
 | Weasel | Arnold Stang |
-| Young Lady | Joy Geffen |
 | Young Lady (Radio Voice) | Joy Geffen |
 
 Roles are alphabetical; the source does not preserve billing order.

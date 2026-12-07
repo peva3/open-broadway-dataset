@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Delilah"
-      performer: "Aja Major"
-      person_id: "1519"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Performer"
       performer: "Barry Finkel"
       person_id: "8530"
@@ -52,13 +45,6 @@ people:
       end: null
       note: null
     - character: "Ensemble"
-      performer: "Don Stitt"
-      person_id: "24113"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
       performer: "Judine Hawkins"
       person_id: "60659"
       billing: null
@@ -68,34 +54,6 @@ people:
     - character: "Ensemble"
       performer: "Kim Freshwater"
       person_id: "63793"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Jenny/Hooker"
-      performer: "Lauren Goler"
-      person_id: "65070"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Bartender"
-      performer: "Mason Roberts"
-      person_id: "76429"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Club Owner"
-      performer: "Michael McAssey"
-      person_id: "78953"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Susan"
-      performer: "Pamela Blasetti"
-      person_id: "86613"
       billing: null
       start: null
       end: null
@@ -117,20 +75,6 @@ people:
     - character: "David Ackerman"
       performer: "Robert LuPone"
       person_id: "94456"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Hooker"
-      performer: "Sharon Moore"
-      person_id: "99539"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Clara/Hooker"
-      performer: "Susan Santoro"
-      person_id: "102182"
       billing: null
       start: null
       end: null
@@ -602,20 +546,15 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| Bartender | Mason Roberts |
 | Bartender; Busboy; Club Owner; Ensemble | Don Stitt |
 | Bartender; David's Alter Ego; Ensemble; Metropolitan Male Dancer; Nat | Mason Roberts |
 | Cecil/Club Owner/Voice of God/Krazy Korn Emcee | "ii" Patrick Hamilton |
 | Cecil; Club Owner; Ensemble; Krazy Korn Emcee; Voice of God | Patrick Hamilton |
-| Clara/Hooker | Susan Santoro |
 | Clara; Ensemble; Hooker | Susan Santoro |
-| Club Owner | Michael McAssey |
 | Club Owner; Ensemble; Hooker | Luba Mason |
 | Club Owner; Ensemble; Las Vegas Emcee; Mike | Michael McAssey |
 | David Ackerman | Robert LuPone |
-| Delilah | Aja Major |
 | Delilah; Ensemble; Tanya | Aja Major |
-| Ensemble | Don Stitt |
 | Ensemble | Judine Hawkins |
 | Ensemble | Kim Freshwater |
 | Ensemble | Patrick Hamilton |
@@ -624,11 +563,8 @@ No pre-Broadway engagement recorded.
 | Ensemble; Hooker; Metropolitan Ballerina | Sharon Moore |
 | Ensemble; Hooker; Susan | Pamela Blasetti |
 | Gabrielle | Teresa Tracy |
-| Hooker | Sharon Moore |
-| Jenny/Hooker | Lauren Goler |
 | Performer | Danielle P Connell |
 | Performer | Barry Finkel |
-| Susan | Pamela Blasetti |
 
 Roles are alphabetical; the source does not preserve billing order.
 

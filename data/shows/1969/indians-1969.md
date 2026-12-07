@@ -51,13 +51,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Trial Soldier"
-      performer: "Bob Hamilton"
-      person_id: "12015"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Valet"
       performer: "Brian Donahue"
       person_id: "12840"
@@ -79,13 +72,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Master Valet"
-      performer: "Darryl Croxton"
-      person_id: "21341"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Teskanjavila"
       performer: "Dimitra Arliss"
       person_id: "23588"
@@ -103,13 +89,6 @@ people:
     - character: "First Lady"
       performer: "Dortha Duckworth"
       person_id: "25521"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Geronimo"
-      performer: "Ed Rombola"
-      person_id: "26626"
       billing: null
       start: null
       end: null
@@ -226,13 +205,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Colonel Forsyth"
-      performer: "Peter MacLean"
-      person_id: "89309"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "White House Orchestra"
       performer: "Peter Rosenfelt"
       person_id: "89405"
@@ -254,13 +226,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Uncas"
-      performer: "Raul Julia"
-      person_id: "91450"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Senator Dawes"
       performer: "Richard McKenzie"
       person_id: "92975"
@@ -275,30 +240,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Cowboy"
-      performer: "Richard Nieves"
-      person_id: "93009"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Valet"
-      performer: "Richard Novello"
-      person_id: "93013"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "He-Who-Hears-Thunder"
       performer: "Robert McLane"
       person_id: "94522"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Jesse James"
-      performer: "Ronny Cox"
-      person_id: "95881"
       billing: null
       start: null
       end: null
@@ -854,23 +798,19 @@ No pre-Broadway engagement recorded.
 | Black Hawk | Kevin Conway |
 | Buffalo Bill | Stacy Keach |
 | Chief Joseph | George Mitchell |
-| Colonel Forsyth | Peter MacLean |
 | Colonel Forsyth; Ol' Time President | Peter MacLean |
 | Cowboy | Clinton Allmon |
 | Cowboy | Richard Miller |
-| Cowboy | Richard Nieves |
 | Cowboy; Trial Soldier | Bob Hamilton |
 | Cowboy; Trial Soldier | Richard Nieves |
 | Crazy Horse | Dino Laudicina |
 | First Lady | Dortha Duckworth |
-| Geronimo | Ed Rombola |
 | Grand Duke Alexis; Poncho; Uncas | Raul Julia |
 | He-Who-Hears-Thunder | Robert McLane |
 | Howling Wolf | Ted Goodridge |
 | Indian Drummer | Allan Silverman |
 | Indian Drummer | Leon Oxman |
 | Interpreter | Yusef Bulos |
-| Jesse James | Ronny Cox |
 | Jesse James; Reporter | Ronny Cox |
 | John Grass | Sam Waterston |
 | Kicking Bear | Gary Weber |
@@ -878,7 +818,6 @@ No pre-Broadway engagement recorded.
 | Lieutenant; Valet | Richard Novello |
 | Little Hawk | Jay Fletcher |
 | Low Dog | Philip Arsenault |
-| Master Valet | Darryl Croxton |
 | Master Valet; Reporter | Darryl Croxton |
 | Naiche | Juan Antonio |
 | Ned Buntline | Charles Durning |
@@ -894,11 +833,8 @@ No pre-Broadway engagement recorded.
 | Tecumseh | Pascual Vaquer |
 | Teskanjavila | Dimitra Arliss |
 | Touch-the-Clouds | Peter DeMaio |
-| Trial Soldier | Bob Hamilton |
-| Uncas | Raul Julia |
 | Valet | Brian Donahue |
 | Valet | Joseph Ragno |
-| Valet | Richard Novello |
 | White Antelope | Tom Fletcher |
 | White House Orchestra | Tony Posk |
 | White House Orchestra | Peter Rosenfelt |

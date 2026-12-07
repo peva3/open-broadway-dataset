@@ -30,62 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Performer"
-      performer: "Bettye Malone"
-      person_id: "10882"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Christopher Lloyd"
-      person_id: "18109"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Clarence Felder"
-      person_id: "18610"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Fran Brill"
-      person_id: "34486"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Gary Gage"
-      person_id: "37697"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Georgia Allen"
-      person_id: "39687"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "James Weston"
-      person_id: "52289"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Jay Garner"
-      person_id: "53274"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Alberta"
       performer: "Georgia Allen"
       person_id: "39687"
@@ -463,14 +407,6 @@ No pre-Broadway engagement recorded.
 | Governor of Indiana | Mitchell Edmond |
 | Lester Maddox | Jay Garner |
 | Little Mary Sue | Judy Schoen |
-| Performer | Bettye Malone |
-| Performer | Christopher Lloyd |
-| Performer | Clarence Felder |
-| Performer | Fran Brill |
-| Performer | Gary Gage |
-| Performer | Georgia Allen |
-| Performer | James Weston |
-| Performer | Jay Garner |
 | Political Commentator | Steve Renfroe |
 | Protester | Susan Shaloub |
 | Radio Commentator | William Gammon |

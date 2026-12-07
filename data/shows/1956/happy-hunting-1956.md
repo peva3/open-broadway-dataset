@@ -59,22 +59,8 @@ people:
       end: null
       note: null
     - character: "Singer"
-      performer: "Carl Nicholas"
-      person_id: "14348"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Singer"
       performer: "Charles Rule"
       person_id: "16922"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Singer"
-      performer: "Clifford Fearl"
-      person_id: "19076"
       billing: null
       start: null
       end: null
@@ -89,13 +75,6 @@ people:
     - character: "Singer"
       performer: "Deedy Irwin"
       person_id: "22782"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Singer"
-      performer: "Delbert Anderson"
-      person_id: "22834"
       billing: null
       start: null
       end: null
@@ -121,23 +100,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Mary Mills"
-      performer: "Estelle Parsons"
-      person_id: "31796"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Liz Livingstone"
       performer: "Ethel Merman"
       person_id: "32134"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dancer"
-      performer: "Eugene Louis"
-      person_id: "32388"
       billing: null
       start: null
       end: null
@@ -166,13 +131,6 @@ people:
     - character: "Harry Watson"
       performer: "Gene Wesson"
       person_id: "38051"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dancer"
-      performer: "George Martin"
-      person_id: "39096"
       billing: null
       start: null
       end: null
@@ -247,13 +205,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Wes"
-      performer: "Jim Hutchison"
-      person_id: "55494"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Dancer"
       performer: "Jim Moore"
       person_id: "55520"
@@ -261,30 +212,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Singer"
-      performer: "John Craig"
-      person_id: "57179"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Dancer"
       performer: "John Harmon"
       person_id: "57661"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Mr. T."
-      performer: "John Leslie"
-      person_id: "57978"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Singer"
-      performer: "Kelley Stephens"
-      person_id: "63051"
       billing: null
       start: null
       end: null
@@ -306,13 +236,6 @@ people:
     - character: "Mrs. D."
       performer: "Madeleine Clive"
       person_id: "71247"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Margaret"
-      performer: "Mara Landi"
-      person_id: "71956"
       billing: null
       start: null
       end: null
@@ -387,13 +310,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Dick Davis"
-      performer: "Robert C Held"
-      person_id: "93834"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Dancer"
       performer: "Roberta Keith"
       person_id: "95062"
@@ -408,13 +324,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Jack Adams"
-      performer: "Seth Riggs"
-      person_id: "99345"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Dancer"
       performer: "Svetlana McLee"
       person_id: "102432"
@@ -425,13 +334,6 @@ people:
     - character: "Beth Livingstone"
       performer: "Virginia Gibson"
       person_id: "107879"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Barman"
-      performer: "Warren J Brown"
-      person_id: "109514"
       billing: null
       start: null
       end: null
@@ -1264,7 +1166,6 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Albert; Dancer; Freddy | George Martin |
 | Arturo | Leon Belasco |
-| Barman | Warren J Brown |
 | Barman; Singer | Warren J Brown |
 | Beth Livingstone | Virginia Gibson |
 | Bob Grayson; Singer | Carl Nicholas |
@@ -1278,9 +1179,7 @@ No pre-Broadway engagement recorded.
 | Dancer | Dick Korthaze |
 | Dancer | Don Weissmuller |
 | Dancer | Alice Clift |
-| Dancer | Eugene Louis |
 | Dancer | Fleur Raup |
-| Dancer | George Martin |
 | Dancer | Jane Fischer |
 | Dancer | Jim Moore |
 | Dancer | John Harmon |
@@ -1294,23 +1193,18 @@ No pre-Broadway engagement recorded.
 | Dancer; Terence; Wes | Jim Hutchison |
 | Dancer; Tom | Eugene Louis |
 | Dancer; Waiter | Donald Weissmuller |
-| Dick Davis | Robert C Held |
 | Dick Davis; Singer | Robert C Held |
 | Duke of Granada | Fernando Lamas |
 | Harry Watson | Gene Wesson |
-| Jack Adams | Seth Riggs |
 | Jack Adams; Singer | Seth Riggs |
 | Joe; Singer | John Craig |
 | Joseph | Mitchell Gregg |
 | Joseph | Mitchell M Gregg |
 | Liz Livingstone | Ethel Merman |
-| Margaret | Mara Landi |
 | Margaret; Singer | Mara Landi |
-| Mary Mills | Estelle Parsons |
 | Mary Mills; Singer | Estelle Parsons |
 | Maud Foley | Mary Finney |
 | Mr. M. | Jay Velie |
-| Mr. T. | John Leslie |
 | Mr. T.; Ship's Officer | John Leslie |
 | Mrs. B. | Florence Dunlap |
 | Mrs. D. | Madeleine Clive |
@@ -1320,20 +1214,15 @@ No pre-Broadway engagement recorded.
 | Sam; Singer | Clifford Fearl |
 | Sanford Stewart, Jr. | Gordon Polk |
 | Singer | Betty McGuire |
-| Singer | Carl Nicholas |
 | Singer | Charles Rule |
-| Singer | Clifford Fearl |
 | Singer | David Collyer |
 | Singer | Deedy Irwin |
-| Singer | Delbert Anderson |
 | Singer | Edward Becker |
 | Singer | Ginny Perlowin |
 | Singer | Helene Whitney |
 | Singer | Jack Dabdoub |
 | Singer | Jane Johnston |
 | Singer | Jean Kraemer |
-| Singer | John Craig |
-| Singer | Kelley Stephens |
 | Singer | Marilynn Bradley |
 | Singer | Mark Zeller |
 | Singer | Mary Roche |
@@ -1343,7 +1232,6 @@ No pre-Broadway engagement recorded.
 | Tom | James Moore |
 | Unnamed role | Edith Meiser |
 | Unnamed role | Jan Norris |
-| Wes | Jim Hutchison |
 
 Roles are alphabetical; the source does not preserve billing order.
 

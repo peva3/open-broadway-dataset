@@ -58,13 +58,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "King's Company"
-      performer: "Casey Garvin"
-      person_id: "15236"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble"
       performer: "Chloe Campbell"
       person_id: "17644"
@@ -94,20 +87,6 @@ people:
       end: null
       note: null
     - character: "Ensemble"
-      performer: "Danny Miller"
-      person_id: "21195"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "King's Company"
-      performer: "David Yijae"
-      person_id: "22445"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
       performer: "Eliza Ohman"
       person_id: "29471"
       billing: null
@@ -124,27 +103,6 @@ people:
     - character: "Lumpy"
       performer: "Erik Lochtefeld"
       person_id: "31347"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "King's Company"
-      performer: "Gabriel Hyman"
-      person_id: "37439"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Harley Jay"
-      person_id: "43185"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Jacob Williams"
-      person_id: "50907"
       billing: null
       start: null
       end: null
@@ -177,13 +135,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble"
-      performer: "Jennifer Noble"
-      person_id: "54578"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Kong's Voice"
       performer: "Jon Hoche"
       person_id: "59033"
@@ -199,22 +150,8 @@ people:
       end: null
       note: null
     - character: "Ensemble"
-      performer: "Jovan Dansberry"
-      person_id: "60426"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
       performer: "Kayla Davion"
       person_id: "62915"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Khadija Tariyan"
-      person_id: "63739"
       billing: null
       start: null
       end: null
@@ -222,13 +159,6 @@ people:
     - character: "Performer"
       performer: "Kristen Oei"
       person_id: "64142"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "King's Company"
-      performer: "Lauren Yalango Grant"
-      person_id: "65107"
       billing: null
       start: null
       end: null
@@ -241,50 +171,8 @@ people:
       end: null
       note: null
     - character: "Ensemble"
-      performer: "Leroy Church"
-      person_id: "66587"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Marty Lawson"
-      person_id: "75419"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "King's Company"
-      performer: "Mike Baerga"
-      person_id: "79565"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Peter Chursin"
-      person_id: "89067"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
       performer: "Rhaamel Burke Missouri"
       person_id: "92351"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Roberto Olvera"
-      person_id: "95102"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Rory Donovan"
-      person_id: "95893"
       billing: null
       start: null
       end: null
@@ -1834,29 +1722,13 @@ No pre-Broadway engagement recorded.
 | Cobra Angel; Ensemble | Peter Chursin |
 | Ensemble | Brittany Marcell Monachino |
 | Ensemble | Chloe Campbell |
-| Ensemble | Danny Miller |
 | Ensemble | Eliza Ohman |
-| Ensemble | Harley Jay |
-| Ensemble | Jacob Williams |
 | Ensemble | James T Lane |
 | Ensemble | Jaquez Andre Sims |
-| Ensemble | Jennifer Noble |
-| Ensemble | Jovan Dansberry |
 | Ensemble | Kayla Davion |
-| Ensemble | Khadija Tariyan |
-| Ensemble | Leroy Church |
-| Ensemble | Marty Lawson |
-| Ensemble | Peter Chursin |
 | Ensemble | Rhaamel Burke Missouri |
-| Ensemble | Roberto Olvera |
-| Ensemble | Rory Donovan |
 | Ensemble | Jaquez |
 | Fake Carl; King's Company; Ensemble | Casey Garvin |
-| King's Company | Casey Garvin |
-| King's Company | David Yijae |
-| King's Company | Gabriel Hyman |
-| King's Company | Lauren Yalango Grant |
-| King's Company | Mike Baerga |
 | King's Company; Ensemble | David Yijae |
 | King's Company; Ensemble | Gabriel Hyman |
 | King's Company; Ensemble | Jovan Dansberry |

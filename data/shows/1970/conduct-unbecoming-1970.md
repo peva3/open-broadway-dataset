@@ -128,13 +128,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Lal"
-      performer: "Pandora Bronson Lupino"
-      person_id: "86707"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Major Alastair Wimbourne, V. C."
       performer: "Paul Harding"
       person_id: "87670"
@@ -579,7 +572,6 @@ No pre-Broadway engagement recorded.
 | Lady at the Ball | Vanya Franck |
 | Lady at the Ball | Jean Hogan |
 | Lady at the Ball; Lal | Pandora Bronson Lupino |
-| Lal | Pandora Bronson Lupino |
 | Lt. Frank Hart | Richard Clarke |
 | Lt. Richard Fothergill | Richard Lupino |
 | Lt.-Col. Dr. Maurice Pratt | Howard Fischer |

@@ -52,23 +52,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ata"
-      performer: "Alma Sutton"
-      person_id: "3977"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Kim (child)"
       performer: "Alyce Mace"
       person_id: "4134"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dancer"
-      performer: "Andrea Downing"
-      person_id: "4575"
       billing: null
       start: null
       end: null
@@ -80,23 +66,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ethel"
-      performer: "Assotta Marshall"
-      person_id: "7513"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Greek (Congress of Beauties)"
       performer: "Audrey Keane"
       person_id: "7621"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Singers (Girls)"
-      performer: "Bettina Thayer"
-      person_id: "10444"
       billing: null
       start: null
       end: null
@@ -206,13 +178,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Dancers (Boys)"
-      performer: "Claude Marchant"
-      person_id: "18796"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ellie"
       performer: "Colette Lyons"
       person_id: "19288"
@@ -258,20 +223,6 @@ people:
     - character: "Child"
       performer: "Edward Hayes"
       person_id: "27961"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dancer"
-      performer: "Elana Keller"
-      person_id: "28939"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Indian"
-      performer: "Eleanor Boleyn"
-      person_id: "28985"
       billing: null
       start: null
       end: null
@@ -458,13 +409,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Magnolia"
-      performer: "Jan Clayton"
-      person_id: "52384"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "French (Congress of Beauties)"
       performer: "Janice Bodenhoff"
       person_id: "52973"
@@ -475,13 +419,6 @@ people:
     - character: "Singer"
       performer: "Jean Jones"
       person_id: "53603"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Fatima"
-      performer: "Jean Reeves"
-      person_id: "53718"
       billing: null
       start: null
       end: null
@@ -535,23 +472,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Dancer"
-      performer: "La Verne French"
-      person_id: "64457"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Singers (Girls)"
       performer: "Linda Mason"
       person_id: "67792"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dolly"
-      performer: "Lydia Fredericks"
-      person_id: "70294"
       billing: null
       start: null
       end: null
@@ -573,13 +496,6 @@ people:
     - character: "Singers (Girls)"
       performer: "Marion Holvas"
       person_id: "74094"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dancer"
-      performer: "Marta Becket"
-      person_id: "75021"
       billing: null
       start: null
       end: null
@@ -622,27 +538,6 @@ people:
     - character: "Dancers (Girls)"
       performer: "Ora Leak"
       person_id: "86103"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Drunk"
-      performer: "Paul Shiers"
-      person_id: "87982"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dancer"
-      performer: "Paula Kaye"
-      person_id: "88141"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Sal"
-      performer: "Pearl Primus"
-      person_id: "88397"
       billing: null
       start: null
       end: null
@@ -752,23 +647,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Bora"
-      performer: "Talley Beatty"
-      person_id: "102963"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Dancers (Boys)"
       performer: "Terry Dawson"
       person_id: "103528"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Man with guitar"
-      performer: "Thomas Bowman"
-      person_id: "104366"
       billing: null
       start: null
       end: null
@@ -808,13 +689,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Dancers (Girls)"
-      performer: "Vivian Cherry"
-      person_id: "108130"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Singers (Boys)"
       performer: "Walter Mosby"
       person_id: "109213"
@@ -825,13 +699,6 @@ people:
     - character: "Singers (Boys)"
       performer: "William Bender"
       person_id: "110247"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Singer"
-      performer: "William C Smith"
-      person_id: "110339"
       billing: null
       start: null
       end: null
@@ -1614,11 +1481,9 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| Ata | Alma Sutton |
 | Ata; Dancer | Alma Sutton |
 | Backwoodsman | Howard Frank |
 | Barker; Singer | Hayes Gordon |
-| Bora | Talley Beatty |
 | Bora; Dancer | Talley Beatty |
 | Cap'n Andy | Ralph Dumke |
 | Captain Andy | Ralph Dumke |
@@ -1643,19 +1508,14 @@ No pre-Broadway engagement recorded.
 | Dancer | Yvonne Tibor |
 | Dancer | Carol Harriton |
 | Dancer | Eddie Howland |
-| Dancer | Elana Keller |
 | Dancer | Elmira Jones Bey |
 | Dancer | Francisco Xavier |
 | Dancer | Gerard Leavitt |
-| Dancer | Andrea Downing |
 | Dancer | Henry Wessel |
 | Dancer | Jeanne Reeves |
 | Dancer | Joe Nash |
-| Dancer | La Verne French |
-| Dancer | Marta Becket |
 | Dancer | Nick Nadeau |
 | Dancer | Ora Leak |
-| Dancer | Paula Kaye |
 | Dancer; English | Marta Becket |
 | Dancer; Fatima | Jean Reeves |
 | Dancer; French | Janice Bodenhoff |
@@ -1671,29 +1531,22 @@ No pre-Broadway engagement recorded.
 | Dancers (Boys) | "ii" Stanley Simmons |
 | Dancers (Boys) | Terry Dawson |
 | Dancers (Boys) | William Weber |
-| Dancers (Boys) | Claude Marchant |
 | Dancers (Boys) | Eddie Howland |
 | Dancers (Boys) | Francisco Xavier |
 | Dancers (Boys) | Joseph Nash |
 | Dancers (Boys) | Nick Nadeau |
-| Dancers (Girls) | Vivian Cherry |
 | Dancers (Girls) | Elmira Jones Bey |
 | Dancers (Girls) | Ora Leak |
-| Dolly | Lydia Fredericks |
 | Dolly; Singer | Lydia Fredericks |
 | Doorman at Trocadero; Singer | William C Smith |
-| Drunk | Paul Shiers |
 | Drunk; Singer | Paul Shiers |
 | Ellie | Colette Lyons |
-| Ethel | Assotta Marshall |
 | Ethel; Singer | Assotta Marshall |
-| Fatima | Jean Reeves |
 | Fatima | Jeane Reeves |
 | Frank | Buddy Ebsen |
 | French (Congress of Beauties) | Janice Bodenhoff |
 | Gaylord Ravenal | Charles Fredericks |
 | Greek (Congress of Beauties) | Audrey Keane |
-| Indian | Eleanor Boleyn |
 | Jake | Max Showalter |
 | Jeb | Duncan Scott |
 | Jim | Jack Daley |
@@ -1704,8 +1557,6 @@ No pre-Broadway engagement recorded.
 | Kim; Magnolia | Jan Clayton |
 | Landlady | Sara Floyd |
 | Lottie | Nancy Kenyon |
-| Magnolia | Jan Clayton |
-| Man with guitar | Thomas Bowman |
 | Man with guitar; Singer | Thomas Bowman |
 | Mother Superior | Iris Manley |
 | Old Lady on the Levee | Frederica Slemons |
@@ -1716,12 +1567,10 @@ No pre-Broadway engagement recorded.
 | Rubber Face | Francis Mahoney |
 | Rubber Face | Francis X Mahoney |
 | Russian (Congress of Beauties) | Olga Lunick |
-| Sal | Pearl Primus |
 | Sally; Singer | Bettina Thayer |
 | Singer | Tom Bowman |
 | Singer | Walter Mosby |
 | Singer | William Bender |
-| Singer | William C Smith |
 | Singer | William Cole |
 | Singer | William McDaniel |
 | Singer | William Sol |
@@ -1773,7 +1622,6 @@ No pre-Broadway engagement recorded.
 | Singers (Boys) | Jerome Addison |
 | Singers (Boys) | John Garth III |
 | Singers (Boys) | Robert Kimberly |
-| Singers (Girls) | Bettina Thayer |
 | Singers (Girls) | Carmine Alexandria |
 | Singers (Girls) | Clarise Crawford |
 | Singers (Girls) | Ethel Brown White |

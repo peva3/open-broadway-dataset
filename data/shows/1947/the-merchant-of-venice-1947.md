@@ -37,13 +37,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Prince of Aragon"
-      performer: "David Dodimead"
-      person_id: "21673"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Shylock"
       performer: "Donald Wolfit"
       person_id: "24408"
@@ -319,7 +312,6 @@ No pre-Broadway engagement recorded.
 | Nerissa | Marion Marshall |
 | Old Gobbo | Malcolm Watson |
 | Portia | Rosalind Iden |
-| Prince of Aragon | David Dodimead |
 | Prince of Morocco | Robert Algar |
 | Salarino | Richard Blythe |
 | Shylock | Donald Wolfit |

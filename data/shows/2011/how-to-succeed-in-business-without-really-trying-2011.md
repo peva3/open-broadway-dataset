@@ -45,13 +45,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Kathy"
-      performer: "Cameron Adams"
-      person_id: "14034"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Mr. Jenkins"
       performer: "Charlie Sutton"
       person_id: "17243"
@@ -136,13 +129,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "TV Announcer"
-      performer: "Kevin Covert"
-      person_id: "63620"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Mr. Peterson"
       performer: "Marty Lawson"
       person_id: "75419"
@@ -188,13 +174,6 @@ people:
     - character: "Mr. Gatch"
       performer: "Nick Mayo"
       person_id: "84690"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Scrub Woman"
-      performer: "Paige Faure"
-      person_id: "86565"
       billing: null
       start: null
       end: null
@@ -291,20 +270,6 @@ people:
       end: null
       note: null
     - character: "Unnamed role"
-      performer: "Stephanie Rothenberg"
-      person_id: "101168"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Paige Faure"
-      person_id: "86565"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
       performer: "Michael Urie"
       person_id: "79248"
       billing: null
@@ -335,13 +300,6 @@ people:
     - character: "Bert Bratt"
       performer: "Michael Park"
       person_id: "79046"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "The Voice of the Narrator"
-      performer: "Anderson Cooper"
-      person_id: "4503"
       billing: null
       start: null
       end: null
@@ -2037,7 +1995,6 @@ No pre-Broadway engagement recorded.
 | Hedy La Rue | Tammy Blanchard |
 | J. Pierrepont Finch | Daniel Radcliffe |
 | J.B. Biggley | John Larroquette |
-| Kathy | Cameron Adams |
 | Kathy; Scrub Woman | Cameron Adams |
 | Lily | Samantha Zack |
 | Meredith | Stephanie Rothenberg |
@@ -2063,16 +2020,11 @@ No pre-Broadway engagement recorded.
 | Performer | Michaeljon Slinger |
 | Performer | Sarah O'Gleby |
 | Rosemary Pilkington | Rose Hemingway |
-| Scrub Woman | Paige Faure |
 | Smitty | Mary Faber |
-| The Voice of the Narrator | Anderson Cooper |
 | Toynbee | David Hull |
-| TV Announcer | Kevin Covert |
 | Twimble | Rob Bartlett |
-| Unnamed role | Stephanie Rothenberg |
 | Unnamed role | Darren Criss |
 | Unnamed role | Michael Urie |
-| Unnamed role | Paige Faure |
 | Unnamed role | Patty Goble |
 | Unnamed role | Beau Bridges |
 | Unnamed role | Sara Jean Ford |

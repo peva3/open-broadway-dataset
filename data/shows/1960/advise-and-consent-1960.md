@@ -142,13 +142,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Senate Clerk"
-      performer: "John Boyd"
-      person_id: "56945"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "The President of the U.S."
       performer: "Judson Laire"
       person_id: "60752"
@@ -222,13 +215,6 @@ people:
     - character: "Vice President"
       performer: "Tom Shirley"
       person_id: "105615"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Newsman One"
-      performer: "Vince O'Brien"
-      person_id: "107383"
       billing: null
       start: null
       end: null
@@ -635,7 +621,6 @@ No pre-Broadway engagement recorded.
 | Herbert Gelman | Woodrow Parfrey |
 | Liz | Joan Hotchkis |
 | Mabel Anderson | Sally Kemp |
-| Newsman One | Vince O'Brien |
 | Newsman One; Rally Speaker | Vince O'Brien |
 | Newsman Three; Senate Clerk | John Boyd |
 | Newsman Two | Frank Roberts |
@@ -644,7 +629,6 @@ No pre-Broadway engagement recorded.
 | Richardson | Leslie Litomy |
 | Seab Cooley | Henry Jones |
 | Secretary | Peggy Fenn |
-| Senate Clerk | John Boyd |
 | Senator, Guard, Page, Aide, etc. | William Farmer |
 | Senator, Guard, Page, Aide, etc. | Al Kavanagh |
 | Senator, Guard, Page, Aide, etc. | Dan Charles |

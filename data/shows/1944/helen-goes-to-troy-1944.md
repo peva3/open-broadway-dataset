@@ -72,13 +72,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Minerva"
-      performer: "Doris Blake"
-      person_id: "24624"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble"
       performer: "Edwin Alberian"
       person_id: "28421"
@@ -170,13 +163,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ballet"
-      performer: "Jane Kiser"
-      person_id: "52645"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Helen"
       performer: "Jarmila Novotna"
       person_id: "53080"
@@ -201,13 +187,6 @@ people:
     - character: "Ensemble"
       performer: "John Gould"
       person_id: "57578"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "White Wing"
-      performer: "John Guelis"
-      person_id: "57602"
       billing: null
       start: null
       end: null
@@ -292,13 +271,6 @@ people:
     - character: "Ensemble"
       performer: "Matilda Strazza"
       person_id: "76542"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dancer"
-      performer: "Michael Mann"
-      person_id: "78934"
       billing: null
       start: null
       end: null
@@ -730,7 +702,6 @@ No pre-Broadway engagement recorded.
 | Ballet | David Ahdar |
 | Ballet | Edwina Seaver |
 | Ballet | Galina Razoumova |
-| Ballet | Jane Kiser |
 | Ballet | Katherine Clark |
 | Ballet | Lee Lauterbur |
 | Ballet | Nicholas Beriozoff |
@@ -742,7 +713,6 @@ No pre-Broadway engagement recorded.
 | Dancer | George Chaffee |
 | Dancer | Kathryn Lee |
 | Dancer | Katia Geleznova |
-| Dancer | Michael Mann |
 | Discordia | Rose Inghram |
 | Ensemble | Vincent Henry |
 | Ensemble | Virginia Beeler |
@@ -776,7 +746,6 @@ No pre-Broadway engagement recorded.
 | Lady-in-Waiting; Ballet | Jane Kiser |
 | Leila | Phyllis Hill |
 | Menelaus | Ernest Truex |
-| Minerva | Doris Blake |
 | Minerva; Parthenis | Doris Blake |
 | Orestes | Donald Buka |
 | Paris | William Horne |
@@ -784,7 +753,6 @@ No pre-Broadway engagement recorded.
 | Philocomus | George Rasely |
 | Policeman; Dancer | Michael Mann |
 | Venus | Peggy Corday |
-| White Wing | John Guelis |
 | White Wing; Dancer | John Guelis |
 
 Roles are alphabetical; the source does not preserve billing order.

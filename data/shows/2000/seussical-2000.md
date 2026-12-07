@@ -44,13 +44,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Marshal of the Court"
-      performer: "Ann Harada"
-      person_id: "5286"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "JoJo"
       performer: "Anthony Blair Hall"
       person_id: "6129"
@@ -61,34 +54,6 @@ people:
     - character: "The Cat in the Hat"
       performer: "Bryan Batt"
       person_id: "13289"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Casey Nicholaw"
-      person_id: "15244"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Bird Girl"
-      performer: "Catrice Joseph"
-      person_id: "15533"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Vlad Vladikoff"
-      performer: "Darren Lee"
-      person_id: "21328"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Wickersham Brother"
-      performer: "David Engel"
-      person_id: "21707"
       billing: null
       start: null
       end: null
@@ -107,30 +72,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Judge Yertle the Turtle"
-      performer: "Devin Richards"
-      person_id: "23204"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Grandpa Who"
-      performer: "Eddie Korbich"
-      person_id: "26768"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "General Genghis Kahn Schmitz"
       performer: "Eric Devine"
       person_id: "31142"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Eric Jordan Young"
-      person_id: "31177"
       billing: null
       start: null
       end: null
@@ -142,13 +86,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble"
-      performer: "Jennifer Cody"
-      person_id: "54509"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Performer"
       performer: "Jenny Hill"
       person_id: "54656"
@@ -156,37 +93,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble"
-      performer: "Jerome Vivona"
-      person_id: "54859"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Cat's Helper"
-      performer: "Joyce Chittick"
-      person_id: "60497"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Cat's Helper"
-      performer: "Justin Greer"
-      person_id: "61569"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Horton the Elephant"
       performer: "Kevin Chamberlin"
       person_id: "63612"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Mary Ann Lamb"
-      person_id: "75541"
       billing: null
       start: null
       end: null
@@ -205,13 +114,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble"
-      performer: "Monique L Midgette"
-      person_id: "81676"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Sour Kangaroo"
       performer: "Monique Midgette"
       person_id: "81679"
@@ -226,20 +128,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble"
-      performer: "Sara Gettelfinger"
-      person_id: "98626"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Sour Kangaroo"
-      performer: "Sharon Wilkins"
-      person_id: "99559"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Performer"
       performer: "Shaun Amyot"
       person_id: "99569"
@@ -250,20 +138,6 @@ people:
     - character: "The Mayor of Whoville"
       performer: "Stuart Zagnit"
       person_id: "101884"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Tom Plotkin"
-      person_id: "105563"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "The Grinch"
-      performer: "William Ryall"
-      person_id: "111426"
       billing: null
       start: null
       end: null
@@ -285,13 +159,6 @@ people:
     - character: "Unnamed role"
       performer: "Aaron Carter"
       person_id: "pbp-aaroncarter"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "JoJo [Alternate]"
-      performer: "Andrew Keenan Bolger"
-      person_id: "4732"
       billing: null
       start: null
       end: null
@@ -1406,26 +1273,15 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| Bird Girl | Catrice Joseph |
 | Bird Girl; Ensemble | Catrice Joseph |
 | Bird Girl; Ensemble | Natascia Diaz |
 | Bird Girl; Ensemble | Sara Gettelfinger |
-| Cat's Helper | Joyce Chittick |
-| Cat's Helper | Justin Greer |
 | Cat's Helper; Ensemble | Jennifer Cody |
 | Cat's Helper; Ensemble | Jerome Vivona |
 | Cat's Helper; Ensemble | Joyce Chittick |
 | Cat's Helper; Ensemble | Justin Greer |
 | Cat's Helper; Ensemble | Mary Ann Lamb |
-| Ensemble | Tom Plotkin |
-| Ensemble | Casey Nicholaw |
-| Ensemble | Eric Jordan Young |
-| Ensemble | Jennifer Cody |
-| Ensemble | Jerome Vivona |
-| Ensemble | Mary Ann Lamb |
-| Ensemble | Monique L Midgette |
 | Ensemble | Natascia A Díaz |
-| Ensemble | Sara Gettelfinger |
 | Ensemble; General Schmitz | Erick Devine |
 | Ensemble; Grandma Who | Monique L Midgette |
 | Ensemble; Grandpa Who | Eddie Korbich |
@@ -1440,13 +1296,9 @@ No pre-Broadway engagement recorded.
 | Ensemble; Wickersham Brother | Eric Jordan Young |
 | General Genghis Kahn Schmitz | Eric Devine |
 | Gertrude McFuzz | Janine LaManna |
-| Grandpa Who | Eddie Korbich |
 | Horton the Elephant | Kevin Chamberlin |
 | JoJo | Andrew Keenan Bolger |
 | JoJo | Anthony Blair Hall |
-| JoJo [Alternate] | Andrew Keenan Bolger |
-| Judge Yertle the Turtle | Devin Richards |
-| Marshal of the Court | Ann Harada |
 | Mayzie LaBird | Michele Pawk |
 | Mrs. Mayor | Alice Playten |
 | Performer | David Lowenstein |
@@ -1454,17 +1306,13 @@ No pre-Broadway engagement recorded.
 | Performer | Michelle Kittrell |
 | Performer | Shaun Amyot |
 | Sour Kangaroo | Monique Midgette |
-| Sour Kangaroo | Sharon Wilkins |
 | The Cat in the Hat | Bryan Batt |
 | The Cat in the Hat | David Shiner |
-| The Grinch | William Ryall |
 | The Mayor of Whoville | Stuart Zagnit |
 | Unnamed role | Cathy Rigby |
 | Unnamed role | Rosie O'Donnell |
 | Unnamed role | Aaron Carter |
 | Unnamed role | Cameron Bowen |
-| Vlad Vladikoff | Darren Lee |
-| Wickersham Brother | David Engel |
 
 Roles are alphabetical; the source does not preserve billing order.
 

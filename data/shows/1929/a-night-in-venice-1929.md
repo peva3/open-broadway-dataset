@@ -283,13 +283,6 @@ people:
       end: null
       note: null
     - character: "Performer"
-      performer: "Florence Powell"
-      person_id: "34209"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
       performer: "Fodi Brown"
       person_id: "34401"
       billing: null
@@ -380,13 +373,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Dancing Girl"
-      performer: "Jackie Paige"
-      person_id: "50825"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Boy"
       performer: "James H Beattie"
       person_id: "51589"
@@ -432,13 +418,6 @@ people:
     - character: "Performer"
       performer: "Joe Michon"
       person_id: "56429"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Harry DeCosta"
-      performer: "John Byam"
-      person_id: "57006"
       billing: null
       start: null
       end: null
@@ -612,13 +591,6 @@ people:
       end: null
       note: null
     - character: "Performer"
-      performer: "Sarah Granzow"
-      person_id: "98728"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
       performer: "Shadurskaya and Kuderoff"
       person_id: "99454"
       billing: null
@@ -670,13 +642,6 @@ people:
     - character: "Boy"
       performer: "Tommy Kerns"
       person_id: "105738"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ernest Fairworth"
-      performer: "Walter Armin"
-      person_id: "108917"
       billing: null
       start: null
       end: null
@@ -1005,13 +970,10 @@ No pre-Broadway engagement recorded.
 | Dancing Girl | Dorothy Chadwick |
 | Dancing Girl | Evelyn Dehkes |
 | Dancing Girl | Gladys Granzow |
-| Dancing Girl | Jackie Paige |
 | Dancing Girl | Jeannette Waite |
 | Dancing Girl | Olive Hollingshead |
 | Dancing Girl; May Gray | Jackie Paige |
-| Ernest Fairworth | Walter Armin |
 | Freddy | Fred Sanborn |
-| Harry DeCosta | John Byam |
 | Harry DeCosta; Performer | John Byam |
 | Irene Trainer | Ann Seymour |
 | Jack Graham | Morton Havel |
@@ -1031,7 +993,6 @@ No pre-Broadway engagement recorded.
 | Performer | Bear |
 | Performer | E Riadnoff |
 | Performer | Ferral and Paul |
-| Performer | Florence Powell |
 | Performer | Fodi Brown |
 | Performer | Allen Foster Girls |
 | Performer | George Terechenko |
@@ -1039,7 +1000,6 @@ No pre-Broadway engagement recorded.
 | Performer | Joe Michon |
 | Performer | Paul DeWees |
 | Performer | Peter Michon |
-| Performer | Sarah Granzow |
 | Performer | Shadurskaya and Kuderoff |
 | Performer; Dancing Girl | Sarah Granzow |
 | Performer; Show Girl | Florence Powell |

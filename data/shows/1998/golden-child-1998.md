@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Ghost"
-      performer: "James Saito"
-      person_id: "52123"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Reverend Anthony Baines"
       performer: "John Horton"
       person_id: "57750"
@@ -51,44 +44,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ghost"
-      performer: "Julienne Hanzelka Kim"
-      person_id: "61265"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ma"
-      performer: "Julyana Soelistyo"
-      person_id: "61370"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Eng Luan"
       performer: "Kim Miyori"
       person_id: "63809"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ghost"
-      performer: "Lisa Li"
-      person_id: "68016"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Eng Eling"
-      performer: "Ming Na Wen"
-      person_id: "80254"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Eng Tieng-Bin"
-      performer: "Randall Duk Kim"
-      person_id: "91289"
       billing: null
       start: null
       end: null
@@ -682,17 +640,11 @@ No pre-Broadway engagement recorded.
 | Andrew Kwong; Eng Tieng-Bin | Randall Duk Kim |
 | Elizabeth Kwong; Eng Eling | Ming Na Wen |
 | Eng Ahn; Ma | Julyana Soelistyo |
-| Eng Eling | Ming Na Wen |
 | Eng Luan | Kim Miyori |
 | Eng Siu-Yong | Tsai Chin |
-| Eng Tieng-Bin | Randall Duk Kim |
-| Ghost | James Saito |
-| Ghost | Julienne Hanzelka Kim |
-| Ghost | Lisa Li |
 | Ghost; Servant | James Saito |
 | Ghost; Servant | Julienne Hanzelka Kim |
 | Ghost; Servant | Lisa Li |
-| Ma | Julyana Soelistyo |
 | Reverend Anthony Baines | John Horton |
 | Reverend Anthony Baines | Jonathan Bustle |
 

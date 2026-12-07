@@ -51,13 +51,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Unnamed role"
-      performer: "Garret Dillahunt"
-      person_id: "37625"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Old Margaret"
       performer: "Irene Dailey"
       person_id: "48422"
@@ -89,13 +82,6 @@ people:
     - character: "Bertha"
       performer: "Stephanie A Jones"
       person_id: "101115"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Tom Beckett"
-      person_id: "105293"
       billing: null
       start: null
       end: null
@@ -511,8 +497,6 @@ No pre-Broadway engagement recorded.
 | The Cavalry Captain | Frank Langella |
 | The Doctor | Jonathan Bray |
 | The Pastor | Ivar Brogger |
-| Unnamed role | Tom Beckett |
-| Unnamed role | Garret Dillahunt |
 | Unnamed role | Kyle Fabel |
 
 Roles are alphabetical; the source does not preserve billing order.

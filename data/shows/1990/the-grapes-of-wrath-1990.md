@@ -37,27 +37,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "2nd Narrator"
-      performer: "Cheryl Lynn Bruce"
-      person_id: "17507"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Hooper Ranch Bookkeeper"
-      performer: "Eric Simonson"
-      person_id: "31253"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "1st Narrator"
-      performer: "Francis Guinan"
-      person_id: "35014"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Tom Joad"
       performer: "Gary Sinise"
       person_id: "37768"
@@ -149,13 +128,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Hooper Ranch Guard"
-      performer: "Michael Hartman"
-      person_id: "78752"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Grampa"
       performer: "Nathan Davis"
       person_id: "83914"
@@ -177,23 +149,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Floyd Knowles"
-      performer: "Rick Snyder"
-      person_id: "93358"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Pa"
       performer: "Robert Breuler"
       person_id: "93796"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Mayer of Hooverville"
-      performer: "Ron Crawford"
-      person_id: "95609"
       billing: null
       start: null
       end: null
@@ -212,23 +170,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Car Salesman"
-      performer: "Skipp Sudduth"
-      person_id: "100392"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Gas Station Attendant"
       performer: "Steve Ramsey"
       person_id: "101573"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Car Salesman"
-      performer: "Terrance MacNamara"
-      person_id: "103483"
       billing: null
       start: null
       end: null
@@ -1200,9 +1144,7 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| 1st Narrator | Francis Guinan |
 | 1st Narrator; Car Salesman; Mr. Wainwright; The Man Going Back; Weedpatch Camp Director | Francis Guinan |
-| 2nd Narrator | Cheryl Lynn Bruce |
 | 2nd Narrator; Elizabeth Sandry | Cheryl Lynn Bruce |
 | 3rd Narrator; Contractor; Gas Station Owner; Hooper Ranch Guard | Michael Hartman |
 | 4th Narrator; Car Salesman; Deputy Sheriff | Skipp Sudduth |
@@ -1214,21 +1156,15 @@ No pre-Broadway engagement recorded.
 | Al's Girl | Jessica Wilder |
 | Camp Nurse | Nicola Sheara |
 | Camp Proprietor; Car Salesman | Terrance MacNamara |
-| Car Salesman | Skipp Sudduth |
-| Car Salesman | Terrance MacNamara |
 | Car Salesman | Keith Byron Kirk |
 | Car Salesman; Hooper Ranch Bookkeeper | Eric Simonson |
 | Connie Rivers | Mark Deakins |
-| Floyd Knowles | Rick Snyder |
 | Floyd Knowles; Muley Graves | Rick Snyder |
 | Gas Station Attendant | Steve Ramsey |
 | Grampa | Nathan Davis |
 | Granma | Lucina Paquet |
-| Hooper Ranch Bookkeeper | Eric Simonson |
-| Hooper Ranch Guard | Michael Hartman |
 | Jim Casy | Terry Kinney |
 | Ma | Lois Smith |
-| Mayer of Hooverville | Ron Crawford |
 | Mayer of Hooverville; Willy | Ron Crawford |
 | Mrs. Wainwright | Rondi Reed |
 | Musician - Guitar | William Schwarz |

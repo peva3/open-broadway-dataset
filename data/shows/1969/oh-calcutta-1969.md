@@ -94,29 +94,8 @@ people:
       end: null
       note: null
     - character: "Performer"
-      performer: "Peter Schickele"
-      person_id: "89421"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
       performer: "Raina Barrett"
       person_id: "90973"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Robert Dennis"
-      person_id: "93980"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Stanley Walden"
-      person_id: "100971"
       billing: null
       start: null
       end: null
@@ -554,7 +533,6 @@ No pre-Broadway engagement recorded.
 | "The Open Window" Performer | Stanley Walden |
 | "The Open Window" Performer | Peter Schickele |
 | "The Open Window" Performer | Robert Dennis |
-| Performer | Stanley Walden |
 | Performer | Bill Macy |
 | Performer | Boni Enten |
 | Performer | Alan Rachins |
@@ -564,9 +542,7 @@ No pre-Broadway engagement recorded.
 | Performer | Margo Sappington |
 | Performer | Mark Dempsey |
 | Performer | Nancy Tribush |
-| Performer | Peter Schickele |
 | Performer | Raina Barrett |
-| Performer | Robert Dennis |
 | Unnamed role | William Knight |
 | Unnamed role | Cyndi Howard |
 | Unnamed role | Eddie Phillips |

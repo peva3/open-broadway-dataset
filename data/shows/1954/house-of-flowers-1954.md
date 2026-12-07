@@ -30,23 +30,9 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Ensemble/Other Roles"
-      performer: "Ada Moore"
-      person_id: "712"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Townsperson"
       performer: "Albert Popwell"
       person_id: "2198"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Alvin Ailey"
-      person_id: "4081"
       billing: null
       start: null
       end: null
@@ -68,13 +54,6 @@ people:
     - character: "Carmen"
       performer: "Carmen De Lavallade"
       person_id: "14611"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Cristyne Lawson"
-      person_id: "20057"
       billing: null
       start: null
       end: null
@@ -107,13 +86,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Don Redman"
-      person_id: "24080"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Pansy"
       performer: "Enid Mosier"
       person_id: "31037"
@@ -142,30 +114,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Herbert Stubbs"
-      person_id: "46734"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Hubert Dilworth"
-      person_id: "47601"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Captain Jonas [replaced in previews]"
       performer: "Jacques Aubuchon"
       person_id: "51001"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Joseph Comadore"
-      person_id: "59498"
       billing: null
       start: null
       end: null
@@ -198,23 +149,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Mary Louise"
-      person_id: "76012"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Mamselle Honolulu"
       performer: "Mary Mon Toy"
       person_id: "76123"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Mother"
-      performer: "Miriam Burton"
-      person_id: "80376"
       billing: null
       start: null
       end: null
@@ -236,13 +173,6 @@ people:
     - character: "Townsperson"
       performer: "Phillip Hepburn"
       person_id: "89914"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Rawn Spearman"
-      person_id: "91458"
       billing: null
       start: null
       end: null
@@ -782,15 +712,6 @@ No pre-Broadway engagement recorded.
 | Do | Winston George Henriques |
 | Don't | Solomon Earl Green |
 | Duchess of the Sea; Mother | Miriam Burton |
-| Ensemble/Other Roles | Cristyne Lawson |
-| Ensemble/Other Roles | Don Redman |
-| Ensemble/Other Roles | Alvin Ailey |
-| Ensemble/Other Roles | Herbert Stubbs |
-| Ensemble/Other Roles | Hubert Dilworth |
-| Ensemble/Other Roles | Joseph Comadore |
-| Ensemble/Other Roles | Ada Moore |
-| Ensemble/Other Roles | Mary Louise |
-| Ensemble/Other Roles | Rawn Spearman |
 | Gladiola | Ada Moore |
 | Madame Fleur | Pearl Bailey |
 | Madame Tango | Juanita Hall |
@@ -799,7 +720,6 @@ No pre-Broadway engagement recorded.
 | Mamselle Ibo-Lele | Pearl Reynolds |
 | Monsieur Jamison | Bill Sharron |
 | Monsieur Jamison | Dino DiLuca |
-| Mother | Miriam Burton |
 | One of the Sisters Meringue | Leu Comacho |
 | One of the Sisters Meringue | Margot Small |
 | Ottilie (alias Violet) | Diahann Carroll |

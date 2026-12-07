@@ -44,13 +44,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Martinez"
-      performer: "Hiram Delgado"
-      person_id: "47082"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Mason Marzac"
       performer: "Jesse Tyler Ferguson"
       person_id: "55132"
@@ -75,13 +68,6 @@ people:
     - character: "Takeshi Kawabata"
       performer: "Julian Cihi"
       person_id: "61059"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Skipper"
-      performer: "Ken Marks"
-      person_id: "63192"
       billing: null
       start: null
       end: null
@@ -803,13 +789,11 @@ No pre-Broadway engagement recorded.
 | Jason Chenier | Tyler Lansing Weaks |
 | Jason Chenier | Will Harrison |
 | Kippy Sunderstrom | Patrick J Adams |
-| Martinez | Hiram Delgado |
 | Martinez; Policeman | Hiram Delgado |
 | Mason Marzac | Jesse Tyler Ferguson |
 | Rodriguez | Joel Perez |
 | Rodriguez; Policeman | Eduardo Ramos |
 | Shane Mungitt | Michael Oberholtzer |
-| Skipper | Ken Marks |
 | Skipper; William R. Danziger | Ken Marks |
 | Takeshi Kawabata | Julian Cihi |
 | Toddy Koovitz | Carl Lundstedt |

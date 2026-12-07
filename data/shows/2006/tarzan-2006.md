@@ -100,13 +100,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble"
-      performer: "Horace V Rogers"
-      person_id: "47304"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Performer"
       performer: "JD Aubrey Smith"
       person_id: "49879"
@@ -311,22 +304,8 @@ people:
       end: null
       note: null
     - character: "Unnamed role"
-      performer: "Donnie R Keshawarz"
-      person_id: "24497"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
       performer: "Dylan Riley Snyder"
       person_id: "pbp-dylanrileysnyder"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Alex Rutherford"
-      person_id: "2541"
       billing: null
       start: null
       end: null
@@ -1675,7 +1654,6 @@ No pre-Broadway engagement recorded.
 | Ensemble | Celina Carvajal |
 | Ensemble | Dwayne Clark |
 | Ensemble | Anastacia McCleskey |
-| Ensemble | Horace V Rogers |
 | Ensemble | Andy Pellick |
 | Ensemble | John Elliott Oyzon |
 | Ensemble | Kara Madrid |
@@ -1708,8 +1686,6 @@ No pre-Broadway engagement recorded.
 | Tarzan | Josh Strickland |
 | Terk | Chester Gregory |
 | Terk | Chester Gregory II |
-| Unnamed role | Donnie R Keshawarz |
-| Unnamed role | Alex Rutherford |
 | Unnamed role | Dwayne Clark |
 | Unnamed role | Kevin Massey |
 | Unnamed role | Michael Hollick |

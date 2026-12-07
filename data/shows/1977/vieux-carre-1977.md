@@ -93,23 +93,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Second Patrolman"
-      performer: "Reb Brownell"
-      person_id: "91846"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Writer"
       performer: "Richard Alfieri"
       person_id: "92465"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Guide"
-      performer: "Robert Colson"
-      person_id: "93901"
       billing: null
       start: null
       end: null
@@ -484,7 +470,6 @@ No pre-Broadway engagement recorded.
 | Blake; Second Patrolman | Reb Brownell |
 | Ella | Sharon Morrison |
 | First Patrolman | William Perley |
-| Guide | Robert Colson |
 | Guide; Judge (Voice) | Robert Colson |
 | Ida | Toni Darnay |
 | Jane | Diane Kagan |
@@ -497,7 +482,6 @@ No pre-Broadway engagement recorded.
 | Painter | Tom Aldredge |
 | Photographer | Jed Cooper |
 | Second Patrolman | William Pomeroy |
-| Second Patrolman | Reb Brownell |
 | Tye | John William Reilly |
 | Writer | Richard Alfieri |
 

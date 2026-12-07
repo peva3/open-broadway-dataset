@@ -171,64 +171,8 @@ people:
       end: null
       note: null
     - character: "A Reveler"
-      performer: "Glenn Bastian"
-      person_id: "40950"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "A Reveler"
-      performer: "Cindi Bulak"
-      person_id: "18259"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "A Reveler"
       performer: "Stephen deGhelder"
       person_id: "pbp-stephendeghelder"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "A Reveler"
-      performer: "Leah Horen"
-      person_id: "65496"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "A Reveler"
-      performer: "Norman Mathews"
-      person_id: "85448"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "A Reveler"
-      performer: "Pamela Peadon"
-      person_id: "86669"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "A Reveler"
-      performer: "Felix Rice"
-      person_id: "33635"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "A Reveler"
-      performer: "Sally Riggs"
-      person_id: "97973"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "A Reveler"
-      performer: "Gary Wales"
-      person_id: "37781"
       billing: null
       start: null
       end: null
@@ -600,18 +544,10 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | A Reveler | Tip Kelley |
-| A Reveler | Cindi Bulak |
-| A Reveler | Felix Rice |
 | A Reveler | Frank Newell |
-| A Reveler | Gary Wales |
-| A Reveler | Glenn Bastian |
 | A Reveler | Hal Watters |
-| A Reveler | Leah Horen |
 | A Reveler | Nina Trasoff |
-| A Reveler | Norman Mathews |
-| A Reveler | Pamela Peadon |
 | A Reveler | Patricia Lens |
-| A Reveler | Sally Riggs |
 | A Reveler | Stephen deGhelder |
 | Angel | Susan Watson |
 | Orphan | Michael Glenn Smith |

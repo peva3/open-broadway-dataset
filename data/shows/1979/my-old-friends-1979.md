@@ -51,13 +51,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "A Carpenter"
-      performer: "Fred Morsell"
-      person_id: "36563"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Mrs. Polianoffsky"
       performer: "Grace Carney"
       person_id: "41436"
@@ -469,7 +462,6 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| A Carpenter | Fred Morsell |
 | A Carpenter; Mr. Gettlinger | Fred Morsell |
 | Arias | Norberto Kerner |
 | Catlan | Allen Swift |

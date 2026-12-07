@@ -51,13 +51,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Katherine Anne Porter"
-      performer: "Carol Gustafson"
-      person_id: "14730"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Dylan Thomas"
       performer: "Dana Elcar"
       person_id: "20786"
@@ -79,23 +72,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Doctor"
-      performer: "Grant Code"
-      person_id: "41805"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "John Malcolm Brinnin"
       performer: "James Ray"
       person_id: "52071"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Nancy"
-      performer: "Janet Sarno"
-      person_id: "52940"
       billing: null
       start: null
       end: null
@@ -107,23 +86,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Reporter, party guest, student, servant"
-      performer: "Jonathan Moore"
-      person_id: "59171"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Caitlin Thomas"
       performer: "Kate Reid"
       person_id: "62113"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Reporter, party guest, student, servant"
-      performer: "Louisa Cabot"
-      person_id: "69316"
       billing: null
       start: null
       end: null
@@ -138,13 +103,6 @@ people:
     - character: "Angus Marius"
       performer: "Martin Garner"
       person_id: "75256"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Reporter, party guest, student, servant"
-      performer: "Paul Larson"
-      person_id: "87774"
       billing: null
       start: null
       end: null
@@ -570,23 +528,17 @@ No pre-Broadway engagement recorded.
 | Annabelle Graham-Pike | Jenny O'Hara |
 | Caitlin Thomas | Kate Reid |
 | Deck Officer; Reporter, party guest, student, servant | Jonathan Moore |
-| Doctor | Grant Code |
 | Doctor; Reporter, party guest, student, servant | Grant Code |
 | Dylan Thomas | Dana Elcar |
 | Dylan Thomas | Alec Guinness |
 | Elena Antone | Margaret Braidwood |
 | Jay Henry Antone | Ernest Graves |
 | John Malcolm Brinnin | James Ray |
-| Katherine Anne Porter | Carol Gustafson |
 | Katherine Anne Porter; Reporter, party guest, student, servant | Carol Gustafson |
 | Meg Stuart | Barbara Berjer |
-| Nancy | Janet Sarno |
 | Nancy; Reporter, party guest, student, servant | Janet Sarno |
 | Reporter, party guest, student, servant | Susan Willis |
-| Reporter, party guest, student, servant | Jonathan Moore |
 | Reporter, party guest, student, servant | Anthony Cannon |
-| Reporter, party guest, student, servant | Louisa Cabot |
-| Reporter, party guest, student, servant | Paul Larson |
 | Reporter, party guest, student, servant; Thelma Wonderland | Louisa Cabot |
 | Robert Mattock | Gordon B Clarke |
 

@@ -80,13 +80,6 @@ people:
       end: null
       note: null
     - character: "Unnamed role"
-      performer: "Daryl Tofa"
-      person_id: "pbp-daryltofa"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
       performer: "Alex Joseph Grayson"
       person_id: "pbp-alexjosephgrayson"
       billing: null
@@ -96,13 +89,6 @@ people:
     - character: "Darrel Curtis"
       performer: "Brent Comer"
       person_id: "pbp-brentcomer"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Dan Berry"
-      person_id: "pbp-danberry"
       billing: null
       start: null
       end: null
@@ -2424,8 +2410,6 @@ No pre-Broadway engagement recorded.
 | Unnamed role | Kevin Csolak |
 | Unnamed role | Alex Joseph Grayson |
 | Unnamed role | Caleb Mathura |
-| Unnamed role | Dan Berry |
-| Unnamed role | Daryl Tofa |
 | Unnamed role | Davis Wayne |
 | Unnamed role | Derek Jordan Taylor |
 | Unnamed role | Jackson Reagin |

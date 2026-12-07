@@ -65,13 +65,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Representative Sellers"
-      performer: "Jeff Weiss"
-      person_id: "54240"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Senator Bowman"
       performer: "Jerome Kilty"
       person_id: "54815"
@@ -82,13 +75,6 @@ people:
     - character: "Shepherd Hunter"
       performer: "John Dossett"
       person_id: "57296"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Vice President Burden"
-      performer: "Joseph Daly"
-      person_id: "59524"
       billing: null
       start: null
       end: null
@@ -128,30 +114,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Representative Proctor"
-      performer: "Tom McDermott"
-      person_id: "105505"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Senator Knight"
-      performer: "Wayne Knight"
-      person_id: "109606"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Senior Staffer"
       performer: "William Cain"
       person_id: "110345"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Mr. Picker"
-      performer: "Zach Grenier"
-      person_id: "112460"
       billing: null
       start: null
       end: null
@@ -567,23 +532,18 @@ No pre-Broadway engagement recorded.
 | Major Manley Battle | Daniel von Bargen |
 | Merry Chase | Melinda Mullins |
 | Mr. Boyle; Mr. Carver; Mr. Child; Mr. Picker | Zach Grenier |
-| Mr. Picker | Zach Grenier |
 | Page | Charles Geyer |
 | Page | Isiah Whitlock Jr. |
 | Page | Priscilla Shanks |
 | Representative Byers; Senator Knight; Steward Butler | Wayne Knight |
-| Representative Proctor | Tom McDermott |
 | Representative Proctor; Secretary of State Bishop | Tom McDermott |
-| Representative Sellers | Jeff Weiss |
 | Representative Sellers; Senator Bunting; Wylie Slaughter | Jeff Weiss |
 | Senator Bowman | Jerome Kilty |
-| Senator Knight | Wayne Knight |
 | Senior Staffer | William Cain |
 | Shepherd Hunter | John Dossett |
 | TNN Cameraman | Harold Dean James |
 | TNN Cameraman | Merrill Holtzman |
 | TNN Director | Katrina Stevens |
-| Vice President Burden | Joseph Daly |
 | Wife | Ann McDonough |
 
 Roles are alphabetical; the source does not preserve billing order.

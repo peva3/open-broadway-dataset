@@ -135,13 +135,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "James Cameron"
-      performer: "Paul Giamatti"
-      person_id: "87638"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Pat McGloin"
       performer: "Richard Riehle"
       person_id: "93087"
@@ -906,7 +899,6 @@ No pre-Broadway engagement recorded.
 | Harry Hope | James Hazeldine |
 | Hugo Kalmar | Stephen Singer |
 | Hugo Kalmar | Jarlath Conroy |
-| James Cameron | Paul Giamatti |
 | James Cameron (Jimmy Tomorrow) | Paul Giamatti |
 | Joe Mott | Clarke Peters |
 | Larry Slade | Tim Pigott Smith |

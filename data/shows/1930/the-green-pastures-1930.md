@@ -58,13 +58,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Second Woman"
-      performer: "Anna Mae Fritz"
-      person_id: "5620"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Tenor/Choir"
       performer: "Arthur Foster"
       person_id: "6998"
@@ -82,13 +75,6 @@ people:
     - character: "Baritone/Choir"
       performer: "Benjamin John Ragsdale"
       person_id: "9414"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Fourth Woman"
-      performer: "Benveneta Washington"
-      person_id: "9518"
       billing: null
       start: null
       end: null
@@ -117,13 +103,6 @@ people:
     - character: "Bass/Choir"
       performer: "Cecil McNair"
       person_id: "15606"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Isaac"
-      performer: "Charles H Moore"
-      person_id: "16410"
       billing: null
       start: null
       end: null
@@ -159,13 +138,6 @@ people:
     - character: "Baritone/Choir"
       performer: "DK Williams"
       person_id: "20396"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Hezdrel"
-      performer: "Daniel L Haynes"
-      person_id: "20976"
       billing: null
       start: null
       end: null
@@ -254,13 +226,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Angel/Townsperson"
-      performer: "Geneva Bythewood"
-      person_id: "38067"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Pharaoh"
       performer: "George Randol"
       person_id: "39292"
@@ -324,13 +289,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "First Scout"
-      performer: "Ivan Sharp"
-      person_id: "49132"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Cain the Sixth"
       performer: "James Fuller"
       person_id: "51534"
@@ -348,13 +306,6 @@ people:
     - character: "First Boy"
       performer: "Jazzlips Richardson Jr."
       person_id: "53401"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Archangel"
-      performer: "Jesse A Shipp"
-      person_id: "55095"
       billing: null
       start: null
       end: null
@@ -380,13 +331,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "First Cleaner"
-      performer: "Josephine Byrd"
-      person_id: "60154"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Soprano/Choir"
       performer: "Juanita Hall"
       person_id: "60620"
@@ -404,13 +348,6 @@ people:
     - character: "King's Favorite"
       performer: "Leona Winkler"
       person_id: "66331"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Cain"
-      performer: "Lou Vernon"
-      person_id: "68943"
       billing: null
       start: null
       end: null
@@ -467,13 +404,6 @@ people:
     - character: "Soprano/Choir"
       performer: "Mattie Harris"
       person_id: "76812"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Choir Leader"
-      performer: "McKinley Reeves"
-      person_id: "77922"
       billing: null
       start: null
       end: null
@@ -544,13 +474,6 @@ people:
     - character: "Alto/Choir"
       performer: "Ruthena Matson"
       person_id: "97509"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Another Officer"
-      performer: "Stanleigh Morrell"
-      person_id: "100830"
       billing: null
       start: null
       end: null
@@ -1008,13 +931,10 @@ No pre-Broadway engagement recorded.
 | Alto/Choir | Ruthena Matson |
 | Angel/Townsperson | Thula Oritz |
 | Angel/Townsperson | Elsie Byrd |
-| Angel/Townsperson | Geneva Bythewood |
 | Angel/Townsperson | Amy Escamilla |
 | Angel/Townsperson; Cain's Girl; Fourth Woman | Benveneta Washington |
 | Angel/Townsperson; Third Woman | Geneva Bythewood |
-| Another Officer | Stanleigh Morrell |
 | Another Officer; Ham; Joshua | Stanleigh Morrell |
-| Archangel | Jesse A Shipp |
 | Babylonian Band | Tommy Russell |
 | Babylonian Band | Carl Shorter |
 | Babylonian Band | Earl Bowie |
@@ -1030,7 +950,6 @@ No pre-Broadway engagement recorded.
 | Bass/Choir | Cecil McNair |
 | Bass/Choir | Frank Horace |
 | Boy Gambler | Louis Kelsey |
-| Cain | Lou Vernon |
 | Cain the Sixth | James Fuller |
 | Cain; The General | Lou Vernon |
 | Child | Verdon Perdue |
@@ -1043,23 +962,17 @@ No pre-Broadway engagement recorded.
 | Child | Margery Bumgardner |
 | Child | Philistine Bumgardner |
 | Child | Ruby Davis |
-| Choir Leader | McKinley Reeves |
 | Eve | Inez Richardson Wilson |
 | First Boy | Jazzlips Richardson Jr. |
-| First Cleaner | Josephine Byrd |
 | First Mammy Angel; Second Woman | Anna Mae Fritz |
-| First Scout | Ivan Sharp |
 | First Scout; Gambler; Prophet | Ivan Sharp |
 | First Woman | Dinks Thomas |
 | Flatfoot | Freddie Archibald |
-| Fourth Woman | Benveneta Washington |
 | Gabriel | Wesley Hill |
 | Gambler | Colington Hayes |
 | Ham | Homer Tutt |
 | Ham; High Priest | J Homer Tutt |
 | Head Magician | Arthur Porter |
-| Hezdrel | Daniel L Haynes |
-| Isaac | Charles H Moore |
 | Isaac; Mr. Deshee | Charles H Moore |
 | Jacob | Edgar Burks |
 | King of Babylon | Jay Mondaaye |
@@ -1077,7 +990,6 @@ No pre-Broadway engagement recorded.
 | Randolph | Joe Byrd |
 | Second Boy | Howard Washington |
 | Second Cleaner | Florence Fields |
-| Second Woman | Anna Mae Fritz |
 | Shem | Milton J Williams |
 | Soprano/Choir | Bertha Wright |
 | Soprano/Choir | Geraldine Gooding |

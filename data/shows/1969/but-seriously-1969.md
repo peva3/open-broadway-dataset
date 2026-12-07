@@ -30,97 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Performer"
-      performer: "Bethel Leslie"
-      person_id: "10366"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Beverly Penberthy"
-      person_id: "10954"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Dick Van Patten"
-      person_id: "23535"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Harry Packwood"
-      person_id: "44286"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Jen Jones"
-      person_id: "54394"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Lee Billington"
-      person_id: "65567"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Louis Guss"
-      person_id: "69103"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Nicolas Coster"
-      person_id: "84758"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Richard Dreyfuss"
-      person_id: "92675"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Robert Mandan"
-      person_id: "94486"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Sally Gracie"
-      person_id: "97925"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Steve Gravers"
-      person_id: "101521"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Tom Poston"
-      person_id: "105568"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Helga"
       performer: "Lee Billington"
       person_id: "65567"
@@ -429,19 +338,6 @@ No pre-Broadway engagement recorded.
 | Helen Arnold | Sally Gracie |
 | Helga | Lee Billington |
 | Louella Ann Pringle | Beverly Penberthy |
-| Performer | Steve Gravers |
-| Performer | Bethel Leslie |
-| Performer | Tom Poston |
-| Performer | Beverly Penberthy |
-| Performer | Dick Van Patten |
-| Performer | Harry Packwood |
-| Performer | Jen Jones |
-| Performer | Lee Billington |
-| Performer | Louis Guss |
-| Performer | Nicolas Coster |
-| Performer | Richard Dreyfuss |
-| Performer | Robert Mandan |
-| Performer | Sally Gracie |
 | Robert Arnold | Steve Gravers |
 | Stanley | Richard Dreyfuss |
 | The Hon. Newton Prince | Dick Van Patten |

@@ -59,13 +59,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Musician"
-      performer: "Beau Cunningham"
-      person_id: "8939"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Royal Child"
       performer: "Bunny Warner"
       person_id: "13477"
@@ -129,13 +122,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Musician"
-      performer: "Doria Avila"
-      person_id: "24594"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Musician (ballet)"
       performer: "Doris Avila"
       person_id: "24616"
@@ -171,23 +157,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Royal Dancer (ballet)"
-      performer: "Evelyn Giles"
-      person_id: "32885"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "King Simon (ballet)"
       performer: "Gemze De+Lappe"
       person_id: "37881"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "King Simon"
-      performer: "Gemze de Lappe"
-      person_id: "37882"
       billing: null
       start: null
       end: null
@@ -304,23 +276,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Royal Dancer (ballet)"
-      performer: "Lee Theodore"
-      person_id: "65748"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Phra Alack"
       performer: "Len Mence"
       person_id: "65928"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Priest"
-      performer: "Leonard Graves"
-      person_id: "66380"
       billing: null
       start: null
       end: null
@@ -332,13 +290,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Royal Dancer"
-      performer: "Margie James"
-      person_id: "72827"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Amazon"
       performer: "Maribel Hammer"
       person_id: "73298"
@@ -346,30 +297,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Royal Dancer (ballet)"
-      performer: "Marilyn Gennaro"
-      person_id: "73834"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Royal Dancer (ballet)"
-      performer: "Mary Burr"
-      person_id: "75637"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Amazon"
       performer: "Miriam Lawrence"
       person_id: "80415"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Royal Dancer (ballet)"
-      performer: "Nancy Lynch"
-      person_id: "83533"
       billing: null
       start: null
       end: null
@@ -405,20 +335,6 @@ people:
     - character: "Wife"
       performer: "Phyllis Wilcox"
       person_id: "90121"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Royal Dancer (ballet)"
-      performer: "Prue Ward"
-      person_id: "90468"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Musician"
-      performer: "Raul Celada"
-      person_id: "91446"
       billing: null
       start: null
       end: null
@@ -493,13 +409,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Drummer"
-      performer: "Tommy Gomez"
-      person_id: "105727"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "The King of Siam"
       performer: "Yul Brynner"
       person_id: "112343"
@@ -536,22 +445,8 @@ people:
       end: null
       note: null
     - character: "Unnamed role"
-      performer: "Stephanie Augustine"
-      person_id: "101117"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
       performer: "Terry Saunders"
       person_id: "103582"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Joseph Caruso"
-      person_id: "59478"
       billing: null
       start: null
       end: null
@@ -668,20 +563,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Unnamed role"
-      performer: "Jamie Bauer"
-      person_id: "52334"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Nancy Lynch"
-      person_id: "83533"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Princess"
       performer: "Andrea Del+Rosario"
       person_id: "4572"
@@ -748,13 +629,6 @@ people:
     - character: "Royal Dancer; Topsy"
       performer: "Ina Kurland"
       person_id: "48210"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Prue Ward"
-      person_id: "90468"
       billing: null
       start: null
       end: null
@@ -1916,10 +1790,8 @@ No pre-Broadway engagement recorded.
 | Anna Leonowens | Constance Carpenter |
 | Anna Leonowens | Gertrude Lawrence |
 | Captain Orton | Charles Francis |
-| Drummer | Tommy Gomez |
 | Drummer; Slave | Tommy Gomez |
 | Eliza; Royal Dancer | Yuriko |
-| King Simon | Gemze de Lappe |
 | King Simon (ballet) | Gemze De+Lappe |
 | King Simon; Royal Dancer | Gemze de Lappe |
 | Lady Thiang | Dorothy Sarnoff |
@@ -1928,9 +1800,6 @@ No pre-Broadway engagement recorded.
 | Louis Leonowens | Herbie Walsh |
 | Louis Leonowens | Sandy Kennedy |
 | Lun Tha | Larry Douglas |
-| Musician | Doria Avila |
-| Musician | Beau Cunningham |
-| Musician | Raul Celada |
 | Musician (ballet) | Doris Avila |
 | Musician; Slave | Doria Avila |
 | Musician; Slave | Beau Cunningham |
@@ -1944,7 +1813,6 @@ No pre-Broadway engagement recorded.
 | Priest | Jack Matthew |
 | Priest | Jack Matthews |
 | Priest | Joseph Caruso |
-| Priest | Leonard Graves |
 | Priest; The Interpreter | Leonard Graves |
 | Prince | Thomas Griffin |
 | Prince | Alfonso Maribo |
@@ -1981,20 +1849,13 @@ No pre-Broadway engagement recorded.
 | Royal Dancer | Helen Murielle |
 | Royal Dancer | Jamie Bauer |
 | Royal Dancer | Lee Theodore |
-| Royal Dancer | Margie James |
 | Royal Dancer | Marilyn Gennaro |
 | Royal Dancer | Mary Burr |
 | Royal Dancer | Nancy Lynch |
 | Royal Dancer | Prue Ward |
 | Royal Dancer ("Small House of Uncle Thomas" Ballet) | Lee Becker |
-| Royal Dancer (ballet) | Evelyn Giles |
 | Royal Dancer (ballet) | Helen Murrielle |
-| Royal Dancer (ballet) | Lee Theodore |
 | Royal Dancer (ballet) | Marcia James |
-| Royal Dancer (ballet) | Marilyn Gennaro |
-| Royal Dancer (ballet) | Mary Burr |
-| Royal Dancer (ballet) | Nancy Lynch |
-| Royal Dancer (ballet) | Prue Ward |
 | Royal Dancer; Topsy | Ina Kurland |
 | Royal Dancer; Uncle Thomas | Dusty Worrall |
 | Sir Edward Ramsey | Robin Craven |
@@ -2002,17 +1863,12 @@ No pre-Broadway engagement recorded.
 | The Kralahome | John Juliano |
 | Topsy (ballet) | Ina Kurland |
 | Uncle Thomas (ballet) | Dusty Worrall |
-| Unnamed role | Stephanie Augustine |
 | Unnamed role | Terry Saunders |
 | Unnamed role | Toby Stevens |
 | Unnamed role | Constance Carpenter |
-| Unnamed role | Jamie Bauer |
 | Unnamed role | John Connoughton |
 | Unnamed role | Annamary Dickey |
-| Unnamed role | Joseph Caruso |
-| Unnamed role | Nancy Lynch |
 | Unnamed role | Patricia Morison |
-| Unnamed role | Prue Ward |
 | Unnamed role | Ronald S Lee |
 | Unnamed role | Ronn Cummins |
 | Unnamed role | Salvatore Mineo |

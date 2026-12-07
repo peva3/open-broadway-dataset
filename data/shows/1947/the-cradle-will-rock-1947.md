@@ -72,13 +72,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Gent"
-      performer: "Edward Bryce"
-      person_id: "27730"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Moll"
       performer: "Estelle Loring"
       person_id: "31785"
@@ -285,13 +278,6 @@ people:
     - character: "Chorus"
       performer: "John Fleming"
       person_id: "57460"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Sister Mister; Sister Mister"
-      performer: "Jo Hurt"
-      person_id: "55761"
       billing: null
       start: null
       end: null
@@ -508,7 +494,6 @@ No pre-Broadway engagement recorded.
 | Ensemble/Other Roles | John Fleming |
 | Ensemble/Other Roles | Robert Burr |
 | First Reporter | Rex Coston |
-| Gent | Edward Bryce |
 | Gus Polock | Walter Scheff |
 | Harry Druggist | "ii" David Thomas |
 | Harry Druggist | David Thomas |
@@ -525,7 +510,6 @@ No pre-Broadway engagement recorded.
 | Sadie Polock | Marie Leidal |
 | Second Reporter | Gil Houston |
 | Sister Mister | Jo Hurt |
-| Sister Mister; Sister Mister | Jo Hurt |
 | Steve | Stephen West Downer |
 | Yasha | Jack Albertson |
 

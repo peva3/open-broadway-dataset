@@ -31,13 +31,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Performer"
-      performer: "A P Kaye"
-      person_id: "302"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Circus Specialty"
       performer: "A Robins"
       person_id: "321"
@@ -73,13 +66,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Performer"
-      performer: "Bob Lawrence"
-      person_id: "12066"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Circus Specialty"
       performer: "Charles De Camo"
       person_id: "16159"
@@ -104,13 +90,6 @@ people:
     - character: "Circus Specialty"
       performer: "Dave Ballard"
       person_id: "21384"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Donald Black"
-      person_id: "24176"
       billing: null
       start: null
       end: null
@@ -143,23 +122,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Sweeney"
-      performer: "Gene Greenlaw"
-      person_id: "37954"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "United States Marshal"
       performer: "George Watts"
       person_id: "39590"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Gloria Grafton"
-      person_id: "41072"
       billing: null
       start: null
       end: null
@@ -188,13 +153,6 @@ people:
     - character: "Circus Specialty"
       performer: "Helen Harvey"
       person_id: "45262"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Razorback"
-      performer: "Henry La Marr"
-      person_id: "46224"
       billing: null
       start: null
       end: null
@@ -395,13 +353,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Performer"
-      performer: "Tom Lomas"
-      person_id: "105490"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Circus Specialty"
       performer: "Victoria Miller"
       person_id: "107306"
@@ -419,20 +370,6 @@ people:
     - character: "Matthew Mulligan"
       performer: "WJ McCarthy"
       person_id: "108715"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Razorback"
-      performer: "Walter Lewis"
-      person_id: "109175"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Willard Dashiell"
-      person_id: "110086"
       billing: null
       start: null
       end: null
@@ -1414,19 +1351,11 @@ No pre-Broadway engagement recorded.
 | Mr. Ball | Bob Lawrence |
 | Mr. Jellico | A P Kaye |
 | Mr. Piper | Philip Wood |
-| Performer | Tom Lomas |
 | Performer | W J McCarthy |
-| Performer | Willard Dashiell |
-| Performer | Bob Lawrence |
-| Performer | Donald Black |
-| Performer | A P Kaye |
-| Performer | Gloria Grafton |
 | Razorback | Solon West |
 | Razorback | Victor Young |
-| Razorback | Walter Lewis |
 | Razorback | William Parker |
 | Razorback | Cliff Whitcombe |
-| Razorback | Henry La Marr |
 | Razorback | Jack Leslie |
 | Razorback | Jack Phillips |
 | Razorback | Julius Johnson |
@@ -1458,7 +1387,6 @@ No pre-Broadway engagement recorded.
 | Show Girl | Mildred Hughes |
 | Show Girl | Ethel Summerville |
 | Show Girl | Madeline Ecklund |
-| Sweeney | Gene Greenlaw |
 | Sweeney; Razorback | Gene Greenlaw |
 | United States Marshal | George Watts |
 

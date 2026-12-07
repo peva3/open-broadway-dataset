@@ -31,13 +31,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Singers (Boys)"
-      performer: "Albert McCary"
-      person_id: "2165"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Dancers (Girls)"
       performer: "Alma Sutton"
       person_id: "3977"
@@ -206,13 +199,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Jeb"
-      performer: "Gerald Prosk"
-      person_id: "39931"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Singers (Boys)"
       performer: "Gilbert Adkins"
       person_id: "40455"
@@ -223,13 +209,6 @@ people:
     - character: "Sal"
       performer: "Gloria Smith"
       person_id: "41136"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Singers (Boys)"
-      performer: "Gordon Alexander"
-      person_id: "41234"
       billing: null
       start: null
       end: null
@@ -314,13 +293,6 @@ people:
     - character: "Jake"
       performer: "Brill"
       person_id: "63877"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Sam"
-      performer: "La Verne French"
-      person_id: "64457"
       billing: null
       start: null
       end: null
@@ -433,27 +405,6 @@ people:
     - character: "Singers (Girls)"
       performer: "Sybol Cain"
       person_id: "102493"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Singers (Girls)"
-      performer: "Sylvia Myers"
-      person_id: "102695"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Singers (Boys)"
-      performer: "Walter Mosby"
-      person_id: "109213"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Barker"
-      performer: "Walter Russell"
-      person_id: "109292"
       billing: null
       start: null
       end: null
@@ -732,7 +683,6 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Backwoodsman | Howard Frank |
-| Barker | Walter Russell |
 | Barker; Drunk | Walter Russell |
 | Cap'n Andy | Billy House |
 | Captain Andy | Billy House |
@@ -754,7 +704,6 @@ No pre-Broadway engagement recorded.
 | Gaylord Ravenal | Norwood Smith |
 | Jake | Brill |
 | Jake | King Brill |
-| Jeb | Gerald Prosk |
 | Jeb; Pete | Gerald Prosk |
 | Jim | Seldon Bennett |
 | Joe | William C Smith |
@@ -774,16 +723,12 @@ No pre-Broadway engagement recorded.
 | Rubber Face | Gordon Alexander |
 | Sal | Gloria Smith |
 | Sally | Janet Van Derveer |
-| Sam | La Verne French |
-| Singers (Boys) | Walter Mosby |
 | Singers (Boys) | William Cole |
 | Singers (Boys) | William Sol |
 | Singers (Boys) | Charles Welch |
 | Singers (Boys) | Clarence Jones |
-| Singers (Boys) | Albert McCary |
 | Singers (Boys) | Francis Fleming |
 | Singers (Boys) | Gilbert Adkins |
-| Singers (Boys) | Gordon Alexander |
 | Singers (Boys) | Henry Davis |
 | Singers (Boys) | Henry Hamilton |
 | Singers (Boys) | Ivory Bass |
@@ -791,7 +736,6 @@ No pre-Broadway engagement recorded.
 | Singers (Boys) | Leo Norman |
 | Singers (Boys) | Robert Flavelle |
 | Singers (Girls) | Sybol Cain |
-| Singers (Girls) | Sylvia Myers |
 | Singers (Girls) | Betty Graeber |
 | Singers (Girls) | Charlotte Junius |
 | Singers (Girls) | Clarice Crawford |

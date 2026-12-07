@@ -58,13 +58,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Francisco"
-      performer: "Jacques Galland"
-      person_id: "51023"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Horatio"
       performer: "Jean Desailly"
       person_id: "53519"
@@ -82,13 +75,6 @@ people:
     - character: "Laertes"
       performer: "Jean Claude Michel"
       person_id: "53820"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Rosencrantz"
-      performer: "Jean François Calvé"
-      person_id: "53825"
       billing: null
       start: null
       end: null
@@ -124,20 +110,6 @@ people:
     - character: "Second Gravedigger"
       performer: "Pierre Sonnier"
       person_id: "90187"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Marcellus"
-      performer: "Régis Outin"
-      person_id: "97578"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Lucianus"
-      performer: "Serge Perrault"
-      person_id: "99290"
       billing: null
       start: null
       end: null
@@ -394,7 +366,6 @@ No pre-Broadway engagement recorded.
 | Claudius | Jacques Dacqmine |
 | First Gravedigger | Charles Mahieu |
 | Fortinbras; Rosencrantz | Jean François Calvé |
-| Francisco | Jacques Galland |
 | Francisco; Reynaldo | Jacques Galland |
 | Gertrude | Marie Hélène Dasté |
 | Gertrude | Marie-Hélène Dasté Dasté |
@@ -403,15 +374,12 @@ No pre-Broadway engagement recorded.
 | Hamlet | Jean Louis Barrault |
 | Horatio | Jean Desailly |
 | Laertes | Jean Claude Michel |
-| Lucianus | Serge Perrault |
-| Marcellus | Régis Outin |
 | Marcellus; Priest | Régis Outin |
 | Ophelia | Simone Valère |
 | Osric | Jean Pierre Granval |
 | Player King | Beauchamp |
 | Player Queen | Anne Carrère |
 | Polonius | Pierre Bertin |
-| Rosencrantz | Jean François Calvé |
 | Second Gravedigger | Pierre Sonnier |
 
 Roles are alphabetical; the source does not preserve billing order.

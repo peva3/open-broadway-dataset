@@ -46,29 +46,8 @@ people:
       end: null
       note: null
     - character: "Ensemble"
-      performer: "Brad Bradley"
-      person_id: "12560"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
       performer: "Brian Shepard"
       person_id: "12951"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Minstrel"
-      performer: "Christian Borle"
-      person_id: "17807"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Prince Herbert's Father"
-      performer: "Christopher Sieber"
-      person_id: "18151"
       billing: null
       start: null
       end: null
@@ -76,34 +55,6 @@ people:
     - character: "The Lady of the Lake"
       performer: "Darlene Wilson"
       person_id: "21300"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Sir Robin"
-      performer: "David Hyde Pierce"
-      person_id: "21872"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Minstrel"
-      performer: "Emily Hsu"
-      person_id: "30721"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Minstrel"
-      performer: "Greg Reuter"
-      person_id: "41902"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Sir Lancelot"
-      performer: "Hank Azaria"
-      person_id: "43041"
       billing: null
       start: null
       end: null
@@ -144,22 +95,8 @@ people:
       end: null
       note: null
     - character: "Ensemble"
-      performer: "Kevin Covert"
-      person_id: "63620"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
       performer: "Lisa Gajda"
       person_id: "67984"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Patsy"
-      performer: "Michael McGrath"
-      person_id: "78970"
       billing: null
       start: null
       end: null
@@ -195,13 +132,6 @@ people:
     - character: "Dennis' Mother"
       performer: "Steve Rosen"
       person_id: "101580"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Thomas Cannizzaro"
-      person_id: "104384"
       billing: null
       start: null
       end: null
@@ -312,13 +242,6 @@ people:
       end: null
       note: null
     - character: "Unnamed role"
-      performer: "Hank Azaria"
-      person_id: "43041"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
       performer: "Alan Tudyk"
       person_id: "1947"
       billing: null
@@ -333,13 +256,6 @@ people:
       end: null
       note: null
     - character: "Prince Herbert's Father; Sir Dennis Galahad; The Black Knight"
-      performer: "Christopher Sieber"
-      person_id: "18151"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
       performer: "Christopher Sieber"
       person_id: "18151"
       billing: null
@@ -468,13 +384,6 @@ people:
     - character: "Ensemble; French Guard"
       performer: "Thomas Cannizzaro"
       person_id: "104384"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "God [Recorded Voice]"
-      performer: "John Cleese"
-      person_id: "57133"
       billing: null
       start: null
       end: null
@@ -2886,13 +2795,10 @@ No pre-Broadway engagement recorded.
 | Brother Maynard; Guard 1; Sir Robin | David Hyde Pierce |
 | Concorde; Dennis's Mother; Sir Bedevere | Steve Rosen |
 | Dennis' Mother | Steve Rosen |
-| Ensemble | Thomas Cannizzaro |
-| Ensemble | Brad Bradley |
 | Ensemble | Brian Shepard |
 | Ensemble | Abbey O'Brien |
 | Ensemble | Jennifer Frankel |
 | Ensemble | Jenny Hill |
-| Ensemble | Kevin Covert |
 | Ensemble | Ariel Reid |
 | Ensemble | Lisa Gajda |
 | Ensemble | Scott Taylor |
@@ -2903,21 +2809,13 @@ No pre-Broadway engagement recorded.
 | Ensemble; Sir Not Appearing | Kevin Covert |
 | French Guard; Historian; Minstrel; Not Dead Fred; Prince Herbert | Christian Borle |
 | God | John Cleese |
-| God [Recorded Voice] | John Cleese |
 | Guard 2; Mayor; Patsy | Michael McGrath |
 | King Arthur | Tim Curry |
 | Knight of Ni; Sir Lancelot; The French Taunter; Tim the Enchanter | Hank Azaria |
-| Minstrel | Christian Borle |
-| Minstrel | Emily Hsu |
-| Minstrel | Greg Reuter |
-| Patsy | Michael McGrath |
 | Performer | Pamela Remler |
 | Performer | Rick Spaans |
-| Prince Herbert's Father | Christopher Sieber |
 | Prince Herbert's Father; Sir Dennis Galahad; The Black Knight | Christopher Sieber |
-| Sir Lancelot | Hank Azaria |
 | Sir Lancelot | James Ludwig |
-| Sir Robin | David Hyde Pierce |
 | Sir Robin | John Bolton |
 | The Lady of the Lake | Darlene Wilson |
 | The Lady of the Lake | Sara Ramirez |
@@ -2930,11 +2828,9 @@ No pre-Broadway engagement recorded.
 | Unnamed role | Brad Oscar |
 | Unnamed role | Bradley Dean |
 | Unnamed role | Chris Hoch |
-| Unnamed role | Christopher Sieber |
 | Unnamed role | Clay Aiken |
 | Unnamed role | Alan Tudyk |
 | Unnamed role | David Hibbard |
-| Unnamed role | Hank Azaria |
 | Unnamed role | Harry Groener |
 | Unnamed role | Jeffrey Kuhn |
 | Unnamed role | John Bolton |

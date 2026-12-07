@@ -37,27 +37,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Head Immigration Officer"
-      performer: "Barney Martin"
-      person_id: "8468"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Feinschveiger"
-      performer: "Bernie West"
-      person_id: "9801"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Whistler's Mother"
-      performer: "Betty Oakes"
-      person_id: "10762"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Cowboy"
       performer: "Bill Bums"
       person_id: "11059"
@@ -65,44 +44,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Football Player"
-      performer: "Bill Burns"
-      person_id: "11061"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dancer"
-      performer: "Bill Landrum"
-      person_id: "11182"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Farquar"
-      performer: "Bill Starr"
-      person_id: "11289"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Fountainhead"
       performer: "Bob Bakanic"
       person_id: "11921"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Singing Ensemble"
-      performer: "Bonnie Brody"
-      person_id: "12402"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Singer"
-      performer: "Catherine Gale"
-      person_id: "15374"
       billing: null
       start: null
       end: null
@@ -128,20 +72,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Immigrant"
-      performer: "Don Atkinson"
-      person_id: "23904"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dancing Ensemble"
-      performer: "Ed Kresley"
-      person_id: "26588"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Elizabeth Hawkes-Bullock"
       performer: "Eileen Herlie"
       person_id: "28760"
@@ -156,51 +86,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Taxi"
-      performer: "Fred Randall"
-      person_id: "36604"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Henderson"
       performer: "Fritz Weaver"
       person_id: "37218"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Immigrant"
-      performer: "George Lindsey"
-      person_id: "39040"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Singing Ensemble"
-      performer: "Jed Allan"
-      person_id: "54120"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Immigrant"
-      performer: "Jerry Howard"
-      person_id: "54946"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Immigrant"
-      performer: "Joe McWherter"
-      person_id: "56425"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Immigrant"
-      performer: "John Drew"
-      person_id: "57306"
       billing: null
       start: null
       end: null
@@ -213,22 +101,8 @@ people:
       end: null
       note: null
     - character: "Football Player"
-      performer: "Joseph Gentry"
-      person_id: "59613"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Football Player"
       performer: "Joseph McWherter"
       person_id: "59843"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Immigrant"
-      performer: "Karen Sargent"
-      person_id: "61831"
       billing: null
       start: null
       end: null
@@ -240,58 +114,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Dancer"
-      performer: "Linda Rae Hager"
-      person_id: "67810"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Singer"
-      performer: "Lori Rogers"
-      person_id: "68652"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Mannikin"
-      performer: "Mary Jane Ferguson"
-      person_id: "75903"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Taxi"
-      performer: "Michael Gentry"
-      person_id: "78691"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Coach Hulkington Stockworth"
-      performer: "Mort Marshall"
-      person_id: "81903"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Taxi"
-      performer: "Norman Riggins"
-      person_id: "85479"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Professor Fodorski"
       performer: "Ray Bolger"
       person_id: "91473"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "First Boy"
-      performer: "Robert Lone"
-      person_id: "94439"
       billing: null
       start: null
       end: null
@@ -303,51 +128,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Singing Ensemble"
-      performer: "Selma Malinou"
-      person_id: "99240"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Homecoming Queen"
-      performer: "Sharon Vaughn"
-      person_id: "99555"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Singer"
       performer: "\"i\" Sharon Vaughn"
       person_id: "99556"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dancer"
-      performer: "Trudy Carole"
-      person_id: "106250"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Singer"
-      performer: "Vicki Belmonte"
-      person_id: "107089"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Immigrant"
-      performer: "Warren Hays"
-      person_id: "109509"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Peddler"
-      performer: "Will B. Able"
-      person_id: "109920"
       billing: null
       start: null
       end: null
@@ -996,19 +779,14 @@ No pre-Broadway engagement recorded.
 | Assistant Coach; Head Immigration Officer; Red Stern; Taxi | Barney Martin |
 | Baton Twirler; Dancing Ensemble; Immigrant; Second Girl | Karen Sargent |
 | Bride; Chewing Gum Girl; Immigrant; Singing Ensemble | Bonnie Brody |
-| Coach Hulkington Stockworth | Mort Marshall |
 | Coach Hulkington Stockworth; Drunk; Fleisser | Mort Marshall |
 | Con Ed Worker; Football Player; Immigrant | Joseph Gentry |
 | Cowboy | Bill Bums |
 | Cowboy; Dancing Ensemble; First Boy; Flight Attendant | Robert Lone |
 | Cowboy; Football Player; Immigrant; Singing Ensemble; Wyler | Bill Burns |
 | Craven; Football Player; Immigrant; Policeman; Singing Ensemble | Jed Allan |
-| Dancer | Trudy Carole |
-| Dancer | Bill Landrum |
-| Dancer | Linda Rae Hager |
 | Dancing Ensemble | Cathy Conklin |
 | Dancing Ensemble | Charlene Mehl |
-| Dancing Ensemble | Ed Kresley |
 | Dancing Ensemble | Kip Watson |
 | Dancing Ensemble; First Girl; Immigrant | Trudy Carole |
 | Dancing Ensemble; Football Player; Immigrant | Bill Landrum |
@@ -1020,12 +798,7 @@ No pre-Broadway engagement recorded.
 | Dr. Snopes; Feinschveiger; Sightseeing Tour Guide | Bernie West |
 | Edwin Bricker | Ron Husmann |
 | Elizabeth Hawkes-Bullock | Eileen Herlie |
-| Farquar | Bill Starr |
 | Farquar; Football Player; Immigrant | Bill Starr |
-| Feinschveiger | Bernie West |
-| First Boy | Robert Lone |
-| Football Player | Bill Burns |
-| Football Player | Joseph Gentry |
 | Football Player | Joseph McWherter |
 | Football Player; Immigrant | Jerry Howard |
 | Football Player; Immigrant | Joe McWherter |
@@ -1033,19 +806,10 @@ No pre-Broadway engagement recorded.
 | Football Player; Immigration Officer; Taxi | Michael Gentry |
 | Football Player; Taxi | Fred Randall |
 | Fountainhead | Bob Bakanic |
-| Head Immigration Officer | Barney Martin |
 | Henderson | Fritz Weaver |
-| Homecoming Queen | Sharon Vaughn |
 | Homecoming Queen; Immigrant; Singing Ensemble | Sharon Vaughn |
 | House Mother; Katrinka; Park Avenue Couple; Secretary; Whistler's Mother | Betty Oakes |
-| Immigrant | Warren Hays |
-| Immigrant | Don Atkinson |
-| Immigrant | George Lindsey |
-| Immigrant | Jerry Howard |
-| Immigrant | Joe McWherter |
-| Immigrant | John Drew |
 | Immigrant | "ii" John Drew |
-| Immigrant | Karen Sargent |
 | Immigrant; Moose; Second Sightseeing Tour Guide | George Lindsey |
 | Immigrant; Peddler; President Piedmont; Taxi | Will B. Able |
 | Immigrant; Phillips; Singing Ensemble | Anthony Falco |
@@ -1054,24 +818,12 @@ No pre-Broadway engagement recorded.
 | Immigrant; Singing Ensemble | Catherine Gale |
 | Immigrant; Singing Ensemble | Selma Malinou |
 | Immigrant; Singing Ensemble; Taxi | Norman Riggins |
-| Mannikin | Mary Jane Ferguson |
 | Park Avenue Couple; Professor Dawson; Shindler | David Thomas |
-| Peddler | Will B. Able |
 | Professor Fodorski | Ray Bolger |
 | Shindler | "ii" David Thomas |
-| Singer | Vicki Belmonte |
-| Singer | Catherine Gale |
-| Singer | Lori Rogers |
 | Singer | "i" Sharon Vaughn |
-| Singing Ensemble | Bonnie Brody |
-| Singing Ensemble | Jed Allan |
-| Singing Ensemble | Selma Malinou |
 | Susan | Anita Gillette |
 | Swing Boy | Frank Virgulto |
-| Taxi | Fred Randall |
-| Taxi | Michael Gentry |
-| Taxi | Norman Riggins |
-| Whistler's Mother | Betty Oakes |
 
 Roles are alphabetical; the source does not preserve billing order.
 

@@ -31,13 +31,6 @@ venues:
 people:
   cast:
     - character: "Soldier, Waiter, Juryman"
-      performer: "Alan Fudge"
-      person_id: "1820"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Soldier, Waiter, Juryman"
       performer: "Dan Bly"
       person_id: "20601"
       billing: null
@@ -54,13 +47,6 @@ people:
     - character: "Soldier, Waiter, Juryman"
       performer: "Gastone Rossilli"
       person_id: "37803"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Bank Manager"
-      performer: "George Addis"
-      person_id: "38277"
       billing: null
       start: null
       end: null
@@ -103,13 +89,6 @@ people:
     - character: "Anarchist"
       performer: "Keene Curtis"
       person_id: "62943"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Bank Manager"
-      performer: "Kermit Brown"
-      person_id: "63552"
       billing: null
       start: null
       end: null
@@ -398,8 +377,6 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Anarchist | Keene Curtis |
 | Bamboola | Nat Simmons |
-| Bank Manager | George Addis |
-| Bank Manager | Kermit Brown |
 | Bank Manager; Soldier, Waiter, Juryman | George Addis |
 | Bank Manager; Soldier, Waiter, Juryman | Kermit Brown |
 | Distinguished Counsel | Richard Woods |
@@ -413,7 +390,6 @@ No pre-Broadway engagement recorded.
 | Policeman | Richard Easton |
 | Rachel Silbershatz | Patricia Conolly |
 | Second Soldier | James Whittle |
-| Soldier, Waiter, Juryman | Alan Fudge |
 | Soldier, Waiter, Juryman | Dan Bly |
 | Soldier, Waiter, Juryman | Gastone Rossilli |
 | Soldier, Waiter, Juryman | Gil Michaels |

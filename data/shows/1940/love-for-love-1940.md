@@ -51,13 +51,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Address During Intermission"
-      performer: "Cornelia Otis Skinner"
-      person_id: "19808"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Nurse"
       performer: "Daisy Belmore"
       person_id: "20437"
@@ -378,7 +371,6 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| Address During Intermission | Cornelia Otis Skinner |
 | Address During Intermission; Angelica; Epilogue | Cornelia Otis Skinner |
 | Ben | Bobby Clark |
 | Buckram | A G Andrews |

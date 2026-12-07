@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Committeeman"
-      performer: "Albert Quinton"
-      person_id: "2201"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Youngest Son"
       performer: "Corydon Erickson"
       person_id: "19860"
@@ -47,13 +40,6 @@ people:
     - character: "Older Draftsman"
       performer: "Elliot Sullivan"
       person_id: "30065"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "A Client"
-      performer: "Eric Berry"
-      person_id: "31111"
       billing: null
       start: null
       end: null
@@ -117,13 +103,6 @@ people:
     - character: "Mr. Brown"
       performer: "Patrick Hines"
       person_id: "87198"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Committeeman"
-      performer: "Ray Reinhardt"
-      person_id: "91604"
       billing: null
       start: null
       end: null
@@ -411,10 +390,7 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| A Client | Eric Berry |
 | A Client; Committeeman | Eric Berry |
-| Committeeman | Albert Quinton |
-| Committeeman | Ray Reinhardt |
 | Committeeman; Police Captain | Albert Quinton |
 | Committeeman; Policeman | Ray Reinhardt |
 | Cybel | Gerry Jedd |

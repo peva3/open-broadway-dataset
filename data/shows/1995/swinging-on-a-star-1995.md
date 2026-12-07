@@ -30,30 +30,9 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Southern Woman"
-      performer: "Alvaleta Guess"
-      person_id: "4076"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Lena George"
       performer: "Deborah Burrell Cleveland"
       person_id: "22668"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Denise Faye"
-      person_id: "22962"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "A Suitor"
-      performer: "Eugene Fleming"
-      person_id: "32350"
       billing: null
       start: null
       end: null
@@ -68,27 +47,6 @@ people:
     - character: "Eddie"
       performer: "Joe Joyce"
       person_id: "56357"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dorothy"
-      performer: "Kathy Fitzgerald"
-      person_id: "62717"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "The Manager"
-      performer: "Lewis Cleale"
-      person_id: "67007"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "A Suitor"
-      performer: "Michael McGrath"
-      person_id: "78970"
       billing: null
       start: null
       end: null
@@ -816,17 +774,11 @@ No pre-Broadway engagement recorded.
 | A Lover; A Suitor; Bing; Eddie; Reginald; The Announcer; The Homeless Man; The Manager | Lewis Cleale |
 | A Lover; A Suitor; Bob; Buddy; Emcee; The Man; The Polish Gentleman; The Waiter (1) | Michael McGrath |
 | A Lover; Dorothy; Flora; Miss South Dakota; The Date; The Housewife; Vicky Voyay | Kathy Fitzgerald |
-| A Suitor | Eugene Fleming |
-| A Suitor | Michael McGrath |
 | Ben | Frantz Hall |
 | Betty | Naomi Naughton |
-| Dorothy | Kathy Fitzgerald |
 | Eddie | Joe Joyce |
 | Lena George | Deborah Burrell Cleveland |
 | Performer | Terry Burrell |
-| Performer | Denise Faye |
-| Southern Woman | Alvaleta Guess |
-| The Manager | Lewis Cleale |
 
 Roles are alphabetical; the source does not preserve billing order.
 

@@ -86,13 +86,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Registrar"
-      performer: "Hobson Young"
-      person_id: "47107"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Pelegrin"
       performer: "Ivan Arbuckle"
       person_id: "49093"
@@ -316,7 +309,6 @@ No pre-Broadway engagement recorded.
 | Pierre; Registrar | Hobson Young |
 | Princess Kokozeff | Elizabeth Crandall |
 | Raymond | Carl Dewes |
-| Registrar | Hobson Young |
 | Sidonie | Alice O'Donnell |
 
 Roles are alphabetical; the source does not preserve billing order.

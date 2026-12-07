@@ -31,34 +31,6 @@ venues:
 people:
   cast:
     - character: "Performer"
-      performer: "Arlene Francis"
-      person_id: "6570"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Carol Booth"
-      person_id: "14675"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Fernand Gravet"
-      person_id: "33697"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "George Coulouris"
-      person_id: "38546"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
       performer: "Joan Wetmore"
       person_id: "56059"
       billing: null
@@ -68,27 +40,6 @@ people:
     - character: "Performer"
       performer: "Kelly Jean Peters"
       person_id: "63088"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Laurence Luckinbill"
-      person_id: "65130"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Leora Dana"
-      person_id: "66575"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Mary Grace Canfield"
-      person_id: "75815"
       billing: null
       start: null
       end: null
@@ -351,15 +302,8 @@ No pre-Broadway engagement recorded.
 | Emily Bach-Nielsen | Leora Dana |
 | Mildred Kelsey | Mary Grace Canfield |
 | Pamela Piper | Arlene Francis |
-| Performer | Carol Booth |
-| Performer | Fernand Gravet |
-| Performer | George Coulouris |
 | Performer | Joan Wetmore |
 | Performer | Kelly Jean Peters |
-| Performer | Laurence Luckinbill |
-| Performer | Arlene Francis |
-| Performer | Leora Dana |
-| Performer | Mary Grace Canfield |
 | Performer | Rene Paul |
 | Samuel Holt | George Coulouris |
 | Simon Holt | Laurence Luckinbill |

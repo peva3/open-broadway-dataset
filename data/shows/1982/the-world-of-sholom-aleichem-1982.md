@@ -30,51 +30,9 @@ venues:
   tours: []
 people:
   cast:
-    - character: "1st Man at the List"
-      performer: "Andy Gale"
-      person_id: "4868"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "2nd Man at the List"
-      performer: "Arn Weiner"
-      person_id: "6673"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Moishe"
       performer: "Brian Zoldessy"
       person_id: "12973"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "5th Angel"
-      performer: "David Lang"
-      person_id: "21956"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Rabbi David"
-      performer: "Harris Laskawy"
-      person_id: "43652"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Sholom Aleichem"
-      performer: "Jack Gilford"
-      person_id: "50271"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Bandit"
-      performer: "Joe Silver"
-      person_id: "56509"
       billing: null
       start: null
       end: null
@@ -86,44 +44,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Dodi"
-      performer: "Mark Margolis"
-      person_id: "74720"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "The Principal"
-      performer: "Mitchell Jason"
-      person_id: "81198"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Defending Angel"
       performer: "Olivia Virgil Harper"
       person_id: "86026"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Aunt Reba"
-      performer: "Renee Lippin"
-      person_id: "92207"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "The Angel Rochele"
-      performer: "Robin Bartlett"
-      person_id: "95116"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "1st Angel"
-      performer: "Sally Jane Heit"
-      person_id: "98005"
       billing: null
       start: null
       end: null
@@ -484,32 +407,21 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| 1st Angel | Sally Jane Heit |
 | 1st Angel; Hannah; The Goatseller | Sally Jane Heit |
-| 1st Man at the List | Andy Gale |
 | 1st Man at the List; 3rd Angel | Andy Gale |
 | 2nd Angel | Sherry Lambert |
 | 2nd Angel; The Angel Rochele; Woman at the List | Robin Bartlett |
-| 2nd Man at the List | Arn Weiner |
 | 2nd Man at the List; Father Abraham | Arn Weiner |
 | 4th Angel; Aunt Reba; Rifkele | Renee Lippin |
-| 5th Angel | David Lang |
 | 5th Angel; Dodi's Friend; Kholyava | David Lang |
 | 6th Angel | Mark Fleischman |
 | 6th Angel; Dodi; The Tutor | Mark Margolis |
 | Aaron Katz; Bontche Schweig; Sholom Aleichem; The Melamed | Jack Gilford |
-| Aunt Reba | Renee Lippin |
-| Bandit | Joe Silver |
 | Bandit; Mendele | Joe Silver |
 | Defending Angel | Olivia Virgil Harper |
-| Dodi | Mark Margolis |
 | Moishe | Brian Zoldessy |
 | Presiding Angel; The Principal | Mitchell Jason |
 | Prosecuting Angel; Rabbi David; Uncle Maxl | Harris Laskawy |
-| Rabbi David | Harris Laskawy |
-| Sholom Aleichem | Jack Gilford |
-| The Angel Rochele | Robin Bartlett |
-| The Principal | Mitchell Jason |
 
 Roles are alphabetical; the source does not preserve billing order.
 

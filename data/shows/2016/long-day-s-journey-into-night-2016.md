@@ -58,13 +58,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "James Tyrone Jr."
-      performer: "Michael Shannon"
-      person_id: "79165"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Mary Cavan Tyrone"
       performer: "Jessica Lange"
       person_id: "55176"
@@ -826,7 +819,6 @@ No pre-Broadway engagement recorded.
 | Edmond Tyrone | John Gallagher Jr. |
 | Edmund Tyrone | John Gallagher Jr. |
 | James Tyrone | Gabriel Byrne |
-| James Tyrone Jr. | Michael Shannon |
 | James Tyrone, Jr. | Michael Shannon |
 | Mary Cavan Tyrone | Jessica Lange |
 | Mary Tyrone | Jessica Lange |

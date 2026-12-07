@@ -30,41 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Caller's Voices"
-      performer: "Adam Sietz"
-      person_id: "825"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Caller's Voices"
-      performer: "Barbara Rosenblat"
-      person_id: "8369"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Caller's Voices"
-      performer: "Christine Pedi"
-      person_id: "17963"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Caller's Voices"
-      performer: "Christy Pusz"
-      person_id: "18187"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Bernie"
-      performer: "Cornell Womack"
-      person_id: "19835"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Spike"
       performer: "Kit Williamson"
       person_id: "63960"
@@ -82,13 +47,6 @@ people:
     - character: "Barry Champlain"
       performer: "Liev Schreiber"
       person_id: "67180"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Caller's Voices"
-      performer: "Marc Thompson"
-      person_id: "72064"
       billing: null
       start: null
       end: null
@@ -854,13 +812,7 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Barry Champlain | Liev Schreiber |
-| Bernie | Cornell Womack |
 | Bernie; Caller's Voices | Cornell Womack |
-| Caller's Voices | Christine Pedi |
-| Caller's Voices | Christy Pusz |
-| Caller's Voices | Marc Thompson |
-| Caller's Voices | Adam Sietz |
-| Caller's Voices | Barbara Rosenblat |
 | Dan Woodruff | Peter Hermann |
 | Dr. Susan Fleming; Caller's Voices | Barbara Rosenblat |
 | Jordan Grant; Caller's Voices | Christy Pusz |

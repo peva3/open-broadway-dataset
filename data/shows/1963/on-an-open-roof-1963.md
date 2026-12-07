@@ -30,20 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Performer"
-      performer: "Alfred Sandor"
-      person_id: "3050"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Ted D'Arms"
-      person_id: "103191"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Bill Shannon"
       performer: "Ted D'Arms"
       person_id: "103191"
@@ -309,8 +295,6 @@ No pre-Broadway engagement recorded.
 | Miguel Escobar | Don Gordon |
 | Mrs. Rawlins | Josephine Nichols |
 | Otto Vidor | Alfred Sandor |
-| Performer | Ted D'Arms |
-| Performer | Alfred Sandor |
 | Suzy Escobar | Pamela Fraser |
 | Vera Vidor | Ellen Siccama |
 

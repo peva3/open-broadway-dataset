@@ -30,30 +30,9 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Member of \"Welsh Chorus\""
-      performer: "Ciaran O'Reilly"
-      person_id: "18247"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Miss Moffat"
       performer: "Cicely Tyson"
       person_id: "18256"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Myfanwy"
-      performer: "Connie Roderick"
-      person_id: "19468"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Member of \"Welsh Chorus\""
-      performer: "Donald Buka"
-      person_id: "24186"
       billing: null
       start: null
       end: null
@@ -79,27 +58,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Member of \"Welsh Chorus\""
-      performer: "John Eames"
-      person_id: "57361"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Member of \"Ash Grove Quartet\""
-      performer: "Kristin Linklater"
-      person_id: "64157"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Will Hughes"
-      performer: "Loris Sallahian"
-      person_id: "68674"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Mrs. Watty"
       performer: "Marge Redmond"
       person_id: "72754"
@@ -114,44 +72,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Glyn Thomas"
-      performer: "Michael Nostrand"
-      person_id: "79016"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "A Groom"
-      performer: "Michael Rothhaar"
-      person_id: "79130"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Member of \"Ash Grove Quartet\""
-      performer: "Myvanwy Jenn"
-      person_id: "83237"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Idwal Morris"
-      performer: "Neal Jones"
-      person_id: "84014"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Morgan Evans"
       performer: "Peter Gallagher"
       person_id: "89164"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Member of \"Welsh Chorus\""
-      performer: "Robert McNeill"
-      person_id: "94525"
       billing: null
       start: null
       end: null
@@ -584,24 +507,15 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| A Groom | Michael Rothhaar |
 | A Groom; Dix; Member of "Welsh Chorus" | Michael Rothhaar |
 | A Mother; Member of "Ash Grove Quartet"; Member of "Welsh Chorus" | Kristin Linklater |
 | Bessie Watty | Mia Dillon |
-| Glyn Thomas | Michael Nostrand |
 | Glyn Thomas; Member of "Welsh Chorus" | Michael Nostrand |
-| Idwal Morris | Neal Jones |
 | Idwal Morris; Member of "Ash Grove Quartet"; Member of "Welsh Chorus" | Neal Jones |
 | John Goronwy Jones | Frank Hamilton |
 | John Owen; Member of "Ash Grove Quartet"; Member of "Welsh Chorus" | Robert McNeill |
 | Knox; Member of "Welsh Chorus" | Donald Buka |
-| Member of "Ash Grove Quartet" | Kristin Linklater |
-| Member of "Ash Grove Quartet" | Myvanwy Jenn |
 | Member of "Ash Grove Quartet"; Member of "Welsh Chorus"; Sarah Pugh | Myvanwy Jenn |
-| Member of "Welsh Chorus" | Ciaran O'Reilly |
-| Member of "Welsh Chorus" | Donald Buka |
-| Member of "Welsh Chorus" | John Eames |
-| Member of "Welsh Chorus" | Robert McNeill |
 | Member of "Welsh Chorus"; Myfanwy | Connie Roderick |
 | Member of "Welsh Chorus"; Old Tom | John Eames |
 | Member of "Welsh Chorus"; Robbart Robbatch | Ciaran O'Reilly |
@@ -610,9 +524,7 @@ No pre-Broadway engagement recorded.
 | Miss Ronberry | Elizabeth Seal |
 | Morgan Evans | Peter Gallagher |
 | Mrs. Watty | Marge Redmond |
-| Myfanwy | Connie Roderick |
 | The Squire | Gil Rogers |
-| Will Hughes | Loris Sallahian |
 
 Roles are alphabetical; the source does not preserve billing order.
 

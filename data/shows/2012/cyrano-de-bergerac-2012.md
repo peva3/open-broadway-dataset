@@ -30,20 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Friar"
-      performer: "Andy Grotelueschen"
-      person_id: "4871"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Musketeer"
-      performer: "Ben Steinfeld"
-      person_id: "9309"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ragueneau"
       performer: "Bill Buell"
       person_id: "11058"
@@ -121,13 +107,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Carbon de Castel-Jaloux"
-      performer: "Peter Bradbury"
-      person_id: "89043"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ligniere"
       performer: "Tim Hopper"
       person_id: "104955"
@@ -138,13 +117,6 @@ people:
     - character: "Roxane"
       performer: "Clemence Poesy"
       person_id: "18958"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Comte de Guiche"
-      performer: "Patrick Page"
-      person_id: "87246"
       billing: null
       start: null
       end: null
@@ -699,15 +671,12 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Amélie; Lise; Sister Marguérite | Frances Mercanti Anthony |
-| Carbon de Castel-Jaloux | Peter Bradbury |
 | Christian | Kyle Soller |
 | Claire | Mikaela Feely Lehmann |
 | Comte De Guiche | Patrick Page |
-| Comte de Guiche | Patrick Page |
 | Cuigy; Poet | Jack Cutmore Scott |
 | Cyrano de Bergerac | Douglas Hodge |
 | Duenna; Sister Marthe | Geraldine Hughes |
-| Friar | Andy Grotelueschen |
 | Le Bret | Max Baker |
 | Ligniere | Tim Hopper |
 | Lignière; Cadet; Poet | Tim McGeever |
@@ -715,7 +684,6 @@ No pre-Broadway engagement recorded.
 | Marthe | Geraldine Hughes |
 | Montfleury; Cadet; Pastry Cook; Friar | Andy Grotelueschen |
 | Mother Marguerite | Frances Mercanti Anthony |
-| Musketeer | Ben Steinfeld |
 | Musketeer; Cadet | Ben Steinfeld |
 | Pastry Cook; Cadet; Sentry | Okieriete Onaodowan |
 | Pastry Cook; Cadet; Sentry; Violin | Drew McVety |

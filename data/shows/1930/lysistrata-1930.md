@@ -58,20 +58,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Sixth Athenian Woman"
-      performer: "Betty Schlaffer"
-      person_id: "10802"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dancer"
-      performer: "Burton McEvilly"
-      person_id: "13582"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Old Men's Chorus"
       performer: "Charles E Douglas"
       person_id: "16216"
@@ -184,13 +170,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Fifth Athenian Woman"
-      performer: "Ernestine Henoch"
-      person_id: "31615"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Third Old Man"
       performer: "Etienne Girardot"
       person_id: "32270"
@@ -233,13 +212,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Second Athenian Woman"
-      performer: "Helen Strumlauf"
-      person_id: "45624"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Lampito"
       performer: "Hope Emerson"
       person_id: "47235"
@@ -261,23 +233,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Dancer"
-      performer: "Howard Wilson"
-      person_id: "47570"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "First Old Man"
       performer: "Ian Wolfe"
       person_id: "47971"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dancer"
-      performer: "Ilse Gronau"
-      person_id: "48161"
       billing: null
       start: null
       end: null
@@ -303,20 +261,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "First Young Man"
-      performer: "John F Clearman"
-      person_id: "57406"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dancer"
-      performer: "John Glenn"
-      person_id: "57564"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "The Guard"
       performer: "Jose Limon"
       person_id: "59310"
@@ -338,13 +282,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Second Theban Woman"
-      performer: "Letitia Ide"
-      person_id: "66892"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Old Women's Chorus"
       performer: "Lillian Ardell"
       person_id: "67270"
@@ -362,13 +299,6 @@ people:
     - character: "Dancer"
       performer: "Louise Closser Hale"
       person_id: "69395"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "First Policeman"
-      performer: "Lucian Scott"
-      person_id: "69774"
       billing: null
       start: null
       end: null
@@ -411,13 +341,6 @@ people:
     - character: "Old Women's Chorus"
       performer: "May Gerald"
       person_id: "77646"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "First Spartan Woman"
-      performer: "Miriam Schiller"
-      person_id: "80440"
       billing: null
       start: null
       end: null
@@ -786,16 +709,12 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | A Herald from Sparta | Eric Dressler |
 | Clerk; Dancer | Elliot Sullivan |
-| Dancer | Burton McEvilly |
 | Dancer | Charles Laskey |
 | Dancer | Dave DeSin |
 | Dancer | Elliot Sullivan |
 | Dancer | Elsie Rand |
 | Dancer | Gwendolyn Mervin |
 | Dancer | Helen Blair Bailey |
-| Dancer | Howard Wilson |
-| Dancer | Ilse Gronau |
-| Dancer | John Glenn |
 | Dancer | June Wilkinson |
 | Dancer | Louise Closser Hale |
 | Dancer | Mary Ann Holt |
@@ -811,18 +730,14 @@ No pre-Broadway engagement recorded.
 | Dancer; Second Young Man | Burton McEvilly |
 | Dancer; Sixth Athenian Woman | Betty Schlaffer |
 | Dancer; Third Policeman | John Glenn |
-| Fifth Athenian Woman | Ernestine Henoch |
 | Fifth Old Man | Conrad Cantzen |
 | Fifth Senator | Thornton Whitney |
 | First Athenian Woman | Ruth Garland |
 | First Corinthian Woman | Justine Chase |
 | First Old Man | Ian Wolfe |
-| First Policeman | Lucian Scott |
 | First Senator | John C Davis |
 | First Senator | John Davis |
-| First Spartan Woman | Miriam Schiller |
 | First Theban Woman | Consuelo Flowerton |
-| First Young Man | John F Clearman |
 | Fourth Old Man | Owen Meech |
 | Fourth Senator | Chester Hammond |
 | Kalonike | Nydia Westman |
@@ -852,14 +767,11 @@ No pre-Broadway engagement recorded.
 | Old Women's Chorus | Pauline Potter |
 | President of the Senate | Lionel Braham |
 | Rhodope | Neville Westman |
-| Second Athenian Woman | Helen Strumlauf |
 | Second Corinthian Woman | Marion Morehouse |
 | Second Old Man | Houston Richards |
 | Second Old Woman | Virginia Chauvenet |
 | Second Senator | Paul Haskle |
 | Second Spartan Woman | Gloria Braggiotti |
-| Second Theban Woman | Letitia Ide |
-| Sixth Athenian Woman | Betty Schlaffer |
 | The Child | James McCallion |
 | The Guard | Jose Limon |
 | Third Athenian Woman | Nancy McKnight |

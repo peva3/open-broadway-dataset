@@ -142,13 +142,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Stephen"
-      performer: "Frank Worden"
-      person_id: "36105"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble"
       performer: "Hazel Andrews"
       person_id: "44704"
@@ -555,7 +548,6 @@ No pre-Broadway engagement recorded.
 | Major Alexius Spiridoff | Parker Steward |
 | Mascha | Lauretta Brislin |
 | Nadina Popoff | Bernice Claire |
-| Stephen | Frank Worden |
 
 Roles are alphabetical; the source does not preserve billing order.
 

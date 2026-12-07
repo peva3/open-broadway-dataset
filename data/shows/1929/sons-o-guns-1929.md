@@ -51,13 +51,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "A German Prisoner"
-      performer: "Alfred Bardelang"
-      person_id: "2865"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble"
       performer: "Ann Constance"
       person_id: "5224"
@@ -618,13 +611,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "A German Prisoner"
-      performer: "Robert Dohn"
-      person_id: "93988"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble"
       performer: "Robert Milton"
       person_id: "94552"
@@ -1002,8 +988,6 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | A British Officer | Charles E Bird |
 | A British Tommy | Joseph Spree |
-| A German Prisoner | Alfred Bardelang |
-| A German Prisoner | Robert Dohn |
 | A German Prisoner; Oswald | Alfred Bardelang |
 | A German Prisoner; Parker | Robert Dohn |
 | Arthur Travers | Milton Watson |

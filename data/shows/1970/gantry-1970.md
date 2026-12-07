@@ -31,13 +31,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Deaf Man's Wife"
-      performer: "Beth Fowler"
-      person_id: "10295"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Trosper"
       performer: "Bob Gorman"
       person_id: "12007"
@@ -55,13 +48,6 @@ people:
     - character: "Townsperson, Revival Troupe, Student, Workman"
       performer: "Chuck Beard"
       person_id: "18201"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Clyde Laurents"
-      person_id: "19218"
       billing: null
       start: null
       end: null
@@ -101,20 +87,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Townsperson, Revival Troupe, Student, Workman"
-      performer: "Gloria Hodes"
-      person_id: "41078"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Townsperson, Revival Troupe, Student, Workman"
-      performer: "J Michael Bloom"
-      person_id: "49639"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Photographer"
       performer: "James N Maher"
       person_id: "51956"
@@ -132,13 +104,6 @@ people:
     - character: "Townsperson, Revival Troupe, Student, Workman"
       performer: "Keith Kaldenberg"
       person_id: "62989"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Kenneth Bridges"
-      person_id: "63296"
       billing: null
       start: null
       end: null
@@ -167,13 +132,6 @@ people:
     - character: "Sharon Falconer"
       performer: "Rita Moreno"
       person_id: "93511"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Townsperson, Revival Troupe, Student, Workman"
-      performer: "Robert Donahue"
-      person_id: "93990"
       billing: null
       start: null
       end: null
@@ -671,13 +629,10 @@ No pre-Broadway engagement recorded.
 | Architect; Townsperson, Revival Troupe, Student, Workman | Robert Donahue |
 | Bill Morgan | Thomas Batten |
 | Bill Morgan | Tom Batten |
-| Deaf Man's Wife | Beth Fowler |
 | Deaf Man's Wife; Townsperson, Revival Troupe, Student, Workman | Beth Fowler |
 | Deaf Man; Townsperson, Revival Troupe, Student, Workman | J Michael Bloom |
 | Elmer Gantry | Robert Shaw |
 | Elmer Gantry | "ii" Robert Shaw |
-| Ensemble | Clyde Laurents |
-| Ensemble | Kenneth Bridges |
 | George F. Babbitt | Ted Thurston |
 | Gunch | David Sabin |
 | Jim Lefferts | Wayne Tippit |
@@ -694,8 +649,6 @@ No pre-Broadway engagement recorded.
 | Townsperson, Revival Troupe, Student, Workman | Clyde Laurents |
 | Townsperson, Revival Troupe, Student, Workman | Diane Tarleton |
 | Townsperson, Revival Troupe, Student, Workman | Dixie Stewart |
-| Townsperson, Revival Troupe, Student, Workman | Gloria Hodes |
-| Townsperson, Revival Troupe, Student, Workman | J Michael Bloom |
 | Townsperson, Revival Troupe, Student, Workman | Katherine Rober |
 | Townsperson, Revival Troupe, Student, Workman | Kathleen Robey |
 | Townsperson, Revival Troupe, Student, Workman | Keith Kaldenberg |
@@ -703,7 +656,6 @@ No pre-Broadway engagement recorded.
 | Townsperson, Revival Troupe, Student, Workman | Mimi B Wallace |
 | Townsperson, Revival Troupe, Student, Workman | Mimi Wallace |
 | Townsperson, Revival Troupe, Student, Workman | Patrick Cummings |
-| Townsperson, Revival Troupe, Student, Workman | Robert Donahue |
 | Townsperson, Revival Troupe, Student, Workman | Robert Lenn |
 | Townsperson, Revival Troupe, Student, Workman | Sandy Ellen |
 | Trosper | Bob Gorman |

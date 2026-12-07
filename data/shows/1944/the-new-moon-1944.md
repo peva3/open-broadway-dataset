@@ -59,13 +59,6 @@ people:
       end: null
       note: null
     - character: "Ensemble"
-      performer: "Carl Nelson"
-      person_id: "14347"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
       performer: "David Raher"
       person_id: "22175"
       billing: null
@@ -156,13 +149,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Clotilde Lombaste"
-      performer: "Hall Carnegie"
-      person_id: "42974"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Besac"
       performer: "Hamilton Benz"
       person_id: "43006"
@@ -240,13 +226,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Gervais"
-      performer: "John Scott"
-      person_id: "58522"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble"
       performer: "John Sheridan"
       person_id: "58547"
@@ -278,13 +257,6 @@ people:
     - character: "Ensemble"
       performer: "Lucille Barton"
       person_id: "69849"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Proprietor of the Tavern"
-      performer: "Ludlow White"
-      person_id: "70074"
       billing: null
       start: null
       end: null
@@ -345,13 +317,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Brunet"
-      performer: "Vaughn Trinnier"
-      person_id: "106764"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble"
       performer: "Villetta Russell"
       person_id: "107361"
@@ -367,22 +332,8 @@ people:
       end: null
       note: null
     - character: "Ensemble"
-      performer: "William Sutherland"
-      person_id: "111560"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
       performer: "William Sydenstricker"
       person_id: "111565"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "A Dancer"
-      performer: "Zoya Leporsky"
-      person_id: "112641"
       billing: null
       start: null
       end: null
@@ -611,26 +562,21 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| A Dancer | Zoya Leporsky |
 | A Dancer; Ensemble | Zoya Leporsky |
 | A Sailor | George Bruno |
 | A Spaniard | Peter Hamilton |
 | Admiral De Jean | Dick Todd |
 | Alexander | Johnny Morgan |
 | Besac | Hamilton Benz |
-| Brunet | Vaughn Trinnier |
 | Brunet; Ensemble | Vaughn Trinnier |
 | Captain Paul Duval | George Mitchell |
 | Clotilde Lombaste | Dorothy Ramsey |
-| Clotilde Lombaste | Hall Carnegie |
 | Clotilde Lombaste; Emile | Hall Carnegie |
 | Doorkeeper of Tavern; Ensemble | William Sutherland |
 | Ensemble | Betty Leighton |
 | Ensemble | Villetta Russell |
 | Ensemble | Virginia Barnes |
-| Ensemble | William Sutherland |
 | Ensemble | William Sydenstricker |
-| Ensemble | Carl Nelson |
 | Ensemble | David Raher |
 | Ensemble | Donna Gardner |
 | Ensemble | Elline Walther |
@@ -658,7 +604,6 @@ No pre-Broadway engagement recorded.
 | Ensemble | Ralph Sessano |
 | Ensemble | Roberta Casell |
 | Fouchette; Ensemble | Carl Nelson |
-| Gervais | John Scott |
 | Gervais; Ensemble | John Scott |
 | Jacques | Frederick Poller |
 | Julie | Elizabeth Houston |
@@ -666,7 +611,6 @@ No pre-Broadway engagement recorded.
 | Marianne | Dorothy Kirsten |
 | Monsieur Beaunoir | Laurence Hayes |
 | Phillippe | John Hamill |
-| Proprietor of the Tavern | Ludlow White |
 | Proprietor of the Tavern; Ensemble | Ludlow White |
 | Robert | Earl Wrightson |
 | Vicomte Ribaud | Harold Gordon |

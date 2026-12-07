@@ -65,20 +65,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Judge"
-      performer: "John Jellison"
-      person_id: "57838"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Court Clerk"
-      performer: "Kenston Ames"
-      person_id: "63517"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Performer"
       performer: "Kevin Winkler"
       person_id: "63729"
@@ -100,23 +86,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Prosecutor/Jailer"
-      performer: "Michael Byers"
-      person_id: "78511"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Toad"
       performer: "Nathan Lane"
       person_id: "83930"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Mother Rabbit/Jailer's Daughter"
-      performer: "Nora Mae Lyng"
-      person_id: "85203"
       billing: null
       start: null
       end: null
@@ -131,13 +103,6 @@ people:
     - character: "Ensemble"
       performer: "Ray Roderick"
       person_id: "91607"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Scott Waara"
-      person_id: "99076"
       billing: null
       start: null
       end: null
@@ -690,25 +655,20 @@ No pre-Broadway engagement recorded.
 | Badger | Irving Barnes |
 | Chief Stoat | Donna Drake |
 | Chief Weasel | P J Benjamin |
-| Court Clerk | Kenston Ames |
 | Court Clerk; Ensemble | Kenston Ames |
 | Ensemble | James A Rocco |
 | Ensemble | Marguerite Lowell |
 | Ensemble | Mary C Robare |
 | Ensemble | Ray Roderick |
-| Ensemble | Scott Waara |
 | Ensemble | Shell M Benjamin |
 | Ensemble | Jamie Rocco |
 | Father Rabbit; Judge | John Jellison |
 | Jailer's Daughter; Mother Rabbit; Ensemble | Nora Mae Lyng |
 | Jailer; Prosecutor; Ensemble | Michael Byers |
-| Judge | John Jellison |
 | Mole | Vicki Lewis |
-| Mother Rabbit/Jailer's Daughter | Nora Mae Lyng |
 | Performer | Teresa Payne Rohan |
 | Performer | Kevin Winkler |
 | Police Sergeant; Ensemble | Scott Waara |
-| Prosecutor/Jailer | Michael Byers |
 | Rat | David Carroll |
 | Toad | Nathan Lane |
 | Wayfarer Rat | Jackie Lowe |

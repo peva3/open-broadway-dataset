@@ -51,13 +51,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Lamb Chop"
-      performer: "Shari Lewis"
-      person_id: "99508"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Charlie Horse; Hush Puppy; Lamb Chop"
       performer: "Shari Lewis"
       person_id: "99508"
@@ -336,7 +329,6 @@ No pre-Broadway engagement recorded.
 | Big Hush Puppy | Jeff Drew |
 | Big Lamb Chop | KathyJo Boss |
 | Charlie Horse; Hush Puppy; Lamb Chop | Shari Lewis |
-| Lamb Chop | Shari Lewis |
 
 Roles are alphabetical; the source does not preserve billing order.
 

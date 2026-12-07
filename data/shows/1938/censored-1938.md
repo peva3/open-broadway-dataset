@@ -114,13 +114,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Court Clerk"
-      performer: "Fred Sears"
-      person_id: "36632"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Mitzi"
       performer: "Gloria Pierre"
       person_id: "41126"
@@ -431,7 +424,6 @@ No pre-Broadway engagement recorded.
 | Block | Arthur Hughes |
 | Charlie Thorpe | Percy Kilbride |
 | Claudette | Phyllis Cornell |
-| Court Clerk | Fred Sears |
 | Court Clerk; Williams | Fred Sears |
 | Court Stenographer | Jack Neilan |
 | Defense Counsel | Hunter Galloway |

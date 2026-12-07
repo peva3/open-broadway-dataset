@@ -198,13 +198,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Dr. Wren"
-      performer: "Sanford Meisner"
-      person_id: "98576"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Dr. Bradley"
       performer: "Walter Coy"
       person_id: "108994"
@@ -474,7 +467,6 @@ No pre-Broadway engagement recorded.
 | Dr. Otis | Robert Lewis |
 | Dr. Otis (Shorty) | Bob Lewis |
 | Dr. Vitale | Herbert Ratner |
-| Dr. Wren | Sanford Meisner |
 | Dr. Wren; Mr. Smith | Sanford Meisner |
 | First Nurse | Paula Miller |
 | James Mooney | Gerrit Kraber |

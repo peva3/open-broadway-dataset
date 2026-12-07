@@ -37,20 +37,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Prior Houghton"
-      performer: "Cecil Clovelly"
-      person_id: "15575"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Royal Servant"
-      performer: "Charles Ellis"
-      person_id: "16250"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Thomas Boleyn"
       performer: "Charles Francis"
       person_id: "16301"
@@ -75,13 +61,6 @@ people:
     - character: "Bailiff"
       performer: "Fred Ayers Cotton"
       person_id: "36294"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Bailiff"
-      performer: "Harold McGee"
-      person_id: "43366"
       billing: null
       start: null
       end: null
@@ -142,13 +121,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Royal Servant"
-      performer: "Malcolm Wells"
-      person_id: "71793"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Madge Shelton"
       performer: "Margaret Garland"
       person_id: "72427"
@@ -194,13 +166,6 @@ people:
     - character: "Sir Thomas More"
       performer: "Russell Gaige"
       person_id: "96941"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Clerk"
-      performer: "Terence Anderson"
-      person_id: "103414"
       billing: null
       start: null
       end: null
@@ -595,11 +560,9 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Anne Boleyn | Joyce Redman |
 | Bailiff | Fred Ayers Cotton |
-| Bailiff | Harold McGee |
 | Bailiff; Musician; Royal Servant | Harold McGee |
 | Bishop Fisher | Harry Irvine |
 | Cardinal Wolsey | Percy Waram |
-| Clerk | Terence Anderson |
 | Clerk; Royal Servant | Terence Anderson |
 | Duke of Norfolk | John Williams |
 | Elizabeth Boleyn | Viola Keats |
@@ -613,10 +576,7 @@ No pre-Broadway engagement recorded.
 | Musician; Royal Servant | Charles Ellis |
 | Musician; Royal Servant | Malcolm Wells |
 | Percy, Earl of Northumberland | Robert Duke |
-| Prior Houghton | Cecil Clovelly |
 | Prior Houghton; Servant | Cecil Clovelly |
-| Royal Servant | Charles Ellis |
-| Royal Servant | Malcolm Wells |
 | Servant | Ludlow Maury |
 | Serving Woman | Kathleen Bolton |
 | Singer | Donald Conrad |

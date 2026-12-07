@@ -114,13 +114,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "White Settler"
-      performer: "John Clarkson"
-      person_id: "57130"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Col. Alcibiade Zbyre"
       performer: "Joseph Mascolo"
       person_id: "59824"
@@ -208,13 +201,6 @@ people:
     - character: "One of the U.N. Soldiers, Congolese Men and Women"
       performer: "Tyrone Brown"
       person_id: "106365"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Congolese Singer"
-      performer: "Ula Walker"
-      person_id: "106391"
       billing: null
       start: null
       end: null
@@ -485,7 +471,6 @@ No pre-Broadway engagement recorded.
 | Baron d'Auge | Richard Venture |
 | British Consul; White Settler | John Clarkson |
 | Col. Alcibiade Zbyre | Joseph Mascolo |
-| Congolese Singer | Ula Walker |
 | Congolese Singer; Mme. Pauline Lumumba | Ula Walker |
 | Congolese Woman | Mabel Robinson |
 | Dag Hammarskjold | Jean Pierre Aumont |
@@ -511,7 +496,6 @@ No pre-Broadway engagement recorded.
 | U.N. Attendant | Sharon Laughlin |
 | U.N. Sergeant | Jack Landron |
 | Viscount Tamworth | Neil Fitzgerald |
-| White Settler | John Clarkson |
 
 Roles are alphabetical; the source does not preserve billing order.
 

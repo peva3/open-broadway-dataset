@@ -65,13 +65,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Harrington"
-      performer: "Francis Swann"
-      person_id: "35087"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Lady Oxford"
       performer: "Helena Glenn"
       person_id: "45733"
@@ -145,13 +138,6 @@ people:
     - character: "Scrope Davies"
       performer: "Michael Wills"
       person_id: "79296"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Colonel Stanhope"
-      performer: "Richard Aherne"
-      person_id: "92461"
       billing: null
       start: null
       end: null
@@ -327,12 +313,10 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Annabelle Milbanke | Francesca Bruning |
 | Augusta Leigh | Ann Loring |
-| Colonel Stanhope | Richard Aherne |
 | Colonel Stanhope; Jarvis | Richard Aherne |
 | Dr. Lee Mann | Henry Vincent |
 | Dr. Millengen; Harrington | Francis Swann |
 | Fletcher | Robert Vivian |
-| Harrington | Francis Swann |
 | John Cam Hobhouse | Maurice Manson |
 | Lady Caroline Lamb | Janice Hanford |
 | Lady Jersey | Dana Dale |

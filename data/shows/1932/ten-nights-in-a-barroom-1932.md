@@ -44,13 +44,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Joe Morgan"
-      performer: "Carl H Carlton"
-      person_id: "14282"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Harvey Green"
       performer: "Clyde Shafer"
       person_id: "19224"
@@ -254,7 +247,6 @@ No pre-Broadway engagement recorded.
 | Frank Slade | Frank Anton |
 | Harmonica Pete | Paul Robinson |
 | Harvey Green | Clyde Shafer |
-| Joe Morgan | Carl H Carlton |
 | Joe Morgan; Mr. Romaine | Carl H Carlton |
 | Mary Morgan | Betty Bryant |
 | Mehitable Cartright | Florence Reynolds |

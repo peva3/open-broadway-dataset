@@ -30,27 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Beth Hollender"
-      performer: "Barbara Barrie"
-      person_id: "8126"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "William Warren"
-      performer: "George Grizzard"
-      person_id: "38820"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Marvin Michaels"
-      performer: "Jack Weston"
-      person_id: "50744"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Gert Franklyn"
       performer: "Joan Bassie"
       person_id: "55821"
@@ -82,13 +61,6 @@ people:
     - character: "Mort Hollender"
       performer: "Michael Vale"
       person_id: "79254"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Hannah Warren"
-      performer: "Tammy Grimes"
-      person_id: "103021"
       billing: null
       start: null
       end: null
@@ -442,14 +414,11 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| Beth Hollender | Barbara Barrie |
 | Beth Hollender; Millie Michaels | Barbara Barrie |
 | Bunny | Lani Sundsten |
 | Bunny | Leslie Easterbrook |
 | Diana Nichols; Gert Franklyn; Hannah Warren | Tammy Grimes |
 | Gert Franklyn | Joan Bassie |
-| Hannah Warren | Tammy Grimes |
-| Marvin Michaels | Jack Weston |
 | Marvin Michaels; Mort Hollender | Jack Weston |
 | Mort Hollender | Michael Vale |
 | Sidney Nichols; Stu Franklyn; William Warren | George Grizzard |
@@ -461,7 +430,6 @@ No pre-Broadway engagement recorded.
 | Unnamed role | Lani Sundsten |
 | Unnamed role | Marge Redmond |
 | Unnamed role | Rue McClanahan |
-| William Warren | George Grizzard |
 
 Roles are alphabetical; the source does not preserve billing order.
 

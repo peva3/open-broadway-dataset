@@ -65,27 +65,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Fairy Goddess"
-      performer: "Blanche Satchell"
-      person_id: "11853"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Jazz"
-      performer: "Bobbe Arnst"
-      person_id: "12191"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Miss Muffet"
-      performer: "Caja Eric"
-      person_id: "13984"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Wolff"
       performer: "Clementine Rigeau"
       person_id: "18980"
@@ -184,20 +163,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Gladys Dove"
-      performer: "Hazel Forbes"
-      person_id: "44752"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Red Riding Hood"
-      performer: "Helen Walsh"
-      person_id: "45678"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Otto Prince"
       performer: "Hugh Cameron"
       person_id: "47644"
@@ -243,13 +208,6 @@ people:
     - character: "Cat and the Fiddle"
       performer: "Marie Conwal"
       person_id: "73393"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "The Hat Saleslady"
-      performer: "Marion Dodge"
-      person_id: "74021"
       billing: null
       start: null
       end: null
@@ -313,13 +271,6 @@ people:
     - character: "The Perfumery Girl"
       performer: "Villi Milli"
       person_id: "107362"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Nona Goyne"
-      performer: "Virginia McNaughton"
-      person_id: "107967"
       billing: null
       start: null
       end: null
@@ -569,27 +520,22 @@ No pre-Broadway engagement recorded.
 | Dish | Lois Peck |
 | Dog | Dorothy Patterson |
 | Elaine King | Doree Leslie |
-| Fairy Goddess | Blanche Satchell |
 | Fairy Goddess; The Hat Saleslady | Marion Dodge |
 | Fairy Goddess; The Photography Girl | Blanche Satchell |
 | Fingy | Alfred P James |
 | Gilly Flower; Jazz | Bobbe Arnst |
-| Gladys Dove | Hazel Forbes |
 | Gladys Dove; Miss Hazel; Rapunsel | Hazel Forbes |
 | Goldylocks | Agnes Franey |
 | Goldylocks; Nona Goyne | Virginia McNaughton |
 | Gretel | Mabel Baade |
 | Hansel | Elsie Behrens |
 | Jack Horner | Will Ahern |
-| Jazz | Bobbe Arnst |
 | Jewel Pearce; Red Riding Hood; The Hostess | Helen Walsh |
 | Jonah | George Offerman |
 | Jonah | Master George Offerman |
 | Little Boy Blue | Mary Coyle |
-| Miss Muffet | Caja Eric |
 | Miss Muffet | Georgia Payne |
 | Miss Muffet; The Soda Fountain Girl | Caja Eric |
-| Nona Goyne | Virginia McNaughton |
 | Old Lady in the Shoe | Frieda Mierse |
 | Olee King | Lennox Pawle |
 | Otto Prince | Hugh Cameron |
@@ -597,7 +543,6 @@ No pre-Broadway engagement recorded.
 | Popper | Gil White |
 | Premiere Danseuse | Harriet Hoctor |
 | Puss in Boots | Patsy O'Day |
-| Red Riding Hood | Helen Walsh |
 | Sal | Lee Morse |
 | Sal | Ruth Etting |
 | Simon | Ed Wynn |
@@ -606,7 +551,6 @@ No pre-Broadway engagement recorded.
 | Telescope Operator | Ben Carswell |
 | The Frog | William J Ferry |
 | The Giant Head | Frank DeWitt |
-| The Hat Saleslady | Marion Dodge |
 | The Horse | Joseph Schrode |
 | The Horse | Pete La Della |
 | The Manicure Girl | Mildred Ivory |

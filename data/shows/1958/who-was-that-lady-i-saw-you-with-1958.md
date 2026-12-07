@@ -51,13 +51,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Secretary"
-      performer: "Joan Morgan"
-      person_id: "55987"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Orlov"
       performer: "Larry Storch"
       person_id: "64811"
@@ -75,13 +68,6 @@ people:
     - character: "Second Tenant"
       performer: "Pamela Curran"
       person_id: "86624"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Joe Bendix"
-      performer: "Peter Gumeny"
-      person_id: "89195"
       billing: null
       start: null
       end: null
@@ -429,7 +415,6 @@ No pre-Broadway engagement recorded.
 | Florence Coogle | Virginia de Luce |
 | Gloria Coogle | Roxanne Arlen |
 | Harry Powell | Roland Winters |
-| Joe Bendix | Peter Gumeny |
 | Lee Wong | Richard Loo |
 | Lee Wong | Richard Kuen Loo |
 | McCarthy | Dan Frazer |
@@ -439,7 +424,6 @@ No pre-Broadway engagement recorded.
 | Robert Doyle | William Swetland |
 | Schultz | Wallace Rooney |
 | Second Tenant | Pamela Curran |
-| Secretary | Joan Morgan |
 | Secretary; Third Tenant | Joan Morgan |
 | Unnamed role | Larry Blyden |
 | Waiter | Stephen Cheng |

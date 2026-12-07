@@ -38,20 +38,6 @@ people:
       end: null
       note: null
     - character: "Performer"
-      performer: "Alejandro Ulloa"
-      person_id: "2416"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Carmen Pradillo"
-      person_id: "14639"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
       performer: "Emilio Menendez"
       person_id: "30658"
       billing: null
@@ -66,13 +52,6 @@ people:
       end: null
       note: null
     - character: "Performer"
-      performer: "Francisca Ferrandiz"
-      person_id: "35109"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
       performer: "Francisco Camacho"
       person_id: "35114"
       billing: null
@@ -82,13 +61,6 @@ people:
     - character: "Performer"
       performer: "José Poveda"
       person_id: "60420"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Laura Bove"
-      person_id: "64861"
       billing: null
       start: null
       end: null
@@ -122,13 +94,6 @@ people:
       end: null
       note: null
     - character: "Performer"
-      performer: "Luis Torner"
-      person_id: "70146"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
       performer: "Luis Vinas"
       person_id: "70149"
       billing: null
@@ -138,13 +103,6 @@ people:
     - character: "Performer"
       performer: "Manuel Alvarez"
       person_id: "71902"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Manuel Calzada"
-      person_id: "71904"
       billing: null
       start: null
       end: null
@@ -178,22 +136,8 @@ people:
       end: null
       note: null
     - character: "Performer"
-      performer: "Pedro Gil"
-      person_id: "88435"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
       performer: "Pilar Olivar"
       person_id: "90216"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Rafael Calvo"
-      person_id: "90937"
       billing: null
       start: null
       end: null
@@ -410,30 +354,22 @@ No pre-Broadway engagement recorded.
 | Don Vicenta | Laura Bove |
 | Julia | Francisca Ferrandiz |
 | Manuel | Rafael Calvo |
-| Performer | Carmen Pradillo |
-| Performer | Alejandro Ulloa |
 | Performer | A Mendez |
 | Performer | Emilio Menendez |
 | Performer | Enrique Cerro |
-| Performer | Francisca Ferrandiz |
 | Performer | Francisco Camacho |
 | Performer | José Poveda |
-| Performer | Laura Bove |
 | Performer | Leonor Hernandez |
 | Performer | Luis Calvo |
 | Performer | Luis Garcia |
 | Performer | Luis Rosson |
-| Performer | Luis Torner |
 | Performer | Luis Vinas |
 | Performer | Manuel Alvarez |
-| Performer | Manuel Calzada |
 | Performer | Manuel Sanchez |
 | Performer | Maria Rollan |
 | Performer | Miguel Garcia |
 | Performer | Pedro Calis |
-| Performer | Pedro Gil |
 | Performer | Pilar Olivar |
-| Performer | Rafael Calvo |
 | Performer | Antonio Mora |
 | Performer | Rosario De La Torre |
 | Servant | Luis Torner |

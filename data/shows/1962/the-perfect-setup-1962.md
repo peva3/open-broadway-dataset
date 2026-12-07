@@ -31,27 +31,6 @@ venues:
 people:
   cast:
     - character: "Performer"
-      performer: "Angie Dickinson"
-      person_id: "5036"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Gene Barry"
-      person_id: "37898"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Jan Sterling"
-      person_id: "52432"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
       performer: "Richard Vath"
       person_id: "93217"
       billing: null
@@ -264,9 +243,6 @@ No pre-Broadway engagement recorded.
 | Ann | Jan Sterling |
 | Janet | Angie Dickinson |
 | Paul | Gene Barry |
-| Performer | Gene Barry |
-| Performer | Angie Dickinson |
-| Performer | Jan Sterling |
 | Performer | Richard Vath |
 
 Roles are alphabetical; the source does not preserve billing order.

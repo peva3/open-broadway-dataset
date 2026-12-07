@@ -114,30 +114,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Unnamed role"
-      performer: "Nada Rowand"
-      person_id: "83288"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Jewish Collaborator"
-      performer: "Ralph Drischell"
-      person_id: "91046"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Markowsky"
       performer: "Richard Greene"
       person_id: "92777"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Escapee"
-      performer: "Richard M Davidson"
-      person_id: "92937"
       billing: null
       start: null
       end: null
@@ -520,7 +499,6 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Aron | Len Gochman |
-| Escapee | Richard M Davidson |
 | Escapee; Lutek's Father; Stash | Richard M Davidson |
 | Grandma Masha | Lilia Skala |
 | Halina | Ann Lange |
@@ -528,7 +506,6 @@ No pre-Broadway engagement recorded.
 | Hela | Wendy Rosenberg |
 | Hela | Loren Brown |
 | Jacek | David Marshall Grant |
-| Jewish Collaborator | Ralph Drischell |
 | Jewish Collaborator; Polish Blackmailer; Rudy's Father | Ralph Drischell |
 | Lutek | Joseph Adams |
 | Lutek's Mother | Joan de Marrais |
@@ -539,7 +516,6 @@ No pre-Broadway engagement recorded.
 | Rudy's Mother | Ruth S Klinger |
 | Sevek | Mark Bendo |
 | Sevek's Moèer | Nada Rowand |
-| Unnamed role | Nada Rowand |
 | Yankele | Željko Ivanek |
 | Yankele | Jeff Marcus |
 | Zlatke | Joanna Merlin |

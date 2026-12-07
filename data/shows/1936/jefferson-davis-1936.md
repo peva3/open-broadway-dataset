@@ -156,13 +156,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Senator Wigfall"
-      performer: "Ray Rawlings"
-      person_id: "91601"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "J.C. Breckenridge"
       performer: "Raymond Southwick"
       person_id: "91801"
@@ -191,13 +184,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Senator Rhett"
-      performer: "William Mulligan"
-      person_id: "111214"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Leroy Walker"
       performer: "William Parke"
       person_id: "111292"
@@ -208,13 +194,6 @@ people:
     - character: "Hetta Cary"
       performer: "Virginia Barrie"
       person_id: "pbp-virginiabarrie"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "J. H. Reagan"
-      performer: "Wilbur De Rouge"
-      person_id: "109835"
       billing: null
       start: null
       end: null
@@ -438,7 +417,6 @@ No pre-Broadway engagement recorded.
 | Henry Foote | Frederick Smith |
 | Henry Graham; Senator Rhett | William Mulligan |
 | Hetta Cary | Virginia Barrie |
-| J. H. Reagan | Wilbur De Rouge |
 | J.C. Breckenridge | Raymond Southwick |
 | J.H. Reagan | Wilbur De Rouge |
 | Jefferson Davis | Guy Standing |
@@ -450,8 +428,6 @@ No pre-Broadway engagement recorded.
 | Robert Toombs | Charles Douglass |
 | Senator Grimes | Oscar Schoemaker |
 | Senator Grimes | Raymond Southwick |
-| Senator Rhett | William Mulligan |
-| Senator Wigfall | Ray Rawlings |
 | Senator Wigfall; William Yancey | Ray Rawlings |
 | Varina Davis | Virginia Harned |
 | Varina Davis | William Courtleigh |

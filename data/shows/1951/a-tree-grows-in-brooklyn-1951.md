@@ -44,20 +44,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Singer"
-      performer: "Art Carroll"
-      person_id: "6781"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Singer"
-      performer: "Beverly Purvin"
-      person_id: "10956"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Willie"
       performer: "Billy Parsons"
       person_id: "11597"
@@ -79,13 +65,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Child"
-      performer: "Celine Flanagan"
-      person_id: "15743"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Annie"
       performer: "Claudia Campbell"
       person_id: "18826"
@@ -103,13 +82,6 @@ people:
     - character: "Hildy"
       performer: "Dody Heath"
       person_id: "23707"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Edgie"
-      performer: "Donald Duerr"
-      person_id: "24227"
       billing: null
       start: null
       end: null
@@ -156,30 +128,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Child"
-      performer: "Howard Martin"
-      person_id: "47481"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dancer"
-      performer: "Iona McKenzie"
-      person_id: "48325"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Singer"
       performer: "James McCracken"
       person_id: "51887"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Singer"
-      performer: "Jane Copeland"
-      person_id: "52521"
       billing: null
       start: null
       end: null
@@ -194,13 +145,6 @@ people:
     - character: "Singer"
       performer: "Jeanne Grant"
       person_id: "53979"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Singer"
-      performer: "Joan Kibrig"
-      person_id: "55946"
       billing: null
       start: null
       end: null
@@ -282,20 +226,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Girl in Mae's Place"
-      performer: "Marta Becket"
-      person_id: "75021"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Girl in Mae's Place"
-      performer: "Mary Statz"
-      person_id: "76265"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Harry"
       performer: "Nathaniel Frey"
       person_id: "83963"
@@ -366,20 +296,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Unnamed role"
-      performer: "Joan Kibrig"
-      person_id: "55946"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Patti Milligan"
-      person_id: "87357"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Dancer; Girl in Mae's Place"
       performer: "Marta Becket"
       person_id: "75021"
@@ -397,13 +313,6 @@ people:
     - character: "Girl in Mae's Place; Singer"
       performer: "Jane Copeland"
       person_id: "52521"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Judge; Old Clothes Man"
-      performer: "Harland Dixon"
-      person_id: "43177"
       billing: null
       start: null
       end: null
@@ -887,8 +796,6 @@ No pre-Broadway engagement recorded.
 | Annie | Claudia Campbell |
 | Child | Buzzie Martin |
 | Child | Buzzy Martin |
-| Child | Celine Flanagan |
-| Child | Howard Martin |
 | Child | John Connoughton |
 | Child | Patti Milligan |
 | Child; Edgie | Donald Duerr |
@@ -901,24 +808,19 @@ No pre-Broadway engagement recorded.
 | Dancer | Donn Driver |
 | Dancer | Doris Wright |
 | Dancer | Frank Seabolt |
-| Dancer | Iona McKenzie |
 | Dancer | Marc West |
 | Dancer; Girl in Mae's Place | Iona McKenzie |
 | Dancer; Girl in Mae's Place | Marta Becket |
 | Dancer; Girl in Mae's Place | Mary Statz |
 | Della; Girl in Mae's Place; Singer | Beverly Purvin |
-| Edgie | Donald Duerr |
 | Florence | Janet Parker |
 | Francie | Nomi Mitty |
-| Girl in Mae's Place | Marta Becket |
-| Girl in Mae's Place | Mary Statz |
 | Girl in Mae's Place; Singer | Jane Copeland |
 | Girl in Mae's Place; Singer | Joan Kibrig |
 | Harry | Nathaniel Frey |
 | Hick | Alan Gilbert |
 | Hildy | Dody Heath |
 | Johnny Nolan | Johnny Johnston |
-| Judge; Old Clothes Man | Harland Dixon |
 | Katie | Marcia Van Dyke |
 | Mae | Ruth Amos |
 | Max | Bruno Wick |
@@ -927,21 +829,15 @@ No pre-Broadway engagement recorded.
 | Petey | Lou Wills Jr. |
 | Salesman; Singer | Art Carroll |
 | Singer | Terry Castagna |
-| Singer | Beverly Purvin |
 | Singer | William Carson |
 | Singer | Elaine Barrow |
 | Singer | Eleanor Williams |
 | Singer | James McCracken |
-| Singer | Jane Copeland |
 | Singer | Jeanne Grant |
-| Singer | Joan Kibrig |
 | Singer | John Mooney |
 | Singer | Johnny Ford |
 | Singer | Kenneth Utt |
-| Singer | Art Carroll |
 | Swanswine | Albert Linville |
-| Unnamed role | Joan Kibrig |
-| Unnamed role | Patti Milligan |
 | Unnamed role | Isabel Price |
 | Willie | Billy Parsons |
 

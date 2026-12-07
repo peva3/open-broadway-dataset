@@ -163,13 +163,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Jason [Alternate]"
-      performer: "Andrew Harrison Leeds"
-      person_id: "4716"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Unnamed role"
       performer: "Jeffrey Landman"
       person_id: "pbp-jeffreylandman"
@@ -1165,7 +1158,6 @@ No pre-Broadway engagement recorded.
 | Jason | Andrew Harrison Leeds |
 | Jason | Jonathan Kaplan |
 | Jason | Jonathan C. Kaplan |
-| Jason [Alternate] | Andrew Harrison Leeds |
 | Marvin | Michael Rupert |
 | Mendel | Chip Zien |
 | Mendel | Philip Hoffman |

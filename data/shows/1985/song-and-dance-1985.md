@@ -51,13 +51,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Woman"
-      performer: "Charlotte d'Amboise"
-      person_id: "17405"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Joe"
       performer: "Christopher d'Amboise"
       person_id: "18182"
@@ -65,37 +58,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "A Single"
-      performer: "Cynthia Onrubia"
-      person_id: "20226"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "A Single"
-      performer: "Denise Faye"
-      person_id: "22962"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Tourist"
       performer: "Horiuchi"
       person_id: "37884"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "A man from the streets"
-      performer: "Gregg Burge"
-      person_id: "41931"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Escort for the Woman in Gold"
-      performer: "Gregory Mitchell"
-      person_id: "41993"
       billing: null
       start: null
       end: null
@@ -114,13 +79,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Woman"
-      performer: "Mary Ellen Stuart"
-      person_id: "75744"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Emma"
       performer: "Maureen Moore"
       person_id: "77080"
@@ -131,13 +89,6 @@ people:
     - character: "Man"
       performer: "Ramon Galindo"
       person_id: "91245"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Man"
-      performer: "Scott Wise"
-      person_id: "99089"
       billing: null
       start: null
       end: null
@@ -1048,30 +999,23 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | A customer; Man | Gen Horiuchi |
 | A man from the streets | Bruce Anthony Davis |
-| A man from the streets | Gregg Burge |
 | A man from the streets; Man | Gregg Burge |
-| A Single | Cynthia Onrubia |
-| A Single | Denise Faye |
 | A Single; Woman | Denise Faye |
 | A Single; Woman; Woman in grey flannel | Cynthia Onrubia |
 | Emma | Maureen Moore |
 | Emma | Bernadette Peters |
-| Escort for the Woman in Gold | Gregory Mitchell |
 | Escort for the Woman in Gold | Kenneth Ard |
 | Escort for the Woman in Gold; Man | Gregory Mitchell |
 | Escort for the Woman in Gold; Man | Scott Wise |
 | Joe | Bruce Falco |
 | Joe | Christopher d'Amboise |
 | Man | Ramon Galindo |
-| Man | Scott Wise |
 | Tourist | Horiuchi |
 | Unnamed role | Betty Buckley |
 | Unnamed role | Buddy Balou |
 | Unnamed role | Lynne Savage |
 | Unnamed role | Victor Barbee |
-| Woman | Charlotte d'Amboise |
 | Woman | Mary Ann Lamb |
-| Woman | Mary Ellen Stuart |
 | Woman in Gold | Valerie Wright |
 | Woman; Woman in Blue | Charlotte d'Amboise |
 | Woman; Woman in Gold | Mary Ellen Stuart |

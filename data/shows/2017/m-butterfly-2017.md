@@ -30,20 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Ensemble"
-      performer: "Celeste Den"
-      person_id: "15702"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Renee"
-      performer: "Clea Alsip"
-      person_id: "18941"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Rene Gallimard"
       performer: "Clive Owen"
       person_id: "19189"
@@ -124,20 +110,6 @@ people:
     - character: "Ensemble"
       performer: "Kristen Faith Oei"
       person_id: "64133"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Judge"
-      performer: "Michael Countryman"
-      person_id: "78549"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Murray Bartlett"
-      person_id: "83018"
       billing: null
       start: null
       end: null
@@ -727,13 +699,10 @@ No pre-Broadway engagement recorded.
 | Dancer | Kristen Faith Oei |
 | Dancer | Scott Weber |
 | Dancer | Jason Garcia Ignacio |
-| Ensemble | Celeste Den |
 | Ensemble | Jason Ignacio |
 | Ensemble | Jess Fry |
 | Ensemble | Kristen Faith Oei |
-| Ensemble | Murray Bartlett |
 | Ensemble | Scott Weber |
-| Judge | Michael Countryman |
 | Performer | Thomas Michael Hammond |
 | Performer | Cole Horibe |
 | Performer | Emmanuel Brown |
@@ -744,7 +713,6 @@ No pre-Broadway engagement recorded.
 | Pinkerton; Marc | Murray Bartlett |
 | Pinup Girl; Renee | Clea Alsip |
 | Rene Gallimard | Clive Owen |
-| Renee | Clea Alsip |
 | Sharpless; Toulon; Judge | Michael Countryman |
 | Song Liling | Jin Ha |
 

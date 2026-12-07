@@ -58,13 +58,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Unnamed role"
-      performer: "Maria Casares"
-      person_id: "73063"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Corine"
       performer: "Monique Chaumette"
       person_id: "81673"
@@ -309,7 +302,6 @@ No pre-Broadway engagement recorded.
 | Hermocrate | Jean Vilar |
 | Leontine | Catherine Le Couey |
 | Léonide | Maria Casares |
-| Unnamed role | Maria Casares |
 
 Roles are alphabetical; the source does not preserve billing order.
 

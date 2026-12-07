@@ -135,13 +135,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "The Eligible Young Man"
-      performer: "Lucas Hovinga"
-      person_id: "69741"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Her Aunt"
       performer: "Elsa Kahl"
       person_id: "30247"
@@ -156,23 +149,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "The Dancing Master"
-      performer: "Henry Shwarz"
-      person_id: "46382"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Her Aunt"
       performer: "Bunty Slack"
       person_id: "13485"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "The Debutante"
-      performer: "Ulla Soederbaum"
-      person_id: "106399"
       billing: null
       start: null
       end: null
@@ -439,9 +418,6 @@ No pre-Broadway engagement recorded.
 | Pitti-Sing (one of Three Sisters, ward of Ko-Ko) | Mary Roche |
 | Pooh-Bah (Lord High Everything Else) | Bertram Peacock |
 | Sweetheart | Noelle de Mosa |
-| The Dancing Master | Henry Shwarz |
-| The Debutante | Ulla Soederbaum |
-| The Eligible Young Man | Lucas Hovinga |
 | The Mikado of Japan | Robert Pitkin |
 | Yum-Yum (one of Three Sisters, ward of Ko-Ko) | Kathleen Roche |
 

@@ -38,13 +38,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Crew"
-      performer: "Adam Perry"
-      person_id: "814"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Luke"
       performer: "Andrew Cao"
       person_id: "4668"
@@ -62,13 +55,6 @@ people:
     - character: "Crew"
       performer: "Brandon Rubendall"
       person_id: "12670"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Photographer"
-      performer: "Clyde Alves"
-      person_id: "19197"
       billing: null
       start: null
       end: null
@@ -122,13 +108,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Crew"
-      performer: "Josh Franklin"
-      person_id: "60301"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Virtue"
       performer: "Joyce Chittick"
       person_id: "60497"
@@ -139,13 +118,6 @@ people:
     - character: "Performer"
       performer: "Justin Greer"
       person_id: "61569"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "FBI Agent"
-      performer: "Kevin Munhall"
-      person_id: "63684"
       billing: null
       start: null
       end: null
@@ -248,13 +220,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Henry T. Dobson"
-      performer: "William Ryall"
-      person_id: "111426"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Unnamed role"
       performer: "Tari Kelly"
       person_id: "103097"
@@ -265,13 +230,6 @@ people:
     - character: "Unnamed role"
       performer: "Stephanie J Block"
       person_id: "101142"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Robert Creighton"
-      person_id: "93932"
       billing: null
       start: null
       end: null
@@ -298,13 +256,6 @@ people:
       end: null
       note: null
     - character: "Unnamed role"
-      performer: "Colin Donnell"
-      person_id: "19310"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
       performer: "Bill English"
       person_id: "11118"
       billing: null
@@ -321,13 +272,6 @@ people:
     - character: "Unnamed role"
       performer: "Erin Mackey"
       person_id: "31382"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Joyce Chittick"
-      person_id: "60497"
       billing: null
       start: null
       end: null
@@ -2256,8 +2200,6 @@ No pre-Broadway engagement recorded.
 | Chastity | Kimberly FaurÃ© |
 | Chastity | Kimberly Fauré |
 | Crew | Brandon Rubendall |
-| Crew | Josh Franklin |
-| Crew | Adam Perry |
 | Crew; Fred; Passenger; Quartet | Josh Franklin |
 | Crew; Henry T. Dobson; Passenger; Quartet | William Ryall |
 | Crew; Passenger | Adam Perry |
@@ -2266,9 +2208,7 @@ No pre-Broadway engagement recorded.
 | Crew; Quartet | Daniel J Edwards |
 | Elisha Whitney | John McMartin |
 | Erma | Jessica Stone |
-| FBI Agent | Kevin Munhall |
 | FBI Agent; Passenger | Kevin Munhall |
-| Henry T. Dobson | William Ryall |
 | Hope Harcourt | Laura Osnes |
 | John | Raymond J Lee |
 | Lord Evelyn Oakleigh | Adam Godley |
@@ -2282,7 +2222,6 @@ No pre-Broadway engagement recorded.
 | Performer | Justin Greer |
 | Performer | Margot de+la+Barre |
 | Performer | Mark Ledbetter |
-| Photographer | Clyde Alves |
 | Purity | Shina Ann Morris |
 | Purser | Robert Creighton |
 | Quartet Member | Daniel J Edwards |
@@ -2296,15 +2235,12 @@ No pre-Broadway engagement recorded.
 | Unnamed role | Stephanie J Block |
 | Unnamed role | Tari Kelly |
 | Unnamed role | Bill English |
-| Unnamed role | Colin Donnell |
 | Unnamed role | Ed Dixon |
 | Unnamed role | Erin Mackey |
 | Unnamed role | Jeffrey Schecter |
 | Unnamed role | John Horton |
-| Unnamed role | Joyce Chittick |
 | Unnamed role | Julie Halston |
 | Unnamed role | Kelly Bishop |
-| Unnamed role | Robert Creighton |
 | Unnamed role | Robert Petkoff |
 | Virtue | Joyce Chittick |
 

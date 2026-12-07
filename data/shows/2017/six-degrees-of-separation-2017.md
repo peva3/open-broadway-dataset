@@ -156,13 +156,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Doorman"
-      performer: "Tony Carlin"
-      person_id: "105855"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Detective"
       performer: "Paul O’Brien"
       person_id: "87892"
@@ -782,7 +775,6 @@ No pre-Broadway engagement recorded.
 | Ben | Ned Riseley |
 | Detective | Paul O'Brien |
 | Detective | Paul O’Brien |
-| Doorman | Tony Carlin |
 | Doug | Cody Kostro |
 | Dr. Fine | Ned Eisenberg |
 | Elizabeth | Sarah Mezzanotte |

@@ -107,13 +107,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Koch"
-      performer: "Lee J Cobb"
-      person_id: "65634"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Aliona"
       performer: "Marfa Pasternak"
       person_id: "72260"
@@ -138,13 +131,6 @@ people:
     - character: "Pestrakoff"
       performer: "Philip Remer"
       person_id: "89825"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Janitor"
-      performer: "Robert Finch"
-      person_id: "94096"
       billing: null
       start: null
       end: null
@@ -331,8 +317,6 @@ No pre-Broadway engagement recorded.
 | Donnia Raskolnikoff | Katherine Phelan |
 | First Girl | Anne Gerlette |
 | First Painter | Edward Mann |
-| Janitor | Robert Finch |
-| Koch | Lee J Cobb |
 | Koch; Saloonkeeper | Lee J Cobb |
 | Loushin | Edward Forbes |
 | Madame Margot | Babette Feist |

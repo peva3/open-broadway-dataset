@@ -51,13 +51,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Jones"
-      performer: "C Russell Sage"
-      person_id: "13831"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "General Louvet"
       performer: "Carroll Ashburn"
       person_id: "15156"
@@ -79,13 +72,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "French Worker"
-      performer: "David Leight"
-      person_id: "21978"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Thomas"
       performer: "David Merrill"
       person_id: "22058"
@@ -96,13 +82,6 @@ people:
     - character: "Otto von Kruif"
       performer: "Dodson L Mitchell"
       person_id: "23703"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Bonnard"
-      performer: "Felton Bickley"
-      person_id: "33643"
       billing: null
       start: null
       end: null
@@ -142,13 +121,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Dr. La Marr"
-      performer: "John Walker"
-      person_id: "58773"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "German Worker"
       performer: "Joseph Singer"
       person_id: "60021"
@@ -170,13 +142,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Balkan"
-      performer: "Lester Alden"
-      person_id: "66803"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Peter"
       performer: "Martin Gabel"
       person_id: "75255"
@@ -187,13 +152,6 @@ people:
     - character: "Secretary"
       performer: "Meg Mundy"
       person_id: "77944"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Louis"
-      performer: "Myles Geoffrey"
-      person_id: "83103"
       billing: null
       start: null
       end: null
@@ -439,23 +397,17 @@ No pre-Broadway engagement recorded.
 | Anderson | James Sidney |
 | Andre | Orson Welles |
 | Armed Guard; Bonnard | Felton Bickley |
-| Balkan | Lester Alden |
 | Balkan; Waiter | Lester Alden |
-| Bonnard | Felton Bickley |
 | Butler; French Worker | David Leight |
-| Dr. La Marr | John Walker |
 | Dr. La Marr; Roberts | John Walker |
 | Foreman | Howard Solness |
 | Francois de Kruif | Lee Baker |
-| French Worker | David Leight |
 | Gabry | Ray Harper |
 | General Dumont; Jones | C Russell Sage |
 | General Louvet | Carroll Ashburn |
 | German Worker | Joseph Singer |
 | Intelligence Officer | Kurt Stall |
-| Jones | C Russell Sage |
 | Lessay | Philip Bourneuf |
-| Louis | Myles Geoffrey |
 | Madeleine | Barbara O'Neil |
 | Messenger Boy | Charles Bowden |
 | Messenger Boy | George Justin |

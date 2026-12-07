@@ -65,13 +65,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Removal Man"
-      performer: "Doug Bergman"
-      person_id: "25573"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Gardener"
       performer: "Frank Ammirati"
       person_id: "35174"
@@ -117,13 +110,6 @@ people:
     - character: "Sergeant Doppel"
       performer: "Marc Jordan"
       person_id: "72013"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Nita Novy"
-      person_id: "85036"
       billing: null
       start: null
       end: null
@@ -493,11 +479,9 @@ No pre-Broadway engagement recorded.
 | Priest | Jack Bittner |
 | Removal Man | Val Mayer |
 | Removal Man | Valentine Mayer |
-| Removal Man | Doug Bergman |
 | Sergeant Doppel | Marc Jordan |
 | Sunshine Doré | Nita Novy |
 | Sylvie Gazel | Denny Dillon |
-| Unnamed role | Nita Novy |
 
 Roles are alphabetical; the source does not preserve billing order.
 

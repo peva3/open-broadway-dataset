@@ -44,13 +44,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Child"
-      performer: "Alice Snyder"
-      person_id: "3464"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Archangel"
       performer: "Allen Charles"
       person_id: "3748"
@@ -75,13 +68,6 @@ people:
     - character: "Angel/Townsperson"
       performer: "Anna Washington"
       person_id: "5723"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Head Magician"
-      performer: "Arthur Porter"
-      person_id: "7243"
       billing: null
       start: null
       end: null
@@ -114,13 +100,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Cain's Girl"
-      performer: "Benveneta Washington"
-      person_id: "9518"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Soprano/Choir"
       performer: "Bertha Wright"
       person_id: "10055"
@@ -131,13 +110,6 @@ people:
     - character: "Master of Ceremonies"
       performer: "Billy Cumby"
       person_id: "11491"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Babylonian Band"
-      performer: "Carl Shorter"
-      person_id: "14384"
       billing: null
       start: null
       end: null
@@ -156,23 +128,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Child"
-      performer: "Charles Hill"
-      person_id: "16475"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "First Scout"
       performer: "Charles Ivan"
       person_id: "16507"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "The General"
-      performer: "Charles Winter Wood"
-      person_id: "17170"
       billing: null
       start: null
       end: null
@@ -187,13 +145,6 @@ people:
     - character: "Joshua"
       performer: "D Jay Sidney"
       person_id: "20344"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Adam"
-      performer: "Daniel L Haynes"
-      person_id: "20976"
       billing: null
       start: null
       end: null
@@ -310,23 +261,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Eve"
-      performer: "Geraldine Gooding"
-      person_id: "39983"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Soprano/Choir"
       performer: "Gertrude De Verney"
       person_id: "40211"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Child"
-      performer: "Gertrude Wilson"
-      person_id: "40395"
       billing: null
       start: null
       end: null
@@ -366,23 +303,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Prophet"
-      performer: "Ivan Sharp"
-      person_id: "49132"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Bass/Choir"
       performer: "J E Lightfoot"
       person_id: "49375"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ham"
-      performer: "J Homer Tutt"
-      person_id: "49514"
       billing: null
       start: null
       end: null
@@ -460,20 +383,6 @@ people:
     - character: "A Stout Angel"
       performer: "Laura Anderson"
       person_id: "64850"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "King's Favorite"
-      performer: "Leona Winkler"
-      person_id: "66331"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Child"
-      performer: "Lloyd Warren"
-      person_id: "68268"
       billing: null
       start: null
       end: null
@@ -583,13 +492,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "King's Favorite"
-      performer: "Nonie Simmons"
-      person_id: "85162"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Alto/Choir"
       performer: "Olive Ball"
       person_id: "85819"
@@ -646,13 +548,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Third Boy"
-      performer: "Roland Jones"
-      person_id: "95505"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Choir Leader"
       performer: "Roy McKinley"
       person_id: "96582"
@@ -702,20 +597,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Cain"
-      performer: "Thomas Russell"
-      person_id: "104734"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "King's Favorite"
-      performer: "Viola Mickens"
-      person_id: "107587"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Bass/Choir"
       performer: "Walter Meadows"
       person_id: "109205"
@@ -726,13 +607,6 @@ people:
     - character: "Baritone/Choir"
       performer: "Walter Whitfield"
       person_id: "109367"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Child"
-      performer: "Wilbur Cohen Jr."
-      person_id: "109829"
       billing: null
       start: null
       end: null
@@ -782,13 +656,6 @@ people:
     - character: "Eve; Soprano/Choir"
       performer: "Geraldine Gooding"
       person_id: "39983"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Charles Winter Wood"
-      person_id: "17170"
       billing: null
       start: null
       end: null
@@ -845,13 +712,6 @@ people:
     - character: "Second Wizard; Babylonian Band"
       performer: "Carl Shorter"
       person_id: "14384"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "William McFarland"
-      person_id: "111149"
       billing: null
       start: null
       end: null
@@ -919,23 +779,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Unnamed role"
-      performer: "Arthur Porter"
-      person_id: "7243"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Child; Second Boy"
       performer: "Wilbur Cohen Jr."
       person_id: "109829"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Soprano/Choir; Soprano/Choir"
-      performer: "Gertrude De Verney"
-      person_id: "40211"
       billing: null
       start: null
       end: null
@@ -1170,7 +1016,6 @@ No pre-Broadway engagement recorded.
 | A Stout Angel | Laura Anderson |
 | Aaron | McKinney Reeves |
 | Abraham; The General | Charles Winter Wood |
-| Adam | Daniel L Haynes |
 | Adam; Hezdrel | Daniel L Haynes |
 | Alto/Choir | Willie Mays |
 | Alto/Choir | Myrtle Anderson |
@@ -1182,7 +1027,6 @@ No pre-Broadway engagement recorded.
 | Angel/Townsperson | Ruth Carl |
 | Another Officer | James Morrison |
 | Archangel | Allen Charles |
-| Babylonian Band | Carl Shorter |
 | Babylonian Band | Edgar Yancey |
 | Babylonian Band | Richard Henderson |
 | Baritone/Choir | T Lloyd Hickman |
@@ -1196,22 +1040,15 @@ No pre-Broadway engagement recorded.
 | Bass/Choir | James E Lightfoot |
 | Boy Gambler | Jazzlips Richardson |
 | Boy Gambler | Jazzlips Richardson Jr. |
-| Cain | Thomas Russell |
 | Cain the Sixth | James Fuller |
-| Cain's Girl | Benveneta Washington |
 | Cain's Girl; Alto/Choir; King's Favorite | Benveneta Washington |
 | Cain; Babylonian Band | Thomas Russell |
 | Carlisle; Child | Charles Hill |
 | Child | Theon Lewis |
-| Child | Wilbur Cohen Jr. |
 | Child | Willis Martin |
-| Child | Charles Hill |
 | Child | Alice Cottingham |
-| Child | Alice Snyder |
 | Child | Franklin Brown |
 | Child | George Carroll |
-| Child | Gertrude Wilson |
-| Child | Lloyd Warren |
 | Child | Marie Benton |
 | Child | Ashley Webb |
 | Child | Beatrice Davis |
@@ -1223,7 +1060,6 @@ No pre-Broadway engagement recorded.
 | Child; Third Boy | Roland Jones |
 | Choir Leader | Roy McKinley |
 | Custard Maker | Randall Homer |
-| Eve | Geraldine Gooding |
 | Eve; Soprano/Choir | Geraldine Gooding |
 | First Boy | Willis Morton |
 | First Cleaner | Florence Fields |
@@ -1238,20 +1074,15 @@ No pre-Broadway engagement recorded.
 | Gabriel | Oscar Polk |
 | Gambler | Harold Hines |
 | Gambler | Richard Emory |
-| Ham | J Homer Tutt |
 | Ham; High Priest | J Homer Tutt |
-| Head Magician | Arthur Porter |
 | Head Magician; Tenor/Choir | Arthur Porter |
 | Isaac | John Charles |
 | Jacob | John McAllister |
 | Japheth | Harry Thompson |
 | Joshua | D Jay Sidney |
 | King of Babylon | William Fenton |
-| King's Favorite | Viola Mickens |
 | King's Favorite | Constance Van Dyke |
 | King's Favorite | Florence Lee |
-| King's Favorite | Leona Winkler |
-| King's Favorite | Nonie Simmons |
 | Master of Ceremonies | Billy Cumby |
 | Master of Ceremonies | Jack Mann |
 | Moses | Frank Wilson |
@@ -1265,7 +1096,6 @@ No pre-Broadway engagement recorded.
 | Officer | Martin Quinn |
 | Outer Guard | George Brown |
 | Pharaoh | George Randol |
-| Prophet | Ivan Sharp |
 | Randolph; Child | Lloyd Warren |
 | Second Cleaner | Frances Smith |
 | Second Wizard; Babylonian Band | Carl Shorter |
@@ -1279,7 +1109,6 @@ No pre-Broadway engagement recorded.
 | Soprano/Choir | Massie Patterson |
 | Soprano/Choir | Mattie Harris |
 | Soprano/Choir | Nell Hunter |
-| Soprano/Choir; Soprano/Choir | Gertrude De Verney |
 | Tenor/Choir | William McFarland |
 | Tenor/Choir | Carrington Lewis |
 | Tenor/Choir | James Taylor |
@@ -1287,14 +1116,9 @@ No pre-Broadway engagement recorded.
 | Tenor/Choir | McKinley Reeves |
 | Tenor/Choir | Robert Ecton |
 | The Admiral | James Lindsay |
-| The General | Charles Winter Wood |
 | The Lord | Richard B Harrison |
-| Third Boy | Roland Jones |
 | Third Woman | Alice Geneva |
-| Unnamed role | William McFarland |
-| Unnamed role | Charles Winter Wood |
 | Unnamed role | Dinks Thomas |
-| Unnamed role | Arthur Porter |
 | Unnamed role | Edward Yancey |
 | Voice in Shanty | Mary Frances |
 | Zeba | Edna Mae Harris |

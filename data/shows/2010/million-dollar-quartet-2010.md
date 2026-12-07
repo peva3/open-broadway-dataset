@@ -143,13 +143,6 @@ people:
       end: null
       note: null
     - character: "Unnamed role"
-      performer: "Robert Britton Lyons"
-      person_id: "pbp-robertbrittonlyons"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
       performer: "Victoria Matlock"
       person_id: "107300"
       billing: null
@@ -157,22 +150,8 @@ people:
       end: null
       note: null
     - character: "Unnamed role"
-      performer: "Elizabeth Stanley"
-      person_id: "29758"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
       performer: "James Moye"
       person_id: "51948"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Hunter Foster"
-      person_id: "47803"
       billing: null
       start: null
       end: null
@@ -1149,12 +1128,9 @@ No pre-Broadway engagement recorded.
 | Sam Phillips | James Moye |
 | Unnamed role | Victoria Matlock |
 | Unnamed role | David Abeles |
-| Unnamed role | Elizabeth Stanley |
 | Unnamed role | Erik Hayden |
-| Unnamed role | Hunter Foster |
 | Unnamed role | James Moye |
 | Unnamed role | Jared Mason |
-| Unnamed role | Robert Britton Lyons |
 
 Roles are alphabetical; the source does not preserve billing order.
 

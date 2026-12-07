@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Wally"
-      performer: "Alexander Orfaly"
-      person_id: "2683"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Singer"
       performer: "Anna Pagan"
       person_id: "5664"
@@ -68,13 +61,6 @@ people:
     - character: "Singer"
       performer: "Bill Gibbens"
       person_id: "11132"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Customers' Man"
-      performer: "Bob Gorman"
-      person_id: "12007"
       billing: null
       start: null
       end: null
@@ -121,13 +107,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Customers' Man"
-      performer: "Doug Spingler"
-      person_id: "25611"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Dancer"
       performer: "Eileen Lawlor"
       person_id: "28767"
@@ -145,13 +124,6 @@ people:
     - character: "Mrs. Ragosa"
       performer: "Francesca Smith"
       person_id: "34919"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dancer"
-      performer: "Frank DeSal"
-      person_id: "35375"
       billing: null
       start: null
       end: null
@@ -191,23 +163,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Broker"
-      performer: "Joe McGrath"
-      person_id: "56420"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Dancer"
       performer: "Joel Conrad"
       person_id: "56568"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Tycoon"
-      performer: "John Joy"
-      person_id: "57849"
       billing: null
       start: null
       end: null
@@ -268,13 +226,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Jones"
-      performer: "Martin Ambrose"
-      person_id: "75209"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Dancer"
       performer: "Oscar Anthony"
       person_id: "86202"
@@ -313,13 +264,6 @@ people:
     - character: "Dancer"
       performer: "Ron L Steinbeck"
       person_id: "95640"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dancer"
-      performer: "Ron Schwinn"
-      person_id: "95685"
       billing: null
       start: null
       end: null
@@ -383,13 +327,6 @@ people:
     - character: "Charley"
       performer: "Tony Roberts"
       person_id: "105955"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Barnard Hughes"
-      person_id: "8451"
       billing: null
       start: null
       end: null
@@ -956,13 +893,10 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | A. K. | Arthur Hughes |
 | Bradbury | Rex Everhart |
-| Broker | Joe McGrath |
 | Broker; Singer | Joe McGrath |
 | Charley | Tony Roberts |
 | Charley | Anthony Roberts |
 | Charley | Lester James |
-| Customers' Man | Bob Gorman |
-| Customers' Man | Doug Spingler |
 | Customers' Man; Dancer | Doug Spingler |
 | Customers' Man; Dancer; Tycoon | Frank DeSal |
 | Customers' Man; Nichols; Singer; Tycoon | Bob Gorman |
@@ -973,7 +907,6 @@ No pre-Broadway engagement recorded.
 | Dancer | Debra Lyman |
 | Dancer | Diana Quijano |
 | Dancer | Eileen Lawlor |
-| Dancer | Frank DeSal |
 | Dancer | George Ramos |
 | Dancer | Joel Conrad |
 | Dancer | Linnea Chandler |
@@ -982,13 +915,11 @@ No pre-Broadway engagement recorded.
 | Dancer | Pat Trott |
 | Dancer | Patricia Cope |
 | Dancer | Ron L Steinbeck |
-| Dancer | Ron Schwinn |
 | Dancer | Sally Ransone |
 | Dancer; Lion | Ron Schwinn |
 | Dow | Stanley Simmonds |
 | Dr. Gilman | Sammy Smith |
 | Herbert | James Congdon |
-| Jones | Martin Ambrose |
 | Jones; Singer | Martin Ambrose |
 | Judy Evans | Patti Davis |
 | Judy Evans; Singer | Patti Davis Suarez |
@@ -1008,13 +939,10 @@ No pre-Broadway engagement recorded.
 | Singer | Maria Hero |
 | Singer; Tycoon; Wally | Alexander Orfaly |
 | Sue Ellen | Jennifer Darling |
-| Tycoon | John Joy |
 | Unnamed role | Ted Tiller |
 | Unnamed role | Anna Pagan |
-| Unnamed role | Barnard Hughes |
 | Unnamed role | Barney Martin |
 | Waiter | Tommy Tune |
-| Wally | Alexander Orfaly |
 | Wingate | Hiram Sherman |
 
 Roles are alphabetical; the source does not preserve billing order.

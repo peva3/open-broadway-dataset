@@ -30,23 +30,9 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Ensemble"
-      performer: "Alec Beard"
-      person_id: "2380"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Unnamed role"
       performer: "Anthony Newfield"
       person_id: "6221"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Brandy Mitchell"
-      person_id: "12686"
       billing: null
       start: null
       end: null
@@ -65,13 +51,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Laurent"
-      performer: "Erik Steele"
-      person_id: "31351"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Tartuffe"
       performer: "Henry Goodman"
       person_id: "46151"
@@ -86,44 +65,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Unnamed role"
-      performer: "Jeffrey Carlson"
-      person_id: "54280"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "John Bedford Lloyd"
-      person_id: "56876"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "John Halbach"
-      person_id: "57636"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "John Hayden"
-      person_id: "57677"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Elmire"
       performer: "Kathryn Meisle"
       person_id: "62662"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Melissa Miller"
-      person_id: "78107"
       billing: null
       start: null
       end: null
@@ -138,13 +82,6 @@ people:
     - character: "M. Loyal"
       performer: "Philip Goodwin"
       person_id: "89727"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Robert Thompson"
-      person_id: "94894"
       billing: null
       start: null
       end: null
@@ -861,14 +798,7 @@ No pre-Broadway engagement recorded.
 | Damis | TR Knight |
 | Dorine | J Smith Cameron |
 | Elmire | Kathryn Meisle |
-| Ensemble | Brandy Mitchell |
-| Ensemble | Alec Beard |
-| Ensemble | John Halbach |
-| Ensemble | John Hayden |
-| Ensemble | Melissa Miller |
-| Ensemble | Robert Thompson |
 | Flipote | Virginia Louise Smith |
-| Laurent | Erik Steele |
 | Laurent; Officer | Erik Steele |
 | M. Loyal | Philip Goodwin |
 | Maid | Brandy Mitchell |
@@ -883,8 +813,6 @@ No pre-Broadway engagement recorded.
 | Servant/Guard | John Hayden |
 | Servant/Guard | Robert Thompson |
 | Tartuffe | Henry Goodman |
-| Unnamed role | Jeffrey Carlson |
-| Unnamed role | John Bedford Lloyd |
 | Unnamed role | Anthony Newfield |
 | Unnamed role | Joe Delafield |
 | Valère | Jeffrey Carlson |

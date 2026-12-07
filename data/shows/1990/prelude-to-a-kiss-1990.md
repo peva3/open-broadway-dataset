@@ -44,13 +44,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Minister"
-      performer: "Craig Bockhorn"
-      person_id: "19954"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Aunt Dorothy"
       performer: "Cynthia Darlow"
       person_id: "20195"
@@ -72,23 +65,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Aunt Dorothy"
-      performer: "Joyce Reehling"
-      person_id: "60552"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble"
       performer: "Kimberly Dudwitt"
       person_id: "63845"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Jamaican Waiter"
-      performer: "L Peter Callender"
-      person_id: "64375"
       billing: null
       start: null
       end: null
@@ -103,13 +82,6 @@ people:
     - character: "Rita"
       performer: "Mary Louise Parker"
       person_id: "76018"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Michael Warren Powell"
-      person_id: "79278"
       billing: null
       start: null
       end: null
@@ -145,13 +117,6 @@ people:
     - character: "Minister"
       performer: "Wyman Pendleton"
       person_id: "112153"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "John Dossett"
-      person_id: "57296"
       billing: null
       start: null
       end: null
@@ -973,18 +938,14 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Aunt Dorothy | Susan Gabriel |
 | Aunt Dorothy | Cynthia Darlow |
-| Aunt Dorothy | Joyce Reehling |
 | Aunt Dorothy; Leah | Joyce Reehling |
 | Dr. Boyle | Larry Bryggman |
 | Ensemble | Brian Cousins |
 | Ensemble | Kimberly Dudwitt |
-| Ensemble | Michael Warren Powell |
 | Ensemble; Minister | Craig Bockhorn |
 | Ensemble; Uncle Fred | Michael Warren Powell |
-| Jamaican Waiter | L Peter Callender |
 | Jamaican Waiter; Tom | L Peter Callender |
 | Minister | Wyman Pendleton |
-| Minister | Craig Bockhorn |
 | Minister | Ron Parady |
 | Mrs. Boyle | Debra Monk |
 | Old Man | Barnard Hughes |
@@ -993,7 +954,6 @@ No pre-Broadway engagement recorded.
 | Taylor | John Dossett |
 | Tom | Monté Russell |
 | Unnamed role | Steve Guttenberg |
-| Unnamed role | John Dossett |
 | Unnamed role | John Randolph |
 | Unnamed role | Ashley Crow |
 | Unnamed role | Tom Verica |

@@ -262,29 +262,8 @@ people:
       end: null
       note: null
     - character: "Unnamed role"
-      performer: "Grant Turner"
-      person_id: "41833"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
       performer: "Mario Lopez"
       person_id: "pbp-mariolopez"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Jessica Lee Goldyn"
-      person_id: "55178"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Nadine Isenegger"
-      person_id: "83306"
       billing: null
       start: null
       end: null
@@ -346,13 +325,6 @@ people:
       end: null
       note: null
     - character: "Unnamed role"
-      performer: "Yuka Takara"
-      person_id: "112337"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
       performer: "Lisa Ho"
       person_id: "67993"
       billing: null
@@ -376,13 +348,6 @@ people:
     - character: "Unnamed role"
       performer: "Bryan Knowlton"
       person_id: "pbp-bryanknowlton"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Jason Tam"
-      person_id: "53200"
       billing: null
       start: null
       end: null
@@ -2081,15 +2046,11 @@ No pre-Broadway engagement recorded.
 | Tricia | Michelle Aravena |
 | Unnamed role | Todd Anderson |
 | Unnamed role | Will Taylor |
-| Unnamed role | Yuka Takara |
 | Unnamed role | Denis Lambert |
 | Unnamed role | Emily Fletcher |
-| Unnamed role | Grant Turner |
 | Unnamed role | J Elaine Marcos |
 | Unnamed role | Jason Patrick Sands |
-| Unnamed role | Jason Tam |
 | Unnamed role | Jenifer Foote |
-| Unnamed role | Jessica Lee Goldyn |
 | Unnamed role | Joey Dudding |
 | Unnamed role | Katherine Tokarz |
 | Unnamed role | Kevin Worley |
@@ -2098,7 +2059,6 @@ No pre-Broadway engagement recorded.
 | Unnamed role | Lyndy Franklin |
 | Unnamed role | Michael Gruber |
 | Unnamed role | Adam Perry |
-| Unnamed role | Nadine Isenegger |
 | Unnamed role | Nick Adams |
 | Unnamed role | Bryan Knowlton |
 | Unnamed role | Dena DiGiacinto |

@@ -184,13 +184,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "The Beggar"
-      performer: "Joseph Wiseman"
-      person_id: "60114"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "The Dove Woman"
       performer: "Juliet Talbot"
       person_id: "61289"
@@ -208,13 +201,6 @@ people:
     - character: "The Matzoth Seller"
       performer: "Katherine Cody"
       person_id: "62226"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "The Robber"
-      performer: "Paul Genge"
-      person_id: "87629"
       billing: null
       start: null
       end: null
@@ -451,7 +437,6 @@ No pre-Broadway engagement recorded.
 | Shadrach | Charles Desheim |
 | The 1st Money Changer | Arnon Ben Ami |
 | The 2nd Money Changer; The Beggar | Joseph Wiseman |
-| The Beggar | Joseph Wiseman |
 | The Centurion | Karl Malden |
 | The Dove Woman | Juliet Talbot |
 | The Fruit Seller | Joseph Blanton |
@@ -459,7 +444,6 @@ No pre-Broadway engagement recorded.
 | The Matzoth Seller | Katherine Cody |
 | The Pharisee | Henry Walden |
 | The Porter | Walter Kapp |
-| The Robber | Paul Genge |
 | The Robber; Flaccus | Paul Genge |
 | The Scribe | Henry Lascoe |
 | The Soothsayer | Joe De Santis |

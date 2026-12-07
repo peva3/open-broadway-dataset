@@ -93,13 +93,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Jack"
-      performer: "Davis Cunningham"
-      person_id: "22461"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Dr. Brooks"
       performer: "Donald Randolph"
       person_id: "24356"
@@ -152,20 +145,6 @@ people:
     - character: "Alberta Rasch Group Dancer"
       performer: "Fred Hearn"
       person_id: "36440"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ruthie"
-      performer: "Gedda Petry"
-      person_id: "37866"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dancer"
-      performer: "George Bockman"
-      person_id: "38395"
       billing: null
       start: null
       end: null
@@ -233,23 +212,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Dancer"
-      performer: "Jerome Andrews"
-      person_id: "54782"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Child"
       performer: "Joan Lawes"
       person_id: "55951"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dancer"
-      performer: "June MacLaren"
-      person_id: "61460"
       billing: null
       start: null
       end: null
@@ -310,13 +275,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Alberta Rasch Group Dancer"
-      performer: "Margaret Westberg"
-      person_id: "72715"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Singer"
       performer: "Max Edwards"
       person_id: "77318"
@@ -331,23 +289,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Dancer"
-      performer: "Nelson Barclift"
-      person_id: "84386"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Alberta Rasch Group Dancer"
       performer: "Parker Wilson"
       person_id: "86745"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dancer"
-      performer: "Patricia Deering"
-      person_id: "86964"
       billing: null
       start: null
       end: null
@@ -394,13 +338,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Dancer"
-      performer: "Wana Wennerholm"
-      person_id: "109387"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Joe"
       performer: "Ward Tallmon"
       person_id: "109443"
@@ -443,13 +380,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Unnamed role"
-      performer: "Patricia Deering"
-      person_id: "86964"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Miss Stevens"
       performer: "Ann Lee"
       person_id: "pbp-annlee"
@@ -485,13 +415,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Unnamed role"
-      performer: "George Bockman"
-      person_id: "38395"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Alberta Rasch Group Dancer"
       performer: "George Bockman"
       person_id: "38395"
@@ -509,13 +432,6 @@ people:
     - character: "Alberta Rasch Group Dancer; Carol"
       performer: "Patricia Deering"
       person_id: "86964"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Beth Nichols"
-      person_id: "10329"
       billing: null
       start: null
       end: null
@@ -895,7 +811,6 @@ No pre-Broadway engagement recorded.
 | Alberta Rasch Group Dancer | Andre Charise |
 | Alberta Rasch Group Dancer | Jerome Andrews |
 | Alberta Rasch Group Dancer | June MacLaren |
-| Alberta Rasch Group Dancer | Margaret Westberg |
 | Alberta Rasch Group Dancer | Audrey Costello |
 | Alberta Rasch Group Dancer | Parker Wilson |
 | Alberta Rasch Group Dancer; Carol | Patricia Deering |
@@ -918,16 +833,9 @@ No pre-Broadway engagement recorded.
 | Child | Robert Mills |
 | Child | Sally Ferguson |
 | Dancer | Wana Wenerholm |
-| Dancer | Wana Wennerholm |
 | Dancer | Dorothy Byrd |
-| Dancer | George Bockman |
-| Dancer | Jerome Andrews |
-| Dancer | June MacLaren |
-| Dancer | Nelson Barclift |
-| Dancer | Patricia Deering |
 | Dr. Brooks | Donald Randolph |
 | Helen | Virginia Peine |
-| Jack | Davis Cunningham |
 | Jack; Singer | Davis Cunningham |
 | Joe | Ward Tallmon |
 | Kendall Nesbitt | Bert Lytell |
@@ -939,7 +847,6 @@ No pre-Broadway engagement recorded.
 | Miss Stevens | Ann Lee |
 | Randy Curtis | Victor Mature |
 | Russell Paxton | Danny Kaye |
-| Ruthie | Gedda Petry |
 | Ruthie; Singer | Gedda Petry |
 | Singer | William Marel |
 | Singer | Carol Deis |
@@ -954,11 +861,8 @@ No pre-Broadway engagement recorded.
 | Singer | Len Frank |
 | Singer | Manfred Hecht |
 | Singer | Max Edwards |
-| Unnamed role | Beth Nichols |
 | Unnamed role | Walter Coy |
 | Unnamed role | Willard Parker |
-| Unnamed role | George Bockman |
-| Unnamed role | Patricia Deering |
 | Unnamed role | Paul McGrath |
 
 Roles are alphabetical; the source does not preserve billing order.

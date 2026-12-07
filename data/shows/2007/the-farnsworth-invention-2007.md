@@ -30,37 +30,9 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Others"
-      performer: "Aaron Krohn"
-      person_id: "486"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Others"
-      performer: "Alexandra Wilson"
-      person_id: "2771"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Sarnoff's Father"
       performer: "Brian Russell"
       person_id: "12942"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "George Everson"
-      performer: "Bruce McKenzie"
-      person_id: "13219"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Young Philo T. Farnsowrth"
-      performer: "Christian McCarthy Johansen"
-      person_id: "17832"
       billing: null
       start: null
       end: null
@@ -72,23 +44,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "William Crocker"
-      performer: "James Sutorius"
-      person_id: "52191"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Others"
       performer: "Javier Picayo"
       person_id: "53224"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Justin Tolman"
-      performer: "Jim Ortlieb"
-      person_id: "55531"
       billing: null
       start: null
       end: null
@@ -107,79 +65,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Others"
-      performer: "Katharine Powell"
-      person_id: "62173"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Cliff Gardner"
-      performer: "Kyle Fabel"
-      person_id: "64265"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Young David Sarnoff"
-      performer: "Malcolm Morano"
-      person_id: "71778"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Agnes Farnsworth"
-      performer: "Margot White"
-      person_id: "72897"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Others"
-      performer: "Maurice Godin"
-      person_id: "77153"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Russian Officer"
       performer: "Michael Mulheren"
       person_id: "79006"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Simms"
-      performer: "Michael Pemberton"
-      person_id: "79057"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Others"
-      performer: "Nadia Bowers"
-      person_id: "83291"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Others"
-      performer: "Spencer Moses"
-      person_id: "100686"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Radio Announcer"
-      performer: "Steve Rosen"
-      person_id: "101580"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Wachtel"
-      performer: "William Youmans"
-      person_id: "111739"
       billing: null
       start: null
       end: null
@@ -965,30 +853,20 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| Agnes Farnsworth | Margot White |
 | Agnes Farnsworth; Mina Edison; Others; Pem's Mother; Sarnoff's Mother | Margot White |
 | Analyst; Others; Wilkins | Aaron Krohn |
 | Atkins; Douglas Fairbanks; Others; Russian Officer; Walter Gifford | Maurice Godin |
 | Betty; Others | Katharine Powell |
-| Cliff Gardner | Kyle Fabel |
 | Cliff Gardner; Others; Pem's Father | Kyle Fabel |
 | David Sarnoff | Hank Azaria |
 | Doctor; Jim Harbord; Justin Tolman; Others | Jim Ortlieb |
-| George Everson | Bruce McKenzie |
 | George Everson; Others; Vladimir Zworykin | Bruce McKenzie |
 | Harlan Honn; Lennox; Others; Radio Announcer | Steve Rosen |
 | Houston Control; Lippincott; Others; Sarnoff's Father; Schenck; Simms | Michael Pemberton |
-| Justin Tolman | Jim Ortlieb |
 | Leslie Gorrell; Others | Michael Mulheren |
 | Lizette Sarnoff | Kate MacCluggage |
 | Lizette Sarnoff; Mary Pickford; Others | Nadia Bowers |
-| Others | Spencer Moses |
-| Others | Alexandra Wilson |
-| Others | Aaron Krohn |
 | Others | Javier Picayo |
-| Others | Katharine Powell |
-| Others | Maurice Godin |
-| Others | Nadia Bowers |
 | Others; Pem Farnsworth | Alexandra Wilson |
 | Others; Russian Officer; William Crocker | James Sutorius |
 | Others; Stan Willis | Spencer Moses |
@@ -996,14 +874,8 @@ No pre-Broadway engagement recorded.
 | Others; Young David Sarnoff | Malcolm Morano |
 | Others; Young Philo T. Farnsowrth | Christian McCarthy Johansen |
 | Philo T. Farnsworth | Jimmi Simpson |
-| Radio Announcer | Steve Rosen |
 | Russian Officer | Michael Mulheren |
 | Sarnoff's Father | Brian Russell |
-| Simms | Michael Pemberton |
-| Wachtel | William Youmans |
-| William Crocker | James Sutorius |
-| Young David Sarnoff | Malcolm Morano |
-| Young Philo T. Farnsowrth | Christian McCarthy Johansen |
 
 Roles are alphabetical; the source does not preserve billing order.
 

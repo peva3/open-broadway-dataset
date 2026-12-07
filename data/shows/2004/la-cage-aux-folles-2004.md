@@ -38,13 +38,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Angelique"
-      performer: "Andy Pellick"
-      person_id: "4893"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Anne"
       performer: "Angela Gaylor"
       person_id: "4953"
@@ -153,13 +146,6 @@ people:
     - character: "Lo Singh"
       performer: "Jermaine R Rembert"
       person_id: "54771"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Hercule"
-      performer: "Joey Dudding"
-      person_id: "56654"
       billing: null
       start: null
       end: null
@@ -1512,7 +1498,6 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Albin | Gary Beach |
-| Angelique | Andy Pellick |
 | Angelique; White Bird | Andy Pellick |
 | Anne | Angela Gaylor |
 | Bitelle; Hercule | Joey Dudding |
@@ -1527,7 +1512,6 @@ No pre-Broadway engagement recorded.
 | Francis | John Shuman |
 | Georges | Daniel Davis |
 | Hanna | Brad Musgrove |
-| Hercule | Joey Dudding |
 | Jacob | Michael Benjamin Washington |
 | Jacqueline | Ruth Williamson |
 | Jean-Michel | Gavin Creel |

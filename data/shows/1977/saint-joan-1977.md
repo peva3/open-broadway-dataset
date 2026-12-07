@@ -30,30 +30,9 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Ensemble"
-      performer: "Armin Shimerman"
-      person_id: "6665"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Captain la Hire"
       performer: "Ed Setrakian"
       person_id: "26630"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Gwendolyn Brown"
-      person_id: "42430"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Jim Broaddus"
-      person_id: "55447"
       billing: null
       start: null
       end: null
@@ -72,23 +51,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Gilles de Rais"
-      performer: "Kenneth Gray"
-      person_id: "63347"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Joan"
       performer: "Lynn Redgrave"
       person_id: "70465"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Nicholas Hormann"
-      person_id: "84577"
       billing: null
       start: null
       end: null
@@ -103,20 +68,6 @@ people:
     - character: "The Inquisitor"
       performer: "Paul Sparer"
       person_id: "88007"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Court Page"
-      performer: "Pendleton Brown"
-      person_id: "88743"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Bertrand de Poulengey"
-      performer: "Peter Van Norden"
-      person_id: "89456"
       billing: null
       start: null
       end: null
@@ -142,13 +93,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "English Soldier"
-      performer: "Roy Cooper"
-      person_id: "96503"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble"
       performer: "Sarah Jane Gwillim"
       person_id: "98829"
@@ -156,23 +100,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Thomas de Courcelles"
-      performer: "Stephen Lang"
-      person_id: "101319"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "The Archbishop of Rheims"
       performer: "Tom Aldredge"
       person_id: "105275"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Tom Klunis"
-      person_id: "105471"
       billing: null
       start: null
       end: null
@@ -561,27 +491,20 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Baudricourt's Steward; Ensemble; Page to Warwick | Armin Shimerman |
-| Bertrand de Poulengey | Peter Van Norden |
 | Bertrand de Poulengey; Ensemble; Stranger | Peter Van Norden |
 | Brother Martin Ladvenu; Ensemble | Nicholas Hormann |
 | Canon John D'Estivet; Ensemble | John Rose |
 | Captain la Hire | Ed Setrakian |
 | Chaplain de Stogumber | Robert Gerringer |
-| Court Page | Pendleton Brown |
 | Court Page; Ensemble | Pendleton Brown |
 | Duchesse de la Trémouille | Gwendolyn Brown |
 | Dunois | Joseph Bova |
-| English Soldier | Roy Cooper |
 | English Soldier; Robert de Baudricourt | Roy Cooper |
-| Ensemble | Jim Broaddus |
 | Ensemble | "i" John Rose |
-| Ensemble | Armin Shimerman |
-| Ensemble | Nicholas Hormann |
 | Ensemble | Sarah Jane Gwillim |
 | Ensemble; Gilles de Rais | Kenneth Gray |
 | Ensemble; Page to Dunois; Thomas de Courcelles | Stephen Lang |
 | Ensemble; The Executioner | Jim Broaddus |
-| Gilles de Rais | Kenneth Gray |
 | Joan | Lynn Redgrave |
 | Monseigneur de la Trémouille | Tom Klunis |
 | Peter Cauchon | Paul Shyre |
@@ -589,9 +512,6 @@ No pre-Broadway engagement recorded.
 | The Archbishop of Rheims | Tom Aldredge |
 | The Dauphin | Robert LuPone |
 | The Inquisitor | Paul Sparer |
-| Thomas de Courcelles | Stephen Lang |
-| Unnamed role | Tom Klunis |
-| Unnamed role | Gwendolyn Brown |
 
 Roles are alphabetical; the source does not preserve billing order.
 

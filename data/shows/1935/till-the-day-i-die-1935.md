@@ -51,23 +51,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "2nd Detective"
-      performer: "David Kortchmar"
-      person_id: "21927"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Frau Duhring"
       performer: "Dorothy Patten"
       person_id: "25320"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Baum"
-      performer: "Elia Kazan"
-      person_id: "29305"
       billing: null
       start: null
       end: null
@@ -82,20 +68,6 @@ people:
     - character: "Secretary"
       performer: "George Heller"
       person_id: "38881"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "3rd Orderly"
-      performer: "Gerrit Kraber"
-      person_id: "40092"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Another Orderly"
-      performer: "Harry Stone"
-      person_id: "44429"
       billing: null
       start: null
       end: null
@@ -173,13 +145,6 @@ people:
     - character: "Woman"
       performer: "Ruth Nelson"
       person_id: "97338"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "1st Orderly"
-      performer: "Samuel Roland"
-      person_id: "98409"
       billing: null
       start: null
       end: null
@@ -398,16 +363,11 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | 1st Detective; 3rd Orderly | Gerrit Kraber |
-| 1st Orderly | Samuel Roland |
 | 1st Orderly; Arno | Samuel Roland |
-| 2nd Detective | David Kortchmar |
 | 2nd Detective; Zeltner | David Kortchmar |
 | 2nd Orderly; Another Orderly | Harry Stone |
-| 3rd Orderly | Gerrit Kraber |
 | 4th Orderly | Abner Biberman |
 | Adolph | Herbert Ratner |
-| Another Orderly | Harry Stone |
-| Baum | Elia Kazan |
 | Baum; Other Prisoner | Elia Kazan |
 | Boy | Wendell K Phillips |
 | Captain Schlegel | Lewis Leverett |

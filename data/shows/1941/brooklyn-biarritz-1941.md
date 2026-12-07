@@ -44,13 +44,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ice Cream Vendor"
-      performer: "Arthur Marlowe"
-      person_id: "7171"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Fred Andrews"
       performer: "Bertram Thorn"
       person_id: "10094"
@@ -346,7 +339,6 @@ No pre-Broadway engagement recorded.
 | Fred Andrews | Bertram Thorn |
 | Harry; Ice Cream Vendor | Arthur Marlowe |
 | Herman | Michael Artist |
-| Ice Cream Vendor | Arthur Marlowe |
 | John Floherty | Ralph W Chambers |
 | Josie | Jean Ashworth |
 | Life Guard | Randolph Wade |

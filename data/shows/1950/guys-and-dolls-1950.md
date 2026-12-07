@@ -44,23 +44,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Joey Biltmore"
-      performer: "Bern Hoffman"
-      person_id: "9553"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Singer"
       performer: "Beverly Lawrence"
       person_id: "10944"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Mimi"
-      performer: "Beverly Tassoni"
-      person_id: "10967"
       billing: null
       start: null
       end: null
@@ -115,13 +101,6 @@ people:
       end: null
       note: null
     - character: "Dancer"
-      performer: "Eddie Phillips"
-      person_id: "26799"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dancer"
       performer: "Forrest Bonshire"
       person_id: "34431"
       billing: null
@@ -152,13 +131,6 @@ people:
     - character: "Sarah Brown"
       performer: "Isabel Bigley"
       person_id: "48874"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Waiter"
-      performer: "Joe Milan"
-      person_id: "56430"
       billing: null
       start: null
       end: null
@@ -271,13 +243,6 @@ people:
     - character: "Harry the Horse"
       performer: "Tom Pedi"
       person_id: "105556"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Angie the Ox"
-      performer: "Tony Gardell"
-      person_id: "105890"
       billing: null
       start: null
       end: null
@@ -1157,7 +1122,6 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Agatha | Marjorie Oldroyd |
 | Agatha Mission Band | Margery Oldroyd |
-| Angie the Ox | Tony Gardell |
 | Angie the Ox; Singer | Tony Gardell |
 | Arvide Abernathy | Pat Rooney |
 | Arvide Abernathy | Pat Rooney Sr. |
@@ -1168,7 +1132,6 @@ No pre-Broadway engagement recorded.
 | Dancer | Wana Allison |
 | Dancer | Bud Schwab |
 | Dancer | Buddy Schwab |
-| Dancer | Eddie Phillips |
 | Dancer | Forrest Bonshire |
 | Dancer | Geraldine Delaney |
 | Dancer | Harry Lee Rogers |
@@ -1184,11 +1147,9 @@ No pre-Broadway engagement recorded.
 | Dancer; Waiter | Joe Milan |
 | General Matilda B. Cartwright | Netta Packer |
 | Harry the Horse | Tom Pedi |
-| Joey Biltmore | Bern Hoffman |
 | Joey Biltmore; Singer | Bern Hoffman |
 | Lieut. Brannigan | Paul Reed |
 | Lt. Brannigan | Paul Reed |
-| Mimi | Beverly Tassoni |
 | Miss Adelaide | Vivian Blaine |
 | Nathan Detroit | Sam Levene |
 | Nicely-Nicely Johnson | Stubby Kaye |
@@ -1211,7 +1172,6 @@ No pre-Broadway engagement recorded.
 | Unnamed role | Marian Burke |
 | Unnamed role | Norwood Smith |
 | Unnamed role | Susan Hight |
-| Waiter | Joe Milan |
 
 Roles are alphabetical; the source does not preserve billing order.
 

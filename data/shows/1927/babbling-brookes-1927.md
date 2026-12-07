@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Michael Brooke, Junior"
-      performer: "BM Conning"
-      person_id: "8009"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Zeke Tuttle"
       performer: "Charles Bunnell"
       person_id: "16022"
@@ -110,13 +103,6 @@ people:
     - character: "The Bride"
       performer: "Phyllis Frederick"
       person_id: "90040"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Twin A"
-      performer: "Viola Munroe"
-      person_id: "107589"
       billing: null
       start: null
       end: null
@@ -274,11 +260,9 @@ No pre-Broadway engagement recorded.
 | Chief of the Shinnecocks | William Frederick |
 | Hank Arnold; Michael Brooke, Junior | BM Conning |
 | Michael Brooke | Charles Gibney |
-| Michael Brooke, Junior | BM Conning |
 | Miketta Brooke | Eleanor Laning |
 | Mrs. Ada Horton | Edna May |
 | The Bride | Phyllis Frederick |
-| Twin A | Viola Munroe |
 | Una | Frances Kennan |
 | Uncle Bihl | George Neville |
 | Zeke Tuttle | Charles Bunnell |

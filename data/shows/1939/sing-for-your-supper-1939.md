@@ -289,13 +289,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble"
-      performer: "Genora English"
-      person_id: "38162"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Negro Tapper"
       performer: "George DeFour"
       person_id: "38587"
@@ -369,13 +362,6 @@ people:
     - character: "Ensemble"
       performer: "James Eakins"
       person_id: "51463"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Negro Tapper"
-      performer: "James Mordecai"
-      person_id: "51936"
       billing: null
       start: null
       end: null
@@ -474,13 +460,6 @@ people:
     - character: "Modern Dancer"
       performer: "Lou Rosen"
       person_id: "68931"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Principal"
-      performer: "Louise Kelly"
-      person_id: "69505"
       billing: null
       start: null
       end: null
@@ -1074,7 +1053,6 @@ No pre-Broadway engagement recorded.
 | Ensemble | Ethel Drayton |
 | Ensemble | Eva Connell |
 | Ensemble | Alice Ramsey |
-| Ensemble | Genora English |
 | Ensemble | George Whittington |
 | Ensemble | Harry Hart |
 | Ensemble | James Eakins |
@@ -1128,7 +1106,6 @@ No pre-Broadway engagement recorded.
 | Negro Tapper | Hilaria Friend |
 | Negro Tapper | Iris Griffith |
 | Negro Tapper | J Mae Batie |
-| Negro Tapper | James Mordecai |
 | Negro Tapper | "i" John Berry |
 | Negro Tapper | Lee Speaks |
 | Negro Tapper | Lenore Cobb |
@@ -1161,7 +1138,6 @@ No pre-Broadway engagement recorded.
 | Principal | Hansford Wilson |
 | Principal | John Campbell |
 | Principal | Lee Wainer |
-| Principal | Louise Kelly |
 | Principal | Arthur Donaldson |
 | Principal | Muni Diamond |
 | Principal | Paul Jacchia |

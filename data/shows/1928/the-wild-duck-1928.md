@@ -51,13 +51,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Unnamed role"
-      performer: "Claire Townshend"
-      person_id: "18417"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Hjalmar Ekdal"
       performer: "Dallas Anderson"
       person_id: "20553"
@@ -348,7 +341,6 @@ No pre-Broadway engagement recorded.
 | Mrs. Sörby | Claire Townshend |
 | Petterson | George Bratt |
 | Relling | Frank Monroe |
-| Unnamed role | Claire Townshend |
 | Waiter | Thomas Hayes |
 | Werle | Reginald Goode |
 

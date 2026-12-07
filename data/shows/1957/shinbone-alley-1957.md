@@ -32,50 +32,8 @@ venues:
 people:
   cast:
     - character: "Dancer"
-      performer: "Albert Popwell"
-      person_id: "2198"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Penny"
-      performer: "Allegra Kent"
-      person_id: "3734"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Singer"
-      performer: "Bruce MacKay"
-      person_id: "13213"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Lady Bug"
-      performer: "Buzz Halliday"
-      person_id: "13615"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Gladys"
-      performer: "Carmen Gutierrez"
-      person_id: "14621"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dancer"
       performer: "Carolyn George"
       person_id: "15009"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Jail Crony"
-      performer: "Cathryn Damon"
-      person_id: "15506"
       billing: null
       start: null
       end: null
@@ -83,34 +41,6 @@ people:
     - character: "mehitabel"
       performer: "Chita Rivera"
       person_id: "17643"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dancer"
-      performer: "Claude Thompson"
-      person_id: "18808"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dancer"
-      performer: "David Winters"
-      person_id: "22428"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Fighting Dog"
-      performer: "Don Farnworth"
-      person_id: "23957"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Lady Bug"
-      performer: "Dorothy Aull"
-      person_id: "24844"
       billing: null
       start: null
       end: null
@@ -143,23 +73,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Jail Crony"
-      performer: "Elmarie Wendel"
-      person_id: "30139"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Tyone T. Tattersal"
       performer: "Erik Rhodes"
       person_id: "31349"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Fighting Dog"
-      performer: "Gene Gavin"
-      person_id: "37946"
       billing: null
       start: null
       end: null
@@ -171,30 +87,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Lady Bug"
-      performer: "Gwen Harmon"
-      person_id: "42404"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dancer"
-      performer: "Harold E Gordon"
-      person_id: "43259"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Buzz"
       performer: "Howard Roberts"
       person_id: "47522"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Harry"
-      performer: "Jack Eddleman"
-      person_id: "50218"
       billing: null
       start: null
       end: null
@@ -206,23 +101,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Frankie"
-      performer: "Jacques d'Amboise"
-      person_id: "51047"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Cooper"
       performer: "James Marley"
       person_id: "51864"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dancer"
-      performer: "James Tarbutton"
-      person_id: "52212"
       billing: null
       start: null
       end: null
@@ -241,37 +122,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Singer"
-      performer: "Lillian Hayman"
-      person_id: "67406"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Butch"
-      performer: "Moses LaMarr"
-      person_id: "81976"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Dancer"
       performer: "Myrna White"
       person_id: "83153"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dancer"
-      performer: "Nora Reho"
-      person_id: "85214"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Phyllis"
-      performer: "Reri Grist"
-      person_id: "92277"
       billing: null
       start: null
       end: null
@@ -799,21 +652,14 @@ No pre-Broadway engagement recorded.
 | Big Bill | George S Irving |
 | Blackie | Larry Montaigne |
 | Broadway | Ross Martin |
-| Butch | Moses LaMarr |
 | Butch; Singer | Moses LaMarr |
 | Buzz | Howard Roberts |
 | Buzz; Singer | Howard A Roberts |
 | Cooper | James Marley |
 | Dancer | Carolyn George |
-| Dancer | Claude Thompson |
-| Dancer | Albert Popwell |
-| Dancer | David Winters |
 | Dancer | Dorothy Scott |
 | Dancer | "ii" Elizabeth Taylor |
-| Dancer | Harold E Gordon |
-| Dancer | James Tarbutton |
 | Dancer | Myrna White |
-| Dancer | Nora Reho |
 | Dancer; Fighting Dog | Claude Thompson |
 | Dancer; Fighting Dog | Don Farnworth |
 | Dancer; Fighting Dog | Gene Gavin |
@@ -828,29 +674,15 @@ No pre-Broadway engagement recorded.
 | Dancer; Tall Cat | Albert Popwell |
 | Dancer; Tall Cat | James Tarbutton |
 | Edie; Jail Crony; Lady Bug; Singer | Gwen Harmon |
-| Fighting Dog | Don Farnworth |
-| Fighting Dog | Gene Gavin |
-| Frankie | Jacques d'Amboise |
-| Gladys | Carmen Gutierrez |
-| Harry | Jack Eddleman |
 | Harry; Singer | Jack Eddleman |
-| Jail Crony | Cathryn Damon |
-| Jail Crony | Elmarie Wendel |
 | Jail Crony; Lady Bug; Singer | Buzz Halliday |
 | Jail Crony; Singer | Elmarie Wendel |
-| Lady Bug | Buzz Halliday |
-| Lady Bug | Dorothy Aull |
-| Lady Bug | Gwen Harmon |
 | Lady Bug; Ricky; Singer | Dorothy Aull |
 | mehitabel | Chita Rivera |
 | mehitabel | Eartha Kitt |
 | Mother; Singer | Lillian Hayman |
-| Penny | Allegra Kent |
-| Phyllis | Reri Grist |
 | Phyllis; Singer | Reri Grist |
-| Singer | Bruce MacKay |
 | Singer | Jack Rains |
-| Singer | Lillian Hayman |
 | Tyone T. Tattersal | Erik Rhodes |
 | Voice of Newspaperman | Julian Barry |
 

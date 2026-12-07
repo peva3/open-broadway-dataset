@@ -30,23 +30,9 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Joanna Wilkes"
-      performer: "Andi Henig"
-      person_id: "4510"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Performer"
       performer: "Andrew Hill Newman"
       person_id: "4719"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Aramis Estevez"
-      person_id: "6433"
       billing: null
       start: null
       end: null
@@ -58,13 +44,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Alice"
-      performer: "Carol Dennis"
-      person_id: "14706"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Huckleberry Finn"
       performer: "Daniel H Jenkins"
       person_id: "20937"
@@ -72,51 +51,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Man on a Skiff"
-      performer: "Elmore James"
-      person_id: "30179"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Miss Watson"
-      performer: "Evalyn Baron"
-      person_id: "32691"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Bill"
-      performer: "Franz Jones"
-      person_id: "36249"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Performer"
       performer: "George Merritt"
       person_id: "39130"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Doctor"
-      performer: "Gordon Connell"
-      person_id: "41258"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Jennifer Leigh Warren"
-      person_id: "54563"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Hired Hand"
-      performer: "John Goodman"
-      person_id: "57573"
       billing: null
       start: null
       end: null
@@ -149,20 +86,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Silas Phelps"
-      performer: "Ralph Byers"
-      person_id: "91024"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Man on a Skiff"
-      performer: "Reathel Bean"
-      person_id: "91845"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "The Duke"
       performer: "René Auberjonois"
       person_id: "92259"
@@ -173,20 +96,6 @@ people:
     - character: "Jim"
       performer: "Ron Richardson"
       person_id: "95680"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Widow Douglas"
-      performer: "Susan Browning"
-      person_id: "102044"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Hank"
-      performer: "William Youmans"
-      person_id: "111739"
       billing: null
       start: null
       end: null
@@ -2155,38 +2064,26 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | A Young Fool; Ben Rogers; Ensemble; Hank | William Youmans |
-| Alice | Carol Dennis |
 | Alice's Daughter; Ensemble | Jennifer Leigh Warren |
 | Alice; Ensemble | Carol Dennis |
 | Andy | Michael Brian Dunn |
 | Andy; Dick; Ensemble; Hired Hand; Man in the Crowd | Michael Brian |
-| Bill | Franz Jones |
 | Bill; Ensemble | Franz Jones |
 | Counselor Robinson; Hired Hand; Lafe; Man on a Skiff | Reathel Bean |
-| Doctor | Gordon Connell |
 | Doctor; Mark Twain | Gordon Connell |
-| Ensemble | Jennifer Leigh Warren |
-| Ensemble | Aramis Estevez |
 | Ensemble; Hired Hand; Pap Finn; Sheriff Bell | John Goodman |
 | Ensemble; Man on a Skiff | Elmore James |
 | Ensemble; Simon | Aramis Estevez |
-| Hank | William Youmans |
 | Harmonia Player; Miss Watson; Woman in Shanty | Evalyn Baron |
 | Harvey Wilkes; Judge Thatcher; Man on a Skiff; Silas Phelps | Ralph Byers |
-| Hired Hand | John Goodman |
 | Huckleberry Finn | Daniel H Jenkins |
 | Huckleberry Finn | Daniel Jenkins |
 | Jim | Ron Richardson |
 | Jo Harper; Joanna Wilkes | Andi Henig |
-| Joanna Wilkes | Andi Henig |
-| Man on a Skiff | Elmore James |
-| Man on a Skiff | Reathel Bean |
 | Mary Jane Wilkes | Patti Cohenour |
-| Miss Watson | Evalyn Baron |
 | Performer | George Merritt |
 | Performer | Andrew Hill Newman |
 | Sally Phelps; Widow Douglas | Susan Browning |
-| Silas Phelps | Ralph Byers |
 | Susan Wilkes | Peggy Harmon |
 | The Duke | René Auberjonois |
 | The King | Bob Gunton |
@@ -2211,7 +2108,6 @@ No pre-Broadway engagement recorded.
 | Unnamed role | John P. Connolly |
 | Unnamed role | Karen Looze |
 | Unnamed role | Stephen Mellor |
-| Widow Douglas | Susan Browning |
 
 Roles are alphabetical; the source does not preserve billing order.
 

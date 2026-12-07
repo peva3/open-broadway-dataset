@@ -44,13 +44,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Surly Man"
-      performer: "Dane Knell"
-      person_id: "20837"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Visitor to Fustian House"
       performer: "Herb Foster"
       person_id: "46490"
@@ -763,7 +756,6 @@ No pre-Broadway engagement recorded.
 | Lotte Schoen | Margaret Tyzack |
 | Miss Framer | Bette Henritze |
 | Mr. Bardolph | Paxton Whitehead |
-| Surly Man | Dane Knell |
 | Surly Man; Visitor to Fustian House | Dane Knell |
 | Visitor to Fustian House | Sybil Lines |
 | Visitor to Fustian House | Tyrone Wilson |

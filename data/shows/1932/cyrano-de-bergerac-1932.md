@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Intellectual/Precieuses"
-      performer: "Alice Dalton"
-      person_id: "3217"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "A Musketeer"
       performer: "Arthur Stenning"
       person_id: "7324"
@@ -54,20 +47,6 @@ people:
     - character: "Carbon de Castel Jaloux"
       performer: "C Norman Hammond"
       person_id: "13808"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Jodelet"
-      performer: "Cyrus H Staehle"
-      person_id: "20288"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "A Guardsman"
-      performer: "Edward Everett Hale"
-      person_id: "27853"
       billing: null
       start: null
       end: null
@@ -128,13 +107,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Le Vicomte de Valvert"
-      performer: "Gordon Hart"
-      person_id: "41290"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Cadet of Gascoyne"
       performer: "Guy Collins"
       person_id: "42318"
@@ -145,27 +117,6 @@ people:
     - character: "Brisaille"
       performer: "Harold Williams"
       person_id: "43480"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Poet"
-      performer: "Harvey Sayers"
-      person_id: "44593"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Intellectual/Precieuses"
-      performer: "Helen O'Connor"
-      person_id: "45494"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Cadet of Gascoyne"
-      performer: "Henry Warwick"
-      person_id: "46441"
       billing: null
       start: null
       end: null
@@ -212,23 +163,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Cadet of Gascoyne"
-      performer: "John P Marquand"
-      person_id: "58286"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Roxane"
       performer: "Katherine Warren"
       person_id: "62407"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "A Comedienne"
-      performer: "Laura Barrett"
-      person_id: "64852"
       billing: null
       start: null
       end: null
@@ -250,13 +187,6 @@ people:
     - character: "Sister Marthe"
       performer: "Margaret Watson"
       person_id: "72712"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "A Little Girl"
-      performer: "Mary Alice Dill"
-      person_id: "75517"
       billing: null
       start: null
       end: null
@@ -310,20 +240,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Cadet of Gascoyne"
-      performer: "Spencer Kimbell"
-      person_id: "100683"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Bellerose"
-      performer: "W Messenger Bellis"
-      person_id: "108553"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Cyrano de Bergerac"
       performer: "Walter Hampden"
       person_id: "109095"
@@ -348,20 +264,6 @@ people:
     - character: "Ragueneau"
       performer: "Whitford Kane"
       person_id: "109795"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "A Man"
-      performer: "Wilfred Jessop"
-      person_id: "109875"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "William Sauter"
-      person_id: "111455"
       billing: null
       start: null
       end: null
@@ -656,14 +558,10 @@ No pre-Broadway engagement recorded.
 | A Capuchin | George Thorp |
 | A Cavalier; Cadet of Gascoyne | Spencer Kimbell |
 | A Citizen; Cadet of Gascoyne | Henry Warwick |
-| A Comedienne | Laura Barrett |
 | A Comedienne; Intellectual/Precieuses | Laura Barrett |
 | A Flower Girl | Evelyn Venable |
-| A Guardsman | Edward Everett Hale |
 | A Guardsman; Cadet of Gascoyne | Edward Everett Hale |
-| A Little Girl | Mary Alice Dill |
 | A Little Girl; Intellectual/Precieuses | Mary Alice Dill |
-| A Man | Wilfred Jessop |
 | A Man; Cadet of Gascoyne | Wilfred Jessop |
 | A Marquis | Robert C Schnitzer |
 | A Musketeer | Arthur Stenning |
@@ -680,14 +578,10 @@ No pre-Broadway engagement recorded.
 | Another Man | Murray D'Arcy |
 | Another Man | Murray Darcy |
 | Another Marquis | Lewis McMichael |
-| Bellerose | W Messenger Bellis |
 | Bellerose; Cadet of Gascoyne | W Messenger Bellis |
 | Bertrandou | Walter Plinge |
 | Brisaille | Harold Williams |
-| Cadet of Gascoyne | Spencer Kimbell |
 | Cadet of Gascoyne | Guy Collins |
-| Cadet of Gascoyne | Henry Warwick |
-| Cadet of Gascoyne | John P Marquand |
 | Carbon de Castel Jaloux | C Norman Hammond |
 | Christian De Neuvillette | John D Seymour |
 | Christian De Neuvillette | John Davenport Seymour |
@@ -698,20 +592,15 @@ No pre-Broadway engagement recorded.
 | D'Artagnan; Cadet of Gascoyne | John P Marquand |
 | Intellectual/Precieuses | Bessie Beatty |
 | Intellectual/Precieuses | Wanda Gelb |
-| Intellectual/Precieuses | Alice Dalton |
-| Intellectual/Precieuses | Helen O'Connor |
 | Intellectual/Precieuses | Phyllis Sallee |
-| Jodelet | Cyrus H Staehle |
 | Jodelet; Poet | Cyrus H Staehle |
 | Le Bret | Ernest Rowan |
 | Le Comte de Guiche | Reynolds Evans |
-| Le Vicomte de Valvert | Gordon Hart |
 | Le Vicomte de Valvert; Poet | Gordon Hart |
 | Lignière | William Sauter |
 | Lise | Evelyn Goodrich |
 | Montfleury | Gerald O'Neill |
 | Mother Marguerite | Joanna Dorman |
-| Poet | Harvey Sayers |
 | Poet | P J Kelly |
 | Poet | Pickering Brown |
 | Ragueneau | Whitford Kane |
@@ -719,7 +608,6 @@ No pre-Broadway engagement recorded.
 | Roxane's Duenna | Mabel Moore |
 | Sister Claire | Mildred Vail |
 | Sister Marthe | Margaret Watson |
-| Unnamed role | William Sauter |
 
 Roles are alphabetical; the source does not preserve billing order.
 

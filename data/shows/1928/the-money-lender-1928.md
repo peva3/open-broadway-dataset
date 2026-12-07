@@ -135,13 +135,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Maid"
-      performer: "Nan Sheldon"
-      person_id: "83379"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Miss Tallant"
       performer: "Nina Walker"
       person_id: "84990"
@@ -293,7 +286,6 @@ No pre-Broadway engagement recorded.
 | Letitia Lady Ingleby | Isabel O'Madigan |
 | Lillian Luttrell | Katherine Standing |
 | Lord Carhampton | Guy Standing Jr. |
-| Maid | Nan Sheldon |
 | Maid; Sister of Mercy | Nan Sheldon |
 | Miss Tallant | Nina Walker |
 | Mr. Evan Jones | Horace Pollock |

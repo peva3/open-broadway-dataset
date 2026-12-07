@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "House Boy"
-      performer: "Arsenio Trinidad"
-      person_id: "6771"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Captain Norcross"
       performer: "Barnard Hughes"
       person_id: "8451"
@@ -491,7 +484,6 @@ No pre-Broadway engagement recorded.
 | Captain Norcross | Barnard Hughes |
 | Chauffeur; House Boy | Arsenio Trinidad |
 | Eddie | Marc Marno |
-| House Boy | Arsenio Trinidad |
 | Jerome Black | Michael Tolan |
 | Koichi Asano | Cedric Hardwicke |
 | Lady Passenger | Selma Halpern |

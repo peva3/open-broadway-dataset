@@ -65,13 +65,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Sir Pierce of Exton"
-      performer: "Clement Fowler"
-      person_id: "18962"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Bagot"
       performer: "Everett Ripley"
       person_id: "33074"
@@ -107,23 +100,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Green"
-      performer: "John Kirchnak"
-      person_id: "57890"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Lord Ross"
       performer: "John Straub"
       person_id: "58619"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Herald to Mowbray"
-      performer: "Joseph Dooley"
-      person_id: "59549"
       billing: null
       start: null
       end: null
@@ -170,23 +149,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Earl of Salisbury"
-      performer: "Porter Van Zandt"
-      person_id: "90351"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Duke of York"
       performer: "Reynolds Evans"
       person_id: "92347"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Lord Marshal"
-      performer: "Theodore Marcuse"
-      person_id: "104167"
       billing: null
       start: null
       end: null
@@ -408,25 +373,20 @@ No pre-Broadway engagement recorded.
 | Duke of Aumerle | George Roy Hill |
 | Duke of York | Reynolds Evans |
 | Earl of Northumberland | Louis Hector |
-| Earl of Salisbury | Porter Van Zandt |
 | Earl of Salisbury; Herald to Bolingbroke; Servant to Exton | Porter Van Zandt |
 | Gardener | Hamilton Mott |
-| Green | John Kirchnak |
 | Green; Keeper of the Prison | John Kirchnak |
 | Groom of the King's Stable; Herald to Mowbray; Second Gardener | Joseph Dooley |
 | Henry Bolingbroke | Kent Smith |
 | Henry Percy | John Glennon |
-| Herald to Mowbray | Joseph Dooley |
 | John of Gaunt | Frederic Worlock |
 | King Richard the Second | Maurice Evans |
 | Lady attending on the Queen | June Prud'Homme |
 | Lady attending on the Queen | Patricia Jenkins |
-| Lord Marshal | Theodore Marcuse |
 | Lord Ross | John Straub |
 | Lord Willoughby | Chris Gampel |
 | Queen to King Richard | Betsy Blair |
 | Servant to the Duke of York | Tom Hughes Sand |
-| Sir Pierce of Exton | Clement Fowler |
 | Sir Stephen Scroop | Wendell Whitten |
 | Thomas Mowbray | Bruce Gordon |
 

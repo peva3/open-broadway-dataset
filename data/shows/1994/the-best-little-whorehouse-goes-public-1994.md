@@ -37,58 +37,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Showroom Patron"
-      performer: "Casey Nicholaw"
-      person_id: "15244"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Street Whore"
-      performer: "Christina Youngman"
-      person_id: "17884"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ralph J. Bostick"
-      performer: "Danny Rutigliano"
-      person_id: "21201"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "B. S. Bullehit"
-      performer: "David Doty"
-      person_id: "21676"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Mona Stangley"
       performer: "Dee Hoty"
       person_id: "22768"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Showroom Patron"
-      performer: "Don Johanson"
-      person_id: "23998"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Working Girl"
-      performer: "Ganine Giorgione"
-      person_id: "37571"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Las Vegas Legend"
-      performer: "Gerry Burkhardt"
-      person_id: "40102"
       billing: null
       start: null
       end: null
@@ -107,27 +58,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Working Girl"
-      performer: "Jillana Urbina"
-      person_id: "55420"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Comedian"
-      performer: "Jim David"
-      person_id: "55469"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Wall Street Wolf"
-      performer: "Joe Hart"
-      person_id: "56340"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "I. R. S. Director"
       performer: "Kevin Cooney"
       person_id: "63617"
@@ -135,44 +65,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Working Girl"
-      performer: "Lainie Sakakura"
-      person_id: "64516"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Showroom Patron"
-      performer: "Laurel Lynn Collins"
-      person_id: "65054"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Mona Stangley"
       performer: "Lauren Mitchell"
       person_id: "65083"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Showroom Patron"
-      performer: "Louise Ruck"
-      person_id: "69606"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Showroom Patron"
-      performer: "Mark Manley"
-      person_id: "74719"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Working Girl"
-      performer: "Mary Frances McCatty"
-      person_id: "75784"
       billing: null
       start: null
       end: null
@@ -191,20 +86,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Street Whore"
-      performer: "Pamela Everett"
-      person_id: "86631"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Wall Street Wolf"
-      performer: "Richard Vida"
-      person_id: "93221"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Senator A. Harry Hardast"
       performer: "Ronn Carroll"
       person_id: "95839"
@@ -215,13 +96,6 @@ people:
     - character: "Pit Vocalist"
       performer: "Ryan Perry"
       person_id: "97554"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Working Girl"
-      performer: "Sally Mae Dunn"
-      person_id: "97955"
       billing: null
       start: null
       end: null
@@ -247,37 +121,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Las Vegas Legend"
-      performer: "Theara J Ward"
-      person_id: "103973"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Showroom Patron"
-      performer: "Tom Flagg"
-      person_id: "105388"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Wall Street Wolf"
-      performer: "Troy Britton Johnson"
-      person_id: "106226"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Performer"
       performer: "Vincent A Delia"
       person_id: "107388"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Wall Street Wolf"
-      performer: "William Ryall"
-      person_id: "111426"
       billing: null
       start: null
       end: null
@@ -1167,13 +1013,9 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | A Client of the Whorehouse; Showroom Patron; Wall Street Wolf | Joe Hart |
-| B. S. Bullehit | David Doty |
 | B. S. Bullehit; Schmidt; The President of the United States | David Doty |
-| Comedian | Jim David |
 | Comedian; The President's Hairdresser | Jim David |
 | I. R. S. Director | Kevin Cooney |
-| Las Vegas Legend | Theara J Ward |
-| Las Vegas Legend | Gerry Burkhardt |
 | Las Vegas Legend; Showroom Patron; Wall Street Wolf | William Ryall |
 | Las Vegas Legend; Showroom Patron; Wall Street Wolf | Don Johanson |
 | Las Vegas Legend; Showroom Patron; Wall Street Wolf | Gerry Burkhardt |
@@ -1189,18 +1031,11 @@ No pre-Broadway engagement recorded.
 | Pit Vocalist | Susannah Blinkoff |
 | Pit Vocalist | Nancy LaMott |
 | Pit Vocalist | Ryan Perry |
-| Ralph J. Bostick | Danny Rutigliano |
 | Ralph J. Bostick; Wall Street Wolf | Danny Rutigliano |
 | Sam Dallas | J Mark McVey |
 | Sam Dallas | Scott Holmes |
 | Senator A. Harry Hardast | Ronn Carroll |
 | Showroom Headliner; Wall Street Wolf | Troy Britton Johnson |
-| Showroom Patron | Tom Flagg |
-| Showroom Patron | Casey Nicholaw |
-| Showroom Patron | Don Johanson |
-| Showroom Patron | Laurel Lynn Collins |
-| Showroom Patron | Louise Ruck |
-| Showroom Patron | Mark Manley |
 | Showroom Patron; Wall Street Wolf | Tom Flagg |
 | Showroom Patron; Wall Street Wolf | Casey Nicholaw |
 | Showroom Patron; Wall Street Wolf | Mark Manley |
@@ -1209,22 +1044,11 @@ No pre-Broadway engagement recorded.
 | Showroom Patron; Working Girl | Jillana Urbina |
 | Showroom Patron; Working Girl | Lainie Sakakura |
 | Showroom Patron; Working Girl | Louise Ruck |
-| Street Whore | Christina Youngman |
 | Street Whore | Amy N Heggins |
-| Street Whore | Pamela Everett |
 | Street Whore; Working Girl | Christina Youngman |
 | Street Whore; Working Girl | Ganine Giorgione |
 | Street Whore; Working Girl | Amy Heggins |
 | Terri Clark | Gina Torres |
-| Wall Street Wolf | Troy Britton Johnson |
-| Wall Street Wolf | William Ryall |
-| Wall Street Wolf | Joe Hart |
-| Wall Street Wolf | Richard Vida |
-| Working Girl | Ganine Giorgione |
-| Working Girl | Jillana Urbina |
-| Working Girl | Lainie Sakakura |
-| Working Girl | Mary Frances McCatty |
-| Working Girl | Sally Mae Dunn |
 | Working Girl | Shaver Tillitt |
 
 Roles are alphabetical; the source does not preserve billing order.

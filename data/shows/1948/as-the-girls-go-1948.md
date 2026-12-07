@@ -65,23 +65,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Performer"
-      performer: "Betty Jane Watson"
-      person_id: "10660"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Mickey Wellington"
       performer: "Betty Lou Barto"
       person_id: "10706"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Bill Callahan"
-      person_id: "11066"
       billing: null
       start: null
       end: null
@@ -122,13 +108,6 @@ people:
       end: null
       note: null
     - character: "Performer"
-      performer: "Cavada Humphrey"
-      person_id: "15536"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
       performer: "Charles Chartier"
       person_id: "16073"
       billing: null
@@ -164,13 +143,6 @@ people:
       end: null
       note: null
     - character: "Singing Ensemble"
-      performer: "Curt Stafford"
-      person_id: "20120"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Singing Ensemble"
       performer: "Dean Campbell"
       person_id: "22558"
       billing: null
@@ -184,30 +156,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Performer"
-      performer: "Dick Dana"
-      person_id: "23454"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Tommy Wellington"
       performer: "Donny Harris"
       person_id: "24503"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Dorothea Pinto"
-      person_id: "24819"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Singing Ensemble"
-      performer: "Douglas Luther"
-      person_id: "25705"
       billing: null
       start: null
       end: null
@@ -229,13 +180,6 @@ people:
     - character: "Performer"
       performer: "Eugene Schwab"
       person_id: "32442"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Eugene Steiner"
-      person_id: "32451"
       billing: null
       start: null
       end: null
@@ -275,20 +219,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Performer"
-      performer: "Irene Rich"
-      person_id: "48538"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Guard"
-      performer: "Jack Russell"
-      person_id: "50622"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Dancing Ensemble"
       performer: "James Brock"
       person_id: "51254"
@@ -324,13 +254,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Performer"
-      performer: "John Brophy"
-      person_id: "56974"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Singing Ensemble"
       performer: "John Gray"
       person_id: "57584"
@@ -341,13 +264,6 @@ people:
     - character: "Guard"
       performer: "John Sheehan"
       person_id: "58544"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Jonathan Marlowe"
-      person_id: "59167"
       billing: null
       start: null
       end: null
@@ -387,23 +303,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Performer"
-      performer: "Kenneth Spaulding"
-      person_id: "63454"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Dancing Ensemble"
       performer: "Larry Villani"
       person_id: "64818"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Lois Bolton"
-      person_id: "68301"
       billing: null
       start: null
       end: null
@@ -422,13 +324,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Performer"
-      performer: "Marjorie Leach"
-      person_id: "74430"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Child"
       performer: "Marlene Cameron"
       person_id: "74875"
@@ -439,20 +334,6 @@ people:
     - character: "Show Girl"
       performer: "Mickey Miller"
       person_id: "79494"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Mildred Hughes"
-      person_id: "79783"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Norma Marlowe"
-      person_id: "85316"
       billing: null
       start: null
       end: null
@@ -486,13 +367,6 @@ people:
       end: null
       note: null
     - character: "Performer"
-      performer: "Pauline Hahn"
-      person_id: "88261"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
       performer: "Pearl Hacker"
       person_id: "88375"
       billing: null
@@ -506,37 +380,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Darlene"
-      performer: "Rosemary Williamson"
-      person_id: "96314"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Ruth Thomas"
-      person_id: "97445"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Performer"
       performer: "Toni Parker"
       person_id: "105807"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Show Girl"
-      performer: "Truly Barbara"
-      person_id: "106267"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Photographer"
-      performer: "William Reedy"
-      person_id: "111372"
       billing: null
       start: null
       end: null
@@ -1299,11 +1145,9 @@ No pre-Broadway engagement recorded.
 | Dancing Ensemble; Photographer | William Reedy |
 | Dancing Ensemble; Photographer | Kenneth Spaulding |
 | Daphne; Show Girl | Dorothea Pinto |
-| Darlene | Rosemary Williamson |
 | Darlene; Show Girl | Rosemary Williamson |
 | Diane; Show Girl | Mildred Hughes |
 | Floyd Robinson; President of Potomac College; Singing Ensemble | Douglas Luther |
-| Guard | Jack Russell |
 | Guard | John Sheehan |
 | Guard; Ross Miller; Singing Ensemble | Jack Russell |
 | Guard; Singing Ensemble | Jack Sheehan |
@@ -1318,53 +1162,33 @@ No pre-Broadway engagement recorded.
 | Mickey Wellington | Betty Lou Barto |
 | Miss Swenson | Cavada Humphrey |
 | Performer | Toni Parker |
-| Performer | Betty Jane Watson |
-| Performer | Bill Callahan |
 | Performer | Yvette Fairhill |
 | Performer | "i" Bobby Clark |
 | Performer | Bobby Roberts |
 | Performer | Carmina Cansino |
-| Performer | Cavada Humphrey |
 | Performer | Charles Chartier |
 | Performer | Christina Frerichs |
-| Performer | Dick Dana |
-| Performer | Dorothea Pinto |
 | Performer | Eugene Schwab |
-| Performer | Eugene Steiner |
 | Performer | Frances Krell |
 | Performer | George Morris |
-| Performer | Irene Rich |
 | Performer | James Elsegood |
 | Performer | Abbe Marshall |
 | Performer | Jeanette Aquilina |
 | Performer | Jo Sullivan |
-| Performer | John Brophy |
-| Performer | Jonathan Marlowe |
-| Performer | Kenneth Spaulding |
-| Performer | Lois Bolton |
-| Performer | Marjorie Leach |
-| Performer | Mildred Hughes |
 | Performer | Babs Claire |
-| Performer | Norma Marlowe |
 | Performer | Patty Ann Jackson |
-| Performer | Pauline Hahn |
 | Performer | Pearl Hacker |
 | Performer | Peter Conlow |
-| Performer | Ruth Thomas |
-| Photographer | William Reedy |
 | Premiere Danseuse | Kathryn Lee |
 | Secret Service Man | Gregg Sherwood |
 | Secret Service Woman | June Kirby |
 | Secret Service Woman; Show Girl | Truly Barbara |
 | Secretary; Show Girl | Ruth Thomas |
-| Show Girl | Truly Barbara |
 | Show Girl | Mickey Miller |
 | Show Girl | Pat Gaston |
 | Singing Ensemble | Betty George |
 | Singing Ensemble | Bob Burkhardt |
-| Singing Ensemble | Curt Stafford |
 | Singing Ensemble | Dean Campbell |
-| Singing Ensemble | Douglas Luther |
 | Singing Ensemble | Ellen McCowan |
 | Singing Ensemble | George Morris |
 | Singing Ensemble | Abbe Marshall |

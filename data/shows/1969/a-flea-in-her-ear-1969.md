@@ -30,41 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Performer"
-      performer: "Carol Teitel"
-      person_id: "14835"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Harry Frazier"
-      person_id: "43974"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Ray Reinhardt"
-      person_id: "91604"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Robert Gerringer"
-      person_id: "94146"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Ruth Kobart"
-      person_id: "97255"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Rugby"
       performer: "George Ede"
       person_id: "38666"
@@ -359,11 +324,6 @@ No pre-Broadway engagement recorded.
 | Ferraillon | Ray Reinhardt |
 | Finache | Harry Frazier |
 | Olivia | Ruth Kobart |
-| Performer | Carol Teitel |
-| Performer | Harry Frazier |
-| Performer | Ray Reinhardt |
-| Performer | Robert Gerringer |
-| Performer | Ruth Kobart |
 | Poche; Victor-Emmanuel Chandel | Robert Gerringer |
 | Romain Tournel | Philip Kerr |
 | Rugby | George Ede |

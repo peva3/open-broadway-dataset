@@ -178,13 +178,6 @@ people:
       end: null
       note: null
     - character: "Unnamed role"
-      performer: "Victor Kilian"
-      person_id: "107189"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
       performer: "Jonathan Bolt"
       person_id: "59099"
       billing: null
@@ -735,7 +728,6 @@ No pre-Broadway engagement recorded.
 | Mrs. Marie "Fatty" Pert | Florence Sundstrom |
 | Mrs. Snowden | Julia Johnston |
 | Tarkinton | Jack Sheehan |
-| Unnamed role | Victor Kilian |
 | Unnamed role | Andrew Prine |
 | Unnamed role | Jonathan Bolt |
 | Unnamed role | Miriam Hopkins |

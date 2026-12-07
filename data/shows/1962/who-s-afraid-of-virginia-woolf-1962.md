@@ -115,13 +115,6 @@ people:
       end: null
       note: null
     - character: "Unnamed role"
-      performer: "Uta Hagen"
-      person_id: "106477"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
       performer: "Arthur Hill"
       person_id: "7063"
       billing: null
@@ -555,7 +548,6 @@ No pre-Broadway engagement recorded.
 | Martha | Kate Reid |
 | Nick | Bill Berger |
 | Nick | George Grizzard |
-| Unnamed role | Uta Hagen |
 | Unnamed role | Donald Davis |
 | Unnamed role | Arthur Hill |
 | Unnamed role | Mercedes McCambridge |

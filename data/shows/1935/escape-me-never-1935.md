@@ -37,30 +37,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Mrs. Brown"
-      performer: "Ann Stephenson"
-      person_id: "5430"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Woman Tourist"
       performer: "Betty Lynne"
       person_id: "10714"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Butler"
-      performer: "Bruno Barnabe"
-      person_id: "13272"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "1st Tourist"
-      performer: "Cyril Horrocks"
-      person_id: "20264"
       billing: null
       start: null
       end: null
@@ -100,13 +79,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Wilson"
-      performer: "John Boxer"
-      person_id: "56944"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Lady McClean"
       performer: "Katie Johnson"
       person_id: "62762"
@@ -121,23 +93,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Dresser"
-      performer: "Muriel Johnston"
-      person_id: "82949"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Petrova"
       performer: "Nina Bucknall"
       person_id: "84903"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "1st Man"
-      performer: "Peter Bull"
-      person_id: "89050"
       billing: null
       start: null
       end: null
@@ -345,18 +303,14 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| 1st Man | Peter Bull |
 | 1st Man; Waiter | Peter Bull |
 | 1st Spinster; Mrs. Brown | Ann Stephenson |
-| 1st Tourist | Cyril Horrocks |
 | 1st Tourist; Pianist; Stallkeeper | Cyril Horrocks |
 | 2nd Man; 2nd Tourist; Wilson | John Boxer |
 | 2nd Spinster; Dresser; Woman | Muriel Johnston |
 | 3rd Man | AJ Felix |
-| Butler | Bruno Barnabe |
 | Butler; Man | Bruno Barnabe |
 | Caryl Sanger | Griffith Jones |
-| Dresser | Muriel Johnston |
 | Fenella McClean | Eve Turner |
 | Gemma Jones | Elisabeth Bergner |
 | Girl | Jane Vaughan |
@@ -364,11 +318,9 @@ No pre-Broadway engagement recorded.
 | Lady McClean | Katie Johnson |
 | Messenger | Susan Brown |
 | Messenger | William Mills |
-| Mrs. Brown | Ann Stephenson |
 | Petrova | Nina Bucknall |
 | Sebastian Sanger | Hugh Sinclair |
 | Sir Ivor McClean | Leon Quartermaine |
-| Wilson | John Boxer |
 | Woman Tourist | Betty Lynne |
 
 Roles are alphabetical; the source does not preserve billing order.

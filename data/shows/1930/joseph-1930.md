@@ -128,13 +128,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Pharaoh's Guard"
-      performer: "Michael Markham"
-      person_id: "78937"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Second Jailer"
       performer: "Robert Burton"
       person_id: "93826"
@@ -337,7 +330,6 @@ No pre-Broadway engagement recorded.
 | Neris | Ara Gerald |
 | Palace Guard; Pharaoh's Guard | Michael Markham |
 | Pharaoh | Douglass Dumbrille |
-| Pharaoh's Guard | Michael Markham |
 | Potiphar | Ferdinand Gottschalk |
 | Prison Superintendent | Seldon Bennett |
 | Second Guard | Thomas Lewis |

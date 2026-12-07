@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Aristotle"
-      performer: "A E Anson"
-      person_id: "164"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Slave"
       performer: "A McWaith"
       person_id: "291"
@@ -306,7 +299,6 @@ No pre-Broadway engagement recorded.
 | Alexander | Henry Hull |
 | Another Courtesan | Cleo Coil |
 | Aristandos; Aristotle | A E Anson |
-| Aristotle | A E Anson |
 | Clitus | Doan Borup |
 | Coenus | Lawrence Zavell |
 | Darius III | Charles Dalton |

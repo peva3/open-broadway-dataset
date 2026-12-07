@@ -108,13 +108,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Marcel"
-      performer: "Joe Milan"
-      person_id: "56430"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Tony"
       performer: "John Hewer"
       person_id: "57714"
@@ -143,30 +136,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Lyn Connorty"
-      person_id: "70354"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Waiter"
       performer: "Lyn Robert"
       person_id: "70368"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Marge Ellis"
-      person_id: "72751"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Mickey Calin"
-      person_id: "79477"
       billing: null
       start: null
       end: null
@@ -178,23 +150,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Moyna MacGill"
-      person_id: "81996"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Hortense"
       performer: "Paulette Girard"
       person_id: "88204"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Phoebe Mackay"
-      person_id: "89978"
       billing: null
       start: null
       end: null
@@ -241,13 +199,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Lolita; Fay"
-      performer: "Stella Claire"
-      person_id: "101047"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Susanne"
       performer: "Lyn Connorty"
       person_id: "70354"
@@ -272,13 +223,6 @@ people:
     - character: "Guest"
       performer: "Phoebe Mackay"
       person_id: "89978"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Berkley Marsh"
-      person_id: "9545"
       billing: null
       start: null
       end: null
@@ -726,11 +670,6 @@ No pre-Broadway engagement recorded.
 | Bobby Van Husen | Bob Scheerer |
 | Charles | Vincent Lynne |
 | Dulcie | Dilys Lay |
-| Ensemble/Other Roles | Lyn Connorty |
-| Ensemble/Other Roles | Marge Ellis |
-| Ensemble/Other Roles | Mickey Calin |
-| Ensemble/Other Roles | Moyna MacGill |
-| Ensemble/Other Roles | Phoebe Mackay |
 | Fay/Lolita | Stella Claire |
 | Gendarme | Douglas Deane |
 | Guest | Marge Ellis |
@@ -738,12 +677,10 @@ No pre-Broadway engagement recorded.
 | Guest | Phoebe Mackay |
 | Hortense | Paulette Girard |
 | Lady Brockhurst | Moyna MacGill |
-| Lolita; Fay | Stella Claire |
 | Lord Brockhurst | Geoffrey Hibbert |
 | Madame Dubonnet | Rose Ingraham |
 | Madame Dubonnet | Ruth Altman |
 | Maisie | Ann Wakefield |
-| Marcel | Joe Milan |
 | Marcel; Pepe | Joe Milan |
 | Monica | Berkley Marsh |
 | Nancy | Millicent Martin |
@@ -756,7 +693,6 @@ No pre-Broadway engagement recorded.
 | Susanne | Lyn Connorty |
 | Tony | John Hewer |
 | Unnamed role | John Perri |
-| Unnamed role | Berkley Marsh |
 | Waiter | Lyn Robert |
 
 Roles are alphabetical; the source does not preserve billing order.

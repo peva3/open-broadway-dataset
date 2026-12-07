@@ -38,20 +38,6 @@ people:
       end: null
       note: null
     - character: "Ensemble"
-      performer: "Art Bartow"
-      person_id: "6776"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Art Matthews"
-      person_id: "6791"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
       performer: "Barbara Bossert"
       person_id: "8144"
       billing: null
@@ -75,13 +61,6 @@ people:
     - character: "Ensemble"
       performer: "Caroline Parks"
       person_id: "14949"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Turgot"
-      performer: "Clifford Fearl"
-      person_id: "19076"
       billing: null
       start: null
       end: null
@@ -117,13 +96,6 @@ people:
     - character: "Ensemble"
       performer: "George Ramos"
       person_id: "39288"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Herb Mazzini"
-      person_id: "46496"
       billing: null
       start: null
       end: null
@@ -171,27 +143,6 @@ people:
       end: null
       note: null
     - character: "Ensemble"
-      performer: "John Taliaferro"
-      person_id: "58663"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Kip Andrews"
-      person_id: "63893"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Lauren Jones"
-      person_id: "65075"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
       performer: "Lou Zeldis"
       person_id: "68956"
       billing: null
@@ -233,20 +184,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "British Grenadier"
-      performer: "Roger Le Page"
-      person_id: "95410"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "French Soldier"
-      performer: "Ron Schwinn"
-      person_id: "95685"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Captain Wickes"
       performer: "Sam Greene"
       person_id: "98093"
@@ -271,13 +208,6 @@ people:
     - character: "Janine Nicolet"
       performer: "Susan Watson"
       person_id: "102218"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Spanish Ambassador's Daughter"
-      performer: "Suzanne France"
-      person_id: "102334"
       billing: null
       start: null
       end: null
@@ -341,13 +271,6 @@ people:
     - character: "Ensemble; Spanish Ambassador's Daughter"
       performer: "Suzanne France"
       person_id: "102334"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Little Boy"
-      performer: "Stuart Getz"
-      person_id: "101830"
       billing: null
       start: null
       end: null
@@ -786,7 +709,6 @@ No pre-Broadway engagement recorded.
 | Abbe de Morellet; Bookseller; Ensemble | Herb Mazzini |
 | Benjamin Franklin | Robert Preston |
 | Benjamin Franklin Bache | Jerry Schaefer |
-| British Grenadier | Roger Le Page |
 | British Grenadier; Ensemble | Roger Le Page |
 | Captain Wickes | Sam Greene |
 | David Lord Stormont | Byron Webster |
@@ -795,16 +717,10 @@ No pre-Broadway engagement recorded.
 | Ensemble | Eddie Roll |
 | Ensemble | Ellen Graff |
 | Ensemble | George Ramos |
-| Ensemble | Herb Mazzini |
 | Ensemble | Hilda Harris |
 | Ensemble | Anita Maye |
 | Ensemble | Jean Eliot |
 | Ensemble | John Keats |
-| Ensemble | John Taliaferro |
-| Ensemble | Kip Andrews |
-| Ensemble | Lauren Jones |
-| Ensemble | Art Bartow |
-| Ensemble | Art Matthews |
 | Ensemble | Lou Zeldis |
 | Ensemble | Marilyn Charles |
 | Ensemble | Barbara Bossert |
@@ -821,19 +737,15 @@ No pre-Broadway engagement recorded.
 | Ensemble; Turgot | Clifford Fearl |
 | Ensemble; Vergennes | Art Bartow |
 | Ensemble; Yvonne | Lauren Jones |
-| French Soldier | Ron Schwinn |
 | Janine Nicolet | Susan Watson |
-| Little Boy | Stuart Getz |
 | Louis XVI | Oliver Clark |
 | Madame La Comtesse Diane de Vobrillac | Ulla Sallert |
 | Pedro Count de Aranda | Jack Fletcher |
 | Pedro Count de Aranda | John Hallow |
 | Pierre Caron de Beaumarchais | Bob Kaliban |
 | Pierre Caron de Beaumarchais | Robert Kaliban |
-| Spanish Ambassador's Daughter | Suzanne France |
 | Temple Franklin | Franklin Kiser |
 | The Little Boy | Stuart Getz |
-| Turgot | Clifford Fearl |
 | Unnamed role | Rita Gardner |
 
 Roles are alphabetical; the source does not preserve billing order.

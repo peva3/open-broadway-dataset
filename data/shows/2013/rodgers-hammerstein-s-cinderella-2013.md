@@ -51,13 +51,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Footman"
-      performer: "Andy Mills"
-      person_id: "4891"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Charlotte"
       performer: "Ann Harada"
       person_id: "5286"
@@ -68,13 +61,6 @@ people:
     - character: "Ensemble"
       performer: "Branch Woodman"
       person_id: "12637"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Cody Williams"
-      person_id: "19255"
       billing: null
       start: null
       end: null
@@ -96,20 +82,6 @@ people:
     - character: "Madame"
       performer: "Harriet Harris"
       person_id: "43544"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Fox"
-      performer: "Heidi Giberson"
-      person_id: "44927"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Jill Abramovitz"
-      person_id: "55361"
       billing: null
       start: null
       end: null
@@ -138,13 +110,6 @@ people:
     - character: "Ensemble"
       performer: "Kristine Bendul"
       person_id: "64179"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Raccoon"
-      performer: "Laura Irion"
-      person_id: "64934"
       billing: null
       start: null
       end: null
@@ -180,13 +145,6 @@ people:
     - character: "Sebastian"
       performer: "Peter Bartlett"
       person_id: "89015"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Peter Nelson"
-      person_id: "89352"
       billing: null
       start: null
       end: null
@@ -290,13 +248,6 @@ people:
       end: null
       note: null
     - character: "Unnamed role"
-      performer: "Jill Abramovitz"
-      person_id: "55361"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
       performer: "Fran Drescher"
       person_id: "pbp-frandrescher"
       billing: null
@@ -313,13 +264,6 @@ people:
     - character: "Unnamed role"
       performer: "NeNe Leakes"
       person_id: "pbp-neneleakes"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Laura Irion"
-      person_id: "64934"
       billing: null
       start: null
       end: null
@@ -2494,15 +2438,12 @@ No pre-Broadway engagement recorded.
 | Ella | Laura Osnes |
 | Ensemble | Stephanie Gibson |
 | Ensemble | Branch Woodman |
-| Ensemble | Cody Williams |
 | Ensemble | Andy Huntington Jones |
-| Ensemble | Jill Abramovitz |
 | Ensemble | Kendal Hartse |
 | Ensemble | Kevin Worley |
 | Ensemble | Kristine Bendul |
 | Ensemble | Linda Mugleston |
 | Ensemble | Nick Spangler |
-| Ensemble | Peter Nelson |
 | Ensemble | Robert Hartwell |
 | Ensemble | Shonica Gooden |
 | Ensemble | Andy Jones |
@@ -2512,8 +2453,6 @@ No pre-Broadway engagement recorded.
 | Ensemble; Lady of Ridicule | Jill Abramovitz |
 | Ensemble; Raccoon; Fox | Laura Irion |
 | Ensemble; Woodland Creature | Peter Nelson |
-| Footman | Andy Mills |
-| Fox | Heidi Giberson |
 | Gabrielle | Marla Mindelle |
 | Jean-Michel | Greg Hildreth |
 | Lord Pinkleton | Phumzile Sojola |
@@ -2523,16 +2462,13 @@ No pre-Broadway engagement recorded.
 | Performer | Drew Franklin |
 | Performer | Kirstin Tucker |
 | Performer | Adam Jepsen |
-| Raccoon | Laura Irion |
 | Sebastian | Peter Bartlett |
 | Topher | Santino Fontana |
 | Unnamed role | Stephanie Gibson |
 | Unnamed role | Todd Buonopane |
 | Unnamed role | Alessa Neeck |
-| Unnamed role | Jill Abramovitz |
 | Unnamed role | Joe Carroll |
 | Unnamed role | Judy Kaye |
-| Unnamed role | Laura Irion |
 | Unnamed role | Nancy Opel |
 | Unnamed role | Paige Faure |
 | Unnamed role | Rebecca Luker |

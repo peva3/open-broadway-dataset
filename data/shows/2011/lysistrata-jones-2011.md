@@ -149,13 +149,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "'Uardo"
-      performer: "Alexander Aguilar"
-      person_id: "2572"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Tyllis"
       performer: "Ato Blankson Wood"
       person_id: "7545"
@@ -748,7 +741,6 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| 'Uardo | Alexander Aguilar |
 | Cinesias | Alex Wyse |
 | Cinesius | Alex Wyse |
 | Cleonice | Kat Nejat |

@@ -58,13 +58,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Singing Ensemble"
-      performer: "Barbara Lee Smith"
-      person_id: "8286"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Dancing Ensemble"
       performer: "Betty Buday"
       person_id: "10515"
@@ -107,13 +100,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Singing Ensemble"
-      performer: "Deborah Remsen"
-      person_id: "22707"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Dancing Ensemble"
       performer: "Dorothy Silverherz"
       person_id: "25395"
@@ -142,13 +128,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Dancing Ensemble"
-      performer: "Francine Bond"
-      person_id: "34941"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Dario"
       performer: "George S Irving"
       person_id: "39347"
@@ -159,13 +138,6 @@ people:
     - character: "Dancing Ensemble"
       performer: "Grant Delaney"
       person_id: "41807"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Singing Ensemble"
-      performer: "Gwen Harmon"
-      person_id: "42404"
       billing: null
       start: null
       end: null
@@ -187,13 +159,6 @@ people:
     - character: "Dancing Ensemble"
       performer: "Helene Keller"
       person_id: "45803"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Singing Ensemble"
-      performer: "Henry Hamilton"
-      person_id: "46168"
       billing: null
       start: null
       end: null
@@ -254,13 +219,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Performer"
-      performer: "Joe Lautner"
-      person_id: "56379"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Stu"
       performer: "Joe Schulman"
       person_id: "56503"
@@ -296,13 +254,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Mildred"
-      performer: "Lorraine Havercroft"
-      person_id: "68734"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Dancing Ensemble"
       performer: "Lucia Lambert"
       person_id: "69762"
@@ -324,30 +275,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Hilda"
-      performer: "Norma Thornton"
-      person_id: "85342"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dancing Ensemble"
-      performer: "Patty Ann Jackson"
-      person_id: "87382"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Dancing Ensemble"
       performer: "Penny Ann Green"
       person_id: "88767"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dancing Ensemble"
-      performer: "Ralph Linn"
-      person_id: "91110"
       billing: null
       start: null
       end: null
@@ -411,13 +341,6 @@ people:
     - character: "Singing Ensemble"
       performer: "Thelma Scott"
       person_id: "104064"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Marcia"
-      performer: "Thelma Tadlock"
-      person_id: "104070"
       billing: null
       start: null
       end: null
@@ -962,7 +885,6 @@ No pre-Broadway engagement recorded.
 | Dancing Ensemble | Eddie Pfeiffer |
 | Dancing Ensemble | Edward Pfeiffer |
 | Dancing Ensemble | Elizabeth Logue |
-| Dancing Ensemble | Francine Bond |
 | Dancing Ensemble | Grant Delaney |
 | Dancing Ensemble | Harriet Leigh |
 | Dancing Ensemble | Helene Keller |
@@ -972,9 +894,7 @@ No pre-Broadway engagement recorded.
 | Dancing Ensemble | Lance Avant |
 | Dancing Ensemble | Lucia Lambert |
 | Dancing Ensemble | Augustin Rodriguez |
-| Dancing Ensemble | Patty Ann Jackson |
 | Dancing Ensemble | Penny Ann Green |
-| Dancing Ensemble | Ralph Linn |
 | Dancing Ensemble | Robert St Clair |
 | Dancing Ensemble | Rosemary Williams |
 | Dancing Ensemble | Shirley MacLaine |
@@ -982,7 +902,6 @@ No pre-Broadway engagement recorded.
 | Dario | George S Irving |
 | George | Randy Hall |
 | Herbie | Jackie Kelk |
-| Hilda | Norma Thornton |
 | Hilda; Dancing Ensemble | Norma Thornton |
 | Jeanie | Isabel Bigley |
 | Jim (Don Juan) | Bob Fortier |
@@ -990,15 +909,12 @@ No pre-Broadway engagement recorded.
 | Larry | Bill Hayes |
 | Lily (Juliet) | Helena Scott |
 | Mac | Ray Walston |
-| Marcia | Thelma Tadlock |
 | Marcia; Dancing Ensemble | Thelma Tadlock |
 | Michael; Singing Ensemble | John Michael King |
-| Mildred | Lorraine Havercroft |
 | Mildred; Dancing Ensemble | Lorraine Havercroft |
 | Milton | Herbert Wasserman |
 | Miss Oxford; Singing Ensemble | Gwen Harmon |
 | Monica; Dancing Ensemble | Patty Ann Jackson |
-| Performer | Joe Lautner |
 | Ralph; Dancing Ensemble | Ralph Linn |
 | Ruby | Joe Lautner |
 | Sadie; Dancing Ensemble | Francine Bond |
@@ -1006,15 +922,11 @@ No pre-Broadway engagement recorded.
 | Singing Ensemble | Thelma Scott |
 | Singing Ensemble | Therese Mari |
 | Singing Ensemble | Warren Kemmerling |
-| Singing Ensemble | Deborah Remsen |
-| Singing Ensemble | Gwen Harmon |
-| Singing Ensemble | Henry Hamilton |
 | Singing Ensemble | Jack Drummond |
 | Singing Ensemble | Jack Rains |
 | Singing Ensemble | John Ford |
 | Singing Ensemble | Larry Laurence |
 | Singing Ensemble | Michael King |
-| Singing Ensemble | Barbara Lee Smith |
 | Singing Ensemble | Richard Hermany |
 | Singing Ensemble | Adele Castle |
 | Singing Ensemble | Georgia Reed |

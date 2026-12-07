@@ -37,13 +37,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Waiter at \"The Blue Dove\""
-      performer: "Andrew Keller"
-      person_id: "4734"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Friar"
       performer: "Antonio Gonzalez"
       person_id: "6368"
@@ -54,13 +47,6 @@ people:
     - character: "Peasant"
       performer: "Armundi Muzzi"
       person_id: "6672"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Waiter at \"The Blue Dove\""
-      performer: "Arthur Marlowe"
-      person_id: "7171"
       billing: null
       start: null
       end: null
@@ -656,8 +642,6 @@ No pre-Broadway engagement recorded.
 | Villager | Dorothy Turry |
 | Villager | Eddis Phillips |
 | Villager | Ruth Kramer |
-| Waiter at "The Blue Dove" | Andrew Keller |
-| Waiter at "The Blue Dove" | Arthur Marlowe |
 
 Roles are alphabetical; the source does not preserve billing order.
 

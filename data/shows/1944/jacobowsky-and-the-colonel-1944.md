@@ -58,13 +58,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Senator Brisson"
-      performer: "Donald Cameron"
-      person_id: "24197"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Brigadier"
       performer: "E G Marshall"
       person_id: "26089"
@@ -96,13 +89,6 @@ people:
     - character: "Sleeping Shopkeeper"
       performer: "Harrison Winter"
       person_id: "43694"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Soloman"
-      performer: "Harry Davis"
-      person_id: "43893"
       billing: null
       start: null
       end: null
@@ -502,10 +488,8 @@ No pre-Broadway engagement recorded.
 | Old Lady from Arras | Jane Marbury |
 | Papa Clarion; Soloman | Harry Davis |
 | S. L. Jacobowsky | Oscar Karlweis |
-| Senator Brisson | Donald Cameron |
 | Sergeant De Ville | Edward Kreisler |
 | Sleeping Shopkeeper | Harrison Winter |
-| Soloman | Harry Davis |
 | Street Singer | Joseph Kallini |
 | Szabuniewicz | J Edward Bromberg |
 | Szycke | Peter Kass |

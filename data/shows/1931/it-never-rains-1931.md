@@ -44,13 +44,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Gale"
-      performer: "Beatrice White"
-      person_id: "8914"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Jimmy Rogers"
       performer: "Carl Julius"
       person_id: "14316"
@@ -239,7 +232,6 @@ No pre-Broadway engagement recorded.
 | Clara Donavan | Annabelle Williams |
 | Dane Lawson | Abram Gillette |
 | Dorothy Donavan | Julie Hornaday |
-| Gale | Beatrice White |
 | Gale; Savannah | Beatrice White |
 | Henry Rogers | Jack Bennett |
 | Jimmy Rogers | Carl J Julius |

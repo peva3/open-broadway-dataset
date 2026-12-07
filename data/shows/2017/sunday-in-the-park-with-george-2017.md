@@ -86,13 +86,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Georges Seurat, George"
-      performer: "Jake Gyllenhaal"
-      person_id: "51092"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Celeste #2/Elaine"
       performer: "Jenni Barber"
       person_id: "54427"
@@ -187,111 +180,6 @@ people:
     - character: "George"
       performer: "Jake Gyllenhaal"
       person_id: "51092"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dot; Marie"
-      performer: "Annaleigh Ashford"
-      person_id: "5763"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Mr.; Charles"
-      performer: "Brooks Ashmanskas"
-      person_id: "13086"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Celeste #2; Elaine"
-      performer: "Jenni Barber"
-      person_id: "54427"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Boatman; Lee"
-      performer: "Phillip Boykin"
-      person_id: "89899"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Louise; Rayne"
-      performer: "Mattea Conforti"
-      person_id: "76650"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Yvonne; Naomi"
-      performer: "Erin Davie"
-      person_id: "31372"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Soldier; Alex"
-      performer: "Claybourne Elder"
-      person_id: "18919"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Old Lady; Blair"
-      performer: "Penny Fuller"
-      person_id: "88778"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Louis; Billy"
-      performer: "Jordan Gelber"
-      person_id: "59254"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Jules; Bob"
-      performer: "Robert Sean Leonard"
-      person_id: "94791"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Mrs.; Harriet"
-      performer: "Liz McCartney"
-      person_id: "68135"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Frieda; Betty"
-      performer: "Ruthie Ann Miles"
-      person_id: "97514"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Celeste #1; Theresa"
-      performer: "Ashley Park"
-      person_id: "7486"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Nurse; Samantha"
-      performer: "Jennifer Sanchez"
-      person_id: "54600"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Franz; Dennis"
-      performer: "David Turner"
-      person_id: "22366"
       billing: null
       start: null
       end: null
@@ -980,43 +868,27 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Boatman/Lee | Phillip Boykin |
-| Boatman; Lee | Phillip Boykin |
 | Celeste #1/Theresa | Ashley Park |
-| Celeste #1; Theresa | Ashley Park |
 | Celeste #2/Elaine | Jenni Barber |
-| Celeste #2; Elaine | Jenni Barber |
 | Dot, Marie | Annaleigh Ashford |
-| Dot; Marie | Annaleigh Ashford |
 | Ensemble | Jaime Rosenstein |
 | Ensemble | MaryAnn Hu |
 | Ensemble | Max Chernin |
 | Ensemble | Michael McElroy |
 | Franz/Dennis | David Turner |
-| Franz; Dennis | David Turner |
 | Frieda/Betty | Ruthie Ann Miles |
-| Frieda; Betty | Ruthie Ann Miles |
 | George | Jake Gyllenhaal |
-| Georges Seurat, George | Jake Gyllenhaal |
 | Jules/Bob | Robert Sean Leonard |
-| Jules; Bob | Robert Sean Leonard |
 | Louis/Billy | Jordan Gelber |
-| Louis; Billy | Jordan Gelber |
 | Louise/Rayne | Mattea Conforti |
-| Louise; Rayne | Mattea Conforti |
 | Mr./Charles | Brooks Ashmanskas |
-| Mr.; Charles | Brooks Ashmanskas |
 | Mrs./Harriet | Liz McCartney |
-| Mrs.; Harriet | Liz McCartney |
 | Nurse/Samantha | Jennifer Sanchez |
-| Nurse; Samantha | Jennifer Sanchez |
 | Old Lady/Blair | Penny Fuller |
-| Old Lady; Blair | Penny Fuller |
 | Performer | Andrew Kober |
 | Performer | Julie Foldesi |
 | Soldier/Alex | Claybourne Elder |
-| Soldier; Alex | Claybourne Elder |
 | Yvonne/Naomi | Erin Davie |
-| Yvonne; Naomi | Erin Davie |
 
 Roles are alphabetical; the source does not preserve billing order.
 

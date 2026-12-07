@@ -51,13 +51,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Dave Miller"
-      performer: "Charles Goff"
-      person_id: "16358"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Charlie"
       performer: "Darrian C Ford"
       person_id: "21335"
@@ -72,37 +65,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "A Fairtone"
-      performer: "Ian Knauer"
-      person_id: "47930"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Clay"
-      performer: "J Lee Flynn"
-      person_id: "49589"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Violet"
-      performer: "Jackie Angelescu"
-      person_id: "50782"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Mrs. Edwin Metcalf of Pottsville"
       performer: "Jacquiline Rohrbacker"
       person_id: "51054"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "James Patterson"
-      person_id: "52018"
       billing: null
       start: null
       end: null
@@ -114,44 +79,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Performer"
-      performer: "John Scott"
-      person_id: "58522"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Lem"
-      performer: "John Wilkerson"
-      person_id: "58833"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Julie Lira"
-      person_id: "61211"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Melissa Frake"
       performer: "Kathryn Crosby"
       person_id: "62603"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Kelli Barclay"
-      person_id: "63053"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Jeanne"
-      performer: "Leslie Bell"
-      person_id: "66655"
       billing: null
       start: null
       end: null
@@ -170,13 +100,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "A Fairtone"
-      performer: "Michael Lee Scott"
-      person_id: "78888"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Hank Munson"
       performer: "Newton R Gilchrist"
       person_id: "84502"
@@ -191,13 +114,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "A Fairtone"
-      performer: "Scott Willis"
-      person_id: "99087"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Pat Gilbert"
       performer: "Scott Wise"
       person_id: "99089"
@@ -205,37 +121,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "The Chief of Police"
-      performer: "Steve Steiner"
-      person_id: "101599"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble"
       performer: "SuEllen Estey"
       person_id: "101894"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Susan Haefner"
-      person_id: "102103"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Tim Fauvell"
-      person_id: "104942"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Vivian"
-      performer: "Tina Johnson"
-      person_id: "105130"
       billing: null
       start: null
       end: null
@@ -1206,27 +1094,18 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| A Fairtone | Ian Knauer |
-| A Fairtone | Michael Lee Scott |
-| A Fairtone | Scott Willis |
 | A Fairtone; Ensemble | Ian Knauer |
 | A Fairtone; Ensemble; Gus | James Patterson |
 | A Fairtone; Ensemble; Roustabout | Scott Willis |
 | A Fairtone; Ensemble; Roustabout; Uncle Sam | Michael Lee Scott |
 | Abel Frake | John Davidson |
 | Charlie | Darrian C Ford |
-| Clay | J Lee Flynn |
 | Clay; State Fair Announcer | J Lee Flynn |
-| Dave Miller | Charles Goff |
 | Dave Miller; Judge Heppenstahl | Charles Goff |
 | Eleanor; Ensemble | Susan Haefner |
 | Emily Arden | Donna McKechnie |
 | Ensemble | SuEllen Estey |
-| Ensemble | Susan Haefner |
-| Ensemble | Tim Fauvell |
 | Ensemble | Amy Gage |
-| Ensemble | James Patterson |
-| Ensemble | Kelli Barclay |
 | Ensemble | Linnea Dakin |
 | Ensemble | Mary C Sheehan |
 | Ensemble; Jeanne | Leslie Bell |
@@ -1237,8 +1116,6 @@ No pre-Broadway engagement recorded.
 | Female Swing | Julie Lira |
 | Hank Munson | Newton R Gilchrist |
 | Harry | Peter Benson |
-| Jeanne | Leslie Bell |
-| Lem | John Wilkerson |
 | Lem; The Astounding Stralenko | John Wilkerson |
 | Male Swing | John Scott |
 | Margy Frake | Andrea McArdle |
@@ -1246,12 +1123,7 @@ No pre-Broadway engagement recorded.
 | Midway Pig; Violet | Jackie Angelescu |
 | Mrs. Edwin Metcalf of Pottsville | Jacquiline Rohrbacker |
 | Pat Gilbert | Scott Wise |
-| Performer | John Scott |
-| Performer | Julie Lira |
-| The Chief of Police | Steve Steiner |
 | Unnamed role | Susan Egan |
-| Violet | Jackie Angelescu |
-| Vivian | Tina Johnson |
 | Wayne Frake | Ben Wright |
 
 Roles are alphabetical; the source does not preserve billing order.

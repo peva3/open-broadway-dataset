@@ -37,34 +37,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Performer"
-      performer: "Joe Pecorino"
-      person_id: "56460"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Justin McNeill"
-      person_id: "61585"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Leslie Fradkin"
-      person_id: "66684"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Mitch Weissman"
-      person_id: "81177"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "lead guitar"
       performer: "P M Howard"
       person_id: "86479"
@@ -447,10 +419,6 @@ No pre-Broadway engagement recorded.
 | Drums | Justin McNeill |
 | Lead Guitar | Leslie Fradkin |
 | lead guitar | P M Howard |
-| Performer | Joe Pecorino |
-| Performer | Justin McNeill |
-| Performer | Leslie Fradkin |
-| Performer | Mitch Weissman |
 | Rhythm Guitar | Joe Pecorino |
 | rhythm guitar | Randy Clark |
 

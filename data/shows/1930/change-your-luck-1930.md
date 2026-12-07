@@ -234,13 +234,6 @@ people:
       end: null
       note: null
     - character: "Ensemble"
-      performer: "J Lewis Johnson"
-      person_id: "49596"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
       performer: "J W Mobley"
       person_id: "49814"
       billing: null
@@ -320,13 +313,6 @@ people:
     - character: "Mary"
       performer: "Mary Mason"
       person_id: "76070"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Passionate Sadie"
-      performer: "Millie Holmes"
-      person_id: "80011"
       billing: null
       start: null
       end: null
@@ -622,7 +608,6 @@ No pre-Broadway engagement recorded.
 | Ensemble | Harry Watkins |
 | Ensemble | Ida Dewey |
 | Ensemble | Ida Rowley |
-| Ensemble | J Lewis Johnson |
 | Ensemble | J W Mobley |
 | Ensemble | Angeline Lawson |
 | Ensemble | James McPeters |
@@ -642,7 +627,6 @@ No pre-Broadway engagement recorded.
 | Mary | Mary Mason |
 | Mary Jane | Alberta Hunter |
 | Mathilda | Mabel Gant |
-| Passionate Sadie | Millie Holmes |
 | Passionate Sadie; Ensemble | Millie Holmes |
 | Percolatin Gertie | Gertie Chambers |
 | Profit Jones | Sam Cross |

@@ -53,13 +53,6 @@ people:
       end: null
       note: null
     - character: "Townsperson"
-      performer: "Carl Nicholas"
-      person_id: "14348"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Townsperson"
       performer: "Carolyn Kemp"
       person_id: "15027"
       billing: null
@@ -83,13 +76,6 @@ people:
     - character: "Townsperson"
       performer: "David London"
       person_id: "22002"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Mrs. Jensen"
-      performer: "Diane Deering"
-      person_id: "23363"
       billing: null
       start: null
       end: null
@@ -129,13 +115,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Maurine Toops"
-      performer: "Evelyn Taylor"
-      person_id: "33016"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Townsperson"
       performer: "Florence Willson"
       person_id: "34313"
@@ -171,13 +150,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Gil Demby"
-      performer: "Jerry Dodge"
-      person_id: "54917"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Lizzie Curry"
       performer: "Joan Fagan"
       person_id: "55900"
@@ -188,13 +160,6 @@ people:
     - character: "Snookie"
       performer: "Lesley Warren"
       person_id: "66631"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Olive Barrow"
-      performer: "Leslie Franzos"
-      person_id: "66685"
       billing: null
       start: null
       end: null
@@ -279,13 +244,6 @@ people:
     - character: "Townsperson"
       performer: "Urylee Leonardos"
       person_id: "106476"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Bo Dollivan"
-      performer: "Vernon Lusby"
-      person_id: "107011"
       billing: null
       start: null
       end: null
@@ -881,23 +839,18 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Belinda | Renee Dudley |
 | Bill Starbuck | Robert Horton |
-| Bo Dollivan | Vernon Lusby |
 | Bo Dollivan; Townsperson | Vernon Lusby |
 | File | Stephen Douglass |
 | Geshy Toops | Don Crabtree |
-| Gil Demby | Jerry Dodge |
 | Gil Demby; Townsperson | Jerry Dodge |
 | H. C. Curry | Will Geer |
 | Jimmy Curry | Scooter Teague |
 | Lizzie Curry | Inga Swenson |
 | Lizzie Curry | Joan Fagan |
-| Maurine Toops | Evelyn Taylor |
 | Maurine Toops; Townsperson | Evelyn Taylor |
 | Mr. Curtis | Robert Shepard |
-| Mrs. Jensen | Diane Deering |
 | Mrs. Jensen; Townsperson | Diane Deering |
 | Noah Curry | Steve Roland |
-| Olive Barrow | Leslie Franzos |
 | Olive Barrow; Townsperson | Leslie Franzos |
 | Phil Mackey | Seth Riggs |
 | Snookie | Lesley Ann Warren |
@@ -906,7 +859,6 @@ No pre-Broadway engagement recorded.
 | Tommy | Christopher Votos |
 | Townsperson | Stan Page |
 | Townsperson | Urylee Leonardos |
-| Townsperson | Carl Nicholas |
 | Townsperson | Carolyn Kemp |
 | Townsperson | Clifford Fearl |
 | Townsperson | David London |

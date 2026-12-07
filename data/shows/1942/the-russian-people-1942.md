@@ -114,13 +114,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Red Army Man"
-      performer: "Harro Meller"
-      person_id: "43697"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Panin"
       performer: "Herbert Berghof"
       person_id: "46528"
@@ -131,13 +124,6 @@ people:
     - character: "Second Old Man"
       performer: "Jefferson Coates"
       person_id: "54249"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Red Army Man"
-      performer: "Jon Dawson"
-      person_id: "59022"
       billing: null
       start: null
       end: null
@@ -455,8 +441,6 @@ No pre-Broadway engagement recorded.
 | Martha Safonova | Margaret Waller |
 | Old Man | Joseph Shattuck |
 | Panin | Herbert Berghof |
-| Red Army Man | Harro Meller |
-| Red Army Man | Jon Dawson |
 | Red Army Man | Ad Karns |
 | Red Army Man | Michael Strong |
 | Red Army Man; Sentry | Jon Dawson |

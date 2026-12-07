@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Performer"
-      performer: "Harry Connick Jr."
-      person_id: "43851"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Piano/Vocals"
       performer: "Harry Connick Jr."
       person_id: "43851"
@@ -341,7 +334,6 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| Performer | Harry Connick Jr. |
 | Piano/Vocals | Harry Connick Jr. |
 
 Roles are alphabetical; the source does not preserve billing order.

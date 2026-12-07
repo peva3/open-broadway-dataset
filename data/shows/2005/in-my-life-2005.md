@@ -93,13 +93,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Samantha"
-      performer: "Laura Jordan"
-      person_id: "64941"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Nick"
       performer: "Michael Evan Halling"
       person_id: "78640"
@@ -804,7 +797,6 @@ No pre-Broadway engagement recorded.
 | Nick | Michael Evan Halling |
 | Nick | Michael Halling |
 | Performer | Jonathan Groff |
-| Samantha | Laura Jordan |
 | Samantha; Doctor | Laura Jordan |
 | Vera | Chiara Navarra |
 | Winston | David Turner |

@@ -44,13 +44,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Unnamed role"
-      performer: "Charles Maillard"
-      person_id: "16687"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Elderly Man"
       performer: "Clarence Bellair"
       person_id: "18597"
@@ -313,7 +306,6 @@ No pre-Broadway engagement recorded.
 | Maitre d'Hôtel | Charles Maillard |
 | Marise | Margaret Swope |
 | Pierre Fromelin | Glenn Anders |
-| Unnamed role | Charles Maillard |
 | Waiter | Kenneth Berry |
 | Young Girl | Iris Whitney |
 | Young Man | Harry Selby |

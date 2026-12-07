@@ -86,13 +86,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Second Assyrian Officer"
-      performer: "Byron Russell"
-      person_id: "13654"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Merchant's Nephew"
       performer: "Cameron Mitchell"
       person_id: "14050"
@@ -117,13 +110,6 @@ people:
     - character: "Nehemiah"
       performer: "Cornel Wilde"
       person_id: "19797"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "A Merchant"
-      performer: "David Rosen"
-      person_id: "22211"
       billing: null
       start: null
       end: null
@@ -366,23 +352,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Solom's Son-in-Law"
-      performer: "Theodore Paul"
-      person_id: "104178"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Aaron"
       performer: "Tom Morrison"
       person_id: "105524"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Jochebed's Young Son"
-      performer: "Vincent J Donehue"
-      person_id: "107437"
       billing: null
       start: null
       end: null
@@ -595,7 +567,6 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | A Huckster | Henry Levin |
-| A Merchant | David Rosen |
 | A Merchant; Third Assyrian Officer | David Rosen |
 | Aaron | Tom Morrison |
 | Abimelech | Robert Harrison |
@@ -621,7 +592,6 @@ No pre-Broadway engagement recorded.
 | Jochebed | Kathryn Grill |
 | Jochebed's Husband | Robert Malcolm |
 | Jochebed's Older Son | Paul Tripp |
-| Jochebed's Young Son | Vincent J Donehue |
 | Jochebed's Young Son; Second Assyrian Soldier | Vincent J Donehue |
 | Laban | Robert Thomsen |
 | Leah | Elizabeth Royce |
@@ -635,13 +605,11 @@ No pre-Broadway engagement recorded.
 | Pashur | Benedict McQuarrie |
 | Rebecca | Katherine Murphy |
 | Ruth | Joan Adrian |
-| Second Assyrian Officer | Byron Russell |
 | Second Guard | Harold Hoha |
 | Second Sentry | Byron McGrath |
 | Shephan | George Petrie |
 | Solom | Gordon Nelson |
 | Solom's Daughter | Katharine Bard |
-| Solom's Son-in-Law | Theodore Paul |
 | Solom's Wife | Roberta Bellininger |
 | The Elder | John Hendrick |
 | Third Guard | Alexei Tcherkassky |

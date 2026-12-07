@@ -37,13 +37,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "A Postman"
-      performer: "Arthur O'Connell"
-      person_id: "7210"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Anna Christopherson"
       performer: "Celeste Holm"
       person_id: "15706"
@@ -282,7 +275,6 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | A Longshoreman | Ely Segall |
 | A Longshoreman | Matt Resnick |
-| A Postman | Arthur O'Connell |
 | A Postman; First Longshoreman | Arthur O'Connell |
 | Anna Christopherson | Celeste Holm |
 | Chris Christopherson | Art Smith |

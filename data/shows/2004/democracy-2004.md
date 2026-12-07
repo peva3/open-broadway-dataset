@@ -107,13 +107,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Unnamed role"
-      performer: "Richard Thomas"
-      person_id: "93194"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Herbert Wehner"
       performer: "Robert Prosky"
       person_id: "94683"
@@ -697,7 +690,6 @@ No pre-Broadway engagement recorded.
 | Reinhard Wilke | Terry Beaver |
 | Reinhard Wilke | Paul O'Brien |
 | Ulrich Bauhaus | Julian Gamble |
-| Unnamed role | Richard Thomas |
 | Willy Brandt | James Naughton |
 | Woman's Voice | Michele Pawk |
 

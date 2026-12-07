@@ -37,13 +37,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "White Woman"
-      performer: "Biruta Ramoska"
-      person_id: "11668"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Eland"
       performer: "Charles Grunwell"
       person_id: "16377"
@@ -164,13 +157,6 @@ people:
       end: null
       note: null
     - character: "Singer"
-      performer: "Joseph James"
-      person_id: "59694"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Singer"
       performer: "Joseph Theard"
       person_id: "60056"
       billing: null
@@ -234,13 +220,6 @@ people:
       end: null
       note: null
     - character: "Singer"
-      performer: "Mark Kramer"
-      person_id: "74689"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Singer"
       performer: "Moses La Mar"
       person_id: "81974"
       billing: null
@@ -264,20 +243,6 @@ people:
     - character: "Edward Jarvis"
       performer: "Richard Rhoades"
       person_id: "93082"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Policeman"
-      performer: "Robert Byrn"
-      person_id: "93829"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Villager"
-      performer: "Robert McFerrin"
-      person_id: "94520"
       billing: null
       start: null
       end: null
@@ -327,13 +292,6 @@ people:
     - character: "John Kumalo"
       performer: "Warren Coleman"
       person_id: "109485"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Jared"
-      performer: "William C Smith"
-      person_id: "110339"
       billing: null
       start: null
       end: null
@@ -415,13 +373,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Unnamed role"
-      performer: "Joseph James"
-      person_id: "59694"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Singer; Villager"
       performer: "Robert McFerrin"
       person_id: "94520"
@@ -432,13 +383,6 @@ people:
     - character: "Singer; White Woman"
       performer: "Biruta Ramoska"
       person_id: "11668"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Foreman; The Guard"
-      performer: "Jerome Shaw"
-      person_id: "54842"
       billing: null
       start: null
       end: null
@@ -1021,13 +965,11 @@ No pre-Broadway engagement recorded.
 | Edward Jarvis | Richard Rhoades |
 | Eland | Charles Grunwell |
 | Foreman/The Guard | Jerome Shaw |
-| Foreman; The Guard | Jerome Shaw |
 | Grace Kumalo | Gertrude Jeanette |
 | Grace Kumalo | Gertrude Jeannette |
 | Hlabeni | William Marshall |
 | Irina | Inez Matthews |
 | James Jarvis | Leslie Banks |
-| Jared | William C Smith |
 | Jared; Singer | William C Smith |
 | Johannes Pafuri | Van Prince |
 | John Kumalo | Warren Coleman |
@@ -1038,7 +980,6 @@ No pre-Broadway engagement recorded.
 | Nita | Yvonne Coleman |
 | Nita | Elayne Richards |
 | Paulus | Charles McRae |
-| Policeman | Robert Byrn |
 | Policeman; Singer | Robert Byrn |
 | Rose | Gloria Smith |
 | Singer | Sibol Cain |
@@ -1048,12 +989,10 @@ No pre-Broadway engagement recorded.
 | Singer | Alma Hubbard |
 | Singer | Alma L Hubbard |
 | Singer | Joseph Crawford |
-| Singer | Joseph James |
 | Singer | Joseph Theard |
 | Singer | June McMechen |
 | Singer | LaCoste Brown |
 | Singer | Lucretia West |
-| Singer | Mark Kramer |
 | Singer | Moses La Mar |
 | Singer | Moses LaMarr |
 | Singer | Paul Mario |
@@ -1066,10 +1005,7 @@ No pre-Broadway engagement recorded.
 | The Young Man | La Verne French |
 | The Young Woman | Mabel Hart |
 | Unnamed role | Clyde Turner |
-| Unnamed role | Joseph James |
 | Unnamed role | Leon Bibb |
-| Villager | Robert McFerrin |
-| White Woman | Biruta Ramoska |
 | William | Roy Allen |
 
 Roles are alphabetical; the source does not preserve billing order.

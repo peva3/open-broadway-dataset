@@ -79,13 +79,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Unnamed role"
-      performer: "Amy Hillner Larsen"
-      person_id: "pbp-amyhillnerlarsen"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Betany"
       performer: "Tess Soltau"
       person_id: "103601"
@@ -929,7 +922,6 @@ No pre-Broadway engagement recorded.
 | Sleeping Beauty | Ashley Chiu |
 | Snow White | Aisha Jackson |
 | Stepmother | Jennifer Simard |
-| Unnamed role | Amy Hillner Larsen |
 
 Roles are alphabetical; the source does not preserve billing order.
 

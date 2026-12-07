@@ -44,13 +44,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Judge"
-      performer: "Judd Hirsch"
-      person_id: "60644"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Joan"
       performer: "Kristin Van Buren"
       person_id: "64169"
@@ -465,7 +458,6 @@ No pre-Broadway engagement recorded.
 | Gambler; Joan's Voices; Judge; Messenger; Wiseman | Judd Hirsch |
 | Joan | Kristin Van Buren |
 | Joan | Nancy Snyder |
-| Judge | Judd Hirsch |
 | Wiseman | Herman O Arbeit |
 
 Roles are alphabetical; the source does not preserve billing order.

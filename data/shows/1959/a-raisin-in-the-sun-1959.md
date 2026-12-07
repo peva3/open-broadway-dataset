@@ -128,13 +128,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Unnamed role"
-      performer: "Ed Hall"
-      person_id: "pbp-edhall"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Moving Man"
       performer: "Ed Hall"
       person_id: "pbp-edhall"
@@ -559,7 +552,6 @@ No pre-Broadway engagement recorded.
 | Unnamed role | Charles Richardson |
 | Unnamed role | Lincoln Kilpatrick |
 | Unnamed role | Ossie Davis |
-| Unnamed role | Ed Hall |
 | Walter Lee Younger | Sidney Poitier |
 
 Roles are alphabetical; the source does not preserve billing order.

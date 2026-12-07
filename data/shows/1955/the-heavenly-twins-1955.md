@@ -65,13 +65,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Henri"
-      performer: "Jean Pierre Aumont"
-      person_id: "53842"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Marie"
       performer: "Lucille Patton"
       person_id: "69937"
@@ -276,7 +269,6 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| Henri | Jean Pierre Aumont |
 | Henri; Pierre Belcourt | Jean Pierre Aumont |
 | Lucile Miremont | Faye Emerson |
 | Marie | Lucille Patton |

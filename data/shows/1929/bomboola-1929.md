@@ -121,13 +121,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Anna's Maid"
-      performer: "Cora Merano"
-      person_id: "19692"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble"
       performer: "Derby Wilson"
       person_id: "23109"
@@ -303,13 +296,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "The Preacher"
-      performer: "Ray Giles"
-      person_id: "91517"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "\"The Song Bird\""
       performer: "Revella Hughes"
       person_id: "92304"
@@ -320,13 +306,6 @@ people:
     - character: "Eb"
       performer: "Robert Ecton"
       person_id: "94041"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Ruth Krygar"
-      person_id: "97261"
       billing: null
       start: null
       end: null
@@ -369,13 +348,6 @@ people:
     - character: "Deputy Sheriff; Stage Doorman; The Preacher"
       performer: "Ray Giles"
       person_id: "91517"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "'Lije Frost"
-      performer: "Monte Hawley"
-      person_id: "81737"
       billing: null
       start: null
       end: null
@@ -561,9 +533,7 @@ No pre-Broadway engagement recorded.
 | "Dusty" | "Dusty" Clinton Fletcher |
 | "Dusty" | Clinton "Dusty" Fletcher |
 | "The Song Bird" | Revella Hughes |
-| 'Lije Frost | Monte Hawley |
 | Anna Frost | Isabell Washington |
-| Anna's Maid | Cora Merano |
 | Anna's Maid; First Pedestrian | Cora Merano |
 | Deputy Sheriff; Stage Doorman; The Preacher | Ray Giles |
 | Eb | Robert Ecton |
@@ -594,7 +564,6 @@ No pre-Broadway engagement recorded.
 | Ensemble | Ollie Schoonmaker |
 | Ensemble | Pearl Howell |
 | Ensemble | Adelaide Marshall |
-| Ensemble | Ruth Krygar |
 | Ensemble; Second Pedestrian | Ruth Krygar |
 | Fred | Claude Lawson |
 | J. Quentin Creech, the star | Billy Andrews |
@@ -608,7 +577,6 @@ No pre-Broadway engagement recorded.
 | Sambo | John Mason |
 | Samson Frost | Percy Winters |
 | Shelia Nesoit | Hilda Perleno |
-| The Preacher | Ray Giles |
 | Tom Gin, "The Chief Comedian" | Brevard Burnett |
 
 Roles are alphabetical; the source does not preserve billing order.

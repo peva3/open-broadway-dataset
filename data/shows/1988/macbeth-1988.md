@@ -128,20 +128,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Siward"
-      performer: "Jack Hannibal"
-      person_id: "50305"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Murderer"
-      performer: "Jeff Weiss"
-      person_id: "54240"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Witch"
       performer: "Marcell Rosenblatt"
       person_id: "72107"
@@ -166,13 +152,6 @@ people:
     - character: "Banquo"
       performer: "Paul Shenar"
       person_id: "87980"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Paul Soles"
-      person_id: "88002"
       billing: null
       start: null
       end: null
@@ -208,13 +187,6 @@ people:
     - character: "Lady Macbeth"
       performer: "Sarah Jane Gwillim"
       person_id: "98829"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Witch"
-      performer: "Tanny McDonald"
-      person_id: "103053"
       billing: null
       start: null
       end: null
@@ -730,7 +702,6 @@ No pre-Broadway engagement recorded.
 | Ensemble | Gordon Paddison |
 | Ensemble | Gregory Zaragoza |
 | Ensemble | Michael Alan Gregory |
-| Ensemble | Paul Soles |
 | Fleance | Michael Butler |
 | Fleance | "ii" Michael Butler |
 | Gentlewoman; Witch | Tanny McDonald |
@@ -743,14 +714,11 @@ No pre-Broadway engagement recorded.
 | Macduff's Son | Richard H Blake |
 | Malcolm | Randle Mell |
 | Murderer | Thomas Schall |
-| Murderer | Jeff Weiss |
 | Murderer; Porter; Siward; Witch | Jeff Weiss |
 | Ross | Philip Kerr |
 | Seton | Robert Burke |
 | Siward | Edwin J McDonough |
-| Siward | Jack Hannibal |
 | Siward; Ensemble | Jack Hannibal |
-| Witch | Tanny McDonald |
 | Witch | Annette Helde |
 | Witch | Marcell Rosenblatt |
 

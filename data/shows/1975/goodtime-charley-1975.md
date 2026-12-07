@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Jester"
-      performer: "Andy Hostettler"
-      person_id: "4873"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Joan of Arc"
       performer: "Ann Reinking"
       person_id: "5393"
@@ -58,20 +51,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Servant"
-      performer: "Cam Lorendo"
-      person_id: "14029"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Phillip of Burgundy"
-      performer: "Charles Rule"
-      person_id: "16922"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Louis"
       performer: "Dan Joel"
       person_id: "20674"
@@ -82,13 +61,6 @@ people:
     - character: "Citizen, Soldier, Peasant and Hostile Trios"
       performer: "Ed Becker"
       person_id: "26530"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dancer"
-      performer: "George Ramos"
-      person_id: "39288"
       billing: null
       start: null
       end: null
@@ -110,13 +82,6 @@ people:
     - character: "Isabella of Bavaria"
       performer: "Grace Keagy"
       person_id: "41581"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Herald"
-      performer: "Hal Norman"
-      person_id: "42921"
       billing: null
       start: null
       end: null
@@ -170,23 +135,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Third English Captain"
-      performer: "Kenneth Bridges"
-      person_id: "63296"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "General George de La Tremouille"
       performer: "Louis Zorich"
       person_id: "69312"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Singer"
-      performer: "Nancy Killmer"
-      person_id: "83515"
       billing: null
       start: null
       end: null
@@ -198,30 +149,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Yolande"
-      performer: "Peggy Cooper"
-      person_id: "88516"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Queen Kate"
-      performer: "Rhoda Butler"
-      person_id: "92373"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Minguet"
       performer: "Richard B Shull"
       person_id: "92483"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dancer"
-      performer: "Ross Miles"
-      person_id: "96409"
       billing: null
       start: null
       end: null
@@ -928,13 +858,11 @@ No pre-Broadway engagement recorded.
 | Citizen, Soldier, Peasant and Hostile Trios | Brad Tyrrell |
 | Citizen, Soldier, Peasant and Hostile Trios | Ed Becker |
 | Dancer | Tod Miller |
-| Dancer | George Ramos |
 | Dancer | Glen McClaskey |
 | Dancer | Gordon Weiss |
 | Dancer | Jerry Yoder |
 | Dancer | Julie Pars |
 | Dancer | Kathleen Robey |
-| Dancer | Ross Miles |
 | Dancer | Sal Pernice |
 | Dancer; Jester | Andy Hostettler |
 | Dancer; Louis | Daniel Joel |
@@ -947,25 +875,17 @@ No pre-Broadway engagement recorded.
 | First Soldier; One of the Citizen, Soldier, Peasant and Hostile Trios; Singer; Third English Captain | Kenneth Bridges |
 | General George de La Tremouille | Louis Zorich |
 | Henry V; One of the Citizen, Soldier, Peasant and Hostile Trios; Second Soldier; Singer | Brad Tyrrell |
-| Herald | Hal Norman |
 | Isabella of Bavaria | Grace Keagy |
-| Jester | Andy Hostettler |
 | Jester; Jester | Gordon Joseph Weiss |
 | Joan of Arc | Ann Reinking |
 | Louis | Dan Joel |
 | Marie; Singer | Nancy Killmer |
 | Minguet | Richard B Shull |
 | One of the Citizen, Soldier, Peasant and Hostile Trios; Pope; Singer | Ed Becker |
-| Phillip of Burgundy | Charles Rule |
-| Queen Kate | Rhoda Butler |
 | Queen Kate; Singer | Rhoda Butler |
-| Servant | Cam Lorendo |
 | Servant | Pat Swayze |
 | Singer | Jane Ann Sargia |
-| Singer | Nancy Killmer |
 | Singer; Yolande | Peggy Cooper |
-| Third English Captain | Kenneth Bridges |
-| Yolande | Peggy Cooper |
 
 Roles are alphabetical; the source does not preserve billing order.
 

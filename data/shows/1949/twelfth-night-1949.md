@@ -86,13 +86,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Sailor"
-      performer: "Paul Menard"
-      person_id: "87840"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Sir Andrew Aguecheek"
       performer: "Philip Tonge"
       person_id: "89862"
@@ -121,13 +114,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Sea Captain"
-      performer: "Tom Emlyn Williams"
-      person_id: "105377"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Fabian"
       performer: "Truman Smith"
       person_id: "106275"
@@ -145,13 +131,6 @@ people:
     - character: "Sebastian"
       performer: "William Bromfield"
       person_id: "110303"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Officer"
-      performer: "Winston Ross"
-      person_id: "112046"
       billing: null
       start: null
       end: null
@@ -384,14 +363,11 @@ No pre-Broadway engagement recorded.
 | Lady in Olivia's house | Sally Chamberlain |
 | Malvolio | Arnold Moss |
 | Maria | Ruth Enders |
-| Officer | Winston Ross |
 | Officer; Sailor | Paul Menard |
 | Officer; Valentine | Winston Ross |
 | Olivia | Nina Foch |
 | Orsino | Henry Brandon |
 | Priest; Sea Captain | Tom Emlyn Williams |
-| Sailor | Paul Menard |
-| Sea Captain | Tom Emlyn Williams |
 | Sebastian | William Bromfield |
 | Sir Andrew Aguecheek | Philip Tonge |
 | Sir Toby Belch | Carl Benton Reid |

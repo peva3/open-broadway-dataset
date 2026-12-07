@@ -143,13 +143,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Wanda Brill"
-      performer: "Ethel Merman"
-      person_id: "32134"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Performer (Humpty Dumpty)"
       performer: "Evangeline Raleigh"
       person_id: "32743"
@@ -241,20 +234,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Duke Stanley"
-      performer: "Jack Haley"
-      person_id: "50298"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Kenneth Raleigh"
-      performer: "Jack Whiting"
-      person_id: "50748"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Dancer"
       performer: "James Ardell"
       person_id: "51161"
@@ -276,13 +255,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Runner (Eadie)"
-      performer: "John Fleming"
-      person_id: "57460"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Connolly (Blackmail)"
       performer: "John Grant"
       person_id: "57582"
@@ -300,20 +272,6 @@ people:
     - character: "Dancer"
       performer: "Julia Pirie"
       person_id: "61012"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Maid"
-      performer: "Julie Jenner"
-      person_id: "61198"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Toni Ray"
-      performer: "June Knight"
-      person_id: "61449"
       billing: null
       start: null
       end: null
@@ -388,23 +346,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Consuelo Raleigh"
-      performer: "Mitzi Mayfair"
-      person_id: "81237"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Member of the Ritz Quartet"
       performer: "Neil Evans"
       person_id: "84119"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Jeeves"
-      performer: "Oscar Ragland"
-      person_id: "86261"
       billing: null
       start: null
       end: null
@@ -440,13 +384,6 @@ people:
     - character: "Actress"
       performer: "Sara Jane"
       person_id: "98629"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Trapper"
-      performer: "Sid Silvers"
-      person_id: "100044"
       billing: null
       start: null
       end: null
@@ -878,7 +815,6 @@ No pre-Broadway engagement recorded.
 | Butler | George Pauncefort |
 | Connolly (Blackmail) | John Grant |
 | Connolly; First Mate; Actor | John Grant |
-| Consuelo Raleigh | Mitzi Mayfair |
 | Consuelo Raleigh; Indian Girl | Mitzi Mayfair |
 | Dancer | Blanche Poston |
 | Dancer | Clark Leston |
@@ -912,14 +848,10 @@ No pre-Broadway engagement recorded.
 | Dancer | Paula King |
 | Dancer | Adelaide Raleigh |
 | Daniel Boone; Kenneth Raleigh; Ronald | Jack Whiting |
-| Duke Stanley | Jack Haley |
 | Duke Stanley; General Duquesne | Jack Haley |
-| Jeeves | Oscar Ragland |
 | Jeeves; Preacher; Actor | Oscar Ragland |
-| Kenneth Raleigh | Jack Whiting |
 | Lora; The Queen; Wanda Brill | Ethel Merman |
 | Louie Webb; Trapper | Sid Silvers |
-| Maid | Julie Jenner |
 | Maid; Dancer | Julie Jenner |
 | Member of The Admirals | Jack Armstrong |
 | Member of the Ritz Quartet | William Stamm |
@@ -938,15 +870,11 @@ No pre-Broadway engagement recorded.
 | Ritz Quartet | Edward Delridge |
 | Ritz Quartet | Neil Evans |
 | Runner | John Fleming |
-| Runner (Eadie) | John Fleming |
 | The Admirals | Tommy Ladd |
 | The Admirals | Budd Kehlner |
 | The Admirals | Jack Armstrong |
 | The Admirals | Paul Pegue |
-| Toni Ray | June Knight |
-| Trapper | Sid Silvers |
 | Unnamed role | Royal Beal |
-| Wanda Brill | Ethel Merman |
 
 Roles are alphabetical; the source does not preserve billing order.
 

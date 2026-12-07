@@ -31,23 +31,9 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Dancer"
-      performer: "Albert Popwell"
-      person_id: "2198"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "MacHeath"
       performer: "Alfred Drake"
       person_id: "2918"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dancer"
-      performer: "Archie Savage"
-      person_id: "6482"
       billing: null
       start: null
       end: null
@@ -66,20 +52,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Baby Mildred"
-      performer: "Claire Hale"
-      person_id: "18354"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dancer"
-      performer: "Doris Goodwin"
-      person_id: "24684"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Mrs. Peachum"
       performer: "Dorothy Johnson"
       person_id: "25174"
@@ -94,44 +66,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Bessie Buns"
-      performer: "Elmira Jones Bey"
-      person_id: "30174"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dancer"
-      performer: "Enid Williams"
-      person_id: "31048"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Member of Mac's Gang"
-      performer: "Gordon Nelson"
-      person_id: "41329"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Policeman"
-      performer: "Herbert Ross"
-      person_id: "46704"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Customer"
       performer: "Hy Anzell"
       person_id: "47826"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Highbinder"
-      performer: "Jack Bittner"
-      person_id: "50085"
       billing: null
       start: null
       end: null
@@ -143,13 +80,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Dolly Trull"
-      performer: "Lavina Nielson"
-      person_id: "65226"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Betty Doxy"
       performer: "Leonne Hall"
       person_id: "66512"
@@ -157,37 +87,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Member of Mac's Gang"
-      performer: "Lewis Charles"
-      person_id: "67005"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dancer"
-      performer: "Lucas Hoving"
-      person_id: "69740"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Trixy Turner"
-      performer: "Malka Farber"
-      person_id: "71806"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "The Cocoa Girl"
       performer: "Marie Bryant"
       person_id: "73366"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Lead Dancer"
-      performer: "Marjorie Belle"
-      person_id: "74320"
       billing: null
       start: null
       end: null
@@ -206,27 +108,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "The Eye"
-      performer: "Pan Theodore"
-      person_id: "86701"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Lead Dancer"
-      performer: "Paul Godkin"
-      person_id: "87643"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Member of Mac's Gang"
-      performer: "Perry Bruskin"
-      person_id: "88929"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Chief Lockit"
       performer: "Rollin Smith"
       person_id: "95549"
@@ -234,37 +115,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Annie Coaxer"
-      performer: "Royce Wallace"
-      person_id: "96679"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Member of Mac's Gang"
-      performer: "Stanley Carlson"
-      person_id: "100851"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "The Other Eye"
-      performer: "Thomas Gomez"
-      person_id: "104488"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Tawdry Audrey"
       performer: "Tommie Moore"
       person_id: "105705"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "The Horn"
-      performer: "William Dillard"
-      person_id: "110499"
       billing: null
       start: null
       end: null
@@ -674,12 +527,9 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | A Drunk; Member of Mac's Gang | Lewis Charles |
-| Annie Coaxer | Royce Wallace |
 | Annie Coaxer; Dancer | Royce Wallace |
-| Baby Mildred | Claire Hale |
 | Baby Mildred; Dancer | Claire Hale |
 | Bartender; Dancer; Policeman | Herbert Ross |
-| Bessie Buns | Elmira Jones Bey |
 | Bessie Buns; Dancer | Elmira Jones Bey |
 | Betty Doxy | Leonne Hall |
 | Black Marketeer; Customer; Member of Mac's Gang; O'Heister | Gordon Nelson |
@@ -688,11 +538,6 @@ No pre-Broadway engagement recorded.
 | Chief Lockit | Rollin Smith |
 | Cop; Dancer; Gunsel | Archie Savage |
 | Customer | Hy Anzell |
-| Dancer | Albert Popwell |
-| Dancer | Doris Goodwin |
-| Dancer | Enid Williams |
-| Dancer | Archie Savage |
-| Dancer | Lucas Hoving |
 | Dancer; Dolly Trull | Lavina Nielson |
 | Dancer; Flora | Enid Williams |
 | Dancer; Mrs. Trapes | Doris Goodwin |
@@ -701,35 +546,22 @@ No pre-Broadway engagement recorded.
 | Dancer; The Other Eye; The Pursued | Thomas Gomez |
 | Dancer; Trixy Turner | Malka Farber |
 | Dolly Trull | Lavina Nielsen |
-| Dolly Trull | Lavina Nielson |
 | Fingersmith; Member of Mac's Gang | Stanley Carlson |
 | Hamilton Peachum | Zero Mostel |
-| Highbinder | Jack Bittner |
 | Highbinder; Member of Mac's Gang | Jack Bittner |
 | Jenny | Bernice Parks |
-| Lead Dancer | Marjorie Belle |
-| Lead Dancer | Paul Godkin |
 | Lead Dancer; The Boy; Wire Boy | Paul Godkin |
 | Lead Dancer; The Girl; The Lookout | Marjorie Belle |
 | Lucy Lockit | Mildred Joanne Smith |
 | MacHeath | Alfred Drake |
-| Member of Mac's Gang | Stanley Carlson |
-| Member of Mac's Gang | Gordon Nelson |
-| Member of Mac's Gang | Lewis Charles |
-| Member of Mac's Gang | Perry Bruskin |
 | Member of Mac's Gang; Mooch; The Foot | Perry Bruskin |
 | Member of Mac's Gang; The Horn | William Dillard |
 | Minute Lou | Nina Korda |
 | Mrs. Peachum | Dorothy Johnson |
-| Policeman | Herbert Ross |
 | Polly Peachum | Jet MacDonald |
 | Tawdry Audrey | Tommie Moore |
 | The Caser | Douglas Henderson |
 | The Cocoa Girl | Marie Bryant |
-| The Eye | Pan Theodore |
-| The Horn | William Dillard |
-| The Other Eye | Thomas Gomez |
-| Trixy Turner | Malka Farber |
 
 Roles are alphabetical; the source does not preserve billing order.
 

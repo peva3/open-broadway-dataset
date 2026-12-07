@@ -44,13 +44,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Second Sentinel"
-      performer: "George Cooper"
-      person_id: "38541"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Mr. Dangle"
       performer: "George Relph"
       person_id: "39306"
@@ -89,13 +82,6 @@ people:
     - character: "Confidant"
       performer: "Joyce Redman"
       person_id: "60549"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Master of the Horse"
-      performer: "Kenneth Edwards"
-      person_id: "63332"
       billing: null
       start: null
       end: null
@@ -166,13 +152,6 @@ people:
     - character: "Lord Burleigh"
       performer: "Ralph Richardson"
       person_id: "91161"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "First Bank"
-      performer: "Robin Lloyd"
-      person_id: "95152"
       billing: null
       start: null
       end: null
@@ -398,14 +377,12 @@ No pre-Broadway engagement recorded.
 | Beefeater | William Monk |
 | Confidant | Joyce Redman |
 | Earl of Leicester | Michael Raghan |
-| First Bank | Robin Lloyd |
 | First Bank; Servant | Robin Lloyd |
 | First Niece | Diana Maddox |
 | First Scene Shifter | William Squire |
 | First Sentinel | Frank Duncan |
 | Governor | Nicholas Hannen |
 | Lord Burleigh | Ralph Richardson |
-| Master of the Horse | Kenneth Edwards |
 | Master of the Horse; Thames | Kenneth Edwards |
 | Mr. Dangle | George Relph |
 | Mr. Puff | Laurence Olivier |
@@ -415,7 +392,6 @@ No pre-Broadway engagement recorded.
 | Second Bank | Joseph James |
 | Second Niece | Jane Wenham |
 | Second Scene Shifter | Max Brent |
-| Second Sentinel | George Cooper |
 | Sir Christopher Hatton | George Rose |
 | Sir Fretful Plagiary | Miles Malleson |
 | Sir Walter Raleigh | Michael Warre |

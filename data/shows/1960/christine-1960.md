@@ -51,13 +51,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Singer"
-      performer: "Arthur Tookoyan"
-      person_id: "7351"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Rajendra"
       performer: "Augie Rios"
       person_id: "7663"
@@ -152,13 +145,6 @@ people:
     - character: "Dancer"
       performer: "Joe Rocco"
       person_id: "56492"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Singer"
-      performer: "John Anania"
-      person_id: "56773"
       billing: null
       start: null
       end: null
@@ -292,13 +278,6 @@ people:
     - character: "Krishna"
       performer: "Steve Curry"
       person_id: "101506"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Singer"
-      performer: "Tony Gardell"
-      person_id: "105890"
       billing: null
       start: null
       end: null
@@ -879,11 +858,8 @@ No pre-Broadway engagement recorded.
 | Servant to Dr. Singh; Singing Ensemble | Arthur Tookoyan |
 | Servant to Dr. Singh; Singing Ensemble; The Priest | John Anania |
 | Servant to Mohan Roy; Singing Ensemble | Nicholas Bianchi |
-| Singer | Tony Gardell |
 | Singer | Jen Nelson |
-| Singer | John Anania |
 | Singer | Marceline Dacker |
-| Singer | Arthur Tookoyan |
 | Singer | Bea Barren |
 | Singer, Townspeople, Hindus, Muslims, vendors, beggars | Diana Corto |
 | Singer, Townspeople, Hindus, Muslims, vendors, beggars | Joseph Crawford |

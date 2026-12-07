@@ -170,13 +170,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Second Policeman of the Beyond"
-      performer: "Tonio Selwart"
-      person_id: "105827"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ficzur"
       performer: "Walter Beck"
       person_id: "108930"
@@ -369,7 +362,6 @@ No pre-Broadway engagement recorded.
 | Mrs. Muskat | Beatrice Terry |
 | Mrs. Muskat | "ii" Beatrice Terry |
 | Second Mounted Policeman; Second Policeman of the Beyond | Tonio Selwart |
-| Second Policeman of the Beyond | Tonio Selwart |
 | Servant Girl | Margaret Love |
 | Suburban Policeman | Joseph Kramm |
 | The Carpenter | Donald Cameron |

@@ -37,20 +37,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Alec"
-      performer: "Clement Wilenchick"
-      person_id: "18975"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Reuben"
-      performer: "Clifford Odetts"
-      person_id: "19102"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Virginia Buchanan"
       performer: "Dorothy Patten"
       person_id: "25320"
@@ -75,20 +61,6 @@ people:
     - character: "Will Connelly"
       performer: "Franchot Tone"
       person_id: "34934"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Serenader"
-      performer: "Friendly Ford"
-      person_id: "37185"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Tyler"
-      performer: "Gerrit Kraber"
-      person_id: "40092"
       billing: null
       start: null
       end: null
@@ -150,13 +122,6 @@ people:
       end: null
       note: null
     - character: "Serenader"
-      performer: "Philip Robinson"
-      person_id: "89828"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Serenader"
       performer: "Phoebe Brand"
       person_id: "89957"
       billing: null
@@ -201,20 +166,6 @@ people:
     - character: "Serenader"
       performer: "Virginia Farmer"
       person_id: "107866"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Charlie"
-      performer: "Walter Coy"
-      person_id: "108994"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Jodie"
-      performer: "William Challee"
-      person_id: "110375"
       billing: null
       start: null
       end: null
@@ -438,12 +389,10 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| Alec | Clement Wilenchick |
 | Alec; Serenader | Clement Wilenchick |
 | Alf; Serenader | Robert Lewis |
 | Big Sis | Fanny De Knight |
 | Big Sue | Rose McClendon |
-| Charlie | Walter Coy |
 | Charlie; Serenader | Walter Coy |
 | Duffy | J Edward Bromberg |
 | Duffy | JE Bromberg |
@@ -453,25 +402,20 @@ No pre-Broadway engagement recorded.
 | Henry | Herbert Ratner |
 | Isaac; Serenader | Friendly Ford |
 | Jesse Tate | Art Smith |
-| Jodie | William Challee |
 | Jodie; Serenader | William Challee |
 | Mrs. Connelly | Mary Morris |
 | Patsy Tate | Margaret Barker |
 | Ransom; Serenader | Philip Robinson |
 | Reuben | Clifford Odets |
-| Reuben | Clifford Odetts |
 | Reuben; Serenader | Clifford Odetts |
 | Robert Connelly | Morris Carnovsky |
 | Serenader | Sylvia Feningston |
 | Serenader | Virginia Farmer |
-| Serenader | Friendly Ford |
 | Serenader | Gertrude Maynard |
 | Serenader | Lewis Leverett |
 | Serenader | Paula Miller |
-| Serenader | Philip Robinson |
 | Serenader | Phoebe Brand |
 | Serenader | Robert Lewis |
-| Tyler | Gerrit Kraber |
 | Tyler; Serenader | Gerrit Kraber |
 | Virginia Buchanan | Dorothy Patten |
 | Will Connelly | Franchot Tone |

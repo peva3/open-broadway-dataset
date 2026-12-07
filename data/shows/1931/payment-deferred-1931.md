@@ -86,13 +86,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Hammond"
-      performer: "S Victor Stanley"
-      person_id: "97685"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Harry Gentle"
       performer: "Stanley Harrison"
       person_id: "100888"
@@ -244,7 +237,6 @@ No pre-Broadway engagement recorded.
 | Annie Marble | Cicely Oates |
 | Bert Bricketts | Malcolm Soltan |
 | Doctor Atkinson | Lionel Pape |
-| Hammond | S Victor Stanley |
 | Hammond; Charlie Hammond | S Victor Stanley |
 | Harry Gentle | Stanley Harrison |
 | Jim Medland | Paul Longuet |

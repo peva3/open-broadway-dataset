@@ -72,13 +72,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Franklin Crawford"
-      performer: "Leonard Penn"
-      person_id: "66433"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Joyce Struthers"
       performer: "Merna Pace"
       person_id: "78280"
@@ -287,7 +280,6 @@ No pre-Broadway engagement recorded.
 | Chester Norton | Philip Ober |
 | Chester NortonBud | Philip Ober |
 | Clyde Pelton | Don Shelton |
-| Franklin Crawford | Leonard Penn |
 | Franklin Crawford; Gilbert Gordonplayed by Franklin Crawford in the film Drifting Lady | Leonard Penn |
 | Gene Tuttle | Otto Hulett |
 | Gladys Kelcey | Florence Robinson |

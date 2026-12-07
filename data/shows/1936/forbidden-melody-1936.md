@@ -100,13 +100,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "A Girl"
-      performer: "Dolores Flanders"
-      person_id: "23801"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Lady of the Ensemble"
       performer: "Dorothy Forsythe"
       person_id: "25083"
@@ -128,30 +121,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Capt. Fedovitch"
-      performer: "Gladstone Waldrip"
-      person_id: "40704"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Gentleman of the Ensemble"
-      performer: "Harry Raine"
-      person_id: "44332"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Dancer"
       performer: "Helen Gray"
       person_id: "45232"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Gentleman of the Ensemble"
-      performer: "Herman Williams"
-      person_id: "46856"
       billing: null
       start: null
       end: null
@@ -226,13 +198,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "A Streetwalker"
-      performer: "Marie Louise Quevli"
-      person_id: "73583"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Lady of the Ensemble"
       performer: "Mildred Newton"
       person_id: "79841"
@@ -243,13 +208,6 @@ people:
     - character: "Gentleman of the Ensemble"
       performer: "Mitchell Cowan"
       person_id: "81188"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Another Girl"
-      performer: "Muriel Murth"
-      person_id: "82972"
       billing: null
       start: null
       end: null
@@ -285,13 +243,6 @@ people:
     - character: "Mme. Geza"
       performer: "Ruth Weston"
       person_id: "97481"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Gentleman of the Ensemble"
-      performer: "Tomes Chapman"
-      person_id: "105697"
       billing: null
       start: null
       end: null
@@ -563,31 +514,24 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| A Girl | Dolores Flanders |
 | A Girl; Lady of the Ensemble | Dolores Flanders |
 | A Policeman | Richard Tolk |
-| A Streetwalker | Marie Louise Quevli |
 | A Streetwalker; Lady of the Ensemble | Marie Louise Quevli |
 | A Waiter; Gentleman of the Ensemble | Herman Williams |
 | Alexis Constantine | Charles Bryant |
-| Another Girl | Muriel Murth |
 | Another Girl | Muriel Muth |
 | Another Girl; Lady of the Ensemble | Muriel Murth |
 | Butler; Gentleman of the Ensemble | Tomes Chapman |
-| Capt. Fedovitch | Gladstone Waldrip |
 | Capt. Fedovitch; Gentleman of the Ensemble | Gladstone Waldrip |
 | Col. Geza | Arthur Vinton |
 | Dancer | Helen Gray |
 | Doma | Joseph Greenwald |
 | Elene Constantine | Ruby Mercer |
 | Frederic; Gentleman of the Ensemble | Harry Raine |
-| Gentleman of the Ensemble | Tomes Chapman |
 | Gentleman of the Ensemble | William Dunn |
 | Gentleman of the Ensemble | Bruce Barclay |
 | Gentleman of the Ensemble | Alexander Ancharoff |
 | Gentleman of the Ensemble | George Magis |
-| Gentleman of the Ensemble | Harry Raine |
-| Gentleman of the Ensemble | Herman Williams |
 | Gentleman of the Ensemble | Jack Leslie |
 | Gentleman of the Ensemble | Jerry O'Rourke |
 | Gentleman of the Ensemble | Mitchell Cowan |

@@ -58,13 +58,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Countess Perrier"
-      performer: "Anna May Denehy"
-      person_id: "5636"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Max Grunewald"
       performer: "Archie Leach"
       person_id: "6476"
@@ -117,13 +110,6 @@ people:
     - character: "Leo"
       performer: "Charles Chesney"
       person_id: "16079"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Charles Townshend"
-      person_id: "17060"
       billing: null
       start: null
       end: null
@@ -261,13 +247,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Baroness Metelier"
-      performer: "Georgia Gwynne"
-      person_id: "39721"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Mathilda Grunewald"
       performer: "Gladys Baxter"
       person_id: "40719"
@@ -278,13 +257,6 @@ people:
     - character: "Ensemble"
       performer: "Glib Chandro"
       person_id: "41013"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Gretchen Wilson"
-      person_id: "42088"
       billing: null
       start: null
       end: null
@@ -360,13 +332,6 @@ people:
       end: null
       note: null
     - character: "Ensemble"
-      performer: "Julia Barker"
-      person_id: "60904"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
       performer: "Kathryn Krech"
       person_id: "62644"
       billing: null
@@ -401,13 +366,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Madame De Esplanade"
-      performer: "Mabel Ellis"
-      person_id: "70983"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble"
       performer: "Madeline Clancy"
       person_id: "71300"
@@ -415,23 +373,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Lady Buttonshire"
-      performer: "Marian Alden"
-      person_id: "73178"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble"
       performer: "Marie Valdez"
       person_id: "73731"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Marion Gillon"
-      person_id: "74064"
       billing: null
       start: null
       end: null
@@ -465,22 +409,8 @@ people:
       end: null
       note: null
     - character: "Ensemble"
-      performer: "Peggy Udell"
-      person_id: "88710"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
       performer: "Ramy Varnell"
       person_id: "91271"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Second Flunkey"
-      performer: "Ray Wright"
-      person_id: "91653"
       billing: null
       start: null
       end: null
@@ -488,27 +418,6 @@ people:
     - character: "Ensemble"
       performer: "Reed McClelland"
       person_id: "91952"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Robert Burk"
-      person_id: "93821"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Robert E Smith"
-      person_id: "94034"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Footman at Grunewald's"
-      performer: "Robert Irving"
-      person_id: "94283"
       billing: null
       start: null
       end: null
@@ -523,13 +432,6 @@ people:
     - character: "Ensemble"
       performer: "Roland Guerard"
       person_id: "95499"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Rosalind Wishon"
-      person_id: "95992"
       billing: null
       start: null
       end: null
@@ -579,13 +481,6 @@ people:
     - character: "Ensemble"
       performer: "Val Sholar"
       person_id: "106538"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Princess Fleur De Lys"
-      performer: "Virginia Bethel"
-      person_id: "107798"
       billing: null
       start: null
       end: null
@@ -924,13 +819,11 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | A Keeper | Arthur Wood |
 | Alfred | M Varrelle |
-| Baroness Metelier | Georgia Gwynne |
 | Baroness Metelier; Ensemble | Georgia Gwynne |
 | Baroness Von Pogenhardt; Ensemble | Julia Barker |
 | Blatz | Solly Ward |
 | Bochmeister | Hal Forde |
 | Countess Malakoff; Ensemble | Peggy Udell |
-| Countess Perrier | Anna May Denehy |
 | Countess Perrier; Ensemble | Anna May Denehy |
 | Countess Vichy | Thalie Hamilton |
 | Doctor Von Lubke | Joseph Lertora |
@@ -941,7 +834,6 @@ No pre-Broadway engagement recorded.
 | Ensemble | Zachary Karr |
 | Ensemble | Bobby Hamilton |
 | Ensemble | Catherine Gray |
-| Ensemble | Charles Townshend |
 | Ensemble | Charlotte Joslin |
 | Ensemble | Chester J Williams |
 | Ensemble | Chula Morrow |
@@ -962,7 +854,6 @@ No pre-Broadway engagement recorded.
 | Ensemble | Garda Norheim |
 | Ensemble | Alma Wertley |
 | Ensemble | Glib Chandro |
-| Ensemble | Gretchen Wilson |
 | Ensemble | Gwilym Williams |
 | Ensemble | Harold Haskin |
 | Ensemble | Irene Day |
@@ -972,7 +863,6 @@ No pre-Broadway engagement recorded.
 | Ensemble | Jeanne Kriston |
 | Ensemble | Ann Scarborough |
 | Ensemble | John Fredericks |
-| Ensemble | Julia Barker |
 | Ensemble | Kathryn Krech |
 | Ensemble | Ken J Butler |
 | Ensemble | Lawrence Elwin |
@@ -980,18 +870,13 @@ No pre-Broadway engagement recorded.
 | Ensemble | Lula Dubagio |
 | Ensemble | Madeline Clancy |
 | Ensemble | Marie Valdez |
-| Ensemble | Marion Gillon |
 | Ensemble | Marnella Ney |
 | Ensemble | Meekie Ruth |
 | Ensemble | Norma Schutt |
-| Ensemble | Peggy Udell |
 | Ensemble | Ramy Varnell |
 | Ensemble | Reed McClelland |
-| Ensemble | Robert Burk |
-| Ensemble | Robert E Smith |
 | Ensemble | Robert Turner |
 | Ensemble | Roland Guerard |
-| Ensemble | Rosalind Wishon |
 | Ensemble | Sally Ritz |
 | Ensemble; First Flunkey | Robert E Smith |
 | Ensemble; Footman at Grunewald's | Robert Irving |
@@ -1004,15 +889,12 @@ No pre-Broadway engagement recorded.
 | Ensemble; Richard Lowen | Robert Burk |
 | Ensemble; Second Flunkey | Ray Wright |
 | Ensemble; Third Flunkey | Truman Gaige |
-| Footman at Grunewald's | Robert Irving |
 | Fourth Flunkey | Charles Townsend |
 | Frau Hickenlooper | Sallie Stembler |
 | Frieda | Dorothy Kane |
 | Kathie | Mary McCoy |
-| Lady Buttonshire | Marian Alden |
 | Latzo Garbo | Bartlett Simmons |
 | Leo | Charles Chesney |
-| Madame De Esplanade | Mabel Ellis |
 | Mathilda Grunewald | Gladys Baxter |
 | Max Grunewald | Archie Leach |
 | Max Grunewald | Cary Grant |
@@ -1021,8 +903,6 @@ No pre-Broadway engagement recorded.
 | Mme. Agout | Sarah Brown |
 | Performer | Hal Ford |
 | Prince Koslofsky | Allan Rogers |
-| Princess Fleur De Lys | Virginia Bethel |
-| Second Flunkey | Ray Wright |
 | Show Girl | Bobbie Hamilton |
 | Third Flunkey | Trueman Gaige |
 

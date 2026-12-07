@@ -177,13 +177,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Unnamed role"
-      performer: "Philip Coolidge"
-      person_id: "89693"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Reverend John Hale"
       performer: "EG Marshall"
       person_id: "26277"
@@ -583,7 +576,6 @@ No pre-Broadway engagement recorded.
 | Thomas Putnam | Raymond Bramley |
 | Tituba | Jacqueline Andre |
 | Tituba | Jacqueline Ghant Andre |
-| Unnamed role | Philip Coolidge |
 
 Roles are alphabetical; the source does not preserve billing order.
 

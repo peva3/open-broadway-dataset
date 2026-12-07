@@ -52,23 +52,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Prudence Cumming"
-      performer: "Barbara Remington"
-      person_id: "8361"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Singing Ensemble"
       performer: "Bennett Hill"
       person_id: "9471"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Blackamoor"
-      performer: "Bernard Johnson"
-      person_id: "9623"
       billing: null
       start: null
       end: null
@@ -157,13 +143,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Dancing Ensemble"
-      performer: "Gerald M. Teijelo Jr."
-      person_id: "39904"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Dr. Paul Bruckner"
       performer: "Gerry Matthews"
       person_id: "40116"
@@ -188,13 +167,6 @@ people:
     - character: "Evans Bolagard"
       performer: "Hamilton Camp"
       person_id: "43008"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dolly Wainwhistle"
-      performer: "Hanne Marie Reiner"
-      person_id: "43084"
       billing: null
       start: null
       end: null
@@ -360,23 +332,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Dancing Ensemble"
-      performer: "William Reilly"
-      person_id: "111376"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Singing Ensemble"
       performer: "Zona Kennedy"
       person_id: "112634"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Daisy Gamble; Melinda"
-      performer: "Barbara Harris"
-      person_id: "8245"
       billing: null
       start: null
       end: null
@@ -987,15 +945,11 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| Blackamoor | Bernard Johnson |
 | Blackamoor; Dancing Ensemble | Bernard Johnson |
 | Daisy Gamble/Melinda | Barbara Harris |
-| Daisy Gamble; Melinda | Barbara Harris |
 | Dancing Ensemble | Sterling Clark |
 | Dancing Ensemble | Bettye Jenkins |
-| Dancing Ensemble | William Reilly |
 | Dancing Ensemble | Charlene Mehl |
-| Dancing Ensemble | Gerald M. Teijelo Jr. |
 | Dancing Ensemble | Kasimir Kokich |
 | Dancing Ensemble | Kazimir Kokic |
 | Dancing Ensemble | Leslie Franzos |
@@ -1008,7 +962,6 @@ No pre-Broadway engagement recorded.
 | Dancing Ensemble | Rita Agnese |
 | Dancing Ensemble | Ronald B Stratton |
 | Dancing Ensemble | Ronald Bennett Stratton |
-| Dolly Wainwhistle | Hanne Marie Reiner |
 | Dolly Wainwhistle; Dancing Ensemble | Hanne Marie Reiner |
 | Dr. Conrad Bruckner | Michael Lewis |
 | Dr. Mark Bruckner | Hal Linden |
@@ -1024,7 +977,6 @@ No pre-Broadway engagement recorded.
 | Mrs. Hatch | Evelyn Page |
 | Mrs. Welles | Blanche Collins |
 | Muriel Bunson; Dancing Ensemble | Barbara Monte Britton |
-| Prudence Cumming | Barbara Remington |
 | Prudence Cumming; Dancing Ensemble | Barbara Remington |
 | Samuel Welles | Gordon Dilworth |
 | Singing Ensemble | Stokey Gray |

@@ -226,13 +226,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Performer"
-      performer: "Dorothy Wegman"
-      person_id: "25479"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble"
       performer: "Douglas Stead"
       person_id: "25749"
@@ -271,13 +264,6 @@ people:
     - character: "Ensemble"
       performer: "Elsie Behrens"
       person_id: "30298"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Ethelind Terry"
-      person_id: "32248"
       billing: null
       start: null
       end: null
@@ -324,13 +310,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Performer"
-      performer: "Fred Dalton"
-      person_id: "36367"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble"
       performer: "Gabriel Herrera"
       person_id: "37438"
@@ -355,13 +334,6 @@ people:
     - character: "Ensemble"
       performer: "George Butler"
       person_id: "38449"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Raquel"
-      performer: "Gladys Glad"
-      person_id: "40780"
       billing: null
       start: null
       end: null
@@ -521,13 +493,6 @@ people:
       end: null
       note: null
     - character: "Ensemble"
-      performer: "Kay English"
-      person_id: "62831"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
       performer: "Lavergne Lambert"
       person_id: "65221"
       billing: null
@@ -618,13 +583,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Performer"
-      performer: "Marion Benda"
-      person_id: "73966"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble"
       performer: "Marion Strasmick"
       person_id: "74213"
@@ -702,13 +660,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Margarita"
-      performer: "Myrna Darby"
-      person_id: "83148"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble"
       performer: "Naomi Johnson"
       person_id: "83672"
@@ -761,13 +712,6 @@ people:
     - character: "Escamillo"
       performer: "Pedro Rubin"
       person_id: "88440"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Peggy Blake"
-      person_id: "88489"
       billing: null
       start: null
       end: null
@@ -835,13 +779,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Performer"
-      performer: "Robert Woolsey"
-      person_id: "95015"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble"
       performer: "Rosemary Ryder"
       person_id: "96304"
@@ -880,13 +817,6 @@ people:
     - character: "Ensemble"
       performer: "Victor Bragamonte"
       person_id: "107138"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Vincent Serrano"
-      person_id: "107468"
       billing: null
       start: null
       end: null
@@ -1323,7 +1253,6 @@ No pre-Broadway engagement recorded.
 | Ensemble | Jose Betancourt |
 | Ensemble | Joseph Rogers |
 | Ensemble | Josephine Hayes |
-| Ensemble | Kay English |
 | Ensemble | Antonio Arreola |
 | Ensemble | Lavergne Lambert |
 | Ensemble | Leo Nash |
@@ -1378,18 +1307,9 @@ No pre-Broadway engagement recorded.
 | Juanita; Ensemble | Dorothy Wegman |
 | Katie Bean | Noel Francis |
 | Lolita | Peggy Blake |
-| Margarita | Myrna Darby |
 | Margarita; Ensemble | Myrna Darby |
 | Montezuma's Daughter | Katherine Burke |
-| Performer | Vincent Serrano |
-| Performer | Dorothy Wegman |
-| Performer | Ethelind Terry |
-| Performer | Fred Dalton |
 | Performer | George Baxter |
-| Performer | Marion Benda |
-| Performer | Peggy Blake |
-| Performer | Robert Woolsey |
-| Raquel | Gladys Glad |
 | Raquel; Ensemble | Gladys Glad |
 | Reporter | Al Clair |
 | Rio Rita | Ethelind Terry |

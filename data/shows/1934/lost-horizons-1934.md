@@ -72,23 +72,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Dudley"
-      performer: "Clarence Rock"
-      person_id: "18648"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Diane Reynolds"
       performer: "Cynthia Rogers"
       person_id: "20232"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Mr. Flusser"
-      performer: "Edwin Hodge"
-      person_id: "28504"
       billing: null
       start: null
       end: null
@@ -107,13 +93,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "First Stagehand"
-      performer: "Fred Sutton"
-      person_id: "36659"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Gary Farwell"
       performer: "Gage Clarke"
       person_id: "37497"
@@ -124,13 +103,6 @@ people:
     - character: "Keegan"
       performer: "Grandon Rhodes"
       person_id: "41797"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Judge Riley"
-      performer: "Harry Hanlon"
-      person_id: "44033"
       billing: null
       start: null
       end: null
@@ -170,13 +142,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Daniels"
-      performer: "Joseph Doncourt"
-      person_id: "59545"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Mrs. Condos"
       performer: "Kathleen Comegys"
       person_id: "62455"
@@ -205,23 +170,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "A Scrubwoman"
-      performer: "Mabel Paige"
-      person_id: "71070"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Oliver Reynolds"
       performer: "Oswald Yorke"
       person_id: "86304"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "A Banker"
-      performer: "Robert Conness"
-      person_id: "93904"
       billing: null
       start: null
       end: null
@@ -243,13 +194,6 @@ people:
     - character: "Edna Winters"
       performer: "Ruth Lee"
       person_id: "97272"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Sybil"
-      performer: "Sally Washington"
-      person_id: "97999"
       billing: null
       start: null
       end: null
@@ -278,13 +222,6 @@ people:
     - character: "Adam Thayer"
       performer: "Walter Gilbert"
       person_id: "109076"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "A Guide"
-      performer: "William Norton"
-      person_id: "111248"
       billing: null
       start: null
       end: null
@@ -480,12 +417,9 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| A Banker | Robert Conness |
 | A Banker; Attorney for the Defense; Second Actor | Robert Conness |
 | A Doctor | Charles Laite |
-| A Guide | William Norton |
 | A Guide; Fourth Actor | William Norton |
-| A Scrubwoman | Mabel Paige |
 | A Scrubwoman; Character Woman; First Actress | Mabel Paige |
 | A Young Man | Robert Smith |
 | A Youth | Vernon Crane |
@@ -495,28 +429,23 @@ No pre-Broadway engagement recorded.
 | An Attendant | Francesca Lenni |
 | Charles Dahlman | Lyster Chambers |
 | Clerk of the Court; Mr. Flusser | Edwin Hodge |
-| Daniels | Joseph Doncourt |
 | Daniels; Third Actor | Joseph Doncourt |
 | David Prescott | Jonathan Hole |
 | Diane Reynolds | Cynthia Rogers |
 | Dobbs | Alf Helton |
-| Dudley | Clarence Rock |
 | Dudley; Second Stagehand | Clarence Rock |
 | Eddie Lewis | Forrest Orr |
 | Edna Winters | Ruth Lee |
 | Elsie Marshall | Betty Lancaster |
 | Fifth Actor; Judge Riley | Harry Hanlon |
 | First Actor | Burton McEvilly |
-| First Stagehand | Fred Sutton |
 | Gary Farwell | Gage Clarke |
 | Guide-in-Charge | Thomas Louden |
 | Janet Evans | Jane Wyatt |
-| Judge Riley | Harry Hanlon |
 | Keegan | Grandon Rhodes |
 | Maid | Ruth Carl |
 | Maude Trevor | Irene Shirley |
 | Miss Smith | Brenda Dahlen |
-| Mr. Flusser | Edwin Hodge |
 | Mrs. Condos | Kathleen Comegys |
 | Oliver Reynolds | Oswald Yorke |
 | Paul Duttine | John Gallaudet |
@@ -524,7 +453,6 @@ No pre-Broadway engagement recorded.
 | Rita Rogers | Kathryn Givney |
 | Robert Potter | Lex Lindsay |
 | Second Actress; Sybil | Sally Washington |
-| Sybil | Sally Washington |
 | Wormser | Wallace Widdecombe |
 
 Roles are alphabetical; the source does not preserve billing order.

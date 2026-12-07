@@ -37,13 +37,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Jacob P. Adler"
-      performer: "Boris Auerbach"
-      person_id: "12476"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Keni Lipzin"
       performer: "Celia Pearson"
       person_id: "15729"
@@ -58,23 +51,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Achashverosh"
-      performer: "David Lubritzky"
-      person_id: "22011"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Mrs. Picon"
       performer: "Dora Weissman"
       person_id: "24556"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Vaizuso"
-      performer: "Esta Saltzman"
-      person_id: "31728"
       billing: null
       start: null
       end: null
@@ -86,30 +65,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "David Kessler"
-      performer: "Izidor Casher"
-      person_id: "49207"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Mr. Kay"
       performer: "Jacob Kalich"
       person_id: "50880"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Vaschti"
-      performer: "Jennie Casher"
-      person_id: "54446"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Misha"
-      performer: "Leon Gold"
-      person_id: "66213"
       billing: null
       start: null
       end: null
@@ -149,13 +107,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "A Comedian"
-      performer: "Sam Kasten"
-      person_id: "98120"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Refugee Child"
       performer: "Sam Milman"
       person_id: "98162"
@@ -166,13 +117,6 @@ people:
     - character: "Romanian Policeman"
       performer: "Samuel Mlanock"
       person_id: "98392"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Bessie Thomashefsky"
-      performer: "Tillie Rabinowitz"
-      person_id: "104914"
       billing: null
       start: null
       end: null
@@ -389,20 +333,14 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| A Comedian | Sam Kasten |
 | A Comedian; Sigmund Mogilesco | Sam Kasten |
-| Achashverosh | David Lubritzky |
 | Achashverosh; Zalmyn | David Lubritzky |
-| Bessie Thomashefsky | Tillie Rabinowitz |
 | Bessie Thomashefsky; Zelda | Tillie Rabinowitz |
 | Boris Thomashefsky | Michael Welinski |
 | Chayeh-Sura | Rebecca Weintraub |
-| David Kessler | Izidor Casher |
 | David Kessler; Ziggie | Izidor Casher |
 | Getzel; Jacob P. Adler; Romanian Student | Boris Auerbach |
-| Jacob P. Adler | Boris Auerbach |
 | Keni Lipzin | Celia Pearson |
-| Misha | Leon Gold |
 | Misha; Theater | Leon Gold |
 | Molly | Molly Picon |
 | Mr. Kay | Jacob Kalich |
@@ -416,8 +354,6 @@ No pre-Broadway engagement recorded.
 | Rosalia | Anna Appel |
 | Schlome | Charles Cohan |
 | Sylvia; Vaizuso | Esta Saltzman |
-| Vaizuso | Esta Saltzman |
-| Vaschti | Jennie Casher |
 
 Roles are alphabetical; the source does not preserve billing order.
 

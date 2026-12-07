@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Oberon"
-      performer: "Alan Howard"
-      person_id: "1843"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Snug"
       performer: "Barry Stanton"
       person_id: "8595"
@@ -79,13 +72,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Puck"
-      performer: "John Kane"
-      person_id: "57858"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Mustardseed"
       performer: "John York"
       person_id: "58875"
@@ -107,13 +93,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Egeus"
-      performer: "Philip Locke"
-      person_id: "89776"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Robin Starveling"
       performer: "Phillip Manikum"
       person_id: "89921"
@@ -131,13 +110,6 @@ people:
     - character: "Ensemble"
       performer: "Robin Weatherall"
       person_id: "95191"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Titania"
-      performer: "Sara Kestelman"
-      person_id: "98637"
       billing: null
       start: null
       end: null
@@ -514,7 +486,6 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Cobweb | Hugh Keays Byrne |
 | Demetrius | Ben Kingsley |
-| Egeus | Philip Locke |
 | Egeus; Peter Quince | Philip Locke |
 | Ensemble | Tony McVey |
 | Ensemble | Martin Best |
@@ -527,14 +498,11 @@ No pre-Broadway engagement recorded.
 | Moth | Ralph Cotterill |
 | Mustardseed | John York |
 | Nick Bottom | David Waller |
-| Oberon | Alan Howard |
 | Oberon; Theseus | Alan Howard |
 | Peaseblossom | Celia Quicke |
 | Philostrate; Puck | John Kane |
-| Puck | John Kane |
 | Robin Starveling | Phillip Manikum |
 | Snug | Barry Stanton |
-| Titania | Sara Kestelman |
 | Tom Snout | Patrick Stewart |
 
 Roles are alphabetical; the source does not preserve billing order.

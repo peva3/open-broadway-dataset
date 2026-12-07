@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "All Voices"
-      performer: "Allen Swift"
-      person_id: "3822"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Gardener Robot"
       performer: "Alois Sapik"
       person_id: "4008"
@@ -93,30 +86,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Miss Jenkins"
-      performer: "Monica May"
-      person_id: "81662"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Beer Robot"
-      performer: "Pepi Krisch"
-      person_id: "88799"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Albert"
       performer: "Pete Marshall"
       person_id: "88979"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Second Counsel"
-      performer: "Scott Hale"
-      person_id: "98985"
       billing: null
       start: null
       end: null
@@ -345,11 +317,9 @@ No pre-Broadway engagement recorded.
 | Adolph | John Schon |
 | Albert | Pete Marshall |
 | Albert | Peter L Marshall |
-| All Voices | Allen Swift |
 | All Voices; Commentator; Trial Commentators | Allen Swift |
 | Anson Lee | Erik Rhodes |
 | Ava; How-2 Co. Operator; Miss Jenkins | Monica May |
-| Beer Robot | Pepi Krisch |
 | Beer Robot; Second Legal Robot | Pepi Krisch |
 | First Counsel | David Durston |
 | Gardener Robot | Alois Sapik |
@@ -357,8 +327,6 @@ No pre-Broadway engagement recorded.
 | Grace Knight | Barbara Britton |
 | Harriet Lee | Vicki Cummings |
 | Judge | Harold Gary |
-| Miss Jenkins | Monica May |
-| Second Counsel | Scott Hale |
 
 Roles are alphabetical; the source does not preserve billing order.
 

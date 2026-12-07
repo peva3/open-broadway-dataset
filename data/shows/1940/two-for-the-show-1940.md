@@ -30,30 +30,9 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Clifton Sharp"
-      performer: "Alfred Drake"
-      person_id: "2918"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Performer"
       performer: "Austine McDonnell"
       person_id: "7811"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Betty"
-      performer: "Betty Hutton"
-      person_id: "10648"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "The Nurse"
-      performer: "Brenda Forbes"
-      person_id: "12713"
       billing: null
       start: null
       end: null
@@ -72,93 +51,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Miss Torrence"
-      performer: "Eve Arden"
-      person_id: "32752"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "\"Sweet Lavender\" Singer"
-      performer: "Frances Comstock"
-      person_id: "34577"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Una"
-      performer: "Kathryn Kimber"
-      person_id: "62643"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "The Spider"
       performer: "\"i\" Keenan Wynn"
       person_id: "62941"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "\"Soft Shoe\" Dancer"
-      performer: "Nadine Gae"
-      person_id: "83304"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "\"Good Night, Miss Astor\" Singer"
-      performer: "Norton Dean"
-      person_id: "85546"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Richard Haydn"
-      person_id: "92804"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "\"A House With A Little Red Barn\" Singer"
-      performer: "Richard Smart"
-      person_id: "93158"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "\"That Terrible Tune\" Singer"
-      performer: "Robert Smith"
-      person_id: "94826"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "\"Calypso Joe\" Dancer"
-      performer: "Tommy Wonder"
-      person_id: "105778"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Virginia Bolen"
-      person_id: "107802"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "\"Calypso Joe\" Dancer"
-      performer: "Willard Gary"
-      person_id: "110097"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "William Archibald"
-      person_id: "110185"
       billing: null
       start: null
       end: null
@@ -522,7 +417,6 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| "A House With A Little Red Barn" Singer | Richard Smart |
 | "A House With A Little Red Barn" Singer; "At Last It's Love" Singer; "Cherry Ripe" Singer; "Fool For Luck" Singer; "Good Night, Miss Astor" Singer; A "Lady" of the Town; Miss Norway; Una; Visitor | Kathryn Kimber |
 | "A House With A Little Red Barn" Singer; "At Last It's Love" Singer; "Good Night, Miss Astor" Singer; "That Terrible Tune" Singer; A Diplomat; Assistant Announcer; Make-Up Expert; The Doctor; Tinker | Richard Smart |
 | "A House With A Little Red Barn" Swinger; "At Last It's Love" Dancer; "Calypso Joe" Singer; "Fool For Luck" Singer; "Good Night, Miss Astor" Singer; "The Jitter Dance" Dancer; Betty; Little Miss Muffet; Miss Ireland; Visitor | Betty Hutton |
@@ -534,30 +428,16 @@ No pre-Broadway engagement recorded.
 | "At Last It's Love" Dancer; "Danse Macabre" Dancer; "Good Night, Miss Astor" Singer; Assistant Director; Calypso Joe; Tailor; Visitor | William Archibald |
 | "At Last It's Love" Dancer; "Good Night, Miss Astor" Singer; "Strawberries" Singer; A Maid; A Young Girl; Miss France; Miss Smith; Visitor | Virginia Bolen |
 | "At Last It's Love" Dancer; "Good Night, Miss Astor" Singer; "The All-Girl Band" Singer; Clifton Sharp; Piano Player; Rich Man; Tony; Visitor | Alfred Drake |
-| "Calypso Joe" Dancer | Tommy Wonder |
-| "Calypso Joe" Dancer | Willard Gary |
 | "Calypso Joe" Dancer; "Fool For Luck" Dancer; "Good Night, Miss Astor" Singer; "That Terrible Tune" Singer; The Late-Comer; Visitor | Willard Gary |
-| "Good Night, Miss Astor" Singer | Norton Dean |
 | "Good Night, Miss Astor" Singer; "Sweet Lavender" Singer; Aunt Lucy; Bessie Bee Keesee; Courtier; Miss Hungary; The Lady of the Favors; Visitor | Frances Comstock |
 | "Good Night, Miss Astor" Singer; "This 'Merry' Christmas Singer; Madame Charlotte; Miss England; Mrs. Brewster; Mrs. Lilly Higgens; The Infanta; The Nurse | Brenda Forbes |
 | "Good Night, Miss Astor" Singer; A Visitor; Marlene; Miss Caruthers; Miss Torrence; Mrs. Bullock; The Leader of the Band | Eve Arden |
 | "Good Night, Miss Astor" Singer; An Air Raid Warden | Norton Dean |
 | "Good Night, Miss Astor" Singer; Courtier; Herbert; Mr. Carp; The Man in the Stocks; The Mayor; The New Arrival; The Scout from Over-Seas | Richard Haydn |
 | "Good Night, Miss Astor" Singer; Director; Dr. Fifer; George T. Barnswallow; The King; The Owner of the Band; The Patient; The Spider | Keenan Wynn |
-| "Soft Shoe" Dancer | Nadine Gae |
-| "Sweet Lavender" Singer | Frances Comstock |
-| "That Terrible Tune" Singer | Robert Smith |
-| Betty | Betty Hutton |
-| Clifton Sharp | Alfred Drake |
 | Destry | Dean Norton |
-| Miss Torrence | Eve Arden |
-| Performer | Virginia Bolen |
-| Performer | William Archibald |
 | Performer | Austine McDonnell |
-| Performer | Richard Haydn |
-| The Nurse | Brenda Forbes |
 | The Spider | "i" Keenan Wynn |
-| Una | Kathryn Kimber |
 
 Roles are alphabetical; the source does not preserve billing order.
 

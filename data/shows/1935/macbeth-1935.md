@@ -44,13 +44,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "First Murderer"
-      performer: "Bram Nossen"
-      person_id: "12631"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Court Lady"
       performer: "Catherine Cale"
       person_id: "15325"
@@ -79,13 +72,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Third Witch"
-      performer: "Edward Broadley"
-      person_id: "27725"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Second Murderer"
       performer: "Edward Oldfield"
       person_id: "28184"
@@ -96,27 +82,6 @@ people:
     - character: "Lady Macbeth"
       performer: "Gladys Cooper"
       person_id: "40751"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Second Witch"
-      performer: "Hannam Clark"
-      person_id: "43083"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "First Witch"
-      performer: "Harold Gould"
-      person_id: "43290"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Duncan"
-      performer: "Henry Morrell"
-      person_id: "46289"
       billing: null
       start: null
       end: null
@@ -180,13 +145,6 @@ people:
     - character: "Angus"
       performer: "Roland Bottomley"
       person_id: "95483"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Donalbain"
-      performer: "Staats Cotsworth"
-      person_id: "100737"
       billing: null
       start: null
       end: null
@@ -385,11 +343,7 @@ No pre-Broadway engagement recorded.
 | Court Lady | Betty Bourjaily |
 | Court Lady | Catherine Cale |
 | Doctor; Duncan | Henry Morrell |
-| Donalbain | Staats Cotsworth |
 | Donalbain; Messenger | Staats Cotsworth |
-| Duncan | Henry Morrell |
-| First Murderer | Bram Nossen |
-| First Witch | Harold Gould |
 | First Witch; Siward | Harold Gould |
 | Fleance | Connie Lent |
 | Gentlewoman | Constance Pelissier |
@@ -403,11 +357,9 @@ No pre-Broadway engagement recorded.
 | Porter; Second Witch | Hannam Clark |
 | Ross | Kenneth Hunter |
 | Second Murderer | Edward Oldfield |
-| Second Witch | Hannam Clark |
 | Servant | Thomas Bate |
 | Seton | Maurice F Manson |
 | Seton | Maurice Manson |
-| Third Witch | Edward Broadley |
 | Young Seyward | Ralph Nelson |
 
 Roles are alphabetical; the source does not preserve billing order.

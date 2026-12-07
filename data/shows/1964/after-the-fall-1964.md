@@ -58,13 +58,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Secretary"
-      performer: "Diane Shalet"
-      person_id: "23408"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Nurse"
       performer: "Faye Dunaway"
       person_id: "33548"
@@ -75,13 +68,6 @@ people:
     - character: "Reverend Haley Barnes"
       performer: "Hal Holbrook"
       person_id: "42902"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Reverend Haley Barnes"
-      performer: "Harold Scott"
-      person_id: "43423"
       billing: null
       start: null
       end: null
@@ -187,13 +173,6 @@ people:
     - character: "Felice"
       performer: "Zohra Lampert"
       person_id: "112624"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Chairman [Alternate]"
-      performer: "Lou Frizzell"
-      person_id: "68886"
       billing: null
       start: null
       end: null
@@ -548,7 +527,6 @@ No pre-Broadway engagement recorded.
 | Carrie | Ruth Attaway |
 | Chairman | David Wayne |
 | Chairman | Lou Frizzell |
-| Chairman [Alternate] | Lou Frizzell |
 | Clergyman | James Greene |
 | Dan | Michael Strong |
 | Doctor | Scott Cunningham |
@@ -571,8 +549,6 @@ No pre-Broadway engagement recorded.
 | Quentin's Father | Paul Mann |
 | Quentin's Mother | Virginia Kaye |
 | Reverend Haley Barnes | Hal Holbrook |
-| Reverend Haley Barnes | Harold Scott |
-| Secretary | Diane Shalet |
 | Woman with parrot | Crystal Field |
 
 Roles are alphabetical; the source does not preserve billing order.

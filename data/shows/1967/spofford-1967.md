@@ -65,13 +65,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Hopwood"
-      performer: "Ian Martin"
-      person_id: "47939"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Maid"
       performer: "Jan DeVries"
       person_id: "52386"
@@ -491,7 +484,6 @@ No pre-Broadway engagement recorded.
 | George | Alan North |
 | Gowan McGland | Jerome Dempsey |
 | Gromler | Joseph Boland |
-| Hopwood | Ian Martin |
 | Maid | Jan DeVries |
 | Mare | Tresa Hughes |
 | Mrs. Beausigneur | Barbara Britton |

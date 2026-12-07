@@ -73,13 +73,6 @@ people:
       end: null
       note: null
     - character: "Unnamed role"
-      performer: "Nicholas Edwards"
-      person_id: "pbp-nicholasedwards"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
       performer: "Hayden Tee"
       person_id: "pbp-haydentee"
       billing: null
@@ -166,13 +159,6 @@ people:
     - character: "May"
       performer: "Justin David Sullivan"
       person_id: "pbp-justindavidsullivan"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Michael Iván Carrier"
-      person_id: "pbp-michaelivancarrier"
       billing: null
       start: null
       end: null
@@ -278,13 +264,6 @@ people:
     - character: "Unnamed role"
       performer: "Makai Hernandez"
       person_id: "pbp-makaihernandez"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Brandon Antonio"
-      person_id: "pbp-brandonantonio"
       billing: null
       start: null
       end: null
@@ -2601,7 +2580,6 @@ No pre-Broadway engagement recorded.
 | Unnamed role | Austin Scott |
 | Unnamed role | Aly Michalka |
 | Unnamed role | Anthony Gargiula |
-| Unnamed role | Brandon Antonio |
 | Unnamed role | Cheryl Porter |
 | Unnamed role | Chrissy Metz |
 | Unnamed role | Cyrus Veyssi |
@@ -2613,9 +2591,7 @@ No pre-Broadway engagement recorded.
 | Unnamed role | Liam Pearce |
 | Unnamed role | Makai Hernandez |
 | Unnamed role | Maya Boyd |
-| Unnamed role | Michael Iván Carrier |
 | Unnamed role | Nathan Levy |
-| Unnamed role | Nicholas Edwards |
 | Unnamed role | Oliver Tompsett |
 | Unnamed role | Reese Britts |
 | Unnamed role | Spencer Sutherland |

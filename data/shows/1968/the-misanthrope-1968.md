@@ -44,13 +44,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Unnamed role"
-      performer: "Christina Pickles"
-      person_id: "17872"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Servant"
       performer: "James Whittle"
       person_id: "52298"
@@ -303,7 +296,6 @@ No pre-Broadway engagement recorded.
 | Oronte | Keene Curtis |
 | Philinte | Sydney Walker |
 | Servant | James Whittle |
-| Unnamed role | Christina Pickles |
 | Valet | Ralph Williams |
 
 Roles are alphabetical; the source does not preserve billing order.

@@ -156,13 +156,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Edward L. McKeever; Edward L. McKeever"
-      performer: "Loring Smith"
-      person_id: "68673"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Dwight Brookfield"
       performer: "Mark Allen"
       person_id: "74562"
@@ -398,7 +391,6 @@ No pre-Broadway engagement recorded.
 | Dwight Brookfield | Mark Allen |
 | Dwight Brookfield | "I" Mark Allen |
 | Edward L. McKeever | Loring Smith |
-| Edward L. McKeever; Edward L. McKeever | Loring Smith |
 | Estelle Evans | Lorraine MacMartin |
 | I. N. S. | Howard Adelman |
 | Mark Jenkins | Jack Ruth |

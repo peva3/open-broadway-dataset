@@ -86,20 +86,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "The Queen"
-      performer: "Betty Berry"
-      person_id: "10484"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dice Player"
-      performer: "Birger Hallderson"
-      person_id: "11658"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Corps de Ballet"
       performer: "Carlye Ramey"
       person_id: "14585"
@@ -208,13 +194,6 @@ people:
     - character: "Ensemble"
       performer: "Ernest Pavano"
       person_id: "31555"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Evelyn Wick"
-      person_id: "33037"
       billing: null
       start: null
       end: null
@@ -373,13 +352,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Dice Player"
-      performer: "Kenneth Sonnenberg"
-      person_id: "63453"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble"
       performer: "Linda Kay"
       person_id: "67772"
@@ -465,13 +437,6 @@ people:
       end: null
       note: null
     - character: "Ensemble"
-      performer: "Rosalind Madison"
-      person_id: "95982"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
       performer: "Ruth Barber"
       person_id: "97051"
       billing: null
@@ -495,13 +460,6 @@ people:
     - character: "Lady Mary"
       performer: "Teri Keane"
       person_id: "103474"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Vincent Henry"
-      person_id: "107433"
       billing: null
       start: null
       end: null
@@ -754,11 +712,8 @@ No pre-Broadway engagement recorded.
 | Corps de Ballet | Muriel Bruenig |
 | Corps de Ballet | Patricia Leith |
 | Corps de Ballet | Sally Sheppard |
-| Dice Player | Birger Hallderson |
-| Dice Player | Kenneth Sonnenberg |
 | Dice Player; Ensemble | Birger Hallderson |
 | Dice Player; Ensemble | Kenneth Sonnenberg |
-| Ensemble | Vincent Henry |
 | Ensemble | William Gerphart |
 | Ensemble | Zola Palmer |
 | Ensemble | Al Bartolet |
@@ -769,7 +724,6 @@ No pre-Broadway engagement recorded.
 | Ensemble | Doris Blake |
 | Ensemble | Earle Ashcroft |
 | Ensemble | Ernest Pavano |
-| Ensemble | Evelyn Wick |
 | Ensemble | Frederick Langford |
 | Ensemble | George Beach |
 | Ensemble | George W Walker |
@@ -794,7 +748,6 @@ No pre-Broadway engagement recorded.
 | Ensemble | Norvel Campbell |
 | Ensemble | Otto Simetti |
 | Ensemble | Robert Kimberly |
-| Ensemble | Rosalind Madison |
 | Ensemble | Ruth Barber |
 | Ensemble | Bernice Hoffman |
 | Ensemble | Shirley Conklin |
@@ -818,7 +771,6 @@ No pre-Broadway engagement recorded.
 | Rene de Montigny | Artells Dickson |
 | The Cardinal; Ensemble | Vincent Henry |
 | The Hangman | Craig Newton |
-| The Queen | Betty Berry |
 | The Queen; Ensemble | Betty Berry |
 | Thibaut D'Aussigny | Ben Roberts |
 | Tristan L'Hermite | Douglas Gilmore |

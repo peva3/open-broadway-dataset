@@ -37,13 +37,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Japanese Merchant"
-      performer: "Conrad Yama"
-      person_id: "19516"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Proscenium Servant, Sailor and Townsperson"
       performer: "Diane Lam"
       person_id: "23390"
@@ -58,34 +51,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Samurai"
-      performer: "Ernest Abuba"
-      person_id: "31436"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Madam"
-      performer: "Ernest Harada"
-      person_id: "31510"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Shogun's Wife"
-      performer: "Freda Foh Shen"
-      person_id: "36728"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Samurai's Daughter"
-      performer: "Freddy Mao"
-      person_id: "36771"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Musician - Shamisen"
       performer: "Fusako Yoshida"
       person_id: "37243"
@@ -93,37 +58,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Boy"
-      performer: "Gedde Watanabe"
-      person_id: "37867"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Commodore Matthew Calbraith Perry"
-      performer: "Haruki Fujimoto"
-      person_id: "44545"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Kayama"
       performer: "Isao Sato"
       person_id: "49020"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Lord of the South"
-      performer: "Jae Woo Lee"
-      person_id: "51063"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "French Admiral"
-      performer: "James Dybas"
-      person_id: "51437"
       billing: null
       start: null
       end: null
@@ -156,37 +93,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Williams"
-      performer: "Larry Hama"
-      person_id: "64714"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Girl"
-      performer: "Leslie Watanabe"
-      person_id: "66790"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Proscenium Servant, Sailor and Townsperson"
       performer: "Mark Hsu Syers"
       person_id: "74667"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Shogun's Companion"
-      performer: "Patrick Kinser Lau"
-      person_id: "87213"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Observer"
-      performer: "Ricardo Tobia"
-      person_id: "92426"
       billing: null
       start: null
       end: null
@@ -198,23 +107,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Swordsman"
-      performer: "Soon Teck Oh"
-      person_id: "100592"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Proscenium Servant, Sailor and Townsperson"
       performer: "Susan Kikuchi"
       person_id: "102120"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Noble"
-      performer: "Timm Fujii"
-      person_id: "105018"
       billing: null
       start: null
       end: null
@@ -1099,31 +994,22 @@ No pre-Broadway engagement recorded.
 | Abe, First Councillor | Yuki Shimoda |
 | Adams; Noble; Samurai | Ernest Abuba |
 | American Admiral; Merchant; Observer; Shogun's Mother | Alvin Y+F Ing |
-| Boy | Gedde Watanabe |
 | Boy; Girl; Priest; Proscenium Servant, Sailor and Townsperson | Gedde Watanabe |
 | British Admiral; Madam; Physician | Ernest Harada |
 | British Sailor; Dutch Admiral; Girl; Proscenium Servant, Sailor and Townsperson; Shogun's Companion | Patrick Kinser Lau |
 | British Sailor; Girl; Noble; Priest; Proscenium Servant, Sailor and Townsperson; Son | Timm Fujii |
-| Commodore Matthew Calbraith Perry | Haruki Fujimoto |
 | Commodore Matthew Calbraith Perry; Servant | Haruki Fujimoto |
 | Fisherman; Lord of the South; Sumo Wrestler | Jae Woo Lee |
-| French Admiral | James Dybas |
 | French Admiral; Old Man; Second Councillor | James Dybas |
-| Girl | Leslie Watanabe |
 | Girl; Proscenium Servant, Sailor and Townsperson | Leslie Watanabe |
 | Grandmother; Japanese Merchant; Sumo Wrestler | Conrad Yama |
 | Imperial Priest | Tom Matsusaka |
-| Japanese Merchant | Conrad Yama |
 | Jonathan Goble; Reciter; Shogun | Mako |
 | Kayama | Isao Sato |
-| Lord of the South | Jae Woo Lee |
 | Lord of the South; Williams | Larry Hama |
-| Madam | Ernest Harada |
 | Manjiro | Sab Shimono |
 | Musician - Shamisen | Fusako Yoshida |
-| Noble | Timm Fujii |
 | Observer | Alvin Ing |
-| Observer | Ricardo Tobia |
 | Observer; Proscenium Servant, Sailor and Townsperson | Ricardo Tobia |
 | Proscenium Servant, Sailor and Townsperson | Simeon Den |
 | Proscenium Servant, Sailor and Townsperson | Susan Kikuchi |
@@ -1137,14 +1023,8 @@ No pre-Broadway engagement recorded.
 | Proscenium Servant, Sailor and Townsperson | Mark Hsu Syers |
 | Proscenium Servant, Sailor and Townsperson; Russian Admiral; British Sailor; Samurai; Soothsayer; Thief; Warrior | Mark Syers |
 | Proscenium Servant, Sailor and Townsperson; Shogun's Wife | Freda Foh Shen |
-| Samurai | Ernest Abuba |
-| Samurai's Daughter | Freddy Mao |
 | Samurai's Daughter; Third Councillor | Freddy Mao |
 | Samurai; Storyteller; Swordsman; Tamate | Soon Teck Oh |
-| Shogun's Companion | Patrick Kinser Lau |
-| Shogun's Wife | Freda Foh Shen |
-| Swordsman | Soon Teck Oh |
-| Williams | Larry Hama |
 
 Roles are alphabetical; the source does not preserve billing order.
 

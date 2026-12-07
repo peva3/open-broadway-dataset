@@ -37,13 +37,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Prover"
-      performer: "Alan Weeks"
-      person_id: "1956"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Harvey"
       performer: "Allen Case"
       person_id: "3747"
@@ -65,13 +58,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble"
-      performer: "Bud Vest"
-      person_id: "13390"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Princess"
       performer: "Carol Flemming"
       person_id: "14717"
@@ -89,34 +75,6 @@ people:
     - character: "Sugar Daddy/Master"
       performer: "Don Strong"
       person_id: "24115"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Mister Charles"
-      performer: "Frank Hamilton"
-      person_id: "35530"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Garrett Morris"
-      person_id: "37636"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Hope Clarke"
-      person_id: "47230"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Captain Yankee"
-      performer: "Justin McDonough"
-      person_id: "61584"
       billing: null
       start: null
       end: null
@@ -145,13 +103,6 @@ people:
     - character: "Mrs. Charles/Mistress/Ethel/Dorothy"
       performer: "Marilyn Cooper"
       person_id: "73822"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Michele Murray"
-      person_id: "79389"
       billing: null
       start: null
       end: null
@@ -205,23 +156,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Dorothy; Ethel; Mistress; Mrs. Charles"
-      performer: "Marilyn Cooper"
-      person_id: "73822"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Mister Charles; Timmy"
       performer: "Frank Hamilton"
       person_id: "35530"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "G.I.; Tip"
-      performer: "Winston DeWitt Hemsley"
-      person_id: "112041"
       billing: null
       start: null
       end: null
@@ -236,13 +173,6 @@ people:
     - character: "Ensemble; Prover"
       performer: "Garrett Morris"
       person_id: "37636"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Master; Sugar Daddy"
-      performer: "Don Strong"
-      person_id: "24115"
       billing: null
       start: null
       end: null
@@ -901,36 +831,26 @@ No pre-Broadway engagement recorded.
 | Bouncer | Chad Block |
 | Brenda | Ann Rachel |
 | Calhoun | Lou Angel |
-| Captain Yankee | Justin McDonough |
 | Captain Yankee; Ensemble | Justin McDonough |
 | Clem | Robert Hooks |
 | Cutie | Michele Murray |
 | Cutie | Saundra McPherson |
 | Director | Alan Peterson |
-| Dorothy; Ethel; Mistress; Mrs. Charles | Marilyn Cooper |
-| Ensemble | Bud Vest |
 | Ensemble | Darrell Notara |
 | Ensemble | Paul Reid Roman |
 | Ensemble | Nat Gales |
-| Ensemble/Other Roles | Garrett Morris |
-| Ensemble/Other Roles | Hope Clarke |
-| Ensemble/Other Roles | Michele Murray |
 | Ensemble; Maid | Hope Clarke |
 | Ensemble; Prince | Bud Vest |
 | Ensemble; Prover | Garrett Morris |
 | G.I.; Prover; Tap | Alan Weeks |
-| G.I.; Tip | Winston DeWitt Hemsley |
 | Georgina | Leslie Uggams |
 | Georgina | Norma Donaldson |
 | Harvey | Allen Case |
 | Mary | Barbara Sharma |
-| Master; Sugar Daddy | Don Strong |
-| Mister Charles | Frank Hamilton |
 | Mister Charles; Timmy | Frank Hamilton |
 | Momma | Lillian Hayman |
 | Mrs. Charles/Mistress/Ethel/Dorothy | Marilyn Cooper |
 | Princess | Carol Flemming |
-| Prover | Alan Weeks |
 | Sugar Daddy/Master | Don Strong |
 | Tip/G.I. | Winston DeWitt Hemsley |
 | Unnamed role | Billy Dee Williams |

@@ -86,62 +86,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Party Guest"
-      performer: "Larry Ward"
-      person_id: "64820"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Party Guest"
-      performer: "Merle Albertson"
-      person_id: "78257"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Boris Shlepnikov"
-      performer: "Michael Del Medico"
-      person_id: "78600"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Party Guest"
-      performer: "Moultrie Patten"
-      person_id: "81989"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Girl"
-      performer: "Nancy Kovack"
-      person_id: "83518"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Soldier"
-      performer: "Ned Wertimer"
-      person_id: "84071"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Party Guest"
-      performer: "Nina Clair"
-      person_id: "84908"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Soldier"
-      performer: "Richard Kneeland"
-      person_id: "92882"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Jere Halliday"
       performer: "Rosemary Harris"
       person_id: "96280"
@@ -159,13 +103,6 @@ people:
     - character: "Georgette"
       performer: "Salome Jens"
       person_id: "98009"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Party Guest"
-      performer: "Sybil White"
-      person_id: "102486"
       billing: null
       start: null
       end: null
@@ -535,13 +472,11 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| Boris Shlepnikov | Michael Del Medico |
 | Boris Shlepnikov; Soldier | Michael Del Medico |
 | Burt Seixas | Jason Robards Sr. |
 | Dean Llewellyn | John Leslie |
 | Freddie | Bernard Kates |
 | Georgette | Salome Jens |
-| Girl | Nancy Kovack |
 | Girl; Party Guest | Sybil White |
 | Girl; Party Guest | Merle Albertson |
 | Girl; Party Guest | Nancy Kovack |
@@ -551,18 +486,11 @@ No pre-Broadway engagement recorded.
 | Mr. Ridgefield; Party Guest; Soldier | Ned Wertimer |
 | Mrs. Connelly | Dorothea Biddle |
 | Mrs. Llewellyn | Eleanor Phelps |
-| Party Guest | Sybil White |
-| Party Guest | Larry Ward |
-| Party Guest | Merle Albertson |
-| Party Guest | Moultrie Patten |
-| Party Guest | Nina Clair |
 | Party Guest; Soldier | Larry Ward |
 | Party Guest; Soldier | Moultrie Patten |
 | Party Guest; Soldier | Richard Kneeland |
 | Professor Connelly | Salem Ludwig |
 | Shep Stearns | George Grizzard |
-| Soldier | Ned Wertimer |
-| Soldier | Richard Kneeland |
 | Victor Milgrim | Whitfield Connor |
 | Wister LaSalle | Jon Cypher |
 

@@ -73,13 +73,6 @@ people:
       end: null
       note: null
     - character: "Ensemble"
-      performer: "John Gorrin"
-      person_id: "57577"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
       performer: "Ken Mitchell"
       person_id: "63200"
       billing: null
@@ -435,7 +428,6 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Banzo | Tom Matsusaka |
-| Ensemble | John Gorrin |
 | Ensemble | Ken Mitchell |
 | Ensemble | Kenneth Frett |
 | Ensemble | Richard Loreto |

@@ -205,23 +205,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Unnamed role"
-      performer: "Leopoldo Gutierrez"
-      person_id: "66573"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Baba Letoile"
       performer: "Leyla Georgie"
       person_id: "67093"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Luis Bruno"
-      person_id: "70123"
       billing: null
       start: null
       end: null
@@ -334,13 +320,6 @@ people:
     - character: "Sir Geoffrey Filmer"
       performer: "William J Tannen"
       person_id: "110940"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Zolya Talma"
-      person_id: "112632"
       billing: null
       start: null
       end: null
@@ -590,9 +569,6 @@ No pre-Broadway engagement recorded.
 | Sir Geoffrey Filmer | William Tannen |
 | Tom | Willard Dashiell |
 | Tremlowe | Beatrix Fielden Kaye |
-| Unnamed role | Zolya Talma |
-| Unnamed role | Leopoldo Gutierrez |
-| Unnamed role | Luis Bruno |
 
 Roles are alphabetical; the source does not preserve billing order.
 

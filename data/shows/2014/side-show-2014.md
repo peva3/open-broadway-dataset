@@ -30,20 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Ray"
-      performer: "Barrett Martin"
-      person_id: "8494"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Auntie"
-      performer: "Blair Ross"
-      person_id: "11698"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Peformer"
       performer: "Brandon Andrus"
       person_id: "12643"
@@ -51,23 +37,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "3 Legged Man"
-      performer: "Brandon Bieber"
-      person_id: "12645"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Fortune Teller"
       performer: "Charity Dawson"
       person_id: "15827"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Roustabout"
-      performer: "Con O'Shea Creal"
-      person_id: "19413"
       billing: null
       start: null
       end: null
@@ -110,20 +82,6 @@ people:
     - character: "Violet Hilton"
       performer: "Erin Davie"
       person_id: "31372"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Tattoo Girl"
-      performer: "Hannah Shankman"
-      person_id: "43076"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dog Boy"
-      performer: "Javier Ignacio"
-      person_id: "53222"
       billing: null
       start: null
       end: null
@@ -1126,9 +1084,7 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| 3 Legged Man | Brandon Bieber |
 | 3 Legged Man; Suitor; Ensemble | Brandon Bieber |
-| Auntie | Blair Ross |
 | Bearded Lady; Auntie; Ensemble | Blair Ross |
 | Buddy Foster | Matthew Hydzik |
 | Cossack Woman | Jordanna James |
@@ -1137,7 +1093,6 @@ No pre-Broadway engagement recorded.
 | Doctor #1 | Don Richard |
 | Doctor #2 | Derek Hanson |
 | Doctor #4 | Kelvin Moon Loh |
-| Dog Boy | Javier Ignacio |
 | Dog Boy; Houdini; Suitor; Ensemble | Javier Ignacio |
 | Female Cossack; Ensemble | Jordanna James |
 | Fortune Teller | Charity Dawson |
@@ -1152,13 +1107,10 @@ No pre-Broadway engagement recorded.
 | Peformer | Brandon Andrus |
 | Performer | DeLaney Westfall |
 | Performer | Michael Jon Slinger |
-| Ray | Barrett Martin |
-| Roustabout | Con O'Shea Creal |
 | Roustabout; Doctor; Suitor; Ensemble | Derek Hanson |
 | Roustabout; Suitor; Ensemble | Con O'Shea Creal |
 | Sir | Robert Joy |
 | Suitor | Michaeljon Slinger |
-| Tattoo Girl | Hannah Shankman |
 | Tattoo Girl; Ensemble | Hannah Shankman |
 | Terry Connor | Ryan Silverman |
 | Venus de Milo; Ensemble | Lauren Elder |

@@ -58,13 +58,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Prison Chaplain"
-      performer: "Clifford Walker"
-      person_id: "19123"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Peter Ibbetson"
       performer: "Dennis King"
       person_id: "23046"
@@ -121,13 +114,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Crockett"
-      performer: "Henry Carvill"
-      person_id: "46044"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Guest"
       performer: "Jack Daniels"
       person_id: "50178"
@@ -173,13 +159,6 @@ people:
     - character: "Guest"
       performer: "Josepha Chekova"
       person_id: "60123"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Footman"
-      performer: "Lloyd Taylor"
-      person_id: "68266"
       billing: null
       start: null
       end: null
@@ -453,10 +432,8 @@ No pre-Broadway engagement recorded.
 | Achille | Joseph Romantini |
 | Charlie Plunket | Patrick Glasgow |
 | Colonel Ibbetson | George Nash |
-| Crockett | Henry Carvill |
 | Crockett; Raphael Merridew | Henry Carvill |
 | Diana Vivash | Mary Newham Davis |
-| Footman | Lloyd Taylor |
 | Gogo Pasquier | Freddie Stange |
 | Governor | Charles Mussett |
 | Guest | Claire Stange |
@@ -484,7 +461,6 @@ No pre-Broadway engagement recorded.
 | Mrs. Deane | Valerie Taylor |
 | Mrs. Glyn | Alice John |
 | Peter Ibbetson | Dennis King |
-| Prison Chaplain | Clifford Walker |
 | The Bishop | Stephen Wright |
 | Turnkey | Philip Cary Jones |
 | Turnkey | Phillip C Jones |

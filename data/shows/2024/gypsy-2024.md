@@ -121,13 +121,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Unnamed role"
-      performer: "Summer Rae Daney"
-      person_id: "pbp-summerraedaney"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Carmichael; Newsboy"
       performer: "Jace Bently"
       person_id: "pbp-jacebently"
@@ -1569,7 +1562,6 @@ No pre-Broadway engagement recorded.
 | Uncle Jocko; Kringelein | Jacob Ming Trent |
 | Uncle Jocko’s Kiddies | Hunter Capellán |
 | Unnamed role | Mila Jaymes |
-| Unnamed role | Summer Rae Daney |
 | Weber; Pastey; Announcer; Phil | James McMenamin |
 | Yonkers; Vaudeville Specialty Act | Brendan Sheehan |
 

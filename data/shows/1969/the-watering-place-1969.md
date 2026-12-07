@@ -30,34 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Performer"
-      performer: "Ralph Waite"
-      person_id: "91216"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Shirley Knight"
-      person_id: "99925"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Vivian Nathan"
-      person_id: "108192"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "William Devane"
-      person_id: "110490"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Sonny"
       performer: "William Devane"
       person_id: "110490"
@@ -287,10 +259,6 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Janet | Shirley Knight |
-| Performer | Vivian Nathan |
-| Performer | William Devane |
-| Performer | Ralph Waite |
-| Performer | Shirley Knight |
 | Sonny | William Devane |
 | The Father | Ralph Waite |
 | The Mother | Vivian Nathan |

@@ -58,13 +58,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Tilly Losch Ballet"
-      performer: "Anita Avila"
-      person_id: "5080"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Dancer"
       performer: "Arline Ingram"
       person_id: "6608"
@@ -170,13 +163,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Another Woman"
-      performer: "Elsie Duffy"
-      person_id: "30326"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Dancer"
       performer: "Elsie Lauritsen"
       person_id: "30379"
@@ -187,13 +173,6 @@ people:
     - character: "Dancer"
       performer: "Estelle Phillips"
       person_id: "31801"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Another Man's Wife"
-      performer: "Ethel Britton"
-      person_id: "31952"
       billing: null
       start: null
       end: null
@@ -283,20 +262,6 @@ people:
       end: null
       note: null
     - character: "Ensemble"
-      performer: "Hal Morton"
-      person_id: "42917"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Lyric Quartet"
-      performer: "Harry Anderson"
-      person_id: "43719"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
       performer: "Helen Edwards"
       person_id: "45160"
       billing: null
@@ -327,13 +292,6 @@ people:
     - character: "Andy Lennox"
       performer: "Jack Barker"
       person_id: "50062"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Hotel Manager"
-      performer: "Jack Bruns"
-      person_id: "50104"
       billing: null
       start: null
       end: null
@@ -534,23 +492,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "A Girl"
-      performer: "Phyllis Cameron"
-      person_id: "90018"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Dancer"
       performer: "Phyllis Saule"
       person_id: "90107"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "On the Aisle"
-      performer: "Rheta Stone"
-      person_id: "92365"
       billing: null
       start: null
       end: null
@@ -974,17 +918,14 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| A Girl | Phyllis Cameron |
 | A Girl; Ensemble | Phyllis Cameron |
 | A Man; Hotel Manager; Lyric Quartet | Jack Bruns |
 | A Sailor | Bert Fay |
 | A Woman; Tilly Losch Ballet | Anita Avila |
 | A Young Man; Ensemble | Hal Morton |
 | Andy Lennox | Jack Barker |
-| Another Man's Wife | Ethel Britton |
 | Another Man's Wife; Ensemble | Ethel Britton |
 | Another Man; Lyric Quartet | Harry Anderson |
-| Another Woman | Elsie Duffy |
 | Another Woman; Ensemble | Elsie Duffy |
 | Baby Face Martini | Jack McCauley |
 | Baby Face Martini | John McCauley |
@@ -1022,7 +963,6 @@ No pre-Broadway engagement recorded.
 | Ensemble | George Weeden |
 | Ensemble | Gloria Pierre |
 | Ensemble | Gus Hyland |
-| Ensemble | Hal Morton |
 | Ensemble | Helen Edwards |
 | Ensemble | Henry King |
 | Ensemble | Irene King |
@@ -1045,18 +985,15 @@ No pre-Broadway engagement recorded.
 | Hal Le Roy | Hal Le Roy |
 | Hal Le Roy | Hal LeRoy |
 | Hector Winterbottom | John Gallaudet |
-| Hotel Manager | Jack Bruns |
 | Hotel Proprietor | Albert Hawthorne |
 | Julie Winterbottom | Gina Malo |
 | Le Jongleur de Notre Dame | Monsieur DuPont |
 | Little Casino | Joe McKeon |
 | Longfellow | Al Shaw |
-| Lyric Quartet | Harry Anderson |
 | Lyric Quartet | Joseph Vitale |
 | Lyric Quartet | Robert L Duenweg |
 | Mr. Horace Winterbottom | Tom Howard |
 | On the Aisle | Johnnie Dale |
-| On the Aisle | Rheta Stone |
 | Peggy | Ruth Tester |
 | Professor Cavanaugh | Eddie Moran |
 | Stooge | Dick Hackins |
@@ -1068,7 +1005,6 @@ No pre-Broadway engagement recorded.
 | Tilly Losch Ballet | Catherine Gallimore |
 | Tilly Losch Ballet | Catherine Laughlin |
 | Tilly Losch Ballet | Alice Kellerman |
-| Tilly Losch Ballet | Anita Avila |
 | Tilly Losch Ballet | Jeanie Lavera |
 | Tilly Losch Ballet | Joan English |
 | Tilly Losch Ballet | Katherine Gallimore |

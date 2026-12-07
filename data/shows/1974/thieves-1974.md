@@ -58,13 +58,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Policeman"
-      performer: "George Loros"
-      person_id: "39048"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Carlton Danfield 2nd"
       performer: "Haywood Nelson"
       person_id: "44700"
@@ -89,13 +82,6 @@ people:
     - character: "Sally Cramer"
       performer: "Marlo Thomas"
       person_id: "74889"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Perez"
-      performer: "Pierre Epstein"
-      person_id: "90168"
       billing: null
       start: null
       end: null
@@ -459,8 +445,6 @@ No pre-Broadway engagement recorded.
 | Martin Cramer | Richard Mulligan |
 | Nancy | Susan Browning |
 | Nancy | Ann Wedgeworth |
-| Perez | Pierre Epstein |
-| Policeman | George Loros |
 | Policeman; Stanley | George Loros |
 | Sally Cramer | Marlo Thomas |
 | Street Lady | Sudie Bond |

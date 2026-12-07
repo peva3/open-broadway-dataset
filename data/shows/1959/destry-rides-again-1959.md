@@ -93,30 +93,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Stage Driver"
-      performer: "Chad Block"
-      person_id: "15763"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Townsperson"
-      performer: "David London"
-      person_id: "22002"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Frenchy"
       performer: "Dolores Gray"
       person_id: "23809"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Claggett"
-      performer: "Don Crabtree"
-      person_id: "23931"
       billing: null
       start: null
       end: null
@@ -184,13 +163,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Prologue"
-      performer: "Lanier Davis"
-      person_id: "64599"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Cowboy"
       performer: "Larry Roquemore"
       person_id: "64787"
@@ -240,13 +212,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Townsperson"
-      performer: "May Muth"
-      person_id: "77741"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Cowboy"
       performer: "Mel Davidson"
       person_id: "78005"
@@ -262,36 +227,8 @@ people:
       end: null
       note: null
     - character: "Townsperson"
-      performer: "Nolan Van+Way"
-      person_id: "85138"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Townsperson"
-      performer: "Oran Osburn"
-      person_id: "86105"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Townsperson"
       performer: "Ralph Farnworth"
       person_id: "91056"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Townsperson"
-      performer: "Ray Mason"
-      person_id: "91576"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ming Li"
-      performer: "Reiko Sato"
-      person_id: "92081"
       billing: null
       start: null
       end: null
@@ -306,13 +243,6 @@ people:
     - character: "Kent"
       performer: "Scott Brady"
       person_id: "98938"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dimples"
-      performer: "Sharon Shore"
-      person_id: "99549"
       billing: null
       start: null
       end: null
@@ -355,13 +285,6 @@ people:
     - character: "One of Frenchy's Girls"
       performer: "Shirley Nelson"
       person_id: "99937"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Bugs Watson (Kent's Gang)"
-      performer: "Swen Swenson"
-      person_id: "102440"
       billing: null
       start: null
       end: null
@@ -937,9 +860,7 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Bailey; Bartender; Townsperson | Ray Mason |
 | Bugs Watson | Swen Swenson |
-| Bugs Watson (Kent's Gang) | Swen Swenson |
 | Chloe | Libi Staiger |
-| Claggett | Don Crabtree |
 | Claggett; Prologue; Townsperson | Don Crabtree |
 | Clara | Rosetta LeNoire |
 | Cowboy | Al Lanti |
@@ -952,7 +873,6 @@ No pre-Broadway engagement recorded.
 | Cowboy | Merritt Thompson |
 | Cowboy; Stage Driver | Chad Block |
 | Destry | Andy Griffith |
-| Dimples | Sharon Shore |
 | Dimples; Rose Lovejoy Girl | Sharon Shore |
 | Frenchy | Dolores Gray |
 | Frenchy's Girl | Betty Jenkins |
@@ -962,7 +882,6 @@ No pre-Broadway engagement recorded.
 | Jack Tyndell; Prologue; Townsperson | Nolan Van+Way |
 | Kent | Scott Brady |
 | Mayor Slade | Don McHenry |
-| Ming Li | Reiko Sato |
 | Ming Li; Rose Lovejoy Girl | Reiko Sato |
 | Mrs. Claggett; Townsperson | May Muth |
 | One of Frenchy's Girls | Bettye Jenkins |
@@ -974,7 +893,6 @@ No pre-Broadway engagement recorded.
 | One of Frenchy's Girls | Shelly Chaplan |
 | One of Frenchy's Girls | Shirley Nelson |
 | One of Frenchy's Girls | Jillana |
-| Prologue | Lanier Davis |
 | Prologue; Townsperson | David London |
 | Prologue; Townsperson | Lanier Davis |
 | Rockwell | George Reeder |
@@ -984,15 +902,9 @@ No pre-Broadway engagement recorded.
 | Rose Lovejoy Girl | Lynne Broadbent |
 | Rose Lovejoy Girl | Shelah Hackett |
 | Sheriff Keogh; Townsperson | Oran Osburn |
-| Stage Driver | Chad Block |
 | Townsperson | Betty Kent |
-| Townsperson | David London |
 | Townsperson | Maria Graziano |
-| Townsperson | May Muth |
-| Townsperson | Nolan Van+Way |
-| Townsperson | Oran Osburn |
 | Townsperson | Ralph Farnworth |
-| Townsperson | Ray Mason |
 | Townsperson | Sheila Mathews |
 | Townsperson | Shelia Mathews |
 | Unnamed role | Art Lund |

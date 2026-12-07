@@ -100,13 +100,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Rag Seller"
-      performer: "Leon Liebgold"
-      person_id: "66238"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Bagel Woman"
       performer: "Lili Liliana"
       person_id: "67224"
@@ -145,13 +138,6 @@ people:
     - character: "Dumpling Woman/Innkeeper"
       performer: "Reizi Bozyk"
       person_id: "92093"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Innkeeper"
-      performer: "Reizl Bozyk"
-      person_id: "92094"
       billing: null
       start: null
       end: null
@@ -442,12 +428,10 @@ No pre-Broadway engagement recorded.
 | Gitele | Diane Cypkin |
 | Hershele | Ben Bonn |
 | Hershele of Ostropolie | Ben Bonus |
-| Innkeeper | Reizl Bozyk |
 | Kalmen; Rag Seller | Leon Liebgold |
 | Kvas Seller | David Carey |
 | Nokhem | Seymour Rexite |
 | Nokhem the Broker | Seymour Rexite |
-| Rag Seller | Leon Liebgold |
 | Sosye | Miriam Kressyn |
 | Sosye the Peacemaker | Miriam Kressyn |
 | Zelde | Mina Bern |

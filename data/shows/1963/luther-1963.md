@@ -37,13 +37,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Monks, lords, peasants, etc."
-      performer: "Alfred Sandor"
-      person_id: "3050"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Katherine"
       performer: "Barbara Lester"
       person_id: "8291"
@@ -194,13 +187,6 @@ people:
     - character: "Monks, lords, peasants, etc."
       performer: "Thor Arngrim"
       person_id: "104840"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "John Heffernan"
-      person_id: "pbp-johnheffernan"
       billing: null
       start: null
       end: null
@@ -590,7 +576,6 @@ No pre-Broadway engagement recorded.
 | Miltitz | Robert Burr |
 | Monks, lords, peasants, etc. | Stan Dworkin |
 | Monks, lords, peasants, etc. | Thor Arngrim |
-| Monks, lords, peasants, etc. | Alfred Sandor |
 | Monks, lords, peasants, etc. | Harry Carlson |
 | Monks, lords, peasants, etc. | Konrad Matthaei |
 | Monks, lords, peasants, etc. | Roger Hamilton |
@@ -602,7 +587,6 @@ No pre-Broadway engagement recorded.
 | Singer - Soloist | Marvin Solley |
 | Staupitz | Frank Shelley |
 | Tetzel | Peter Bull |
-| Unnamed role | John Heffernan |
 | Weinand | "i" John Heffernan |
 | Weinand | John Heffernan |
 

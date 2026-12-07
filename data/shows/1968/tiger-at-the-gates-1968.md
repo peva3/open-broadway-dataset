@@ -45,13 +45,6 @@ people:
       end: null
       note: null
     - character: "Trojan"
-      performer: "Charles Burks"
-      person_id: "16025"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Trojan"
       performer: "Christopher Kelly"
       person_id: "18101"
       billing: null
@@ -282,23 +275,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Polyxene [Alternate]"
-      performer: "Eileen Dolphin"
-      person_id: "28742"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Trojan"
       performer: "Thomas A Kelly"
       person_id: "104325"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Polyxene [Alternate]"
-      performer: "Rebecca Symonds"
-      person_id: "91901"
       billing: null
       start: null
       end: null
@@ -541,14 +520,11 @@ No pre-Broadway engagement recorded.
 | Paris | Dennis Cooney |
 | Polyxene | Eileen Dolphin |
 | Polyxene | Rebecca Symonds |
-| Polyxene [Alternate] | Eileen Dolphin |
-| Polyxene [Alternate] | Rebecca Symonds |
 | Priam | Roger De+Koven |
 | Priest | Earl Montgomery |
 | Priest; Trojan | Charles Burks |
 | Troilus | Bruce Davison |
 | Trojan | Thomas A Kelly |
-| Trojan | Charles Burks |
 | Trojan | Christopher Kelly |
 | Trojan | Daniel Sullivan |
 | Trojan | Fred Seagraves |

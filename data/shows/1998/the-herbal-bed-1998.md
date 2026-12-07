@@ -114,13 +114,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Elizabeth Hall [Alternate]"
-      performer: "Annie Rinsky"
-      person_id: "6083"
-      billing: null
-      start: null
-      end: null
-      note: null
   understudies:
     - character: "Jack Lane; Rafe Smith"
       performer: "Peter Bradbury"
@@ -482,7 +475,6 @@ No pre-Broadway engagement recorded.
 | Bishop Parry of Worcester | Herb Foster |
 | Elizabeth Hall | Zena Grey |
 | Elizabeth Hall | Annie Rinsky |
-| Elizabeth Hall [Alternate] | Annie Rinsky |
 | Hester Fletcher | Elizabeth Hanley Rice |
 | Hester Fletcher | Amelia Campbell |
 | Jack Lane | Trent Dawson |

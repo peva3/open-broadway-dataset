@@ -261,13 +261,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Four Sprites"
-      performer: "Vincent Carbone"
-      person_id: "107397"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Second Undertaker"
       performer: "Walter Kattwinkel"
       person_id: "109146"
@@ -495,7 +488,6 @@ No pre-Broadway engagement recorded.
 | Delilah | Marilyn Day |
 | First Lawyer | Harvey Braun |
 | First Undertaker | Don Mayo |
-| Four Sprites | Vincent Carbone |
 | Four Sprites | Ferd Bernaski |
 | Four Sprites | Allen Knowles |
 | Four Sprites | Harry Rogers |

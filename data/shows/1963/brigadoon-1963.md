@@ -135,13 +135,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Dancer"
-      performer: "Frank Andre"
-      person_id: "35177"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Andrew MacLaren"
       performer: "Frank Milan"
       person_id: "35774"
@@ -262,13 +255,6 @@ people:
       end: null
       note: null
     - character: "Dancer"
-      performer: "Loren Hightower"
-      person_id: "68541"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dancer"
       performer: "Lucia Lambert"
       person_id: "69762"
       billing: null
@@ -313,13 +299,6 @@ people:
     - character: "Dancer"
       performer: "Mona Jo Tritsch"
       person_id: "81603"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Sword Dancer"
-      performer: "Paul Olson"
-      person_id: "87885"
       billing: null
       start: null
       end: null
@@ -411,13 +390,6 @@ people:
     - character: "Jean MacLaren"
       performer: "Virginia Bosler"
       person_id: "107803"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Singer"
-      performer: "William Kennedy"
-      person_id: "110984"
       billing: null
       start: null
       end: null
@@ -795,11 +767,9 @@ No pre-Broadway engagement recorded.
 | Dancer | Dorothy Scott |
 | Dancer | Esther Villavicencio |
 | Dancer | Evelyn Taylor |
-| Dancer | Frank Andre |
 | Dancer | Jose Gutierrez |
 | Dancer | Art Hutchinson |
 | Dancer | Loi Leabo |
-| Dancer | Loren Hightower |
 | Dancer | Lucia Lambert |
 | Dancer | Mavis Ray |
 | Dancer | Mona Jo Tritsch |
@@ -818,7 +788,6 @@ No pre-Broadway engagement recorded.
 | Sandy Dean; Singer | William Kennedy |
 | Singer | Betsy Hepburn |
 | Singer | Betty Jane Schwering |
-| Singer | William Kennedy |
 | Singer | Hanna Owen |
 | Singer | Harris W Davis |
 | Singer | Helen Guile |
@@ -841,7 +810,6 @@ No pre-Broadway engagement recorded.
 | Sword Dancer | Frank Andre |
 | Sword Dancer | Loren Hightower |
 | Sword Dancer | Arthur Hutchinson |
-| Sword Dancer | Paul Olson |
 | Sword Dancer | Ben Gillespie |
 | Sword Dancer; Dancer | Paul Olson |
 | Tommy Albright | Peter Palmer |

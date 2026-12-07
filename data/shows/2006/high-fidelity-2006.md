@@ -58,13 +58,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Charlie"
-      performer: "Emily Swallow"
-      person_id: "30792"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Performer"
       performer: "George Merrick"
       person_id: "39129"
@@ -86,13 +79,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Middle-Aged Guy"
-      performer: "Jeb Brown"
-      person_id: "54116"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Laura"
       performer: "Jenn Colella"
       person_id: "54409"
@@ -100,23 +86,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Bruce"
-      performer: "Jon Patrick Walker"
-      person_id: "59054"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Futon Guy"
       performer: "Justin Brill"
       person_id: "61561"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Alison"
-      performer: "Kirsten Wyatt"
-      person_id: "63947"
       billing: null
       start: null
       end: null
@@ -131,13 +103,6 @@ people:
     - character: "Performer"
       performer: "Paul Castree"
       person_id: "87505"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Jackie"
-      performer: "Rachel Stern"
-      person_id: "90879"
       billing: null
       start: null
       end: null
@@ -975,13 +940,10 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| Alison | Kirsten Wyatt |
 | Alison; Anna | Kirsten Wyatt |
 | Back-up Singer; Penny | Anne Warren |
 | Barry | Jay Klaitz |
-| Bruce | Jon Patrick Walker |
 | Bruce; T.M.P.M.I.T.W. | Jon Patrick Walker |
-| Charlie | Emily Swallow |
 | Charlie; Marie LaSalle | Emily Swallow |
 | Dick | Christian Anderson |
 | Futon Guy | Justin Brill |
@@ -989,10 +951,8 @@ No pre-Broadway engagement recorded.
 | Hipster | Andrew C Call |
 | Hipster; Roadie | Andrew Call |
 | Ian; Middle-Aged Guy | Jeb Brown |
-| Jackie | Rachel Stern |
 | Jackie; Liz | Rachel Stern |
 | Laura | Jenn Colella |
-| Middle-Aged Guy | Jeb Brown |
 | Performer | Betsy Morgan |
 | Performer | Tom Plotkin |
 | Performer | George Merrick |

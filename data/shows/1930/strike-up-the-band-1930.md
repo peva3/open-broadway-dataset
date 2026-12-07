@@ -38,13 +38,6 @@ people:
       end: null
       note: null
     - character: "Colonel Holmes"
-      performer: "Bobby Clark"
-      person_id: "12259"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Colonel Holmes"
       performer: "\"i\" Bobby Clark"
       person_id: "12260"
       billing: null
@@ -65,20 +58,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Ethel Britton"
-      person_id: "31952"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Ethel Kenyon"
-      person_id: "32088"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Timothy Harper"
       performer: "Gordon Smith"
       person_id: "41351"
@@ -93,13 +72,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Joyce Coles"
-      person_id: "60500"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Joan Fletcher"
       performer: "Margaret Schilling"
       person_id: "72645"
@@ -107,44 +79,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Chorus"
-      performer: "Marion Miller"
-      person_id: "74148"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Herr Konrad"
-      performer: "Maurice Lapue"
-      person_id: "77176"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Gideon"
-      performer: "Paul McCullough"
-      person_id: "87829"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Richard K. Sloane"
       performer: "Robert Bentley"
       person_id: "93762"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Chorus"
-      performer: "Virginia Barnes"
-      person_id: "107787"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Sergeant"
-      performer: "Walter Fairmont"
-      person_id: "109045"
       billing: null
       start: null
       end: null
@@ -383,22 +320,14 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Anne Draper | Doris Carson |
-| Chorus | Virginia Barnes |
-| Chorus | Marion Miller |
 | Chorus; Doris Dumme | Marion Miller |
 | Chorus; Sergeant | Walter Fairmont |
 | Chorus; Soisette | Virginia Barnes |
 | Chorus; Suzette | Ethel Britton |
-| Colonel Holmes | Bobby Clark |
 | Colonel Holmes | "i" Bobby Clark |
 | Colonel Holmes; Man About Town | Bobby Clark |
 | Doctor; Herr Konrad | Maurice Lapue |
-| Ensemble/Other Roles | Ethel Britton |
-| Ensemble/Other Roles | Ethel Kenyon |
-| Ensemble/Other Roles | Joyce Coles |
-| Gideon | Paul McCullough |
 | Gideon; Man About Town | Paul McCullough |
-| Herr Konrad | Maurice Lapue |
 | Horace J. Fletcher | Dudley Clements |
 | Jim Townsend | Jerry Goff |
 | Joan Fletcher | Margaret Schilling |
@@ -406,7 +335,6 @@ No pre-Broadway engagement recorded.
 | Myra Meade | Ethel Kenyon |
 | Premiere Danseuse | Joyce Coles |
 | Richard K. Sloane | Robert Bentley |
-| Sergeant | Walter Fairmont |
 | Timothy Harper | Gordon Smith |
 
 Roles are alphabetical; the source does not preserve billing order.

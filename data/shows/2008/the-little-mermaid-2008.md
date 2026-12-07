@@ -45,13 +45,6 @@ people:
       end: null
       note: null
     - character: "Ensemble"
-      performer: "Arbender J Robinson"
-      person_id: "6434"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
       performer: "Bahiyah Sayyed Gaines"
       person_id: "8077"
       billing: null
@@ -135,13 +128,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble"
-      performer: "Heidi Blickenstaff"
-      person_id: "44925"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Flounder"
       performer: "JJ Singleton"
       person_id: "49939"
@@ -170,13 +156,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble"
-      performer: "John Treacy Egan"
-      person_id: "58692"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Grimsby"
       performer: "Jonathan Freeman"
       person_id: "59132"
@@ -198,13 +177,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Pilot"
-      performer: "Merwin Foard"
-      person_id: "78322"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "King Triton"
       performer: "Norm Lewis"
       person_id: "85263"
@@ -215,13 +187,6 @@ people:
     - character: "Performer"
       performer: "Price Waldman"
       person_id: "90399"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Gull"
-      performer: "Robert Creighton"
-      person_id: "93932"
       billing: null
       start: null
       end: null
@@ -243,13 +208,6 @@ people:
     - character: "Ariel"
       performer: "Sierra Boggess"
       person_id: "100208"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Tim Federle"
-      person_id: "104943"
       billing: null
       start: null
       end: null
@@ -292,13 +250,6 @@ people:
     - character: "Unnamed role"
       performer: "Faith Prince"
       person_id: "33387"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Heidi Blickenstaff"
-      person_id: "44925"
       billing: null
       start: null
       end: null
@@ -2155,7 +2106,6 @@ No pre-Broadway engagement recorded.
 | Ariel | Sierra Boggess |
 | Carlotta; Ensemble | Heidi Blickenstaff |
 | Chef Louis; Ensemble | John Treacy Egan |
-| Ensemble | Tim Federle |
 | Ensemble | Zakiya Young |
 | Ensemble | Adrian Bailey |
 | Ensemble | Bret Shuford |
@@ -2164,10 +2114,7 @@ No pre-Broadway engagement recorded.
 | Ensemble | Cicily Daniels |
 | Ensemble | Alan Mingo Jr. |
 | Ensemble | Daniel J Watts |
-| Ensemble | Heidi Blickenstaff |
-| Ensemble | John Treacy Egan |
 | Ensemble | Kay Trinidad |
-| Ensemble | Arbender J Robinson |
 | Ensemble | Bahiyah Hibah |
 | Ensemble | Bahiyah Sayyed Gaines |
 | Ensemble | Ben Hartley |
@@ -2184,7 +2131,6 @@ No pre-Broadway engagement recorded.
 | Flounder | Cody Hanford |
 | Flounder | JJ Singleton |
 | Grimsby | Jonathan Freeman |
-| Gull | Robert Creighton |
 | Jetsam | Derrick Baskin |
 | King Triton | Norm Lewis |
 | Performer | Betsy Morgan |
@@ -2193,7 +2139,6 @@ No pre-Broadway engagement recorded.
 | Performer | Joanne Manning |
 | Performer | Meredith Inglesby |
 | Performer | Price Waldman |
-| Pilot | Merwin Foard |
 | Prince Eric | Sean Palmer |
 | Scuttle | Eddie Korbich |
 | Sebastian | Tituss Burgess |
@@ -2201,7 +2146,6 @@ No pre-Broadway engagement recorded.
 | Unnamed role | Alan Mingo Jr. |
 | Unnamed role | Eric LaJuan Summers |
 | Unnamed role | Faith Prince |
-| Unnamed role | Heidi Blickenstaff |
 | Unnamed role | Rogelio Douglas Jr. |
 | Unnamed role | Drew Seeley |
 | Unnamed role | Major Curda |

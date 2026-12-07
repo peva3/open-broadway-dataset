@@ -30,20 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Alan Gregg"
-      performer: "Edmund C Davys"
-      person_id: "27281"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Waiter"
-      performer: "Hugh A Rose"
-      person_id: "47633"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Major W.H. Lewis ( \"Warnie\")"
       performer: "Ian Sullivan"
       person_id: "47960"
@@ -79,13 +65,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Registrar"
-      performer: "Mary Layne"
-      person_id: "75979"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Major W.H. Lewis ( \"Warnie\")"
       performer: "Michael Allinson"
       person_id: "78410"
@@ -114,13 +93,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Major W.H. Lewis (\"Warnie\")"
-      performer: "Michael Allinson"
-      person_id: "78410"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Alan Gregg; Doctor"
       performer: "Edmund C Davys"
       person_id: "27281"
@@ -128,23 +100,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Douglas [Alternate]"
-      performer: "Jonathan Gold"
-      person_id: "59139"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Nurse; Registrar"
       performer: "Mary Layne"
       person_id: "75979"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Douglas [Alternate]"
-      performer: "Lance Robinson"
-      person_id: "64563"
       billing: null
       start: null
       end: null
@@ -584,24 +542,18 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| Alan Gregg | Edmund C Davys |
 | Alan Gregg; Doctor | Edmund C Davys |
 | C.S. Lewis | Nigel Hawthorne |
 | Christopher Riley | Paul Sparer |
 | Clerk; Dr. Oakley; Priest; Waiter | Hugh A Rose |
 | Douglas | Jonathan Gold |
 | Douglas | Lance Robinson |
-| Douglas [Alternate] | Jonathan Gold |
-| Douglas [Alternate] | Lance Robinson |
 | Joy Davidman | Jane Alexander |
 | Major W.H. Lewis ( "Warnie") | Ian Sullivan |
 | Major W.H. Lewis ( "Warnie") | Michael Allinson |
-| Major W.H. Lewis ("Warnie") | Michael Allinson |
 | Nurse | Jennifer Sternberg |
 | Nurse; Registrar | Mary Layne |
-| Registrar | Mary Layne |
 | Rev. Harry Harrington | Robin Chadwick |
-| Waiter | Hugh A Rose |
 
 Roles are alphabetical; the source does not preserve billing order.
 

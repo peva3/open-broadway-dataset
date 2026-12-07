@@ -31,20 +31,6 @@ venues:
 people:
   cast:
     - character: "Performer"
-      performer: "Anne Hegira"
-      person_id: "5833"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Bernadette Peters"
-      person_id: "9560"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
       performer: "Betsy Dickerson"
       person_id: "10385"
       billing: null
@@ -59,13 +45,6 @@ people:
       end: null
       note: null
     - character: "Performer"
-      performer: "Joe Coe"
-      person_id: "56275"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
       performer: "Joyce Maret"
       person_id: "60532"
       billing: null
@@ -73,29 +52,8 @@ people:
       end: null
       note: null
     - character: "Performer"
-      performer: "Larry Kert"
-      person_id: "64733"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Lucille Patton"
-      person_id: "69937"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
       performer: "Mickey Gunnerson"
       person_id: "79485"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Peggy Cooper"
-      person_id: "88516"
       billing: null
       start: null
       end: null
@@ -110,13 +68,6 @@ people:
     - character: "Performer"
       performer: "Stan Page"
       person_id: "100800"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Stephen Pearlman"
-      person_id: "101365"
       billing: null
       start: null
       end: null
@@ -703,18 +654,11 @@ No pre-Broadway engagement recorded.
 | Mario (The Fool) | Larry Kert |
 | Mother | Anne Hegira |
 | Performer | Stan Page |
-| Performer | Stephen Pearlman |
 | Performer | Betsy Dickerson |
 | Performer | Hank Brunjes |
-| Performer | Joe Coe |
-| Performer | Anne Hegira |
 | Performer | Joyce Maret |
-| Performer | Larry Kert |
-| Performer | Lucille Patton |
 | Performer | Mickey Gunnerson |
-| Performer | Peggy Cooper |
 | Performer | Robert Carle |
-| Performer | Bernadette Peters |
 | Sister Claudia; Sophia; Ensemble | Susan Goeppinger |
 | The Old Man | John Coe |
 | Zampano | Stephen Pearlman |

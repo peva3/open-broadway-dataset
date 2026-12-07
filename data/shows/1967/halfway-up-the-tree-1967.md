@@ -30,55 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Performer"
-      performer: "Anthony Quayle"
-      person_id: "6243"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Eileen Herlie"
-      person_id: "28760"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Graham Jarvis"
-      person_id: "41777"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "John Tillinger"
-      person_id: "58682"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Margaret Linn"
-      person_id: "72530"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Sam Waterston"
-      person_id: "98226"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "William Larsen"
-      person_id: "111041"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Helga"
       performer: "Hanne Bork"
       person_id: "pbp-hannebork"
@@ -363,13 +314,6 @@ No pre-Broadway engagement recorded.
 | Judy | Margaret Linn |
 | Lady Fitzbuttress | Eileen Herlie |
 | Lesley | "Lesley" |
-| Performer | William Larsen |
-| Performer | Eileen Herlie |
-| Performer | Graham Jarvis |
-| Performer | John Tillinger |
-| Performer | Anthony Quayle |
-| Performer | Margaret Linn |
-| Performer | Sam Waterston |
 | Robert | Sam Waterston |
 | The Vicar | Graham Jarvis |
 | Tiny Gilliatt-Brown | William Larsen |

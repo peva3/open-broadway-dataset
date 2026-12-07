@@ -37,13 +37,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble"
-      performer: "Antonio Cipriano"
-      person_id: "6358"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Frankie Healy"
       performer: "Celia Gooding"
       person_id: "15722"
@@ -58,13 +51,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble"
-      performer: "Ebony Williams"
-      person_id: "26513"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Mary Jane Healy"
       performer: "Elizabeth Stanley"
       person_id: "29758"
@@ -75,27 +61,6 @@ people:
     - character: "Ensemble"
       performer: "Ezra Menas"
       person_id: "33122"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Heather Lang"
-      person_id: "44868"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Jane Bruce"
-      person_id: "52493"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "John Cardoza"
-      person_id: "57076"
       billing: null
       start: null
       end: null
@@ -128,37 +93,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble"
-      performer: "Laurel Harris"
-      person_id: "65051"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Jo"
       performer: "Lauren Patten"
       person_id: "65088"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Logan Hart"
-      person_id: "68278"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Max Kumangai"
-      person_id: "77359"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Nora Schell"
-      person_id: "85218"
       billing: null
       start: null
       end: null
@@ -1641,19 +1578,10 @@ No pre-Broadway engagement recorded.
 | Doctor; Chorus | Max Kumangai |
 | Drug Dealer; Chorus | John Cardoza |
 | Ensemble | Yeman Brown |
-| Ensemble | Ebony Williams |
 | Ensemble | Ezra Menas |
-| Ensemble | Heather Lang |
-| Ensemble | Jane Bruce |
-| Ensemble | John Cardoza |
 | Ensemble | Annelise Baker |
 | Ensemble | Kei Tsuruharatani |
 | Ensemble | Ken Clark |
-| Ensemble | Antonio Cipriano |
-| Ensemble | Laurel Harris |
-| Ensemble | Logan Hart |
-| Ensemble | Max Kumangai |
-| Ensemble | Nora Schell |
 | Frankie Healy | Celia Gooding |
 | Frankie Healy | Celia Rose Gooding |
 | Jill/Teacher; Chorus | Laurel Harris |

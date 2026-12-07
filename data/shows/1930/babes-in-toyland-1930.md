@@ -58,13 +58,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Performer"
-      performer: "Betty Hayden"
-      person_id: "10634"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Boy Blue"
       performer: "Billie Williams"
       person_id: "11436"
@@ -107,23 +100,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Performer"
-      performer: "Eleanor Gilmore"
-      person_id: "29053"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Jill"
       performer: "Ethel Lynne"
       person_id: "32109"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Florence Little"
-      person_id: "34133"
       billing: null
       start: null
       end: null
@@ -142,13 +121,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Max"
-      performer: "Frank Yanelli"
-      person_id: "36114"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Little Red Riding Hood"
       performer: "Gertrude Waldon"
       person_id: "40387"
@@ -159,20 +131,6 @@ people:
     - character: "The Brown Bear"
       performer: "Harry Knabenshue"
       person_id: "44133"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Jack Cameron"
-      person_id: "50121"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Jayne Waterous"
-      person_id: "53396"
       billing: null
       start: null
       end: null
@@ -198,20 +156,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Performer"
-      performer: "Lydia Lucke"
-      person_id: "70307"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Mabel Thompson"
-      person_id: "71117"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Bo-Peep"
       performer: "Margaret Byers"
       person_id: "72324"
@@ -229,20 +173,6 @@ people:
     - character: "Roderigo"
       performer: "Robert Darrell"
       person_id: "93961"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Ruth Gillette"
-      person_id: "97170"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "William Balfour"
-      person_id: "110219"
       billing: null
       start: null
       end: null
@@ -475,17 +405,7 @@ No pre-Broadway engagement recorded.
 | Jane | Betty Byron |
 | Jill | Ethel Lynne |
 | Little Red Riding Hood | Gertrude Waldon |
-| Max | Frank Yanelli |
 | Miss Muffett | Lillian Morris |
-| Performer | Betty Hayden |
-| Performer | William Balfour |
-| Performer | Eleanor Gilmore |
-| Performer | Florence Little |
-| Performer | Jack Cameron |
-| Performer | Jayne Waterous |
-| Performer | Lydia Lucke |
-| Performer | Mabel Thompson |
-| Performer | Ruth Gillette |
 | Peter | Florence Little |
 | Roderigo | Robert Darrell |
 | Sallie Waters | Eleanor Gilmore |

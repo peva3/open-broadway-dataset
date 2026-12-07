@@ -86,13 +86,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble"
-      performer: "Christopher McHale"
-      person_id: "18118"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "King Lear of Britain"
       performer: "Christopher Plummer"
       person_id: "18134"
@@ -114,13 +107,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble"
-      performer: "David Furr"
-      person_id: "21748"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Goneril"
       performer: "Domini Blythe"
       person_id: "23866"
@@ -131,13 +117,6 @@ people:
     - character: "Ensemble"
       performer: "Douglas Harmsen"
       person_id: "25682"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Curan"
-      performer: "Eric Sheffer Stevens"
-      person_id: "31251"
       billing: null
       start: null
       end: null
@@ -170,13 +149,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Cornwall's Servant"
-      performer: "Jay Edwards"
-      person_id: "53267"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Old Man"
       performer: "Leo Leyden"
       person_id: "66104"
@@ -201,13 +173,6 @@ people:
     - character: "King of France"
       performer: "Paul O'Brien"
       person_id: "87881"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Herald"
-      performer: "Quentin Maré"
-      person_id: "90590"
       billing: null
       start: null
       end: null
@@ -824,10 +789,8 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Captain; Cornwall's Servant; Ensemble | David Furr |
 | Cordelia | Claire Jullien |
-| Cornwall's Servant | Jay Edwards |
 | Cornwall's Servant; Ensemble | Christopher McHale |
 | Cornwall's Servant; Ensemble | Jay Edwards |
-| Curan | Eric Sheffer Stevens |
 | Curan; Ensemble | Eric Sheffer Stevens |
 | Doctor | William Cain |
 | Duke of Albany | Ian Deakin |
@@ -840,9 +803,7 @@ No pre-Broadway engagement recorded.
 | Ensemble | Susan Wilder |
 | Ensemble | Brian Sgambati |
 | Ensemble | Caroline Bootle |
-| Ensemble | Christopher McHale |
 | Ensemble | Christopher Randolph |
-| Ensemble | David Furr |
 | Ensemble | Douglas Harmsen |
 | Ensemble | Andy Prosky |
 | Ensemble | Matt Loney |
@@ -850,7 +811,6 @@ No pre-Broadway engagement recorded.
 | Ensemble; Herald | Quentin Maré |
 | Fool | Barry MacGregor |
 | Goneril | Domini Blythe |
-| Herald | Quentin Maré |
 | King Lear of Britain | Christopher Plummer |
 | King of France | Paul O'Brien |
 | King of France | Paul O’Brien |

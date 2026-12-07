@@ -37,13 +37,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Dr. Artinian"
-      performer: "Bill Kux"
-      person_id: "11180"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Alice Russell"
       performer: "Candice Bergen"
       person_id: "14128"
@@ -54,20 +47,6 @@ people:
     - character: "Don Blades"
       performer: "Corey Brill"
       person_id: "19742"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Dakin Matthews"
-      person_id: "20504"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Donna Hanover"
-      person_id: "24450"
       billing: null
       start: null
       end: null
@@ -89,20 +68,6 @@ people:
     - character: "Fred Parker"
       performer: "James Lecesne"
       person_id: "51796"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Jefferson Mays"
-      person_id: "54255"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "John Larroquette"
-      person_id: "57949"
       billing: null
       start: null
       end: null
@@ -145,13 +110,6 @@ people:
     - character: "Unnamed role"
       performer: "Cybill Shepherd"
       person_id: "pbp-cybillshepherd"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Angelica Page"
-      person_id: "pbp-angelicapage"
       billing: null
       start: null
       end: null
@@ -1058,7 +1016,6 @@ No pre-Broadway engagement recorded.
 | Catherine | Angelica Page |
 | Dick Jensen | Michael McKean |
 | Don Blades | Corey Brill |
-| Dr. Artinian | Bill Kux |
 | Dr. Artinian; Delegate | Bill Kux |
 | Ex-President Arthur Hockstader | James Earl Jones |
 | Former President Arthur Hockstader | James Earl Jones |
@@ -1070,10 +1027,6 @@ No pre-Broadway engagement recorded.
 | Mabel Cantwell | Kerry Butler |
 | Mitch Graham; Delegate | James Lecesne |
 | Mrs. Sue-Ellen Gamadge | Angela Lansbury |
-| Performer | Dakin Matthews |
-| Performer | Donna Hanover |
-| Performer | Jefferson Mays |
-| Performer | John Larroquette |
 | Secretary William Russell | John Larroquette |
 | Senator Clyde Carlin | Dakin Matthews |
 | Senator Joseph Cantwell | Eric McCormack |
@@ -1082,7 +1035,6 @@ No pre-Broadway engagement recorded.
 | Unnamed role | James Lecesne |
 | Unnamed role | John Stamos |
 | Unnamed role | Mark Blum |
-| Unnamed role | Angelica Page |
 | Unnamed role | Cybill Shepherd |
 | Unnamed role | Kristin Davis |
 

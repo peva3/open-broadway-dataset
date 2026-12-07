@@ -142,23 +142,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Travers"
-      performer: "William Packer"
-      person_id: "111285"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Unnamed role"
       performer: "Edward Fielding"
       person_id: "27878"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Rev. Edmund Ovington; Rev. Edmund Ovington"
-      performer: "Philip Tonge"
-      person_id: "89862"
       billing: null
       start: null
       end: null
@@ -375,10 +361,8 @@ No pre-Broadway engagement recorded.
 | Phillip De Pourville | Stephen Ker Appleby |
 | Produced in Association with | Ruth Selwyn |
 | Rev. Edmund Ovington | Philip Tonge |
-| Rev. Edmund Ovington; Rev. Edmund Ovington | Philip Tonge |
 | Rosemary Faringdon | Helen Trenholme |
 | Sir Berkeley Nightingale | Francis Compton |
-| Travers | William Packer |
 | Travers; Assistant Stage Manager | William Packer |
 | Unnamed role | Edward Fielding |
 | Victor Beamish | Gavin Muir |

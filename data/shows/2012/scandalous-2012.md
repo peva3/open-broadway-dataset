@@ -31,29 +31,8 @@ venues:
 people:
   cast:
     - character: "Ensemble"
-      performer: "Alison Luff"
-      person_id: "3599"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Benjamin Howes"
-      person_id: "9411"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
       performer: "Betsy Struxness"
       person_id: "10404"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Billie Wildrick"
-      person_id: "11434"
       billing: null
       start: null
       end: null
@@ -93,30 +72,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Robert Semple"
-      performer: "Edward Watts"
-      person_id: "28377"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Elizabeth Ward Land"
-      person_id: "29794"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble"
       performer: "Erica Dorfler"
       person_id: "31294"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Brother Bob"
-      performer: "George Hearn"
-      person_id: "38879"
       billing: null
       start: null
       end: null
@@ -138,13 +96,6 @@ people:
     - character: "Ensemble"
       performer: "Jesse Nager"
       person_id: "55123"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Joseph Dellger"
-      person_id: "59538"
       billing: null
       start: null
       end: null
@@ -173,13 +124,6 @@ people:
     - character: "Emma Jo Schaeffer"
       performer: "Roz Ryan"
       person_id: "96688"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Sam Strasfeld"
-      person_id: "98211"
       billing: null
       start: null
       end: null
@@ -943,25 +887,18 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Aimee Semple McPherson | Carolee Carmello |
-| Brother Bob | George Hearn |
 | Emma Jo Schaeffer | Roz Ryan |
 | Ensemble | Betsy Struxness |
-| Ensemble | Billie Wildrick |
 | Ensemble | Carlos L Encinias |
 | Ensemble | Corey Greenan |
 | Ensemble | Dan'yelle Williamson |
-| Ensemble | Elizabeth Ward Land |
 | Ensemble | Erica Dorfler |
-| Ensemble | Alison Luff |
 | Ensemble | Hannah Chin |
 | Ensemble | Hannah Florence |
 | Ensemble | Jesse Nager |
-| Ensemble | Joseph Dellger |
 | Ensemble | Karen Hyland |
 | Ensemble | Matt Wolfe |
 | Ensemble | Nick Cartell |
-| Ensemble | Benjamin Howes |
-| Ensemble | Sam Strasfeld |
 | Ensemble; Asa Keyes | Benjamin Howes |
 | Ensemble; Charlie Chaplin; Boxer | Sam Strasfeld |
 | Ensemble; Eve; Myrtle | Billie Wildrick |
@@ -971,7 +908,6 @@ No pre-Broadway engagement recorded.
 | Harold McPherson/Kenneth Ormiston | Andrew Samonsky |
 | James Kennedy/Brother Bob | George Hearn |
 | Minnie Kennedy | Candy Buckley |
-| Robert Semple | Edward Watts |
 | Robert Semple/David Hutton | Edward Watts |
 
 Roles are alphabetical; the source does not preserve billing order.

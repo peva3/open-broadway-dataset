@@ -72,20 +72,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Abneos"
-      performer: "Howard Caine"
-      person_id: "47374"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Second Old Man"
-      performer: "Jack Bittner"
-      person_id: "50085"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Lady in Waiting"
       performer: "Jacqueline Brookes"
       person_id: "50931"
@@ -215,27 +201,6 @@ people:
     - character: "Unnamed role"
       performer: "Michael Hogan"
       person_id: "pbp-michaelhogan"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Louis Criss"
-      person_id: "69028"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Ernest Graves"
-      person_id: "31504"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Jack Bittner"
-      person_id: "50085"
       billing: null
       start: null
       end: null
@@ -589,7 +554,6 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | A Topman | Nehemiah Persoff |
-| Abneos | Howard Caine |
 | Abneos; First Old Man | Howard Caine |
 | Ajax | Felix Munso |
 | Andromache | Barbara Jefford |
@@ -608,15 +572,11 @@ No pre-Broadway engagement recorded.
 | Polyxene | Ellen Christopher |
 | Priam | Morris Carnovsky |
 | Sailor | Louis Criss |
-| Second Old Man | Jack Bittner |
 | Senator | Tom McDermott |
 | Troilus | Peter Kerr |
 | Ulysses | Walter Fitzgerald |
-| Unnamed role | Ernest Graves |
-| Unnamed role | Jack Bittner |
 | Unnamed role | Jeanne Jerrems |
 | Unnamed role | John McLiam |
-| Unnamed role | Louis Criss |
 | Unnamed role | Michael Hogan |
 
 Roles are alphabetical; the source does not preserve billing order.

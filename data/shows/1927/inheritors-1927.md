@@ -100,13 +100,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ira Morton"
-      performer: "Robert F Ross"
-      person_id: "94079"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Doris"
       performer: "Ruth Wilton"
       person_id: "97489"
@@ -124,13 +117,6 @@ people:
     - character: "Emil Johnson"
       performer: "Wesley John"
       person_id: "109750"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Felix Fejevary, 1st."
-      performer: "Egon Brecher"
-      person_id: "28710"
       billing: null
       start: null
       end: null
@@ -294,12 +280,10 @@ No pre-Broadway engagement recorded.
 | Emil Johnson | Wesley John |
 | Felix | Alan Birmingham |
 | Felix Fejevary, 1st | Egon Brecher |
-| Felix Fejevary, 1st. | Egon Brecher |
 | Fussie | Oahlee Hubbard |
 | Grandmother | Leona Roberts |
 | Harry | Harold Moulton |
 | Horace | John Eldridge |
-| Ira Morton | Robert F Ross |
 | Ira Morton; Silas Morton | Robert F Ross |
 | Madeline Fejevary Morton | Josephine Hutchinson |
 | Professor Holden | Sayre Crawley |

@@ -72,13 +72,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Valentine"
-      performer: "Kurt Egyiawan"
-      person_id: "64211"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Orsino"
       performer: "Liam Brennan"
       person_id: "67103"
@@ -89,13 +82,6 @@ people:
     - character: "Olivia"
       performer: "Mark Rylance"
       person_id: "74783"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Officer"
-      performer: "Matt Harrington"
-      person_id: "76586"
       billing: null
       start: null
       end: null
@@ -124,13 +110,6 @@ people:
     - character: "Malvolio"
       performer: "Stephen Fry"
       person_id: "101268"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Sea Captain"
-      performer: "Terry McGinity"
-      person_id: "103573"
       billing: null
       start: null
       end: null
@@ -973,17 +952,14 @@ No pre-Broadway engagement recorded.
 | Feste | Peter Hamilton Dyer |
 | Malvolio | Stephen Fry |
 | Maria | Paul Chahidi |
-| Officer | Matt Harrington |
 | Olivia | Mark Rylance |
 | Orsino | Liam Brennan |
-| Sea Captain | Terry McGinity |
 | Sea Captain | Tony Ward |
 | Sea Captain/Priest | Terry McGinity |
 | Sebastian | Joseph Timms |
 | Servant/Officer | Bryan Paterson |
 | Sir Andrew Aguecheek | Angus Wright |
 | Sir Toby Belch | Colin Hurley |
-| Valentine | Kurt Egyiawan |
 | Valentine/Officer | Kurt Egyiawan |
 | Viola | Samuel Barnett |
 

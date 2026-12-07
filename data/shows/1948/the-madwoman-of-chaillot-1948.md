@@ -51,13 +51,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "The President"
-      performer: "Clarence Derwent"
-      person_id: "18605"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Mme. Josephine"
       performer: "Doris Rich"
       person_id: "24744"
@@ -82,20 +75,6 @@ people:
     - character: "An Adolphe Bertaut"
       performer: "Gilbert Smith"
       person_id: "40506"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "An Adolphe Bertaut"
-      performer: "Harold Grau"
-      person_id: "43292"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "One of the Press Agents"
-      performer: "James Westerfield"
-      person_id: "52288"
       billing: null
       start: null
       end: null
@@ -149,13 +128,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "One of the Prospectors"
-      performer: "Maurice Brenner"
-      person_id: "77106"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "The Flower Girl"
       performer: "Millicent Brower"
       person_id: "79974"
@@ -166,20 +138,6 @@ people:
     - character: "Mlle. Gabrielle"
       performer: "Nydia Westman"
       person_id: "85584"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Lady"
-      performer: "Patricia Courtley"
-      person_id: "86957"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "An Adolphe Bertaut"
-      performer: "Paul Byron"
-      person_id: "87491"
       billing: null
       start: null
       end: null
@@ -215,20 +173,6 @@ people:
     - character: "Lady"
       performer: "Sonia Sorel"
       person_id: "100542"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "The Prospector"
-      performer: "Vladimir Sokoloff"
-      person_id: "108275"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "An Adolphe Bertaut"
-      performer: "William Chambers"
-      person_id: "110378"
       billing: null
       start: null
       end: null
@@ -639,10 +583,7 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| An Adolphe Bertaut | William Chambers |
 | An Adolphe Bertaut | Gilbert Smith |
-| An Adolphe Bertaut | Harold Grau |
-| An Adolphe Bertaut | Paul Byron |
 | An Adolphe Bertaut; One of the Presidents | Paul Byron |
 | An Adolphe Bertaut; One of the Prospectors; The Doorman | William Chambers |
 | An Adolphe Bertaut; The Little Man | Harold Grau |
@@ -650,7 +591,6 @@ No pre-Broadway engagement recorded.
 | Dr. Jadin; Dr. Jadin | Sandro Giglio |
 | Irma | Leora Dana |
 | Lady | Sonia Sorel |
-| Lady | Patricia Courtley |
 | Lady; Lady | Barbara Pond |
 | Lady; Therese | Patricia Courtley |
 | Mlle. Gabrielle | Nydia Westman |
@@ -658,11 +598,9 @@ No pre-Broadway engagement recorded.
 | Mme. Josephine | Doris Rich |
 | One of the Presidents; The Baron | LeRoi Operti |
 | One of the Presidents; The President | Clarence Derwent |
-| One of the Press Agents | James Westerfield |
 | One of the Press Agents | Archie Smith |
 | One of the Press Agents | Sandro Giglio |
 | One of the Press Agents; The Sewer-Man | James Westerfield |
-| One of the Prospectors | Maurice Brenner |
 | One of the Prospectors; The Prospector | Vladimir Sokoloff |
 | One of the Prospectors; The Shoe-Lace Peddler | Maurice Brenner |
 | Paulette | Barbara Pond |
@@ -672,8 +610,6 @@ No pre-Broadway engagement recorded.
 | The Deaf Mute | Martin Kosleck |
 | The Flower Girl | Millicent Brower |
 | The Policeman | Ralph Roberts |
-| The President | Clarence Derwent |
-| The Prospector | Vladimir Sokoloff |
 | The Ragpicker | John Carradine |
 | The Sergeant | Richard Sanders |
 | The Street Juggler | John Beahan |

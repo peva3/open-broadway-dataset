@@ -38,13 +38,6 @@ people:
       end: null
       note: null
     - character: "High School Party"
-      performer: "Arthur Leonard"
-      person_id: "7142"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "High School Party"
       performer: "Betty Manning"
       person_id: "10720"
       billing: null
@@ -68,13 +61,6 @@ people:
     - character: "The Man's Wife"
       performer: "Elaine Ivans"
       person_id: "28887"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Police Photographer"
-      performer: "Eugene Farrell"
-      person_id: "32347"
       billing: null
       start: null
       end: null
@@ -103,13 +89,6 @@ people:
     - character: "Herbert Stanislaws"
       performer: "George Fisher"
       person_id: "38721"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "High School Party"
-      performer: "George Hunt"
-      person_id: "38917"
       billing: null
       start: null
       end: null
@@ -433,9 +412,7 @@ No pre-Broadway engagement recorded.
 | Harry Donovan | Stanley Lindahl |
 | Herbert Stanislaws | George Fisher |
 | High School Party | Betty Manning |
-| High School Party | George Hunt |
 | High School Party | Isabel Manning |
-| High School Party | Arthur Leonard |
 | High School Party | Marjorie Manning |
 | High School Party | Mell Efrid |
 | High School Party; Police Photographer | Eugene Farrell |
@@ -450,7 +427,6 @@ No pre-Broadway engagement recorded.
 | Monahan | D J Hamilton |
 | Patrick Kelly | William Gargan |
 | Police Photographer | William E Meehan |
-| Police Photographer | Eugene Farrell |
 | Richard Condon | George Baxter |
 | The Man's Wife | Elaine Ivans |
 | William B. Regan | William Farnum |

@@ -59,23 +59,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Dancer"
-      performer: "Blair Hammond"
-      person_id: "11697"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble/Other Roles"
       performer: "Bud Fleming"
       person_id: "13375"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Snub Taylor"
-      performer: "Buzz Miller"
-      person_id: "13616"
       billing: null
       start: null
       end: null
@@ -94,13 +80,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Diana Lee Nielsen"
-      person_id: "23295"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Jenny"
       performer: "Diane Coupé"
       person_id: "23355"
@@ -111,13 +90,6 @@ people:
     - character: "Ensemble/Other Roles"
       performer: "Edie Cowan"
       person_id: "26976"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Maude"
-      performer: "Ellen Halpin"
-      person_id: "29938"
       billing: null
       start: null
       end: null
@@ -143,27 +115,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Showgirl"
-      performer: "Joan Cory"
-      person_id: "55875"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Polly"
-      performer: "Joan Lowe"
-      person_id: "55960"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Adolph"
-      performer: "John Lankston"
-      person_id: "57944"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble/Other Roles"
       performer: "John Nola"
       person_id: "58241"
@@ -185,13 +136,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Mrs. O'Malley"
-      performer: "Joyce O'Neil"
-      person_id: "60545"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble/Other Roles"
       performer: "Karen Kristin"
       person_id: "61799"
@@ -207,29 +151,8 @@ people:
       end: null
       note: null
     - character: "Ensemble/Other Roles"
-      performer: "Lainie Kazan"
-      person_id: "64515"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dancer"
-      performer: "Larry Fuller"
-      person_id: "64698"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
       performer: "Lydia S Fredericks"
       person_id: "70316"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Stage Director"
-      performer: "Marc Jordan"
-      person_id: "72013"
       billing: null
       start: null
       end: null
@@ -248,30 +171,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Workman"
-      performer: "Robert Henson"
-      person_id: "94240"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Singer"
-      performer: "Robert Howard"
-      person_id: "94267"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Florenz Ziegfeld Jr."
       performer: "Roger De+Koven"
       person_id: "95373"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Singer"
-      performer: "Rose Randolf"
-      person_id: "96215"
       billing: null
       start: null
       end: null
@@ -290,13 +192,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Royce Wallace"
-      person_id: "96679"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "One of Two Stunning Showgirls"
       performer: "Sharon Vaughn"
       person_id: "99555"
@@ -307,13 +202,6 @@ people:
     - character: "Ensemble/Other Roles"
       performer: "\"i\" Sharon Vaughn"
       person_id: "99556"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Bubbles"
-      performer: "Shellie Farrell"
-      person_id: "99726"
       billing: null
       start: null
       end: null
@@ -332,23 +220,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Singer"
-      performer: "Victor R Helou"
-      person_id: "107222"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Unnamed role"
       performer: "Mimi Hines"
       person_id: "pbp-mimihines"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "George Reeder"
-      person_id: "39301"
       billing: null
       start: null
       end: null
@@ -402,13 +276,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Unnamed role"
-      performer: "Joseph Macauley"
-      person_id: "59802"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ben; Snub Taylor"
       performer: "Buzz Miller"
       person_id: "13616"
@@ -419,13 +286,6 @@ people:
     - character: "Unnamed role"
       performer: "Bud Spencer"
       person_id: "13389"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Larry Fuller"
-      person_id: "64698"
       billing: null
       start: null
       end: null
@@ -1479,13 +1339,10 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| Adolph | John Lankston |
 | Adolph; Singer; Ziegfeld Tenor | John Lankston |
 | Ben; Snub Taylor | Buzz Miller |
-| Bubbles | Shellie Farrell |
 | Bubbles; Dancer | Shellie Farrell |
 | Cathy; Showgirl | Joan Cory |
-| Dancer | Blair Hammond |
 | Dancer | Bud Fleming |
 | Dancer | Christine Dalsey |
 | Dancer | Alan Peterson |
@@ -1493,7 +1350,6 @@ No pre-Broadway engagement recorded.
 | Dancer | John Nola |
 | Dancer | Jose Ahumada |
 | Dancer | Karen Kristin |
-| Dancer | Larry Fuller |
 | Dancer | Rosemary Jelincic |
 | Dancer; Five Finger Finney | Alan Weeks |
 | Dancer; Maude | Ellen Halpin |
@@ -1505,18 +1361,15 @@ No pre-Broadway engagement recorded.
 | Ensemble/Other Roles | Bud Fleming |
 | Ensemble/Other Roles | Christine Dalsey |
 | Ensemble/Other Roles | Alan E Weeks |
-| Ensemble/Other Roles | Diana Lee Nielsen |
 | Ensemble/Other Roles | Edie Cowan |
 | Ensemble/Other Roles | Jeanne McLaren |
 | Ensemble/Other Roles | John Nola |
 | Ensemble/Other Roles | Jose Ahumada |
 | Ensemble/Other Roles | Karen Kristin |
-| Ensemble/Other Roles | Lainie Kazan |
 | Ensemble/Other Roles | Lydia S Fredericks |
 | Ensemble/Other Roles | Mary Louise |
 | Ensemble/Other Roles | Prudence Adams |
 | Ensemble/Other Roles | Rosemary Jelincic |
-| Ensemble/Other Roles | Royce Wallace |
 | Ensemble/Other Roles | "i" Sharon Vaughn |
 | Fanny Brice | Barbra Streisand |
 | Florenz Ziegfeld Jr. | Roger De+Koven |
@@ -1524,33 +1377,24 @@ No pre-Broadway engagement recorded.
 | Jenny | Diane Coupé |
 | Jenny; Showgirl | Diane Coup&eacute; |
 | John, Stage Manager; Singer; Workman | Robert Howard |
-| Maude | Ellen Halpin |
 | Mimsey; One of the Two Showgirls; Showgirl | Sharon Vaughn |
 | Mr. Renaldi; Singer; Stage Director | Marc Jordan |
 | Mrs. Brice | Kay Medford |
 | Mrs. Meeker; Singer | Lydia Fredericks |
 | Mrs. Nadler; Singer | Rose Randolf |
-| Mrs. O'Malley | Joyce O'Neil |
 | Mrs. O'Malley; Singer | Joyce O'Neil |
 | Mrs. Strakosh | Jean Stapleton |
 | Nick Arnstein | Sydney Chaplin |
 | One of the Two Showgirls; Showgirl | Diana Lee Nielsen |
 | One of Two Stunning Showgirls | Sharon Vaughn |
-| Polly | Joan Lowe |
-| Showgirl | Joan Cory |
 | Showgirl | Prudence Adams |
 | Showgirl | Rosemary Yellen |
 | Showgirl; Vera | Lainie Kazan |
 | Singer | Stephanie Reynolds |
-| Singer | Victor R Helou |
 | Singer | Albert Zimmerman |
 | Singer | Jeanne McLaren |
 | Singer | Mary Louise |
-| Singer | Robert Howard |
-| Singer | Rose Randolf |
 | Singer; Workman | Robert Henson |
-| Snub Taylor | Buzz Miller |
-| Stage Director | Marc Jordan |
 | Tom Keeney | Joseph Macauley |
 | Unnamed role | Beulah Garrick |
 | Unnamed role | William Larsen |
@@ -1558,13 +1402,9 @@ No pre-Broadway engagement recorded.
 | Unnamed role | Alan Manson |
 | Unnamed role | Elizabeth Moore |
 | Unnamed role | Fritzi Burr |
-| Unnamed role | George Reeder |
 | Unnamed role | Johnny Desmond |
-| Unnamed role | Joseph Macauley |
-| Unnamed role | Larry Fuller |
 | Unnamed role | Phil Ford |
 | Unnamed role | Mimi Hines |
-| Workman | Robert Henson |
 | Ziegfeld Lead Dancer | George Reeder |
 
 Roles are alphabetical; the source does not preserve billing order.

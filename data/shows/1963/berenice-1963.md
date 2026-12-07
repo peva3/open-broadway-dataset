@@ -58,13 +58,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Unnamed role"
-      performer: "Marie Bell"
-      person_id: "73340"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Paulin"
       performer: "Serge Bossac"
       person_id: "99280"
@@ -254,7 +247,6 @@ No pre-Broadway engagement recorded.
 | Phenice | Florence Ennery |
 | Rutile | Tristani |
 | Titus | Claude Giraud |
-| Unnamed role | Marie Bell |
 
 Roles are alphabetical; the source does not preserve billing order.
 

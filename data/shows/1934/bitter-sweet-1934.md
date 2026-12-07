@@ -37,48 +37,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Mrs. Vale"
-      performer: "Anna Werth"
-      person_id: "5729"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Mrs. Proutie"
-      performer: "Beatrice Berenson"
-      person_id: "8743"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Mrs. Bethel"
-      performer: "Beulah Blake"
-      person_id: "10889"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Lord Edgar James"
-      performer: "Brian Davis"
-      person_id: "12835"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Cameron York"
-      person_id: "14055"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Lotte"
-      performer: "Carol Boyer"
-      person_id: "14676"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Singing Girl"
       performer: "Carol Chandler"
       person_id: "14686"
@@ -121,13 +79,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Footman"
-      performer: "Don Drew"
-      person_id: "23950"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Singing Girl"
       performer: "Dorothy Forsythe"
       person_id: "25083"
@@ -135,30 +86,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Boy"
-      performer: "Earl Mason"
-      person_id: "26411"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Elizabeth Crandall"
-      person_id: "29530"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Lady Devon"
       performer: "Ethel Morrison"
       person_id: "32141"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Sari Linden"
-      performer: "Evelyn Herbert"
-      person_id: "32903"
       billing: null
       start: null
       end: null
@@ -177,13 +107,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Bertram Sellick"
-      performer: "Frank Grinnell"
-      person_id: "35513"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Boy"
       performer: "Gerald Moore"
       person_id: "39916"
@@ -194,41 +117,6 @@ people:
     - character: "Manon"
       performer: "Hannah Toback"
       person_id: "43079"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Mr. Bethel"
-      performer: "Harold Abbey"
-      person_id: "43199"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "The Hon. Hugh Devon"
-      performer: "Henry Rabke"
-      person_id: "46336"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Herbert Weber"
-      person_id: "46755"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "The Butler"
-      performer: "Jack Fago"
-      person_id: "50234"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Lord Henry Jade"
-      performer: "Jack Richards"
-      person_id: "50601"
       billing: null
       start: null
       end: null
@@ -275,13 +163,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Footman"
-      performer: "Leon Sabater"
-      person_id: "66269"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Captain August Lutte"
       performer: "Leonard Ceeley"
       person_id: "66357"
@@ -292,20 +173,6 @@ people:
     - character: "Dancing Girl"
       performer: "Leonora Jumps"
       person_id: "66528"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Harriet"
-      performer: "Marion Carlisle"
-      person_id: "73988"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Victoria"
-      performer: "Martha Boyer"
-      person_id: "75045"
       billing: null
       start: null
       end: null
@@ -324,13 +191,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Performer"
-      performer: "Mary Wrick"
-      person_id: "76353"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Dancing Girl"
       performer: "Muriel Brown"
       person_id: "82903"
@@ -341,20 +201,6 @@ people:
     - character: "Dancing Girl"
       performer: "Pavla Pavlick"
       person_id: "88335"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Honor"
-      performer: "Ruth Adams"
-      person_id: "97030"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Lord Edgar James"
-      performer: "Samuel Thomas"
-      person_id: "98427"
       billing: null
       start: null
       end: null
@@ -390,13 +236,6 @@ people:
     - character: "Mr. Proutie"
       performer: "Trueman Gaige"
       person_id: "106266"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Victor Casmore"
-      person_id: "107142"
       billing: null
       start: null
       end: null
@@ -733,9 +572,7 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Accompanist | Theodore Schnyder |
-| Bertram Sellick | Frank Grinnell |
 | Bertram Sellick; Boy; The Duke of Tenterton | Frank Grinnell |
-| Boy | Earl Mason |
 | Boy | Gerald Moore |
 | Boy | John Moore |
 | Boy | Martin Shepard |
@@ -761,40 +598,22 @@ No pre-Broadway engagement recorded.
 | Dancing Girl | Pavla Pavlick |
 | Dolly Chamberlain | Mary Wrick |
 | Effie; Mrs. Bethel; Singing Girl | Beulah Blake |
-| Footman | Don Drew |
-| Footman | Leon Sabater |
 | Footman | Martin Shepherd |
 | Freda; Gloria; Mrs. Proutie; Singing Girl | Beatrice Berenson |
 | Gussie | Kay Simmons |
 | Hansi; Harriet; Lady James; Singing Girl | Marion Carlisle |
-| Harriet | Marion Carlisle |
 | Herr Schlick; Sir Arthur Fenchurch | Victor Casmore |
-| Honor | Ruth Adams |
 | Honor; Lord Sorrel; Singing Girl | Ruth Adams |
 | Hugh Devon; The Hon. Hugh Devon | Henry Rabke |
 | Jane; Mrs. Vale; Singing Girl | Anna Werth |
 | Lady Devon | Ethel Morrison |
-| Lord Edgar James | Brian Davis |
-| Lord Edgar James | Samuel Thomas |
-| Lord Henry Jade | Jack Richards |
 | Lord Henry Jekyll | Herbert Weber |
-| Lotte | Carol Boyer |
 | Lotte; Singing Girl | Carol Boyer |
 | Manon | Hannah Toback |
-| Mr. Bethel | Harold Abbey |
 | Mr. Proutie | Trueman Gaige |
-| Mrs. Bethel | Beulah Blake |
 | Mrs. Devon | Frances Marion Comstock |
 | Mrs. Millick | Elizabeth Crandall |
-| Mrs. Proutie | Beatrice Berenson |
-| Mrs. Vale | Anna Werth |
-| Performer | Victor Casmore |
-| Performer | Cameron York |
-| Performer | Elizabeth Crandall |
-| Performer | Herbert Weber |
-| Performer | Mary Wrick |
 | Sarah Millick; Sari Linden; The Marchioness of Shayne | Evelyn Herbert |
-| Sari Linden | Evelyn Herbert |
 | Singing Girl | Suzanne Gaye |
 | Singing Girl | Carol Chandler |
 | Singing Girl | Carol Laski |
@@ -803,12 +622,9 @@ No pre-Broadway engagement recorded.
 | Singing Girl | Katherine Sheridan |
 | Singing Girl | Sherry Lee |
 | Singing Girl; The Duchess of Tenterton; Victoria | Martha Boyer |
-| The Butler | Jack Fago |
-| The Hon. Hugh Devon | Henry Rabke |
 | The Marquis of Shayne | Clyde Kelly |
 | The Marquis of Steere | Jay Conley |
 | Vernon Craft; Vincent Howard | Cameron York |
-| Victoria | Martha Boyer |
 
 Roles are alphabetical; the source does not preserve billing order.
 

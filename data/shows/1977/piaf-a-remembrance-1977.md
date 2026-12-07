@@ -30,48 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Performer"
-      performer: "Donald Hampton"
-      person_id: "24260"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Douglas Andros"
-      person_id: "25627"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Edmund Lyndeck"
-      person_id: "27326"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Gregory Salata"
-      person_id: "42007"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Juliette Koka"
-      person_id: "61305"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Lou Bedford"
-      person_id: "68868"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Edith Piaf"
       performer: "Juliette Koka"
       person_id: "61305"
@@ -292,12 +250,6 @@ No pre-Broadway engagement recorded.
 | Louis Leplee | Edmund Lyndeck |
 | Loulou Barrier | Douglas Andros |
 | Marcel Cerdan | Lou Bedford |
-| Performer | Donald Hampton |
-| Performer | Douglas Andros |
-| Performer | Edmund Lyndeck |
-| Performer | Gregory Salata |
-| Performer | Juliette Koka |
-| Performer | Lou Bedford |
 | Theo Sarapo | Gregory Salata |
 
 Roles are alphabetical; the source does not preserve billing order.

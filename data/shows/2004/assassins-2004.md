@@ -37,13 +37,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Emma Goldman"
-      performer: "Anne L Nathan"
-      person_id: "5851"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Sara Jane Moore"
       performer: "Becky Ann Baker"
       person_id: "8971"
@@ -72,23 +65,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Billy"
-      performer: "Eamon Foley"
-      person_id: "26337"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Leon Czolgosz"
       performer: "James Barbour"
       person_id: "51196"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "James Blaine"
-      performer: "James Clow"
-      person_id: "51338"
       billing: null
       start: null
       end: null
@@ -135,23 +114,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble"
-      performer: "Merwin Foard"
-      person_id: "78322"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "John Wilkes Booth"
       performer: "Michael Cerveris"
       person_id: "78530"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Balladeer"
-      performer: "Neil Patrick Harris"
-      person_id: "84158"
       billing: null
       start: null
       end: null
@@ -1248,21 +1213,16 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| Balladeer | Neil Patrick Harris |
 | Balladeer; Lee Harvey Oswald | Neil Patrick Harris |
-| Billy | Eamon Foley |
 | Billy; Ensemble | Eamon Foley |
 | Charles Guiteau | Denis O'Hare |
 | David Herold | Brandon Wardell |
 | David Herold; Ensemble | Brandon Sean Wardell |
-| Emma Goldman | Anne L Nathan |
 | Emma Goldman; Ensemble | Anne L Nathan |
 | Ensemble | Kendra Kassebaum |
-| Ensemble | Merwin Foard |
 | Ensemble; James Blaine; President Gerald Ford | James Clow |
 | Ensemble; President James Garfield | Merwin Foard |
 | Giuseppe Zangara | Jeffrey Kuhn |
-| James Blaine | James Clow |
 | John Hinckley | Alexander Gemignani |
 | John Wilkes Booth | Michael Cerveris |
 | Leon Czolgosz | James Barbour |

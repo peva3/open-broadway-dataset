@@ -44,23 +44,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Miss Wong"
-      performer: "Baayork Lee"
-      person_id: "8018"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Intern's Date"
       performer: "Barbara Alston"
       person_id: "8107"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Clancy's Employee"
-      performer: "Betsy Haug"
-      person_id: "10389"
       billing: null
       start: null
       end: null
@@ -124,20 +110,6 @@ people:
     - character: "Clancy's Lounge Patron"
       performer: "Gene Cooper"
       person_id: "37918"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Intern"
-      performer: "Gerry O'Hara"
-      person_id: "40121"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Intern's Date"
-      performer: "Graciela Daniele"
-      person_id: "41747"
       billing: null
       start: null
       end: null
@@ -226,20 +198,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Clancy's Lounge Patron"
-      performer: "Michael Shawn"
-      person_id: "79168"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Madison Square Garden Attendant"
-      performer: "Michael Vita"
-      person_id: "79264"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Peggy Olson"
       performer: "Millie Slavin"
       person_id: "80019"
@@ -271,27 +229,6 @@ people:
     - character: "Chuck Baxter"
       performer: "Peter Lombard"
       person_id: "89302"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Clancy's Lounge Patron"
-      performer: "Rita O'Connor"
-      person_id: "93517"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "New Young Executive"
-      performer: "Rod Barry"
-      person_id: "95250"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Clancy's Lounge Patron"
-      performer: "Scott Pearson"
-      person_id: "99037"
       billing: null
       start: null
       end: null
@@ -339,13 +276,6 @@ people:
       end: null
       note: null
     - character: "Unnamed role"
-      performer: "Norman Shelly"
-      person_id: "85494"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
       performer: "James Congdon"
       person_id: "51349"
       billing: null
@@ -369,13 +299,6 @@ people:
     - character: "Unnamed role"
       performer: "Lada Edmund"
       person_id: "64489"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Baayork Lee"
-      person_id: "8018"
       billing: null
       start: null
       end: null
@@ -422,30 +345,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Unnamed role"
-      performer: "Dick O'Neill"
-      person_id: "23508"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Miss Polanski; Clancy's Employee"
       performer: "Margo Sappington"
       person_id: "72861"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Barbara Alston"
-      person_id: "8107"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Julane Stites"
-      person_id: "60831"
       billing: null
       start: null
       end: null
@@ -1451,18 +1353,14 @@ No pre-Broadway engagement recorded.
 | Bartender Eugene; Madison Square Garden Attendant | Michael Vita |
 | Chuck Baxter | Jerry Orbach |
 | Chuck Baxter | Peter Lombard |
-| Clancy's Employee | Betsy Haug |
 | Clancy's Employee; Dining Room Hostess | Betsy Haug |
 | Clancy's Employee; Intern's Date | Graciela Daniele |
 | Clancy's Lounge Patron | Bob Fitch |
 | Clancy's Lounge Patron | Gene Cooper |
 | Clancy's Lounge Patron | Julane Stites |
 | Clancy's Lounge Patron | Melissa Stoneburn |
-| Clancy's Lounge Patron | Michael Shawn |
 | Clancy's Lounge Patron | Neil Jones |
-| Clancy's Lounge Patron | Rita O'Connor |
 | Clancy's Lounge Patron | Robert Fitch |
-| Clancy's Lounge Patron | Scott Pearson |
 | Clancy's Lounge Patron; Company Nurse | Kelly Bishop |
 | Clancy's Lounge Patron; Dentist's Nurse | Rita O'Connor |
 | Clancy's Lounge Patron; Intern | Michael Shawn |
@@ -1473,8 +1371,6 @@ No pre-Broadway engagement recorded.
 | Dr. Dreyfuss | A Larry Haines |
 | Fran Kubelik | Jill O'Hara |
 | Helen Sheldrake | Kay Oslin |
-| Intern | Gerry O'Hara |
-| Intern's Date | Graciela Daniele |
 | Intern's Date | Barbara Alston |
 | J.D. Sheldrake | Edward Winter |
 | Jesse Vanderhof | Dick O'Neill |
@@ -1482,15 +1378,12 @@ No pre-Broadway engagement recorded.
 | Karl Kubelik | "i" Ken Howard |
 | Karl Kubelik; Bartender Eddie | Ken Howard |
 | Lum Ding Hostess; Miss Wong | Baayork Lee |
-| Madison Square Garden Attendant | Michael Vita |
 | Marge MacDougall | Marian Mercer |
 | Miss Polanski; Clancy's Employee | Margo Sappington |
 | Miss Polansky | Margo Sappington |
-| Miss Wong | Baayork Lee |
 | Mr. Dobitch | Paul Reed |
 | Mr. Eichelberger | Vince O'Brien |
 | Mr. Kirkeby | Norman Shelly |
-| New Young Executive | Rod Barry |
 | Orchestra Voice | Bettye McCormick |
 | Orchestra Voice | Ilona Simon |
 | Orchestra Voice | Kelly Britt |
@@ -1501,21 +1394,16 @@ No pre-Broadway engagement recorded.
 | Sylvia Gilhooley | Adrienne Angel |
 | Unnamed role | Tony Roberts |
 | Unnamed role | Bill Gerber |
-| Unnamed role | Dick O'Neill |
 | Unnamed role | Dick Sabol |
 | Unnamed role | Don Fellows |
 | Unnamed role | Gene Rupert |
 | Unnamed role | Henry Sutton |
 | Unnamed role | James Congdon |
 | Unnamed role | Jenny O'Hara |
-| Unnamed role | Julane Stites |
 | Unnamed role | Lada Edmund |
 | Unnamed role | Lorna Luft |
 | Unnamed role | Marilyn Child |
 | Unnamed role | Mary Louise Wilson |
-| Unnamed role | Baayork Lee |
-| Unnamed role | Barbara Alston |
-| Unnamed role | Norman Shelly |
 | Unnamed role | Pam Zarit |
 | Unnamed role | Richard Korthaze |
 | Unnamed role | Ronn Carroll |

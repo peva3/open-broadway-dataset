@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Gertrude \"Lulu\" Fitter Malardino"
-      performer: "Audrie Neenan"
-      person_id: "7659"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "John Joseph \"Jo Jo\" Finn"
       performer: "Bernie McInerney"
       person_id: "9789"
@@ -61,13 +54,6 @@ people:
     - character: "Man with Newspaper"
       performer: "Dale Helward"
       person_id: "20520"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Fran Duffy"
-      performer: "Faye Dunaway"
-      person_id: "33548"
       billing: null
       start: null
       end: null
@@ -481,10 +467,8 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Aloysius "Wishy" Burke | Paul McCrane |
-| Fran Duffy | Faye Dunaway |
 | Fran Duffy; Frances Anna Duffy; Frances Anna Duffy Walsh; Frances Walsh | Faye Dunaway |
 | Frances Walsh | Joan MacIntosh |
-| Gertrude "Lulu" Fitter Malardino | Audrie Neenan |
 | Gertrude "Lulu" Fitter; Gertrude "Lulu" Fitter Malardino; Lulu Fitter | Audrie Neenan |
 | Gertrude Graham Finn | Beverly May |
 | Herman Crump | Kurt Knudson |

@@ -94,13 +94,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Richard"
-      performer: "Bob Burton"
-      person_id: "11951"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble"
       performer: "Buddy Lavon"
       person_id: "13428"
@@ -188,13 +181,6 @@ people:
     - character: "Ensemble"
       performer: "Frances Stevens"
       person_id: "34833"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Pete"
-      performer: "Frank Daley"
-      person_id: "35351"
       billing: null
       start: null
       end: null
@@ -384,13 +370,6 @@ people:
     - character: "Ensemble"
       performer: "Kay Mason"
       person_id: "62859"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Ken Pulsifer"
-      person_id: "63218"
       billing: null
       start: null
       end: null
@@ -622,13 +601,6 @@ people:
     - character: "Ensemble"
       performer: "Vera Villon"
       person_id: "106939"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Charlie"
-      performer: "Vincent Simonin"
-      person_id: "107472"
       billing: null
       start: null
       end: null
@@ -901,7 +873,6 @@ No pre-Broadway engagement recorded.
 | Babe Jackson | Miller and Lyles |
 | Carlos Zarega | John Haynes |
 | Carolyn | Kitty Coleman |
-| Charlie | Vincent Simonin |
 | Charlie; Ensemble | Vincent Simonin |
 | Emma Lou Randolph | Mayo Methot |
 | Ensemble | Snippy Mason |
@@ -949,7 +920,6 @@ No pre-Broadway engagement recorded.
 | Ensemble | Josephine Gray |
 | Ensemble | Josephine Mostler |
 | Ensemble | Kay Mason |
-| Ensemble | Ken Pulsifer |
 | Ensemble | Lackaye Grant |
 | Ensemble | Larri Lorear |
 | Ensemble | Lillian Howard |
@@ -990,9 +960,7 @@ No pre-Broadway engagement recorded.
 | Mazie Brown | Maude Eburne |
 | Pepita Padilla | Vannessi |
 | Pepita Padilla | Vanessi |
-| Pete | Frank Daley |
 | Phil Randolph | Billy Taylor |
-| Richard | Bob Burton |
 | Susie Totheridge | Ethel Norris |
 
 Roles are alphabetical; the source does not preserve billing order.

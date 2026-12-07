@@ -408,13 +408,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "The Girl Friend"
-      performer: "Lillian Lane"
-      person_id: "67438"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble"
       performer: "Lillian Messmer"
       person_id: "67479"
@@ -569,23 +562,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "The Book Seller"
-      performer: "Ray King"
-      person_id: "91553"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble"
       performer: "Rita Owen"
       person_id: "93521"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Ruth Gormly"
-      person_id: "97180"
       billing: null
       start: null
       end: null
@@ -1003,7 +982,6 @@ No pre-Broadway engagement recorded.
 | Ensemble | Phyllis Jordan |
 | Ensemble | Rae Powell |
 | Ensemble | Rita Owen |
-| Ensemble | Ruth Gormly |
 | Ensemble | Sam Raynor |
 | Ensemble; The Girl Friend | Lillian Lane |
 | Flo DeForrest | Laura Lee |
@@ -1019,11 +997,9 @@ No pre-Broadway engagement recorded.
 | Singer | Margaret Merle |
 | Stage Manager; The Book Seller | Ray King |
 | The Author | Eddie Shubert |
-| The Book Seller | Ray King |
 | The Composer | Hoyt Meredith |
 | The Gambler | Archie Foulke |
 | The Gambler | Archie Foulk |
-| The Girl Friend | Lillian Lane |
 | The Sultan's Dancers | Dolores, Eddy and Douglas |
 | Three Baggage Men | King, King & King |
 | Three Baggage Men | King, King and King |

@@ -65,13 +65,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Sir Pierce of Exton"
-      performer: "Donald Randolph"
-      person_id: "24356"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Bagot"
       performer: "Everett Ripley"
       person_id: "33074"
@@ -107,23 +100,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "First Herald"
-      performer: "Lawrence Murray"
-      person_id: "65358"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Duke of York"
       performer: "Lionel Hogarth"
       person_id: "67912"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Earl of Salisbury"
-      performer: "Lionel Ince"
-      person_id: "67913"
       billing: null
       start: null
       end: null
@@ -149,37 +128,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Second Gardener"
-      performer: "Philip Truex"
-      person_id: "89864"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Henry Percy"
       performer: "Randolph Edhols"
       person_id: "91324"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Bishop of Carlisle"
-      performer: "Reynolds Evans"
-      person_id: "92347"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Groom of the King's Stable"
-      performer: "Rhys Williams"
-      person_id: "92400"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Servant to Exton"
-      performer: "Robert K Adams"
-      person_id: "94322"
       billing: null
       start: null
       end: null
@@ -255,13 +206,6 @@ people:
       end: null
       note: null
     - character: "Unnamed role"
-      performer: "Irene Tedrow"
-      person_id: "48563"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
       performer: "Lee Baker"
       person_id: "65554"
       billing: null
@@ -331,30 +275,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Unnamed role"
-      performer: "Donald Randolph"
-      person_id: "24356"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Sir Pierce of Exton; Sir Stephen Scroop"
       performer: "Donald Randolph"
       person_id: "24356"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Lady Attending On The Queen"
-      performer: "Betty Jenckes"
-      person_id: "10663"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Lady Attending On The Queen"
-      performer: "Julia Lathrop"
-      person_id: "60983"
       billing: null
       start: null
       end: null
@@ -602,7 +525,6 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Bagot | Everett Ripley |
-| Bishop of Carlisle | Reynolds Evans |
 | Bishop of Carlisle; Lord Marshal | Reynolds Evans |
 | Bushy | John Halloran |
 | Captain Of A Band Of Welshmen; Groom of the King's Stable; Second Herald | Rhys Williams |
@@ -611,7 +533,6 @@ No pre-Broadway engagement recorded.
 | Duke of Surrey; First Herald | Lawrence Murray |
 | Duke of York | Lionel Hogarth |
 | Earl of Northumberland | Charles Dalton |
-| Earl of Salisbury | Lionel Ince |
 | Earl of Salisbury; Keeper of the Prison | Lionel Ince |
 | Ensemble | Walter Williams |
 | Ensemble | William Howell |
@@ -619,35 +540,26 @@ No pre-Broadway engagement recorded.
 | Ensemble | Neal Berry |
 | Ensemble | Samuel Danzig |
 | Ensemble; Second Gardener | Philip Truex |
-| First Herald | Lawrence Murray |
 | Gardener | Whitford Kane |
 | Green; Servant to Exton | Robert K Adams |
-| Groom of the King's Stable | Rhys Williams |
 | Henry Bolingbroke | Ian Keith |
 | Henry Percy | Randolph Edhols |
 | Henry Percy (Surnamed Hotspur, son to Northumberland) | Randolph Echols |
 | John of Gaunt | Augustin Duncan |
 | King Richard the Second | Maurice Evans |
 | Lady attending on the Queen | Betty Jenckes |
-| Lady Attending On The Queen | Betty Jenckes |
 | Lady attending on the Queen | Julia Lathrop |
-| Lady Attending On The Queen | Julia Lathrop |
 | Lord Ross | Bram Nossen |
 | Lord Willoughby | Stephen Courtleigh |
 | Queen to King Richard | Olive Deering |
-| Second Gardener | Philip Truex |
-| Servant to Exton | Robert K Adams |
-| Sir Pierce of Exton | Donald Randolph |
 | Sir Pierce of Exton; Sir Stephen Scroop | Donald Randolph |
 | Thomas Mowbray | William Post |
 | Thomas Mowbray (Duke of Norfolk) | William Post Jr. |
 | Unnamed role | Sydney Smith |
 | Unnamed role | Wesley Addy |
 | Unnamed role | Winston O'Keefe |
-| Unnamed role | Donald Randolph |
 | Unnamed role | Emmett Rogers |
 | Unnamed role | Frederic Worlock |
-| Unnamed role | Irene Tedrow |
 | Unnamed role | John Kennedy |
 | Unnamed role | Lee Baker |
 | Unnamed role | Arthur L Sachs |

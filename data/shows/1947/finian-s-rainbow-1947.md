@@ -79,13 +79,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Arthur Tell"
-      person_id: "7345"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Henry"
       performer: "Augustus Smith Jr."
       person_id: "7744"
@@ -240,13 +233,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Harry Day"
-      person_id: "43894"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Singer"
       performer: "Helen Stanton"
       person_id: "45611"
@@ -257,20 +243,6 @@ people:
     - character: "Dancer"
       performer: "James Flash Riley"
       person_id: "51517"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Jane Earle"
-      person_id: "52549"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Jerry Laws"
-      person_id: "54963"
       billing: null
       start: null
       end: null
@@ -310,13 +282,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Lucas Aco"
-      person_id: "69734"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble"
       performer: "Lyn Murray Singers"
       person_id: "70364"
@@ -327,13 +292,6 @@ people:
     - character: "Ensemble/Other Roles"
       performer: "Margaret Tynes"
       person_id: "72690"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Maude Simmons"
-      person_id: "77020"
       billing: null
       start: null
       end: null
@@ -352,37 +310,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Nathaniel Dickerson"
-      person_id: "83962"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Norma Jane Marlowe"
-      person_id: "85304"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "3rd Sharecropper"
-      performer: "Ralph Waldo Cummings"
-      person_id: "91217"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Dancer"
       performer: "Robert Billheimer"
       person_id: "93770"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "2nd Deputy"
-      performer: "Robert Eric Carlson"
-      person_id: "94066"
       billing: null
       start: null
       end: null
@@ -397,13 +327,6 @@ people:
     - character: "Dancer"
       performer: "Roger Orhadieno"
       person_id: "95439"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Singer"
-      performer: "Roland Skinner"
-      person_id: "95519"
       billing: null
       start: null
       end: null
@@ -439,13 +362,6 @@ people:
     - character: "Ensemble/Other Roles"
       performer: "Vera McNichols"
       person_id: "106900"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "William Greaves"
-      person_id: "110705"
       billing: null
       start: null
       end: null
@@ -1395,13 +1311,11 @@ No pre-Broadway engagement recorded.
 | 1st Geologist; Dancer | Lucas Aco |
 | 1st Passion Pilgrim Gospeleer | Jerry Laws |
 | 1st Sharecropper | Alan Gilbert |
-| 2nd Deputy | Robert Eric Carlson |
 | 2nd Deputy; 2nd Sharecropper | Robert Eric Carlson |
 | 2nd Geologist | Nathaniel Dickerson |
 | 2nd Passion Pilgrim Gospeleer | Lorenzo Fuller |
 | 3rd Deputy | Harry Day |
 | 3rd Passion Pilgrim Gospeleer | Louis Sharp |
-| 3rd Sharecropper | Ralph Waldo Cummings |
 | 3rd Sharecropper; Singer | Ralph Waldo Cummings |
 | 4th Sharecropper; Singer | Maude Simmons |
 | Buzz Collins | Eddie Bruce |
@@ -1427,7 +1341,6 @@ No pre-Broadway engagement recorded.
 | Ensemble/Other Roles | Bette Anderson |
 | Ensemble/Other Roles | Theodore Hines |
 | Ensemble/Other Roles | Vera McNichols |
-| Ensemble/Other Roles | William Greaves |
 | Ensemble/Other Roles | Alan Gilbert |
 | Ensemble/Other Roles | Dorothy Tucker |
 | Ensemble/Other Roles | Eddie Phillips |
@@ -1435,17 +1348,9 @@ No pre-Broadway engagement recorded.
 | Ensemble/Other Roles | Erona Harris |
 | Ensemble/Other Roles | Frank Neal |
 | Ensemble/Other Roles | Gene Wilson |
-| Ensemble/Other Roles | Harry Day |
-| Ensemble/Other Roles | Jane Earle |
-| Ensemble/Other Roles | Jerry Laws |
 | Ensemble/Other Roles | Kathleen Stanford |
-| Ensemble/Other Roles | Lucas Aco |
 | Ensemble/Other Roles | Margaret Tynes |
-| Ensemble/Other Roles | Arthur Tell |
-| Ensemble/Other Roles | Maude Simmons |
 | Ensemble/Other Roles | Augustus Smith Jr. |
-| Ensemble/Other Roles | Nathaniel Dickerson |
-| Ensemble/Other Roles | Norma Jane Marlowe |
 | Finian McLonergan | Albert Sharpe |
 | Henry | Augustus Smith Jr. |
 | Howard | William Greaves |
@@ -1472,7 +1377,6 @@ No pre-Broadway engagement recorded.
 | Singer | Arlene Anderson |
 | Singer | Margaret Tynes |
 | Singer | Mimi Kelly |
-| Singer | Roland Skinner |
 | Sunny | Sonny Terry |
 | Susan Mahoney | Anita Alvarez |
 | Woody Mahoney | Donald Richards |

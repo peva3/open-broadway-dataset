@@ -150,13 +150,6 @@ people:
       end: null
       note: null
     - character: "Unnamed role"
-      performer: "Alexander Clark Jr."
-      person_id: "2598"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
       performer: "Kenneth Harvey"
       person_id: "63355"
       billing: null
@@ -398,7 +391,6 @@ No pre-Broadway engagement recorded.
 | Quentin Armstone | Ben Hayes |
 | Rita Southard Armstone | Lois Markle |
 | Roger Parkhurst | Gene Blakely |
-| Unnamed role | Alexander Clark Jr. |
 | Unnamed role | Frank Hamilton |
 | Unnamed role | Franklin Cover |
 | Unnamed role | Kenneth Harvey |

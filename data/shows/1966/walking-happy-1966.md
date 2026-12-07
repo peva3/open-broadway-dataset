@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Ensemble"
-      performer: "Al Lanti"
-      person_id: "1623"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Townswoman"
       performer: "Anne Wallace"
       person_id: "5939"
@@ -44,44 +37,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Thief"
-      performer: "Burt Bier"
-      person_id: "13539"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Will Mossop"
       performer: "Byron Mitchell"
       person_id: "13647"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Carl Nicholas"
-      person_id: "14348"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Townman"
-      performer: "Casper Roos"
-      person_id: "15258"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Townman"
-      performer: "Chad Block"
-      person_id: "15763"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Dan Siretta"
-      person_id: "20749"
       billing: null
       start: null
       end: null
@@ -103,13 +61,6 @@ people:
     - character: "George Beenstock"
       performer: "Ed Bakey"
       person_id: "26526"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Customer"
-      performer: "Eleanor Bergquist"
-      person_id: "28981"
       billing: null
       start: null
       end: null
@@ -156,23 +107,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Figgins Brother"
-      performer: "Ian Garry"
-      person_id: "47916"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Albert Beenstock"
       performer: "James B Spann"
       person_id: "51186"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Townswoman"
-      performer: "Jane Laughlin"
-      person_id: "52651"
       billing: null
       start: null
       end: null
@@ -198,13 +135,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble"
-      performer: "Marie Patrice O'Neill"
-      person_id: "73641"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Freddie Beenstock"
       performer: "Michael Berkson"
       person_id: "78464"
@@ -219,13 +149,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble"
-      performer: "Nada Rowand"
-      person_id: "83288"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Will Mossop"
       performer: "Norman Wisdom"
       person_id: "85527"
@@ -233,44 +156,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Beggar"
-      performer: "Richard Korthaze"
-      person_id: "92889"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Townman"
-      performer: "Richard Sederholm"
-      person_id: "93133"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Sandra Brewer"
-      person_id: "98466"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Alice Hobson"
       performer: "Sharon Dierking"
       person_id: "99523"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Steve Jacobs"
-      person_id: "101530"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Minns"
-      performer: "Thomas Boyd"
-      person_id: "104367"
       billing: null
       start: null
       end: null
@@ -810,19 +698,9 @@ No pre-Broadway engagement recorded.
 | Ada Figgins; Townswoman | Jane Laughlin |
 | Albert Beenstock | James B Spann |
 | Alice Hobson | Sharon Dierking |
-| Beggar | Richard Korthaze |
 | Beggar; Townman | Richard Korthaze |
-| Customer | Eleanor Bergquist |
 | Customer; Townswoman | Eleanor Bergquist |
 | Denton; Townman | Casper Roos |
-| Ensemble | Steve Jacobs |
-| Ensemble | Carl Nicholas |
-| Ensemble | Al Lanti |
-| Ensemble | Dan Siretta |
-| Ensemble | Marie Patrice O'Neill |
-| Ensemble | Nada Rowand |
-| Ensemble | Sandra Brewer |
-| Figgins Brother | Ian Garry |
 | Footman; Townman | Steve Jacobs |
 | Freddie Beenstock | Michael Berkson |
 | George Beenstock | Ed Bakey |
@@ -831,22 +709,16 @@ No pre-Broadway engagement recorded.
 | Heeler; Townman | Michael Quinn |
 | Henry Horatio Hobson | George Rose |
 | Maggie Hobson | Louise Troy |
-| Minns | Thomas Boyd |
 | Minns; Townman | Thomas Boyd |
 | Mrs. Figgins | Lucille Benson |
 | Mrs. Hepworth | Emma Trekman |
 | Policeman; Townman | Chad Block |
-| Thief | Burt Bier |
 | Thief; Townman | Burt Bier |
-| Townman | Casper Roos |
-| Townman | Chad Block |
 | Townman | Dan Siretta |
 | Townman | Don Percassi |
 | Townman | Gene Gavin |
-| Townman | Richard Sederholm |
 | Townswoman | Diane Blair |
 | Townswoman | Ellen Graff |
-| Townswoman | Jane Laughlin |
 | Townswoman | Anne Wallace |
 | Townswoman | Marian Haraldson |
 | Townswoman | Marie Patrice O'Neill |

@@ -59,13 +59,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Randy"
-      performer: "Chad Kimball"
-      person_id: "15769"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Bobby"
       performer: "David Larsen"
       person_id: "21961"
@@ -73,37 +66,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Surfer Guy"
-      performer: "David Reiser"
-      person_id: "22193"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Cowboy"
-      performer: "Heath Calvert"
-      person_id: "44839"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Jackie Seiden"
-      person_id: "50833"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble"
       performer: "Janet Dacal"
       person_id: "52848"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Jesse Nager"
-      person_id: "55123"
       billing: null
       start: null
       end: null
@@ -118,13 +83,6 @@ people:
     - character: "Surfer Guy"
       performer: "Joe Paparella"
       person_id: "56455"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Surfer Guy"
-      performer: "John Jeffrey Martin"
-      person_id: "57837"
       billing: null
       start: null
       end: null
@@ -144,22 +102,8 @@ people:
       end: null
       note: null
     - character: "Ensemble"
-      performer: "Milena Govich"
-      person_id: "79927"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
       performer: "Sarah Glendening"
       person_id: "98725"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Jan"
-      performer: "Sebastian Arcelus"
-      person_id: "99182"
       billing: null
       start: null
       end: null
@@ -181,20 +125,6 @@ people:
     - character: "Eddie"
       performer: "Tituss Burgess"
       person_id: "105174"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Class President"
-      performer: "Tom Deckman"
-      person_id: "105352"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Tracee Beazer"
-      person_id: "106041"
       billing: null
       start: null
       end: null
@@ -1211,10 +1141,8 @@ No pre-Broadway engagement recorded.
 | Bikini Girl; Ensemble | Amanda Kloots Larsen |
 | Bobby | David Larsen |
 | Caroline | Kate Reinders |
-| Class President | Tom Deckman |
 | Class President; Ensemble; Giggles Manager | Tom Deckman |
 | Country Dude; Ensemble; Surfer Guy | John Jeffrey Martin |
-| Cowboy | Heath Calvert |
 | Cowboy; Ensemble; Surfer Guy | Heath Calvert |
 | Dave | Brandon Sean Wardell |
 | Dave | Brandon Wardell |
@@ -1222,29 +1150,21 @@ No pre-Broadway engagement recorded.
 | Deirdre; Ensemble | Jackie Seiden |
 | Eddie | Tituss Burgess |
 | Ensemble | Surfer Guy |
-| Ensemble | Tracee Beazer |
 | Ensemble | Allison Spratt |
 | Ensemble | Amanda Kloots |
-| Ensemble | Jackie Seiden |
 | Ensemble | Janet Dacal |
-| Ensemble | Jesse Nager |
-| Ensemble | Milena Govich |
 | Ensemble | Sarah Glendening |
 | Ensemble; Jan | Sebastian Arcelus |
 | Ensemble; Randy; Surfer Guy | Chad Kimball |
 | Ensemble; Rhonda | Milena Govich |
 | Ensemble; Surfer Guy | Jesse Nager |
 | Ensemble; Wendy | Tracee Beazer |
-| Jan | Sebastian Arcelus |
 | Marcella | Jessica Snow Wilson |
 | Performer | Steve Morgan |
 | Performer | Vasthy Mompoint |
 | Performer | Carlos L Encinias |
 | Performer | Krysta Rodriguez |
-| Randy | Chad Kimball |
-| Surfer Guy | David Reiser |
 | Surfer Guy | Joe Paparella |
-| Surfer Guy | John Jeffrey Martin |
 
 Roles are alphabetical; the source does not preserve billing order.
 

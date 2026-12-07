@@ -128,13 +128,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Server"
-      performer: "Richard Clarke"
-      person_id: "92600"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Waiter"
       performer: "Robert Gomes"
       person_id: "94159"
@@ -678,7 +671,6 @@ No pre-Broadway engagement recorded.
 | Head Waiter; Server | Richard Clarke |
 | Heather Espy | Kathleen Chalfant |
 | Server | Ian Stuart |
-| Server | Richard Clarke |
 | Stella Marr | Patrice Johnson |
 | Synod Delegate | Terri Towns |
 | Synod Delegate | Tom Bloom |

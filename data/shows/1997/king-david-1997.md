@@ -51,13 +51,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Performer"
-      performer: "Anthony Galde"
-      person_id: "6170"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble"
       performer: "Barbara Marineau"
       person_id: "8309"
@@ -68,13 +61,6 @@ people:
     - character: "Ensemble"
       performer: "Benjamin Brecher"
       person_id: "9377"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Bill Nolte"
-      person_id: "11226"
       billing: null
       start: null
       end: null
@@ -171,13 +157,6 @@ people:
       end: null
       note: null
     - character: "Ensemble"
-      performer: "Kimberly JaJuan"
-      person_id: "63853"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
       performer: "Kirsti Carnahan"
       person_id: "63948"
       billing: null
@@ -198,23 +177,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Performer"
-      performer: "Marcus Lovett"
-      person_id: "72228"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble"
       performer: "Mark Agnes"
       person_id: "74556"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Martin Vidnovic"
-      person_id: "75384"
       billing: null
       start: null
       end: null
@@ -229,13 +194,6 @@ people:
     - character: "Ensemble"
       performer: "Michael DeVries"
       person_id: "78598"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Michael Goz"
-      person_id: "78720"
       billing: null
       start: null
       end: null
@@ -334,20 +292,6 @@ people:
     - character: "Ensemble"
       performer: "Timothy Breese"
       person_id: "105036"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Agag"
-      performer: "Timothy Robert Blevins"
-      person_id: "105096"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Timothy Shew"
-      person_id: "105103"
       billing: null
       start: null
       end: null
@@ -1080,13 +1024,11 @@ No pre-Broadway engagement recorded.
 | Abishag; Ensemble | Kimberly JaJuan |
 | Abner; Ensemble | Timothy Shew |
 | Absalom; Ensemble | Anthony Galde |
-| Agag | Timothy Robert Blevins |
 | Agag; Ensemble | Timothy Robert Blevins |
 | Bathsheba | Alice Ripley |
 | David | Marcus Lovett |
 | Ensemble | Stephanie Bast |
 | Ensemble | Timothy Breese |
-| Ensemble | Bill Nolte |
 | Ensemble | David Lowenstein |
 | Ensemble | Donna Lee Marshall |
 | Ensemble | Ellen Hoffman |
@@ -1099,14 +1041,12 @@ No pre-Broadway engagement recorded.
 | Ensemble | Joan Susswein Barber |
 | Ensemble | Karen Murphy |
 | Ensemble | Keith Byron Kirk |
-| Ensemble | Kimberly JaJuan |
 | Ensemble | Kirsti Carnahan |
 | Ensemble | Kristen Behrendt |
 | Ensemble | Laurie Williamson |
 | Ensemble | Mark Agnes |
 | Ensemble | Melanie Vaughan |
 | Ensemble | Michael DeVries |
-| Ensemble | Michael Goz |
 | Ensemble | Michael X Martin |
 | Ensemble | Barbara Marineau |
 | Ensemble | Nick Cavarra |
@@ -1124,11 +1064,7 @@ No pre-Broadway engagement recorded.
 | Joab | Stephen Bogardus |
 | Jonathan | Roger Bart |
 | Michal | Judy Kuhn |
-| Performer | Timothy Shew |
 | Performer | Daniel James Hodd |
-| Performer | Anthony Galde |
-| Performer | Marcus Lovett |
-| Performer | Martin Vidnovic |
 | Samuel | Peter Samuel |
 | Saul | Martin Vidnovic |
 | Young Absalom | Dylan Lovett |

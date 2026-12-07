@@ -65,20 +65,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Tom Dawson"
-      performer: "Collin Kelly Sordelet"
-      person_id: "19375"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Craig Bennett"
-      person_id: "19952"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Performer"
       performer: "Cullen Titmas"
       person_id: "20092"
@@ -93,27 +79,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble"
-      performer: "Dawn Cantwell"
-      person_id: "22478"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Drew McVety"
-      person_id: "25827"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Freddy Newlands"
-      performer: "Eric Anderson"
-      person_id: "31100"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Father James O'Brien"
       performer: "Fred Applegate"
       person_id: "36288"
@@ -124,13 +89,6 @@ people:
     - character: "Ensemble"
       performer: "Gregory North"
       person_id: "41997"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Jamie Jackson"
-      person_id: "52348"
       billing: null
       start: null
       end: null
@@ -163,23 +121,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble"
-      performer: "Leah Hocking"
-      person_id: "65494"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Davy Harrison"
       performer: "Matt Stocke"
       person_id: "76631"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Matthew Stocke"
-      person_id: "76780"
       billing: null
       start: null
       end: null
@@ -194,13 +138,6 @@ people:
     - character: "Meg Dawson"
       performer: "Rachel Tucker"
       person_id: "90882"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Adrian Sanders"
-      performer: "Rich Hebert"
-      person_id: "92438"
       billing: null
       start: null
       end: null
@@ -1169,7 +1106,6 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| Adrian Sanders | Rich Hebert |
 | Adrian Sanders; Ensemble | Rich Hebert |
 | Arthur Milburn | Aaron Lazar |
 | Arthur Millburn | Aaron Lazar |
@@ -1183,18 +1119,12 @@ No pre-Broadway engagement recorded.
 | Ensemble | C David Johnson |
 | Ensemble | Colby Foytik |
 | Ensemble | David Michael Garry |
-| Ensemble | Dawn Cantwell |
-| Ensemble | Drew McVety |
 | Ensemble | Gregory North |
-| Ensemble | Jamie Jackson |
 | Ensemble | Jeremy Davis |
 | Ensemble | Jeremy Woodard |
-| Ensemble | Leah Hocking |
-| Ensemble | Matthew Stocke |
 | Ensemble | Todd Horman |
 | Father James O'Brien | Fred Applegate |
 | Father O'Brien | Fred Applegate |
-| Freddy Newlands | Eric Anderson |
 | Freddy Newlands; Ensemble | Eric Anderson |
 | Gideon Fletcher | Michael Esper |
 | Jackie White | Jimmy Nail |
@@ -1205,13 +1135,11 @@ No pre-Broadway engagement recorded.
 | Mrs. Dees | Shawna M Hamic |
 | Peggy White | Sally Anne Triplett |
 | Peggy White | Sally Ann Triplett |
-| Performer | Craig Bennett |
 | Performer | Cullen Titmas |
 | Performer | Alyssa DiPalma |
 | Performer | Johnny Newcomb |
 | Performer | Sean Jenness |
 | Sailor; Ensemble | Drew McVety |
-| Tom Dawson | Collin Kelly Sordelet |
 | Unnamed role | Sting |
 | Young Gideon; Tom Dawson | Collin Kelly Sordelet |
 | Young Meg; Ensemble | Dawn Cantwell |

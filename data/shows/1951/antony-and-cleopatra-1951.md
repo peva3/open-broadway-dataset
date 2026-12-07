@@ -30,41 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Sentry to Antony"
-      performer: "Alec McCowen"
-      person_id: "2395"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Old Soldier"
-      performer: "Anthony Pelly"
-      person_id: "6238"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Sentry to Caesar"
-      performer: "Clifford Williams"
-      person_id: "19124"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Soldier"
-      performer: "Colin Kemball"
-      person_id: "19325"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Nubian Messenger"
-      performer: "Cy Grant"
-      person_id: "20161"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Dolabella"
       performer: "Dan Cunningham"
       person_id: "20623"
@@ -149,20 +114,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Soldier"
-      performer: "John Dearth"
-      person_id: "57255"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Sentry to Antony"
-      performer: "John Dunbar"
-      person_id: "57326"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Charmian"
       performer: "Katharine Blake"
       person_id: "62152"
@@ -212,13 +163,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Soldier of Caesar"
-      performer: "Oliver Hunter"
-      person_id: "85976"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Attendant on Octavia"
       performer: "Pat Nye"
       person_id: "86843"
@@ -229,13 +173,6 @@ people:
     - character: "Scarus Dercetas"
       performer: "Patrick Troughton"
       person_id: "87264"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Soldier"
-      performer: "Paul Homer"
-      person_id: "87699"
       billing: null
       start: null
       end: null
@@ -268,23 +205,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Pirate"
-      performer: "Terence Owen"
-      person_id: "103425"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Attendant to Cleopatra"
       performer: "Teresa Moore"
       person_id: "103451"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Clown"
-      performer: "Timothy Bateson"
-      person_id: "105033"
       billing: null
       start: null
       end: null
@@ -618,7 +541,6 @@ No pre-Broadway engagement recorded.
 | Attendant to Cleopatra; Soldier | John Dearth |
 | Charmian | Katharine Blake |
 | Cleopatra | Vivien Leigh |
-| Clown | Timothy Bateson |
 | Clown; Pirate | Timothy Bateson |
 | Diomedes | Robert Beaumont |
 | Dolabella | Dan Cunningham |
@@ -631,28 +553,18 @@ No pre-Broadway engagement recorded.
 | Mardian | Harold Kasket |
 | Menas | Max Gardiner |
 | Messenger; Sentry to Antony | Alec McCowen |
-| Nubian Messenger | Cy Grant |
 | Octavia | Elizabeth Kentish |
 | Octavius Caesar | Robert Helpmann |
-| Old Soldier | Anthony Pelly |
 | Old Soldier; Sentry to Antony | Anthony Pelly |
 | Philo Canidius | David Greene |
-| Pirate | Terence Owen |
 | Pirate; Soldier | Colin Kemball |
 | Pompey | Niall MacGinnis |
 | Scarus Dercetas | Patrick Troughton |
-| Sentry to Antony | Alec McCowen |
-| Sentry to Antony | John Dunbar |
 | Sentry to Antony; Soldier | John Dunbar |
 | Sentry to Antony; Soldier | Paul Homer |
-| Sentry to Caesar | Clifford Williams |
 | Sentry to Caesar; Soldier; Soldier of Caesar | Oliver Hunter |
-| Soldier | Colin Kemball |
 | Soldier | David Orr |
-| Soldier | John Dearth |
 | Soldier | Noel Coleman |
-| Soldier | Paul Homer |
-| Soldier of Caesar | Oliver Hunter |
 | Thyreus | Edmund Purdom |
 
 Roles are alphabetical; the source does not preserve billing order.

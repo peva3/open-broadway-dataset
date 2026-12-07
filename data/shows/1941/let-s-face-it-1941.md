@@ -44,27 +44,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Beverly Whitney"
-      person_id: "10976"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Billie Dee"
-      person_id: "11366"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Billy Daniel"
-      person_id: "11494"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Maggie Watson"
       performer: "Carol Channing"
       person_id: "14687"
@@ -114,34 +93,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Frank Ghegan"
-      person_id: "35482"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Fred Irving Lewis"
-      person_id: "36465"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Fred Nay"
-      person_id: "36568"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Selectee"
-      performer: "Garry Davis"
-      person_id: "37651"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Selectee"
       performer: "George Deming"
       person_id: "38596"
@@ -149,30 +100,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble/Other Roles"
-      performer: "George Florence"
-      person_id: "38729"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Vocalist"
-      performer: "Helen Bliss"
-      person_id: "45018"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Dorothy Carlton"
       performer: "Helen Devlin"
       person_id: "45130"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Henry Austin"
-      person_id: "45992"
       billing: null
       start: null
       end: null
@@ -205,27 +135,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Jane Ball"
-      person_id: "52470"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Polly Lee"
-      performer: "Janice Joyce"
-      person_id: "52989"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Jean Scott"
-      person_id: "53744"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Guest"
       performer: "Jean Trybom"
       person_id: "53782"
@@ -247,13 +156,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Mrs. Wiggins"
-      performer: "Kalita Humphreys"
-      person_id: "61719"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Vocalist"
       performer: "Lisa Rutherford"
       person_id: "68052"
@@ -261,44 +163,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Lois Bolton"
-      person_id: "68301"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Mrs. Wigglesworth"
       performer: "Margie Evans"
       person_id: "72814"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Marguerite Benton"
-      person_id: "72917"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Marilynn Randels"
-      person_id: "73891"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Molly Wincor"
-      performer: "Marion Harvey"
-      person_id: "74085"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Mary Ann Parker"
-      person_id: "75550"
       billing: null
       start: null
       end: null
@@ -317,51 +184,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Mickey Moore"
-      person_id: "79495"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Guest"
-      performer: "Miriam Franklin"
-      person_id: "80397"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Jean Blanchard"
       performer: "Nanette Fabray"
       person_id: "83635"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Pamela Clifford"
-      person_id: "86622"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Pat Likely"
-      person_id: "86819"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Peggy Carroll"
-      person_id: "88503"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Peggy Littlejohn"
-      person_id: "88611"
       billing: null
       start: null
       end: null
@@ -373,37 +198,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Renee Russell"
-      person_id: "92227"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Another Maid"
-      performer: "Sally Bond"
-      person_id: "97895"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Guest"
       performer: "Sondra Barrett"
       person_id: "100511"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Sunnie O'Dea"
-      person_id: "101991"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Tony Caridi"
-      person_id: "105854"
       billing: null
       start: null
       end: null
@@ -418,13 +215,6 @@ people:
     - character: "Master of Ceremonies"
       performer: "William Lilling"
       person_id: "111077"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Zynaid Spencer"
-      person_id: "112662"
       billing: null
       start: null
       end: null
@@ -453,13 +243,6 @@ people:
     - character: "Ann Todd"
       performer: "Jane Ball"
       person_id: "52470"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Sondra Barrett"
-      person_id: "100511"
       billing: null
       start: null
       end: null
@@ -509,13 +292,6 @@ people:
     - character: "William; Selectee"
       performer: "Garry Davis"
       person_id: "37651"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Fred Nay"
-      person_id: "36568"
       billing: null
       start: null
       end: null
@@ -1056,34 +832,10 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Ann Todd | Jane Ball |
 | Anna; Mrs. Wiggins | Kalita Humphreys |
-| Another Maid | Sally Bond |
 | Another Maid; Guest | Sally Bond |
 | Cornelia Abigail Pigeon | Edith Meiser |
 | Dorothy Carlton | Helen Devlin |
 | Eddie Hilliard | Jack Williams |
-| Ensemble/Other Roles | Sunnie O'Dea |
-| Ensemble/Other Roles | Tony Caridi |
-| Ensemble/Other Roles | Beverly Whitney |
-| Ensemble/Other Roles | Zynaid Spencer |
-| Ensemble/Other Roles | Billie Dee |
-| Ensemble/Other Roles | Billy Daniel |
-| Ensemble/Other Roles | Frank Ghegan |
-| Ensemble/Other Roles | Fred Irving Lewis |
-| Ensemble/Other Roles | Fred Nay |
-| Ensemble/Other Roles | George Florence |
-| Ensemble/Other Roles | Henry Austin |
-| Ensemble/Other Roles | Jane Ball |
-| Ensemble/Other Roles | Jean Scott |
-| Ensemble/Other Roles | Lois Bolton |
-| Ensemble/Other Roles | Marguerite Benton |
-| Ensemble/Other Roles | Marilynn Randels |
-| Ensemble/Other Roles | Mary Ann Parker |
-| Ensemble/Other Roles | Mickey Moore |
-| Ensemble/Other Roles | Pamela Clifford |
-| Ensemble/Other Roles | Pat Likely |
-| Ensemble/Other Roles | Peggy Carroll |
-| Ensemble/Other Roles | Peggy Littlejohn |
-| Ensemble/Other Roles | Renee Russell |
 | Frankie Burns | Benny Baker |
 | George Collister | James Todd |
 | Gloria Gunther | Betty Moran |
@@ -1095,7 +847,6 @@ No pre-Broadway engagement recorded.
 | Guest | Jean Trybom |
 | Guest | Marilynn Randels |
 | Guest | Mary Ann Parker |
-| Guest | Miriam Franklin |
 | Guest | Pamela Clifford |
 | Guest | Pat Likely |
 | Guest | Peggy Carroll |
@@ -1116,21 +867,17 @@ No pre-Broadway engagement recorded.
 | Master of Ceremonies | William Lilling |
 | Member of Dance Team | Billy Daniel |
 | Member of Dance Team | Mary Parker |
-| Molly Wincor | Marion Harvey |
 | Molly Wincor; Guest | Marion Harvey |
 | Mrs. Fink | Lois Bolton |
-| Mrs. Wiggins | Kalita Humphreys |
 | Mrs. Wigglesworth | Margie Evans |
 | Muriel McGillicuddy | Sunnie O'Dea |
 | Nancy Collister | Vivian Vance |
 | Performer | Tommy Gleason and His Royal Guards |
 | Phillip | Henry Austin |
-| Polly Lee | Janice Joyce |
 | Polly Lee; Vocalist | Janice Joyce |
 | Private Walsh; Selectee | Fred Nay |
 | Selectee | Dale Priest |
 | Selectee | Frank Ghegan |
-| Selectee | Garry Davis |
 | Selectee | George Deming |
 | Selectee | George Florence |
 | Selectee | Jack Riley |
@@ -1138,15 +885,12 @@ No pre-Broadway engagement recorded.
 | Selectee | Mickey Moore |
 | Selectee | Randolph Hughes |
 | Sigana Earle; Guest | Miriam Franklin |
-| Unnamed role | Sondra Barrett |
 | Unnamed role | Betty Gilpatrick |
 | Unnamed role | Carol Goodner |
-| Unnamed role | Fred Nay |
 | Unnamed role | José Ferrer |
 | Unnamed role | Butler Hixson |
 | Unnamed role | Frances Tanner |
 | Vocalist | Frances Williams |
-| Vocalist | Helen Bliss |
 | Vocalist | Lisa Rutherford |
 | William; Selectee | Garry Davis |
 | Winnie Potter | Mary Jane Walsh |

@@ -38,13 +38,6 @@ people:
       end: null
       note: null
     - character: "Performer"
-      performer: "Bill Douglas"
-      person_id: "11106"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
       performer: "Buck Pennington"
       person_id: "13360"
       billing: null
@@ -66,13 +59,6 @@ people:
       end: null
       note: null
     - character: "Performer"
-      performer: "Dick Craig"
-      person_id: "23452"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
       performer: "Eddie Baxter"
       person_id: "26689"
       billing: null
@@ -82,13 +68,6 @@ people:
     - character: "Performer"
       performer: "Eileen Seigh"
       person_id: "28804"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Fred Martell"
-      person_id: "36538"
       billing: null
       start: null
       end: null
@@ -124,13 +103,6 @@ people:
     - character: "Performer"
       performer: "John Walsh"
       person_id: "58778"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Nola Fairbanks"
-      person_id: "85133"
       billing: null
       start: null
       end: null
@@ -1054,22 +1026,18 @@ No pre-Broadway engagement recorded.
 | Performer | Skippy Baxter |
 | Performer | The Bruises |
 | Performer | The Prestons |
-| Performer | Bill Douglas |
 | Performer | Buck Pennington |
 | Performer | Buster Grace |
 | Performer | Cissy Trenholm |
-| Performer | Dick Craig |
 | Performer | Eddie Baxter |
 | Performer | Eddie Berry |
 | Performer | Eileen Seigh |
-| Performer | Fred Martell |
 | Performer | Freddie Trenkler |
 | Performer | Harrison Thomson |
 | Performer | Jinx Clark |
 | Performer | John Kasper |
 | Performer | John Walsh |
 | Performer | Arthur Erickson |
-| Performer | Nola Fairbanks |
 | Performer | Paul Castle |
 | Performer | Trixie |
 | Performer "The Prestons" | Mickee Preston |

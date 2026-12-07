@@ -45,13 +45,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "One of \"Little Albert and the Tru-Tones\""
-      performer: "Bobby Daye"
-      person_id: "12268"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Performer"
       performer: "Brenda Braxton"
       person_id: "12704"
@@ -62,27 +55,6 @@ people:
     - character: "Performer"
       performer: "Darryl Eric Tribble"
       person_id: "21343"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "One of \"The James Early Band\""
-      performer: "David Thomé"
-      person_id: "22343"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Edna Burke"
-      performer: "Fuschia Walker"
-      person_id: "37244"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Germaine Edwards"
-      person_id: "40067"
       billing: null
       start: null
       end: null
@@ -108,23 +80,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Jerry"
-      performer: "Leonard Piggee"
-      person_id: "66435"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Effie Melody White"
       performer: "Lillias White"
       person_id: "67599"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "One of \"The Sweethearts\""
-      performer: "Loraine Velez"
-      person_id: "68518"
       billing: null
       start: null
       end: null
@@ -136,23 +94,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Joanne"
-      performer: "Lynda McConnell"
-      person_id: "70379"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "The Five Tuxedos"
       performer: "Matthew Dickens"
       person_id: "76681"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Wayne"
-      performer: "Milton Craig Nealy"
-      person_id: "80065"
       billing: null
       start: null
       end: null
@@ -171,20 +115,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "One of \"The Stepp Sisters\""
-      performer: "Rhetta Hughes"
-      person_id: "92368"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "One of \"Little Albert and the Tru-Tones\""
-      performer: "Robert Clater"
-      person_id: "93887"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "The James Early Band"
       performer: "Robert Fowler"
       person_id: "94118"
@@ -195,13 +125,6 @@ people:
     - character: "Marty"
       performer: "Roy L Jones"
       person_id: "96563"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Shirley Tripp"
-      person_id: "99960"
       billing: null
       start: null
       end: null
@@ -223,20 +146,6 @@ people:
     - character: "The Stepp Sisters"
       performer: "Susan Beaubian"
       person_id: "102028"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Frank"
-      performer: "Tim Cassidy"
-      person_id: "104928"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Vernon Spencer"
-      person_id: "107018"
       billing: null
       start: null
       end: null
@@ -1044,12 +953,8 @@ No pre-Broadway engagement recorded.
 | Dave; Ensemble; TV Stage Manager | Stephen Bourneuf |
 | Deena Jones | Alisa Gyse |
 | Dwight; Ensemble; Film Executive; One of "The James Early Band" | David Thomé |
-| Edna Burke | Fuschia Walker |
 | Edna Burke; Ensemble | Fuschia Walker |
 | Effie Melody White | Lillias White |
-| Ensemble | Vernon Spencer |
-| Ensemble | Germaine Edwards |
-| Ensemble | Shirley Tripp |
 | Ensemble; Film Executive; One of "Little Albert and the Tru-Tones"; One of "The Five Tuxedoes"; One of "The James Early Band" | Matthew Dickens |
 | Ensemble; Frank | Tim Cassidy |
 | Ensemble; Jerry; Security Guard; Tiny Joe Dixon | Leonard Piggee |
@@ -1063,21 +968,13 @@ No pre-Broadway engagement recorded.
 | Ensemble; One of "The Sweethearts" | Shirley Tripp |
 | Ensemble; Wayne | Milton Craig Nealy |
 | Film Executive | Stephen Terrell |
-| Frank | Tim Cassidy |
 | James Thunder Early | Herbert Lee Rawlings, Jr. |
 | James Thunder Early | Herbert L. Rawlings, Jr. |
-| Jerry | Leonard Piggee |
-| Joanne | Lynda McConnell |
 | Little Albert & The Tru-Tones | Harold Perrineau |
 | Lorrell Robinson | Arnetia Walker |
 | Marty | Roy L Jones |
 | Michelle Morris; One of "The Stepp Sisters" | Susan Beaubian |
-| One of "Little Albert and the Tru-Tones" | Bobby Daye |
-| One of "Little Albert and the Tru-Tones" | Robert Clater |
-| One of "The James Early Band" | David Thomé |
-| One of "The Stepp Sisters" | Rhetta Hughes |
 | One of "The Stepp Sisters"; One of "The Sweethearts" | Loraine Velez |
-| One of "The Sweethearts" | Loraine Velez |
 | Performer | Brenda Braxton |
 | Performer | Darryl Eric Tribble |
 | Performer | Graciela Simpson |
@@ -1087,7 +984,6 @@ No pre-Broadway engagement recorded.
 | The Stepp Sisters | Susan Beaubian |
 | The Stepp Sisters | R Lachanze Sapp |
 | Unnamed role | Sharon Catherine Brown |
-| Wayne | Milton Craig Nealy |
 
 Roles are alphabetical; the source does not preserve billing order.
 

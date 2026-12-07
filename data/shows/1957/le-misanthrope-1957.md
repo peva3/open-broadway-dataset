@@ -86,13 +86,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Unnamed role"
-      performer: "Madeleine Renaud"
-      person_id: "71273"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Arsinoe"
       performer: "Natalie Nerval"
       person_id: "83836"
@@ -313,7 +306,6 @@ No pre-Broadway engagement recorded.
 | Guard of the Marshalsea | André Jobin |
 | Oronte | Pierre Bertin |
 | Philinte | Jean Desailly |
-| Unnamed role | Madeleine Renaud |
 | Valet | Gérard Dournel |
 
 Roles are alphabetical; the source does not preserve billing order.

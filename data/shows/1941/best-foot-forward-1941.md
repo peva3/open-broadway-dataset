@@ -37,13 +37,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Art Williams"
-      person_id: "6800"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Singing Girl"
       performer: "Audrey Sperling"
       person_id: "7647"
@@ -58,20 +51,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Dancing Girl"
-      performer: "Bee Farnum"
-      person_id: "8994"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Miss Ferguson"
-      performer: "Betty Anne Nyman"
-      person_id: "10462"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Singing Girl"
       performer: "Betty McCloskey"
       person_id: "10725"
@@ -79,30 +58,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble"
-      performer: "Beverly Hosier"
-      person_id: "10936"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Billy Parsons"
-      person_id: "11597"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Satchel Moyer"
       performer: "Bobby Harrell"
       person_id: "12287"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dancing Boy"
-      performer: "Buddy Allen"
-      person_id: "13403"
       billing: null
       start: null
       end: null
@@ -121,30 +79,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Dancing Boy"
-      performer: "Danny Daniels"
-      person_id: "21155"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dancing Girl"
-      performer: "Doris York"
-      person_id: "24775"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Dancing Girl"
       performer: "Dorothy Eden"
       person_id: "25055"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Singing Girl"
-      performer: "Eileen Barton"
-      person_id: "28721"
       billing: null
       start: null
       end: null
@@ -180,13 +117,6 @@ people:
     - character: "Dancing Girl"
       performer: "Frances Bryan"
       person_id: "34554"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dancing Boy"
-      performer: "George Staisey"
-      person_id: "39431"
       billing: null
       start: null
       end: null
@@ -254,13 +184,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Dancing Boy"
-      performer: "Kenneth Buffett"
-      person_id: "63299"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Goofy Clark"
       performer: "Lee Roberts"
       person_id: "65714"
@@ -289,23 +212,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble"
-      performer: "Marilyn Ross"
-      person_id: "73875"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Jack Haggerty"
       performer: "Marty May"
       person_id: "75424"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Mary Ganley"
-      person_id: "75796"
       billing: null
       start: null
       end: null
@@ -327,20 +236,6 @@ people:
     - character: "Blind Date"
       performer: "Nancy Walker"
       person_id: "83611"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Norma Lehn"
-      person_id: "85311"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Peggy Anne Ellis"
-      person_id: "88475"
       billing: null
       start: null
       end: null
@@ -373,20 +268,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Dancing Girl"
-      performer: "Rhoda Hoffman"
-      person_id: "92380"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Freshman"
-      performer: "Richard Dick"
-      person_id: "92659"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Prof. Williams"
       performer: "Robert Griffith"
       person_id: "94178"
@@ -415,20 +296,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Dancing Girl"
-      performer: "Rosemary Schaefer"
-      person_id: "96307"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Stanley Donen"
-      person_id: "100861"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Old Grad"
       performer: "Stuart Langley"
       person_id: "101847"
@@ -436,23 +303,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble"
-      performer: "Terry Kelly"
-      person_id: "103556"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Chuck Green"
       performer: "Tommy Dix"
       person_id: "105721"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Singing Boy"
-      performer: "Van Atkins"
-      person_id: "106662"
       billing: null
       start: null
       end: null
@@ -495,13 +348,6 @@ people:
     - character: "Miss Delaware Water Gap; Miss Ferguson"
       performer: "Betty Anne Nyman"
       person_id: "10462"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Danny Daniels"
-      person_id: "21155"
       billing: null
       start: null
       end: null
@@ -853,13 +699,9 @@ No pre-Broadway engagement recorded.
 | Chester Billings | Vincent York |
 | Chuck Green | Tommy Dix |
 | Dancing Boy | Wilbur Baron |
-| Dancing Boy | Buddy Allen |
 | Dancing Boy | Buddy Styles |
-| Dancing Boy | Danny Daniels |
 | Dancing Boy | Elmer Vernon |
-| Dancing Boy | George Staisey |
 | Dancing Boy | Gil Johnson |
-| Dancing Boy | Kenneth Buffett |
 | Dancing Boy | Perry Jubelirer |
 | Dancing Boy; Ensemble | Stanley Donen |
 | Dancing Boy; Ensemble | Billy Parsons |
@@ -869,7 +711,6 @@ No pre-Broadway engagement recorded.
 | Dancing Boy; Ensemble | Art Williams |
 | Dancing Boy; Ensemble; Freshman | Richard Dick |
 | Dancing Boy; Junior | Danny Daniels |
-| Dancing Girl | Doris York |
 | Dancing Girl | Dorothy Eden |
 | Dancing Girl | Frances Bryan |
 | Dancing Girl | Ann Guier |
@@ -878,10 +719,7 @@ No pre-Broadway engagement recorded.
 | Dancing Girl | Lenore Thomas |
 | Dancing Girl | Marianne Cude |
 | Dancing Girl | Mary Ganly |
-| Dancing Girl | Bee Farnum |
-| Dancing Girl | Rhoda Hoffman |
 | Dancing Girl | Rose Marie Schiller |
-| Dancing Girl | Rosemary Schaefer |
 | Dancing Girl; Ensemble | Terry Kelly |
 | Dancing Girl; Ensemble | Doris York |
 | Dancing Girl; Ensemble | Mary Ganley |
@@ -890,16 +728,7 @@ No pre-Broadway engagement recorded.
 | Dancing Girl; Ensemble | Rosemary Schaefer |
 | Dr. Reeber | Fleming Ward |
 | Dutch Miller | Jack Jordan Jr. |
-| Ensemble | Terry Kelly |
-| Ensemble | Beverly Hosier |
-| Ensemble | Billy Parsons |
-| Ensemble | Marilyn Ross |
-| Ensemble | Mary Ganley |
-| Ensemble | Peggy Anne Ellis |
 | Ensemble | Peggy Ellis |
-| Ensemble/Other Roles | Stanley Donen |
-| Ensemble/Other Roles | Art Williams |
-| Ensemble/Other Roles | Norma Lehn |
 | Ensemble; Singing Boy | Van Atkins |
 | Ensemble; Singing Girl | Beverly Hosier |
 | Ensemble; Singing Girl | Eileen Barton |
@@ -907,7 +736,6 @@ No pre-Broadway engagement recorded.
 | Ensemble; Singing Girl | Peggy Anne Ellis |
 | Ethel | Victoria Schools |
 | Fred Jones | Lou Wills Jr. |
-| Freshman | Richard Dick |
 | Gale Joy | Rosemary Lane |
 | Goofy Clark | Lee Roberts |
 | Helen Schlessinger | Maureen Cannon |
@@ -915,25 +743,21 @@ No pre-Broadway engagement recorded.
 | Jack Haggerty | Marty May |
 | Minerva | June Allyson |
 | Miss Delaware Water Gap; Miss Ferguson | Betty Anne Nyman |
-| Miss Ferguson | Betty Anne Nyman |
 | Old Grad | Stuart Langley |
 | Prof. Williams | Robert E Griffith |
 | Prof. Williams | Robert Griffith |
 | Professor Lloyd | Roger Hewlett |
 | Satchel Moyer | Bobby Harrell |
-| Singing Boy | Van Atkins |
 | Singing Boy | Eugene Martin |
 | Singing Boy | Harvey Gould |
 | Singing Boy | John Balian |
 | Singing Girl | Betty McCloskey |
 | Singing Girl | Carol Horton |
-| Singing Girl | Eileen Barton |
 | Singing Girl | Elaine Miller |
 | Singing Girl | Audrey Sperling |
 | Singing Girl | Barbara Grant |
 | Singing Girl | Penny Porter |
 | Singing Girl | Renee Rochelle |
-| Unnamed role | Danny Daniels |
 | Waitress | Norma Lehn |
 
 Roles are alphabetical; the source does not preserve billing order.

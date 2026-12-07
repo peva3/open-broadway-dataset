@@ -66,13 +66,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Member of the Ritz Quartette"
-      performer: "Chet Bree"
-      person_id: "17568"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Reno's Angel"
       performer: "Cornelia Rogers"
       person_id: "19813"
@@ -118,13 +111,6 @@ people:
     - character: "The Foursome"
       performer: "Dwight Snyder"
       person_id: "25987"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Reporter # 1"
-      performer: "Edward Delbridge"
-      person_id: "27813"
       billing: null
       start: null
       end: null
@@ -269,13 +255,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Member of the Alvin Quartette"
-      performer: "John Walsh"
-      person_id: "58778"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Passenger"
       performer: "Kay Adams"
       person_id: "62804"
@@ -356,13 +335,6 @@ people:
     - character: "Mrs. Wentworth"
       performer: "May Abbey"
       person_id: "77541"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Member of the Ritz Quartette"
-      performer: "Neal Evans"
-      person_id: "84010"
       billing: null
       start: null
       end: null
@@ -496,13 +468,6 @@ people:
     - character: "Billy Crocker"
       performer: "William Gaxton"
       person_id: "110668"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Steward"
-      performer: "William Stamm"
-      person_id: "111528"
       billing: null
       start: null
       end: null
@@ -830,14 +795,11 @@ No pre-Broadway engagement recorded.
 | Lord Evelyn Oakleigh | Leslie Barrie |
 | Member of the Alvin Quartette | Stuart Fraser |
 | Member of the Alvin Quartette | David Glidden |
-| Member of the Alvin Quartette | John Walsh |
 | Member of the Alvin Quartette | Richard Nealy |
 | Member of the Foursome | Del Porter |
 | Member of the Foursome | Dwight Snyder |
 | Member of the Foursome | Marshall Smith |
 | Member of the Foursome | Ray Johnson |
-| Member of the Ritz Quartette | Chet Bree |
-| Member of the Ritz Quartette | Neal Evans |
 | Member of the Ritz Quartette; Reporter # 1 | Edward Delbridge |
 | Member of the Ritz Quartette; Second Cameraman | Neal Evans |
 | Member of the Ritz Quartette; Steward | William Stamm |
@@ -874,11 +836,9 @@ No pre-Broadway engagement recorded.
 | Reno's Angel | Ruth Gomley |
 | Reno's Angel | Ruth Shaw |
 | Reporter | Edwin Delbridge |
-| Reporter # 1 | Edward Delbridge |
 | Ship's Drunk | William Barry |
 | Ship's Orchestra | The Stylists |
 | Snooks | Drucilla Strain |
-| Steward | William Stamm |
 | The Alvin Quartette | Stuart Eraser |
 | The Alvin Quartette | Arthur Imperato |
 | The Alvin Quartette | Richard Nealy |

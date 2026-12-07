@@ -45,13 +45,6 @@ people:
       end: null
       note: null
     - character: "Ensemble"
-      performer: "Barton Tinapp"
-      person_id: "8646"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
       performer: "Bill Corcoran"
       person_id: "11085"
       billing: null
@@ -61,13 +54,6 @@ people:
     - character: "Ensemble"
       performer: "Bill Galarno"
       person_id: "11129"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Bo Rucker"
-      person_id: "11912"
       billing: null
       start: null
       end: null
@@ -96,20 +82,6 @@ people:
     - character: "Ensemble"
       performer: "Carol Schultz"
       person_id: "14822"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Kavanaugh"
-      performer: "Charles Geyer"
-      person_id: "16347"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Aggie Gale"
-      performer: "Charlotte Maier"
-      person_id: "17345"
       billing: null
       start: null
       end: null
@@ -177,41 +149,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Willie Lincoln"
-      performer: "Jeffrey Stern"
-      person_id: "54356"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Joan MacIntosh"
-      person_id: "55965"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Jed"
-      performer: "John Michael Gilbert"
-      person_id: "58156"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Barrick"
-      performer: "John Newton"
-      person_id: "58236"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Cavalry Captain"
-      performer: "Kevin Chamberlin"
-      person_id: "63612"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Mary Todd"
       performer: "Lizbeth MacKay"
       person_id: "68167"
@@ -222,13 +159,6 @@ people:
     - character: "Ensemble"
       performer: "Marilyn McDonald"
       person_id: "73858"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ann Rutledge"
-      performer: "Marissa Chibas"
-      person_id: "74275"
       billing: null
       start: null
       end: null
@@ -254,30 +184,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble"
-      performer: "Nesbitt Blaisdell"
-      person_id: "84422"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Robert Lincoln"
       performer: "P J Ochlan"
       person_id: "86465"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Crimmin"
-      performer: "Peter Maloney"
-      person_id: "89312"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Trum Cogdal"
-      performer: "Ralph Buckley"
-      person_id: "91021"
       billing: null
       start: null
       end: null
@@ -292,13 +201,6 @@ people:
     - character: "Ensemble"
       performer: "Ralph Friar"
       person_id: "91063"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Phil"
-      performer: "Reese Madigan"
-      person_id: "91959"
       billing: null
       start: null
       end: null
@@ -362,13 +264,6 @@ people:
     - character: "Ensemble"
       performer: "Stacie Chaiken"
       person_id: "100757"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Tom Wiggin"
-      person_id: "105676"
       billing: null
       start: null
       end: null
@@ -1037,25 +932,18 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Abe Lincoln | Sam Waterston |
-| Aggie Gale | Charlotte Maier |
 | Aggie Gale; Ensemble | Charlotte Maier |
-| Ann Rutledge | Marissa Chibas |
 | Ann Rutledge; Ensemble | Marissa Chibas |
 | Bab; Kavanaugh | Charles Geyer |
-| Barrick | John Newton |
 | Barrick; Ensemble | John Newton |
 | Ben Mattling; Ensemble | Nesbitt Blaisdell |
-| Cavalry Captain | Kevin Chamberlin |
 | Cavalry Captain; Ensemble; Feargus | Kevin Chamberlin |
-| Crimmin | Peter Maloney |
 | Crimmin; Ensemble | Peter Maloney |
 | Elizabeth Edwards | Ann McDonough |
 | Ensemble | Spencer Leuenberger |
 | Ensemble | Stacie Chaiken |
-| Ensemble | Tom Wiggin |
 | Ensemble | Bill Corcoran |
 | Ensemble | Bill Galarno |
-| Ensemble | Bo Rucker |
 | Ensemble | Bob Freschi |
 | Ensemble | Carol Schultz |
 | Ensemble | Constance Crawford |
@@ -1065,13 +953,10 @@ No pre-Broadway engagement recorded.
 | Ensemble | J R Horne |
 | Ensemble | Jason Fuchs |
 | Ensemble | Jeff Stuart Janus |
-| Ensemble | Joan MacIntosh |
 | Ensemble | Marilyn McDonald |
 | Ensemble | Melanie Boland |
 | Ensemble | Michelle O'Neill |
 | Ensemble | Nell Wade |
-| Ensemble | Nesbitt Blaisdell |
-| Ensemble | Barton Tinapp |
 | Ensemble | Ralph Feliciello |
 | Ensemble | Ralph Friar |
 | Ensemble | Richard DeDomenico |
@@ -1086,21 +971,16 @@ No pre-Broadway engagement recorded.
 | Ensemble; Seth Gale | Tom Wiggin |
 | Ensemble; Sturveson | JR Horne |
 | Ensemble; Trum Cogdal | Ralph Buckley |
-| Jed | John Michael Gilbert |
 | Jimmy Gale; Willie Lincoln | Jeffrey Stern |
 | Joshua Speed | Robert Joy |
 | Judge Bowling Green | David Huddleston |
-| Kavanaugh | Charles Geyer |
 | Mary Todd | Lizbeth MacKay |
 | Mentor Graham | George Hall |
 | Ninian Edwards | Robert Westenberg |
-| Phil | Reese Madigan |
 | Robert Lincoln | P J Ochlan |
 | Stephen A. Douglas | Brian Reddy |
 | Tad Lincoln | Cameron Boyd |
-| Trum Cogdal | Ralph Buckley |
 | William Herndon | David Aaron Baker |
-| Willie Lincoln | Jeffrey Stern |
 
 Roles are alphabetical; the source does not preserve billing order.
 

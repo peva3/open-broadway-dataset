@@ -73,34 +73,6 @@ people:
       end: null
       note: null
     - character: "Ensemble/Other Roles"
-      performer: "David Collyer"
-      person_id: "21630"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "5th Player"
-      performer: "David London"
-      person_id: "22002"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Florence"
-      performer: "Deedy Irwin"
-      person_id: "22782"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Announcer"
-      performer: "Del Horstmann"
-      person_id: "22820"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
       performer: "Dellas Rennie"
       person_id: "22875"
       billing: null
@@ -135,13 +107,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Frederic Downs"
-      person_id: "36796"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Singer"
       performer: "Ginny Perlowin"
       person_id: "40636"
@@ -170,13 +135,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Helen Verbit"
-      person_id: "45668"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ben Marino"
       performer: "Howard Da Silva"
       person_id: "47388"
@@ -198,44 +156,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Seedy Man"
-      performer: "Joseph Toner"
-      person_id: "60064"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Reporter"
-      performer: "Julian Patrick"
-      person_id: "61103"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Dancer"
       performer: "Lowell Purvis"
       person_id: "69696"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Lynda Lynch"
-      person_id: "70378"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dancer"
-      performer: "Lynn Ross"
-      person_id: "70470"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Singer"
-      performer: "Mara Landi"
-      person_id: "71956"
       billing: null
       start: null
       end: null
@@ -254,13 +177,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "2nd Man"
-      performer: "Michael Scrittorale"
-      person_id: "79156"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Morris"
       performer: "Nathaniel Frey"
       person_id: "83963"
@@ -271,13 +187,6 @@ people:
     - character: "Dora"
       performer: "Pat Stanley"
       person_id: "86870"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dancer"
-      performer: "Pat Turner"
-      person_id: "86877"
       billing: null
       start: null
       end: null
@@ -304,29 +213,8 @@ people:
       end: null
       note: null
     - character: "Singer"
-      performer: "Ron Husmann"
-      person_id: "95634"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dancer"
-      performer: "Scott Hunter"
-      person_id: "98993"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Singer"
       performer: "Silver Saundors"
       person_id: "100242"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Stanley Simmonds"
-      person_id: "100955"
       billing: null
       start: null
       end: null
@@ -1324,17 +1212,14 @@ No pre-Broadway engagement recorded.
 | 1st Heckler; Dancer; Derby | Bob D Bernard |
 | 1st Man; Dancer | Scott Hunter |
 | 2nd Heckler; 2nd Man; Dancer; Frankie Scarpini | Michael Scrittorale |
-| 2nd Man | Michael Scrittorale |
 | 2nd Player | Jack McMinn |
 | 2nd Player; Frantic | Stanley Simmonds |
 | 3rd Heckler; Dancer | James Maher |
 | 3rd Player; Commissioner | Michael Quinn |
 | 4th Heckler; Judge Carter; Seedy Man | Joseph Toner |
 | 4th Player; Singer | Ron Husmann |
-| 5th Player | David London |
 | 5th Player; Singer; Tough Man | David London |
 | 6th Player; Reporter; Singer | Julian Patrick |
-| Announcer | Del Horstmann |
 | Announcer; Ed Peterson; Singer | Del Horstmann |
 | Ben Marino | Howard Da Silva |
 | Dancer | Bob LaCrosse |
@@ -1346,29 +1231,20 @@ No pre-Broadway engagement recorded.
 | Dancer | Gregg Owen |
 | Dancer | Jim Maher |
 | Dancer | Lowell Purvis |
-| Dancer | Lynn Ross |
-| Dancer | Pat Turner |
 | Dancer | Patricia Harty |
-| Dancer | Scott Hunter |
 | Dancer; Nina | Lynda Lynch |
 | Dancer; Nina | Pat Turner |
 | Dancer; Sophie | Lynn Ross |
 | Dora | Pat Stanley |
-| Ensemble/Other Roles | Stanley Simmonds |
 | Ensemble/Other Roles | Charlene Carter |
 | Ensemble/Other Roles | Dan Siretta |
-| Ensemble/Other Roles | David Collyer |
 | Ensemble/Other Roles | Dellas Rennie |
 | Ensemble/Other Roles | Elaine Cancilla |
-| Ensemble/Other Roles | Frederic Downs |
-| Ensemble/Other Roles | Helen Verbit |
-| Ensemble/Other Roles | Lynda Lynch |
 | Ensemble/Other Roles | "ii" Michael Quinn |
 | Ensemble/Other Roles | Patricia Harty |
 | Ensemble/Other Roles | Patsy Peterson |
 | Fiorello LaGuardia | Tom Bosley |
 | Fiorello LaGuardia | Harvey Lembeck |
-| Florence | Deedy Irwin |
 | Florence; Singer | Deedy Irwin |
 | Floyd | Mark Dawson |
 | Marie | Patricia Wilson |
@@ -1379,16 +1255,12 @@ No pre-Broadway engagement recorded.
 | Mrs. Pomerantz | Helen Verbit |
 | Neil | Bob Holiday |
 | Politician | H F Green |
-| Reporter | Julian Patrick |
 | Secretary; Singer | Mara Landi |
-| Seedy Man | Joseph Toner |
 | Senator | Frederic Downs |
 | Singer | Silver Saundors |
 | Singer | Ginny Perlowin |
-| Singer | Mara Landi |
 | Singer | Barbara Gilbert |
 | Singer | Patsy Peterson |
-| Singer | Ron Husmann |
 | Thea | Ellen Hanley |
 | Unnamed role | Willi Burke |
 | Unnamed role | Margery Gray |

@@ -30,23 +30,9 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Performer"
-      performer: "Atticus Ware"
-      person_id: "7552"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Clare Boothe Luce"
       performer: "Carmen Cusack"
       person_id: "14609"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Emily Pynenburg"
-      person_id: "30768"
       billing: null
       start: null
       end: null
@@ -73,22 +59,8 @@ people:
       end: null
       note: null
     - character: "Performer"
-      performer: "Laura Shoop"
-      person_id: "65010"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
       performer: "Michelle Ragusa"
       person_id: "79445"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Robert Sella"
-      person_id: "94792"
       billing: null
       start: null
       end: null
@@ -854,13 +826,9 @@ No pre-Broadway engagement recorded.
 | Dr. Harris; Father | Nehal Joshi |
 | Gerald Heard | Robert Sella |
 | Maria Huxley | Laura Shoop |
-| Performer | Emily Pynenburg |
 | Performer | Erika Henningsen |
 | Performer | Jeremy Kushnier |
-| Performer | Laura Shoop |
-| Performer | Atticus Ware |
 | Performer | Michelle Ragusa |
-| Performer | Robert Sella |
 | Rosalia; Sophia | Emily Pynenburg |
 
 Roles are alphabetical; the source does not preserve billing order.

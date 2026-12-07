@@ -108,13 +108,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Major General Stanley"
-      performer: "Martyn Green"
-      person_id: "75436"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Richard"
       performer: "Joseph Macauley"
       person_id: "59802"
@@ -322,7 +315,6 @@ No pre-Broadway engagement recorded.
 | Kate | Mary Roche |
 | Mabel | Dorothy MacNeill |
 | Mabel | Muriel Harding |
-| Major General Stanley | Martyn Green |
 | Major-General Stanley | Martyn Green |
 | Richard | Joseph Macauley |
 | Ruth | Ella Halman |

@@ -331,13 +331,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Johnny Casino; Teen Angel"
-      performer: "Alan Paul"
-      person_id: "1905"
-      billing: null
-      start: null
-      end: null
-      note: null
   understudies:
     - character: "Danny Zuko; Doody; Eugene Florczyk; Johnny Casino; Kenickie; Roger; Sonny Latierri; Teen Angel; Vince Fontaine"
       performer: "Jeff Conaway"
@@ -1335,7 +1328,6 @@ No pre-Broadway engagement recorded.
 | Frenchy | Marya Small |
 | Jan | Garn Stephens |
 | Johnny Casino/Teen Angel | Alan Paul |
-| Johnny Casino; Teen Angel | Alan Paul |
 | Kenickie | Timothy Meyers |
 | Marty | Katie Hanley |
 | Miss Lynch | Dorothy Leon |

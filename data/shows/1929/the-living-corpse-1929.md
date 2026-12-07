@@ -65,13 +65,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Innkeeper"
-      performer: "David Turk"
-      person_id: "22364"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Victor Michailovitch Karenin"
       performer: "Donald Cameron"
       person_id: "24197"
@@ -107,13 +100,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Petushkov"
-      performer: "Gordon Wallace"
-      person_id: "41365"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Afremov"
       performer: "Harold Moulton"
       person_id: "43381"
@@ -128,30 +114,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "A Young Army Officer"
-      performer: "Herbert Shapiro"
-      person_id: "46719"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Petrushin"
-      performer: "J Edward Bromberg"
-      person_id: "49387"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Fedya"
       performer: "Jacob Ben Ami"
       person_id: "50863"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "An Army Officer"
-      performer: "Joseph Kramm"
-      person_id: "59738"
       billing: null
       start: null
       end: null
@@ -271,13 +236,6 @@ people:
     - character: "Gypsy Choir Leader"
       performer: "Theodore Zarkevitch"
       person_id: "104218"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "A Doctor"
-      performer: "Walter Beck"
-      person_id: "108930"
       billing: null
       start: null
       end: null
@@ -473,7 +431,6 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| A Doctor | Walter Beck |
 | A Doctor; Examining Magistrate | Walter Beck |
 | A Doctor; Waiter | Robert Lewis |
 | A Drunken Woman | Ria Mooney |
@@ -481,10 +438,8 @@ No pre-Broadway engagement recorded.
 | A Gypsy Man; A Young Lawyer; Innkeeper | David Turk |
 | A Lady | Elizabeth Shelly |
 | A Musician | Sayre Crawley |
-| A Young Army Officer | Herbert Shapiro |
 | A Young Army Officer; Melnikov | Herbert Shapiro |
 | Afremov | Harold Moulton |
-| An Army Officer | Joseph Kramm |
 | An Army Officer; Voznesensky | Joseph Kramm |
 | Anna Dimitrievna Karenina | Eva Le Gallienne |
 | Anna Dimitrievna Karenina | Eva LeGallienne |
@@ -500,7 +455,6 @@ No pre-Broadway engagement recorded.
 | Gypsy Choir Leader | Theodore Zarkevitch |
 | Gypsy Musician | Constantine Shevtchen |
 | Gypsy Musician | Paul Zamulenko |
-| Innkeeper | David Turk |
 | Innkeeper's Assistant | William Steinhorn |
 | Ivan Markarovitch; Petrushin | J Edward Bromberg |
 | Ivan Petrovitch Alexandrov | Egon Brecher |
@@ -511,8 +465,6 @@ No pre-Broadway engagement recorded.
 | Masha | Rita Romilly |
 | Nastasia Ivanovna | Leona Roberts |
 | Nurse | Mary Ward |
-| Petrushin | J Edward Bromberg |
-| Petushkov | Gordon Wallace |
 | Policeman | Henry Howard |
 | Prince Sergei Dimitrievitch Abrezkov | Paul Leyssac |
 | Sasha | Florida Friebus |

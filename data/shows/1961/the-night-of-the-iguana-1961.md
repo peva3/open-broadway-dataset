@@ -142,13 +142,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Unnamed role"
-      performer: "Patricia Roe"
-      person_id: "87104"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Pancho"
       performer: "Christopher Jones"
       person_id: "pbp-christopherjones"
@@ -518,7 +511,6 @@ No pre-Broadway engagement recorded.
 | Pancho | Christopher Jones |
 | Pedro | James Farentino |
 | The Reverend T. Lawrence Shannon | Patrick O'Neal |
-| Unnamed role | Patricia Roe |
 | Unnamed role | Paula Laurence |
 | Unnamed role | Priscilla Morrill |
 | Unnamed role | Shelley Winters |

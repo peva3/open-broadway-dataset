@@ -79,13 +79,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Cupid"
-      performer: "Bill Bailey"
-      person_id: "11030"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Jitterbugger"
       performer: "Billy Williams"
       person_id: "11636"
@@ -1058,7 +1051,6 @@ No pre-Broadway engagement recorded.
 | Cornelius | Thomas Coley |
 | Crimson | Catherine Laughlin |
 | Crimson | Catheryn Laughlin |
-| Cupid | Bill Bailey |
 | Cupid; Specialty Dancer | Bill Bailey |
 | Dancer | Al Bledger |
 | Dancer | Clemie Collinwood |

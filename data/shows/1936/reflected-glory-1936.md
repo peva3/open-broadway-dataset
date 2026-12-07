@@ -72,13 +72,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "A Waiter"
-      performer: "Robert Bordoni"
-      person_id: "93787"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Irene"
       performer: "ST Bratton"
       person_id: "97714"
@@ -273,7 +266,6 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| A Waiter | Robert Bordoni |
 | Florence | Madeline Holmes |
 | Hattie | Elizabeth Dunne |
 | Irene | ST Bratton |

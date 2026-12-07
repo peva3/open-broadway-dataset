@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Lady Bird Johnson"
-      performer: "Betsy Aidem"
-      person_id: "10374"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Senator Karl Mundt"
       performer: "Bill Timoney"
       person_id: "11306"
@@ -65,58 +58,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Walter Jenkins"
-      performer: "Christopher Liam Moore"
-      person_id: "18107"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Bob Moses"
-      performer: "Eric Lenox Abrams"
-      person_id: "31191"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Stanley Levison"
-      performer: "Ethan Phillips"
-      person_id: "31919"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ralph Abernathy"
-      performer: "J Bernard Calloway"
-      person_id: "49281"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Robert McNamara"
-      performer: "James Eckhouse"
-      person_id: "51468"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Richard Russell"
       performer: "John McMartin"
       person_id: "58130"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "J. Edgar Hoover"
-      performer: "Michael McKean"
-      person_id: "78974"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Roy Wilkins"
-      performer: "Peter Jay Fernandez"
-      person_id: "89247"
       billing: null
       start: null
       end: null
@@ -142,30 +86,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Coretta Scott King"
-      performer: "Roslyn Ruff"
-      person_id: "96371"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Rep. Emanuel Celler"
       performer: "Steve Vinovich"
       person_id: "101607"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Lurleen Wallace"
-      performer: "Susannah Schulman"
-      person_id: "102240"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Stokely Carmichael"
-      performer: "William Jackson Harper"
-      person_id: "110946"
       billing: null
       start: null
       end: null
@@ -1084,43 +1007,32 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| Bob Moses | Eric Lenox Abrams |
 | Bob Moses/David Dennis | Eric Lenox Abrams |
 | Cartha DeLoach/Howard Smith/Everett Dirksen/Carl Sanders | Richard Poe |
-| Coretta Scott King | Roslyn Ruff |
 | Emanuel Celler/Butler | Steve Vinovich |
 | Fannie Lou Hamer/Coretta Scott King | Roslyn Ruff |
 | George Wallace/James Corman/Mike Mansfield/Walter Reuther | Rob Campbell |
 | Governor George Wallace | Rob Campbell |
 | Hubert Humphrey | Robert Petkoff |
-| J. Edgar Hoover | Michael McKean |
 | J. Edgar Hoover/Robert Byrd | Michael McKean |
 | James Harrison/Stokely Carmichael | William Jackson Harper |
 | Karl Mundt/Butler | Bill Timoney |
-| Lady Bird Johnson | Betsy Aidem |
 | Lady Bird Johnson/Katharine Graham/Katharine St. George | Betsy Aidem |
-| Lurleen Wallace | Susannah Schulman |
 | Martin Luther King, Jr. | Brandon J Dirden |
 | President Lyndon B. Johnson | Bryan Cranston |
 | President Lyndon Baines Johnson | Bryan Cranston |
-| Ralph Abernathy | J Bernard Calloway |
 | Ralph Abernathy/Butler | J Bernard Calloway |
 | Rep. Emanuel Celler | Steve Vinovich |
 | Richard Russell | John McMartin |
-| Robert McNamara | James Eckhouse |
 | Robert McNamara/James Eastland/William Moore McCulloch/Paul B. Johnson, Jr. | James Eckhouse |
-| Roy Wilkins | Peter Jay Fernandez |
 | Roy Wilkins/Shoeshiner/Aaron Henry | Peter Jay Fernandez |
 | Secretary/Lurleen Wallace/Muriel Humphrey | Susannah Schulman |
 | Senator Everett Dirksen | Richard Poe |
 | Senator Hubert Humphrey | Robert Petkoff |
 | Senator Karl Mundt | Bill Timoney |
 | Senator Strom Thurmond | Christopher Gurr |
-| Stanley Levison | Ethan Phillips |
 | Stanley Levison/John McCormack/Seymore Trammell/Edwin King | Ethan Phillips |
-| Stokely Carmichael | William Jackson Harper |
 | Strom Thurmond/Butler | Christopher Gurr |
-| Walter Jenkins | Christopher Liam Moore |
 | Walter Jenkins/William Colmer | Christopher Liam Moore |
 
 Roles are alphabetical; the source does not preserve billing order.

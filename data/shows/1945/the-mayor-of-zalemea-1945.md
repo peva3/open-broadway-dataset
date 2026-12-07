@@ -30,20 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Performer"
-      performer: "Eugene O'Neill Jr."
-      person_id: "32405"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Herbert Berghof"
-      person_id: "46528"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Narrator"
       performer: "Eugene O'Neill Jr."
       person_id: "32405"
@@ -273,8 +259,6 @@ No pre-Broadway engagement recorded.
 | Narrator | Eugene O'Neill Jr. |
 | Nuno, his servant | Leonardo Cimino |
 | Pedro Crespo | Herbert Berghof |
-| Performer | Eugene O'Neill Jr. |
-| Performer | Herbert Berghof |
 | Rebolledo, a soldier | Philip Robinson |
 
 Roles are alphabetical; the source does not preserve billing order.

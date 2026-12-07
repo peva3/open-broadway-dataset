@@ -44,30 +44,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Brother Thomas"
-      performer: "Art Smith"
-      person_id: "6795"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Private Patrick O'Day"
-      performer: "Curt Conway"
-      person_id: "20105"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Anguish Howington, Jr."
       performer: "Eddie Ryan"
       person_id: "26812"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dr. Frewd"
-      performer: "Elia Kazan"
-      person_id: "29305"
       billing: null
       start: null
       end: null
@@ -82,13 +61,6 @@ people:
     - character: "Anguish Howington"
       performer: "Grover Burgess"
       person_id: "42123"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Attendant"
-      performer: "Herbert Ratner"
-      person_id: "46696"
       billing: null
       start: null
       end: null
@@ -149,37 +121,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "French Major-General"
-      performer: "Lee J Cobb"
-      person_id: "65634"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Brother Henry"
-      performer: "Luther Adler"
-      person_id: "70244"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dr. Mahodan"
-      performer: "Morris Carnovsky"
-      person_id: "81845"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "His Majesty, The King"
       performer: "Orin Jannings"
       person_id: "86135"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Orderly"
-      performer: "Paul Mann"
-      person_id: "87809"
       billing: null
       start: null
       end: null
@@ -219,13 +163,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Grandpa Joe"
-      performer: "Roman Bohnen"
-      person_id: "95579"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Johnny Johnson"
       performer: "Russell Collins"
       person_id: "96932"
@@ -257,27 +194,6 @@ people:
     - character: "Scottish Colonel"
       performer: "Thomas C Kennedy"
       person_id: "104379"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Private Harwood"
-      performer: "Tony Kraber"
-      person_id: "105912"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Private Goldberger"
-      performer: "Will Lee"
-      person_id: "109996"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Private Fairfax"
-      performer: "William Challee"
-      person_id: "110375"
       billing: null
       start: null
       end: null
@@ -629,35 +545,28 @@ No pre-Broadway engagement recorded.
 | American Priest | Alfred Saxe |
 | Anguish Howington | Grover Burgess |
 | Anguish Howington, Jr. | Eddie Ryan |
-| Attendant | Herbert Ratner |
 | Attendant; Military Policeman; Private Svenson | Herbert Ratner |
 | Belgian Major-General; Brother Henry; English Sergeant | Luther Adler |
 | Boy; Brother William; Private Patrick O'Day | Curt Conway |
 | British Commander-in-Chief | John Most |
 | British Soldier | Judson Hall |
 | Brother George; Dr. McBray; French Major-General | Lee J Cobb |
-| Brother Henry | Luther Adler |
 | Brother Hiram; Corporal George | Albert Dekker |
 | Brother Jim | Robert Joseph |
 | Brother Theodore; Editor; Private Harwood | Tony Kraber |
-| Brother Thomas | Art Smith |
 | Brother Thomas; Doctor; Sergeant Jackson | Art Smith |
 | Camp Doll | Eunice Stoddard |
 | Captain Valentine | Sanford Meisner |
 | Chief of the Allied High Command; Dr. Mahodan | Morris Carnovsky |
 | Corporal George | Albert Van Dekker |
 | Doctor; Private Fairfax | William Challee |
-| Dr. Frewd | Elia Kazan |
 | Dr. Frewd; Private Kearns | Elia Kazan |
-| Dr. Mahodan | Morris Carnovsky |
 | Dr. Mahodan's Secretary | Kate Allen |
 | Dr. Mahodan's Secretary | Katherine Allen |
-| French Major-General | Lee J Cobb |
 | French Nurse | Paula Miller |
 | French Premier | Robert Lewis |
 | French Premier; Mayor | Robert Lewis |
 | German Priest; Orderly | Paul Mann |
-| Grandpa Joe | Roman Bohnen |
 | His Majesty, The King | Orin Jannings |
 | Johann Lang | John Garfield |
 | Johann Lang | Jules Garfield |
@@ -665,12 +574,7 @@ No pre-Broadway engagement recorded.
 | Liason Officer | Jack Saltzman |
 | Mayor | Bob Lewis |
 | Minny Belle Tompkins | Phoebe Brand |
-| Orderly | Paul Mann |
 | Photographer; Private Goldberger | Will Lee |
-| Private Fairfax | William Challee |
-| Private Goldberger | Will Lee |
-| Private Harwood | Tony Kraber |
-| Private Patrick O'Day | Curt Conway |
 | Scottish Colonel | Thomas C Kennedy |
 | Sister from the O.D.S.D.L.D. | Ruth Nelson |
 | Soldier | James Blake |

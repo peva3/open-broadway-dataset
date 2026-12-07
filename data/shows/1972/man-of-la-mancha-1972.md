@@ -44,13 +44,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Man of The Inquisition"
-      performer: "David Wasson"
-      person_id: "22405"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Antonia"
       performer: "Dianne Barton"
       person_id: "23425"
@@ -58,23 +51,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "The Horse"
-      performer: "Edmond Varrato"
-      person_id: "27266"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "The Housekeeper"
       performer: "Eleanore Knapp"
       person_id: "29225"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dancing Horse"
-      performer: "Fernando Grahal"
-      person_id: "33706"
       billing: null
       start: null
       end: null
@@ -177,13 +156,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Man of The Inquisition"
-      performer: "Robert Cromwell"
-      person_id: "93933"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "The Padre"
       performer: "Robert Rounseville"
       person_id: "94758"
@@ -194,13 +166,6 @@ people:
     - character: "The Padre"
       performer: "Ronn Carroll"
       person_id: "95839"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "The Horse"
-      performer: "Shev Rodgers"
-      person_id: "99853"
       billing: null
       start: null
       end: null
@@ -240,23 +205,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Guard; Man of The Inquisition"
-      performer: "Jeff Killion"
-      person_id: "54189"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Dancing Horse; Jose"
       performer: "Hechter Ubarry"
       person_id: "44897"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Aldonza (Dulcinea) [Alternate]"
-      performer: "Gerrianne Raphael"
-      person_id: "40088"
       billing: null
       start: null
       end: null
@@ -577,12 +528,10 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Aldonza (Dulcinea) | Gerrianne Raphael |
 | Aldonza (Dulcinea) | Joan Diener |
-| Aldonza (Dulcinea) [Alternate] | Gerrianne Raphael |
 | Anselmo | Ted Forlow |
 | Antonia | Dianne Barton |
 | Antonia | Joyce McDonald |
 | Captain of the Inquisition | Renato Cibelli |
-| Dancing Horse | Fernando Grahal |
 | Dancing Horse; Jose | Hechter Ubarry |
 | Dancing Horse; Tenorio | Fernando Grahal |
 | Don Quixote (Cervantes) | Richard Kiley |
@@ -592,20 +541,15 @@ No pre-Broadway engagement recorded.
 | Fermina | Laura Kenyon |
 | Guard/Man of the Inquisition | Jeff Killion |
 | Guard; Man of The Inquisition | David Wasson |
-| Guard; Man of The Inquisition | Jeff Killion |
 | Guard; Man of The Inquisition | Robert Cromwell |
 | Jose | Héctor Mercado |
 | Juan | John Aristides |
-| Man of The Inquisition | David Wasson |
-| Man of The Inquisition | Robert Cromwell |
 | Maria | Rita Metzger |
 | Paco | Bill Stanton |
 | Pedro; The Horse | Shev Rodgers |
 | Sancho Panza | Irving Jacobson |
 | Swing Dancer | Joe Lorden |
 | The Barber; The Horse | Edmond Varrato |
-| The Horse | Edmond Varrato |
-| The Horse | Shev Rodgers |
 | The Housekeeper | Eleanore Knapp |
 | The Innkeeper | Jack Dabdoub |
 | The Padre | Robert Rounseville |

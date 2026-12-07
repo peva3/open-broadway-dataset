@@ -37,20 +37,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Nurse"
-      performer: "Ann Lynwood"
-      person_id: "5345"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Miss Pelt"
-      performer: "Anne Revere"
-      person_id: "5901"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "The Secretary of State for War"
       performer: "Arthur Metcalf"
       person_id: "7186"
@@ -58,37 +44,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "First Lady"
-      performer: "Barbara Allen"
-      person_id: "8106"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Lady Christabel Deane"
-      performer: "Barbara Bruce"
-      person_id: "8156"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Maid"
-      performer: "Betty Upthegrove"
-      person_id: "10834"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Orderly"
       performer: "David Hughes"
       person_id: "21866"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "William Nightingale"
-      performer: "Edgar Kent"
-      person_id: "26918"
       billing: null
       start: null
       end: null
@@ -107,13 +65,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Little Girl"
-      performer: "Frances Simon"
-      person_id: "34823"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "German Diplomat"
       performer: "Frank Carew"
       person_id: "35281"
@@ -124,13 +75,6 @@ people:
     - character: "Veteran"
       performer: "Frank Munnell"
       person_id: "35795"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Stretcher Bearer"
-      performer: "Harry E Allen"
-      person_id: "43925"
       billing: null
       start: null
       end: null
@@ -184,30 +128,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "President of the American Red Cross"
-      performer: "Joaquin Souther"
-      person_id: "56152"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Veteran"
       performer: "Joseph Kennedy"
       person_id: "59723"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dr. Smith"
-      performer: "Langdon Bruce"
-      person_id: "64583"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Corporal Jones"
-      performer: "Leslie Barrie"
-      person_id: "66652"
       billing: null
       start: null
       end: null
@@ -236,13 +159,6 @@ people:
     - character: "Stretcher Bearer"
       performer: "Peter Martin"
       person_id: "89319"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Surgeon"
-      performer: "Philip Tonge"
-      person_id: "89862"
       billing: null
       start: null
       end: null
@@ -511,25 +427,18 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | "The Times" Representative | James Barrows |
-| Corporal Jones | Leslie Barrie |
 | Corporal Jones; Court Chamberlain; Sidney Herbert | Leslie Barrie |
 | Dr. Cumming; Pursuivant; William Nightingale | Edgar Kent |
-| Dr. Smith | Langdon Bruce |
 | Dr. Smith; Mr. MacDonald; Lord Mayor of London | Langdon Bruce |
 | Dr. Sutherland | St Clair Bayfield |
 | Elizabeth Herbert | Patricia Collinge |
-| First Lady | Barbara Allen |
 | Florence Nightingale | Edith Evans |
 | German Diplomat | Frank Carew |
 | Henry Tremayne | Stuart Casey |
-| Lady Christabel Deane | Barbara Bruce |
 | Lady Christabel Deane; Mother | Barbara Bruce |
 | Lady Heritage | Hilda Plowright |
-| Little Girl | Frances Simon |
 | Little Girl; Nurse | Frances Simon |
 | Lord Palmerston | J W Austin |
-| Maid | Betty Upthegrove |
-| Miss Pelt | Anne Revere |
 | Miss Pelt; A Nurse | Anne Revere |
 | Mr. Bamford; President of the American Red Cross | Joaquin Souther |
 | Mrs. Calder; First Lady | Barbara Allen |
@@ -538,19 +447,15 @@ No pre-Broadway engagement recorded.
 | Nurse | Elizabeth Farrer |
 | Nurse | Alix Holland |
 | Nurse | Helene Willard |
-| Nurse | Ann Lynwood |
 | Nurse | Mary Kemble |
 | Nurse Bates; Maid | Betty Upthegrove |
 | Nurse; Second Lady | Ann Lynwood |
 | Orderly | David Hughes |
 | Orderly; Veteran | David Hughes |
-| President of the American Red Cross | Joaquin Souther |
 | Pressman | Harry Sothern |
 | Selina Bracebridge | Jane Saville |
-| Stretcher Bearer | Harry E Allen |
 | Stretcher Bearer | Peter Martin |
 | Stretcher Bearer; Veteran | Harry E Allen |
-| Surgeon | Philip Tonge |
 | Tankerton; Surgeon | Philip Tonge |
 | The Secretary of State for War | Arthur Metcalf |
 | The Secretary of State for War | Arthur Metcalfe |
@@ -559,7 +464,6 @@ No pre-Broadway engagement recorded.
 | Veteran | Franklyn Munnell |
 | Veteran | James Milaidy |
 | Veteran | Joseph Kennedy |
-| William Nightingale | Edgar Kent |
 
 Roles are alphabetical; the source does not preserve billing order.
 

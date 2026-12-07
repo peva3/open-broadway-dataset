@@ -72,13 +72,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Harry"
-      performer: "Ernest Truex"
-      person_id: "31597"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Mother Bryce"
       performer: "Eva Condon"
       person_id: "32587"
@@ -389,7 +382,6 @@ No pre-Broadway engagement recorded.
 | Etta Lynch | Grace Valentine |
 | Florence | Mary Jane Barrett |
 | Grant | Frederick Howard |
-| Harry | Ernest Truex |
 | Harry; Victor Vance | Ernest Truex |
 | Hollis | Douglas Gregory |
 | Jerry | Wells Richardson |

@@ -37,13 +37,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "A Flower Girl"
-      performer: "Alexandra Brook"
-      person_id: "2739"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "A Page"
       performer: "Amy Chang"
       person_id: "4346"
@@ -58,13 +51,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Sister Marthe"
-      performer: "Cathy Finlay"
-      person_id: "15518"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Montfleury"
       performer: "Christopher Benjamin"
       person_id: "18015"
@@ -72,30 +58,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Gascony Cadet"
-      performer: "Christopher Bowen"
-      person_id: "18024"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Clare Byam Shaw"
-      person_id: "18556"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "A Marquis"
       performer: "David Glover"
       person_id: "21775"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Bellerose"
-      performer: "David Shaw Parker"
-      person_id: "22272"
       billing: null
       start: null
       end: null
@@ -128,13 +93,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Unnamed role"
-      performer: "George Parsons"
-      person_id: "39229"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Citizen's Son"
       performer: "Jayne Tottman"
       person_id: "53394"
@@ -145,13 +103,6 @@ people:
     - character: "A Marquis"
       performer: "Jeffery Dench"
       person_id: "54259"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "The Doorkeeper"
-      performer: "Jimmy Gardner"
-      person_id: "55659"
       billing: null
       start: null
       end: null
@@ -170,30 +121,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Gascony Cadet"
-      performer: "John Tramper"
-      person_id: "58689"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Carbon de Castel Jaloux"
       performer: "Ken Bones"
       person_id: "63142"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "An Eater"
-      performer: "Niall Padden"
-      person_id: "84519"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Lise"
-      performer: "Penelope Beaumont"
-      person_id: "88747"
       billing: null
       start: null
       end: null
@@ -205,44 +135,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Gascony Cadet"
-      performer: "Philip Dennis"
-      person_id: "89701"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Gascony Cadet"
-      performer: "Phillip Walsh"
-      person_id: "89941"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "A Pickpocket"
       performer: "Ray Llewellyn"
       person_id: "91569"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Jodelet"
-      performer: "Raymond Bowers"
-      person_id: "91676"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "A Cavalryman"
-      performer: "Richard Clifford"
-      person_id: "92603"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "D'Artagnan"
-      performer: "Robert Clare"
-      person_id: "93883"
       billing: null
       start: null
       end: null
@@ -917,11 +812,9 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | A Capuchin; The Doorkeeper | Jimmy Gardner |
-| A Cavalryman | Richard Clifford |
 | A Cavalryman; Gascony Cadet | Richard Clifford |
 | A Citizen | Simon Clark |
 | A Drinker; Gascony Cadet | Phillip Walsh |
-| A Flower Girl | Alexandra Brook |
 | A Flower Girl; Sister Claire | Alexandra Brook |
 | A Flunkey; Gascony Cadet | John Tramper |
 | A Flunkey; Gascony Cadet | Philip Dennis |
@@ -934,39 +827,26 @@ No pre-Broadway engagement recorded.
 | A Page | Amy Chang |
 | A Page | Samuel Schieffelin Nordberg |
 | A Pickpocket | Ray Llewellyn |
-| An Eater | Niall Padden |
 | An Eater; Gascony Cadet | Niall Padden |
 | Baron Christian de Neuvillette | Tom Mannion |
-| Bellerose | David Shaw Parker |
 | Bellerose; Gascony Cadet | David Shaw Parker |
 | Brisaille | Edward Jewesbury |
 | Carbon de Castel Jaloux | Ken Bones |
 | Citizen's Son | Jayne Tottman |
 | Cuigy | Dennis Clinton |
 | Cyrano de Bergerac | Derek Jacobi |
-| D'Artagnan | Robert Clare |
 | D'Artagnan; Gascony Cadet | Robert Clare |
-| Gascony Cadet | Christopher Bowen |
-| Gascony Cadet | John Tramper |
-| Gascony Cadet | Philip Dennis |
-| Gascony Cadet | Phillip Walsh |
 | Gascony Cadet; Le Vicomte de Valvert | Christopher Bowen |
-| Jodelet | Raymond Bowers |
 | Jodelet; Théophraste Renaudot | Raymond Bowers |
 | Le Bret | John Bowe |
 | Le Comte de Guiche | John Carlisle |
 | Lignère | George Parsons |
-| Lise | Penelope Beaumont |
 | Lise; Mother Marguerite; Précieus | Penelope Beaumont |
 | Montfleury | Christopher Benjamin |
 | Précieus | Clare Byam Shaw |
 | Ragueneau | Pete Postlethwaite |
 | Roxane | Sinéad Cusack |
 | Roxane's Duenna | Brenda Peters |
-| Sister Marthe | Cathy Finlay |
-| The Doorkeeper | Jimmy Gardner |
-| Unnamed role | Clare Byam Shaw |
-| Unnamed role | George Parsons |
 | Unnamed role | Robert Clarke |
 
 Roles are alphabetical; the source does not preserve billing order.

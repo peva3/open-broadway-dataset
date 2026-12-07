@@ -38,13 +38,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "\"Inter-mish-un\" Singer"
-      performer: "Billy Newton Davis"
-      person_id: "11591"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Spinner"
       performer: "Bob Pettie"
       person_id: "12118"
@@ -265,13 +258,6 @@ people:
     - character: "Dancing Ensemble"
       performer: "Willie Rosario"
       person_id: "111775"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Narrator; Vitus"
-      performer: "Joe Masiell"
-      person_id: "56411"
       billing: null
       start: null
       end: null
@@ -754,7 +740,6 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| "Inter-mish-un" Singer | Billy Newton Davis |
 | "Inter-mish-un" Singer; Singing Ensemble | Billy Newton Davis |
 | Antwerp | Patti Karr |
 | Billy | Patrick Jude |
@@ -782,7 +767,6 @@ No pre-Broadway engagement recorded.
 | Marc | Marc Benecke |
 | Minnie | Lisa Raggio |
 | Narrator/Vitus | Joe Masiell |
-| Narrator; Vitus | Joe Masiell |
 | Pete | Justin Ross |
 | Singing Ensemble | Gerri Griffin |
 | Singing Ensemble | Gloria Covington |

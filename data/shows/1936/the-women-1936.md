@@ -58,13 +58,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Princess Tamara"
-      performer: "Arlene Francis"
-      person_id: "6570"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Miriam Aarons"
       performer: "Audrey Christie"
       person_id: "7604"
@@ -166,13 +159,6 @@ people:
     - character: "Cigarette Girl"
       performer: "Lillian Norton"
       person_id: "67493"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Head Saleswoman"
-      performer: "Lucille Fenton"
-      person_id: "69882"
       billing: null
       start: null
       end: null
@@ -306,13 +292,6 @@ people:
     - character: "Unnamed role"
       performer: "Ethel Remey"
       person_id: "32172"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Lillian Norton"
-      person_id: "67493"
       billing: null
       start: null
       end: null
@@ -538,7 +517,6 @@ No pre-Broadway engagement recorded.
 | First Hairdresser | Mary Stuart |
 | First Model | Beryl Wallace |
 | First Saleswoman | Doris Day |
-| Head Saleswoman | Lucille Fenton |
 | Helene; Princess Tamara | Arlene Francis |
 | Jane | Ann Teeman |
 | Little Mary | Charita Bauer |
@@ -555,7 +533,6 @@ No pre-Broadway engagement recorded.
 | Olga | Ruth Hammond |
 | Pedicurist | Ann Watson |
 | Peggy | Adrienne Marden |
-| Princess Tamara | Arlene Francis |
 | Sadie | Marjorie Wood |
 | Second Hairdresser | Jane Moore |
 | Second Model | Beatrice Cole |
@@ -569,7 +546,6 @@ No pre-Broadway engagement recorded.
 | Unnamed role | Ethel Remey |
 | Unnamed role | Gladys Griswold |
 | Unnamed role | Jacqueline Susann |
-| Unnamed role | Lillian Norton |
 | Unnamed role | Marjorie Dalton |
 | Unnamed role | Jeanne Cooley |
 

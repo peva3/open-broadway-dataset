@@ -44,20 +44,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Performer"
-      performer: "Bert Convy"
-      person_id: "9834"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Bill Starr"
-      person_id: "11289"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Member of \"The Gang\""
       performer: "Blair Hammond"
       person_id: "11697"
@@ -79,13 +65,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Performer"
-      performer: "Dean Taliaferro"
-      person_id: "22598"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "La Vie Girl"
       performer: "Diane Coupé"
       person_id: "23355"
@@ -100,13 +79,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Performer"
-      performer: "Dorothy D'Honau"
-      person_id: "24976"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Wilma Risque"
       performer: "Dorothy Loudon"
       person_id: "25242"
@@ -114,23 +86,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "La Vie Girl"
-      performer: "Eleonore Treiber"
-      person_id: "29276"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Lupo"
       performer: "Frank Campanella"
       person_id: "35276"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Frank Pietri"
-      person_id: "35858"
       billing: null
       start: null
       end: null
@@ -177,23 +135,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Performer"
-      performer: "Larry Merritt"
-      person_id: "64753"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "La Vie Girl"
       performer: "Lillian D'Honau"
       person_id: "67328"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Martin Balsam"
-      person_id: "75212"
       billing: null
       start: null
       end: null
@@ -226,44 +170,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Performer"
-      performer: "Nicole Barth"
-      person_id: "84768"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Hop Wong"
-      performer: "Phil Leeds"
-      person_id: "89594"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Rico Froehlich"
-      person_id: "93389"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Member of \"The Gang\""
       performer: "Robert Avian"
       person_id: "93709"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Lady with Laundry"
-      performer: "Sally Ann Carlson"
-      person_id: "97880"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Sally"
-      performer: "Sally Lee"
-      person_id: "97950"
       billing: null
       start: null
       end: null
@@ -285,13 +194,6 @@ people:
     - character: "Izzy Einstein"
       performer: "Tom Bosley"
       person_id: "105302"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Val Avery"
-      person_id: "106522"
       billing: null
       start: null
       end: null
@@ -741,14 +643,12 @@ No pre-Broadway engagement recorded.
 | Hop Family Member; La Vie Girl | Eleonore Treiber |
 | Hop Family Member; La Vie Girl; Sally | Sally Lee |
 | Hop Family Member; Member of "The Gang" | Bill Starr |
-| Hop Wong | Phil Leeds |
 | Hop Wong; Hymie | Phil Leeds |
 | Izzy Einstein | Tom Bosley |
 | Jean Morgan | Mary Ann Mobley |
 | La Vie Girl | Dean Taliaferro |
 | La Vie Girl | Diane Coupé |
 | La Vie Girl | Dorothy D'Honau |
-| La Vie Girl | Eleonore Treiber |
 | La Vie Girl | Jami Landi |
 | La Vie Girl | Lillian D'Honau |
 | La Vie Girl | Maureen Hopkins |
@@ -757,7 +657,6 @@ No pre-Broadway engagement recorded.
 | La Vie Girl | Sandra Roveta |
 | La Vie Girl | Diane Coup&eacute; |
 | La Vie Girl; Lady with Laundry | Sally Ann Carlson |
-| Lady with Laundry | Sally Ann Carlson |
 | Lupo | Frank Campanella |
 | Member of "The Gang" | Todd Jackson |
 | Member of "The Gang" | Blair Hammond |
@@ -770,22 +669,11 @@ No pre-Broadway engagement recorded.
 | Member of "The Gang" | Robert Avian |
 | Moe Smith | Don Doherty |
 | Moe Smith | Martin Balsam |
-| Performer | Val Avery |
-| Performer | Bill Starr |
-| Performer | Dean Taliaferro |
-| Performer | Dorothy D'Honau |
-| Performer | Frank Pietri |
-| Performer | Larry Merritt |
-| Performer | Martin Balsam |
-| Performer | Nicole Barth |
-| Performer | Rico Froehlich |
-| Performer | Bert Convy |
 | Policeman | Rico Froehlich |
 | Policeman; Reporter | Val Avery |
 | Reporter | H F Green |
 | Reporter | HF Green |
 | Reporter | Art Wallace |
-| Sally | Sally Lee |
 | Stage Manager | Joel Craig |
 | Tommy Dee | Bert Convy |
 | Wilma Risque | Dorothy Loudon |

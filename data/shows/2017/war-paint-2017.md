@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Ensemble"
-      performer: "Angel Reda"
-      person_id: "4929"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Performer"
       performer: "Barbara Jo Bednarczuk"
       person_id: "8267"
@@ -44,30 +37,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble"
-      performer: "Barbara Marineau"
-      person_id: "8309"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Mr. Baruch"
-      performer: "Chris Hoch"
-      person_id: "17717"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Elizabeth Arden"
       performer: "Christine Ebersole"
       person_id: "17916"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "David Girolmo"
-      person_id: "21771"
       billing: null
       start: null
       end: null
@@ -86,44 +58,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble"
-      performer: "Erik Liberman"
-      person_id: "31345"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Arden Girl"
-      performer: "Jennifer Rias"
-      person_id: "54590"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Countess"
-      performer: "Joanna Glushak"
-      person_id: "56083"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Tommy Lewis"
       performer: "John Dossett"
       person_id: "57296"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Tulip"
-      performer: "Mary Claire King"
-      person_id: "75670"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Mary Ernster"
-      person_id: "75750"
       billing: null
       start: null
       end: null
@@ -142,30 +79,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Arden Girl"
-      performer: "Steffanie Leigh"
-      person_id: "101022"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Beauty Technician"
-      performer: "Stephanie Jae Park"
-      person_id: "101143"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Harry Fleming"
       performer: "Tally Sessions"
       person_id: "102967"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Chris Hoch"
-      person_id: "17717"
       billing: null
       start: null
       end: null
@@ -1251,21 +1167,12 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| Arden Girl | Steffanie Leigh |
-| Arden Girl | Jennifer Rias |
 | Arden Girl; Beauty Technician; Ensemble | Stephanie Jae Park |
-| Beauty Technician | Stephanie Jae Park |
 | Charles Revson; Sailor; Ensemble | Erik Liberman |
-| Countess | Joanna Glushak |
 | Countess; Magda; Ensemble | Joanna Glushak |
 | Dorian Leigh; Arden Girl; Ensemble | Steffanie Leigh |
 | Elizabeth Arden | Christine Ebersole |
 | Elizabeth Arden | Patti Cohenour |
-| Ensemble | David Girolmo |
-| Ensemble | Erik Liberman |
-| Ensemble | Angel Reda |
-| Ensemble | Mary Ernster |
-| Ensemble | Barbara Marineau |
 | Grand Dame; Beauty Technician; Ensemble | Barbara Marineau |
 | Harry Fleming | Tally Sessions |
 | Harry Fleming | Douglas Sills |
@@ -1273,15 +1180,12 @@ No pre-Broadway engagement recorded.
 | Helena Rubinstein | Patti LuPone |
 | Miss Beam; Tulip; Arden Girl; Ensemble | Mary Claire King |
 | Miss Teale; Arden Girl; Ensemble | Jennifer Rias |
-| Mr. Baruch | Chris Hoch |
 | Mr. Simms; Hal March; Mr. Baruch; Ensemble | Chris Hoch |
 | Performer | Donna Migliaccio |
 | Performer | Barbara Jo Bednarczuk |
 | Senator Royal Copeland; William S. Paley; Mr. Levin; Ensemble | David Girolmo |
 | Society Doyenne; Mrs. Trowbridge-Phelps; Ensemble | Mary Ernster |
 | Tommy Lewis | John Dossett |
-| Tulip | Mary Claire King |
-| Unnamed role | Chris Hoch |
 
 Roles are alphabetical; the source does not preserve billing order.
 

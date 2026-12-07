@@ -72,13 +72,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Colonel Humphrey"
-      performer: "John Stephen"
-      person_id: "58607"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Patsy"
       performer: "Julie Haydon"
       person_id: "61185"
@@ -368,7 +361,6 @@ No pre-Broadway engagement recorded.
 | Alexander Hamilton | Guy Sorel |
 | Butler | Paul Mosnar |
 | Captain | Matthew Ayres |
-| Colonel Humphrey | John Stephen |
 | Frontiersman; Colonel Humphrey | John Stephen |
 | George Washington | Cecil Humphreys |
 | George Washington Lafayette | Theodore Leavitt |

@@ -44,13 +44,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Simley's Protege"
-      performer: "Dave Chasen"
-      person_id: "21394"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Grace Forsythe"
       performer: "Devah Worrell"
       person_id: "23196"
@@ -110,13 +103,6 @@ people:
     - character: "Smiley Johnson"
       performer: "Joe Cook"
       person_id: "56279"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Jesse Dalton"
-      performer: "Joe Lyons"
-      person_id: "56391"
       billing: null
       start: null
       end: null
@@ -418,7 +404,6 @@ No pre-Broadway engagement recorded.
 | Grocko | Vernon Jacobson |
 | Harry | Edgar Gardner |
 | Jack Wayne | Warren Hull |
-| Jesse Dalton | Joe Lyons |
 | Jesse Dalton; The Barker | Joe Lyons |
 | Katie | Ethel Norris |
 | Lord Gwinnie Llandridrodd Well R.A.F. | Ernest Lambert |
@@ -431,7 +416,6 @@ No pre-Broadway engagement recorded.
 | New Yorker | Alexander McKee |
 | New Yorker | Ben Cutler |
 | Rosie | Rosie Moran |
-| Simley's Protege | Dave Chasen |
 | Simley's Protege; The Head Waiter | Dave Chasen |
 | Smiley Johnson | Joe Cook |
 | The Acrobat | Paul Brack |

@@ -198,13 +198,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "The Waiter"
-      performer: "Philip LeStrange"
-      person_id: "89768"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Eddie"
       performer: "Rhys Coiro"
       person_id: "92398"
@@ -250,13 +243,6 @@ people:
     - character: "Unnamed role"
       performer: "Dorothy Loudon"
       person_id: "25242"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Sloane Shelton"
-      person_id: "100420"
       billing: null
       start: null
       end: null
@@ -1020,9 +1006,7 @@ No pre-Broadway engagement recorded.
 | Paula Jordan | Christy Pusz |
 | Paula Jordan | Samantha Soule |
 | Ricci | Mark Lotito |
-| The Waiter | Philip LeStrange |
 | Tina | Charlotte Maier |
-| Unnamed role | Sloane Shelton |
 | Unnamed role | Dorothy Loudon |
 
 Roles are alphabetical; the source does not preserve billing order.

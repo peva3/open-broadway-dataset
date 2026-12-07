@@ -31,27 +31,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Ensemble/Other Roles"
-      performer: "Arthur Faria"
-      person_id: "6989"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Barbara Andres"
-      person_id: "8110"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Carol Culver"
-      person_id: "14699"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Lord Brockhurst"
       performer: "David Vaughan"
       person_id: "22379"
@@ -115,23 +94,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Marcel"
-      performer: "Marcel Gamboa"
-      person_id: "72080"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Lady Brockhurst"
       performer: "Marie Paxton"
       person_id: "73643"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Lolita"
-      performer: "Mary Zahn"
-      person_id: "76357"
       billing: null
       start: null
       end: null
@@ -167,13 +132,6 @@ people:
     - character: "Dulcie"
       performer: "Simon McQueen"
       person_id: "100291"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Tony Stevens"
-      person_id: "105971"
       billing: null
       start: null
       end: null
@@ -564,21 +522,15 @@ No pre-Broadway engagement recorded.
 | Alphonse | Ken Mitchell |
 | Bobby Van Husen | Harvey Evans |
 | Dulcie | Simon McQueen |
-| Ensemble/Other Roles | Tony Stevens |
-| Ensemble/Other Roles | Carol Culver |
-| Ensemble/Other Roles | Arthur Faria |
-| Ensemble/Other Roles | Barbara Andres |
 | Fay; Lolita | Mary Zahn |
 | Gendarme | Jeff Richards |
 | Hortense | Barbara Andres |
 | Lady Brockhurst | Eleonore Treiber |
 | Lady Brockhurst | Marie Paxton |
-| Lolita | Mary Zahn |
 | Lord Brockhurst | David Vaughan |
 | Madame Dubonnet | Jeanne Beauvais |
 | Maisie | Mimi B Wallace |
 | Maisie | Sandy Duncan |
-| Marcel | Marcel Gamboa |
 | Marcel | Marcelo Gamboa |
 | Marcel; Pepe | Marcel Gamboa |
 | Monica | Carol Culver |

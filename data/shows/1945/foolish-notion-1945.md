@@ -37,13 +37,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Flora"
-      performer: "Barbara Kent"
-      person_id: "8275"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Gordon Roark"
       performer: "Donald Cook"
       person_id: "24209"
@@ -61,20 +54,6 @@ people:
     - character: "Happy Hapgood"
       performer: "Joan H Shepard"
       person_id: "55917"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Elsie"
-      performer: "Maria Manton"
-      person_id: "73113"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Rose"
-      performer: "Mildred Dunnock"
-      person_id: "79744"
       billing: null
       start: null
       end: null
@@ -325,9 +304,7 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| Elsie | Maria Manton |
 | Elsie; Flora | Maria Manton |
-| Flora | Barbara Kent |
 | Flora; Florence Denny | Barbara Kent |
 | Flora; Rose | Mildred Dunnock |
 | Gordon Roark | Donald Cook |
@@ -335,7 +312,6 @@ No pre-Broadway engagement recorded.
 | Happy Hapgood | Joan Shepard |
 | Horatio Wing | Aubrey Mather |
 | Jim Hapgood | Henry Hull |
-| Rose | Mildred Dunnock |
 | Sophie Wang | Tallulah Bankhead |
 
 Roles are alphabetical; the source does not preserve billing order.

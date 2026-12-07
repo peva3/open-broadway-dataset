@@ -79,13 +79,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Joelle"
-      performer: "Jenna Rubaii"
-      person_id: "54419"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ned Ryerson"
       performer: "John Sanders"
       person_id: "58500"
@@ -100,30 +93,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Deputy"
-      performer: "Joseph Medeiros"
-      person_id: "59844"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Josh Lamon"
-      person_id: "60311"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Debbie"
       performer: "Katy Geraghty"
       person_id: "62793"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Kevin Bernard"
-      person_id: "63592"
       billing: null
       start: null
       end: null
@@ -138,41 +110,6 @@ people:
     - character: "Performer"
       performer: "Natalie Wisdom"
       person_id: "83862"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Raymond J Lee"
-      person_id: "91731"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Rebecca Faulkenberry"
-      person_id: "91864"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Rheaume Crenshaw"
-      person_id: "92362"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Sean Montgomery"
-      person_id: "99157"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Piano Teacher"
-      performer: "Tari Kelly"
-      person_id: "103097"
       billing: null
       start: null
       end: null
@@ -1364,22 +1301,14 @@ No pre-Broadway engagement recorded.
 | Buster | Josh Lamon |
 | Chubby Man | Michael Fatica |
 | Debbie | Katy Geraghty |
-| Deputy | Joseph Medeiros |
 | Deputy; Mr. Cleveland | Joseph Medeiros |
 | Doris | Rheaume Crenshaw |
-| Ensemble | Josh Lamon |
-| Ensemble | Kevin Bernard |
-| Ensemble | Raymond J Lee |
-| Ensemble | Rebecca Faulkenberry |
-| Ensemble | Rheaume Crenshaw |
-| Ensemble | Sean Montgomery |
 | Fred | Gerard Canonico |
 | Gus | Andrew C Call |
 | Gus; Billy the Bartender | Andrew Call |
 | Hot Dog Vendor | Kevin Bernard |
 | Jeff | Travis Waldschmidt |
 | Jenson | William Parry |
-| Joelle | Jenna Rubaii |
 | Joelle; Doctor | Jenna Rubaii |
 | Lady Storm Catcher | Taylor Iman Jones |
 | Lady Storm Chaser | Taylor Iman Jones |
@@ -1392,7 +1321,6 @@ No pre-Broadway engagement recorded.
 | Performer | Natalie Wisdom |
 | Phil Connors | Andrew Call |
 | Phil Connors | Andy Karl |
-| Piano Teacher | Tari Kelly |
 | Piano Teacher; Mrs. Cleveland | Tari Kelly |
 | Ralph | Raymond J Lee |
 | Rita Hanson | Barrett Doss |

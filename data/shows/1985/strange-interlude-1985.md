@@ -44,13 +44,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Gordon Evans (as a child)"
-      performer: "Charley Lang"
-      person_id: "17191"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Charles Marsden"
       performer: "Edward Petherbridge"
       person_id: "28205"
@@ -103,13 +96,6 @@ people:
     - character: "Professor Henry Leeds"
       performer: "Neil Vipond"
       person_id: "84174"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Gordon Evans"
-      performer: "Patrick Wilcox"
-      person_id: "87277"
       billing: null
       start: null
       end: null
@@ -641,8 +627,6 @@ No pre-Broadway engagement recorded.
 | Edmund Darrell | Ken Ryan |
 | Gordon Evans | Tim Choate |
 | Gordon Evans | Charley Lang |
-| Gordon Evans | Patrick Wilcox |
-| Gordon Evans (as a child) | Charley Lang |
 | Gordon Evans (as a child) | Jordan Marder |
 | Gordon Evans (as a child) | Patrick Wilcox |
 | Madeline Arnold | Caitlin Clarke |

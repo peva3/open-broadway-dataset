@@ -51,13 +51,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "The Salesman"
-      performer: "Bill McDonald"
-      person_id: "11205"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Townsman"
       performer: "Bill Richards"
       person_id: "11253"
@@ -79,20 +72,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Charles Bolender"
-      person_id: "15990"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Diana Hunter"
-      person_id: "23284"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Sid Davis"
       performer: "Dort Clark"
       person_id: "25519"
@@ -103,13 +82,6 @@ people:
     - character: "Lily Miller"
       performer: "Eileen Herlie"
       person_id: "28760"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Elna Laun"
-      person_id: "30185"
       billing: null
       start: null
       end: null
@@ -129,29 +101,8 @@ people:
       end: null
       note: null
     - character: "Townsman"
-      performer: "Gene Varrone"
-      person_id: "38047"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Townsman"
       performer: "Harry Lee Rogers"
       person_id: "44170"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Henry Michel"
-      person_id: "46280"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Jack Collins"
-      person_id: "50153"
       billing: null
       start: null
       end: null
@@ -159,13 +110,6 @@ people:
     - character: "Townsman"
       performer: "Jack Konzal"
       person_id: "50392"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Jack Murray"
-      person_id: "50522"
       billing: null
       start: null
       end: null
@@ -184,13 +128,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Patron of the bar"
-      performer: "Janice Painchaud"
-      person_id: "52998"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Townsman"
       performer: "Jimmy Tarbutton"
       person_id: "55710"
@@ -205,93 +142,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble/Other Roles"
-      performer: "John Nola"
-      person_id: "58241"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Katia Geleznova"
-      person_id: "62743"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Patron of the bar"
-      performer: "Lee Howard"
-      person_id: "65633"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Luke Halpin"
-      person_id: "70165"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Lyn Connorty"
-      person_id: "70354"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Marc West"
-      person_id: "72067"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Townswoman"
       performer: "Nancy Lynch"
       person_id: "83533"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Nicole Barth"
-      person_id: "84768"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Pat Tolson"
-      person_id: "86875"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Camille"
-      performer: "Paula Lloyd"
-      person_id: "88153"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Peter Conlow"
-      person_id: "89075"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Townswoman"
-      performer: "Rae McLean"
-      person_id: "90923"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Renee Byrns"
-      person_id: "92178"
       billing: null
       start: null
       end: null
@@ -320,13 +173,6 @@ people:
     - character: "Essie Miller"
       performer: "Una Merkel"
       person_id: "106417"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Townswoman"
-      performer: "Valerie Harper"
-      person_id: "106598"
       billing: null
       start: null
       end: null
@@ -1178,25 +1024,9 @@ No pre-Broadway engagement recorded.
 | Arthur Miller | James Cresson |
 | Bartender | Jack Collins |
 | Belle | Arlene Golonka |
-| Camille | Paula Lloyd |
 | Camille; Patron of the bar; Townswoman | Paula Lloyd |
 | David Macomber | Fred Miller |
 | Ensemble/Other Roles | Walter Strauss |
-| Ensemble/Other Roles | Charles Bolender |
-| Ensemble/Other Roles | Diana Hunter |
-| Ensemble/Other Roles | Elna Laun |
-| Ensemble/Other Roles | Henry Michel |
-| Ensemble/Other Roles | Jack Collins |
-| Ensemble/Other Roles | Jack Murray |
-| Ensemble/Other Roles | John Nola |
-| Ensemble/Other Roles | Katia Geleznova |
-| Ensemble/Other Roles | Luke Halpin |
-| Ensemble/Other Roles | Lyn Connorty |
-| Ensemble/Other Roles | Marc West |
-| Ensemble/Other Roles | Nicole Barth |
-| Ensemble/Other Roles | Pat Tolson |
-| Ensemble/Other Roles | Peter Conlow |
-| Ensemble/Other Roles | Renee Byrns |
 | Essie Miller | Una Merkel |
 | Lady Entertainer; Salome; Townswoman | Rae McLean |
 | Lady Entertainer; Townswoman | Valerie Harper |
@@ -1206,8 +1036,6 @@ No pre-Broadway engagement recorded.
 | Mildred Miller | Zeme North |
 | Muriel Macomber | Susan Luckey |
 | Nat Miller | Walter Pidgeon |
-| Patron of the bar | Janice Painchaud |
-| Patron of the bar | Lee Howard |
 | Patron of the bar; Townsman | Lee Howard |
 | Patron of the bar; Townsman | Pat Tolson |
 | Patron of the bar; Townswoman | Elna Laun |
@@ -1217,14 +1045,12 @@ No pre-Broadway engagement recorded.
 | Sid Davis | Jackie Gleason |
 | The Beardsley Dwarf | Charles Bolender |
 | The Drunk; Townsman | Gene Varrone |
-| The Salesman | Bill McDonald |
 | The Salesman; Townsman | Bill McDonald |
 | Tommy Miller | Luke Halpin |
 | Townsman | Bill Richards |
 | Townsman | Bill Starr |
 | Townsman | Chad Block |
 | Townsman | Frank Borgman |
-| Townsman | Gene Varrone |
 | Townsman | Alvin Beam |
 | Townsman | Harry Lee Rogers |
 | Townsman | Henry Michel |
@@ -1235,13 +1061,11 @@ No pre-Broadway engagement recorded.
 | Townsman | John Nola |
 | Townsman | Marc West |
 | Townsman | Rusty Parker |
-| Townswoman | Valerie Harper |
 | Townswoman | Katia Geleznova |
 | Townswoman | Lyn Connorty |
 | Townswoman | Barbara Doherty |
 | Townswoman | Nancy Lynch |
 | Townswoman | Nicole Barth |
-| Townswoman | Rae McLean |
 | Townswoman | Renee Byrns |
 | Unnamed role | Sidney Blackmer |
 | Unnamed role | William Bendix |

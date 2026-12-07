@@ -44,13 +44,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Performer"
-      performer: "Bert Weston"
-      person_id: "9933"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Chorus"
       performer: "Billy Bodkins"
       person_id: "11464"
@@ -61,13 +54,6 @@ people:
     - character: "Ella Hammer"
       performer: "Blanche Collins"
       person_id: "11757"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Reverend Salvation"
-      performer: "Charles Niemeyer"
-      person_id: "16788"
       billing: null
       start: null
       end: null
@@ -86,13 +72,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Performer"
-      performer: "Edward Fuller"
-      person_id: "27897"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Doctor Specialist"
       performer: "Frank Marvel"
       person_id: "35733"
@@ -107,27 +86,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Performer"
-      performer: "George Fairchild"
-      person_id: "38702"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "George Smithfield"
-      person_id: "39415"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Guido Alexander"
-      person_id: "42147"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Chorus"
       performer: "Helen Carter"
       person_id: "45059"
@@ -138,20 +96,6 @@ people:
     - character: "Steve"
       performer: "Howard Bird"
       person_id: "47358"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Howard Da Silva"
-      person_id: "47388"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "John Adair"
-      person_id: "56736"
       billing: null
       start: null
       end: null
@@ -191,13 +135,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Performer"
-      performer: "Marc Blitzstein"
-      person_id: "71981"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Sadie Polock"
       performer: "Marian Rudley"
       person_id: "73236"
@@ -205,23 +142,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Performer"
-      performer: "Maynard Holmes"
-      person_id: "77861"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Moll"
       performer: "Olive Stanton"
       person_id: "85920"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Peggy Coudray"
-      person_id: "88521"
       billing: null
       start: null
       end: null
@@ -532,22 +455,11 @@ No pre-Broadway engagement recorded.
 | Moll | Olive Stanton |
 | Mr. Mister | Will Geer |
 | Mrs. Mister | Peggy Coudray |
-| Performer | Edward Fuller |
-| Performer | George Fairchild |
-| Performer | George Smithfield |
-| Performer | Guido Alexander |
-| Performer | Howard Da Silva |
-| Performer | John Adair |
 | Performer | Le Roi Operti |
-| Performer | Marc Blitzstein |
-| Performer | Maynard Holmes |
-| Performer | Peggy Coudray |
 | Performer | Robert Fransworth |
-| Performer | Bert Weston |
 | President Prexy | LeRoi Operti |
 | Professor Scoot; Reverend Salvation | Charles Niemeyer |
 | Professor Trixie | George Smithfield |
-| Reverend Salvation | Charles Niemeyer |
 | Sadie Polock | Marian Rudley |
 | Sister Mister | Dulce Fox |
 | Steve | Howard Bird |

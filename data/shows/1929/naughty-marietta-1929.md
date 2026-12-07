@@ -30,37 +30,9 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Ensemble"
-      performer: "Adele Savoy"
-      person_id: "1042"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Adeline White"
-      person_id: "1079"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Gentleman of the Ensemble"
       performer: "Alexander Stock"
       person_id: "2709"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Amy Alexander"
-      person_id: "4330"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Anna Koons"
-      person_id: "5591"
       billing: null
       start: null
       end: null
@@ -87,13 +59,6 @@ people:
       end: null
       note: null
     - character: "Ensemble"
-      performer: "Blanche Burtt"
-      person_id: "11750"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
       performer: "Bronek Wrobleski"
       person_id: "13054"
       billing: null
@@ -103,13 +68,6 @@ people:
     - character: "Lady of the Ensemble"
       performer: "Cecelia Stockdale"
       person_id: "15561"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Dolly Pierce"
-      person_id: "23772"
       billing: null
       start: null
       end: null
@@ -124,13 +82,6 @@ people:
     - character: "Indian"
       performer: "Edward Taylor"
       person_id: "28335"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Eileen McGann"
-      person_id: "28775"
       billing: null
       start: null
       end: null
@@ -163,13 +114,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble"
-      performer: "Evelyn Brown"
-      person_id: "32818"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Lady of the Ensemble"
       performer: "Florence Lamorer'e"
       person_id: "34120"
@@ -177,23 +121,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble"
-      performer: "Florine Lacluyze"
-      person_id: "34353"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Felice"
       performer: "Frances Baviello"
       person_id: "34543"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Frances Moore"
-      person_id: "34760"
       billing: null
       start: null
       end: null
@@ -227,36 +157,8 @@ people:
       end: null
       note: null
     - character: "Ensemble"
-      performer: "Grace Alden"
-      person_id: "41393"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
       performer: "Harry Knabenshue"
       person_id: "44133"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Helen Held"
-      person_id: "45276"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Helen Petrie"
-      person_id: "45516"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Helen Smythe"
-      person_id: "45605"
       billing: null
       start: null
       end: null
@@ -278,13 +180,6 @@ people:
     - character: "Ensemble"
       performer: "Homer Wright"
       person_id: "47196"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Ida Goodrich"
-      person_id: "48020"
       billing: null
       start: null
       end: null
@@ -359,37 +254,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble"
-      performer: "Marion Blau"
-      person_id: "73970"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Marjorie Booth"
-      person_id: "74327"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Mary Leavitt"
-      person_id: "75981"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Lady of the Ensemble"
       performer: "Mary Thurman"
       person_id: "76300"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Maude Carleton"
-      person_id: "76941"
       billing: null
       start: null
       end: null
@@ -404,27 +271,6 @@ people:
     - character: "Ensemble"
       performer: "Milton Gallagher"
       person_id: "80073"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Nell McCormick"
-      person_id: "84224"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Pearl Saunders"
-      person_id: "88407"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Peggy Guilbert"
-      person_id: "88573"
       billing: null
       start: null
       end: null
@@ -460,20 +306,6 @@ people:
     - character: "Graziella"
       performer: "Ruth Sharpe"
       person_id: "97412"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Sally Galbreaith"
-      person_id: "97921"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Theresa Masters"
-      person_id: "104250"
       billing: null
       start: null
       end: null
@@ -884,39 +716,15 @@ No pre-Broadway engagement recorded.
 | Adah | Lydia Van Gilder |
 | Captain Richard Warrington | Roy Cropper |
 | East Indian | Hobson Yound |
-| Ensemble | Adele Savoy |
-| Ensemble | Theresa Masters |
-| Ensemble | Adeline White |
-| Ensemble | Blanche Burtt |
 | Ensemble | Bronek Wrobleski |
-| Ensemble | Dolly Pierce |
-| Ensemble | Eileen McGann |
 | Ensemble | Elizabeth Flannigan |
-| Ensemble | Evelyn Brown |
-| Ensemble | Florine Lacluyze |
-| Ensemble | Frances Moore |
 | Ensemble | Francesco Yannelli |
 | Ensemble | George Koenig |
-| Ensemble | Grace Alden |
-| Ensemble | Amy Alexander |
 | Ensemble | Harry Knabenshue |
-| Ensemble | Helen Held |
-| Ensemble | Helen Petrie |
-| Ensemble | Helen Smythe |
 | Ensemble | Homer Wright |
-| Ensemble | Ida Goodrich |
-| Ensemble | Anna Koons |
 | Ensemble | Lizette Braddock |
-| Ensemble | Marion Blau |
-| Ensemble | Marjorie Booth |
-| Ensemble | Mary Leavitt |
-| Ensemble | Maude Carleton |
 | Ensemble | Milton Gallagher |
-| Ensemble | Nell McCormick |
-| Ensemble | Pearl Saunders |
-| Ensemble | Peggy Guilbert |
 | Ensemble | Roy Miller |
-| Ensemble | Sally Galbreaith |
 | Ensemble | Bert Melrose |
 | Etienne Grandet | Louis Templeman |
 | Fanchon | Wee Griffin |

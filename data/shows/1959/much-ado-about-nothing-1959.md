@@ -93,13 +93,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Verges"
-      performer: "Donald Moffat"
-      person_id: "24336"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Page"
       performer: "Edward Moor"
       person_id: "28145"
@@ -591,7 +584,6 @@ No pre-Broadway engagement recorded.
 | Sexton | Barry Macollum |
 | Signior Benedick of Padua | John Gielgud |
 | Ursula | Nancy Marchand |
-| Verges | Donald Moffat |
 | Watch | Theodore Tenley |
 | Watch | Joe Ponazecki |
 

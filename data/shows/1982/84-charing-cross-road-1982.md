@@ -58,13 +58,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Maxine Stuart"
-      performer: "Jo Henderson"
-      person_id: "55759"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Frank Doel"
       performer: "Joseph Maher"
       person_id: "59807"
@@ -464,7 +457,6 @@ No pre-Broadway engagement recorded.
 | Helene Hanff | Ellen Burstyn |
 | Joan Todd | Etain O'Malley |
 | Matthew | Thomas Nahrwold |
-| Maxine Stuart | Jo Henderson |
 | Maxine Stuart; Megan Wells | Jo Henderson |
 | William Humphries | Mark Chamberlin |
 

@@ -100,13 +100,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Player King"
-      performer: "Hannam Clark"
-      person_id: "43083"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Horatio"
       performer: "Herbert Ranson"
       person_id: "46694"
@@ -415,7 +408,6 @@ No pre-Broadway engagement recorded.
 | Ophelia | Eleanor Goodrich |
 | Osric | Le Roi Operti |
 | Osric | LeRoi Operti |
-| Player King | Hannam Clark |
 | Player Prologue | Katherine Lane |
 | Player Queen | Albon Lewis |
 | Polonius; Second Gravedigger | PJ Kelly |

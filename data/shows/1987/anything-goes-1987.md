@@ -31,13 +31,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Sailor"
-      performer: "Alec Timerman"
-      person_id: "2400"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Woman in Bathchair's Niece"
       performer: "Alice Ann Oakes"
       person_id: "3128"
@@ -59,13 +52,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Dancing Ensemble"
-      performer: "Barbara Yeager"
-      person_id: "8429"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Moonface Martin"
       performer: "Bill McCutcheon"
       person_id: "11204"
@@ -73,44 +59,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Member of the Lady Fair Quartet"
-      performer: "Dale Hensley"
-      person_id: "20521"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Thuggish Sailor"
-      performer: "Dan Fletcher"
-      person_id: "20644"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dancing Ensemble"
-      performer: "Daryl Richardson"
-      person_id: "21366"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Captain"
       performer: "David Pursley"
       person_id: "22166"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dancing Ensemble"
-      performer: "Eric YL Chan"
-      person_id: "31290"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Photographer"
-      performer: "Gerry McIntyre"
-      person_id: "40117"
       billing: null
       start: null
       end: null
@@ -129,13 +80,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Virtue"
-      performer: "Jane Lanier"
-      person_id: "52648"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Woman in Bathchair"
       performer: "Jane Seaman"
       person_id: "52749"
@@ -146,13 +90,6 @@ people:
     - character: "Hope Harcourt"
       performer: "Kathleen Mahony Bennett"
       person_id: "62516"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dancing Ensemble"
-      performer: "Lacy Darryl Phillips"
-      person_id: "64487"
       billing: null
       start: null
       end: null
@@ -174,27 +111,6 @@ people:
     - character: "Erma"
       performer: "Linda Hart"
       person_id: "67759"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Thuggish Sailor"
-      performer: "Mark Chmiel"
-      person_id: "74602"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Charity"
-      performer: "Maryellen Scilla"
-      person_id: "76390"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Young Girl"
-      performer: "Michele Pigliavento"
-      person_id: "79391"
       billing: null
       start: null
       end: null
@@ -241,13 +157,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Fred"
-      performer: "Steve Steiner"
-      person_id: "101599"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "John"
       performer: "Toshi Toda"
       person_id: "106023"
@@ -258,20 +167,6 @@ people:
     - character: "Unnamed role"
       performer: "Leslie Uggams"
       person_id: "66785"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Linda Hart"
-      person_id: "67759"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Gerry Vichi"
-      person_id: "40129"
       billing: null
       start: null
       end: null
@@ -349,13 +244,6 @@ people:
     - character: "Dancing Ensemble; Thuggish Sailor"
       performer: "Dan Fletcher"
       person_id: "20644"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Maryellen Scilla"
-      person_id: "76390"
       billing: null
       start: null
       end: null
@@ -2039,14 +1927,9 @@ No pre-Broadway engagement recorded.
 | Captain | David Pursley |
 | Chanty Quartet | Larry Cahn |
 | Chanty Quartet | Leslie Feagan |
-| Charity | Maryellen Scilla |
 | Charity; Dancing Ensemble | Maryellen Scilla |
 | Chastity; Dancing Ensemble | Barbara Yeager |
 | Countess | Pat Gorman |
-| Dancing Ensemble | Daryl Richardson |
-| Dancing Ensemble | Eric YL Chan |
-| Dancing Ensemble | Lacy Darryl Phillips |
-| Dancing Ensemble | Barbara Yeager |
 | Dancing Ensemble; Louie | Eric YL Chan |
 | Dancing Ensemble; Photographer | Gerry McIntyre |
 | Dancing Ensemble; Purity | Daryl Richardson |
@@ -2061,7 +1944,6 @@ No pre-Broadway engagement recorded.
 | Elisha J. Whitney | Rex Everhart |
 | Elisha Whitney | Rex Everhart |
 | Erma | Linda Hart |
-| Fred | Steve Steiner |
 | Fred; Member of the Lady Fair Quartet | Steve Steiner |
 | G-Man # 1; Member of the Lady Fair Quartet | Dale Hensley |
 | G-Man # 2; Member of the Lady Fair Quartet | Leslie Feagan |
@@ -2069,34 +1951,24 @@ No pre-Broadway engagement recorded.
 | John | Toshi Toda |
 | Lord Evelyn Oakleigh | Anthony Heald |
 | Luke | Stanford Egi |
-| Member of the Lady Fair Quartet | Dale Hensley |
 | Member of the Lady Fair Quartet; Reporter # 2 | Larry Cahn |
 | Minister | Richard Korthaze |
 | Moonface Martin | Bill McCutcheon |
 | Mrs. Evangeline Harcourt | Anne Francine |
-| Photographer | Gerry McIntyre |
 | Purser | Gerry Vichi |
 | Reno Sweeney | Patti LuPone |
 | Reporter #1 | Robert Kellett |
-| Sailor | Alec Timerman |
-| Thuggish Sailor | Dan Fletcher |
-| Thuggish Sailor | Mark Chmiel |
 | Unnamed role | Susan Terry |
 | Unnamed role | Walter Bobbie |
-| Unnamed role | Gerry Vichi |
 | Unnamed role | Gregg Edelman |
 | Unnamed role | Joe Deer |
 | Unnamed role | Leslie Uggams |
-| Unnamed role | Linda Hart |
 | Unnamed role | Lloyd Culbreath |
-| Unnamed role | Maryellen Scilla |
 | Unnamed role | Nancy Opel |
 | Unnamed role | Paul Geraci |
 | Unnamed role | Rob Ashford |
-| Virtue | Jane Lanier |
 | Woman in Bathchair | Jane Seaman |
 | Woman in Bathchair's Niece | Alice Ann Oakes |
-| Young Girl | Michele Pigliavento |
 
 Roles are alphabetical; the source does not preserve billing order.
 

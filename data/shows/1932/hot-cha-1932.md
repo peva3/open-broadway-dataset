@@ -310,20 +310,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Gendarme"
-      performer: "John Fulco"
-      person_id: "57499"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Store Keeper"
-      performer: "Jules Epailly"
-      person_id: "60852"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Dorothy Maxwell"
       performer: "June Knight"
       person_id: "61449"
@@ -383,13 +369,6 @@ people:
     - character: "Ensemble"
       performer: "Lou Ann Meredith"
       person_id: "68865"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Louis Delgado"
-      person_id: "69043"
       billing: null
       start: null
       end: null
@@ -988,7 +967,6 @@ No pre-Broadway engagement recorded.
 | Ensemble | Lorelle McCarver |
 | Ensemble | Lorraine Webb |
 | Ensemble | Lou Ann Meredith |
-| Ensemble | Louis Delgado |
 | Ensemble | Louise Allen |
 | Ensemble | Marie Stevens |
 | Ensemble | Marion Dixon |
@@ -1013,7 +991,6 @@ No pre-Broadway engagement recorded.
 | Ensemble | Rosalie Milan |
 | Ensemble | Sherry Pelham |
 | Ensemble; Gendarme | John Fulco |
-| Gendarme | John Fulco |
 | Girl in Compartment | Gypsy Rose Lee |
 | Girl in Compartment | Rose Louise |
 | Hap Wilson | Lynne Overman |
@@ -1031,7 +1008,6 @@ No pre-Broadway engagement recorded.
 | Specialty | Veloz and Yolanda |
 | Specialty | Antonio De Marco |
 | Specialty | Renee De Marco |
-| Store Keeper | Jules Epailly |
 | Three Troubadours | Hernandez Brothers |
 | Toodles Smith | Marjorie White |
 

@@ -128,23 +128,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "A Hassid"
-      performer: "John Pote"
-      person_id: "58357"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "A Mother"
       performer: "Joy Douglas"
       person_id: "60440"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Second Stranger"
-      performer: "Martin Noble"
-      person_id: "75329"
       billing: null
       start: null
       end: null
@@ -363,7 +349,6 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| A Hassid | John Pote |
 | A Hassid; Stranger | John Pote |
 | A Mother | Joy Douglas |
 | A Woman | Dorothy Raymond |
@@ -388,7 +373,6 @@ No pre-Broadway engagement recorded.
 | Reb Velvele Slomner | Frank Mcglynn |
 | Samuel | Jess Sidney |
 | Second Batlon | Ralph Adams |
-| Second Stranger | Martin Noble |
 | Second Woman | Elaine Faye |
 | Second Woman | Elaine Fay |
 | Shifra | Angela Jacobs |

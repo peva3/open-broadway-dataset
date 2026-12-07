@@ -51,13 +51,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Robert Naughton"
-      performer: "Bert Lytell"
-      person_id: "9888"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Bess Naughton"
       performer: "Clara Palmer"
       person_id: "18522"
@@ -317,7 +310,6 @@ No pre-Broadway engagement recorded.
 | Officer Mike | Luke Conness |
 | Pete | "i" Ashley Cooper |
 | Pete | Ashley Cooper |
-| Robert Naughton | Bert Lytell |
 | Roma Moore | Grace Menken |
 | Sponge | LB Carleton |
 | Sponge | Lloyd Carleton |

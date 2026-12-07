@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Singer"
-      performer: "Andy Aprea"
-      person_id: "4855"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Dancer"
       performer: "Annabelle Gold"
       person_id: "5751"
@@ -82,13 +75,6 @@ people:
     - character: "General Lucius Curtis"
       performer: "Cliff Dunstan"
       person_id: "19029"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Aide to General Curtis"
-      performer: "Dan O'Brien"
-      person_id: "20716"
       billing: null
       start: null
       end: null
@@ -156,23 +142,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Singer"
-      performer: "Joan Keenan"
-      person_id: "55943"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Col. Mortimer Sherwood"
       performer: "John Conte"
       person_id: "57161"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Singer"
-      performer: "Joseph Caruso"
-      person_id: "59478"
       billing: null
       start: null
       end: null
@@ -219,23 +191,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Singer"
-      performer: "Mimi Cabanne"
-      person_id: "80170"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Jo Kirkland"
       performer: "Nanette Fabray"
       person_id: "83635"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Sergeant"
-      performer: "Norman Weise"
-      person_id: "85518"
       billing: null
       start: null
       end: null
@@ -282,13 +240,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "A Militiaman"
-      performer: "Peter Miceli"
-      person_id: "89336"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "David"
       performer: "Philip Rodd"
       person_id: "89829"
@@ -303,13 +254,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Singer"
-      performer: "Robert Rippy"
-      person_id: "94737"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Thad Jennings"
       performer: "Seth Arnold"
       person_id: "99330"
@@ -320,20 +264,6 @@ people:
     - character: "Singer"
       performer: "Shirley Robbins"
       person_id: "99950"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ben"
-      performer: "Sterling Hall"
-      person_id: "101451"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Singer"
-      performer: "Victor Young"
-      person_id: "107268"
       billing: null
       start: null
       end: null
@@ -716,13 +646,10 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| A Militiaman | Peter Miceli |
 | A Militiaman; Singer | Peter Miceli |
 | Abigail; Singer | Mimi Cabanne |
-| Aide to General Curtis | Dan O'Brien |
 | Aide to General Curtis; Singer | Dan O'Brien |
 | Aide to General Curtis; Singer | Robert Rippy |
-| Ben | Sterling Hall |
 | Ben; Singer | Sterling Hall |
 | Betsy; Singer | Joan Keenan |
 | Capt. Aaron Kirkland | Florenz Ames |
@@ -753,23 +680,16 @@ No pre-Broadway engagement recorded.
 | John | Paul Fitzpatrick |
 | Matthew; Singer | Joseph Caruso |
 | Prudence Kirkland | Eda Heinemann |
-| Sergeant | Norman Weise |
 | Sergeant; Singer | Norman Weise |
 | Singer | Bettina Thayer |
-| Singer | Victor Young |
 | Singer | William Thunhurst |
 | Singer | Donald Thrall |
 | Singer | Frederick Olsson |
 | Singer | Helen Stanton |
 | Singer | Howard Andreola |
-| Singer | Andy Aprea |
-| Singer | Joan Keenan |
-| Singer | Joseph Caruso |
 | Singer | Katherine Henning |
 | Singer | Mary O'Fallon |
-| Singer | Mimi Cabanne |
 | Singer | Patricia Rogers |
-| Singer | Robert Rippy |
 | Singer | Shirley Robbins |
 | Singer; Son of Liberty | Victor Young |
 | Son of Liberty; Singer | Andy Aprea |

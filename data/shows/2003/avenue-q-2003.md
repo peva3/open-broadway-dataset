@@ -59,23 +59,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Mrs. T"
-      performer: "Jennifer Barnhart"
-      person_id: "54502"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble"
       performer: "Jodi Eichelberger"
       person_id: "56186"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Princeton"
-      performer: "John Tartaglia"
-      person_id: "58667"
       billing: null
       start: null
       end: null
@@ -111,13 +97,6 @@ people:
     - character: "Bear"
       performer: "Rick Lyon"
       person_id: "93337"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Other Characters"
-      performer: "Stephanie D'Abruzzo"
-      person_id: "101129"
       billing: null
       start: null
       end: null
@@ -279,13 +258,6 @@ people:
     - character: "Unnamed role"
       performer: "Sala Iwamatsu"
       person_id: "97839"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Ann Harada"
-      person_id: "5286"
       billing: null
       start: null
       end: null
@@ -3013,9 +2985,6 @@ No pre-Broadway engagement recorded.
 | Gary Coleman | Natalie Venetia Belcon |
 | Kate Monster | Aymee Garcia |
 | Kate Monster; Lucy the Slut; Other Characters | Stephanie D'Abruzzo |
-| Mrs. T | Jennifer Barnhart |
-| Other Characters | Stephanie D'Abruzzo |
-| Princeton | John Tartaglia |
 | Princeton; Rod | John Tartaglia |
 | Trekkie Monster | Matt Schreiber |
 | Unnamed role | Christian Anderson |
@@ -3024,7 +2993,6 @@ No pre-Broadway engagement recorded.
 | Unnamed role | Evan Harrington |
 | Unnamed role | Haneefah Wood |
 | Unnamed role | Anika Larsen |
-| Unnamed role | Ann Harada |
 | Unnamed role | Ann Sanders |
 | Unnamed role | Mary Faber |
 | Unnamed role | Matt Schreiber |

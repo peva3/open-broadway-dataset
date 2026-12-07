@@ -114,13 +114,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble"
-      performer: "Graeme Campbell"
-      person_id: "41757"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Banquo"
       performer: "Jack Gwillim"
       person_id: "50292"
@@ -149,13 +142,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Witch"
-      performer: "Job Stewart"
-      person_id: "56156"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Macduff's Son"
       performer: "John Greenwood"
       person_id: "57586"
@@ -166,20 +152,6 @@ people:
     - character: "Macduff"
       performer: "John Neville"
       person_id: "58233"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "John Woodvine"
-      person_id: "58860"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Juliet Cooke"
-      person_id: "61272"
       billing: null
       start: null
       end: null
@@ -226,30 +198,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Apparition"
-      performer: "Peter Needham"
-      person_id: "89351"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Witch"
-      performer: "Richard Wordsworth"
-      person_id: "93272"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble"
       performer: "Ronald Allen"
       person_id: "95722"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Sally Home"
-      person_id: "97934"
       billing: null
       start: null
       end: null
@@ -590,7 +541,6 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| Apparition | Peter Needham |
 | Apparition; Donalbain | Peter Needham |
 | Apparition; Ensemble | Juliet Cooke |
 | Apparition; Ensemble | Sally Home |
@@ -607,14 +557,10 @@ No pre-Broadway engagement recorded.
 | Ensemble | Derek New |
 | Ensemble | Donald Homer |
 | Ensemble | Fraser Kerr |
-| Ensemble | Graeme Campbell |
 | Ensemble | James Villiers |
-| Ensemble | John Woodvine |
-| Ensemble | Juliet Cooke |
 | Ensemble | Marion Hood |
 | Ensemble | Peter Bowles |
 | Ensemble | Ronald Allen |
-| Ensemble | Sally Home |
 | Ensemble | Charles West |
 | Ensemble; Murderer | Graeme Campbell |
 | Ensemble; Murderer; Sergeant | John Woodvine |
@@ -632,8 +578,6 @@ No pre-Broadway engagement recorded.
 | Ross | Ernest Hare |
 | Seton | Aubrey Morris |
 | Witch | Wynne Clark |
-| Witch | Job Stewart |
-| Witch | Richard Wordsworth |
 
 Roles are alphabetical; the source does not preserve billing order.
 

@@ -44,13 +44,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Performer"
-      performer: "Annette Hoffman"
-      person_id: "5977"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Chorus"
       performer: "Arthur Ver Bownes"
       person_id: "7361"
@@ -68,13 +61,6 @@ people:
     - character: "Chorus"
       performer: "Belle Olska"
       person_id: "9098"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Bernice Mershon"
-      person_id: "9757"
       billing: null
       start: null
       end: null
@@ -205,13 +191,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Performer"
-      performer: "Dorothy Day"
-      person_id: "24997"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Chorus"
       performer: "Edna Storey"
       person_id: "27559"
@@ -243,13 +222,6 @@ people:
     - character: "May De Vere"
       performer: "Evelyn Hoey"
       person_id: "32905"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Fifi Laimbeer"
-      person_id: "33753"
       billing: null
       start: null
       end: null
@@ -303,23 +275,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Performer"
-      performer: "Gertrude Mudge"
-      person_id: "40324"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Chorus"
       performer: "Grace Davies"
       person_id: "41462"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Helen Broderick"
-      person_id: "45032"
       billing: null
       start: null
       end: null
@@ -373,23 +331,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Performer"
-      performer: "Jack Thompson"
-      person_id: "50703"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Chorus"
       performer: "Jack Tucker"
       person_id: "50713"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Le Sahib Roussin"
-      performer: "Jean Del Val"
-      person_id: "53516"
       billing: null
       start: null
       end: null
@@ -1050,7 +994,6 @@ No pre-Broadway engagement recorded.
 | Joe Zelli; Le Sahib Roussin | Jean Del Val |
 | Joyce Wheeler | Betty Compton |
 | Junior | Larry Jason |
-| Le Sahib Roussin | Jean Del Val |
 | Looloo Carroll | Genevieve Tobin |
 | Louis | Ignacio Martinetti |
 | Maitre d'Hotel at the Chateau Madrid | Oscar Magis |
@@ -1062,15 +1005,8 @@ No pre-Broadway engagement recorded.
 | Mrs. De Vere | Gertrude Mudge |
 | Mrs. Rosen | Annette Hoffman |
 | Oscar | Lou Duthers |
-| Performer | Dorothy Day |
-| Performer | Fifi Laimbeer |
-| Performer | Gertrude Mudge |
-| Performer | Helen Broderick |
-| Performer | Jack Thompson |
-| Performer | Annette Hoffman |
 | Performer | Lester Crawford |
 | Performer | "i" Robert Leonard |
-| Performer | Bernice Mershon |
 | Peter Forbes | William Gaxton |
 | Sylvia | Fifi Laimbeer |
 | The Grand Duke Ivan Ivanovitch of Russia | Manart Kippen |

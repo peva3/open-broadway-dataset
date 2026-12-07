@@ -268,13 +268,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Priest"
-      performer: "Sandy Campbell"
-      person_id: "98533"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Simon Zaharitch Marmeldoff"
       performer: "Sanford Meisner"
       person_id: "98576"
@@ -610,7 +603,6 @@ No pre-Broadway engagement recorded.
 | Old Man | Arthur Griffin |
 | Polya | Betty Lou Keim |
 | Porfiri Petrovitch | Vladimir Sokoloff |
-| Priest | Sandy Campbell |
 | Pulcheria Alexandrovna | Alice John |
 | Rodion Romanitch Raskolnikoff | John Gielgud |
 | Simon Zaharitch Marmeldoff | Sanford Meisner |

@@ -135,13 +135,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Waiter"
-      performer: "Peter Hermann"
-      person_id: "89219"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Geuter"
       performer: "Peter Kybart"
       person_id: "89282"
@@ -152,13 +145,6 @@ people:
     - character: "Emil Hahn"
       performer: "Peter Maloney"
       person_id: "89312"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Narrator"
-      performer: "Philip LeStrange"
-      person_id: "89768"
       billing: null
       start: null
       end: null
@@ -813,11 +799,9 @@ No pre-Broadway engagement recorded.
 | Maria Wallner | Heather Randall |
 | Mme. Bertholt | Marthe Keller |
 | Mrs. Habelstadt | Patricia Conolly |
-| Narrator | Philip LeStrange |
 | Oscar Rolfe | Michael Hayden |
 | Rudolf Peterson | Michael Mastro |
 | Thea | Kellie Overbey |
-| Waiter | Peter Hermann |
 | Werner Lammpe | Reno Roop |
 
 Roles are alphabetical; the source does not preserve billing order.

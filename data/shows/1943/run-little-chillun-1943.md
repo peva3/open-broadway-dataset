@@ -86,13 +86,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Charlie"
-      performer: "Charles Holland"
-      person_id: "16478"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Blind Man"
       performer: "Clarence Harris"
       person_id: "18619"
@@ -110,20 +103,6 @@ people:
     - character: "Sulamai"
       performer: "Edna Mae Harris"
       person_id: "27492"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Pilgrim Choir"
-      performer: "Edwin Roche"
-      person_id: "28569"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Brother George W. Jenkins"
-      performer: "Elijah Hodges"
-      person_id: "29327"
       billing: null
       start: null
       end: null
@@ -296,13 +275,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Bessiola Hicks"
-      performer: "Miriam Burton"
-      person_id: "80376"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Mame"
       performer: "Myrtle Anderson"
       person_id: "83177"
@@ -380,13 +352,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Brother Absalom Brown"
-      performer: "Roger Alford"
-      person_id: "95341"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Sister Mahalie Ockletree"
       performer: "Rosalie King"
       person_id: "95949"
@@ -446,20 +411,6 @@ people:
     - character: "Brother Jo-Ba"
       performer: "Walter Mosby"
       person_id: "109213"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Novitiate"
-      performer: "Wardell Saunders"
-      person_id: "109452"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Novitiate"
-      performer: "William O Davis"
-      person_id: "111260"
       billing: null
       start: null
       end: null
@@ -713,21 +664,17 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Belle | Viola Anderson |
-| Bessiola Hicks | Miriam Burton |
 | Bessiola Hicks; Pilgrim Choir | Miriam Burton |
 | Blind Man | Clarence Harris |
 | Broadway debut | Earle Hyman |
-| Brother Absalom Brown | Roger Alford |
 | Brother Absalom Brown; Novitiate | Roger Alford |
 | Brother Bartholomew Little; Novitiate | Wardell Saunders |
 | Brother Esau Redd | Robert Harvey |
-| Brother George W. Jenkins | Elijah Hodges |
 | Brother George W. Jenkins; Novitiate | Elijah Hodges |
 | Brother Goliath Simpson; Novitiate | William O Davis |
 | Brother Jeremiah Johnson | Randall Steplight |
 | Brother Jo-Ba | Walter Mosby |
 | Brother Moses | P Jay Sidney |
-| Charlie | Charles Holland |
 | Charlie; Singer | Charles Holland |
 | Chorus | Sylvanna Cole |
 | Chorus | Thornton Cherokee |
@@ -762,12 +709,9 @@ No pre-Broadway engagement recorded.
 | Mame | Myrtle Anderson |
 | Mary Lou Mack | Violet McDowell |
 | Mother Kanda | Maude Simmons |
-| Novitiate | Wardell Saunders |
-| Novitiate | William O Davis |
 | Novitiate | Andrew Taylor |
 | Novitiate | James Jones |
 | Organist | Awilda Frazier |
-| Pilgrim Choir | Edwin Roche |
 | Pilgrim Choir | Howard Carter |
 | Pilgrim Choir | Ruth Collins |
 | Sexton of the Hope Baptist Church | Adolph Henderson |

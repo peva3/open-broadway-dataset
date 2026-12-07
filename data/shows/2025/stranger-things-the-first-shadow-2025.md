@@ -282,13 +282,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Unnamed role"
-      performer: "Shea Grant"
-      person_id: "pbp-sheagrant"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Victor Creel"
       performer: "TR Knight"
       person_id: "102901"
@@ -376,13 +369,6 @@ people:
     - character: "Patty Newby"
       performer: "Gabrielle Nevaeh"
       person_id: "pbp-gabriellenevaeh"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Ayana Cymone"
-      person_id: "pbp-ayanacymone"
       billing: null
       start: null
       end: null
@@ -1864,7 +1850,6 @@ No pre-Broadway engagement recorded.
 | Unnamed role | Nick Rehberger |
 | Unnamed role | Afra Sophia Tully |
 | Unnamed role | Antoinette Comer |
-| Unnamed role | Ayana Cymone |
 | Unnamed role | Ben Ashcraft |
 | Unnamed role | Francesca Yhlen |
 | Unnamed role | Jennie Harney-Fleming |
@@ -1876,7 +1861,6 @@ No pre-Broadway engagement recorded.
 | Unnamed role | Lia Christina |
 | Unnamed role | Patrick Scott McDermott |
 | Unnamed role | Quinn Nehr |
-| Unnamed role | Shea Grant |
 | Unnamed role | Taylor Sage Evans |
 | Unnamed role | Thatcher Jacobs |
 | Unnamed role | Victor de Paula Rocha |

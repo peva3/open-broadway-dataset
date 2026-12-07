@@ -142,27 +142,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Second Gardener"
-      performer: "Philip Truex"
-      person_id: "89864"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Bishop of Carlisle"
-      performer: "Reynolds Evans"
-      person_id: "92347"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Captain of a band of Welshmen"
-      performer: "Rhys Williams"
-      person_id: "92400"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Lord Ross"
       performer: "Richard Rauber"
       person_id: "93073"
@@ -401,23 +380,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Lady Attending On The Queen"
-      performer: "Betty Jenckes"
-      person_id: "10663"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Gardener"
       performer: "Whitford Kane"
       person_id: "109795"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Lady Attending On The Queen"
-      performer: "Julia Lathrop"
-      person_id: "60983"
       billing: null
       start: null
       end: null
@@ -679,11 +644,9 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Bagot | Everett Ripley |
-| Bishop of Carlisle | Reynolds Evans |
 | Bishop of Carlisle; Lord Marshal | Reynolds Evans |
 | Bushy | John Halloran |
 | Bushy | John Kennedy |
-| Captain of a band of Welshmen | Rhys Williams |
 | Captain Of A Band Of Welshmen; Groom of the King's Stable; Second Herald | Rhys Williams |
 | Duchess of Gloucester | Irene Tedrow |
 | Duke of Aumerle | Winston O'Keefe |
@@ -713,17 +676,14 @@ No pre-Broadway engagement recorded.
 | John of Gaunt | Augustin Duncan |
 | King Richard the Second | Maurice Evans |
 | Lady attending on the Queen | Betty Jenckes |
-| Lady Attending On The Queen | Betty Jenckes |
 | Lady attending on the Queen | Jessie Dimond |
 | Lady attending on the Queen | Julia Lathrop |
-| Lady Attending On The Queen | Julia Lathrop |
 | Lord Ross | Bram Nossen |
 | Lord Ross | Richard Rauber |
 | Lord Willoughby | Stephen Courtleigh |
 | Lord Willoughby | Arthur L Sachs |
 | Queen to King Richard | Irene Tedrow |
 | Queen to King Richard | Olive Deering |
-| Second Gardener | Philip Truex |
 | Servant to Exton | Vernon Crane |
 | Sir Pierce of Exton; Sir Stephen Scroop | Donald Randolph |
 | Thomas Mowbray | William Post |

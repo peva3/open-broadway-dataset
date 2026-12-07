@@ -79,23 +79,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble"
-      performer: "David Vilner"
-      person_id: "22382"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Christian De Neuvillette"
       performer: "Dennis Cooney"
       person_id: "23018"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Citizen's Son"
-      performer: "Donnie Melvin"
-      person_id: "24496"
       billing: null
       start: null
       end: null
@@ -107,37 +93,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble"
-      performer: "Earl Montgomery"
-      person_id: "26418"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Montfleury"
       performer: "Edgar Daniels"
       person_id: "26890"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Apprentice Thief"
-      performer: "Eileen Dolphin"
-      person_id: "28742"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Apprentice Thief"
-      performer: "Gail Honig"
-      person_id: "37522"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Gary Barton"
-      person_id: "37672"
       billing: null
       start: null
       end: null
@@ -171,13 +129,6 @@ people:
       end: null
       note: null
     - character: "Ensemble"
-      performer: "Janet League"
-      person_id: "52895"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
       performer: "Jerry Mayer"
       person_id: "54985"
       billing: null
@@ -187,13 +138,6 @@ people:
     - character: "Le Bret"
       performer: "John Braden"
       person_id: "56950"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "John Danielle"
-      person_id: "57227"
       billing: null
       start: null
       end: null
@@ -212,13 +156,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Citizen's Son"
-      performer: "Kim Michaels"
-      person_id: "63806"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Fop"
       performer: "Larry Pine"
       person_id: "64772"
@@ -226,30 +163,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Brisaille"
-      performer: "Leon Russom"
-      person_id: "66267"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble"
       performer: "Lloyd Hollar"
       person_id: "68236"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Cassandace"
-      performer: "Maeve McGuire"
-      person_id: "71603"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Roxane's Duenna"
-      performer: "Nancy Marchand"
-      person_id: "83537"
       billing: null
       start: null
       end: null
@@ -268,51 +184,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Unnamed role"
-      performer: "Ray Fry"
-      person_id: "91512"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Richard Buck"
-      person_id: "92560"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Marquis de Tremblay"
       performer: "Richard Clarke"
       person_id: "92600"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "A Cavalier"
-      performer: "Robert Benson"
-      person_id: "93761"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "A Porter"
-      performer: "Robert Haswell"
-      person_id: "94227"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Robert Levine"
-      person_id: "94416"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "A Drinker"
-      performer: "Robert Phalen"
-      person_id: "94663"
       billing: null
       start: null
       end: null
@@ -327,20 +201,6 @@ people:
     - character: "Ensemble"
       performer: "Roberta Callahan"
       person_id: "95043"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "A Spanish Officer"
-      performer: "Roger De+Koven"
-      person_id: "95373"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Ronald Weyand"
-      person_id: "95822"
       billing: null
       start: null
       end: null
@@ -366,23 +226,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Barthenoide"
-      performer: "Shirley Jac Wagner"
-      person_id: "99920"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Roxane"
       performer: "Suzanne Grossman"
       person_id: "102340"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "A Musketeer"
-      performer: "Ted D'Arms"
-      person_id: "103191"
       billing: null
       start: null
       end: null
@@ -397,13 +243,6 @@ people:
     - character: "Ensemble"
       performer: "Tom Atkins"
       person_id: "105280"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Lise"
-      performer: "Winifred Mann"
-      person_id: "111968"
       billing: null
       start: null
       end: null
@@ -757,38 +596,26 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | A Capuchin; Lignière | Ray Fry |
-| A Cavalier | Robert Benson |
 | A Cavalier; Ensemble | Robert Benson |
 | A Citizen; Ensemble | Earl Montgomery |
 | A Cut Purse; A Lute Player; Ensemble | John Danielle |
-| A Drinker | Robert Phalen |
 | A Drinker; Ensemble | Robert Phalen |
-| A Musketeer | Ted D'Arms |
 | A Musketeer; Ensemble | Ted D'Arms |
 | A Pickpocket; Ensemble | Robert Levine |
-| A Porter | Robert Haswell |
 | A Porter; Ensemble | Robert Haswell |
-| A Spanish Officer | Roger De+Koven |
 | A Spanish Officer; Jodelet | Roger De+Koven |
 | An Orange Girl | Sasha Von Scherler |
-| Apprentice Thief | Eileen Dolphin |
-| Apprentice Thief | Gail Honig |
 | Apprentice Thief; Child | Eileen Dolphin |
 | Apprentice Thief; Child | Gail Honig |
 | Apprentice Thief; Ensemble | Gary Barton |
 | Bald Fop; Ensemble | David Vilner |
-| Barthenoide | Shirley Jac Wagner |
 | Barthenoide; Ensemble | Shirley Jac Wagner |
-| Brisaille | Leon Russom |
 | Brisaille; Ensemble | Leon Russom |
 | Carbon de Castel Jaloux; Ensemble | Ronald Weyand |
-| Cassandace | Maeve McGuire |
 | Cassandace; Ensemble | Maeve McGuire |
 | Child; Citizen's Son | Donnie Melvin |
 | Child; Citizen's Son | Kim Michaels |
 | Christian De Neuvillette | Dennis Cooney |
-| Citizen's Son | Donnie Melvin |
-| Citizen's Son | Kim Michaels |
 | Cuigy; Ensemble | Richard Buck |
 | Cyrano de Bergerac | Robert Symonds |
 | Ensemble | Thomas A Kelly |
@@ -797,23 +624,15 @@ No pre-Broadway engagement recorded.
 | Ensemble | Brent Sutton |
 | Ensemble | Bryan Marks |
 | Ensemble | Christopher Kelly |
-| Ensemble | David Vilner |
 | Ensemble | Dorothy Chace |
-| Ensemble | Earl Montgomery |
-| Ensemble | Gary Barton |
 | Ensemble | Howard Green |
 | Ensemble | Jack Ryland |
 | Ensemble | James Cook |
-| Ensemble | Janet League |
 | Ensemble | Jerry Mayer |
-| Ensemble | John Danielle |
 | Ensemble | Lloyd Hollar |
 | Ensemble | Barbara Mae Phillips |
 | Ensemble | Pamela Fife |
-| Ensemble | Richard Buck |
-| Ensemble | Robert Levine |
 | Ensemble | Roberta Callahan |
-| Ensemble | Ronald Weyand |
 | Ensemble | Ryan Listman |
 | Ensemble | Sandy Rochelle |
 | Ensemble; Urimedonte | Janet League |
@@ -822,7 +641,6 @@ No pre-Broadway engagement recorded.
 | Le Bret | John Braden |
 | Le Comte de Guiche | Philip Bosco |
 | Le Vicomte de Valvert | Albert Cavens |
-| Lise | Winifred Mann |
 | Marquis de Tremblay | Richard Clarke |
 | Montfleury | Edgar Daniels |
 | Mother Marguerite | Aline MacMahon |
@@ -830,10 +648,8 @@ No pre-Broadway engagement recorded.
 | Musician | Karl Kraber |
 | Ragueneau | Joseph Palmieri |
 | Roxane | Suzanne Grossman |
-| Roxane's Duenna | Nancy Marchand |
 | Roxane's Duenna; Sister Claire | Nancy Marchand |
 | Sister Marthe | Blythe Danner |
-| Unnamed role | Ray Fry |
 
 Roles are alphabetical; the source does not preserve billing order.
 

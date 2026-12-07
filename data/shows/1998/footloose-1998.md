@@ -44,13 +44,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Jeter"
-      performer: "Artie Harris"
-      person_id: "7421"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Performer"
       performer: "Ben Cameron"
       person_id: "9153"
@@ -68,13 +61,6 @@ people:
     - character: "Chuck Cranston"
       performer: "Billy Hartung"
       person_id: "11531"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Bryant Carroll"
-      person_id: "13323"
       billing: null
       start: null
       end: null
@@ -103,20 +89,6 @@ people:
     - character: "Vi Moore"
       performer: "Dee Hoty"
       person_id: "22768"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Eleanor Dunbar"
-      performer: "Donna Lee Marshall"
-      person_id: "24455"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Bickle"
-      performer: "Hunter Foster"
-      person_id: "47803"
       billing: null
       start: null
       end: null
@@ -229,13 +201,6 @@ people:
     - character: "Performer"
       performer: "Paige Hinton"
       person_id: "86567"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Paul Castree"
-      person_id: "87505"
       billing: null
       start: null
       end: null
@@ -366,13 +331,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Betty Blast; Irene"
-      performer: "Robin Baxter"
-      person_id: "95118"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Unnamed role"
       performer: "Katie Harvey"
       person_id: "pbp-katieharvey"
@@ -394,13 +352,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Principal Clark; Saloon Keeper"
-      performer: "John Deyle"
-      person_id: "57271"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Unnamed role"
       performer: "Darrin Baker"
       person_id: "21337"
@@ -411,13 +362,6 @@ people:
     - character: "Doreen; Eleanor Dunbar"
       performer: "Donna Lee Marshall"
       person_id: "24455"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Cop; Country Fiddler"
-      performer: "Nick Sullivan"
-      person_id: "84720"
       billing: null
       start: null
       end: null
@@ -1933,19 +1877,14 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Ariel Moore | Jennifer Laura Thompson |
 | Betty Blast/Irene | Robin Baxter |
-| Betty Blast; Irene | Robin Baxter |
-| Bickle | Hunter Foster |
 | Bickle; Ensemble | Hunter Foster |
 | Chuck Cranston | Billy Hartung |
 | Coach Dunbar | John Hillner |
 | Cop/Country Fiddler | Nick Sullivan |
-| Cop; Country Fiddler | Nick Sullivan |
 | Cowboy Bob; Ensemble; Jeter | Artie Harris |
 | Doreen; Eleanor Dunbar | Donna Lee Marshall |
 | Eleanor Dunbar | Susan Bigelow |
-| Eleanor Dunbar | Donna Lee Marshall |
 | Ensemble | Billy Angell |
-| Ensemble | Bryant Carroll |
 | Ensemble | Daniel Karaty |
 | Ensemble | Angela Brydon |
 | Ensemble | JoAnna Ross |
@@ -1953,14 +1892,12 @@ No pre-Broadway engagement recorded.
 | Ensemble | Kristen Leigh Gorski |
 | Ensemble | Lori Holmes |
 | Ensemble | Mark Myars |
-| Ensemble | Paul Castree |
 | Ensemble | Ron Todorowski |
 | Ensemble | Sean Haythe |
 | Ensemble | Serena Soffer |
 | Ensemble; Garvin | Paul Castree |
 | Ensemble; Travis | Bryant Carroll |
 | Ethel McCormack | Catherine Cox |
-| Jeter | Artie Harris |
 | Lulu Warnicker | Catherine Campbell |
 | Lyle | Jamie Gustis |
 | Lyle | Jim Ambler |
@@ -1969,7 +1906,6 @@ No pre-Broadway engagement recorded.
 | Performer | Paige Hinton |
 | Performer | Ben Cameron |
 | Principal Clark/Saloon Keeper | John Deyle |
-| Principal Clark; Saloon Keeper | John Deyle |
 | Ren McCormack | Jeremy Kushnier |
 | Rev. Shaw Moore | Stephen Lee Anderson |
 | Reverend Shaw Moore | Stephen Lee Anderson |

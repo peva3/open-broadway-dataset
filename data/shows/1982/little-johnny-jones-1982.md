@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Bellboy"
-      performer: "Al Micacchion"
-      person_id: "1639"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Mrs. Kenworth"
       performer: "Anna McNeely"
       person_id: "5645"
@@ -75,20 +68,6 @@ people:
     - character: "American Girl"
       performer: "Colleen Ashton"
       person_id: "19345"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Newsboy"
-      performer: "David Fredericks"
-      person_id: "21741"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "American Boy"
-      performer: "David Monzione"
-      person_id: "22075"
       billing: null
       start: null
       end: null
@@ -620,7 +599,6 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| American Boy | David Monzione |
 | American Boy, Porter and Sailor | Bobby Longbottom |
 | American Boy, Porter and Sailor | David Monzione |
 | American Boy, Porter and Sailor | Gary Kirsch |
@@ -643,7 +621,6 @@ No pre-Broadway engagement recorded.
 | American Girl | Mayme Paul |
 | Announcer at English Derby; Captain Squirvy; Starter at the Hotel Cecil | Jack Bittner |
 | Anthony Anstey | Peter Van Norden |
-| Bellboy | Al Micacchion |
 | Dance Alternate | Jonathan Aronson |
 | Dance Alternate | Tammy Silva |
 | Florabelle Fly | Jane Galloway |
@@ -651,7 +628,6 @@ No pre-Broadway engagement recorded.
 | Johnny Jones | Donny Osmond |
 | Johnny Jones | Jamie Torcellini |
 | Mrs. Kenworth | Anna McNeely |
-| Newsboy | David Fredericks |
 | Sing-Song | Bruce Chew |
 | Starter/Announcer/Captain Squirvy | Jack Bittner |
 | Timothy D. McGee | Tom Rolfing |

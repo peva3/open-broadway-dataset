@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Katherina Cavalieri"
-      performer: "Caris Corfman"
-      person_id: "14210"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "\"Venticelli\""
       performer: "Edward Zang"
       person_id: "28406"
@@ -51,13 +44,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Citizen of Vienna"
-      performer: "Haskell Gordon"
-      person_id: "44613"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Antonio Salieri"
       performer: "Ian McKellen"
       person_id: "47943"
@@ -68,13 +54,6 @@ people:
     - character: "Antonio Salieri"
       performer: "Jeremiah Sullivan"
       person_id: "54707"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Teresa Salieri"
-      performer: "Linda Robbins"
-      person_id: "67815"
       billing: null
       start: null
       end: null
@@ -103,13 +82,6 @@ people:
     - character: "Citizen of Vienna"
       performer: "Martin LaPlatney"
       person_id: "75295"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Citizen of Vienna"
-      performer: "Michael McCarty"
-      person_id: "78956"
       billing: null
       start: null
       end: null
@@ -149,13 +121,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Citizen of Vienna"
-      performer: "Philip Pleasants"
-      person_id: "89813"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Valet"
       performer: "Richard Jay Alexander"
       person_id: "92855"
@@ -187,13 +152,6 @@ people:
     - character: "Wolfgang Amadeus Mozart"
       performer: "Tim Curry"
       person_id: "104936"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Salieri's Valet"
-      performer: "Victor Griffin"
-      person_id: "107166"
       billing: null
       start: null
       end: null
@@ -297,13 +255,6 @@ people:
       end: null
       note: null
     - character: "Unnamed role"
-      performer: "Michele Farr"
-      person_id: "79378"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
       performer: "Maureen Moore"
       person_id: "77080"
       billing: null
@@ -320,13 +271,6 @@ people:
     - character: "Unnamed role"
       performer: "Suzanne Lederer"
       person_id: "102356"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Caris Corfman"
-      person_id: "14210"
       billing: null
       start: null
       end: null
@@ -1992,11 +1936,8 @@ No pre-Broadway engagement recorded.
 | Antonio Salieri | Jeremiah Sullivan |
 | Baron van Swieten | Louis Turenne |
 | Citizen of Vienna | Warren Manzi |
-| Citizen of Vienna | Haskell Gordon |
 | Citizen of Vienna | Martin LaPlatney |
-| Citizen of Vienna | Michael McCarty |
 | Citizen of Vienna | Michele Farr |
-| Citizen of Vienna | Philip Pleasants |
 | Citizen of Vienna; Guiseppe Bonno | Russell Gold |
 | Citizen of Vienna; Katherina Cavalieri | Caris Corfman |
 | Citizen of Vienna; Major Domo | Philip Pleasants |
@@ -2009,11 +1950,7 @@ No pre-Broadway engagement recorded.
 | Count Orsini-Rosenberg | Patrick Hines |
 | Guiseppe Bonno | "i" Russell Gold |
 | Joseph II | Nicholas Kepros |
-| Katherina Cavalieri | Caris Corfman |
-| Salieri's Valet | Victor Griffin |
-| Teresa Salieri | Linda Robbins |
 | Unnamed role | Suzanne Lederer |
-| Unnamed role | Caris Corfman |
 | Unnamed role | Daniel Davis |
 | Unnamed role | David Birney |
 | Unnamed role | David Dukes |
@@ -2025,7 +1962,6 @@ No pre-Broadway engagement recorded.
 | Unnamed role | Mark Hamill |
 | Unnamed role | Maureen Moore |
 | Unnamed role | Michael Connolly |
-| Unnamed role | Michele Farr |
 | Unnamed role | John Wood |
 | Unnamed role | Peter Firth |
 | Unnamed role | Roy K Stevens |

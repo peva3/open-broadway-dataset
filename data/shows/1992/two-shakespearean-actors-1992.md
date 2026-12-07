@@ -58,13 +58,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Robert Jones"
-      performer: "David Andrew Macdonald"
-      person_id: "21496"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Dion Boucicault"
       performer: "Eric Stoltz"
       person_id: "31259"
@@ -829,7 +822,6 @@ No pre-Broadway engagement recorded.
 | Mrs. Pope | Le+ClanchÃ© du+Rand |
 | Mrs. Pope | Le Clanché du Rand |
 | Peter Arnold | Ben Bodé |
-| Robert Jones | David Andrew Macdonald |
 | Robert Jones; Ensemble | David Andrew Macdonald |
 | Scott | Jeffrey Alan Chandler |
 | Scott | Jeffrey Allan Chandler |

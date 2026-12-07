@@ -44,13 +44,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Performer"
-      performer: "Bruce Barclay"
-      person_id: "13121"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Captain Hal Fredrich"
       performer: "Charles Brokaw"
       person_id: "16011"
@@ -61,41 +54,6 @@ people:
     - character: "Franz Ludwig"
       performer: "Charles Romano"
       person_id: "16910"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Dennis Noble"
-      person_id: "23061"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Tini"
-      performer: "Diana Walker"
-      person_id: "23328"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Donald Lee"
-      person_id: "24300"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Betti"
-      performer: "Dorothy Forsyth"
-      person_id: "25082"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Dudley Clements"
-      person_id: "25877"
       billing: null
       start: null
       end: null
@@ -114,13 +72,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Performer"
-      performer: "Jessie Busley"
-      person_id: "55234"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Therese"
       performer: "Lee Whitney"
       person_id: "65764"
@@ -131,13 +82,6 @@ people:
     - character: "Countess Olga Baranskaja"
       performer: "Marie Burke"
       person_id: "73368"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Mitzi"
-      performer: "Nina Dean"
-      person_id: "84912"
       billing: null
       start: null
       end: null
@@ -191,13 +135,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Nini"
-      performer: "Ruth Clayton"
-      person_id: "97101"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Mali"
       performer: "Ruth Vollmer"
       person_id: "97465"
@@ -215,20 +152,6 @@ people:
     - character: "Karl Hirsch"
       performer: "Stanley Harrison"
       person_id: "100888"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Tanya Sanina"
-      person_id: "103066"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Virginia Watkins"
-      person_id: "108065"
       billing: null
       start: null
       end: null
@@ -275,13 +198,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Unnamed role"
-      performer: "Virginia Watkins"
-      person_id: "108065"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Corps de Ballet"
       performer: "Marion Bancroft"
       person_id: "73958"
@@ -303,23 +219,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Unnamed role"
-      performer: "Donald Lee"
-      person_id: "24300"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Hans Heindrich"
       performer: "Lew Christensen"
       person_id: "66926"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Bruce Barclay"
-      person_id: "13121"
       billing: null
       start: null
       end: null
@@ -1498,7 +1400,6 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Augustina; Corps de Ballet | Ruby Asquith |
-| Betti | Dorothy Forsyth |
 | Betti; Girl in the Ensemble | Dorothy Forsyth |
 | Boy in the Ensemble | Tom Curley |
 | Boy in the Ensemble | Ward Tallman |
@@ -1631,30 +1532,17 @@ No pre-Broadway engagement recorded.
 | Lottie | Patti Heaton |
 | Mali | Ruth Vollmer |
 | Mali; Girl in the Ensemble | Sandra Walters |
-| Mitzi | Nina Dean |
 | Mitzi; Girl in the Ensemble | Nina Dean |
-| Nini | Ruth Clayton |
 | Nini; Girl in the Ensemble | Ruth Clayton |
 | Paul Heindrich | Harold Christensen |
-| Performer | Tanya Sanina |
-| Performer | Virginia Watkins |
 | Performer | Wilma Kaye |
-| Performer | Bruce Barclay |
-| Performer | Dennis Noble |
-| Performer | Donald Lee |
-| Performer | Dudley Clements |
-| Performer | Jessie Busley |
 | Sini | Rosalynd Hutner |
 | Therese | Lee Whitney |
 | Therese | Marion Claire |
-| Tini | Diana Walker |
 | Tini; Girl in the Ensemble | Diana Walker |
 | Unnamed role | Stanley Harrison |
-| Unnamed role | Virginia Watkins |
 | Unnamed role | Wilma Kaye |
-| Unnamed role | Bruce Barclay |
 | Unnamed role | Albert Amato |
-| Unnamed role | Donald Lee |
 | Unnamed role | Lee Whitney |
 | Unnamed role | Patti Heaton |
 | Unnamed role | Ruth Vollmer |

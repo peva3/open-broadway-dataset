@@ -149,13 +149,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Sister Bessie Rice; Sister Bessie Rice"
-      performer: "Vinnie Phillips"
-      person_id: "107515"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Unnamed role"
       performer: "William Bishop"
       person_id: "110259"
@@ -343,7 +336,6 @@ No pre-Broadway engagement recorded.
 | Lov Bensey | Joe Silver |
 | Pearl | Sondra Johnson |
 | Sister Bessie Rice | Vinnie Phillips |
-| Sister Bessie Rice; Sister Bessie Rice | Vinnie Phillips |
 | Unnamed role | Will Geer |
 | Unnamed role | William Bishop |
 | Unnamed role | Del Hughes |

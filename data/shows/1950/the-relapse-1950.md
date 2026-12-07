@@ -44,30 +44,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Jeremy"
-      performer: "Carl Don"
-      person_id: "14259"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Lord Foppington"
       performer: "Cyril Ritchard"
       person_id: "20275"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Sir John Friendly"
-      performer: "Donald Stevens"
-      person_id: "24378"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Bull"
-      performer: "Earl Montgomery"
-      person_id: "26418"
       billing: null
       start: null
       end: null
@@ -433,12 +412,10 @@ No pre-Broadway engagement recorded.
 | Abigail | Priscilla Morrill |
 | Amanda | Ruth Matteson |
 | Berinthia | Madge Elliott |
-| Bull | Earl Montgomery |
 | Bull; Syringe | Earl Montgomery |
 | Coupler | Jerome Kilty |
 | Coupler | Jerry Kilty |
 | Foretop | Skedge Miller |
-| Jeremy | Carl Don |
 | Jeremy; Shoemaker | Carl Don |
 | La Varole | Albert Marre |
 | Lord Foppington | Cyril Ritchard |
@@ -449,7 +426,6 @@ No pre-Broadway engagement recorded.
 | Mrs. Calicoe | Jeanne Tufts |
 | Nurse | Philippa Bevans |
 | Page | Kenneth Scott |
-| Sir John Friendly | Donald Stevens |
 | Sir John Friendly; Taylor | Donald Stevens |
 | Sir Tunbelly Clumsey | Thayer David |
 | Tugg | Monford Trull |

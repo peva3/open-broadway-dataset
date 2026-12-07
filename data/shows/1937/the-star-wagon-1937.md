@@ -128,13 +128,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Angela"
-      performer: "Muriel Starr"
-      person_id: "82994"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Hanus Wicks"
       performer: "Russell Collins"
       person_id: "96932"
@@ -201,13 +194,6 @@ people:
     - character: "Angela; Herb Woman"
       performer: "Muriel Starr"
       person_id: "82994"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Barry Kelley"
-      person_id: "8551"
       billing: null
       start: null
       end: null
@@ -396,7 +382,6 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | 1st Thug | Barry Kelley |
 | 2nd Thug | Charles Forrester |
-| Angela | Muriel Starr |
 | Angela; Herb Woman | Muriel Starr |
 | Apfel | Howard Freeman |
 | Christabel | Evelyn Abbott |
@@ -416,7 +401,6 @@ No pre-Broadway engagement recorded.
 | Stephen Minch | Meredith |
 | Stephen Minch | Burgess Meredith |
 | Unnamed role | John Trelfall |
-| Unnamed role | Barry Kelley |
 | Unnamed role | Raymond Parker |
 | Unnamed role | Keenan Wynn |
 | Unnamed role | Victor Rankin |

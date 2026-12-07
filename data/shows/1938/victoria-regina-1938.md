@@ -261,13 +261,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "General Grey"
-      performer: "Tom Woods"
-      person_id: "105681"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Lord Conyngham"
       performer: "Wallace Widdecombe"
       person_id: "108855"
@@ -506,7 +499,6 @@ No pre-Broadway engagement recorded.
 | First Princess | Merryl Boyden |
 | First Queen's Gentleman | Guy Moneypenny |
 | Fourth Princess | Frances Hunt |
-| General Grey | Tom Woods |
 | General Grey; His Royal Highness | Tom Woods |
 | John Brown | James Gibson |
 | Lady Grace | Izetta Jewel |

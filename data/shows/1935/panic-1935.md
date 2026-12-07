@@ -86,13 +86,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Male Chorus"
-      performer: "Edward Mann"
-      person_id: "28110"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Female Chorus"
       performer: "Elaine Basil"
       person_id: "28847"
@@ -240,13 +233,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Male Chorus"
-      performer: "Paul Genge"
-      person_id: "87629"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "A Woman"
       performer: "Paula Trueman"
       person_id: "88188"
@@ -257,13 +243,6 @@ people:
     - character: "Griggs"
       performer: "Richard Whorf"
       person_id: "93261"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unemployed"
-      performer: "Robin Batcheller"
-      person_id: "95117"
       billing: null
       start: null
       end: null
@@ -292,13 +271,6 @@ people:
     - character: "Banker"
       performer: "Walter Coy"
       person_id: "108994"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unemployed"
-      performer: "Wesley Addy"
-      person_id: "109740"
       billing: null
       start: null
       end: null
@@ -550,21 +522,17 @@ No pre-Broadway engagement recorded.
 | Ione | Zita Johann |
 | Male Chorus | Yisrol Libman |
 | Male Chorus | Albert Lewis |
-| Male Chorus | Edward Mann |
 | Male Chorus | Eric Walz |
 | Male Chorus | Jerome Thor |
 | Male Chorus | John O'Shaughnessy |
 | Male Chorus | Arthur Singer |
-| Male Chorus | Paul Genge |
 | Male Chorus; Unemployed | Wesley Addy |
 | Male Chorus; Unemployed | Paul Genge |
 | Male Chorus; Unemployed | Robin Batcheller |
 | McGafferty | Orson Welles |
-| Unemployed | Wesley Addy |
 | Unemployed | William Challee |
 | Unemployed | Albert Lewis |
 | Unemployed | Abner Biberman |
-| Unemployed | Robin Batcheller |
 
 Roles are alphabetical; the source does not preserve billing order.
 

@@ -30,55 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Singer"
-      performer: "Alfred Drake"
-      person_id: "2918"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "The Maid"
-      performer: "Brenda Forbes"
-      person_id: "12713"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Officer in charge of Bureaus of Missing Persons"
-      performer: "Don Loper"
-      person_id: "24026"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Friend"
-      performer: "Frances Comstock"
-      person_id: "34577"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Singer"
-      performer: "Gene Kelly"
-      person_id: "37970"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Friend"
-      performer: "George Lloyd"
-      person_id: "39043"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "The Princess"
-      performer: "Grace McDonald"
-      person_id: "41621"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Mike"
       performer: "\"i\" Keenan Wynn"
       person_id: "62941"
@@ -86,58 +37,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "A Client"
-      performer: "Maxine Barrat"
-      person_id: "77466"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Secretary"
-      performer: "Nadine Gae"
-      person_id: "83304"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "The Mother"
-      performer: "Nancy Hamilton"
-      person_id: "83492"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Bettina Hansen"
-      performer: "Nell O'Day"
-      person_id: "84228"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Mr. Lippencott"
       performer: "Philip Bourneuf"
       person_id: "89671"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Friend"
-      performer: "Robert Smith"
-      person_id: "94826"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "A Client"
-      performer: "Ruth Matteson"
-      person_id: "97306"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Friend"
-      performer: "William Archibald"
-      person_id: "110185"
       billing: null
       start: null
       end: null
@@ -489,8 +391,6 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| A Client | Maxine Barrat |
-| A Client | Ruth Matteson |
 | A Client; Barbara McQuade; Friend; Mrs. Jamison; Singer; Sylvia Turnbridge | Ruth Matteson |
 | A Client; Bettina Hansen; Ensemble; First Lady in Waiting; Kitty Kingsley; Madame President; Secretary; The Bride; The Sister | Nell O'Day |
 | A Client; Bridesmaid; Ensemble; Friend; Second Lady in Waiting; Secretary | Nadine Gae |
@@ -499,7 +399,6 @@ No pre-Broadway engagement recorded.
 | Aide de Champs; Emerson; Friend; Michael Turnbridge; Mr. Jamison; Mr. Woods; Reporter; Second King; Singer | Robert Smith |
 | Bebe Baiser; Elsie Whipple; Ensemble; Miss Bickleford; The Maid | Brenda Forbes |
 | Bebe's Manager; Ensemble; Friend; Officer in charge of Bureaus of Missing Persons; The Archduke; Third King; Western Union Boy | Don Loper |
-| Bettina Hansen | Nell O'Day |
 | Customs Inspector; Ensemble; First King; Friend; Mike; Reporter; The Emperor; W.P.A. Worker; Western Union Boy | Keenan Wynn |
 | Dick McQuade; Fifth King; Mr. Ernest Sprockett; Mr. Lippencott; Mr. Marbury; The Father | Philip Bourneuf |
 | Ensemble; First Officer; Friend; Mr. Harris; Newsboy; Reporter; Western Union Boy | William Archibald |
@@ -507,21 +406,10 @@ No pre-Broadway engagement recorded.
 | Ensemble; Friend; Mr. Gordon; Reporter; Singer; The Best Man; Western Union Boy | Gene Kelly |
 | Ensemble; Marilyn; Singer; The Empress; The Lady; The Mother | Nancy Hamilton |
 | Fourth King; Friend; Guide; Officer in charge of Bureaus of Missing Persons; Reporter; The Waiter; Western Union Boy | George Lloyd |
-| Friend | William Archibald |
-| Friend | Frances Comstock |
-| Friend | George Lloyd |
-| Friend | Robert Smith |
 | Mike | "i" Keenan Wynn |
 | Mr. Fuller; Orson Welles; Reporter; Singer; The Brother; The Groom; The Manager | Alfred Drake |
 | Mr. Lippencott | Philip Bourneuf |
-| Officer in charge of Bureaus of Missing Persons | Don Loper |
 | Performer | Ray Kavanaugh and His Orchestra |
-| Secretary | Nadine Gae |
-| Singer | Alfred Drake |
-| Singer | Gene Kelly |
-| The Maid | Brenda Forbes |
-| The Mother | Nancy Hamilton |
-| The Princess | Grace McDonald |
 
 Roles are alphabetical; the source does not preserve billing order.
 

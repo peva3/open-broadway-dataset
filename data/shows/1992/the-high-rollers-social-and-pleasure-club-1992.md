@@ -51,30 +51,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Performer"
-      performer: "Eugene Fleming"
-      person_id: "32350"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "King"
       performer: "Frederick J Boothe"
       person_id: "36947"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Keith Robert Bennett"
-      person_id: "63016"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Lawrence Clayton"
-      person_id: "65270"
       billing: null
       start: null
       end: null
@@ -89,13 +68,6 @@ people:
     - character: "Queen"
       performer: "Mona Wyatt"
       person_id: "81631"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Nikki Rene"
-      person_id: "84848"
       billing: null
       start: null
       end: null
@@ -570,11 +542,7 @@ No pre-Broadway engagement recorded.
 | King | Lawrence Clayton |
 | Performer | Bruce Anthony Davis |
 | Performer | Deborah Burrell Cleveland |
-| Performer | Eugene Fleming |
 | Performer | Allen Toussaint |
-| Performer | Keith Robert Bennett |
-| Performer | Lawrence Clayton |
-| Performer | Nikki Rene |
 | Princess | Nikki Rene |
 | Queen | Deborah Burrell |
 | Queen | Mona Wyatt |

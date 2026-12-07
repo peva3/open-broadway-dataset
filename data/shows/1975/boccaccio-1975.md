@@ -30,37 +30,9 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Performer"
-      performer: "Armand Assante"
-      person_id: "6633"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Beatrice"
-      performer: "Caroline McWilliams"
-      person_id: "14934"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Isabella"
       performer: "D'Jamin Bartlett"
       person_id: "20299"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "D Jamin Bartlett"
-      person_id: "20343"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Sister Makaria"
-      performer: "Jill Choder"
-      person_id: "55371"
       billing: null
       start: null
       end: null
@@ -79,37 +51,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Performer"
-      performer: "Michael Zaslow"
-      person_id: "79310"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Munson Hicks"
-      person_id: "82882"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Abbot"
-      performer: "Richard Bauer"
-      person_id: "92507"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Sister Angelica"
       performer: "Sheilah Rae"
       person_id: "99663"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Abbess"
-      performer: "Virginia Vestoff"
-      person_id: "108056"
       billing: null
       start: null
       end: null
@@ -478,12 +422,9 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| Abbess | Virginia Vestoff |
 | Abbess; Giletta, Beltramo's Wife | Virginia Vestoff |
-| Abbot | Richard Bauer |
 | Abbot; Anichino, Steward to the Family; Nuto | Richard Bauer |
 | Alibech, Masetto's Friend; Sister Makaria | Jill Choder |
-| Beatrice | Caroline McWilliams |
 | Beatrice, Beltramo's Widowed Sister; Ferondo's Wife; Sister Teresa | Caroline McWilliams |
 | Beltramo, Count of Rossiglione; Egano | Michael Zaslow |
 | Brother Perdurabo | Michael Forella |
@@ -491,13 +432,8 @@ No pre-Broadway engagement recorded.
 | Ferondo; Masetto, Beltramo's Younger Brother | Armand Assante |
 | Isabella | D'Jamin Bartlett |
 | Isabella, Masetto's Mistress; Sister Angelica | D Jamin Bartlett |
-| Performer | D Jamin Bartlett |
 | Performer | Jill Chodor |
-| Performer | Armand Assante |
-| Performer | Michael Zaslow |
-| Performer | Munson Hicks |
 | Sister Angelica | Sheilah Rae |
-| Sister Makaria | Jill Choder |
 
 Roles are alphabetical; the source does not preserve billing order.
 

@@ -248,13 +248,6 @@ people:
       end: null
       note: null
     - character: "Unnamed role"
-      performer: "Kenneth Clarke"
-      person_id: "63313"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
       performer: "Perry Wilson"
       person_id: "88953"
       billing: null
@@ -507,7 +500,6 @@ No pre-Broadway engagement recorded.
 | Unnamed role | Eva Leonard Boyne |
 | Unnamed role | Gene Ross |
 | Unnamed role | J P Wilson |
-| Unnamed role | Kenneth Clarke |
 | Unnamed role | Patrick O'Connor |
 | Unnamed role | Perry Wilson |
 | Unnamed role | Peter Harris |

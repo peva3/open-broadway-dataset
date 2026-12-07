@@ -30,90 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Angela Adamides"
-      performer: "Angela Adamides"
-      person_id: "4935"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Arlyne Frank"
-      performer: "Arlyne Frank"
-      person_id: "6626"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Sophie"
-      performer: "Claire Richard"
-      person_id: "18406"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Frank Catal"
-      performer: "Frank Catal"
-      person_id: "35290"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Jo Sullivan"
-      performer: "Jo Sullivan"
-      person_id: "55782"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Lawrence Young"
-      performer: "Lawerence Young"
-      person_id: "65241"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Johnny"
-      performer: "Mario Santamaria"
-      person_id: "73937"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Norman Del Mar"
-      performer: "Norman Del Mar"
-      person_id: "85392"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Paul Carter"
-      performer: "Paul Carter"
-      person_id: "87502"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Tom"
-      performer: "Randolph Symonette"
-      person_id: "91341"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Clem"
-      performer: "Rawn Spearman"
-      person_id: "91458"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Mrs. Baggott"
-      performer: "Rosalind Nadell"
-      person_id: "95984"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Angela Adamides (The Play); Tina (The Opera)"
       performer: "Angela Adamides"
       person_id: "4935"
@@ -395,30 +311,18 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Alfred (The Opera); Clem (The Opera); Rawn Spearman (The Play) | Rawn Spearman |
-| Angela Adamides | Angela Adamides |
 | Angela Adamides (The Play); Tina (The Opera) | Angela Adamides |
-| Arlyne Frank | Arlyne Frank |
 | Arlyne Frank (The Play); Rowan (The Opera) | Arlyne Frank |
 | Big Bob (The Opera); Randolph Symonette (The Play); Tom (The Opera) | Randolph Symonette |
 | Claire Richard (The Play); Sophie (The Opera) | Claire Richard |
-| Clem | Rawn Spearman |
-| Frank Catal | Frank Catal |
 | Frank Catal (The Play); Gay (The Opera) | Frank Catal |
 | Hughie (The Opera); Paul Carter (The Play) | Paul Carter |
-| Jo Sullivan | Jo Sullivan |
 | Jo Sullivan (The Play); Juliet (The Opera) | Jo Sullivan |
-| Johnny | Mario Santamaria |
 | Johnny (The Opera); Mario Santamaria (The Play) | Mario Santamaria |
-| Lawrence Young | Lawerence Young |
 | Lawrence Young (The Play) | Lawrence Young |
 | Lawrence Young (The Play); Sammy (The Opera) | Lawerence Young |
-| Mrs. Baggott | Rosalind Nadell |
 | Mrs. Baggott (The Opera); Rosalind Nadell (The Play) | Rosalind Nadell |
-| Norman Del Mar | Norman Del Mar |
 | Norman Del Mar (The Play) | Norman Del Mar |
-| Paul Carter | Paul Carter |
-| Sophie | Claire Richard |
-| Tom | Randolph Symonette |
 
 Roles are alphabetical; the source does not preserve billing order.
 

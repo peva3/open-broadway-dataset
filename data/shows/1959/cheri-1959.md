@@ -72,13 +72,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Unnamed role"
-      performer: "Horst Buchholz"
-      person_id: "47317"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Madame Lili"
       performer: "Jane Moultrie"
       person_id: "52698"
@@ -100,23 +93,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Unnamed role"
-      performer: "Joan Gray"
-      person_id: "55914"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Patron"
       performer: "John Granger"
       person_id: "57581"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Kim Stanley"
-      person_id: "63824"
       billing: null
       start: null
       end: null
@@ -417,10 +396,7 @@ No pre-Broadway engagement recorded.
 | Prince Guido Ceste | Angelo Del Rossi |
 | Rose | Margot Lassner |
 | Unnamed role | Dirk Sanders |
-| Unnamed role | Horst Buchholz |
 | Unnamed role | Jill Kraft |
-| Unnamed role | Joan Gray |
-| Unnamed role | Kim Stanley |
 | Unnamed role | Maria Gambarelli |
 
 Roles are alphabetical; the source does not preserve billing order.

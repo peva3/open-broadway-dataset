@@ -37,13 +37,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Performer"
-      performer: "John Beal"
-      person_id: "56869"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Tom McGrath"
       performer: "John Beal"
       person_id: "56869"
@@ -254,7 +247,6 @@ No pre-Broadway engagement recorded.
 | Jim Ferndock | Noel Conlon |
 | Joanie Klinger | Irene Bunde |
 | Larry McGrath | Arlen Snyder |
-| Performer | John Beal |
 | Performer | Arlen Dean Snyder |
 | Tom McGrath | John Beal |
 

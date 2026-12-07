@@ -37,41 +37,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Olga"
-      performer: "Bobo Lewis"
-      person_id: "12357"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Mrs. Wagstaff"
-      performer: "Camila Ashland"
-      person_id: "14056"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Pedicurist"
-      performer: "Caryll Coan"
-      person_id: "15224"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Exercise Instructress"
-      performer: "Claudette Sutherland"
-      person_id: "18822"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Second Girl"
-      performer: "Connie Forslund"
-      person_id: "19449"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Little Mary"
       performer: "Cynthia Lister"
       person_id: "20216"
@@ -93,13 +58,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Customer"
-      performer: "Elizabeth Perry"
-      person_id: "29716"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Countess de Lage"
       performer: "Jan Miner"
       person_id: "52417"
@@ -107,37 +65,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "First Girl"
-      performer: "Jeanne DeBaer"
-      person_id: "53959"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Mary"
       performer: "Kim Hunter"
       person_id: "63800"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Miss Watts"
-      performer: "Leora Dana"
-      person_id: "66575"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Second Hairdresser"
-      performer: "Louise Shaffer"
-      person_id: "69620"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "First Model"
-      performer: "Lynne Stuart"
-      person_id: "70518"
       billing: null
       start: null
       end: null
@@ -173,13 +103,6 @@ people:
     - character: "Miss Shapiro"
       performer: "Patricia Wheel"
       person_id: "87124"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Miss Curtis"
-      performer: "Polly Rowles"
-      person_id: "90311"
       billing: null
       start: null
       end: null
@@ -570,37 +493,26 @@ No pre-Broadway engagement recorded.
 | Cigarette Girl; Second Hairdresser; Second Model | Louise Shaffer |
 | Countess de Lage | Jan Miner |
 | Crystal Allen | Marie Wallace |
-| Customer | Elizabeth Perry |
 | Customer; Miss Trimmerback; Second Girl | Elizabeth Perry |
 | Debutante; Mat Girl; Second Girl | Connie Forslund |
 | Dowager; Olga | Bobo Lewis |
 | Edith | Dorothy Loudon |
-| Exercise Instructress | Claudette Sutherland |
 | Exercise Instructress; First Hairdresser; First Woman | Claudette Sutherland |
-| First Girl | Jeanne DeBaer |
 | First Girl; Girl in Distress; Helene; Pedicurist | Caryll Coan |
 | First Girl; Princess Tamara; Shirley | Jeanne DeBaer |
-| First Model | Lynne Stuart |
 | First Model; Mudmask | Lynne Stuart |
 | Jane | Regina Ress |
 | Little Mary | Cynthia Lister |
 | Lucy; Miss Curtis | Polly Rowles |
 | Mary | Kim Hunter |
 | Miriam Aarons | Rhonda Fleming |
-| Miss Curtis | Polly Rowles |
 | Miss Shapiro | Patricia Wheel |
-| Miss Watts | Leora Dana |
 | Mrs. Morehead | Myrna Loy |
-| Mrs. Wagstaff | Camila Ashland |
 | Mrs. Wagstaff; Sadie | Camila Ashland |
 | Nancy Blake | Mary Louise Wilson |
-| Olga | Bobo Lewis |
-| Pedicurist | Caryll Coan |
 | Peggy | Marian Hailey |
 | Performer | Susan Jayne |
 | Performer | Toni Darnay |
-| Second Girl | Connie Forslund |
-| Second Hairdresser | Louise Shaffer |
 | Sylvia | Alexis Smith |
 
 Roles are alphabetical; the source does not preserve billing order.

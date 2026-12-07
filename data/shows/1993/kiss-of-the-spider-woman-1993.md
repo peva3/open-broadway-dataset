@@ -38,13 +38,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Aurelio Padron"
-      person_id: "7764"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Molina"
       performer: "Brent Carver"
       person_id: "12755"
@@ -55,20 +48,6 @@ people:
     - character: "Spider Woman/Aurora"
       performer: "Chita Rivera"
       person_id: "17643"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Colton Green"
-      person_id: "19389"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Prisoner"
-      performer: "Dan O'Grady"
-      person_id: "20717"
       billing: null
       start: null
       end: null
@@ -87,13 +66,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Gary Schwartz"
-      person_id: "37762"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Performer"
       performer: "Gregory Mitchell"
       person_id: "41993"
@@ -104,34 +76,6 @@ people:
     - character: "Warden"
       performer: "Herndon Lackey"
       person_id: "46885"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Gabriel"
-      performer: "Jerry Christakos"
-      person_id: "54902"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Prisoner"
-      performer: "John Norman Thomas"
-      person_id: "58244"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Joshua Finkel"
-      person_id: "60352"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Prisoner"
-      performer: "Keith McDaniel"
-      person_id: "63001"
       billing: null
       start: null
       end: null
@@ -167,27 +111,6 @@ people:
     - character: "Esteban"
       performer: "Philip Hernández"
       person_id: "89744"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Aurora's Man"
-      performer: "Raymond Rodriguez"
-      person_id: "91789"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Aurora's Man"
-      performer: "Robert Montano"
-      person_id: "94561"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Spider Woman / Aurora"
-      performer: "Chita Rivera"
-      person_id: "17643"
       billing: null
       start: null
       end: null
@@ -2087,19 +2010,12 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Amnesty International Observer; Prisoner Emilio | Joshua Finkel |
-| Aurora's Man | Raymond Rodriguez |
-| Aurora's Man | Robert Montano |
 | Aurora's Man; Prisoner | Dan O'Grady |
 | Aurora's Man; Prisoner | Keith McDaniel |
 | Aurora's Man; Prisoner | Raymond Rodriguez |
 | Aurora's Man; Prisoner | Robert Montano |
-| Ensemble/Other Roles | Colton Green |
-| Ensemble/Other Roles | Gary Schwartz |
-| Ensemble/Other Roles | Joshua Finkel |
-| Ensemble/Other Roles | Aurelio Padron |
 | Escaping Prisoner; Partial Swing | Colton Green |
 | Esteban | Philip Hernández |
-| Gabriel | Jerry Christakos |
 | Gabriel; Prisoner | Jerry Christakos |
 | Marcos | Michael McCormick |
 | Marta | Kirsti Carnahan |
@@ -2108,13 +2024,9 @@ No pre-Broadway engagement recorded.
 | Molina's Mother | Merle Louise |
 | Performer | Darius de Haas |
 | Performer | Gregory Mitchell |
-| Prisoner | Dan O'Grady |
-| Prisoner | John Norman Thomas |
-| Prisoner | Keith McDaniel |
 | Prisoner Fuentes | Gary Schwartz |
 | Prisoner; Religious Fanatic | John Norman Thomas |
 | Prisoner; Window Dresser at Montoya's | Aurelio Padron |
-| Spider Woman / Aurora | Chita Rivera |
 | Spider Woman / Aurora | Dorothy Stanley |
 | Spider Woman/Aurora | Chita Rivera |
 | Unnamed role | Vanessa Williams |

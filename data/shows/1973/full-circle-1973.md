@@ -31,43 +31,8 @@ venues:
 people:
   cast:
     - character: "Performer"
-      performer: "Bibi Andersson"
-      person_id: "10998"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "James Tolkan"
-      person_id: "52226"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Josef Sommer"
-      person_id: "59351"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Leonard Nimoy"
-      person_id: "66426"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
       performer: "Peter Ackroyd"
       person_id: "88994"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Peter Weller"
-      person_id: "89471"
       billing: null
       start: null
       end: null
@@ -358,12 +323,7 @@ No pre-Broadway engagement recorded.
 | Koerner | Max Brandt |
 | Mack; Russian Sergeant | Peter Weller |
 | Maurer; Russian Soldier | Stan Wiklin |
-| Performer | Bibi Andersson |
-| Performer | James Tolkan |
-| Performer | Josef Sommer |
-| Performer | Leonard Nimoy |
 | Performer | Peter Ackroyd |
-| Performer | Peter Weller |
 | Rohde | Leonard Nimoy |
 | Russian Captain | David Ackroyd |
 | Schmidt | Josef Sommer |

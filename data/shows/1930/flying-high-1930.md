@@ -65,13 +65,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Performer"
-      performer: "Bert Lahr"
-      person_id: "9880"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble"
       performer: "Beth Holt"
       person_id: "10308"
@@ -212,13 +205,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Performer"
-      performer: "Fred Manatt"
-      person_id: "36532"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble"
       performer: "George Ford"
       person_id: "38735"
@@ -229,13 +215,6 @@ people:
     - character: "Ensemble"
       performer: "Gladys Page"
       person_id: "40850"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Grace Brinkley"
-      person_id: "41419"
       billing: null
       start: null
       end: null
@@ -278,13 +257,6 @@ people:
     - character: "Ensemble"
       performer: "Jack Bedford"
       person_id: "50071"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Jack Bruns"
-      person_id: "50104"
       billing: null
       start: null
       end: null
@@ -366,13 +338,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Performer"
-      performer: "Kate Smith"
-      person_id: "62129"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Mr. Henry"
       performer: "Len Shaw"
       person_id: "65933"
@@ -404,13 +369,6 @@ people:
     - character: "Ensemble"
       performer: "Mildred Webb"
       person_id: "79921"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Oscar Shaw"
-      person_id: "86270"
       billing: null
       start: null
       end: null
@@ -481,13 +439,6 @@ people:
     - character: "Ensemble"
       performer: "Robert Silva"
       person_id: "94815"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Russ Brown"
-      person_id: "96900"
       billing: null
       start: null
       end: null
@@ -829,14 +780,7 @@ No pre-Broadway engagement recorded.
 | Mr. Charles | Jack Bruns |
 | Mr. Henry | Len Shaw |
 | Pansy Sparks | Kate Smith |
-| Performer | Fred Manatt |
-| Performer | Grace Brinkley |
-| Performer | Jack Bruns |
-| Performer | Kate Smith |
-| Performer | Oscar Shaw |
 | Performer | Robert Lewis |
-| Performer | Russ Brown |
-| Performer | Bert Lahr |
 | Rusty Krause | Bert Lahr |
 | Sport Wardell | Russ Brown |
 | The Gale Quadruplets | Jane Gale |

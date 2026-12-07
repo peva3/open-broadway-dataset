@@ -44,20 +44,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Clarkson"
-      performer: "Bob Freschi"
-      person_id: "11993"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Jimmy O'Flaherty"
-      performer: "Bruce Lea"
-      person_id: "13204"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ninth Avenue Fella"
       performer: "Bryan Nicholas"
       person_id: "13308"
@@ -86,23 +72,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble/Other Roles"
-      performer: "David Steele"
-      person_id: "22311"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Irene O'Dare"
       performer: "Debbie Reynolds"
       person_id: "22640"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Dennis Edenfield"
-      person_id: "23032"
       billing: null
       start: null
       end: null
@@ -114,23 +86,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Dorothy Wyn Gehgan"
-      person_id: "25500"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Madame Lucy"
       performer: "Emory Bass"
       person_id: "30985"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Frances Ruth Lea"
-      person_id: "34810"
       billing: null
       start: null
       end: null
@@ -191,37 +149,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Kate O'Brady"
-      person_id: "62099"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Kenn Scalice"
-      person_id: "63276"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Meg Bussert"
-      person_id: "77939"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Donald Marshall"
       performer: "Monte Markham"
       person_id: "81739"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Pamela Peadon"
-      person_id: "86669"
       billing: null
       start: null
       end: null
@@ -254,13 +184,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Robert Rayow"
-      person_id: "94709"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ninth Avenue Fella"
       performer: "Ron Schwinn"
       person_id: "95685"
@@ -285,13 +208,6 @@ people:
     - character: "Ozzie Babson"
       performer: "Ted Pugh"
       person_id: "103265"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Trudy Carson"
-      person_id: "106251"
       billing: null
       start: null
       end: null
@@ -1142,7 +1058,6 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Arabella Thornsworthy; Debutante | Kate O'Brady |
-| Clarkson | Bob Freschi |
 | Clarkson; Ninth Avenue Fella | Bob Freschi |
 | Debutante | Trudy Carson |
 | Debutante | Carrie Fisher |
@@ -1160,20 +1075,9 @@ No pre-Broadway engagement recorded.
 | Donald Marshall | Monte Markham |
 | Emmeline Marshall | Justine Johnston |
 | Emmeline Marshall | Ruth Warrick |
-| Ensemble/Other Roles | Trudy Carson |
-| Ensemble/Other Roles | David Steele |
-| Ensemble/Other Roles | Dennis Edenfield |
-| Ensemble/Other Roles | Dorothy Wyn Gehgan |
-| Ensemble/Other Roles | Frances Ruth Lea |
-| Ensemble/Other Roles | Kate O'Brady |
-| Ensemble/Other Roles | Kenn Scalice |
-| Ensemble/Other Roles | Meg Bussert |
-| Ensemble/Other Roles | Pamela Peadon |
-| Ensemble/Other Roles | Robert Rayow |
 | Helen McFudd | Carmen Alvarez |
 | Irene O'Dare | Debbie Reynolds |
 | Jane Burke | Janie Sell |
-| Jimmy O'Flaherty | Bruce Lea |
 | Jimmy O'Flaherty; Ninth Avenue Fella | Bruce Lea |
 | Madame Lucy | Emory Bass |
 | Madame Lucy | George S Irving |

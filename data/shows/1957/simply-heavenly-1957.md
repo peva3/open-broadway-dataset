@@ -72,13 +72,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Nurse"
-      performer: "Dagmar Craig"
-      person_id: "20417"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Hopkins"
       performer: "Williams"
       person_id: "25909"
@@ -103,13 +96,6 @@ people:
     - character: "Joyce Lane"
       performer: "Marilyn Berry"
       person_id: "73810"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Cop"
-      performer: "Maxwell Glanville"
-      person_id: "77526"
       billing: null
       start: null
       end: null
@@ -365,7 +351,6 @@ No pre-Broadway engagement recorded.
 | Bodiddly | Charles McRae |
 | Boyd | Stanley Greene |
 | Character | Allegro Kane |
-| Cop | Maxwell Glanville |
 | Gitfiddle | Brownie McGhee |
 | Hopkins | Williams |
 | Hopkins | Duke Williams |
@@ -375,7 +360,6 @@ No pre-Broadway engagement recorded.
 | Mamie | Claudia McNeil |
 | Melon | John Bouie |
 | Mrs. Caddy; Nurse; Party Guest | Dagmar Craig |
-| Nurse | Dagmar Craig |
 | Simple | Melvin Stewart |
 | Zarita | Anna English |
 | Zarita | Anne English |

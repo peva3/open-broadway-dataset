@@ -226,13 +226,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Marie Louise"
-      performer: "Effie Shannon"
-      person_id: "28691"
-      billing: null
-      start: null
-      end: null
-      note: null
   understudies: []
   swings: []
   standbys: []
@@ -386,7 +379,6 @@ No pre-Broadway engagement recorded.
 | French Attache at Vienna | Edwin Jerome |
 | General Hartmann | Henry Stillman |
 | Lord Cowley | Raymond Arthur |
-| Marie Louise | Effie Shannon |
 | Marie-Louise | Effie Shannon |
 | Marmont | James M Sullivan |
 | Marquis de Bombelles | Benedict MacQuarrie |

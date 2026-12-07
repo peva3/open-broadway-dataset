@@ -87,13 +87,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Mike"
-      performer: "Bradley F Lane"
-      person_id: "12612"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Sam Wong"
       performer: "Carlos Mejia"
       person_id: "14520"
@@ -213,13 +206,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble"
-      performer: "Frank Erwin"
-      person_id: "35438"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Manuel"
       performer: "Frank King"
       person_id: "35636"
@@ -335,13 +321,6 @@ people:
     - character: "Lieutenant Denton"
       performer: "John Barker"
       person_id: "56841"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Tim"
-      performer: "John L King"
-      person_id: "57926"
       billing: null
       start: null
       end: null
@@ -885,7 +864,6 @@ No pre-Broadway engagement recorded.
 | Ensemble | Emily Wentz |
 | Ensemble | Evan Doctoroff |
 | Ensemble | Florence Tynor |
-| Ensemble | Frank Erwin |
 | Ensemble | Frank Lane |
 | Ensemble | Frank Quigley |
 | Ensemble | Gerry Dean |
@@ -938,7 +916,6 @@ No pre-Broadway engagement recorded.
 | Lena Keller | Jane Egbert |
 | Lieutenant Denton | John Barker |
 | Manuel | Frank King |
-| Mike | Bradley F Lane |
 | Miss McCullagh | Violet Carlson |
 | Mrs. Canby | Alice Fischer |
 | Red Crow | Frederick Kaufman |
@@ -946,7 +923,6 @@ No pre-Broadway engagement recorded.
 | Sam Wong | Carlos Mejia |
 | Sergeant Keller | Richard Lee |
 | Slim Carter | Shep Camp |
-| Tim | John L King |
 | Tony Mustano | Joseph Macauley |
 | White Horse | William Balfour |
 

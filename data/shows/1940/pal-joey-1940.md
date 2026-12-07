@@ -51,20 +51,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Valerie"
-      performer: "Amarilla Morris"
-      person_id: "4213"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Averell Harris"
-      person_id: "7826"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble/Other Roles"
       performer: "Charlene Harkins"
       person_id: "15840"
@@ -79,30 +65,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Clifford Dunstan"
-      person_id: "19072"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dancer"
-      performer: "Diane Sinclair"
-      person_id: "23410"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Dancer"
       performer: "Dorothy Poplar"
       person_id: "25335"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Dummy Spelvin"
-      person_id: "25923"
       billing: null
       start: null
       end: null
@@ -311,36 +276,8 @@ people:
       end: null
       note: null
     - character: "Ensemble/Other Roles"
-      performer: "Shirley Paige"
-      person_id: "99942"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Sondra Barrett"
-      person_id: "100511"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Albert Doane"
-      performer: "Stanley Donen"
-      person_id: "100861"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
       performer: "Tilda Getz"
       person_id: "104900"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Van Johnson"
-      person_id: "106678"
       billing: null
       start: null
       end: null
@@ -766,7 +703,6 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Agnes; Dancer | Diane Sinclair |
-| Albert Doane | Stanley Donen |
 | Albert Doane; Dancer | Stanley Donen |
 | Assistant Hotel Manager | Clifford Dunstan |
 | Briefcase | Vincent York |
@@ -776,7 +712,6 @@ No pre-Broadway engagement recorded.
 | Dancer | Charlene Harkins |
 | Dancer | Claire Anderson |
 | Dancer | Albert Ruiz |
-| Dancer | Diane Sinclair |
 | Dancer | Dorothy Poplar |
 | Dancer | Enez Early |
 | Dancer | Alice Craig |
@@ -796,21 +731,15 @@ No pre-Broadway engagement recorded.
 | Dancer | Milton Chisholm |
 | Dancer | Olive Nicolson |
 | Dancer; The Kid | Sondra Barrett |
-| Ensemble/Other Roles | Sondra Barrett |
 | Ensemble/Other Roles | Tilda Getz |
-| Ensemble/Other Roles | Van Johnson |
 | Ensemble/Other Roles | Charlene Harkins |
-| Ensemble/Other Roles | Clifford Dunstan |
-| Ensemble/Other Roles | Dummy Spelvin |
 | Ensemble/Other Roles | James Lane |
 | Ensemble/Other Roles | Janet Lavis |
 | Ensemble/Other Roles | "i" John Clarke |
 | Ensemble/Other Roles | Louise de Forrest |
 | Ensemble/Other Roles | Marie Vanneman |
-| Ensemble/Other Roles | Averell Harris |
 | Ensemble/Other Roles | Mildred Patterson |
 | Ensemble/Other Roles | Olive Nicolson |
-| Ensemble/Other Roles | Shirley Paige |
 | Ensemble/Other Roles/Dancer | Michael Curry |
 | Ernest | John Clarke |
 | Escort | Edison Rice |
@@ -831,7 +760,6 @@ No pre-Broadway engagement recorded.
 | Unnamed role | Philip King |
 | Unnamed role | Anne Blair |
 | Unnamed role | Vivienne Allen |
-| Valerie | Amarilla Morris |
 | Valerie; Dancer | Amarilla Morris |
 | Vera Simpson | Vivienne Segal |
 | Victor; Dancer | Van Johnson |

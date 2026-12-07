@@ -88,13 +88,6 @@ people:
       end: null
       note: null
     - character: "Ensemble"
-      performer: "Del Hinkley"
-      person_id: "22819"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
       performer: "Denise Nickerson"
       person_id: "22975"
       billing: null
@@ -171,13 +164,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Westcott"
-      performer: "Haydon Smith"
-      person_id: "44681"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble"
       performer: "Herb Fields"
       person_id: "46489"
@@ -209,20 +195,6 @@ people:
     - character: "Bert Jefferson"
       performer: "Jon Cypher"
       person_id: "59020"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Cosette"
-      performer: "June Lynn Compton"
-      person_id: "61458"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ginger"
-      performer: "Leslie Franzos"
-      person_id: "66685"
       billing: null
       start: null
       end: null
@@ -677,7 +649,6 @@ No pre-Broadway engagement recorded.
 | Bert Jefferson | Jon Cypher |
 | Beverly Carlton | Byron Webster |
 | Billy; Ensemble | Del Hinkley |
-| Cosette | June Lynn Compton |
 | Cosette; Ensemble | June Lynn Compton |
 | Daisy Stanley | Mary Loane |
 | Dr. Bradley | Cliff Hall |
@@ -687,7 +658,6 @@ No pre-Broadway engagement recorded.
 | Ensemble | Carol Hanzel |
 | Ensemble | Carol Perea |
 | Ensemble | Clyde Williams |
-| Ensemble | Del Hinkley |
 | Ensemble | Denise Nickerson |
 | Ensemble | Diane Arnold |
 | Ensemble | Doug Spingler |
@@ -709,7 +679,6 @@ No pre-Broadway engagement recorded.
 | Ensemble | Robert Fitch |
 | Ensemble | Roger Allan Raby |
 | Ernest W. Stanley | Donald Burr |
-| Ginger | Leslie Franzos |
 | Ginger; Ensemble | Leslie Franzos |
 | Harriet Stanley | Paula Trueman |
 | John | Merritt Smith |
@@ -719,7 +688,6 @@ No pre-Broadway engagement recorded.
 | Miss Preen | Janet Fox |
 | Sarah | Barbara Webb |
 | Sheridan Whiteside | Clive Revill |
-| Westcott | Haydon Smith |
 | Westcott; Ensemble | Haydon Smith |
 
 Roles are alphabetical; the source does not preserve billing order.

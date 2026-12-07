@@ -59,13 +59,6 @@ people:
       end: null
       note: null
     - character: "Ensemble"
-      performer: "Brian Tyree Henry"
-      person_id: "12966"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
       performer: "Clark Johnsen"
       person_id: "18717"
       billing: null
@@ -93,20 +86,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Mormon"
-      performer: "Jason Michael Snow"
-      person_id: "53162"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "John Eric Parker"
-      person_id: "57395"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Elder Cunningham"
       performer: "Josh Gad"
       person_id: "60303"
@@ -117,13 +96,6 @@ people:
     - character: "Performer"
       performer: "Justin Bohon"
       person_id: "61558"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Kevin Duda"
-      person_id: "63633"
       billing: null
       start: null
       end: null
@@ -145,13 +117,6 @@ people:
     - character: "Ensemble"
       performer: "Maia Nkenge Wilson"
       person_id: "71680"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Doctor"
-      performer: "Michael James Scott"
-      person_id: "78809"
       billing: null
       start: null
       end: null
@@ -184,20 +149,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Mrs. Brown"
-      performer: "Rema Webb"
-      person_id: "92100"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Elder McKinley"
-      performer: "Rory O'Malley"
-      person_id: "95896"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Performer"
       performer: "Scott Barnhardt"
       person_id: "98932"
@@ -215,13 +166,6 @@ people:
     - character: "Nabalungi"
       performer: "Ta'Rea Campbell"
       person_id: "102915"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Tommar Wilson"
-      person_id: "105700"
       billing: null
       start: null
       end: null
@@ -7119,22 +7063,16 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Cunningham's Dad; Ensemble | Kevin Duda |
-| Doctor | Michael James Scott |
 | Doctor; Ensemble | Michael James Scott |
 | Elder Cunningham | Jared Gertner |
 | Elder Cunningham | Josh Gad |
-| Elder McKinley | Rory O'Malley |
 | Elder McKinley; Moroni | Rory O'Malley |
 | Elder Price | Andrew Rannells |
 | Elder Price | Nic Rouleau |
-| Ensemble | Tommar Wilson |
 | Ensemble | Brian Sears |
-| Ensemble | Brian Tyree Henry |
 | Ensemble | Clark Johnsen |
 | Ensemble | Darlesia Cearcy |
-| Ensemble | John Eric Parker |
 | Ensemble | Justin Bohon |
-| Ensemble | Kevin Duda |
 | Ensemble | Lawrence Stallings |
 | Ensemble | Maia Nkenge Wilson |
 | Ensemble | Asmeret Ghebremichael |
@@ -7150,8 +7088,6 @@ No pre-Broadway engagement recorded.
 | Mafala HaTimbi | Daniel Breaker |
 | Mafala Hatimbi | Michael Potts |
 | Mission President; Price's Dad | Lewis Cleale |
-| Mormon | Jason Michael Snow |
-| Mrs. Brown | Rema Webb |
 | Nabalungi | Ta'Rea Campbell |
 | Nabalungi | Nikki M James |
 | Nabulungi | Nikki M James |

@@ -38,23 +38,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Gordon, the Student (Citizen of Metropolis)"
-      performer: "Bick Goss"
-      person_id: "11003"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Dong Ling"
       performer: "Bill Starr"
       person_id: "11289"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Superman/Clark Kent"
-      performer: "Bob Holiday"
-      person_id: "12030"
       billing: null
       start: null
       end: null
@@ -69,13 +55,6 @@ people:
     - character: "Suspect 3"
       performer: "Dal Richards"
       person_id: "20507"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Milton, the Hood (Citizen of Metropolis)"
-      performer: "Dallas Edmunds"
-      person_id: "20557"
       billing: null
       start: null
       end: null
@@ -143,13 +122,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Leslie, the Shopper (Citizen of Metropolis)"
-      performer: "Jayme Mylroie"
-      person_id: "53378"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Father Ling"
       performer: "Jerry Fujikawa"
       person_id: "54927"
@@ -178,13 +150,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Marnie, the Model (Citizen of Metropolis)"
-      performer: "Judy Newman"
-      person_id: "60806"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Fan Po Ling"
       performer: "Juleste Salve"
       person_id: "60897"
@@ -202,20 +167,6 @@ people:
     - character: "Sydney"
       performer: "Linda Lavin"
       person_id: "67778"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Cathy, the Child (Citizen of Metropolis)"
-      performer: "Lori Browne"
-      person_id: "68637"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Barbie, the Receptionist (Citizen of Metropolis)"
-      performer: "Mara Landi"
-      person_id: "71956"
       billing: null
       start: null
       end: null
@@ -265,20 +216,6 @@ people:
     - character: "Suspect 3"
       performer: "Paul David Richards"
       person_id: "88109"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Kevin, the College Boy (Citizen of Metropolis)"
-      performer: "Roy Smith"
-      person_id: "96633"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Sue-Ellen, the Teenager (Citizen of Metropolis)"
-      performer: "Tina Faye"
-      person_id: "105126"
       billing: null
       start: null
       end: null
@@ -735,38 +672,29 @@ No pre-Broadway engagement recorded.
 | Al, the Bank Robber | George Bunt |
 | Annette, the Secretary | Michelle Barry |
 | Barbie, the Receptionist | Mara Landi |
-| Barbie, the Receptionist (Citizen of Metropolis) | Mara Landi |
 | Bonnie, the Moll | April Nevins |
 | Byron, the Bank Guard | Eugene Edwards |
 | Cathy, the Child | Lori Browne |
-| Cathy, the Child (Citizen of Metropolis) | Lori Browne |
 | Dong Ling | Bill Starr |
 | Dr. Abner Sedgwick | Michael O'Sullivan |
 | Fan Po Ling | Juleste Salve |
 | Father Ling | Jerry Fujikawa |
 | Gordon, the Student | Bick Goss |
-| Gordon, the Student (Citizen of Metropolis) | Bick Goss |
 | Harvey, the Tour Guide | Bob Scherkenbach |
 | Harvey, the Tour Guide | Robert Scherkenbach |
 | Jim Morgan | Don Chastain |
 | Joe Ling | Joseph Gentry |
 | Kevin, the College Boy | Roy Smith |
-| Kevin, the College Boy (Citizen of Metropolis) | Roy Smith |
 | Leslie, the Shopper | Jayme Mylroie |
-| Leslie, the Shopper (Citizen of Metropolis) | Jayme Mylroie |
 | Lois Lane | Patricia Marand |
 | Marnie, the Model | Judy Newman |
-| Marnie, the Model (Citizen of Metropolis) | Judy Newman |
 | Max Mencken | Jack Cassidy |
 | Milton, the Hood | Dallas Edmunds |
-| Milton, the Hood (Citizen of Metropolis) | Dallas Edmunds |
 | Ming Foo Ling | Michael Gentry |
 | Perry White | Eric Mason |
 | Rosalie, the High School Girl | Marilyne Mason |
 | Sue-Ellen, the Teenager | Tina Faye |
-| Sue-Ellen, the Teenager (Citizen of Metropolis) | Tina Faye |
 | Superman and Clark Kent | Bob Holiday |
-| Superman/Clark Kent | Bob Holiday |
 | Suspect 1 | Les Freed |
 | Suspect 2 | Dick Miller |
 | Suspect 3 | Dal Richards |

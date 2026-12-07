@@ -100,13 +100,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Gale"
-      performer: "Tululah Westley"
-      person_id: "106313"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Gale; Savannah"
       performer: "Tululah Westley"
       person_id: "106313"
@@ -230,7 +223,6 @@ No pre-Broadway engagement recorded.
 | Clara Donavan | Fay Courtenay |
 | Dane Lawson | Abram Gillette |
 | Dorothy Donavan | Sidney Fox |
-| Gale | Tululah Westley |
 | Gale; Savannah | Tululah Westley |
 | Henry Rogers | Jack Bennett |
 | Jimmy Rogers | Carl J Julius |

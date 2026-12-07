@@ -30,30 +30,9 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Sheftel"
-      performer: "Albert M Ottenheimer"
-      person_id: "2151"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Reb Todrus"
-      performer: "Bernie Passeltiner"
-      person_id: "9793"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Pesheh"
       performer: "Blanche Dee"
       person_id: "11766"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Chaim"
-      performer: "David Eric"
-      person_id: "21710"
       billing: null
       start: null
       end: null
@@ -72,30 +51,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Reb Alter"
-      performer: "Herman O Arbeit"
-      person_id: "46827"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Mordecai"
-      performer: "Hy Anzell"
-      person_id: "47826"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Avigdor"
       performer: "John V Shea"
       person_id: "58716"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Wedding Jester"
-      performer: "Leland Moss"
-      person_id: "65890"
       billing: null
       start: null
       end: null
@@ -107,13 +65,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Shimmel"
-      performer: "Madeline Shaw"
-      person_id: "71362"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Chambermaid"
       performer: "Mary Ellen Ashley"
       person_id: "75733"
@@ -121,23 +72,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Dovid"
-      performer: "Michael James Stratford"
-      person_id: "78810"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Frumka"
       performer: "Natalie Priest"
       person_id: "83846"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Reb Nata"
-      performer: "Reuben Schafer"
-      person_id: "92293"
       billing: null
       start: null
       end: null
@@ -152,20 +89,6 @@ people:
     - character: "Yachna"
       performer: "Rita Karin"
       person_id: "93492"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Avram"
-      performer: "Robin Bartlett"
-      person_id: "95116"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Musician"
-      performer: "Stephen dePietri"
-      person_id: "101441"
       billing: null
       start: null
       end: null
@@ -760,13 +683,10 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Avigdor | John Shea |
 | Avigdor | John V Shea |
-| Avram | Robin Bartlett |
 | Avram; Raizeleh | Robin Bartlett |
-| Chaim | David Eric |
 | Chaim; Gershon; Moishe; Musician | David Eric |
 | Chambermaid | Mary Ellen Ashley |
 | Chambermaid; Necheleh; Rivka | Mary Ellen Glass |
-| Dovid | Michael James Stratford |
 | Dovid; Musician; Yitzhok | Michael James Stratford |
 | Dr. Chanina; Musician; Shmuel; Zisheh | Stephen dePietri |
 | Dr. Solomon; Lemmel; Mohel; Musician; Wedding Jester; Yussel | Leland Moss |
@@ -775,20 +695,12 @@ No pre-Broadway engagement recorded.
 | Frumka | Natalie Priest |
 | Fulcha; Laibish; Messenger; Musician; Reb Todrus; The Cantor | Bernie Passeltiner |
 | Hadass | Lynn Ann Leveridge |
-| Mordecai | Hy Anzell |
-| Musician | Stephen dePietri |
 | Nehemiah; Sheftel; The Rabbi | Albert M Ottenheimer |
 | Pesheh | Blanche Dee |
-| Reb Alter | Herman O Arbeit |
 | Reb Alter; Treitl | Herman O Arbeit |
-| Reb Nata | Reuben Schafer |
 | Reb Nata; The Shamus; Zelig | Reuben Schafer |
-| Reb Todrus | Bernie Passeltiner |
-| Sheftel | Albert M Ottenheimer |
-| Shimmel | Madeline Shaw |
 | Shimmel; Zelda-Leah | Madeline Shaw |
 | Shmuel | Richard Manheim |
-| Wedding Jester | Leland Moss |
 | Yachna | Rita Karin |
 | Yentl | Tovah Feldshuh |
 | Zlateh | Elaine Grollman |

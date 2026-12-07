@@ -30,20 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Performer"
-      performer: "Alan Brasington"
-      person_id: "1770"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Catherine Cox"
-      person_id: "15349"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Larry"
       performer: "Larry Riley"
       person_id: "64782"
@@ -58,23 +44,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Performer"
-      performer: "Michael Rupert"
-      person_id: "79135"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Patti"
       performer: "Patti Perkins"
       person_id: "87362"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Pauletta Pearson"
-      person_id: "88200"
       billing: null
       start: null
       end: null
@@ -382,10 +354,6 @@ No pre-Broadway engagement recorded.
 | Michael | Michael Rupert |
 | Patti | Patti Perkins |
 | Pauletta | Pauletta Pearson |
-| Performer | Catherine Cox |
-| Performer | Alan Brasington |
-| Performer | Michael Rupert |
-| Performer | Pauletta Pearson |
 
 Roles are alphabetical; the source does not preserve billing order.
 

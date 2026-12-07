@@ -58,13 +58,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Carl Loomis"
-      performer: "D Nick Raymond"
-      person_id: "20361"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Scooper Nolan"
       performer: "Frank Amy"
       person_id: "35175"
@@ -180,13 +173,6 @@ people:
     - character: "Unnamed role"
       performer: "Hugh Thomas"
       person_id: "47742"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Gertrude Beach"
-      person_id: "40169"
       billing: null
       start: null
       end: null
@@ -467,7 +453,6 @@ No pre-Broadway engagement recorded.
 | "Dead-Pan" Hackett | Blaine Fillmore |
 | Andy | Michael St Angel |
 | Bernadine Dodd | Betty Breckenridge |
-| Carl Loomis | D Nick Raymond |
 | Carl Loomis | J Franklin Jones |
 | Carl Loomis | Nicky Raymond |
 | Carl Loomis; Joe Jerome | D Nick Raymond |
@@ -491,7 +476,6 @@ No pre-Broadway engagement recorded.
 | Unnamed role | Donald Murphy |
 | Unnamed role | Alfred Alderdice |
 | Unnamed role | Frank Baxter |
-| Unnamed role | Gertrude Beach |
 | Unnamed role | Grant Mills |
 | Unnamed role | Hugh Thomas |
 | Unnamed role | Lionel Wilson |

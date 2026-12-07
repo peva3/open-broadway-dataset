@@ -79,13 +79,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Kutusov"
-      performer: "James Greene"
-      person_id: "51580"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Alexander I"
       performer: "James Storm"
       person_id: "52182"
@@ -96,13 +89,6 @@ people:
     - character: "Alpatich"
       performer: "Joseph Bird"
       person_id: "59426"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Pierre"
-      performer: "Keene Curtis"
-      person_id: "62943"
       billing: null
       start: null
       end: null
@@ -358,7 +344,6 @@ No pre-Broadway engagement recorded.
 | Karatayev; Kutusov | James Greene |
 | Kuragin | Marco St John |
 | Kusmich | Gordon Gould |
-| Kutusov | James Greene |
 | Lisa | Olivia Cole |
 | Maria | Christina Pickles |
 | Maria | Christine Pickles |
@@ -366,7 +351,6 @@ No pre-Broadway engagement recorded.
 | Narrator | Clayton Corzatte |
 | Natasha | Rosemary Harris |
 | Pierre | Stefan Gierasch |
-| Pierre | Keene Curtis |
 | Rostov | George Pentecost |
 | Soult | Nat Simmons |
 

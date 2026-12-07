@@ -58,13 +58,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Unnamed role"
-      performer: "Gérard Guillaumat"
-      person_id: "42492"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Flipote"
       performer: "Isabelle Sadoyan"
       person_id: "48995"
@@ -96,13 +89,6 @@ people:
     - character: "Tartuffe"
       performer: "Michel Auclair"
       person_id: "79330"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Michel Rulh"
-      person_id: "79362"
       billing: null
       start: null
       end: null
@@ -320,8 +306,6 @@ No pre-Broadway engagement recorded.
 | Mme. Pernelle | Lucienne Le Marchand |
 | Orgon | Jacques Debary |
 | Tartuffe | Michel Auclair |
-| Unnamed role | Gérard Guillaumat |
-| Unnamed role | Michel Rulh |
 | Valère | Michel Rulh |
 
 Roles are alphabetical; the source does not preserve billing order.

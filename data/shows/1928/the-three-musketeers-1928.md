@@ -324,13 +324,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Performer"
-      performer: "John Kline"
-      person_id: "57895"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble"
       performer: "John Zak"
       person_id: "58880"
@@ -369,13 +362,6 @@ people:
     - character: "Ensemble"
       performer: "Lee Russell"
       person_id: "65719"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Lester Allen"
-      person_id: "66804"
       billing: null
       start: null
       end: null
@@ -506,13 +492,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Performer"
-      performer: "Naomi Johnson"
-      person_id: "83672"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble"
       performer: "Nona Otero"
       person_id: "85152"
@@ -579,13 +558,6 @@ people:
     - character: "The Bo'sun"
       performer: "Richard Thornton"
       person_id: "93197"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Robert D Burns"
-      person_id: "93949"
       billing: null
       start: null
       end: null
@@ -1047,11 +1019,7 @@ No pre-Broadway engagement recorded.
 | M. De Treville | John Kline |
 | Patrick | Raymond O'Brien |
 | Performer | "i" John Clarke |
-| Performer | John Kline |
 | Performer | Joseph Macaulay |
-| Performer | Lester Allen |
-| Performer | Naomi Johnson |
-| Performer | Robert D Burns |
 | Planchet | Lester Allen |
 | Porthos | Detmar Poppen |
 | Premiere Danseuse of the Court | Harriet Hoctor |

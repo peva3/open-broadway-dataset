@@ -171,13 +171,6 @@ people:
       end: null
       note: null
     - character: "Singer"
-      performer: "Harris Gondell"
-      person_id: "43649"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Singer"
       performer: "Harvey Braun"
       person_id: "44554"
       billing: null
@@ -289,13 +282,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Playwright"
-      performer: "Marten Sameth"
-      person_id: "75037"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Dancer"
       performer: "Mary Bly Harwood"
       person_id: "75605"
@@ -313,13 +299,6 @@ people:
     - character: "Yetta Samovar"
       performer: "Nancy Walker"
       person_id: "83611"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Singer"
-      performer: "Nathaniel Frey"
-      person_id: "83963"
       billing: null
       start: null
       end: null
@@ -770,7 +749,6 @@ No pre-Broadway engagement recorded.
 | Muskie Pike | Cpl. Tommy  Farrell |
 | Noblesse Oblige | Billie Lou Watt |
 | Peggy Hepp | Shirley Van |
-| Playwright | Marten Sameth |
 | Playwright; Singer | Marten Sameth |
 | Professor Schultz | Philip Coolidge |
 | Roger Hailfellow | Jack Williams |
@@ -786,7 +764,6 @@ No pre-Broadway engagement recorded.
 | Singer | Ellen Martin |
 | Singer | Alfred Porter |
 | Singer | Gay Laurence |
-| Singer | Harris Gondell |
 | Singer | Harvey Braun |
 | Singer | James Bowie |
 | Singer | Abbe Marshall |
@@ -795,7 +772,6 @@ No pre-Broadway engagement recorded.
 | Singer | John Leslie Wolfe |
 | Singer | Marion Kohler |
 | Singer | Mary Lee Carrell |
-| Singer | Nathaniel Frey |
 | Singer | Nell Foster |
 | Singer | Pamela Ward |
 | Singer | Ray Morrissey |

@@ -66,20 +66,6 @@ people:
       end: null
       note: null
     - character: "Corps de Ballet"
-      performer: "David Harding"
-      person_id: "21817"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Corps de Ballet"
-      performer: "David Hurst"
-      person_id: "21870"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Corps de Ballet"
       performer: "David Reynolds"
       person_id: "22199"
       billing: null
@@ -129,20 +115,6 @@ people:
       end: null
       note: null
     - character: "Ensemble"
-      performer: "Ivan Baptie"
-      person_id: "49095"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Corps de Ballet"
-      performer: "Jane Shore"
-      person_id: "52756"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
       performer: "Jeremy Geidt"
       person_id: "54727"
       billing: null
@@ -157,22 +129,8 @@ people:
       end: null
       note: null
     - character: "Corps de Ballet"
-      performer: "Joan King"
-      person_id: "55948"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Corps de Ballet"
       performer: "Joanne Nisbet"
       person_id: "56140"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Fairy"
-      performer: "Jocelyn Britton"
-      person_id: "56164"
       billing: null
       start: null
       end: null
@@ -194,13 +152,6 @@ people:
     - character: "Corps de Ballet"
       performer: "Juliet Ellice"
       person_id: "61274"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Kenneth Melville"
-      person_id: "63406"
       billing: null
       start: null
       end: null
@@ -310,13 +261,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Corps de Ballet"
-      performer: "Phyllis Harcourt"
-      person_id: "90050"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Oberon"
       performer: "Robert Helpmann"
       person_id: "94237"
@@ -324,23 +268,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble"
-      performer: "Rosemary Moore"
-      person_id: "96295"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Indian Boy"
       performer: "Rudolfo Cornejo"
       person_id: "96781"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Corps de Ballet"
-      performer: "Sheila Wright"
-      person_id: "99661"
       billing: null
       start: null
       end: null
@@ -359,20 +289,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble"
-      performer: "Sven van Zyl"
-      person_id: "102426"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Corps de Ballet"
-      performer: "Tania d'Avray"
-      person_id: "103050"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Lysander"
       performer: "Terence Longdon"
       person_id: "103421"
@@ -383,20 +299,6 @@ people:
     - character: "Corps de Ballet"
       performer: "Valerie Adams"
       person_id: "106575"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Vivienne Hetzel"
-      person_id: "108244"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Corps de Ballet"
-      performer: "William Martin"
-      person_id: "111129"
       billing: null
       start: null
       end: null
@@ -774,15 +676,9 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Cobweb; Corps de Ballet | Tania d'Avray |
-| Corps de Ballet | Tania d'Avray |
 | Corps de Ballet | Valerie Adams |
-| Corps de Ballet | William Martin |
-| Corps de Ballet | David Harding |
-| Corps de Ballet | David Hurst |
 | Corps de Ballet | David Reynolds |
 | Corps de Ballet | Henry Naughton |
-| Corps de Ballet | Jane Shore |
-| Corps de Ballet | Joan King |
 | Corps de Ballet | Joanne Nisbet |
 | Corps de Ballet | Josephine Spaull |
 | Corps de Ballet | Juliet Ellice |
@@ -792,8 +688,6 @@ No pre-Broadway engagement recorded.
 | Corps de Ballet | Mary Brookes |
 | Corps de Ballet | Mary Fenwick |
 | Corps de Ballet | Nadia de Lichtenberg |
-| Corps de Ballet | Phyllis Harcourt |
-| Corps de Ballet | Sheila Wright |
 | Corps de Ballet; Ensemble | Sven van Zyl |
 | Corps de Ballet; Ensemble | Vivienne Hetzel |
 | Corps de Ballet; Ensemble | William Martin |
@@ -811,23 +705,17 @@ No pre-Broadway engagement recorded.
 | Demetrius | Patrick MacNee |
 | Egeus | John Dearth |
 | Ensemble | Suzanne Steele |
-| Ensemble | Sven van Zyl |
 | Ensemble | Betty Shale |
-| Ensemble | Vivienne Hetzel |
 | Ensemble | David Rose |
 | Ensemble | David Stevens |
 | Ensemble | Gillian Neason |
-| Ensemble | Ivan Baptie |
 | Ensemble | Jeremy Geidt |
-| Ensemble | Kenneth Melville |
 | Ensemble | Michael Hayes |
 | Ensemble | Barbara Leigh Hunt |
-| Ensemble | Rosemary Moore |
 | Ensemble; Singer | Suzanne Steele |
 | Ensemble; Singer | Elisabeth Wade |
 | Ensemble; Singer | Gillian Neason |
 | Ensemble; Singer | Anne Wilson |
-| Fairy | Jocelyn Britton |
 | Francis Flute | Philip Locke |
 | Helena | Joan Benham |
 | Hermia | Ann Walford |

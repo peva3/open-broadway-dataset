@@ -227,13 +227,6 @@ people:
       end: null
       note: null
     - character: "The Most Beautiful Girls in the World"
-      performer: "Elsie Rossi"
-      person_id: "30423"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "The Most Beautiful Girls in the World"
       performer: "Emily Von Hoven"
       person_id: "30801"
       billing: null
@@ -646,13 +639,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Vila"
-      performer: "Villi Milli"
-      person_id: "107362"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Officer Johnson"
       performer: "Walker Thornton"
       person_id: "108800"
@@ -991,7 +977,6 @@ No pre-Broadway engagement recorded.
 | The Most Beautiful Girls in the World | Dorothy Plant |
 | The Most Beautiful Girls in the World | Ednamay Adair |
 | The Most Beautiful Girls in the World | Elise Joyce |
-| The Most Beautiful Girls in the World | Elsie Rossi |
 | The Most Beautiful Girls in the World | Emily Von Hoven |
 | The Most Beautiful Girls in the World | Ernestine Anderson |
 | The Most Beautiful Girls in the World | Eunice Coleman |
@@ -1039,7 +1024,6 @@ No pre-Broadway engagement recorded.
 | The Skater | Paul Gerrish |
 | Tom | Francis X Mahoney |
 | Una Vilon | Una Vilon |
-| Vila | Villi Milli |
 | Walter Buck | Billy House |
 | Williams | F Raymond |
 | Winchester | Phil M Sheridan |

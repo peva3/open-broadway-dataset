@@ -44,30 +44,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Sassy Little"
-      performer: "Arlene Robinson"
-      person_id: "6582"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Herman Timberg"
-      performer: "Arnold Stang"
-      person_id: "6746"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Sue"
       performer: "Audrey Burkes"
       person_id: "7598"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Hazel Nulty"
-      performer: "Betty May Lee"
-      person_id: "10723"
       billing: null
       start: null
       end: null
@@ -86,34 +65,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Girl"
-      performer: "Claire Harvey"
-      person_id: "18355"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Jack"
-      performer: "Don Marshall"
-      person_id: "24031"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Girl"
-      performer: "Dorothy Dale"
-      person_id: "24979"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Girl"
-      performer: "Edith Russell"
-      person_id: "27182"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ray Bolger"
       performer: "Eric Victor"
       person_id: "31279"
@@ -128,51 +79,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Harpo Marx"
-      performer: "George Lyons"
-      person_id: "39061"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Johnny Boston Beans"
-      performer: "Gordon King"
-      person_id: "41306"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ann Little"
-      performer: "Harriet Greene"
-      person_id: "43536"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Girl"
-      performer: "Honey Murray"
-      person_id: "47204"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Rajah"
-      performer: "Iris Karyl"
-      person_id: "48617"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Walter Winchell"
       performer: "Irving Freeman"
       person_id: "48747"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Boy"
-      performer: "Jack Matis"
-      person_id: "50471"
       billing: null
       start: null
       end: null
@@ -198,37 +107,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Radio Announcer"
-      performer: "John Briter"
-      person_id: "56969"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Groucho Marx"
       performer: "Lou Dahlman"
       person_id: "68877"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Pisha Pasha"
-      performer: "Maurice Dover"
-      person_id: "77133"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Boy"
-      performer: "Eugene Martin"
-      person_id: "80682"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Judy Williams"
-      performer: "Norma Shea"
-      person_id: "85335"
       billing: null
       start: null
       end: null
@@ -247,13 +128,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Girl"
-      performer: "Peggy Fisher"
-      person_id: "88553"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Cuddles"
       performer: "Phyllis Baker"
       person_id: "90003"
@@ -264,20 +138,6 @@ people:
     - character: "Lola Lane"
       performer: "Reni Rochelle"
       person_id: "92241"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Bob"
-      performer: "Ronny Carver"
-      person_id: "95880"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Chico Marx"
-      performer: "Sal La Porta"
-      person_id: "97830"
       billing: null
       start: null
       end: null
@@ -583,18 +443,13 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| Ann Little | Harriet Greene |
 | Ann Little; Girl | Harriet Greene |
 | Biff Dugan; Boy; The Tough Kid | Jack Matis |
-| Bob | Ronny Carver |
 | Bob; Joseph Kelly | Ronny Carver |
-| Boy | Jack Matis |
-| Boy | Eugene Martin |
 | Boy; Carl Dachshundt; Jack | Don Marshall |
 | Boy; Chico Marx; Tony Zuccini | Sal La Porta |
 | Boy; Johnny Boston Beans | Gordon King |
 | Boy; Zeppo Marx | Eugene Martin |
-| Chico Marx | Sal La Porta |
 | Cuddles | Phyllis Baker |
 | Daisy Fair; Girl | Edith Russell |
 | Dokes; Pisha Pasha; Yasha Kasha | Maurice Dover |
@@ -604,11 +459,6 @@ No pre-Broadway engagement recorded.
 | George Jessel | Jackie Michaels |
 | Georgie Price | Buddy Simon |
 | Georgie Price | Buddy Swan |
-| Girl | Claire Harvey |
-| Girl | Dorothy Dale |
-| Girl | Edith Russell |
-| Girl | Honey Murray |
-| Girl | Peggy Fisher |
 | Girl; Hazel Nulty | Betty May Lee |
 | Girl; Ima Hog | Claire Harvey |
 | Girl; Jane Nulty | Dorothy Dale |
@@ -619,24 +469,14 @@ No pre-Broadway engagement recorded.
 | Groucho Marx | Lou Dahlman |
 | Gus Edwards | Alan Lester |
 | Gus Edwards | Alan Ray |
-| Harpo Marx | George Lyons |
 | Harpo Marx; Tommy Tatters | George Lyons |
-| Hazel Nulty | Betty May Lee |
 | Herman Timberg | Fene Bayliss |
-| Herman Timberg | Arnold Stang |
 | Herman Timberg; Patrick Levi | Arnold Stang |
 | Hildegarde | Patricia Bright |
-| Jack | Don Marshall |
-| Johnny Boston Beans | Gordon King |
-| Judy Williams | Norma Shea |
 | Judy Williams; Maggie Grabenheimer; Mary | Norma Shea |
 | Lola Lane | Reni Rochelle |
-| Pisha Pasha | Maurice Dover |
-| Radio Announcer | John Briter |
 | Radio Announcer; Willie Hammerstein | John Briter |
-| Rajah | Iris Karyl |
 | Ray Bolger | Eric Victor |
-| Sassy Little | Arlene Robinson |
 | School Teacher | Joanne Barry |
 | Sue | Audrey Burkes |
 | Vera Nulty | Pat Marshall |

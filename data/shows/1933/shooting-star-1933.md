@@ -121,13 +121,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Mrs. Mercer"
-      performer: "Harriet MacGibbon"
-      person_id: "43570"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Mrs. Honeycut"
       performer: "Helen Crane"
       person_id: "45100"
@@ -264,13 +257,6 @@ people:
     - character: "Hannah; Mrs. Mercer"
       performer: "Harriet MacGibbon"
       person_id: "43570"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Katie; Katie"
-      performer: "Edith Shayne"
-      person_id: "27190"
       billing: null
       start: null
       end: null
@@ -439,13 +425,11 @@ No pre-Broadway engagement recorded.
 | Johnson | Forrest Taylor |
 | Julie Leander | Francine Larrimore |
 | Katie | Edith Shayne |
-| Katie; Katie | Edith Shayne |
 | Leo Bennett | Frank Wilcox |
 | Malcolm Craig | Vincent York |
 | Mat Hardy | Robert Gleckler |
 | Miss Frothingham | Beverly Sitgreaves |
 | Mrs. Honeycut | Helen Crane |
-| Mrs. Mercer | Harriet MacGibbon |
 | Nora | Mary Alice Collins |
 | Olive O'Casey | Violet Barney |
 | Reporter | Oliver Barbour |

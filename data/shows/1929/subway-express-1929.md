@@ -156,13 +156,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Mechanic"
-      performer: "Garland Kerr"
-      person_id: "37612"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Tony"
       performer: "George Colan"
       person_id: "38530"
@@ -509,7 +502,6 @@ No pre-Broadway engagement recorded.
 | Helen | Jeska Thompson |
 | Herman Stevens | J Hammond Dailey |
 | Inspector Hannen | Edward Ellis |
-| Mechanic | Garland Kerr |
 | Mechanic; Second Sailor | Garland Kerr |
 | Miss Smith | Janet Gay |
 | Morris | Alexander Micone |

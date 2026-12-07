@@ -30,23 +30,9 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Dancer"
-      performer: "Allen Knowles"
-      person_id: "3781"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Monique DuPont"
       performer: "Allyn McLerie"
       person_id: "3901"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Boy #1"
-      performer: "Bob Kryl"
-      person_id: "12057"
       billing: null
       start: null
       end: null
@@ -65,13 +51,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "A Brother"
-      performer: "David Collyer"
-      person_id: "21630"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Dancer"
       performer: "Dolores Goodman"
       person_id: "23806"
@@ -79,30 +58,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Richard K. Fox"
-      performer: "Donald McClelland"
-      person_id: "24323"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Singer"
-      performer: "Ed Chappel"
-      person_id: "26542"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Horace Miller"
       performer: "Eddie Albert"
       person_id: "26683"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Train"
-      performer: "Eddie Phillips"
-      person_id: "26799"
       billing: null
       start: null
       end: null
@@ -121,13 +79,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Train"
-      performer: "Eric Kristen"
-      person_id: "31184"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "The Train"
       performer: "Erik Kristen"
       person_id: "31344"
@@ -135,51 +86,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Newsboy"
-      performer: "Ernest Laird"
-      person_id: "31528"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "The Countess"
       performer: "Ethel Griffies"
       person_id: "32048"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "The Policeman"
-      performer: "Evans Thornton"
-      person_id: "32750"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dancer"
-      performer: "Forrest Bonshire"
-      person_id: "34431"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dancer"
-      performer: "Fred Hearn"
-      person_id: "36440"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "A Maid"
-      performer: "Gloria Patrice"
-      person_id: "41124"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "The Lover's Girlfriend"
-      performer: "Helene Whitney"
-      person_id: "45840"
       billing: null
       start: null
       end: null
@@ -198,37 +107,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Acrobat"
-      performer: "Joe Milan"
-      person_id: "56430"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "A Shark"
-      performer: "Leonard Claret"
-      person_id: "66359"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Singer"
-      performer: "Lewis Bolyard"
-      person_id: "66997"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "The Girl/Ruby"
       performer: "Maria Karnilova"
       person_id: "73099"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "A Socialite"
-      performer: "Marilyn Frechette"
-      person_id: "73832"
       billing: null
       start: null
       end: null
@@ -261,27 +142,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Shark"
-      performer: "Robert Pagent"
-      person_id: "94634"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Singer"
-      performer: "Robert Patterson"
-      person_id: "94647"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "A Gendarme"
-      performer: "Robert Penn"
-      person_id: "94656"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "The Herald Reader"
       performer: "Rowan Tudor"
       person_id: "96440"
@@ -296,30 +156,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Model"
-      performer: "Stephanie Augustine"
-      person_id: "101117"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "The Boy"
-      performer: "Tommy Rall"
-      person_id: "105762"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "A Model"
       performer: "Trudy DeLuz"
       person_id: "106252"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Acrobat"
-      performer: "Virginia Conwell"
-      person_id: "107836"
       billing: null
       start: null
       end: null
@@ -381,22 +220,8 @@ people:
       end: null
       note: null
     - character: "Unnamed role"
-      performer: "Marilyn Frechette"
-      person_id: "73832"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
       performer: "Joy Carroll"
       person_id: "60437"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Trudy DeLuz"
-      person_id: "106252"
       billing: null
       start: null
       end: null
@@ -411,13 +236,6 @@ people:
     - character: "Unnamed role"
       performer: "Yolanda Renay"
       person_id: "112294"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Sid Lawson"
-      person_id: "100032"
       billing: null
       start: null
       end: null
@@ -446,20 +264,6 @@ people:
     - character: "Unnamed role"
       performer: "Kazimir Kokic"
       person_id: "62924"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Eric Kristen"
-      person_id: "31184"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Joe Milan"
-      person_id: "56430"
       billing: null
       start: null
       end: null
@@ -555,13 +359,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ruby; The Girl"
-      performer: "Maria Karnilova"
-      person_id: "73099"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "A Shark; Dancer; Reception Delegate"
       performer: "Allen Knowles"
       person_id: "3781"
@@ -604,23 +401,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Unnamed role"
-      performer: "William B Calhoun"
-      person_id: "110200"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Boy #2; Newsboy"
       performer: "Ernest Laird"
       person_id: "31528"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Robert Patterson"
-      person_id: "94647"
       billing: null
       start: null
       end: null
@@ -1249,42 +1032,31 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | A Boy | William B Calhoun |
-| A Brother | David Collyer |
 | A Brother; Singer | David Collyer |
 | A Brother; Singer | Lewis Bolyard |
-| A Gendarme | Robert Penn |
 | A Gendarme; Singer | Robert Penn |
 | A Lamplighter | Johnny Thompson |
 | A Lamplighter | Johnny V. R. Thompson |
 | A Lover; A Minister; Singer | Ed Chappel |
-| A Maid | Gloria Patrice |
 | A Maid; Dancer | Gloria Patrice |
 | A Model | Trudy DeLuz |
 | A Model; A Socialite | Marilyn Frechette |
 | A Model; Singer | Stephanie Augustine |
 | A Policeman; An Admiral; Singer | Robert Patterson |
 | A Sailor; Acrobat; Dancer; The Train | Eddie Phillips |
-| A Shark | Leonard Claret |
 | A Shark; Dancer | Forrest Bonshire |
 | A Shark; Dancer | Robert Pagent |
 | A Shark; Dancer; Reception Delegate | Allen Knowles |
 | A Shark; Dancer; Strong Man | Leonard Claret |
-| A Socialite | Marilyn Frechette |
-| Acrobat | Virginia Conwell |
-| Acrobat | Joe Milan |
 | Acrobat; Dancer; Reception Delegate | Virginia Conwell |
 | Acrobat; Dancer; The Train | Joe Milan |
 | An Actress; Singer; The Lover's Girlfriend | Helene Whitney |
 | Another Lamplighter; The Boy; The Dandy | Tommy Rall |
 | Bartholdi | Herbert Berghof |
-| Boy #1 | Bob Kryl |
 | Boy #1; Newsboy | Bob Kryl |
 | Boy #2; Newsboy | Ernest Laird |
 | Carthwright | Sid Lawson |
 | Dancer | Dolores Goodman |
-| Dancer | Forrest Bonshire |
-| Dancer | Fred Hearn |
-| Dancer | Allen Knowles |
 | Dancer | Norma Doggett |
 | Dancer | Patricia Hammerlee |
 | Dancer; Reception Delegate | Fred Hearn |
@@ -1296,51 +1068,31 @@ No pre-Broadway engagement recorded.
 | James Gordon Bennett | Charles Dingle |
 | Joseph Pulitzer | Philip Bourneuf |
 | Maisie Doll | Mary McCarty |
-| Model | Stephanie Augustine |
 | Monique DuPont | Allyn Ann McLerie |
 | Monique DuPont | Allyn McLerie |
-| Newsboy | Ernest Laird |
 | Reception Delegate | Bob Tucker |
-| Richard K. Fox | Donald McClelland |
 | Richard K. Fox; The Mayor | Donald McClelland |
-| Ruby; The Girl | Maria Karnilova |
-| Shark | Robert Pagent |
-| Singer | Ed Chappel |
 | Singer | Irene Carroll |
-| Singer | Lewis Bolyard |
-| Singer | Robert Patterson |
-| The Boy | Tommy Rall |
 | The Countess | Ethel Griffies |
 | The Girl/Ruby | Maria Karnilova |
 | The Herald Reader | Rowan Tudor |
 | The Judge; Dancer; The Train | Eric Kristen |
-| The Lover's Girlfriend | Helene Whitney |
 | The Mother | Elizabeth Watts |
-| The Policeman | Evans Thornton |
 | The Train | Erik Kristen |
-| Train | Eddie Phillips |
-| Train | Eric Kristen |
-| Unnamed role | Sid Lawson |
 | Unnamed role | Sue Scott |
-| Unnamed role | Trudy DeLuz |
-| Unnamed role | William B Calhoun |
 | Unnamed role | Bill Bradley |
 | Unnamed role | Bill Hogue |
 | Unnamed role | Yolanda Renay |
-| Unnamed role | Eric Kristen |
 | Unnamed role | Estelle Gardner |
 | Unnamed role | Irene Carroll |
 | Unnamed role | Jack Sheehan |
 | Unnamed role | Janice Rule |
-| Unnamed role | Joe Milan |
 | Unnamed role | Joy Carroll |
 | Unnamed role | Kazimir Kokic |
 | Unnamed role | Kirsten Valbor |
 | Unnamed role | Lucy Hillary |
-| Unnamed role | Marilyn Frechette |
 | Unnamed role | Norma Kaiser |
 | Unnamed role | Norma Larkin |
-| Unnamed role | Robert Patterson |
 | Unnamed role | Cov Dare |
 | Unnamed role | Donald Devor |
 | Unnamed role | Julius Capozzoli |

@@ -31,23 +31,9 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Ilse"
-      performer: "Anna Quayle"
-      person_id: "5676"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Littlechap"
       performer: "Anthony Newley"
       person_id: "6222"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Chorus"
-      performer: "Bonnie Brody"
-      person_id: "12402"
       billing: null
       start: null
       end: null
@@ -108,23 +94,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Chorus"
-      performer: "Paul Rufo"
-      person_id: "87958"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Member of the Chorus"
       performer: "Rawley Bates"
       person_id: "91456"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Chorus"
-      performer: "Stephanie Winters"
-      person_id: "101180"
       billing: null
       start: null
       end: null
@@ -606,11 +578,7 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Anya; Evie; Ginnie; Ilse | Anna Quayle |
-| Chorus | Stephanie Winters |
-| Chorus | Bonnie Brody |
-| Chorus | Paul Rufo |
 | Ilse | Joan Eastman |
-| Ilse | Anna Quayle |
 | Jane | Jennifer Baker |
 | Littlechap | Anthony Newley |
 | Littlechap | Kenneth Nelson |

@@ -93,13 +93,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Performer"
-      performer: "Salome Jens"
-      person_id: "98009"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Dr. Joseph Breuer"
       performer: "Sam Wanamaker"
       person_id: "98223"
@@ -117,13 +110,6 @@ people:
     - character: "The Nazi"
       performer: "Wayne Carson"
       person_id: "109591"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Sigmund Freud; Sigmund Freud (older)"
-      performer: "Steven Hill"
-      person_id: "101659"
       billing: null
       start: null
       end: null
@@ -403,10 +389,8 @@ No pre-Broadway engagement recorded.
 | Kathy | Eda Reiss Merin |
 | Martha Bernays Freud (older) | Avra Petrides |
 | Martha Bernays Freud; Martha Bernays Freud (older) | Salome Jens |
-| Performer | Salome Jens |
 | Sigmund Freud | Paul E Richards |
 | Sigmund Freud (older) | Steven Hill |
-| Sigmund Freud; Sigmund Freud (older) | Steven Hill |
 | The Nazi | Wayne Carson |
 | Unnamed role | Joanna Merlin |
 

@@ -31,27 +31,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "The Secretary of State for Foreign Affairs"
-      performer: "Al Eben"
-      person_id: "1566"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Mrs. Dalyrymple's Nephew"
-      performer: "Al Levy"
-      person_id: "1629"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "A Guard"
-      performer: "Anthony Fazio"
-      person_id: "6167"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Performer"
       performer: "Beatty Uretsky"
       person_id: "8935"
@@ -87,13 +66,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Performer"
-      performer: "Fred Schmidt"
-      person_id: "36629"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Stage Manager"
       performer: "Gerald Cameron"
       person_id: "39854"
@@ -101,23 +73,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Invited Guest"
-      performer: "Grace Quatropani"
-      person_id: "41667"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Various Roles"
       performer: "\"i\" Harry Clark"
       person_id: "43840"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Cop"
-      performer: "Harry Kadison"
-      person_id: "44106"
       billing: null
       start: null
       end: null
@@ -178,13 +136,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Various Roles"
-      performer: "Lynne Jaffee"
-      person_id: "70503"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Performer"
       performer: "Mae Spiegel"
       person_id: "71581"
@@ -199,13 +150,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Singer"
-      performer: "Millie Weitz"
-      person_id: "80022"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Various Roles"
       performer: "Miriam Morrison"
       person_id: "80429"
@@ -216,13 +160,6 @@ people:
     - character: "Various Roles"
       performer: "Moe Scheier"
       person_id: "81459"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Doorman"
-      performer: "Murray Modick"
-      person_id: "83052"
       billing: null
       start: null
       end: null
@@ -242,22 +179,8 @@ people:
       end: null
       note: null
     - character: "Performer"
-      performer: "Olive Pearman"
-      person_id: "85904"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
       performer: "Paul Seymour"
       person_id: "87978"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Prize Winner"
-      performer: "Rose Kaufman"
-      person_id: "96136"
       billing: null
       start: null
       end: null
@@ -272,20 +195,6 @@ people:
     - character: "Various Roles"
       performer: "Ruth Rubinstein"
       person_id: "97392"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Various Roles"
-      performer: "Sadie Bershadsky"
-      person_id: "97757"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Boss"
-      performer: "Sam Dratch"
-      person_id: "98072"
       billing: null
       start: null
       end: null
@@ -314,13 +223,6 @@ people:
     - character: "Performer"
       performer: "Tillie Feldman"
       person_id: "104909"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Banker"
-      performer: "Tony Heath"
-      person_id: "105903"
       billing: null
       start: null
       end: null
@@ -795,26 +697,19 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| A Guard | Anthony Fazio |
 | A Guard; A Storm Trooper; Man on Bench; Retailer; Schmaltz; The Prime Minister | Fred Schmidt |
 | A Guard; Singer | Anthony Fazio |
-| Banker | Tony Heath |
 | Banker; Boy; Chamberlain | Tony Heath |
 | Bernadotte; Boy; Couple; Mrs. Dalyrymple's Nephew | Al Levy |
-| Boss | Sam Dratch |
 | Boss; Papa; The German Envoy | Sam Dratch |
-| Cop | Harry Kadison |
 | Cop; General | Harry Kadison |
-| Doorman | Murray Modick |
 | Doorman; Japanese; Mr. Stallalong; Park Attendant; Speaker; The Japanese Envoy; Union Man | Murray Modick |
 | Girl; Invited Guest; Lena; Singer | Millie Weitz |
 | Girl; Invited Guest; Passersby; Prize Winner; Singer | Grace Quatropani |
-| Invited Guest | Grace Quatropani |
 | Invited Guest; Mama; Mrs. Dalyrymple's Aunt; Prize Winner | Sadie Bershadsky |
 | Invited Guest; Miss Beamish; Mrs. Clubhouse; Mrs. Dalyrymple III; Prize Winner | Anne Brown |
 | Invited Guest; The Expert; Girl | Lynne Jaffee |
 | Man with Carriage; Mr. Bureaucrash; Mussolini; The Secretary of State for Foreign Affairs; Third 100% American | Al Eben |
-| Mrs. Dalyrymple's Nephew | Al Levy |
 | Passersby; Prize Winner; Secretary | Rose Kaufman |
 | Performer | Sidney Sklar |
 | Performer | Sol Babchin |
@@ -824,7 +719,6 @@ No pre-Broadway engagement recorded.
 | Performer | Dorothy Stanley |
 | Performer | Enzo Grassi |
 | Performer | Eugene Goldstein |
-| Performer | Fred Schmidt |
 | Performer | Hattie Hausdorf |
 | Performer | Hyman Goldstein |
 | Performer | Hyman Kaplan |
@@ -837,7 +731,6 @@ No pre-Broadway engagement recorded.
 | Performer | May Martin |
 | Performer | Miriam Morrison |
 | Performer | Nina Harary |
-| Performer | Olive Pearman |
 | Performer | Paul Seymour |
 | Performer | Beatty Uretsky |
 | Performer | Bella Kinburn |
@@ -847,10 +740,7 @@ No pre-Broadway engagement recorded.
 | Performer | Harry Clark |
 | Performer | Joseph Roth |
 | Performer; Passersby | Olive Pearman |
-| Prize Winner | Rose Kaufman |
-| Singer | Millie Weitz |
 | Stage Manager | Gerald Cameron |
-| The Secretary of State for Foreign Affairs | Al Eben |
 | Unnamed role | Al Saxe |
 | Unnamed role | Dorothy Tucker |
 | Unnamed role | Ella Gerber |
@@ -867,13 +757,11 @@ No pre-Broadway engagement recorded.
 | Various Roles | Hyman Kaplan |
 | Various Roles | Irene Fox |
 | Various Roles | Isaac Sides |
-| Various Roles | Lynne Jaffee |
 | Various Roles | Miriam Morrison |
 | Various Roles | Moe Scheier |
 | Various Roles | Nina Harary |
 | Various Roles | Olive Pearlman |
 | Various Roles | Ruth Rubinstein |
-| Various Roles | Sadie Bershadsky |
 
 Roles are alphabetical; the source does not preserve billing order.
 

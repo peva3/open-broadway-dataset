@@ -37,20 +37,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Michelle"
-      performer: "Denise Delapenha"
-      person_id: "22957"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Meatball"
-      performer: "Ernesto Gonzalez"
-      person_id: "31630"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Jeeshoom"
       performer: "Francisco Blackfeather"
       person_id: "35113"
@@ -557,9 +543,7 @@ No pre-Broadway engagement recorded.
 | Lohmoheetet | Jeannette Ertelt |
 | Lohzhoodish | Soni Moreno |
 | Mayteemo | James Sbano |
-| Meatball | Ernesto Gonzalez |
 | Meatball; Monkey Man (Mututahsh) | Ernesto Gonzalez |
-| Michelle | Denise Delapenha |
 | P. Sigmund Furth | Lane Smith |
 | Shaughnessy (Shaw) | Tom Aldredge |
 | Steven | Ted LePlat |

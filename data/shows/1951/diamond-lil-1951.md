@@ -206,13 +206,6 @@ people:
       end: null
       note: null
     - character: "Card Player"
-      performer: "Jerry Ford"
-      person_id: "54924"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Card Player"
       performer: "Les Colodny"
       person_id: "66599"
       billing: null
@@ -597,7 +590,6 @@ No pre-Broadway engagement recorded.
 | Bowery Musician | Roy Johnson |
 | Bowery Musician | Bernie Friedland |
 | Captain Cummings | Dan Matthews |
-| Card Player | Jerry Ford |
 | Card Player | Les Colodny |
 | Card Player; Ensemble | Jerry Ford |
 | Charlie | Charles Brown |

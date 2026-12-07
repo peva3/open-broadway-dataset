@@ -37,20 +37,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Mrs. Pugh"
-      performer: "Barbara Tirrell"
-      person_id: "8401"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Brad Wills"
-      person_id: "12590"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Annie"
       performer: "Brittny Kissinger"
       person_id: "13035"
@@ -114,20 +100,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Lt. Ward"
-      performer: "Drew Taylor"
-      person_id: "25836"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Elizabeth Richmond"
-      person_id: "29729"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Performer"
       performer: "J B Adams"
       person_id: "49267"
@@ -142,13 +114,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Oxydent \"Hour of Smiles\" Producer"
-      performer: "Jennifer L Neuland"
-      person_id: "54555"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Rooster Hannigan"
       performer: "Jim Ryan"
       person_id: "55547"
@@ -159,13 +124,6 @@ people:
     - character: "Lily St. Regis"
       performer: "Karen Byers Blackwell"
       person_id: "61764"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Kelley Swaim"
-      person_id: "63052"
       billing: null
       start: null
       end: null
@@ -191,20 +149,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Bundles McCloskey"
-      performer: "Michael E Gold"
-      person_id: "78618"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "MichaelJohn McGann"
-      person_id: "79317"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Miss Hannigan"
       performer: "Nell Carter"
       person_id: "84203"
@@ -215,20 +159,6 @@ people:
     - character: "F.D.R."
       performer: "Raymond Thorne"
       person_id: "91810"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dog Catcher"
-      performer: "Sutton Foster"
-      person_id: "102288"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Tom Treadwell"
-      person_id: "105648"
       billing: null
       start: null
       end: null
@@ -1078,16 +1008,9 @@ No pre-Broadway engagement recorded.
 | Apple Seller; Ensemble; Fred McCracken; Ickes | Brad Wills |
 | Bert Healy; Drake; Ensemble; Morgenthau | MichaelJohn McGann |
 | Bonnie Boylan; Ensemble; Mrs. Greer | Elizabeth Richmond |
-| Bundles McCloskey | Michael E Gold |
 | Bundles McCloskey; Ensemble; Honor Guard; Sgt. Thayer; Sound Effects Man | Michael E Gold |
-| Dog Catcher | Sutton Foster |
 | Dog Catcher; Ensemble; Howe; Jimmy Johnson | Tom Treadwell |
 | Duffy | Mekenzie Rosen Stone |
-| Ensemble | Tom Treadwell |
-| Ensemble | Elizabeth Richmond |
-| Ensemble/Other Roles | Brad Wills |
-| Ensemble/Other Roles | Kelley Swaim |
-| Ensemble/Other Roles | MichaelJohn McGann |
 | Ensemble; Hull; Justice Brandeis; Lt. Ward | Drew Taylor |
 | Ensemble; Mrs. Pugh; Perkins | Barbara Tirrell |
 | Ensemble; Oxydent "Hour of Smiles" Producer | Jennifer L Neuland |
@@ -1098,13 +1021,10 @@ No pre-Broadway engagement recorded.
 | July | Alexandra Kiesman |
 | Kate | Melissa O'Malley |
 | Lily St. Regis | Karen Byers Blackwell |
-| Lt. Ward | Drew Taylor |
 | Miss Hannigan | Nell Carter |
 | Molly | Christiana Anbri |
-| Mrs. Pugh | Barbara Tirrell |
 | Oliver "Daddy" Warbucks | Conrad John Schuck |
 | Oliver Warbucks | Conrad John Schuck |
-| Oxydent "Hour of Smiles" Producer | Jennifer L Neuland |
 | Pepper | Cassidy Ladden |
 | Performer | Christy Tarr |
 | Performer | J B Adams |

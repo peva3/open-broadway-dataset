@@ -59,13 +59,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Tree"
-      performer: "CJ McCaffrey"
-      person_id: "13919"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Tootles"
       performer: "Carl Tramon"
       person_id: "14403"
@@ -76,20 +69,6 @@ people:
     - character: "Slightly"
       performer: "Chris Farr"
       person_id: "17702"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Indian"
-      performer: "Cleve Asbury"
-      person_id: "19007"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Tree"
-      performer: "David Storey"
-      person_id: "22323"
       billing: null
       start: null
       end: null
@@ -108,37 +87,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Jukes"
-      performer: "Gary Daniel"
-      person_id: "37690"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Mr. Darling"
-      performer: "George Rose"
-      person_id: "39328"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Noodler"
-      performer: "Guy Stroman"
-      person_id: "42384"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Pirate"
       performer: "Jack Magradey"
       person_id: "50451"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Pirate"
-      performer: "James Cook"
-      person_id: "51354"
       billing: null
       start: null
       end: null
@@ -150,23 +101,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Indian"
-      performer: "Jim Wolfe"
-      person_id: "55594"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "2d Twin"
       performer: "Joey Abbott"
       person_id: "56640"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Pirate"
-      performer: "Jon Vandertholen"
-      person_id: "59070"
       billing: null
       start: null
       end: null
@@ -178,30 +115,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Indian"
-      performer: "Kevin McCready"
-      person_id: "63679"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ostrich"
-      performer: "Maggy Gorrill"
-      person_id: "71661"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Tiger Lily"
       performer: "Maria Pogee"
       person_id: "73139"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Wendy Darling"
-      performer: "Marsha Kramer"
-      person_id: "74949"
       billing: null
       start: null
       end: null
@@ -227,13 +143,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Indian"
-      performer: "Reed Jones"
-      person_id: "91948"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "1st Twin"
       performer: "Rusty Jacobs"
       person_id: "97016"
@@ -251,20 +160,6 @@ people:
     - character: "Indian"
       performer: "Sharon Ann Hill"
       person_id: "99561"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Pirate"
-      performer: "Steven Yuhasz"
-      person_id: "101733"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Cecco"
-      performer: "Trey Wilson"
-      person_id: "106158"
       billing: null
       start: null
       end: null
@@ -1192,15 +1087,10 @@ No pre-Broadway engagement recorded.
 | 2d Twin | Joey Abbott |
 | 2nd Twin | Joey Abbott |
 | Captain Hook; Mr. Darling | George Rose |
-| Cecco | Trey Wilson |
 | Cecco; Pirate | Trey Wilson |
 | Crocodile; Indian; Tree | Kevin McCready |
 | Curly | Michael Estes |
 | Gentleman Starkey; Pirate | Jon Vandertholen |
-| Indian | Cleve Asbury |
-| Indian | Jim Wolfe |
-| Indian | Kevin McCready |
-| Indian | Reed Jones |
 | Indian | Sharon Ann Hill |
 | Indian; Kangaroo | Reed Jones |
 | Indian; Lion | Jim Wolfe |
@@ -1212,40 +1102,30 @@ No pre-Broadway engagement recorded.
 | Jane; Wendy Darling | Marsha Kramer |
 | John | Alexander Winter |
 | John Darling | Alex Winter |
-| Jukes | Gary Daniel |
 | Jukes; Pirate | Gary Daniel |
 | Michael | Jonathan Ward |
 | Michael Darling | Jonathan Ward |
-| Mr. Darling | George Rose |
 | Mr. Smee | Arnold Soboloff |
 | Mrs. Darling | Beth Fowler |
 | Mullins; Pirate | Steven Yuhasz |
 | Nana | "ii" James Cook |
 | Nana; Pirate | James Cook |
 | Nibs | Dennis Courtney |
-| Noodler | Guy Stroman |
 | Noodler; Pirate | Guy Stroman |
-| Ostrich | Maggy Gorrill |
 | Performer | Penny Peters McGuire |
 | Peter Pan | Sandy Duncan |
-| Pirate | Steven Yuhasz |
 | Pirate | William Carmichael |
 | Pirate | Bill Carmichael |
 | Pirate | Dianna Hughes |
 | Pirate | Jack Magradey |
-| Pirate | James Cook |
-| Pirate | Jon Vandertholen |
 | Pirate | Beth Caton |
 | Slightly | Chris Farr |
 | Smee | Arnold Soboloff |
 | Tiger Lily | Maria Pogee |
 | Tootles | Carl Tramon |
 | Tree | C J McCaffrey |
-| Tree | CJ McCaffrey |
-| Tree | David Storey |
 | Unnamed role | Christopher Hewett |
 | Wendy (Grown Up) | Neva Rae Powers |
-| Wendy Darling | Marsha Kramer |
 
 Roles are alphabetical; the source does not preserve billing order.
 

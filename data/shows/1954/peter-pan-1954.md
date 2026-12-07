@@ -59,13 +59,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Mr. Darling"
-      performer: "Cyril Ritchard"
-      person_id: "20275"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "2nd Twin"
       performer: "Darryl Duran"
       person_id: "21342"
@@ -76,20 +69,6 @@ people:
     - character: "Slightly"
       performer: "David Bean"
       person_id: "21529"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Kangaroo"
-      performer: "Don Lurio"
-      person_id: "24027"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Noodler"
-      performer: "Frank Lindsay"
-      person_id: "35682"
       billing: null
       start: null
       end: null
@@ -122,23 +101,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Mullins"
-      performer: "James White"
-      person_id: "52295"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Tinkerbell"
       performer: "Jaye Rubanoff"
       person_id: "53374"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Indian"
-      performer: "Joan Tewkesbury"
-      person_id: "56038"
       billing: null
       start: null
       end: null
@@ -206,13 +171,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Crocodile"
-      performer: "Norman Shelly"
-      person_id: "85494"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Nibs"
       performer: "Paris Theodore"
       person_id: "86728"
@@ -223,13 +181,6 @@ people:
     - character: "Pirate"
       performer: "Richard Winter"
       person_id: "93269"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Lion"
-      performer: "Richard Wyatt"
-      person_id: "93276"
       billing: null
       start: null
       end: null
@@ -255,23 +206,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Cecco"
-      performer: "Robert Tucker"
-      person_id: "94909"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Pirate"
       performer: "\"i\" Robert Tucker"
       person_id: "94910"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Pirate"
-      performer: "Robert Vanselow"
-      person_id: "94925"
       billing: null
       start: null
       end: null
@@ -321,13 +258,6 @@ people:
     - character: "Captain Hook; Mr. Darling"
       performer: "Cyril Ritchard"
       person_id: "20275"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Wendy (Grown Up)"
-      performer: "Sally Brophy"
-      person_id: "97897"
       billing: null
       start: null
       end: null
@@ -890,16 +820,13 @@ No pre-Broadway engagement recorded.
 | 2nd Twin | Darryl Duran |
 | Captain Hook | John Holland |
 | Captain Hook; Mr. Darling | Cyril Ritchard |
-| Cecco | Robert Tucker |
 | Cecco; Pirate | Robert Tucker |
-| Crocodile | Norman Shelly |
 | Crocodile; Nana | Norman Shelly |
 | Curly | Stanley Stenner |
 | Gentleman Starkey; Pirate | Robert Vanselow |
 | Indian | Suzanne Luckey |
 | Indian | William Sumner |
 | Indian | George Loke |
-| Indian | Joan Tewkesbury |
 | Indian | Linda Dangcil |
 | Indian | Lisa Lang |
 | Indian | Robert Banas |
@@ -910,18 +837,13 @@ No pre-Broadway engagement recorded.
 | Jane; Wendy Darling | Kathleen Nolan |
 | John Darling | Robert Harrington |
 | Jukes; Pirate | William Burke |
-| Kangaroo | Don Lurio |
-| Lion | Richard Wyatt |
 | Liza | Heller Halliday |
 | Michael Darling | Joseph Stafford |
-| Mr. Darling | Cyril Ritchard |
 | Mr. Smee | Joe E Marks |
 | Mrs. Darling | Ann Connolly |
 | Mrs. Darling | Margalo Gillmore |
-| Mullins | James White |
 | Mullins; Pirate | James White |
 | Nibs | Paris Theodore |
-| Noodler | Frank Lindsay |
 | Noodler; Pirate | Frank Lindsay |
 | Performer | Ronnie Lee |
 | Peter Pan | Mary Martin |
@@ -931,12 +853,10 @@ No pre-Broadway engagement recorded.
 | Pirate | Arthur Tookoyan |
 | Pirate | Richard Winter |
 | Pirate | "i" Robert Tucker |
-| Pirate | Robert Vanselow |
 | Slightly | David Bean |
 | Tiger Lily | Sondra Lee |
 | Tinkerbell | Jaye Rubanoff |
 | Tootles | Ian Tucker |
-| Wendy (Grown Up) | Sally Brophy |
 | Wendy (Grown-Up) | Sally Brophy |
 | Wendy Darling | Kathy Nolan |
 

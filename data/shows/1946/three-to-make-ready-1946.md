@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "\"If It's Love\" Performer"
-      performer: "Althea Elder"
-      person_id: "4046"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Principal"
       performer: "Arthur Godfrey"
       person_id: "7019"
@@ -44,86 +37,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Mrs. Wattrous"
-      performer: "Bibi Osterwald"
-      person_id: "11000"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ido Wanny"
-      performer: "Brenda Forbes"
-      person_id: "12713"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Principal"
-      performer: "Candace Montgomery"
-      person_id: "14121"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Bellboy"
-      performer: "Carleton Carpenter"
-      person_id: "14452"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Principal"
-      performer: "Edythia Turnell"
-      person_id: "28669"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Principal"
-      performer: "Garry Davis"
-      person_id: "37651"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "\"It's a Nice Night For It\" Singer"
-      performer: "Gordon MacRae"
-      person_id: "41312"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Romeo"
-      performer: "Harold Lang"
-      person_id: "43345"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Principal"
       performer: "Iris Linde"
       person_id: "48619"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "\"It's a Nice Night For It\" Ensemble"
-      performer: "Irwin Charles"
-      person_id: "48823"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Greeley"
-      performer: "Jack Purcell"
-      person_id: "50575"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "June Alden"
-      performer: "Jane Deering"
-      person_id: "52534"
       billing: null
       start: null
       end: null
@@ -136,57 +52,8 @@ people:
       end: null
       note: null
     - character: "Principal"
-      performer: "Jimmy Venable"
-      person_id: "55715"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "\"It's a Nice Night For It\" Ensemble"
-      performer: "Joe Jonson"
-      person_id: "56355"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Waiter"
-      performer: "Martin Kraft"
-      person_id: "75293"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Samba Dancer"
-      performer: "Mary Alice Bingham"
-      person_id: "75515"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "\"If It's Love\" Performer"
-      performer: "Mary McDonnell"
-      person_id: "76085"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Principal"
       performer: "Meg Mundy"
       person_id: "77944"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "\"If It's Love\" Dancer"
-      performer: "Ray Bolger"
-      person_id: "91473"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Mary"
-      performer: "Rose Ingraham"
-      person_id: "96135"
       billing: null
       start: null
       end: null
@@ -601,42 +468,23 @@ No pre-Broadway engagement recorded.
 | "Barnaby Beach" Dancer; "Kenosha Canoe Ballet" Dancer; Ballet Dancer; Lieutenant; Principal; Romeo | Harold Lang |
 | "Barnaby Beach" Singer; "If It's Love" Performer; "It's a Nice Night For It" Ensemble; Capulet; Principal | Althea Elder |
 | "Hot December" Singer; Auntie Plum; Lucy; Milkmaid; Mrs. Wattrous; Principal; Wardrobe Mistress | Bibi Osterwald |
-| "If It's Love" Dancer | Ray Bolger |
-| "If It's Love" Performer | Althea Elder |
-| "If It's Love" Performer | Mary McDonnell |
 | "If It's Love" Performer; "It's a Nice Night For It" Ensemble; Capulet; Jitterbug; Principal | Mary McDonnell |
 | "If It's Love" Performer; "It's a Nice Night For It" Ensemble; Capulet; Principal | Edythia Turnell |
 | "If It's Love" Performer; "It's a Nice Night For It" Ensemble; Capulet; Principal; Samba Dancer | Mary Alice Bingham |
 | "If It's Love" Singer; "Tell Me the Story" Singer; Mary; Mrs. Budge; Principal; Roberta; She | Rose Ingraham |
-| "It's a Nice Night For It" Ensemble | Irwin Charles |
-| "It's a Nice Night For It" Ensemble | Joe Jonson |
 | "It's a Nice Night For It" Ensemble; Goldbricks; Judge; Principal | Irwin Charles |
 | "It's a Nice Night For It" Ensemble; Greeley; Jitterbug; Montague; Principal | Jack Purcell |
 | "It's a Nice Night For It" Ensemble; M.P.; Montague; Principal; Waiter | Martin Kraft |
 | "It's a Nice Night For It" Ensemble; Montague; Principal; Samba Dancer; Sergeant | Joe Jonson |
 | "It's a Nice Night For It" Ensemble; Montague; Principal; Sleeper | Jimmy Venable |
 | "It's a Nice Night For It" Ensemble; Principal; The Nurse | Candace Montgomery |
-| "It's a Nice Night For It" Singer | Gordon MacRae |
 | Alexandre Bernier; Captain; Colonel; General; Principal; Solo Act; Stage Manager; Yellow Belly | Garry Davis |
-| Bellboy | Carleton Carpenter |
 | Bellboy; Principal; Slug; Stangehand | Carleton Carpenter |
-| Greeley | Jack Purcell |
-| Ido Wanny | Brenda Forbes |
-| June Alden | Jane Deering |
-| Mary | Rose Ingraham |
-| Mrs. Wattrous | Bibi Osterwald |
-| Principal | Candace Montgomery |
-| Principal | Edythia Turnell |
-| Principal | Garry Davis |
 | Principal | Iris Linde |
 | Principal | James Elsegood |
 | Principal | Jim Elsegood |
-| Principal | Jimmy Venable |
 | Principal | Arthur Godfrey |
 | Principal | Meg Mundy |
-| Romeo | Harold Lang |
-| Samba Dancer | Mary Alice Bingham |
-| Waiter | Martin Kraft |
 
 Roles are alphabetical; the source does not preserve billing order.
 

@@ -58,30 +58,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Strawberry Woman"
-      performer: "Catherine Ayres"
-      person_id: "15309"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "The Eva Jessye Choir"
-      performer: "Charles Colman"
-      person_id: "16102"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Frazier"
       performer: "Charles Welch"
       person_id: "17136"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "The Eva Jessye Choir"
-      performer: "Coyal McMahon"
-      person_id: "19921"
       billing: null
       start: null
       end: null
@@ -178,13 +157,6 @@ people:
       end: null
       note: null
     - character: "The Eva Jessye Choir"
-      performer: "Jerry Laws"
-      person_id: "54963"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "The Eva Jessye Choir"
       performer: "John Diggs"
       person_id: "57276"
       billing: null
@@ -206,22 +178,8 @@ people:
       end: null
       note: null
     - character: "The Eva Jessye Choir"
-      performer: "Leslie Gray"
-      person_id: "66694"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "The Eva Jessye Choir"
       performer: "Louisa Howard"
       person_id: "69323"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Annie"
-      performer: "Musa Williams"
-      person_id: "83086"
       billing: null
       start: null
       end: null
@@ -285,13 +243,6 @@ people:
     - character: "Crown"
       performer: "Warren Coleman"
       person_id: "109485"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "The Eva Jessye Choir"
-      performer: "William C Smith"
-      person_id: "110339"
       billing: null
       start: null
       end: null
@@ -545,7 +496,6 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| Annie | Musa Williams |
 | Annie; The Eva Jessye Choir | Musa Williams |
 | Bess | Etta Moten |
 | Child | Thomas Tucker |
@@ -573,23 +523,17 @@ No pre-Broadway engagement recorded.
 | Serena | Alma Hubbard |
 | Serena | Alma L Hubbard |
 | Sportin' Life | Avon Long |
-| Strawberry Woman | Catherine Ayres |
-| The Eva Jessye Choir | William C Smith |
 | The Eva Jessye Choir | William O'Neal |
 | The Eva Jessye Choir | William Oneal |
 | The Eva Jessye Choir | Zelda Shelton |
-| The Eva Jessye Choir | Charles Colman |
-| The Eva Jessye Choir | Coyal McMahon |
 | The Eva Jessye Choir | Eloise C Uggams |
 | The Eva Jessye Choir | Eloise Uggams |
 | The Eva Jessye Choir | Eulabel Riley |
 | The Eva Jessye Choir | Frances Brock |
 | The Eva Jessye Choir | Gladys Goode |
 | The Eva Jessye Choir | Harold Desverney |
-| The Eva Jessye Choir | Jerry Laws |
 | The Eva Jessye Choir | John Diggs |
 | The Eva Jessye Choir | Annabelle Ross |
-| The Eva Jessye Choir | Leslie Gray |
 | The Eva Jessye Choir | Louisa Howard |
 | The Eva Jessye Choir | Assota Marshall |
 | The Eva Jessye Choir | Olive Ball |

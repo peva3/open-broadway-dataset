@@ -31,13 +31,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "The Interpreter"
-      performer: "Alan Muraoka"
-      person_id: "1892"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Royal Child"
       performer: "Amy Y Tai"
       person_id: "4458"
@@ -59,30 +52,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Propman"
-      performer: "Benjamin Bryant"
-      person_id: "9380"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Royal Child"
       performer: "Brandon Marshall Ngai"
       person_id: "12663"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "C Sean Kim"
-      person_id: "13839"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Camille M Brown"
-      person_id: "14088"
       billing: null
       start: null
       end: null
@@ -101,13 +73,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Dog"
-      performer: "Doan MacKenzie"
-      person_id: "23683"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Anna Leonowens"
       performer: "Donna Murphy"
       person_id: "24471"
@@ -118,13 +83,6 @@ people:
     - character: "Royal Child"
       performer: "Erik Lin Greenberg"
       person_id: "31346"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Greg Zane"
-      person_id: "41924"
       billing: null
       start: null
       end: null
@@ -160,13 +118,6 @@ people:
     - character: "Performer"
       performer: "Joan Tsao"
       person_id: "56045"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dog"
-      performer: "John Bantay"
-      person_id: "56834"
       billing: null
       start: null
       end: null
@@ -220,37 +171,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble"
-      performer: "Kayoko Yoshioka"
-      person_id: "62922"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Fan Dancer"
-      performer: "Kelly Jordan Bit"
-      person_id: "63090"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Royal Child"
       performer: "Kenji Miyata"
       person_id: "63269"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Archer"
-      performer: "Lainie Sakakura"
-      person_id: "64516"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Princess Yaowlak"
-      performer: "Lexine Bondoc"
-      person_id: "67088"
       billing: null
       start: null
       end: null
@@ -269,13 +192,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble"
-      performer: "Mami Saito"
-      person_id: "71822"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Singer"
       performer: "Margaret Ann Gates"
       person_id: "72275"
@@ -283,23 +199,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble"
-      performer: "Meng Chen Chang"
-      person_id: "78194"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Propman (ballet)"
       performer: "Paolo Montalban"
       person_id: "86718"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Propman"
-      performer: "Paul Nakauchi"
-      person_id: "87867"
       billing: null
       start: null
       end: null
@@ -360,23 +262,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble"
-      performer: "Tito Abeleda"
-      person_id: "105165"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Archer"
       performer: "Vivian Eng"
       person_id: "108146"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Vivien Eng"
-      person_id: "108224"
       billing: null
       start: null
       end: null
@@ -2592,28 +2480,17 @@ No pre-Broadway engagement recorded.
 | Anna Leonowens | Donna Murphy |
 | Anna Leonowens | Barbara McCulloh |
 | Archer | Vivian Eng |
-| Archer | Lainie Sakakura |
 | Archer; Ensemble | Vivien Eng |
 | Archer; Ensemble | Camille M Brown |
 | Archer; Ensemble | Kayoko Yoshioka |
 | Archer; Ensemble; Royal Ballet Soloist | Lainie Sakakura |
 | Captain Orton | John Curless |
-| Dog | Doan MacKenzie |
-| Dog | John Bantay |
 | Dog; Ensemble | Doan MacKenzie |
 | Dog; Ensemble | Greg Zane |
 | Dog; Ensemble | John Bantay |
 | Eliza (ballet) | Yan Ying |
 | Eliza; Ensemble | Yan Ying |
-| Ensemble | Tito Abeleda |
-| Ensemble | Vivien Eng |
-| Ensemble | C Sean Kim |
-| Ensemble | Camille M Brown |
-| Ensemble | Greg Zane |
-| Ensemble | Kayoko Yoshioka |
 | Ensemble | Lydia Gaston |
-| Ensemble | Mami Saito |
-| Ensemble | Meng Chen Chang |
 | Ensemble | Barbara McCulloh |
 | Ensemble; Guard | C Sean Kim |
 | Ensemble; Guard | Andrew Pacho |
@@ -2630,7 +2507,6 @@ No pre-Broadway engagement recorded.
 | Ensemble; Singer | Margaret Gates |
 | Ensemble; Topsy | Tina Ou |
 | Ensemble; Uncle Thomas | Mami Saito |
-| Fan Dancer | Kelly Jordan Bit |
 | Fan Dancer; Royal Child | Kelly Jordan Bit |
 | Guard (ballet) | Andrew Pacho |
 | Guard (ballet) | Shawn Ku |
@@ -2642,10 +2518,7 @@ No pre-Broadway engagement recorded.
 | Performer | Joan Tsao |
 | Performer | Jonathan Giordano |
 | Prince Chulalongkorn | John Chang |
-| Princess Yaowlak | Lexine Bondoc |
 | Princess Yaowlak; Royal Child | Lexine Bondoc |
-| Propman | Paul Nakauchi |
-| Propman | Benjamin Bryant |
 | Propman (ballet) | Paolo Montalban |
 | Royal Child | Brandon Marshall Ngai |
 | Royal Child | Erik Lin Greenberg |
@@ -2662,7 +2535,6 @@ No pre-Broadway engagement recorded.
 | Singer | Margaret Ann Gates |
 | Singer (ballet) | Kam Cheng |
 | Sir Edward Ramsey | Guy Paul |
-| The Interpreter | Alan Muraoka |
 | The King of Siam | Lou Diamond Phillips |
 | The King of Siam | Raul Aranas |
 | The Kralahome | Randall Duk Kim |

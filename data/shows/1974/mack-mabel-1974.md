@@ -51,13 +51,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Bathing Beauty"
-      performer: "Cheryl Armstrong"
-      person_id: "17490"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Grips"
       performer: "Chet D'Elia"
       person_id: "17570"
@@ -110,13 +103,6 @@ people:
     - character: "Grips"
       performer: "Frank Bouley"
       person_id: "35236"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Grip"
-      performer: "Frank Root"
-      person_id: "35907"
       billing: null
       start: null
       end: null
@@ -789,7 +775,6 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Bathing Beauty | Carol Perea |
-| Bathing Beauty | Cheryl Armstrong |
 | Bathing Beauty | Chrystal Chambers |
 | Bathing Beauty | Claudia Asbury |
 | Bathing Beauty | Crystal Chambers |
@@ -814,7 +799,6 @@ No pre-Broadway engagement recorded.
 | Grip | Chet D'Elia |
 | Grip | Don Percassi |
 | Grip | Frank Bouley |
-| Grip | Frank Root |
 | Grip | George Blackwell |
 | Grip | Gerard Brentte |
 | Grip | Igors Gavon |

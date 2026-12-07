@@ -94,22 +94,8 @@ people:
       end: null
       note: null
     - character: "Ensemble"
-      performer: "Elvira Jones"
-      person_id: "30489"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
       performer: "Justine De Paul"
       person_id: "61616"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Kathryn Hayman"
-      person_id: "62631"
       billing: null
       start: null
       end: null
@@ -429,9 +415,7 @@ No pre-Broadway engagement recorded.
 | Ensemble | Dorothy Llewellyn |
 | Ensemble | Douglas Beddingford |
 | Ensemble | Ellen Love |
-| Ensemble | Elvira Jones |
 | Ensemble | Justine De Paul |
-| Ensemble | Kathryn Hayman |
 | Ensemble | Kenneth Burton |
 | Ensemble | L'Estrange Millman |
 | Ensemble | Lloyd Nolan |

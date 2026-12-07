@@ -30,48 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Performer"
-      performer: "Anita Gillette"
-      person_id: "5116"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dancer"
-      performer: "Anna Marie Moylan"
-      person_id: "5632"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "East Indian Marching Team"
-      performer: "Arline Woods"
-      person_id: "6620"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dancer"
-      performer: "Baayork Lee"
-      person_id: "8018"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Butterfly"
-      performer: "Barbara Newman"
-      person_id: "8341"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Sergeant Stone"
-      performer: "Beau Tilden"
-      person_id: "8943"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Dancer"
       performer: "Bob Bakanic"
       person_id: "11921"
@@ -82,62 +40,6 @@ people:
     - character: "Dancer"
       performer: "Bob LaCrosse"
       person_id: "12059"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Deacon"
-      performer: "Carl Nicholas"
-      person_id: "14348"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Tahitian"
-      performer: "Carlos Bas"
-      person_id: "14494"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Singer"
-      performer: "Carol Lee Jensen"
-      person_id: "14762"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Charlotte Fairchild"
-      person_id: "17299"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dancer"
-      performer: "Connie Burnett"
-      person_id: "19435"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Workman"
-      performer: "Dan Siretta"
-      person_id: "20749"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "David Brooks"
-      person_id: "21565"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "East Indian Marching Team"
-      performer: "Don Atkinson"
-      person_id: "23904"
       billing: null
       start: null
       end: null
@@ -163,27 +65,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Arthur Blanchard"
-      performer: "Jack McMinn"
-      person_id: "50491"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Russian Soldier"
-      performer: "Jack Metté"
-      person_id: "50503"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Spieler"
-      performer: "Jack Rains"
-      person_id: "50583"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Youssein Davair"
       performer: "Jack Washburn"
       person_id: "50732"
@@ -205,13 +86,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Singer"
-      performer: "John Aman"
-      person_id: "56769"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Chester Kincaid"
       performer: "John Cecil Holm"
       person_id: "57104"
@@ -226,72 +100,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "South Sea Warrior"
-      performer: "La Verne French"
-      person_id: "64457"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Singer"
-      performer: "Lispet Nelson"
-      person_id: "68087"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dancer"
-      performer: "Louis Kosman"
-      person_id: "69155"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dancer"
-      performer: "Lowell Purvis"
-      person_id: "69696"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "East Indian Marching Team"
-      performer: "Lynn Bernay"
-      person_id: "70408"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dancer"
-      performer: "Lynn Gay Lorino"
-      person_id: "70436"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Japanese Beatnik"
-      performer: "Lynn Ross"
-      person_id: "70470"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Singer"
       performer: "Maggie Worth"
       person_id: "71660"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "East Indian Marching Team"
-      performer: "Mari Shelton"
-      person_id: "73047"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Mrs. Lotta Pendleton"
-      performer: "Marian Haraldson"
-      person_id: "73208"
       billing: null
       start: null
       end: null
@@ -317,37 +128,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Performer"
-      performer: "Stanley Grover"
-      person_id: "100885"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dancer"
-      performer: "Sterling Clark"
-      person_id: "101448"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Colonel Wilson"
-      performer: "Van Stevens"
-      person_id: "106689"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "David Caldwell"
       performer: "Warren J Brown"
       person_id: "109514"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Wisa D'Orso"
-      person_id: "112056"
       billing: null
       start: null
       end: null
@@ -1074,28 +857,18 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Abou; Dancer; Elephant; Tahitian | Carlos Bas |
 | Ali Hassoud; Kabuki Lion; Singer | Anthony Falco |
-| Arthur Blanchard | Jack McMinn |
 | Arthur Blanchard; Commentator; Singer | Jack McMinn |
 | Betty Chandler; Singer | Carol Lee Jensen |
-| Butterfly | Barbara Newman |
 | Butterfly; Dancer; East Indian Marching Team | Anna Marie Moylan |
 | Butterfly; Dancer; East Indian Marching Team | Mari Shelton |
 | Butterfly; Dancer; East Indian Marching Team | Barbara Newman |
 | Charley Wayne | Stanley Grover |
 | Chester Kincaid | John Cecil Holm |
-| Colonel Wilson | Van Stevens |
 | Colonel Wilson; Singer | Van Stevens |
 | Commentator; Dancer; Elephant; Tahitian | Louis Kosman |
-| Dancer | Sterling Clark |
 | Dancer | Bob Bakanic |
 | Dancer | Bob LaCrosse |
-| Dancer | Connie Burnett |
 | Dancer | Joan Petlak |
-| Dancer | Anna Marie Moylan |
-| Dancer | Louis Kosman |
-| Dancer | Lowell Purvis |
-| Dancer | Lynn Gay Lorino |
-| Dancer | Baayork Lee |
 | Dancer; Deborah Chakronin; East Indian Marching Team Leader | Baayork Lee |
 | Dancer; East Indian Marching Team | Sterling Clark |
 | Dancer; East Indian Marching Team | Don Atkinson |
@@ -1109,48 +882,27 @@ No pre-Broadway engagement recorded.
 | Dancer; South Sea Warrior | La Verne French |
 | Dancer; Tahitian | Lynn Gay Lorino |
 | David Caldwell | Warren J Brown |
-| Deacon | Carl Nicholas |
 | Deacon; Mr. Thomas; Singer | Carl Nicholas |
-| East Indian Marching Team | Don Atkinson |
-| East Indian Marching Team | Arline Woods |
-| East Indian Marching Team | Lynn Bernay |
-| East Indian Marching Team | Mari Shelton |
 | George Perkins; Sergeant Stone | Beau Tilden |
 | Governor Harmon Bardahl; Manager | David Brooks |
-| Japanese Beatnik | Lynn Ross |
 | Larry Henderson | Jerry Strickler |
 | Leslie Henderson | Anita Gillette |
 | Miss Barnes; Singer | Lispet Nelson |
-| Mrs. Lotta Pendleton | Marian Haraldson |
 | Mrs. Lotta Pendleton; Singer | Marian Haraldson |
 | Nell Henderson | Nanette Fabray |
 | Pat Gregory | Jack Haskell |
-| Performer | Stanley Grover |
-| Performer | Wisa D'Orso |
-| Performer | Charlotte Fairchild |
-| Performer | David Brooks |
 | Performer | "ii" Jack Haskell |
-| Performer | Anita Gillette |
 | President Stephen Decatur Henderson | Robert Ryan |
 | Princess Kyra | Wisa D'Orso |
 | Radio Operator; Singer | John Aman |
-| Russian Soldier | Jack Metté |
 | Russian Soldier; Singer | Jack Metté |
-| Sergeant Stone | Beau Tilden |
-| Singer | Carol Lee Jensen |
 | Singer | Donna Monroe |
-| Singer | John Aman |
 | Singer | Kellie Brytt |
-| Singer | Lispet Nelson |
 | Singer | Maggie Worth |
 | Singer | Mary Louise |
 | Singer | Ruth Shepard |
 | Singer; Spieler; Walter O'Connor | Jack Rains |
-| South Sea Warrior | La Verne French |
-| Spieler | Jack Rains |
-| Tahitian | Carlos Bas |
 | Tippy Taylor | Charlotte Fairchild |
-| Workman | Dan Siretta |
 | Youssein Davair | Jack Washburn |
 
 Roles are alphabetical; the source does not preserve billing order.

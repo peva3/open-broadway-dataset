@@ -58,37 +58,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Lauren"
-      performer: "Jane Fleiss"
-      person_id: "52569"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Security Guard"
-      performer: "Jerry Grayson"
-      person_id: "54934"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Kim"
       performer: "Keith Szarabajka"
       person_id: "63027"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Carling"
-      performer: "Michael Hammond"
-      person_id: "78746"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "State Trooper"
-      performer: "Mike Hodge"
-      person_id: "79600"
       billing: null
       start: null
       end: null
@@ -117,13 +89,6 @@ people:
     - character: "Lee"
       performer: "Thom Sesma"
       person_id: "104314"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Marie"
-      performer: "Welker White"
-      person_id: "109650"
       billing: null
       start: null
       end: null
@@ -526,14 +491,11 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Accountant | James Noah |
 | Bus Driver; State Trooper | Mike Hodge |
-| Carling | Michael Hammond |
 | Carling; Hotel Clerk | Michael Hammond |
 | Dr. Waxling | Stephen McHattie |
 | Jackie; Lauren; Radio Announcer | Jane Fleiss |
 | Kim | Keith Szarabajka |
-| Lauren | Jane Fleiss |
 | Lee | Thom Sesma |
-| Marie | Welker White |
 | Marie; Terry | Welker White |
 | Martin Mirkheim | Griffin Dunne |
 | Nunez; Security Guard | Jerry Grayson |
@@ -542,8 +504,6 @@ No pre-Broadway engagement recorded.
 | Robert | Thomas G Waites |
 | Roger | Gregory Simmons |
 | Ron | Paul Guilfoyle |
-| Security Guard | Jerry Grayson |
-| State Trooper | Mike Hodge |
 
 Roles are alphabetical; the source does not preserve billing order.
 

@@ -79,13 +79,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Doovie Feldman"
-      performer: "Hal Robinson"
-      person_id: "42930"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Hoodlum"
       performer: "Jeffrey Schecter"
       person_id: "54345"
@@ -138,13 +131,6 @@ people:
     - character: "Rachel"
       performer: "Maya Goldman"
       person_id: "77829"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Hollywood Girl"
-      performer: "Megan Reinking"
-      person_id: "77970"
       billing: null
       start: null
       end: null
@@ -1235,12 +1221,10 @@ No pre-Broadway engagement recorded.
 | Chayesel Fisher | Lori Wilner |
 | Dobrisch; Hollywood Girl | Megan Reinking |
 | Doovie Feldman | Stuart Zagnit |
-| Doovie Feldman | Hal Robinson |
 | Doovie Feldman; Rabbi Velvel | Hal Robinson |
 | Dr. Goldblum | Louis Hobson |
 | Hollywood Girl | Emilee Dupree |
 | Hollywood Girl | Jessica Lea Patty |
-| Hollywood Girl | Megan Reinking |
 | Hollywood Girl | Shannon Lewis |
 | Hollywood Girl | Emilee Dupré |
 | Hoodlum | Jeffrey Schecter |

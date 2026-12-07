@@ -65,13 +65,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Mr. Montford"
-      performer: "Denis Holmes"
-      person_id: "22939"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Vicomte de Nanjac"
       performer: "Dominic Hawksley"
       person_id: "23874"
@@ -187,13 +180,6 @@ people:
     - character: "Unnamed role"
       performer: "Holly Cate"
       person_id: "pbp-hollycate"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Cheryl Gaysunas"
-      person_id: "17501"
       billing: null
       start: null
       end: null
@@ -834,14 +820,12 @@ No pre-Broadway engagement recorded.
 | Mason | Edmund C Davys |
 | Miss Mabel Chiltern | Victoria Hasted |
 | Mr. Barford | Rufus Collins |
-| Mr. Montford | Denis Holmes |
 | Mr. Montford; Phipps | Denis Holmes |
 | Mrs. Cheveley | Anna Cateret |
 | Mrs. Cheveley | Anna Carteret |
 | Mrs. Marchmont | Allison Daugherty |
 | Sir Robert Chiltern | David Yelland |
 | The Earl of Caversham | Michael Denison |
-| Unnamed role | Cheryl Gaysunas |
 | Unnamed role | James Warwick |
 | Unnamed role | Kim Hunter |
 | Unnamed role | Madeleine Potter |

@@ -31,13 +31,6 @@ venues:
 people:
   cast:
     - character: "Ensemble"
-      performer: "Alison Lory"
-      person_id: "3598"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
       performer: "\"i\" Charles West"
       person_id: "17145"
       billing: null
@@ -54,20 +47,6 @@ people:
     - character: "Ensemble"
       performer: "Cynthia Sophiea"
       person_id: "20235"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Robespierre/Prince of Wales"
-      performer: "David Cromwell"
-      person_id: "21646"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Percy Blakeney"
-      performer: "Douglas Sills"
-      person_id: "25745"
       billing: null
       start: null
       end: null
@@ -96,13 +75,6 @@ people:
     - character: "Armand"
       performer: "James Bohanek"
       person_id: "51229"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Jessup"
-      performer: "James Dybas"
-      person_id: "51437"
       billing: null
       start: null
       end: null
@@ -145,13 +117,6 @@ people:
     - character: "Ben"
       performer: "Ken Land"
       person_id: "63182"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Marine Jahan"
-      person_id: "73909"
       billing: null
       start: null
       end: null
@@ -2327,13 +2292,11 @@ No pre-Broadway engagement recorded.
 | Ensemble | Craig Rubano |
 | Ensemble | Cynthia Sophiea |
 | Ensemble | Don Mayo |
-| Ensemble | Alison Lory |
 | Ensemble | Jessica Phillips |
 | Ensemble | John Lathan |
 | Ensemble | Katie Nutt |
 | Ensemble | Kevyn Morrow |
 | Ensemble | Lauri Landry |
-| Ensemble | Marine Jahan |
 | Ensemble | Mark McGrath |
 | Ensemble | Michael Evan Halling |
 | Ensemble | Nick Cavarra |
@@ -2345,7 +2308,6 @@ No pre-Broadway engagement recorded.
 | Hastings | William Thomas Evans |
 | Helene | Melissa Hart |
 | Jailer | T Doyle Leverett |
-| Jessup | James Dybas |
 | Jessup; Executioner | James Dybas |
 | Lady Digby | Sandy Rosenberg |
 | Lady Llewellyn | Pamela Burrell |
@@ -2362,9 +2324,7 @@ No pre-Broadway engagement recorded.
 | Neville | R F Daley |
 | Ozzy | Ed Dixon |
 | Ozzy | Harvey Evans |
-| Percy Blakeney | Douglas Sills |
 | Percy Blakeney/The Scarlet Pimpernel; Grappin | Douglas Sills |
-| Robespierre/Prince of Wales | David Cromwell |
 | St. Cyr | Tim Shew |
 | St. Cyr | Timothy Shew |
 | Tussaud | Philip Hoffman |

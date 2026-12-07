@@ -30,41 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Performer"
-      performer: "Grania O'Malley"
-      person_id: "41800"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Hugh Marlowe"
-      person_id: "47704"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Otto Kruger"
-      person_id: "86360"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Tom Rutherfurd"
-      person_id: "105595"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Walter Riemer"
-      person_id: "109280"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Waldo Lydecker"
       performer: "Otto Kruger"
       person_id: "86360"
@@ -281,11 +246,6 @@ No pre-Broadway engagement recorded.
 | Mark McPherson | Hugh Marlowe |
 | Mrs. Dorgan | Kay MacDonald |
 | Olsen | Walter Riemer |
-| Performer | Tom Rutherfurd |
-| Performer | Walter Riemer |
-| Performer | Grania O'Malley |
-| Performer | Hugh Marlowe |
-| Performer | Otto Kruger |
 | Shelby Carpenter | Tom Rutherfurd |
 | Waldo Lydecker | Otto Kruger |
 

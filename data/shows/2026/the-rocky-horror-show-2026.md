@@ -79,13 +79,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Unnamed role"
-      performer: "Paul Soileau"
-      person_id: "pbp-paulsoileau"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Riff Raff"
       performer: "Amber Gray"
       person_id: "4222"
@@ -166,13 +159,6 @@ people:
     - character: "Unnamed role"
       performer: "Valentina"
       person_id: "pbp-valentina"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Caleb Quezon"
-      person_id: "pbp-calebquezon"
       billing: null
       start: null
       end: null
@@ -1074,12 +1060,10 @@ No pre-Broadway engagement recorded.
 | Unnamed role | Rosie O'Donnell |
 | Unnamed role | Sherie Rene Scott |
 | Unnamed role | Anania |
-| Unnamed role | Caleb Quezon |
 | Unnamed role | Jake Shears |
 | Unnamed role | Jimin Moon |
 | Unnamed role | Kevin McHale |
 | Unnamed role | Margaret Cho |
-| Unnamed role | Paul Soileau |
 | Unnamed role | Valentina |
 
 Roles are alphabetical; the source does not preserve billing order.

@@ -51,13 +51,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Servant"
-      performer: "Dan Mason"
-      person_id: "20696"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Joseph II"
       performer: "David McCallum"
       person_id: "22047"
@@ -68,20 +61,6 @@ people:
     - character: "Antonio Salieri"
       performer: "David Suchet"
       person_id: "22325"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Servant"
-      performer: "Geoffrey Blaisdell"
-      person_id: "38182"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Teresa Salieri"
-      performer: "Glynis Bell"
-      person_id: "41177"
       billing: null
       start: null
       end: null
@@ -101,13 +80,6 @@ people:
       end: null
       note: null
     - character: "Servant"
-      performer: "Jeffrey Bean"
-      person_id: "54273"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Servant"
       performer: "John Rainer"
       person_id: "58390"
       billing: null
@@ -117,20 +89,6 @@ people:
     - character: "Guiseppe Bonno"
       performer: "John Towey"
       person_id: "58688"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Katherina Cavalieri"
-      performer: "Kate Miller"
-      person_id: "62089"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Servant"
-      performer: "Kevin Orton"
-      person_id: "63693"
       billing: null
       start: null
       end: null
@@ -149,13 +107,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Salieri's Cook"
-      performer: "Robert Machray"
-      person_id: "94478"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Antonio Salieri"
       performer: "Rocco Sisto"
       person_id: "95228"
@@ -166,13 +117,6 @@ people:
     - character: "Count Orsini-Rosenberg"
       performer: "Terence Rigby"
       person_id: "103427"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Salieri's Valet"
-      performer: "William Ryall"
-      person_id: "111426"
       billing: null
       start: null
       end: null
@@ -969,24 +913,16 @@ No pre-Broadway engagement recorded.
 | Guiseppe Bonno | John Towey |
 | Joseph II | David McCallum |
 | Kapellmeister Bonno | John Towey |
-| Katherina Cavalieri | Kate Miller |
 | Katherina Cavalieri/Citizen of Vienna | Kate Miller |
 | Major Domo/Citizen of Vienna | John Rainer |
-| Salieri's Cook | Robert Machray |
 | Salieri's Cook/Citizen of Vienna | Robert Machray |
-| Salieri's Valet | William Ryall |
 | Salieri's Valet/Citizen of Vienna | William Ryall |
 | Servant | Brian Rardin |
-| Servant | Dan Mason |
-| Servant | Geoffrey Blaisdell |
-| Servant | Jeffrey Bean |
 | Servant | John Rainer |
-| Servant | Kevin Orton |
 | Servant/Citizen of Vienna | Dan Mason |
 | Servant/Citizen of Vienna | Geoffrey Blaisdell |
 | Servant/Citizen of Vienna | Jeffrey Bean |
 | Servant/Citizen of Vienna | Kevin Orton |
-| Teresa Salieri | Glynis Bell |
 | Teresa Salieri/Citizen of Vienna | Glynis Bell |
 | Venticello I | Charles Janasz |
 | Venticello II | Jake Broder |

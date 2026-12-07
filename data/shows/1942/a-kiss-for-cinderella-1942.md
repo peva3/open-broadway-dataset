@@ -51,13 +51,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "King"
-      performer: "Cecil Humphreys"
-      person_id: "15591"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Beauty"
       performer: "Doris Hughes"
       person_id: "24693"
@@ -68,13 +61,6 @@ people:
     - character: "Marion"
       performer: "Doris Patston"
       person_id: "24739"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dr. Bodie"
-      performer: "Edith King"
-      person_id: "27110"
       billing: null
       start: null
       end: null
@@ -114,13 +100,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Danny"
-      performer: "Glen Langan"
-      person_id: "40926"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Courtier"
       performer: "Helen Kramer"
       person_id: "45338"
@@ -131,13 +110,6 @@ people:
     - character: "Queen"
       performer: "Ivy Troutman"
       person_id: "49196"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ellen"
-      performer: "Jacqueline Gately"
-      person_id: "50953"
       billing: null
       start: null
       end: null
@@ -198,13 +170,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Prince"
-      performer: "Ralph Forbes"
-      person_id: "91061"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Courtier"
       performer: "Robert Wilson"
       person_id: "95005"
@@ -229,13 +194,6 @@ people:
     - character: "Page"
       performer: "Victor Chapin"
       person_id: "107143"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Lord Mayor"
-      performer: "Victor Morley"
-      person_id: "107212"
       billing: null
       start: null
       end: null
@@ -484,17 +442,12 @@ No pre-Broadway engagement recorded.
 | Courtier | John Taras |
 | Courtier | Lukas Hovinga |
 | Courtier | Robert Wilson |
-| Danny | Glen Langan |
 | Delphine | Elizabeth Leland |
-| Dr. Bodie | Edith King |
 | Dr. Bodie; Godmother | Edith King |
-| Ellen | Jacqueline Gately |
 | Ellen; Beauty | Jacqueline Gately |
 | Gladys | Abby Bonime |
 | Gretchin | Patsy O'Shea |
-| King | Cecil Humphreys |
 | King; Mr. Bodie | Cecil Humphreys |
-| Lord Mayor | Victor Morley |
 | Lord Mayor; Mr. Jennings | Victor Morley |
 | Lord Times | Roland Bottomley |
 | Marion | Doris Patston |
@@ -504,7 +457,6 @@ No pre-Broadway engagement recorded.
 | Page | Victor Chapin |
 | Page | Fred Hunter |
 | Policeman; Prince | Ralph Forbes |
-| Prince | Ralph Forbes |
 | Queen | Ivy Troutman |
 | Venus | Eunice Lee |
 

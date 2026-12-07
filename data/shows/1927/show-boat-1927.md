@@ -87,13 +87,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Pete"
-      performer: "Bert Chapman"
-      person_id: "9830"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Jubilee Singer"
       performer: "Bertha Des Verney"
       person_id: "9979"
@@ -444,13 +437,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Gentleman of the Ensemble"
-      performer: "Jack Wynn"
-      person_id: "50769"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Jubilee Singer"
       performer: "James A Lillard"
       person_id: "51132"
@@ -629,13 +615,6 @@ people:
     - character: "Lady of the Ensemble"
       performer: "Nellie Mayer"
       person_id: "84318"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Magnolia"
-      performer: "Norma Terris"
-      person_id: "85340"
       billing: null
       start: null
       end: null
@@ -1205,7 +1184,6 @@ No pre-Broadway engagement recorded.
 | Gentleman of the Ensemble | Dell Fradenburg |
 | Gentleman of the Ensemble | Earl Sanborn |
 | Gentleman of the Ensemble | Ed Hale |
-| Gentleman of the Ensemble | Jack Wynn |
 | Gentleman of the Ensemble | John Daly |
 | Gentleman of the Ensemble | Joseph Minitello |
 | Gentleman of the Ensemble | Pat Mann |
@@ -1283,7 +1261,6 @@ No pre-Broadway engagement recorded.
 | Lady of the Ensemble | Rose Gallagher |
 | Landlady | Annie Hart |
 | Lottie | Tana Kamp |
-| Magnolia | Norma Terris |
 | Man with guitar | Ted Daniels |
 | Mother Superior | Mildred Schewenke |
 | Mother Superior | Mildred Schwenke |
@@ -1291,7 +1268,6 @@ No pre-Broadway engagement recorded.
 | Old Lady on the Levee | Laura Clairon |
 | Old Sport; Pete | Bert Chapman |
 | Parthy Ann Hawks | Edna May Oliver |
-| Pete | Bert Chapman |
 | Queenie | Tess Gardella |
 | Queenie | Jemima |
 | Queenie | Aunt Jemima |

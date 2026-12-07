@@ -44,13 +44,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Rudy"
-      performer: "Bill Szobody"
-      person_id: "11301"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Victor (Kit Kat Boy)"
       performer: "Brian Duguay"
       person_id: "12842"
@@ -61,13 +54,6 @@ people:
     - character: "Herr Schultz"
       performer: "Bruce Katzman"
       person_id: "13195"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Rosie"
-      performer: "Christina Pawl"
-      person_id: "17870"
       billing: null
       start: null
       end: null
@@ -86,37 +72,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Herman (Kit Kat Boy)"
-      performer: "Fred Rose"
-      person_id: "36619"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Clifford Bradshaw"
       performer: "John Benjamin Hickey"
       person_id: "56887"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Frenchie (Kit Kat Girl)"
-      performer: "Joyce Chittick"
-      person_id: "60497"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Helga"
-      performer: "Kristin Olness"
-      person_id: "64165"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Texas"
-      performer: "Leenya Rideout"
-      person_id: "65778"
       billing: null
       start: null
       end: null
@@ -131,20 +89,6 @@ people:
     - character: "Fraulein Schneider"
       performer: "Mary Louise Wilson"
       person_id: "76021"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Bobby"
-      performer: "Michael O'Donnell"
-      person_id: "79020"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Fritzie"
-      performer: "Michele Pawk"
-      person_id: "79390"
       billing: null
       start: null
       end: null
@@ -3760,7 +3704,6 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| Bobby | Michael O'Donnell |
 | Bobby (Kit Kat Boy) | Michael O'Donnell |
 | Boy Soprano | Alex Bowen |
 | Clifford Bradshaw | John Benjamin Hickey |
@@ -3769,24 +3712,17 @@ No pre-Broadway engagement recorded.
 | Fraulein Kost; Fritzie (Kit Kat Girl) | Michele Pawk |
 | Fraulein Schneider | Taina Elg |
 | Fraulein Schneider | Mary Louise Wilson |
-| Frenchie (Kit Kat Girl) | Joyce Chittick |
 | Frenchie (Kit Kat Girl); Gorilla | Joyce Chittick |
-| Fritzie | Michele Pawk |
 | Hans (Kit Kat Boy); Rudy | Bill Szobody |
-| Helga | Kristin Olness |
 | Helga (Kit Kat Girl) | Kristin Olness |
-| Herman (Kit Kat Boy) | Fred Rose |
 | Herr Schultz | Bruce Katzman |
 | Herr Schultz | Ron Rifkin |
 | Lulu (Kit Kat Girl) | Erin Hill |
 | Master of Ceremonies | Alan Cumming |
 | Performer | Vance Avery |
 | Performer | Linda Romoff |
-| Rosie | Christina Pawl |
 | Rosie (Kit Kat Girl) | Christina Pawl |
-| Rudy | Bill Szobody |
 | Sally Bowles | Natasha Richardson |
-| Texas | Leenya Rideout |
 | Texas (Kit Kat Girl) | Leenya Rideout |
 | Unnamed role | Susan Egan |
 | Unnamed role | Thomas Cannizzaro |

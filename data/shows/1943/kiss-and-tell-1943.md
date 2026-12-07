@@ -135,13 +135,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Corliss Archer; Corliss Archer"
-      performer: "Betty Caulfield"
-      person_id: "10534"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Private Earheart"
       performer: "John Harvey"
       person_id: "57667"
@@ -152,13 +145,6 @@ people:
     - character: "Unnamed role"
       performer: "Royal Beal"
       person_id: "pbp-royalbeal"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Janet Archer; Janet Archer"
-      performer: "Jessie Royce Landis"
-      person_id: "55297"
       billing: null
       start: null
       end: null
@@ -398,12 +384,10 @@ No pre-Broadway engagement recorded.
 | Bill Franklin | Calvin Thomas |
 | Corliss Archer | Betty Caulfield |
 | Corliss Archer | Joan Caulfield |
-| Corliss Archer; Corliss Archer | Betty Caulfield |
 | Dexter Franklin | Robert White |
 | Dorothy Pringle | Lulu Mae Hubbard |
 | Harry Archer | Robert Keith |
 | Janet Archer | Jessie Royce Landis |
-| Janet Archer; Janet Archer | Jessie Royce Landis |
 | Lieut. Lenny Archer | Richard Widmark |
 | Louise | Frances Bavier |
 | Mary Franklin | Paula Trueman |

@@ -37,13 +37,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Unnamed role"
-      performer: "Eboni Flowers"
-      person_id: "26510"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Suzanne"
       performer: "Jessica Hecht"
       person_id: "55166"
@@ -519,7 +512,6 @@ No pre-Broadway engagement recorded.
 | Meiko | Chelsea Yakura-Kurtz |
 | Suzanne | Jessica Hecht |
 | Unnamed role | Teresa Avia Lim |
-| Unnamed role | Eboni Flowers |
 | Winter | Eboni Flowers |
 
 Roles are alphabetical; the source does not preserve billing order.

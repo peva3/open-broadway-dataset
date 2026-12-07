@@ -44,13 +44,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Phantom Husband"
-      performer: "Frank Peters"
-      person_id: "35852"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Crook"
       performer: "James S Barrett"
       person_id: "52113"
@@ -241,7 +234,6 @@ No pre-Broadway engagement recorded.
 | Darkey's Wife | Abbie Mitchell Cook |
 | Girl | Marguerite Churchill |
 | Old Man; Phantom Husband | Frank Peters |
-| Phantom Husband | Frank Peters |
 | Phantom Wife | Alden Gay |
 | Pirate Lover | John See |
 | Policeman | Leslie Cooley |

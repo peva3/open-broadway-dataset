@@ -121,13 +121,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Unnamed role"
-      performer: "Roderick Hill"
-      person_id: "95285"
-      billing: null
-      start: null
-      end: null
-      note: null
   understudies:
     - character: "Ben Butley"
       performer: "John Leonard Thompson"
@@ -658,7 +651,6 @@ No pre-Broadway engagement recorded.
 | Student | Chad Hoeppner |
 | Student | Marguerite Stimpson |
 | Unnamed role | James McMenamin |
-| Unnamed role | Roderick Hill |
 
 Roles are alphabetical; the source does not preserve billing order.
 

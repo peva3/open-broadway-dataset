@@ -30,34 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Performer"
-      performer: "Harry Frazier"
-      person_id: "43974"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Paul Shenar"
-      person_id: "87980"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Philip Kerr"
-      person_id: "89758"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Ray Reinhardt"
-      person_id: "91604"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Monk"
       performer: "Martin Berman"
       person_id: "pbp-martinberman"
@@ -284,10 +256,6 @@ No pre-Broadway engagement recorded.
 | Miss Alice | DeAnn Mears |
 | Monk | Robert Simpson |
 | Monk | Martin Berman |
-| Performer | Harry Frazier |
-| Performer | Paul Shenar |
-| Performer | Philip Kerr |
-| Performer | Ray Reinhardt |
 
 Roles are alphabetical; the source does not preserve billing order.
 

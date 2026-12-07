@@ -268,13 +268,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Orestes' Attendant"
-      performer: "Robert Stewart"
-      person_id: "94849"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble"
       performer: "Sidney Bryson"
       person_id: "100073"
@@ -528,7 +521,6 @@ No pre-Broadway engagement recorded.
 | Nephis | Elizabeth Young |
 | Nerissa | Carla Ogle |
 | Orestes | Eric Wollencott |
-| Orestes' Attendant | Robert Stewart |
 | Orestes' Attendant; Ensemble | Robert Stewart |
 | Orestes, as a child | Howard Sherman |
 | Phaon | Cornel Wilde |

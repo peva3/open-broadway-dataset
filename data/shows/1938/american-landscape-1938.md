@@ -177,13 +177,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "William Fiske; William Fiske"
-      performer: "Howard Miller"
-      person_id: "47488"
-      billing: null
-      start: null
-      end: null
-      note: null
   understudies: []
   swings: []
   standbys: []
@@ -334,7 +327,6 @@ No pre-Broadway engagement recorded.
 | Paul Kutno | Jules Bennett |
 | Reverend Jasper Washington | Emory Richardson |
 | William Fiske | Howard Miller |
-| William Fiske; William Fiske | Howard Miller |
 
 Roles are alphabetical; the source does not preserve billing order.
 

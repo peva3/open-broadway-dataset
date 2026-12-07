@@ -31,29 +31,8 @@ venues:
 people:
   cast:
     - character: "Performer"
-      performer: "David Huddleston"
-      person_id: "21864"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Hugh Marlowe"
-      person_id: "47704"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
       performer: "\"i\" John Heffernan"
       person_id: "57688"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Tracy Brooks Swope"
-      person_id: "106063"
       billing: null
       start: null
       end: null
@@ -300,9 +279,6 @@ No pre-Broadway engagement recorded.
 | Emily Wendridge | Lara Parker |
 | John Rocky Park | John Heffernan |
 | Lehi Hardiman | Jon Richards |
-| Performer | Tracy Brooks Swope |
-| Performer | David Huddleston |
-| Performer | Hugh Marlowe |
 | Performer | "i" John Heffernan |
 | Ruel | Sean Simpson |
 | Sarah Hardiman | Martha Greenhouse |

@@ -52,20 +52,6 @@ people:
       end: null
       note: null
     - character: "Hjalmar Ekdal"
-      performer: "Dan Bly"
-      person_id: "20601"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Dee Victor"
-      person_id: "22779"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Hjalmar Ekdal"
       performer: "Donald Moffat"
       person_id: "24336"
       billing: null
@@ -75,34 +61,6 @@ people:
     - character: "Gregers Werle"
       performer: "Ellis Rabb"
       person_id: "30110"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Esther Benson"
-      person_id: "31832"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Molvik"
-      performer: "George Pentecost"
-      person_id: "39236"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Gregers Werle"
-      performer: "Gordon Gould"
-      person_id: "41282"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Chamberlain Balle"
-      performer: "James Greene"
-      person_id: "51580"
       billing: null
       start: null
       end: null
@@ -121,37 +79,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Chamberlain Kasperson"
-      performer: "Joel Stuart"
-      person_id: "56621"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Lt. Ekdal"
-      performer: "Joseph Bird"
-      person_id: "59426"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Chamberlain Balle"
-      performer: "Keene Curtis"
-      person_id: "62943"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Gentleman"
       performer: "Michael Alan MacDonald"
       person_id: "78408"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Graaberg"
-      performer: "Nicholas Martin"
-      person_id: "84592"
       billing: null
       start: null
       end: null
@@ -180,13 +110,6 @@ people:
     - character: "Gina"
       performer: "Rosemary Harris"
       person_id: "96280"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Jensen"
-      performer: "Stephen Peters"
-      person_id: "101367"
       billing: null
       start: null
       end: null
@@ -226,23 +149,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Hedvig [Alternate]"
-      performer: "Patricia Conolly"
-      person_id: "86953"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Chamberlain Balle [Alternate]; Molvik [Alternate]"
       performer: "Keene Curtis"
       person_id: "62943"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Lt. Ekdal [Alternate]"
-      performer: "Will Geer"
-      person_id: "109957"
       billing: null
       start: null
       end: null
@@ -257,20 +166,6 @@ people:
     - character: "Chamberlain Balle [Alternate]; Chamberlain Kasperson [Alternate]; Gentleman; Molvik [Alternate]; Petterson [Alternate]; Relling [Alternate]"
       performer: "James Greene"
       person_id: "51580"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Gina [Alternate]"
-      performer: "Rosemary Harris"
-      person_id: "96280"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Gentleman [Alternate]"
-      performer: "Michael Alan MacDonald"
-      person_id: "78408"
       billing: null
       start: null
       end: null
@@ -292,13 +187,6 @@ people:
     - character: "Gentleman; Graaberg [Alternate]; Jensen [Alternate]"
       performer: "Stephen Peters"
       person_id: "101367"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Gregers Werle [Alternate]"
-      performer: "Ellis Rabb"
-      person_id: "30110"
       billing: null
       start: null
       end: null
@@ -509,46 +397,30 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| Chamberlain Balle | James Greene |
-| Chamberlain Balle | Keene Curtis |
 | Chamberlain Balle [Alternate]; Chamberlain Kasperson [Alternate]; Gentleman; Molvik [Alternate]; Petterson [Alternate]; Relling [Alternate] | James Greene |
 | Chamberlain Balle [Alternate]; Molvik [Alternate] | Keene Curtis |
 | Chamberlain Balle; Molvik [Alternate] | George Pentecost |
-| Chamberlain Kasperson | Joel Stuart |
 | Chamberlain Kasperson [Alternate]; Graaberg; Jensen [Alternate] | Joel Stuart |
 | Chamberlain Kasperson; Graaberg [Alternate]; Hjalmar Ekdal [Alternate] | Dan Bly |
 | Gentleman | Alan Fudge |
 | Gentleman | Michael Alan MacDonald |
 | Gentleman | Nikos Kafkalis |
-| Gentleman [Alternate] | Michael Alan MacDonald |
 | Gentleman; Graaberg [Alternate]; Jensen [Alternate] | Stephen Peters |
 | Gina | Betty Miller |
 | Gina | Rosemary Harris |
-| Gina [Alternate] | Rosemary Harris |
-| Graaberg | Nicholas Martin |
 | Graaberg [Alternate]; Molvik | Nicholas Martin |
 | Gregers Werle | Clayton Corzatte |
 | Gregers Werle | Ellis Rabb |
-| Gregers Werle | Gordon Gould |
-| Gregers Werle [Alternate] | Ellis Rabb |
 | Gregers Werle [Alternate]; Petterson; Werle [Alternate] | Gordon Gould |
 | Hedvig | Jennifer Harmon |
 | Hedvig | Patricia Conolly |
-| Hedvig [Alternate] | Patricia Conolly |
-| Hjalmar Ekdal | Dan Bly |
 | Hjalmar Ekdal | Donald Moffat |
-| Jensen | Stephen Peters |
 | Jensen | James Storm |
 | Lt. Ekdal | Sydney Walker |
 | Lt. Ekdal | Will Geer |
-| Lt. Ekdal | Joseph Bird |
-| Lt. Ekdal [Alternate] | Will Geer |
 | Lt. Ekdal [Alternate]; Relling | Joseph Bird |
-| Molvik | George Pentecost |
 | Mrs. Sörby | Esther Benson |
 | Mrs. Sörby [Alternate] | Dee Victor |
-| Unnamed role | Dee Victor |
-| Unnamed role | Esther Benson |
 | Werle | Richard Woods |
 
 Roles are alphabetical; the source does not preserve billing order.

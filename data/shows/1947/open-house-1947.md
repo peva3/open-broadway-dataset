@@ -30,69 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Performer"
-      performer: "Ann Dere"
-      person_id: "5245"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Augusta Roeland"
-      person_id: "7704"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Curtis Cooksey"
-      person_id: "20129"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Del Hughes"
-      person_id: "22821"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Dulcie Cooper"
-      person_id: "25914"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Harold Grau"
-      person_id: "43292"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Mary Boland"
-      person_id: "75608"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Steven Gethers"
-      person_id: "101650"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Will Kuluva"
-      person_id: "109994"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Policeman"
       performer: "Dennis Bohan"
       person_id: "23004"
@@ -385,15 +322,6 @@ No pre-Broadway engagement recorded.
 | Mrs. Barrett | Mary Boland |
 | Mrs. Corey | Ann Dere |
 | Olivia Corey | Augusta Roeland |
-| Performer | Steven Gethers |
-| Performer | Will Kuluva |
-| Performer | Curtis Cooksey |
-| Performer | Del Hughes |
-| Performer | Dulcie Cooper |
-| Performer | Harold Grau |
-| Performer | Ann Dere |
-| Performer | Mary Boland |
-| Performer | Augusta Roeland |
 | Photographer | Forrest Taylor |
 | Policeman | Dennis Bohan |
 | Uncle Watterson | Curtis Cooksey |

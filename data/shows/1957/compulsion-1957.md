@@ -44,13 +44,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Charles Kessler"
-      performer: "Ben Astar"
-      person_id: "9132"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Oliver Steger"
       performer: "Ben Yaffee"
       person_id: "9344"
@@ -65,13 +58,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Judd Steiner (today)"
-      performer: "Chris Gampel"
-      person_id: "17705"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Milt Lewis"
       performer: "D J Sullivan"
       person_id: "20341"
@@ -82,13 +68,6 @@ people:
     - character: "Judd Steiner (1924)"
       performer: "Dean Stockwell"
       person_id: "22594"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Aunt Bertha"
-      performer: "Dorothy Raymond"
-      person_id: "25349"
       billing: null
       start: null
       end: null
@@ -110,13 +89,6 @@ people:
     - character: "McNamara"
       performer: "Elliot Sullivan"
       person_id: "30065"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Sid Silver (today)"
-      performer: "Gerald Gordon"
-      person_id: "39880"
       billing: null
       start: null
       end: null
@@ -156,20 +128,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Dr. Vincenti"
-      performer: "James Greene"
-      person_id: "51580"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Lyman"
-      performer: "James Ray"
-      person_id: "52071"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Mrs. Straus"
       performer: "Joan Croydon"
       person_id: "55876"
@@ -180,13 +138,6 @@ people:
     - character: "Mike Prager"
       performer: "John Marley"
       person_id: "58062"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "A Prison Guard"
-      performer: "Joseph Beruh"
-      person_id: "59423"
       billing: null
       start: null
       end: null
@@ -205,13 +156,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "A Bartender"
-      performer: "Mark Gordon"
-      person_id: "74640"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Peg Sweet"
       performer: "Maybelle Wright"
       person_id: "77844"
@@ -219,23 +163,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Jonathan Wilk"
-      performer: "Michael Constantine"
-      person_id: "78548"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "First Girl"
       performer: "Muriel Higgins"
       person_id: "82943"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "A Girl on the Telephone"
-      performer: "Patricia Roe"
-      person_id: "87104"
       billing: null
       start: null
       end: null
@@ -641,23 +571,17 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| A Bartender | Mark Gordon |
 | A Bartender; Prison Guard | Mark Gordon |
 | A Drugstore Clerk; A Prison Guard; A Waiter; Danny Mines | Joseph Beruh |
-| A Girl on the Telephone | Patricia Roe |
 | A Girl on the Telephone; Second Girl | Patricia Roe |
 | A Medium; Aunt Bertha | Dorothy Raymond |
-| A Prison Guard | Joseph Beruh |
 | Al; Jonathan Wilk | Michael Constantine |
 | Artie Straus | Roddy McDowall |
-| Aunt Bertha | Dorothy Raymond |
 | Billy Straus | Luchino Solito de Solis |
-| Charles Kessler | Ben Astar |
 | Charles Kessler; Dr. Allman | Ben Astar |
 | Dr. Ball | Michael Gough |
 | Dr. McNarry | Lloyd Gough |
 | Dr. Stauffer | Reynolds Evans |
-| Dr. Vincenti | James Greene |
 | Dr. Vincenti; Mr. Farmer | James Greene |
 | Elsie Kessler | Gina Petrushka |
 | Emil; Judd Steiner (today) | Chris Gampel |
@@ -666,12 +590,9 @@ No pre-Broadway engagement recorded.
 | Fourth Girl | Suzanne Pleshette |
 | Horn | Howard Da Silva |
 | James Straus | Earl Hammond |
-| Jonathan Wilk | Michael Constantine |
 | Judah Steiner, Jr. | Bernard Lenrow |
 | Judd Steiner (1924) | Dean Stockwell |
-| Judd Steiner (today) | Chris Gampel |
 | Judge Matthewson | Edward Cullen |
-| Lyman | James Ray |
 | Lyman; Raphael Goetz | James Ray |
 | Max Steiner | Stefan Gierasch |
 | McNamara | Elliot Sullivan |
@@ -685,7 +606,6 @@ No pre-Broadway engagement recorded.
 | Ruth Goldenberg | Ina Balin |
 | Sandra Mannheimer | Helen Baron |
 | Sid Silver (1924); Sid Silver (today) | Gerald Gordon |
-| Sid Silver (today) | Gerald Gordon |
 | Swasey | Ted Gunther |
 | Third Girl | Barbara Miners |
 | Tom Daly | James Bender |

@@ -45,13 +45,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble"
-      performer: "Ashley Yeater"
-      person_id: "7496"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Sally Durant Plummer"
       performer: "Bernadette Peters"
       person_id: "9560"
@@ -87,23 +80,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble"
-      performer: "Clifton Samuels"
-      person_id: "19134"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Dee Dee West"
       performer: "Colleen Fitzpatrick"
       person_id: "19355"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Danielle Jordan"
-      person_id: "21125"
       billing: null
       start: null
       end: null
@@ -143,13 +122,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble"
-      performer: "Erin N Moore"
-      person_id: "31385"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Sandra Crane"
       performer: "Florence Lacey"
       person_id: "34118"
@@ -179,13 +151,6 @@ people:
       end: null
       note: null
     - character: "Ensemble"
-      performer: "Jenifer Foote"
-      person_id: "54407"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
       performer: "\"iii\" John Carroll"
       person_id: "57090"
       billing: null
@@ -195,13 +160,6 @@ people:
     - character: "Ensemble"
       performer: "Joseph Kolinski"
       person_id: "59737"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Kiira Schmidt"
-      person_id: "63764"
       billing: null
       start: null
       end: null
@@ -216,20 +174,6 @@ people:
     - character: "Ensemble"
       performer: "Lawrence Alexander"
       person_id: "65243"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Leah Horowitz"
-      person_id: "65497"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Leslie Donna Flesner"
-      person_id: "66677"
       billing: null
       start: null
       end: null
@@ -272,13 +216,6 @@ people:
     - character: "Young Ben"
       performer: "Nick Verina"
       person_id: "84724"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Pamela Otterson"
-      person_id: "86665"
       billing: null
       start: null
       end: null
@@ -328,13 +265,6 @@ people:
     - character: "Unnamed role"
       performer: "Colleen Fitzpatrick"
       person_id: "19355"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Florence Lacey"
-      person_id: "34118"
       billing: null
       start: null
       end: null
@@ -1675,22 +1605,13 @@ No pre-Broadway engagement recorded.
 | Ensemble | Brandon Bieber |
 | Ensemble | Brian Shepard |
 | Ensemble | Brittany Marcin |
-| Ensemble | Clifton Samuels |
-| Ensemble | Danielle Jordan |
-| Ensemble | Erin N Moore |
 | Ensemble | Amanda Kloots Larsen |
 | Ensemble | Amos Wolff |
-| Ensemble | Jenifer Foote |
 | Ensemble | John Carroll |
 | Ensemble | "iii" John Carroll |
 | Ensemble | Joseph Kolinski |
-| Ensemble | Kiira Schmidt |
 | Ensemble | Lawrence Alexander |
-| Ensemble | Leah Horowitz |
-| Ensemble | Leslie Donna Flesner |
-| Ensemble | Ashley Yeater |
 | Ensemble | Mathew de Guzman |
-| Ensemble | Pamela Otterson |
 | Ensemble | Sara Edwards |
 | Ensemble; Kevin | Clifton Samuels |
 | Ensemble; Young Carlotta | Pamela Otterson |
@@ -1711,7 +1632,6 @@ No pre-Broadway engagement recorded.
 | Stella Deems | Edrie Means |
 | Theodore Whitman | Don Correia |
 | Unnamed role | Colleen Fitzpatrick |
-| Unnamed role | Florence Lacey |
 | Unnamed role | Jessica Sheridan |
 | Young Ben | Nick Verina |
 | Young Buddy | Christian Delcroix |

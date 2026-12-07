@@ -38,13 +38,6 @@ people:
       end: null
       note: null
     - character: "People of the Town"
-      performer: "Alice Donaldson"
-      person_id: "3226"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "People of the Town"
       performer: "Alida Stanley"
       person_id: "3548"
       billing: null
@@ -61,13 +54,6 @@ people:
     - character: "People of the Town"
       performer: "Ann Weston"
       person_id: "5460"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "People of the Town"
-      performer: "Arthur Allen"
-      person_id: "6818"
       billing: null
       start: null
       end: null
@@ -96,13 +82,6 @@ people:
     - character: "Si Crowell"
       performer: "Billy Redfield"
       person_id: "11606"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Woman in the Balcony"
-      performer: "Carrie Weller"
-      person_id: "15147"
       billing: null
       start: null
       end: null
@@ -352,13 +331,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Man in The Auditorium"
-      performer: "Walter O Hill"
-      person_id: "109235"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "People of the Town"
       performer: "Willard Cary"
       person_id: "110082"
@@ -369,13 +341,6 @@ people:
     - character: "Assistant Stage Manager"
       performer: "William Roehrick"
       person_id: "111407"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Baseball Player"
-      performer: "William Roerick"
-      person_id: "111408"
       billing: null
       start: null
       end: null
@@ -704,7 +669,6 @@ No pre-Broadway engagement recorded.
 | Assistant Stage Manager | William Roehrick |
 | Assistant Stage Manager; Baseball Player | William Roerick |
 | Baseball Player | Thomas Coley |
-| Baseball Player | William Roerick |
 | Baseball Player | Alfred Ryder |
 | Constable Warren | E Irving Lock |
 | Constable Warren | E. Irving Locke |
@@ -716,7 +680,6 @@ No pre-Broadway engagement recorded.
 | Joe Crowell | Raymond Roe |
 | Joe Stoddard | William Wadsworth |
 | Lady in the Box | Aline McDermott |
-| Man in The Auditorium | Walter O Hill |
 | Man in The Auditorium; People of the Town | Walter O Hill |
 | Mr. Webb | Thomas W Ross |
 | Mrs. Gibbs | Evelyn Varden |
@@ -732,7 +695,6 @@ No pre-Broadway engagement recorded.
 | People of the Town | Dorothy E Ryan |
 | People of the Town | Dorothy Ryan |
 | People of the Town | Emily Boileau |
-| People of the Town | Alice Donaldson |
 | People of the Town | Alida Stanley |
 | People of the Town | Frank Howell |
 | People of the Town | James Malaidy |
@@ -741,7 +703,6 @@ No pre-Broadway engagement recorded.
 | People of the Town | John Irving Finn |
 | People of the Town | Katharine Raht |
 | People of the Town | Leon Rose |
-| People of the Town | Arthur Allen |
 | People of the Town | Lyn Swann |
 | People of the Town | Mary Elizabeth Forbes |
 | People of the Town | Max Beck |
@@ -761,7 +722,6 @@ No pre-Broadway engagement recorded.
 | Stage Manager | Frank Craven |
 | Unnamed role | Thornton Wilder |
 | Wally Webb | Charles Wiley Jr. |
-| Woman in the Balcony | Carrie Weller |
 
 Roles are alphabetical; the source does not preserve billing order.
 

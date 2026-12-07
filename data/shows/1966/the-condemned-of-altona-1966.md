@@ -30,62 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Performer"
-      performer: "Carolyn Coates"
-      person_id: "14994"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Edward Winter"
-      person_id: "28393"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "George Coulouris"
-      person_id: "38546"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "James Dukas"
-      person_id: "51430"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Louis Zorich"
-      person_id: "69312"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Priscilla Pointer"
-      person_id: "90438"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Robert Haswell"
-      person_id: "94227"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Tom Rosqui"
-      person_id: "105591"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Johanna"
       performer: "Carolyn Coates"
       person_id: "14994"
@@ -391,14 +335,6 @@ No pre-Broadway engagement recorded.
 | Johanna | Carolyn Coates |
 | Klages | David Sullivan |
 | Leni | Priscilla Pointer |
-| Performer | Tom Rosqui |
-| Performer | Carolyn Coates |
-| Performer | Edward Winter |
-| Performer | George Coulouris |
-| Performer | James Dukas |
-| Performer | Louis Zorich |
-| Performer | Priscilla Pointer |
-| Performer | Robert Haswell |
 | The Father | George Coulouris |
 | The S.S. | James Dukas |
 | Werner | Edward Winter |

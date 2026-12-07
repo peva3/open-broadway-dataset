@@ -52,29 +52,8 @@ people:
       end: null
       note: null
     - character: "Performer"
-      performer: "Jessica Walter"
-      person_id: "55211"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
       performer: "John D Irving"
       person_id: "57210"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Robert Milli"
-      person_id: "94547"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Robin Bailey"
-      person_id: "95115"
       billing: null
       start: null
       end: null
@@ -332,11 +311,8 @@ No pre-Broadway engagement recorded.
 | Palmer Anderson | Paul Eddington |
 | Performer | Christine Pickles |
 | Performer | Angela Wood |
-| Performer | Jessica Walter |
 | Performer | John D Irving |
 | Performer | Barbara Caruso |
-| Performer | Robert Milli |
-| Performer | Robin Bailey |
 | Rosemary | Christina Pickles |
 
 Roles are alphabetical; the source does not preserve billing order.

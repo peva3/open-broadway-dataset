@@ -72,13 +72,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Queen Iduna"
-      performer: "Ann Sanders"
-      person_id: "5409"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble"
       performer: "Ashley Blanchet"
       person_id: "7469"
@@ -138,20 +131,6 @@ people:
     - character: "Olaf"
       performer: "Greg Hildreth"
       person_id: "41885"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Jacob Smith"
-      person_id: "50903"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "King Agnarr"
-      performer: "James Brown III"
-      person_id: "51260"
       billing: null
       start: null
       end: null
@@ -233,13 +212,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble"
-      performer: "Olivia Phillip"
-      person_id: "86021"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Anna"
       performer: "Patti Murin"
       person_id: "87358"
@@ -292,13 +264,6 @@ people:
     - character: "Performer"
       performer: "Travis Patton"
       person_id: "106106"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Wendi Bergamini"
-      person_id: "109679"
       billing: null
       start: null
       end: null
@@ -402,13 +367,6 @@ people:
       end: null
       note: null
     - character: "Unnamed role"
-      performer: "Adam Jepsen"
-      person_id: "793"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
       performer: "Charlie Tassone"
       person_id: "pbp-charlietassone"
       billing: null
@@ -467,20 +425,6 @@ people:
     - character: "Unnamed role"
       performer: "Jenna Weir"
       person_id: "pbp-jennaweir"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Sven [at certain performances]"
-      performer: "Adam Jepsen"
-      person_id: "793"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Andrew Pirozzi"
-      person_id: "4774"
       billing: null
       start: null
       end: null
@@ -2389,11 +2333,9 @@ No pre-Broadway engagement recorded.
 | Elsa | Alyssa Fox |
 | Ensemble | Synthia Link |
 | Ensemble | Tracee Beazer |
-| Ensemble | Wendi Bergamini |
 | Ensemble | Zach Hess |
 | Ensemble | Claire Camp |
 | Ensemble | Donald Jones Jr. |
-| Ensemble | Jacob Smith |
 | Ensemble | Jeremy Davis |
 | Ensemble | Kali Grinder |
 | Ensemble | Lauren Nicole Chapman |
@@ -2403,12 +2345,10 @@ No pre-Broadway engagement recorded.
 | Ensemble | Nicholas Ward |
 | Ensemble | Nina Lafarga |
 | Ensemble | Noah J Ricketts |
-| Ensemble | Olivia Phillip |
 | Ensemble | Ross Lekites |
 | Ensemble | Kali May Grinder |
 | Hans | John Riddle |
 | Head Handmaiden; Ensemble | Wendi Bergamini |
-| King Agnarr | James Brown III |
 | King Agnarr; Ensemble | James Brown III |
 | Kristoff | Jelani Alladin |
 | Oaken | Kevin Del+Aguila |
@@ -2419,19 +2359,15 @@ No pre-Broadway engagement recorded.
 | Performer | Alicia Albright |
 | Performer | Jeff Pew |
 | Performer | Ashley Elizabeth Hale |
-| Queen Iduna | Ann Sanders |
 | Queen Iduna; Ensemble | Ann Sanders |
 | Sven | Andrew Pirozzi |
 | Sven | Adam Jepsen |
-| Sven [at certain performances] | Adam Jepsen |
 | Unnamed role | Zach Hess |
 | Unnamed role | Ciara Renee |
 | Unnamed role | Donald Jones Jr. |
-| Unnamed role | Andrew Pirozzi |
 | Unnamed role | Jeremy Davis |
 | Unnamed role | Joe Carroll |
 | Unnamed role | Austin Lesch |
-| Unnamed role | Adam Jepsen |
 | Unnamed role | Noah J Ricketts |
 | Unnamed role | Ryann Redmond |
 | Unnamed role | Anna Rae Haller |

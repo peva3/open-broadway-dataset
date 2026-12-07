@@ -38,20 +38,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Singer"
-      performer: "Bill McGraw"
-      person_id: "11207"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Milly"
-      performer: "Elaine Stritch"
-      person_id: "28929"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Performer"
       performer: "Eugenie Baird"
       person_id: "32492"
@@ -59,44 +45,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ruth"
-      performer: "Grace Hartman"
-      person_id: "41549"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Singer"
-      performer: "Hank Ladd"
-      person_id: "43051"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Gone Cat"
       performer: "Janet Gaylord"
       person_id: "52866"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Charlie"
-      performer: "Johnny Barnes"
-      person_id: "58905"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Nadine Gae"
-      person_id: "83304"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Horace"
-      performer: "Paul Hartman"
-      person_id: "87675"
       billing: null
       start: null
       end: null
@@ -111,13 +62,6 @@ people:
     - character: "Lt. Jackson"
       performer: "\"ii\" Robert Stanton"
       person_id: "94837"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Gone Cat"
-      performer: "Viola Roache"
-      person_id: "107596"
       billing: null
       start: null
       end: null
@@ -672,30 +616,22 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | 'Breezy' Singer | Patricia Jones |
 | 'Holler Blue Murder' Singer | Eileen Barton |
-| Charlie | Johnny Barnes |
 | Charlie; Dancer; The Kid; Waiter | Johnny Barnes |
 | Dancer | Peter Hamilton |
 | Dancer; Florence | Nadine Gae |
 | Dr. Hutchinson, W.T.; George; Horace; Mr. Blodgett; The Stranger | Paul Hartman |
-| Gone Cat | Viola Roache |
 | Gone Cat | Alan Green |
 | Gone Cat | Janet Gaylord |
 | Gone Cat; Mrs. Schultz; Mrs. Tidworth | Viola Roache |
 | Headwaiter; Joe; Singer | Bill McGraw |
-| Horace | Paul Hartman |
 | Ingabord; Little Nettie; Lula Belle; Milly; Singer | Elaine Stritch |
 | Lefty; Lt. Jackson; Mr. Tidworth, III; Wilford | Robert Stanton |
 | Lt. Jackson | "ii" Robert Stanton |
-| Milly | Elaine Stritch |
 | Mrs. Blodgett; Mrs. Hutchinson; Nettie; Ruth | Grace Hartman |
 | Performer | Eugenie Baird |
-| Performer | Nadine Gae |
 | Performer | Peter Hamilton |
 | Performer; Singer; The Killer | Hank Ladd |
-| Ruth | Grace Hartman |
-| Singer | Bill McGraw |
 | Singer | Eugenie Baird |
-| Singer | Hank Ladd |
 | Unnamed role | Dulcie Cooper |
 | Unnamed role | Robert Pagent |
 | Unnamed role | Larry Semon |

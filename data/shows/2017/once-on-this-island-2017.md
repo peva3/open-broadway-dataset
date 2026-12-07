@@ -37,13 +37,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Andrea"
-      performer: "Alysha Deslorieux"
-      person_id: "4148"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Storyteller"
       performer: "Aurelia Williams"
       person_id: "7763"
@@ -58,30 +51,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Storyteller"
-      performer: "Darlesia Cearcy"
-      person_id: "21302"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Armand"
-      performer: "David Jennings"
-      person_id: "21888"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Little Girl"
       performer: "Emerson Davis"
       person_id: "30555"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Storyteller"
-      performer: "Grasan Kingsberry"
-      person_id: "41843"
       billing: null
       start: null
       end: null
@@ -150,13 +122,6 @@ people:
       end: null
       note: null
     - character: "Storyteller"
-      performer: "Rodrick Covington"
-      person_id: "95328"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Storyteller"
       performer: "T+Oliver Reid"
       person_id: "102823"
       billing: null
@@ -171,22 +136,8 @@ people:
       end: null
       note: null
     - character: "Unnamed role"
-      performer: "Loren Lott"
-      person_id: "68542"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
       performer: "Tamyra Gray"
       person_id: "pbp-tamyragray"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Rodrick Covington"
-      person_id: "95328"
       billing: null
       start: null
       end: null
@@ -201,20 +152,6 @@ people:
     - character: "Unnamed role"
       performer: "Michelle Williams"
       person_id: "79455"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Cassondra James"
-      person_id: "15285"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Darlesia Cearcy"
-      person_id: "21302"
       billing: null
       start: null
       end: null
@@ -1766,9 +1703,7 @@ No pre-Broadway engagement recorded.
 | "Beauxhommes" Narrator; Storyteller | Darlesia Cearcy |
 | "Beauxhommes" Narrator; Storyteller | Rodrick Covington |
 | Agwe | Quentin Earl Darrington |
-| Andrea | Alysha Deslorieux |
 | Andrea; Storyteller | Alysha Deslorieux |
-| Armand | David Jennings |
 | Armand; Storyteller | David Jennings |
 | Asaka | Alex Newell |
 | Beauxhomme; Storyteller | Grasan Kingsberry |
@@ -1781,19 +1716,12 @@ No pre-Broadway engagement recorded.
 | Storyteller | T+Oliver Reid |
 | Storyteller | Tyler Hardwick |
 | Storyteller | Cassondra James |
-| Storyteller | Darlesia Cearcy |
-| Storyteller | Grasan Kingsberry |
 | Storyteller | Loren Lott |
 | Storyteller | Aurelia Williams |
-| Storyteller | Rodrick Covington |
 | Ti Moune | Hailey Kilgore |
 | Tonton Julian | Phillip Boykin |
-| Unnamed role | Cassondra James |
-| Unnamed role | Darlesia Cearcy |
-| Unnamed role | Loren Lott |
 | Unnamed role | Michelle Williams |
 | Unnamed role | Norm Lewis |
-| Unnamed role | Rodrick Covington |
 | Unnamed role | Boise Holmes |
 | Unnamed role | Tamyra Gray |
 

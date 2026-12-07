@@ -65,13 +65,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "A Voice"
-      performer: "George Hoag"
-      person_id: "38895"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Mae Jennings"
       performer: "Geraldine Wall"
       person_id: "40018"
@@ -279,7 +272,6 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | A Stage Hand | Vincent Mallory |
-| A Voice | George Hoag |
 | A Voice; Tobin | George Hoag |
 | An Extra | Brewster Board |
 | Bernie | John Rynne |

@@ -128,13 +128,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Dancer"
-      performer: "Jack Purcell"
-      person_id: "50575"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Singer"
       performer: "James Schlader"
       person_id: "52135"
@@ -236,13 +229,6 @@ people:
     - character: "Singer"
       performer: "Peggy Kinard"
       person_id: "88604"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Singer"
-      performer: "Rene Miville"
-      person_id: "92158"
       billing: null
       start: null
       end: null
@@ -597,7 +583,6 @@ No pre-Broadway engagement recorded.
 | Dancer | Diane Consoer |
 | Dancer | Fred Zoeter |
 | Dancer | Alton Ruff |
-| Dancer | Jack Purcell |
 | Dancer | Jeanna Belkin |
 | Dancer | Lois Bewley |
 | Dancer | Nancy Hackenberg |
@@ -627,7 +612,6 @@ No pre-Broadway engagement recorded.
 | Singer | Paul Brown |
 | Singer | "i" Paul Brown |
 | Singer | Peggy Kinard |
-| Singer | Rene Miville |
 | Singer | Robert Price |
 | Singer; Waiter | Rene Miville |
 | Willie | Fred Lightner |

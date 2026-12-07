@@ -66,13 +66,6 @@ people:
       end: null
       note: null
     - character: "Ensemble"
-      performer: "Frank Duncan"
-      person_id: "35404"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
       performer: "George Cooper"
       person_id: "38541"
       billing: null
@@ -100,30 +93,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Francis"
-      performer: "John Garley"
-      person_id: "57527"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble"
       performer: "John Reilly"
       person_id: "58423"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Servant to Hotspur"
-      performer: "Joseph James"
-      person_id: "59694"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Earl of Warwick"
-      performer: "Kenneth Edwards"
-      person_id: "63332"
       billing: null
       start: null
       end: null
@@ -208,13 +180,6 @@ people:
     - character: "Poins"
       performer: "Sidney Tafler"
       person_id: "100184"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Archibald"
-      performer: "William Monk"
-      person_id: "111194"
       billing: null
       start: null
       end: null
@@ -436,23 +401,19 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | A Traveler; Ensemble; Sir Richard Vernon | Frank Duncan |
 | Another Traveler | William Squire |
-| Archibald | William Monk |
 | Archibald; Sheriff | William Monk |
 | Bardolph | Michael Raghan |
 | Earl of Northumberland | Miles Malleson |
-| Earl of Warwick | Kenneth Edwards |
 | Earl of Warwick; Vitntner of the Boar's Head | Kenneth Edwards |
 | Earl of Westmoreland | Peter Copley |
 | Earl of Worcester | George Relph |
 | Ensemble | Carl James |
-| Ensemble | Frank Duncan |
 | Ensemble | George Cooper |
 | Ensemble | John Reilly |
 | Ensemble | Lawrence Carr |
 | Ensemble | Sandy Roe |
 | Ensemble; Francis | John Garley |
 | Ensemble; Servant to Hotspur | Joseph James |
-| Francis | John Garley |
 | Henry Percy | Laurence Olivier |
 | Henry, Prince of Wales | Michael Warre |
 | John of Lancaster | Robin Lloyd |
@@ -464,7 +425,6 @@ No pre-Broadway engagement recorded.
 | Owen Glendower | Harry Andrews |
 | Peto | George Rose |
 | Poins | Sidney Tafler |
-| Servant to Hotspur | Joseph James |
 | Sir John Falstaff | Ralph Richardson |
 | Sir Walter Blunt | Cecil Winter |
 

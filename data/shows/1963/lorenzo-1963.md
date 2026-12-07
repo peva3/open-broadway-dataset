@@ -30,41 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Performer"
-      performer: "Alfred Drake"
-      person_id: "2918"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Camila Ashland"
-      person_id: "14056"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "David Opatoshu"
-      person_id: "22113"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Fritz Weaver"
-      person_id: "37218"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Herbert Edelman"
-      person_id: "46585"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Giulianna"
       performer: "Camila Ashland"
       person_id: "14056"
@@ -379,11 +344,6 @@ No pre-Broadway engagement recorded.
 | Laura | Louise Sorel |
 | Lorenzo | Alfred Drake |
 | Maria | Carmen Mathews |
-| Performer | Camila Ashland |
-| Performer | David Opatoshu |
-| Performer | Alfred Drake |
-| Performer | Fritz Weaver |
-| Performer | Herbert Edelman |
 | Pombo | Herbert Edelman |
 | Ricardo | Leigh Wharton |
 | Sebastiano | Ivor Francis |

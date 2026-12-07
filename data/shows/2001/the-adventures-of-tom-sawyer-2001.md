@@ -219,13 +219,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Pap"
-      performer: "Stephen Lee Anderson"
-      person_id: "101322"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Muff Potter"
       performer: "Tom Aldredge"
       person_id: "105275"
@@ -1245,7 +1238,6 @@ No pre-Broadway engagement recorded.
 | Lyle Bellamy | Blake Hackler |
 | Muff Potter | Tom Aldredge |
 | Naomi Temple | Sally Wilfert |
-| Pap | Stephen Lee Anderson |
 | Performer | Elise Santora |
 | Performer | John Herrera |
 | Performer | Kate Reinders |

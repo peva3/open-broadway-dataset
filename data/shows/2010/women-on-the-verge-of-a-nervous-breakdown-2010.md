@@ -30,23 +30,9 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Magistrate 2"
-      performer: "Alma Cuervo"
-      person_id: "3922"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ivan"
       performer: "Brian Stokes Mitchell"
       person_id: "12956"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Telephone Repairman"
-      performer: "Charlie Sutton"
-      person_id: "17243"
       billing: null
       start: null
       end: null
@@ -65,13 +51,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble"
-      performer: "Jennifer Sanchez"
-      person_id: "54600"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Performer"
       performer: "John Carroll"
       person_id: "57089"
@@ -82,13 +61,6 @@ people:
     - character: "Performer"
       performer: "John Schiappa"
       person_id: "58513"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ambite"
-      performer: "Julio Agustin"
-      person_id: "61312"
       billing: null
       start: null
       end: null
@@ -107,20 +79,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Malik"
-      performer: "Luis Salgado"
-      person_id: "70143"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "TV and Radio Announcer"
-      performer: "Mary Beth Peil"
-      person_id: "75598"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble"
       performer: "Matthew Steffens"
       person_id: "76779"
@@ -128,23 +86,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Magistrate"
-      performer: "Murphy Guyer"
-      person_id: "83012"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Marisa"
       performer: "Nikka Graff Lanzarone"
       person_id: "84840"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ana"
-      performer: "Nina Lafarga"
-      person_id: "84945"
       billing: null
       start: null
       end: null
@@ -173,13 +117,6 @@ people:
     - character: "Performer"
       performer: "Samantha Shafer"
       person_id: "98255"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Doctor"
-      performer: "Sean McCourt"
-      person_id: "99152"
       billing: null
       start: null
       end: null
@@ -1326,19 +1263,15 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| Ambite | Julio Agustin |
 | Ambite; Ensemble | Julio Agustin |
-| Ana | Nina Lafarga |
 | Ana; Ensemble; Woman in Film | Nina Lafarga |
 | Candela | Laura Benanti |
 | Carlos | Justin Guarini |
 | Chief Inspector; Ensemble; Hector; Magistrate; TV Husband | Murphy Guyer |
 | Cristina; Ensemble | Jennifer Sanchez |
 | Detective; Doctor; Ensemble | Sean McCourt |
-| Doctor | Sean McCourt |
 | Ensemble | Vivian Nixon |
 | Ensemble | Yanira Marin |
-| Ensemble | Jennifer Sanchez |
 | Ensemble | Matthew Steffens |
 | Ensemble | Phillip Spaeth |
 | Ensemble | Yani Marin |
@@ -1347,9 +1280,6 @@ No pre-Broadway engagement recorded.
 | Ensemble; Man in Film; Telephone Repairman | Charlie Sutton |
 | Ivan | Brian Stokes Mitchell |
 | Lucia | Patti LuPone |
-| Magistrate | Murphy Guyer |
-| Magistrate 2 | Alma Cuervo |
-| Malik | Luis Salgado |
 | Marisa | Nikka Graff Lanzarone |
 | Paulina | De'Adre Aziza |
 | Pepa | Sherie Rene Scott |
@@ -1359,8 +1289,6 @@ No pre-Broadway engagement recorded.
 | Performer | Rachel Bay Jones |
 | Performer | Samantha Shafer |
 | Taxi Driver | Danny Burstein |
-| Telephone Repairman | Charlie Sutton |
-| TV and Radio Announcer | Mary Beth Peil |
 
 Roles are alphabetical; the source does not preserve billing order.
 

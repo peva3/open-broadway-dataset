@@ -170,13 +170,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Mr. Fitzmorris"
-      performer: "Norman Wendell"
-      person_id: "85522"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Peter"
       performer: "Thomas Shearer"
       person_id: "104752"
@@ -337,7 +330,6 @@ No pre-Broadway engagement recorded.
 | Kitty Dupuy | Lottie Linthicum |
 | Miss Shayne | Mary Louise White |
 | Mr. Cain | Frank Hetterick |
-| Mr. Fitzmorris | Norman Wendell |
 | Mr. Fitzmorris; Mr. Whitcombe | Norman Wendell |
 | Mr. Flynn | Charles Douglass |
 | Mr. Grayson | Charles Carey |

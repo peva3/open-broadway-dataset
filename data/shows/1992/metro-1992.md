@@ -345,20 +345,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Anka [Alternate]"
-      performer: "Robyn Griggs"
-      person_id: "95213"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Jan [Alternate]"
-      performer: "Rohn Seykell"
-      person_id: "95477"
-      billing: null
-      start: null
-      end: null
-      note: null
   understudies:
     - character: "Anka"
       performer: "Robyn Griggs"
@@ -845,7 +831,6 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Anka | Katarzyna Groniec |
 | Anka | Robyn Griggs |
-| Anka [Alternate] | Robyn Griggs |
 | Edyta | Edyta Gorniak |
 | Ensemble | Wojciech Dmochowski |
 | Ensemble | Denisa Geislerova |
@@ -885,7 +870,6 @@ No pre-Broadway engagement recorded.
 | Iwona | Iwona Runowska |
 | Jan | Robert Janowski |
 | Jan | Rohn Seykell |
-| Jan [Alternate] | Rohn Seykell |
 | Max | Mariusz Czajka |
 | Performer | Janusz Józefowicz |
 | Philip | Olek Krupa |

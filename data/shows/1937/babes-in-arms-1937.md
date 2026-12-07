@@ -30,23 +30,9 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Performer"
-      performer: "Aileen Poe"
-      person_id: "1464"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "The Gang"
       performer: "Alex Courtney"
       person_id: "2471"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Marshall Blackstone"
-      performer: "Alfred Drake"
-      person_id: "2918"
       billing: null
       start: null
       end: null
@@ -82,13 +68,6 @@ people:
     - character: "Pinkie"
       performer: "Bob Fishelson"
       person_id: "11986"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "The Acrobat"
-      performer: "Bobby Lane"
-      person_id: "12300"
       billing: null
       start: null
       end: null
@@ -156,13 +135,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Performer"
-      performer: "Douglas Perry"
-      person_id: "25730"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "The Specialty Dancers"
       performer: "Mchale"
       person_id: "25906"
@@ -177,20 +149,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Elenore"
-      performer: "Eleanor Tennis"
-      person_id: "29178"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Ethel Intropidi"
-      person_id: "32077"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Irving DeQuincy"
       performer: "Fayard Nicholas"
       person_id: "33544"
@@ -201,20 +159,6 @@ people:
     - character: "The Gang"
       performer: "Gedda Petry"
       person_id: "37866"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dr. Snyder"
-      performer: "George E MacKay"
-      person_id: "38649"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "George Watts"
-      person_id: "39590"
       billing: null
       start: null
       end: null
@@ -275,13 +219,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Performer"
-      performer: "Jere Delaney"
-      person_id: "54692"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Booker Vanderpool"
       performer: "Kenneth Wilkins"
       person_id: "63479"
@@ -324,13 +261,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Billie Smith"
-      performer: "Mitzi Green"
-      person_id: "81229"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "The Gang"
       performer: "Mitzie Dahl"
       person_id: "81243"
@@ -355,20 +285,6 @@ people:
     - character: "Sam Reynolds"
       performer: "Ray McDonald"
       person_id: "91578"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Robert Rounseville"
-      person_id: "94758"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Rolly Pickert"
-      person_id: "95556"
       billing: null
       start: null
       end: null
@@ -411,13 +327,6 @@ people:
     - character: "The Gang"
       performer: "Verna Ceders"
       person_id: "106968"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "The Singer"
-      performer: "Wynn Murray"
-      person_id: "112162"
       billing: null
       start: null
       end: null
@@ -739,15 +648,12 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Baby Rose; The Singer | Wynn Murray |
 | Beauregard Calhoun; The Child | Douglas Perry |
-| Billie Smith | Mitzi Green |
 | Billie Smith; The Specialty Dancers | Mitzi Green |
 | Bobby; The Acrobat | Bobby Lane |
 | Booker Vanderpool | Kenneth Wilkins |
 | Dan LaMar | Jere Delaney |
 | Dolores Reynolds | Grace McDonald |
-| Dr. Snyder | George E MacKay |
 | Dr. Snyder; Nat Blackstone | George E MacKay |
-| Elenore | Eleanor Tennis |
 | Elenore; The Priestess | Eleanor Tennis |
 | Emma Blackstone | Aileen Poe |
 | Ensemble | Verna Cedars |
@@ -757,23 +663,14 @@ No pre-Broadway engagement recorded.
 | Lee Calhoun | W Dana Hardwick |
 | Lee Calhoun | Dana Hardwick |
 | Lincoln Vanderpool | LeRoy James |
-| Marshall Blackstone | Alfred Drake |
 | Marshall Blackstone; The High Priest | Alfred Drake |
 | Mazie LaMar | Ethel Intropidi |
-| Performer | Aileen Poe |
-| Performer | Douglas Perry |
-| Performer | Ethel Intropidi |
-| Performer | George Watts |
-| Performer | Jere Delaney |
-| Performer | Robert Rounseville |
-| Performer | Rolly Pickert |
 | Peter; The Specialty Dancers | Duke McHale |
 | Phil McCabe | Alvin Kerr |
 | Pinkie | Bob Fishelson |
 | Rene Flambeau | Aljan de Loville |
 | Sam Reynolds | Ray McDonald |
 | Sheriff Reynolds | George Watts |
-| The Acrobat | Bobby Lane |
 | The Gang | Stella Clauson |
 | The Gang | Tania Clell |
 | The Gang | Ted Gary |
@@ -807,7 +704,6 @@ No pre-Broadway engagement recorded.
 | The Gang | Robert Rounseville |
 | The Gang | Roy Adler |
 | The Nubians | Nicholas Brothers |
-| The Singer | Wynn Murray |
 | The Specialty Dancers | Mchale |
 | Val La Mar | Ray Heatherton |
 | Val LaMar | Ray Heatherton |

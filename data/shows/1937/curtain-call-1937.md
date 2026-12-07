@@ -44,13 +44,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ambassador"
-      performer: "Arnaud De Bordes"
-      person_id: "6676"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Alesandro Casella"
       performer: "Auguste Aramini"
       person_id: "7708"
@@ -110,13 +103,6 @@ people:
     - character: "Doctor Conti"
       performer: "Mortimer Weldon"
       person_id: "81922"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "The Young Lady"
-      performer: "Sandra Kostner"
-      person_id: "98490"
       billing: null
       start: null
       end: null
@@ -306,7 +292,6 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Alberto | Brewster Board |
 | Alesandro Casella | Auguste Aramini |
-| Ambassador | Arnaud De Bordes |
 | Ambassador; Call Boy | Arnaud De Bordes |
 | Anna | Michelette Burani |
 | Antonio Sebastiano | Guido Nadzo |
@@ -320,7 +305,6 @@ No pre-Broadway engagement recorded.
 | The Interne | Tommy Mudell |
 | The Nurse; The Young Lady | Sandra Kostner |
 | The Princess | Marie Curtis |
-| The Young Lady | Sandra Kostner |
 
 Roles are alphabetical; the source does not preserve billing order.
 

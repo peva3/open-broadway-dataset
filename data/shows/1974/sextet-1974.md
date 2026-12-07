@@ -30,48 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Performer"
-      performer: "Dixie Carter"
-      person_id: "23650"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Harvey Evans"
-      person_id: "44563"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Jerry Lanning"
-      person_id: "54962"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "John Newton"
-      person_id: "58236"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Mary Small"
-      person_id: "76257"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Robert Spencer"
-      person_id: "94831"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ann"
       performer: "Dixie Carter"
       person_id: "23650"
@@ -355,12 +313,6 @@ No pre-Broadway engagement recorded.
 | Kenneth | Harvey Evans |
 | Leonard | Jerry Lanning |
 | Paul | John Newton |
-| Performer | Dixie Carter |
-| Performer | Harvey Evans |
-| Performer | Jerry Lanning |
-| Performer | John Newton |
-| Performer | Mary Small |
-| Performer | Robert Spencer |
 
 Roles are alphabetical; the source does not preserve billing order.
 

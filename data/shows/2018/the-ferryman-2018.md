@@ -37,13 +37,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Nunu Carney"
-      performer: "Brooklyn Shuck"
-      person_id: "13082"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Shena Carney"
       performer: "Carla Langley"
       person_id: "14431"
@@ -327,13 +320,6 @@ people:
     - character: "Unnamed role"
       performer: "Terence Keeley"
       person_id: "pbp-terencekeeley"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Oisin Carney; Oisin Carney"
-      performer: "Rob Malone"
-      person_id: "93607"
       billing: null
       start: null
       end: null
@@ -1608,9 +1594,7 @@ No pre-Broadway engagement recorded.
 | Muldoon | Stuart Graham |
 | Nunu "Nuala" Carney | Carly Gold |
 | Nunu (Nuala) Carney | Brooklyn Shuck |
-| Nunu Carney | Brooklyn Shuck |
 | Oisin Carney | Rob Malone |
-| Oisin Carney; Oisin Carney | Rob Malone |
 | Quinn Carney | Paddy Considine |
 | Shane Corcoran | Tom Glynn Carney |
 | Shena Carney | Carla Langley |

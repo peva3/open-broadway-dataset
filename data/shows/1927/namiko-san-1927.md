@@ -79,13 +79,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Kojiro"
-      performer: "Joseph Cavadore"
-      person_id: "59483"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Spirit of the Woods"
       performer: "Julia Hudak"
       person_id: "60969"
@@ -304,7 +297,6 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | An Ashigaru | Fausto Bozza |
 | Jiro Vanyemon | Graham Maar |
-| Kojiro | Joseph Cavadore |
 | Kojiro; Lover | Joseph Cavadore |
 | Lover | Jolanda Rinaldi |
 | Namiko-San | Tamaki Miura |

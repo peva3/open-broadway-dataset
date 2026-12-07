@@ -339,13 +339,6 @@ people:
       end: null
       note: null
     - character: "Girl"
-      performer: "Karen Lane"
-      person_id: "61803"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Girl"
       performer: "Kay Corcoran"
       person_id: "62822"
       billing: null
@@ -831,7 +824,6 @@ No pre-Broadway engagement recorded.
 | Girl | Janet Hester |
 | Girl | Jean Conrad |
 | Girl | Jeanne Berman |
-| Girl | Karen Lane |
 | Girl | Kay Corcoran |
 | Girl | Lucille O'Day |
 | Girl | Muriel Pack |

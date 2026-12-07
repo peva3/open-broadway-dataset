@@ -58,34 +58,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Captain"
-      performer: "Brian d'Arcy James"
-      person_id: "12974"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Cece Cortes"
-      person_id: "15543"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Hannah Bentley"
-      performer: "Cindy Robinson"
-      person_id: "18268"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Dana Stackpole"
-      person_id: "20816"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Hudson Livermore"
       performer: "Darius de Haas"
       person_id: "21281"
@@ -93,23 +65,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Devin Richards"
-      person_id: "23204"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Performer"
       performer: "Donna Rubin"
       person_id: "24478"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Duane Boutté"
-      person_id: "25857"
       billing: null
       start: null
       end: null
@@ -131,27 +89,6 @@ people:
     - character: "Jigger Craigin"
       performer: "Fisher Stevens"
       person_id: "33789"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Glen Harris"
-      person_id: "40921"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dr. Seldon"
-      performer: "Jeff Weiss"
-      person_id: "54240"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Jeffrey James"
-      person_id: "54309"
       billing: null
       start: null
       end: null
@@ -191,13 +128,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Heavenly Friend"
-      performer: "Lauren Ward"
-      person_id: "65103"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Susan Peters"
       performer: "Linda Gabler"
       person_id: "67746"
@@ -208,13 +138,6 @@ people:
     - character: "Performer"
       performer: "Lisa Mayer"
       person_id: "68027"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Snow Child"
-      performer: "Lovette George"
-      person_id: "69684"
       billing: null
       start: null
       end: null
@@ -233,13 +156,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Abner Sperry"
-      performer: "Michael O'Donnell"
-      person_id: "79020"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble/Other Roles"
       performer: "Natascia A Díaz"
       person_id: "83872"
@@ -247,23 +163,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Paula Newsome"
-      person_id: "88164"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Snow Child"
       performer: "Philipp Lee Carabuena"
       person_id: "89880"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Rebecca Eichenberger"
-      person_id: "91861"
       billing: null
       start: null
       end: null
@@ -278,20 +180,6 @@ people:
     - character: "David Bascombe"
       performer: "Robert Breuler"
       person_id: "93796"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Robert Cary"
-      person_id: "93860"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "William Osgood"
-      performer: "Rocker Verastique"
-      person_id: "95244"
       billing: null
       start: null
       end: null
@@ -317,20 +205,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Robert Allen"
-      performer: "Steven Ochoa"
-      person_id: "101693"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Policeman"
-      performer: "Taye Diggs"
-      person_id: "103131"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Performer"
       performer: "Thomas Titone"
       person_id: "104774"
@@ -341,13 +215,6 @@ people:
     - character: "Snow Child"
       performer: "Tiffany Sampson"
       person_id: "104892"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Policeman"
-      performer: "Tony Capone"
-      person_id: "105853"
       billing: null
       start: null
       end: null
@@ -2014,41 +1881,27 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Abbie Chase | Natascia Diaz |
-| Abner Sperry | Michael O'Donnell |
 | Abner Sperry; Louise's Friend | Michael O'Donnell |
 | Arminy Livermore | Paula Newsome |
 | Ben Sperry; Louise's Friend | Glen Harris |
 | Billy Bigelow | Michael Hayden |
 | Buddy Hamlin | Devin Richards |
-| Captain | Brian d'Arcy James |
 | Captain; Hudson Livermore; Principal | Brian d'Arcy James |
 | Carrie Pipperidge | Audra Ann McDonald |
 | Carrie Pipperidge | Audra McDonald |
 | Charlie "Chip" Chase; Louise's Friend | Alex Sanchez |
 | Cyrus Hamlin; Policeman | Taye Diggs |
 | David Bascombe | Robert Breuler |
-| Dr. Seldon | Jeff Weiss |
 | Dr. Seldon; Starkeeper | Jeff Weiss |
 | Ella Sanborn | Alexia Hess |
 | Enoch Snow | Eddie Korbich |
 | Enoch Snow, Jr.; Orrin Peesley | Duane Boutté |
-| Ensemble/Other Roles | Cece Cortes |
-| Ensemble/Other Roles | Dana Stackpole |
-| Ensemble/Other Roles | Devin Richards |
-| Ensemble/Other Roles | Duane Boutté |
 | Ensemble/Other Roles | Alexies Sânchez |
-| Ensemble/Other Roles | Glen Harris |
-| Ensemble/Other Roles | Jeffrey James |
 | Ensemble/Other Roles | Jon Marshall Sharp |
 | Ensemble/Other Roles | Lacey Hornkohl |
 | Ensemble/Other Roles | Natascia A Díaz |
-| Ensemble/Other Roles | Paula Newsome |
-| Ensemble/Other Roles | Rebecca Eichenberger |
-| Ensemble/Other Roles | Robert Cary |
 | Fairground Boy | Jonathan Sharp |
-| Hannah Bentley | Cindy Robinson |
 | Hannah Bentley; Snow Child | Cindy Robinson |
-| Heavenly Friend | Lauren Ward |
 | Heavenly Friend; Jenny Sanborn | Lauren Ward |
 | Henry Sears | Jeffrey James |
 | Hudson Livermore | Darius de Haas |
@@ -2070,14 +1923,10 @@ No pre-Broadway engagement recorded.
 | Performer | Lisa Mayer |
 | Performer | Reggie Valdez |
 | Peter Bentley, Jr.; Policeman | Tony Capone |
-| Policeman | Taye Diggs |
-| Policeman | Tony Capone |
-| Robert Allen | Steven Ochoa |
 | Sadie Sperry | Dana Stackpole |
 | Snow Child | Tiffany Sampson |
 | Snow Child | Tse mach Washington |
 | Snow Child | Cece Cortes |
-| Snow Child | Lovette George |
 | Snow Child | Lyn Nagel |
 | Snow Child | Philipp Lee Carabuena |
 | Susan Peters | Linda Gabler |
@@ -2088,7 +1937,6 @@ No pre-Broadway engagement recorded.
 | Unnamed role | Michael Berresse |
 | Unnamed role | Peter Maloney |
 | Virginia Frazer | Rebecca Eichenberger |
-| William Osgood | Rocker Verastique |
 
 Roles are alphabetical; the source does not preserve billing order.
 

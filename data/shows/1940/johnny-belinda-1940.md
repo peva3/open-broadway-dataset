@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Andy McPhearson"
-      performer: "Beau Tilden"
-      person_id: "8943"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Mrs. McKee"
       performer: "Bertha Belmore"
       person_id: "9963"
@@ -341,7 +334,6 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| Andy McPhearson | Beau Tilden |
 | Andy McPhearson; Mountie | Beau Tilden |
 | Att'y General McKnight | Bram Nossen |
 | Belinda McDonald | Helen Craig |

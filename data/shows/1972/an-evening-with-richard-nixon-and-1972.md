@@ -30,37 +30,9 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Jerry Voorhis"
-      performer: "Alex Wipf"
-      person_id: "2558"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Don Nixon"
-      performer: "Chet Carlin"
-      person_id: "17569"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Pat Nixon"
-      performer: "Dorothy Dorian James"
-      person_id: "25036"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Pro"
       performer: "Gene Rupert"
       person_id: "38029"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Adlai E. Stevenson"
-      performer: "George Hall"
-      person_id: "38858"
       billing: null
       start: null
       end: null
@@ -79,30 +51,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Gloria Steinem"
-      performer: "Maureen Anderman"
-      person_id: "77056"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Dwight D. Eisenhower"
       performer: "Philip Sterling"
       person_id: "89856"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Football Coach"
-      performer: "Robert Blackburn"
-      person_id: "93776"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Robert Christian"
-      person_id: "93879"
       billing: null
       start: null
       end: null
@@ -117,20 +68,6 @@ people:
     - character: "George Washington"
       performer: "Stephen D Newman"
       person_id: "101235"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Tricia Nixon"
-      performer: "Susan Sarandon"
-      person_id: "102183"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Eisenhower"
-      performer: "William Knight"
-      person_id: "111007"
       billing: null
       start: null
       end: null
@@ -476,30 +413,21 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| Adlai E. Stevenson | George Hall |
 | Adlai E. Stevenson; Barry Goldwater; Dr. Hutschnecker; Drama Coach; Eisenhower Caddie; Ensemble; Harry S. Truman; Howard K. Smith; Noah Diettrich | George Hall |
 | Campaign Manager; Campaign Worker; Eisenhower; Ensemble; Frank Nixon; Herbert Klein; Lt. Calley; Reporter | William Knight |
 | Colonial; Eisenhower Aide & Caddie; Ensemble; Soldier | Robert Christian |
 | Con | Humbert Allen Astredo |
 | Dana Smith; Ensemble; Frank Waters; Franklin D. Roosevelt; Jerry Voorhis; Kennedy; Student; Thomas E. Dewey | Alex Wipf |
-| Don Nixon | Chet Carlin |
 | Don Nixon; Ensemble; Hubert Humphrey; Nikita S. Khrushchev; Pres. Diem; Pvt. Meadlo; Southern Senator | Chet Carlin |
 | Dwight D. Eisenhower | Philip Sterling |
-| Eisenhower | William Knight |
-| Ensemble | Robert Christian |
 | Ensemble; Evelyn Dorn; Gloria Steinem; Henrietta Schockney; Interviewer | Maureen Anderman |
 | Ensemble; Football Coach; Gov. Pat Brown; Lyndon B. Johnson; Nixon Aide; Sam Rayburn; Sen. Knowland; Spiro Agnew | Robert Blackburn |
 | Ensemble; Hannah Nixon; Pat Nixon | Dorothy Dorian James |
 | Ensemble; Harriet Palmer Hudspeth; Interpreter; Jessamyn West; Martha Mitchell; Splendid Girl; Tricia Nixon | Susan Sarandon |
-| Football Coach | Robert Blackburn |
 | George Washington | Stephen D Newman |
-| Gloria Steinem | Maureen Anderman |
-| Jerry Voorhis | Alex Wipf |
 | John F. Kennedy | Robert King |
-| Pat Nixon | Dorothy Dorian James |
 | Pro | Gene Rupert |
 | Richard M. Nixon | George S Irving |
-| Tricia Nixon | Susan Sarandon |
 
 Roles are alphabetical; the source does not preserve billing order.
 

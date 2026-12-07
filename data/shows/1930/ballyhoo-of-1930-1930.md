@@ -345,13 +345,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Bill Collector"
-      performer: "James Cushman"
-      person_id: "51380"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Goldie La Marr"
       performer: "Janet Reade"
       person_id: "52932"
@@ -411,13 +404,6 @@ people:
     - character: "Ensemble"
       performer: "Morton Kingsland"
       person_id: "81938"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Manager"
-      performer: "Neil Moore"
-      person_id: "84153"
       billing: null
       start: null
       end: null
@@ -495,13 +481,6 @@ people:
     - character: "Ensemble"
       performer: "Suzanne Austin"
       person_id: "102300"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Jones"
-      performer: "The Slate Brothers"
-      person_id: "103918"
       billing: null
       start: null
       end: null
@@ -787,7 +766,6 @@ No pre-Broadway engagement recorded.
 | Bank President | Anthony O'Dea |
 | Betty | "ii" Patricia Murphy |
 | Betty | Patricia Murphy |
-| Bill Collector | James Cushman |
 | Bill Collector; Ensemble | James Cushman |
 | Brown; Jones; Smith; Cowboys | The Slate Brothers |
 | Camera Man | Craig Kershaw |
@@ -837,12 +815,10 @@ No pre-Broadway engagement recorded.
 | Goldie La Marr | Janet Reade |
 | Harry; Cowboy | Al H Downing |
 | Jim | Douglas Alene |
-| Jones | The Slate Brothers |
 | Junior | Max Hoffman |
 | Junior | Max Hoffmann Jr. |
 | Landlord; Manager | Neil Moore |
 | Larry | Jack Colby |
-| Manager | Neil Moore |
 | Mr. Miner | Arthur Cardinal |
 | Mr. Pidgeon | Gus Wicke |
 | Photographer | Herbert Weber |

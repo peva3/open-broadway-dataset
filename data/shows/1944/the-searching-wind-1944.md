@@ -143,13 +143,6 @@ people:
       end: null
       note: null
     - character: "Unnamed role"
-      performer: "William F Schoeller"
-      person_id: "110590"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
       performer: "George Brand"
       person_id: "pbp-georgebrand"
       billing: null
@@ -355,7 +348,6 @@ No pre-Broadway engagement recorded.
 | Samuel Hazen | Montgomery Clift |
 | Second Waiter | Joe De Santis |
 | Sophronia | Mercedes Gilbert |
-| Unnamed role | William F Schoeller |
 | Unnamed role | Aldo Aldi |
 | Unnamed role | George Brand |
 

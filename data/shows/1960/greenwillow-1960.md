@@ -206,13 +206,6 @@ people:
       end: null
       note: null
     - character: "Singing Ensemble"
-      performer: "Jordon Howard"
-      person_id: "59273"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Singing Ensemble"
       performer: "Karen Thorsell"
       person_id: "61845"
       billing: null
@@ -241,29 +234,8 @@ people:
       end: null
       note: null
     - character: "Singing Ensemble"
-      performer: "Maggie Task"
-      person_id: "71653"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Nell"
-      performer: "Margery Gray"
-      person_id: "72777"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Singing Ensemble"
       performer: "Marian Mercer"
       person_id: "73227"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Singing Ensemble"
-      performer: "Marie Foster"
-      person_id: "73462"
       billing: null
       start: null
       end: null
@@ -996,7 +968,6 @@ No pre-Broadway engagement recorded.
 | Mr. Preebs; Singing ensemble | Jordon Howard |
 | Mrs. Hasty; Singing Ensemble | Maggie Task |
 | Mrs. Lunny; Singing Ensemble | Marie Foster |
-| Nell | Margery Gray |
 | Reverend Birdsong | Cecil Kellaway |
 | Reverend Birdsong | Clarence Nordstrom |
 | Reverend Lapp | William Chapman |
@@ -1007,12 +978,9 @@ No pre-Broadway engagement recorded.
 | Singing Ensemble | Bob Roman |
 | Singing Ensemble | Carl Nicholas |
 | Singing Ensemble | Jordan Howard |
-| Singing Ensemble | Jordon Howard |
 | Singing Ensemble | Karen Thorsell |
 | Singing Ensemble | Kenny Adams |
-| Singing Ensemble | Maggie Task |
 | Singing Ensemble | Marian Mercer |
-| Singing Ensemble | Marie Foster |
 | Singing Ensemble | Rico Froehlich |
 | Singing Ensemble | Robert Roman |
 | Singing Ensemble | Russell Goodwin |

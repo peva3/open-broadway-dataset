@@ -30,55 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Performer"
-      performer: "Arnold Soboloff"
-      person_id: "6744"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Dane Clark"
-      person_id: "20832"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Edmond Varrato"
-      person_id: "27266"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Leonardo Cimino"
-      person_id: "66476"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Russell Baker"
-      person_id: "96922"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Tom Pedi"
-      person_id: "105556"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "William Daprato"
-      person_id: "110472"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Big Authority"
       performer: "Russell Baker"
       person_id: "96922"
@@ -506,13 +457,6 @@ No pre-Broadway engagement recorded.
 | Minnie Picarella | Eleni Kiamos |
 | Patsy | Arnold Soboloff |
 | Paul | Tom Pedi |
-| Performer | Tom Pedi |
-| Performer | William Daprato |
-| Performer | Dane Clark |
-| Performer | Edmond Varrato |
-| Performer | Leonardo Cimino |
-| Performer | Arnold Soboloff |
-| Performer | Russell Baker |
 | Priest | David Ellis |
 | Sam | Richard Castellano |
 | Uncle | Lloyd Harris |

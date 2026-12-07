@@ -37,20 +37,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Merv Rosenblatt"
-      performer: "David O'Brien"
-      person_id: "22110"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ann"
-      performer: "Elaine Petricoff"
-      person_id: "28917"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble"
       performer: "Frank Hankey"
       person_id: "35532"
@@ -89,20 +75,6 @@ people:
     - character: "Audrey Wood"
       performer: "Linda Hunt"
       person_id: "67768"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Jim"
-      performer: "Nathaniel Ritch"
-      person_id: "83972"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Pete"
-      performer: "Peter Zapp"
-      person_id: "89494"
       billing: null
       start: null
       end: null
@@ -495,7 +467,6 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| Ann | Elaine Petricoff |
 | Ann; Ensemble; Stella | Elaine Petricoff |
 | Audrey Wood | "i" Lee Bryant |
 | Audrey Wood | Linda Hunt |
@@ -504,11 +475,8 @@ No pre-Broadway engagement recorded.
 | Ensemble; Jim | Nathaniel Ritch |
 | Ensemble; Pete | Peter Zapp |
 | General Wilmer; Merv Rosenblatt | David O'Brien |
-| Jim | Nathaniel Ritch |
-| Merv Rosenblatt | David O'Brien |
 | Michael Trent | John Shea |
 | Paul Cowan | Richard Seff+ |
-| Pete | Peter Zapp |
 | Philip Stone | Barnard Hughes |
 | Stanley Berent | Jaroslav Stremien |
 | Trent's son | Wade Raley |

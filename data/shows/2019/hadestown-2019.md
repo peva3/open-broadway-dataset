@@ -339,13 +339,6 @@ people:
       end: null
       note: null
     - character: "Unnamed role"
-      performer: "Jewelle Blackman"
-      person_id: "55351"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
       performer: "Lana Gordon"
       person_id: "64545"
       billing: null
@@ -4040,7 +4033,6 @@ No pre-Broadway engagement recorded.
 | Unnamed role | Hailey Kilgore |
 | Unnamed role | Jack Wolfe |
 | Unnamed role | Jessie Shelton |
-| Unnamed role | Jewelle Blackman |
 | Unnamed role | John Krause |
 | Unnamed role | Jon+Jon Briones |
 | Unnamed role | Jordan Dobson |

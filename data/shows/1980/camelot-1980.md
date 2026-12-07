@@ -31,13 +31,6 @@ venues:
 people:
   cast:
     - character: "Ensemble"
-      performer: "Andy McAvin"
-      person_id: "4887"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
       performer: "Cecil Fulfer"
       person_id: "15586"
       billing: null
@@ -59,20 +52,6 @@ people:
       end: null
       note: null
     - character: "Ensemble"
-      performer: "Davis Gaines"
-      person_id: "22463"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Lady Sybil"
-      performer: "Deborah Magid"
-      person_id: "22699"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
       performer: "Deborah Roshe"
       person_id: "22708"
       billing: null
@@ -86,13 +65,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Knight of the Investiture"
-      performer: "Gary Jaketic"
-      person_id: "37717"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Sir Dinadan's Squire"
       performer: "Herndon Lackey"
       person_id: "46885"
@@ -101,29 +73,8 @@ people:
       end: null
       note: null
     - character: "Ensemble"
-      performer: "Jack Starkey"
-      person_id: "50679"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Friar"
-      performer: "James Valentine"
-      person_id: "52240"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
       performer: "Janelle Price"
       person_id: "52818"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Nimue"
-      performer: "Jeanne Caryl"
-      person_id: "53944"
       billing: null
       start: null
       end: null
@@ -145,13 +96,6 @@ people:
     - character: "Ensemble"
       performer: "Kelby Kirk"
       person_id: "63040"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Ken Henley"
-      person_id: "63163"
       billing: null
       start: null
       end: null
@@ -187,13 +131,6 @@ people:
     - character: "Ensemble"
       performer: "Nancy Rieth"
       person_id: "83580"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Nora Brennan"
-      person_id: "85175"
       billing: null
       start: null
       end: null
@@ -262,20 +199,6 @@ people:
       end: null
       note: null
     - character: "Ensemble"
-      performer: "Robert Molnar"
-      person_id: "94558"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Knight of the Investiture"
-      performer: "Ronald Bennett Stratton"
-      person_id: "95727"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
       performer: "Sally Ann Swarm"
       person_id: "97882"
       billing: null
@@ -296,13 +219,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble"
-      performer: "Steve Osborn"
-      person_id: "101564"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Tom of Warwick"
       performer: "Thor Fields"
       person_id: "104842"
@@ -313,13 +229,6 @@ people:
     - character: "Ensemble"
       performer: "Van Craig"
       person_id: "106667"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "William James"
-      person_id: "110947"
       billing: null
       start: null
       end: null
@@ -935,30 +844,22 @@ No pre-Broadway engagement recorded.
 | Arthur | "ii" Richard Burton |
 | Dap; Ensemble | Robert Molnar |
 | Ensemble | Stephanie Conlow |
-| Ensemble | Steve Osborn |
 | Ensemble | Van Craig |
-| Ensemble | William James |
 | Ensemble | Cecil Fulfer |
 | Ensemble | D Paul Shannon |
-| Ensemble | Davis Gaines |
 | Ensemble | Deborah Roshe |
 | Ensemble | Debra Dickinson |
-| Ensemble | Andy McAvin |
-| Ensemble | Jack Starkey |
 | Ensemble | Janelle Price |
 | Ensemble | John Deyle |
 | Ensemble | John Herrera |
 | Ensemble | Kelby Kirk |
-| Ensemble | Ken Henley |
 | Ensemble | Laura McCarthy |
 | Ensemble | Lisa Ann Grant |
 | Ensemble | Melanie Clements |
 | Ensemble | Nancy Rieth |
-| Ensemble | Nora Brennan |
 | Ensemble | Patrice Pickering |
 | Ensemble | Patrick Rogers |
 | Ensemble | Richard Dodd |
-| Ensemble | Robert Molnar |
 | Ensemble | Sally Ann Swarm |
 | Ensemble | Sally Williams |
 | Ensemble | Debra Roshe |
@@ -974,18 +875,13 @@ No pre-Broadway engagement recorded.
 | Ensemble; Sir Lionel | Davis Gaines |
 | Ensemble; Sir Sagramore | Andy McAvin |
 | Ensemble; Sir Sagramore's Squire | Steve Osborn |
-| Friar | James Valentine |
 | Friar; King Pellinore; Merlyn | James Valentine |
 | Guenevere | Christine Ebersole |
 | Horrid | Bob |
 | King Pellinore | Paxton Whitehead |
-| Knight of the Investiture | Gary Jaketic |
-| Knight of the Investiture | Ronald Bennett Stratton |
-| Lady Sybil | Deborah Magid |
 | Lancelot Du Lac | Richard Muenz |
 | Mordred | "ii" Robert Fox |
 | Mordred | Robert Fox |
-| Nimue | Jeanne Caryl |
 | Performer | Lynn Keeton |
 | Performer | Richard Maxon |
 | Sir Dinadan | William Parry |

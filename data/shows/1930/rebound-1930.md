@@ -114,13 +114,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Pierre; Pierre"
-      performer: "Pierre D'Ennery"
-      person_id: "90159"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Marta"
       performer: "Anna Lubow"
       person_id: "5610"
@@ -257,7 +250,6 @@ No pre-Broadway engagement recorded.
 | Marta | Anne Lubow |
 | Mrs. Jaffrey | Ada Potter |
 | Pierre | Pierre D'Ennery |
-| Pierre; Pierre | Pierre D'Ennery |
 | Sara Jaffrey | Hope Williams |
 
 Roles are alphabetical; the source does not preserve billing order.

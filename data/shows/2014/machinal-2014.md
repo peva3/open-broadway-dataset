@@ -30,76 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Performer"
-      performer: "Arnie Burton"
-      person_id: "6687"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Ashley Bell"
-      person_id: "7466"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Damian Baldet"
-      person_id: "20573"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Daniel Pearce"
-      person_id: "21034"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Dion Graham"
-      person_id: "23625"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Edward James Hyland"
-      person_id: "28019"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Henny Russell"
-      person_id: "45887"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Jason Loughlin"
-      person_id: "53154"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Jeff Biehl"
-      person_id: "54140"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Karen Walsh"
-      person_id: "61852"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Woman in Tenement, Bar/Nurse/Court Reporter"
       performer: "Maria Christina Oliveras"
       person_id: "73171"
@@ -110,13 +40,6 @@ people:
     - character: "A Husband"
       performer: "Michael Cumpsty"
       person_id: "78564"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Michael Warner"
-      person_id: "79276"
       billing: null
       start: null
       end: null
@@ -135,51 +58,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Performer"
-      performer: "Ryan Dinning"
-      person_id: "97526"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Scott Drummond"
-      person_id: "98957"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "A Mother"
       performer: "Suzanne Bertish"
       person_id: "102304"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Young Woman"
-      performer: "Rebecca Hall"
-      person_id: "91871"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Mother"
-      performer: "Suzanne Bertish"
-      person_id: "102304"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Lover"
-      performer: "Morgan Spector"
-      person_id: "81811"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Husband"
-      performer: "Michael Cumpsty"
-      person_id: "78564"
       billing: null
       start: null
       end: null
@@ -943,33 +824,16 @@ No pre-Broadway engagement recorded.
 | Doctor/Judge | Jeff Biehl |
 | Filing Clerk/Boy in Bar/Second Reporter | Ryan Dinning |
 | First Reporter/Second Guard | Scott Drummond |
-| Husband | Michael Cumpsty |
 | Husband in Tenement/Second Man/Bailiff/Barber | Damian Baldet |
 | Jailer | Daniel Pearce |
-| Lover | Morgan Spector |
 | Man in Bar/Defense Lawyer | Arnie Burton |
 | Man in Bar/Prosecution Lawyer | Michael Warner |
 | Man in Tenement/Man in Bar/First Guard | Dion Graham |
-| Mother | Suzanne Bertish |
-| Performer | Damian Baldet |
-| Performer | Daniel Pearce |
-| Performer | Dion Graham |
-| Performer | Edward James Hyland |
-| Performer | Henny Russell |
-| Performer | Jason Loughlin |
-| Performer | Jeff Biehl |
-| Performer | Karen Walsh |
-| Performer | Arnie Burton |
-| Performer | Ashley Bell |
-| Performer | Michael Warner |
-| Performer | Ryan Dinning |
-| Performer | Scott Drummond |
 | Stenographer/Mother in Tenement/Matron | Henny Russell |
 | Telephone Girl/Young Girl in Tenement | Ashley Bell |
 | Wife in Tenement/Woman in Bar | Karen Walsh |
 | Woman in Tenement, Bar/Nurse/Court Reporter | Maria Christina Oliveras |
 | Woman in Tenement/Woman in Bar/Nurse/Court Reporter | Maria Christina Oliveras |
-| Young Woman | Rebecca Hall |
 
 Roles are alphabetical; the source does not preserve billing order.
 

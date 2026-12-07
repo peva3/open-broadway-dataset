@@ -51,13 +51,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Peter Turph"
-      performer: "Donald Black"
-      person_id: "24176"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Marian"
       performer: "Edith Gwenn"
       person_id: "27081"
@@ -261,13 +254,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "A Trader"
-      performer: "Shepperd Strudwick"
-      person_id: "99756"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Joan"
       performer: "Virginia Gordon"
       person_id: "107883"
@@ -452,7 +438,6 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | A Herald; A Trader; Shadow | Shepperd Strudwick |
 | A Sheriff's Officer | Henry Senber |
-| A Trader | Shepperd Strudwick |
 | Anne Page | Kathryn Reece |
 | Another Trader; Peter Turph | Donald Black |
 | Audrey | Roma Gaskell |
@@ -483,7 +468,6 @@ No pre-Broadway engagement recorded.
 | Mouldy | Jack Shannon |
 | Nicholas Sugarsop | Garland Brunton |
 | Nym | Arthur Shaw |
-| Peter Turph | Donald Black |
 | Pistol | Walter Edwin |
 | Poins | Paul Parks |
 | Prince Hal, Later King Henry the Fifth | John Davenport Seymour |

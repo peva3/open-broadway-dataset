@@ -54,13 +54,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Martin Harrison"
-      performer: "Bruce Anthony Davis"
-      person_id: "13117"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Mona"
       performer: "Caitlin Carter"
       person_id: "13971"
@@ -117,13 +110,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Court Clerk"
-      performer: "John Mineo"
-      person_id: "58173"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Go-To-Hell-Kitty"
       performer: "Leigh Zimmerman"
       person_id: "65815"
@@ -162,13 +148,6 @@ people:
     - character: "Fred Casely"
       performer: "Michael Berresse"
       person_id: "78466"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Sergeant Fogarty"
-      performer: "Michael Kubala"
-      person_id: "78866"
       billing: null
       start: null
       end: null
@@ -489,13 +468,6 @@ people:
       end: null
       note: null
     - character: "Unnamed role"
-      performer: "Bebe Neuwirth"
-      person_id: "8957"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
       performer: "Michelle DeJean"
       person_id: "pbp-michelledejean"
       billing: null
@@ -685,13 +657,6 @@ people:
       end: null
       note: null
     - character: "Unnamed role"
-      performer: "Leigh Zimmerman"
-      person_id: "65815"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
       performer: "Amra-Faye Wright"
       person_id: "pbp-amrafayewright"
       billing: null
@@ -750,13 +715,6 @@ people:
     - character: "Unnamed role"
       performer: "Pia Douwes"
       person_id: "pbp-piadouwes"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Mamie Duncan Gibbs"
-      person_id: "71826"
       billing: null
       start: null
       end: null
@@ -1434,13 +1392,6 @@ people:
       end: null
       note: null
     - character: "Unnamed role"
-      performer: "Michael Kubala"
-      person_id: "78866"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
       performer: "Tom Wopat"
       person_id: "105682"
       billing: null
@@ -1485,13 +1436,6 @@ people:
     - character: "Unnamed role"
       performer: "Robert Urich"
       person_id: "pbp-roberturich"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Michael Berresse"
-      person_id: "78466"
       billing: null
       start: null
       end: null
@@ -1742,13 +1686,6 @@ people:
       end: null
       note: null
     - character: "Unnamed role"
-      performer: "Marcia Lewis"
-      person_id: "72167"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
       performer: "Camille Saviola"
       person_id: "14096"
       billing: null
@@ -1910,22 +1847,8 @@ people:
       end: null
       note: null
     - character: "Unnamed role"
-      performer: "David Sabella-Mills"
-      person_id: "pbp-davidsabellamills"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
       performer: "Daniel C Levine"
       person_id: "20875"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "The Judge"
-      performer: "Jim Borstelmann"
-      person_id: "55444"
       billing: null
       start: null
       end: null
@@ -12296,7 +12219,6 @@ No pre-Broadway engagement recorded.
 | Annie | Mamie Duncan Gibbs |
 | Bailiff; Court Clerk | John Mineo |
 | Billy Flynn | James Naughton |
-| Court Clerk | John Mineo |
 | Fred Casely | Michael Berresse |
 | Go-To-Hell-Kitty | Leigh Zimmerman |
 | Harry | Rocker Verastique |
@@ -12305,7 +12227,6 @@ No pre-Broadway engagement recorded.
 | Judge | Jim Borstelmann |
 | June | Mary Ann Lamb |
 | Liz | Denise Faye |
-| Martin Harrison | Bruce Anthony Davis |
 | Martin Harrison; Doctor | Bruce Anthony Davis |
 | Mary Sunshine | D Sabella |
 | Mary Sunshine | J Loeffelholz |
@@ -12316,9 +12237,7 @@ No pre-Broadway engagement recorded.
 | Performer | Mindy Cooper |
 | Roxie Hart | Ann Reinking |
 | Roxie Hart | Nancy Hess |
-| Sergeant Fogarty | Michael Kubala |
 | Sergeant Fogarty; Juror | Michael Kubala |
-| The Judge | Jim Borstelmann |
 | Unnamed role | Stephanie Pope |
 | Unnamed role | Tam Mutu |
 | Unnamed role | Taye Diggs |
@@ -12406,11 +12325,8 @@ No pre-Broadway engagement recorded.
 | Unnamed role | Krysta Rodriguez |
 | Unnamed role | LaVon Fisher Wilson |
 | Unnamed role | Lana Gordon |
-| Unnamed role | Leigh Zimmerman |
 | Unnamed role | Lillias White |
 | Unnamed role | Luba Mason |
-| Unnamed role | Mamie Duncan Gibbs |
-| Unnamed role | Marcia Lewis |
 | Unnamed role | Marilu Henner |
 | Unnamed role | Mark Agnes |
 | Unnamed role | Mary Testa |
@@ -12418,9 +12334,7 @@ No pre-Broadway engagement recorded.
 | Unnamed role | Max Clayton |
 | Unnamed role | Max von Essen |
 | Unnamed role | Maxwell Caulfield |
-| Unnamed role | Michael Berresse |
 | Unnamed role | Michael C Hall |
-| Unnamed role | Michael Kubala |
 | Unnamed role | Michele Pawk |
 | Unnamed role | Michelle Williams |
 | Unnamed role | BJ Crosby |
@@ -12440,7 +12354,6 @@ No pre-Broadway engagement recorded.
 | Unnamed role | Paul Alexander Nolan |
 | Unnamed role | Paulo Szot |
 | Unnamed role | Peter Lockyer |
-| Unnamed role | Bebe Neuwirth |
 | Unnamed role | Philip Casnoff |
 | Unnamed role | Rema Webb |
 | Unnamed role | Reva Rice |
@@ -12475,7 +12388,6 @@ No pre-Broadway engagement recorded.
 | Unnamed role | Christie Brinkley |
 | Unnamed role | C. Newcomer |
 | Unnamed role | Dan Micciche |
-| Unnamed role | David Sabella-Mills |
 | Unnamed role | Denise Van Outen |
 | Unnamed role | Donna Marie Asbury |
 | Unnamed role | D. Ratell |

@@ -31,34 +31,6 @@ venues:
 people:
   cast:
     - character: "Ensemble"
-      performer: "Albert Popwell"
-      person_id: "2198"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Child"
-      performer: "Augie Rios"
-      person_id: "7663"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Barney Johnston"
-      person_id: "8466"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Beatrice Bushkin"
-      person_id: "8751"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
       performer: "Betsy Bridge"
       person_id: "10381"
       billing: null
@@ -68,13 +40,6 @@ people:
     - character: "Ensemble"
       performer: "Beverly Jane Welch"
       person_id: "10938"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Maudey"
-      performer: "Brenda Long"
-      person_id: "12722"
       billing: null
       start: null
       end: null
@@ -122,22 +87,8 @@ people:
       end: null
       note: null
     - character: "Ensemble"
-      performer: "Frank Green"
-      person_id: "35504"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
       performer: "Gene Gavin"
       person_id: "37946"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Gerrianne Raphael"
-      person_id: "40088"
       billing: null
       start: null
       end: null
@@ -191,13 +142,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Unnamed role"
-      performer: "Jeannine Masterson"
-      person_id: "54113"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble"
       performer: "Jerry Fries"
       person_id: "54926"
@@ -247,13 +191,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "M. LaFosse"
-      performer: "Lanier Davis"
-      person_id: "64599"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Child"
       performer: "Linda Wright"
       person_id: "67841"
@@ -282,30 +219,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Unnamed role"
-      performer: "Mark Zeller"
-      person_id: "74850"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Martha King"
-      person_id: "75108"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble"
       performer: "Merritt Thompson"
       person_id: "78300"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Mrs. Porcelain"
-      performer: "Natalie Core"
-      person_id: "83796"
       billing: null
       start: null
       end: null
@@ -359,23 +275,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Editor"
-      performer: "Truman Gaige"
-      person_id: "106273"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Cupide"
       performer: "Tun Tun"
       person_id: "106314"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "The Charwoman"
-      performer: "Virginia Capers"
-      person_id: "107822"
       billing: null
       start: null
       end: null
@@ -866,7 +768,6 @@ No pre-Broadway engagement recorded.
 | Charlotte Thérèse; Ensemble | Jeannine Masterson |
 | Child | Wayne Robertson |
 | Child | Linda Wright |
-| Child | Augie Rios |
 | Child; Maudey | Brenda Long |
 | Child; Shorty | Augie Rios |
 | Clarissa Van Steed | Isabella Hoopes |
@@ -876,7 +777,6 @@ No pre-Broadway engagement recorded.
 | Cupide | Tun Tun |
 | Cupide | Sammy Ross |
 | Daisy Porcelain; Ensemble | Gerrianne Raphael |
-| Editor | Truman Gaige |
 | Editor; M. Begué; Mr. Gould | Truman Gaige |
 | Ensemble | Socrates Birsky |
 | Ensemble | Betsy Bridge |
@@ -884,10 +784,7 @@ No pre-Broadway engagement recorded.
 | Ensemble | Beverly Jane Welch |
 | Ensemble | Carol Taylor |
 | Ensemble | Charles Queenan |
-| Ensemble | Albert Popwell |
-| Ensemble | Frank Green |
 | Ensemble | Gene Gavin |
-| Ensemble | Gerrianne Raphael |
 | Ensemble | Harold Pierson |
 | Ensemble | Ina Kurland |
 | Ensemble | Jack Matthew |
@@ -902,12 +799,9 @@ No pre-Broadway engagement recorded.
 | Ensemble | Julius Fields |
 | Ensemble | Lois Van Pelt |
 | Ensemble | Louis Kosman |
-| Ensemble | Martha King |
 | Ensemble | Merritt Thompson |
 | Ensemble | Nathaniel Horne |
-| Ensemble | Barney Johnston |
 | Ensemble | Oran Osburn |
-| Ensemble | Beatrice Bushkin |
 | Ensemble | Paul Dixon |
 | Ensemble; Fabric Salesman | Barney Johnston |
 | Ensemble; Haberdashery Clerk | Frank Green |
@@ -919,17 +813,11 @@ No pre-Broadway engagement recorded.
 | Grandmother Dulaine; Mrs. Porcelain | Natalie Core |
 | Kakou | Carol Brice |
 | M. Augustin Haussey | Richard Graham |
-| M. LaFosse | Lanier Davis |
-| Maudey | Brenda Long |
 | Maudey | Brenda Longman |
 | Miss Diggs | Janyce Wagner |
 | Mr. Bean | James Millhollin |
 | Mrs. LeClerc; Ensemble | Martha King |
-| Mrs. Porcelain | Natalie Core |
 | Mrs. Sophie Bellop | Edith King |
-| The Charwoman | Virginia Capers |
-| Unnamed role | Jeannine Masterson |
-| Unnamed role | Mark Zeller |
 
 Roles are alphabetical; the source does not preserve billing order.
 

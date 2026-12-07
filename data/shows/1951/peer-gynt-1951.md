@@ -37,55 +37,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble"
-      performer: "Anne Hegira"
-      person_id: "5833"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dancer"
-      performer: "Barbara Gaye"
-      person_id: "8227"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dancer"
-      performer: "Beverlee Bozeman"
-      person_id: "10911"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Anitra's Attendant"
-      performer: "Bob Emmett"
-      person_id: "11981"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "The Ugly Brat"
-      performer: "Ed Horner"
-      person_id: "26580"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Mads Father"
-      performer: "Edward Binns"
-      person_id: "27702"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dancer"
-      performer: "Irving Burton"
-      person_id: "48727"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Peer Gynt"
       performer: "John Garfield"
       person_id: "57526"
@@ -93,51 +44,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Herr Trompetstraale"
-      performer: "John Randolph"
-      person_id: "58402"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dr. Begriffenfeldt"
-      performer: "Joseph Anthony"
-      person_id: "59389"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "A Buttonmolder"
       performer: "Karl Malden"
       person_id: "61916"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Mads Mother"
-      performer: "Lisa Baker"
-      person_id: "67956"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dancer"
-      performer: "Lou Yetter"
-      person_id: "68955"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dancer"
-      performer: "Lucille Patton"
-      person_id: "69937"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Mahlon Naill"
-      person_id: "71669"
       billing: null
       start: null
       end: null
@@ -156,51 +65,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ingrid's Father"
-      performer: "Nehemiah Persoff"
-      person_id: "84089"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Patricia Birsh"
-      person_id: "86927"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Solveig"
       performer: "Pearl Lang"
       person_id: "88388"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ingrid's Mother"
-      performer: "Peggy Meredith"
-      person_id: "88631"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "A Thief"
-      performer: "Ray Gordon"
-      person_id: "91524"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Rebecca Darke"
-      person_id: "91858"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Mr. Cotton"
-      performer: "Richard Purdy"
-      person_id: "93062"
       billing: null
       start: null
       end: null
@@ -215,13 +82,6 @@ people:
     - character: "Anitra"
       performer: "Sono Osato"
       person_id: "100576"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Anitra's Attendant"
-      performer: "Stuart Hodes"
-      person_id: "101836"
       billing: null
       start: null
       end: null
@@ -576,32 +436,19 @@ No pre-Broadway engagement recorded.
 | A Buttonmolder | Karl Malden |
 | A Greenclad Woman | Sherry Britton |
 | A Healer; Ensemble; The Ugly Brat | Ed Horner |
-| A Thief | Ray Gordon |
 | A Thief; An Elderly Man; Ensemble; The Master Cook | Ray Gordon |
 | Aase | Mildred Dunnock |
 | An Elderly Woman; Ensemble | Anne Boley |
 | Anitra | Sono Osato |
-| Anitra's Attendant | Stuart Hodes |
-| Anitra's Attendant | Bob Emmett |
 | Anitra's Attendant; Dancer; Ensemble | Stuart Hodes |
 | Anitra's Attendant; Dancer; Ensemble | Bob Emmett |
 | Anitra's Attendant; Dancer; Ensemble | Patricia Birsh |
 | Aslak; Ensemble; Herr Trompetstraale; The Voice | John Randolph |
-| Dancer | Beverlee Bozeman |
-| Dancer | Irving Burton |
-| Dancer | Lou Yetter |
-| Dancer | Lucille Patton |
-| Dancer | Barbara Gaye |
 | Dancer; Ensemble | Irving Burton |
 | Dancer; Ensemble | Lou Yetter |
-| Dr. Begriffenfeldt | Joseph Anthony |
 | Dr. Begriffenfeldt; Monsieur Ballon; Solveig's Father | Joseph Anthony |
 | Ensemble | Ann Boley |
-| Ensemble | Anne Hegira |
-| Ensemble | Mahlon Naill |
 | Ensemble | Margaret Feury |
-| Ensemble | Patricia Birsh |
-| Ensemble | Rebecca Darke |
 | Ensemble; Herr Von Eberkopf; Mads Father | Edward Binns |
 | Ensemble; Hussein; Mr. Cotton | Richard Purdy |
 | Ensemble; Ingrid | Rebecca Darke |
@@ -609,18 +456,11 @@ No pre-Broadway engagement recorded.
 | Ensemble; Kari; Mads Mother | Lisa Baker |
 | Ensemble; Mads Moen | Mahlon Naill |
 | Ensemble; Solveig's Mother | Anne Hegira |
-| Herr Trompetstraale | John Randolph |
-| Ingrid's Father | Nehemiah Persoff |
 | Ingrid's Father; The Troll King | Nehemiah Persoff |
-| Ingrid's Mother | Peggy Meredith |
-| Mads Father | Edward Binns |
-| Mads Mother | Lisa Baker |
-| Mr. Cotton | Richard Purdy |
 | Peer Gynt | John Garfield |
 | Singer | Aviva |
 | Solveig | Pearl Lang |
 | The Flutist | Hillel |
-| The Ugly Brat | Ed Horner |
 
 Roles are alphabetical; the source does not preserve billing order.
 

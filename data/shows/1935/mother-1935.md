@@ -37,20 +37,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Scab"
-      performer: "Charles Niemeyer"
-      person_id: "16788"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Lydia Antonovna"
-      performer: "Frances Bavier"
-      person_id: "34544"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Worker"
       performer: "Guy Smith Jr."
       person_id: "42376"
@@ -61,20 +47,6 @@ people:
     - character: "Pelagea Vlasova"
       performer: "Helen Henry"
       person_id: "45279"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Yegor Luchin"
-      performer: "Herbert Rudley"
-      person_id: "46709"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Woman"
-      performer: "Hester Sondergaard"
-      person_id: "46916"
       billing: null
       start: null
       end: null
@@ -93,20 +65,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Vasil Yefimovich"
-      performer: "Lee J Cobb"
-      person_id: "65634"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Sostakovich"
-      performer: "Lester Lonergan Jr."
-      person_id: "66846"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ivan Vesovchikov"
       performer: "Martin Wolfson"
       person_id: "75392"
@@ -114,30 +72,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "A Servant Girl"
-      performer: "Millicent Green"
-      person_id: "79983"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Worker"
       performer: "Robert Miller"
       person_id: "94546"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Nicolai Ivanovich Vesovchikov"
-      performer: "Stanley G Wood"
-      person_id: "100876"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "An Official"
-      performer: "Tony Ross"
-      person_id: "105957"
       billing: null
       start: null
       end: null
@@ -374,31 +311,22 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | A Doctor; The Inspector; Worker | James Macdonald |
-| A Servant Girl | Millicent Green |
-| An Official | Tony Ross |
 | Andrei Maximovitch Nachodka; Yegor Luchin; Worker | Herbert Rudley |
 | Anton; A Prison Guard; An Official | Tony Ross |
 | Gatekeeper; Scab; Worker | Charles Niemeyer |
 | Ivan Vesovchikov | Martin Wolfson |
 | Karpow; Sostakovich | Lester Lonergan Jr. |
-| Lydia Antonovna | Frances Bavier |
 | Lydia Antonovna; The Butcher's Wife; Woman | Frances Bavier |
 | Masha; A Woman in Black; Another Tenant; Woman | Hester Sondergaard |
-| Nicolai Ivanovich Vesovchikov | Stanley G Wood |
 | Nicolai Ivanovich Vesovchikov; Worker | Stanley G Wood |
 | Pavel Vlasov | John Boruff |
 | Pelagea Vlasova | Helen Henry |
-| Scab | Charles Niemeyer |
 | Smilgin; Vasil Yefimovich; A Policeman; Worker | Lee J Cobb |
-| Sostakovich | Lester Lonergan Jr. |
 | The Inspector | "ii" James Macdonald |
-| Vasil Yefimovich | Lee J Cobb |
 | Vera Stefanovna; A Servant Girl | Millicent Green |
-| Woman | Hester Sondergaard |
 | Worker | Bradley Louis Roberts |
 | Worker | Guy Smith Jr. |
 | Worker | Robert Miller |
-| Yegor Luchin | Herbert Rudley |
 
 Roles are alphabetical; the source does not preserve billing order.
 

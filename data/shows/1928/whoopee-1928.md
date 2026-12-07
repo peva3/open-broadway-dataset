@@ -31,13 +31,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Ziegfeld Glorified Girl"
-      performer: "Adele Smith"
-      person_id: "1046"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Gyspy Joe Dancer"
       performer: "Agnes Ayres"
       person_id: "1280"
@@ -45,23 +38,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ziegfeld Glorified Girl"
-      performer: "Agnes O'Laughlin"
-      person_id: "1358"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Chester Underwood"
       performer: "Albert Hackett"
       person_id: "2097"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Gyspy Joe Dancer"
-      performer: "Ann Brown"
-      person_id: "5203"
       billing: null
       start: null
       end: null
@@ -94,13 +73,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Joe"
-      performer: "Bob Rice"
-      person_id: "12129"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Gyspy Joe Dancer"
       performer: "Bobbe Weeks"
       person_id: "12195"
@@ -111,13 +83,6 @@ people:
     - character: "Ziegfeld Glorified Girl"
       performer: "Bobbie Wellsley"
       person_id: "12234"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Gentleman of the Ensemble"
-      performer: "Buddy Ebsen"
-      person_id: "13419"
       billing: null
       start: null
       end: null
@@ -143,13 +108,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Stetson Boy Dancer"
-      performer: "Chas Mayon"
-      person_id: "17425"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Black Eagle"
       performer: "Caupolican"
       person_id: "17610"
@@ -164,13 +122,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ziegfeld Glorified Girl"
-      performer: "Connie Owens"
-      person_id: "19465"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Gentleman of the Ensemble"
       performer: "David Labris"
       person_id: "21947"
@@ -181,20 +132,6 @@ people:
     - character: "Gentleman of the Ensemble"
       performer: "Don Hudson"
       person_id: "23994"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ziegfeld Glorified Girl"
-      performer: "Dorothy Brown"
-      person_id: "24901"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Modernistic Ballet"
-      performer: "Dorothy Flood"
-      person_id: "25077"
       billing: null
       start: null
       end: null
@@ -237,27 +174,6 @@ people:
     - character: "Gentleman of the Ensemble"
       performer: "Edward Nadeau"
       person_id: "28166"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ziegfeld Glorified Girl"
-      performer: "Elaine Mann"
-      person_id: "28904"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Gyspy Joe Dancer"
-      performer: "Elenor Hunt"
-      person_id: "29269"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ziegfeld Glorified Girl"
-      performer: "Elsie Behrens"
-      person_id: "30298"
       billing: null
       start: null
       end: null
@@ -325,34 +241,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Stetson Boy Dancer"
-      performer: "Gil White"
-      person_id: "40453"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ziegfeld Glorified Girl"
-      performer: "Gladys Glad"
-      person_id: "40780"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ziegfeld Glorified Girl"
-      performer: "Gwendolyn Milne"
-      person_id: "42446"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Gentleman of the Ensemble"
-      performer: "Harold Ettos"
-      person_id: "43267"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ziegfeld Glorified Girl"
       performer: "Hazel Forbes"
       person_id: "44752"
@@ -395,13 +283,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Gentleman of the Ensemble"
-      performer: "Jack Lewis"
-      person_id: "50423"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Sheriff Bob Wells"
       performer: "Jack Rutherford"
       person_id: "50624"
@@ -409,44 +290,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Tejou"
-      performer: "Jack Shaw"
-      person_id: "50649"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Comulo"
-      performer: "James P Houston"
-      person_id: "52009"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ziegfeld Glorified Girl"
-      performer: "Jean Ackerman"
-      person_id: "53403"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ziegfeld Glorified Girl"
       performer: "Jerry Rogers"
       person_id: "55012"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Gentleman of the Ensemble"
-      performer: "Joe Minitello"
-      person_id: "56431"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ziegfeld Glorified Girl"
-      performer: "Josephine Adair"
-      person_id: "60128"
       billing: null
       start: null
       end: null
@@ -465,58 +311,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ziegfeld Glorified Girl"
-      performer: "Lillian Ostrum"
-      person_id: "67500"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Judson Morgan"
       performer: "Louis Morrell"
       person_id: "69200"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ziegfeld Glorified Girl"
-      performer: "Louise Joyce"
-      person_id: "69502"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ziegfeld Glorified Girl"
-      performer: "Mabel Baade"
-      person_id: "70921"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Gyspy Joe Dancer"
-      performer: "Madeline Dunbar"
-      person_id: "71306"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Gyspy Joe Dancer"
-      performer: "Marie Conway"
-      person_id: "73394"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Modernistic Ballet"
-      performer: "Marion Roberts"
-      person_id: "74183"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ziegfeld Glorified Girl"
-      performer: "Mary Coyle"
-      person_id: "75686"
       billing: null
       start: null
       end: null
@@ -542,44 +339,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ziegfeld Glorified Girl"
-      performer: "Muriel Finley"
-      person_id: "82927"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Gyspy Joe Dancer"
-      performer: "Muriel Gray"
-      person_id: "82934"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Virginia"
-      performer: "Myrna Darby"
-      person_id: "83148"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Modernistic Ballet"
-      performer: "Olga Loft"
-      person_id: "85764"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Pearl/Eleanor"
       performer: "Olive Brady"
       person_id: "85828"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Gyspy Joe Dancer"
-      performer: "Pat O'Day"
-      person_id: "86845"
       billing: null
       start: null
       end: null
@@ -601,13 +363,6 @@ people:
     - character: "Ziegfeld Glorified Girl"
       performer: "Peggy Bancroft"
       person_id: "88482"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ziegfeld Glorified Girl"
-      performer: "Rita Riecker"
-      person_id: "93533"
       billing: null
       start: null
       end: null
@@ -654,13 +409,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Stetson Boy Dancer"
-      performer: "Tom Hughes"
-      person_id: "105449"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Gentleman of the Ensemble"
       performer: "Tom Leventhal"
       person_id: "105487"
@@ -696,13 +444,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Gyspy Joe Dancer"
-      performer: "Wynne Lark"
-      person_id: "112172"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ziegfeld Glorified Girl"
       performer: "Yvonne Hughes"
       person_id: "112418"
@@ -720,13 +461,6 @@ people:
     - character: "Mable; Ziegfeld Glorified Girl"
       performer: "Josephine Adair"
       person_id: "60128"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Eleanor; Pearl"
-      performer: "Olive Brady"
-      person_id: "85828"
       billing: null
       start: null
       end: null
@@ -1199,24 +933,18 @@ No pre-Broadway engagement recorded.
 | Black Eagle | Caupolican |
 | Black Eagle | Chief Caupolican |
 | Chester Underwood | Albert Hackett |
-| Comulo | James P Houston |
-| Eleanor; Pearl | Olive Brady |
 | Estelle; Ziegfeld Glorified Girl | Jean Ackerman |
 | Gentleman of the Ensemble | Tom Leventhal |
 | Gentleman of the Ensemble | Waldo Roberts |
 | Gentleman of the Ensemble | Bob Forte |
-| Gentleman of the Ensemble | Buddy Ebsen |
 | Gentleman of the Ensemble | Charles Pettinger |
 | Gentleman of the Ensemble | David Labris |
 | Gentleman of the Ensemble | Don Hudson |
 | Gentleman of the Ensemble | Edward Nadeau |
 | Gentleman of the Ensemble | Frank Ericson |
 | Gentleman of the Ensemble | George Huntington |
-| Gentleman of the Ensemble | Harold Ettos |
 | Gentleman of the Ensemble | Irving Ross |
 | Gentleman of the Ensemble | Jack Henry James |
-| Gentleman of the Ensemble | Jack Lewis |
-| Gentleman of the Ensemble | Joe Minitello |
 | Gentleman of the Ensemble | Matt Webster |
 | Gentleman of the Ensemble | Sam Bunin |
 | Gentleman of the Ensemble | Jack James |
@@ -1227,16 +955,9 @@ No pre-Broadway engagement recorded.
 | Gentleman of the Ensemble; Stetson Boy Dancer | Harold Ettos |
 | Gentleman of the Ensemble; Stetson Boy Dancer | Jack Lewis |
 | Gentleman of the Ensemble; Stetson Boy Dancer | Joe Minitello |
-| Gyspy Joe Dancer | Wynne Lark |
 | Gyspy Joe Dancer | Bobbe Weeks |
 | Gyspy Joe Dancer | Agnes Ayres |
 | Gyspy Joe Dancer | Dorothy Paterson |
-| Gyspy Joe Dancer | Elenor Hunt |
-| Gyspy Joe Dancer | Ann Brown |
-| Gyspy Joe Dancer | Madeline Dunbar |
-| Gyspy Joe Dancer | Marie Conway |
-| Gyspy Joe Dancer | Muriel Gray |
-| Gyspy Joe Dancer | Pat O'Day |
 | Gyspy Joe Dancer; Modernistic Ballet; Ziegfeld Glorified Girl | Agnes O'Laughlin |
 | Gyspy Joe Dancer; Modernistic Ballet; Ziegfeld Glorified Girl | Dorothy Brown |
 | Gyspy Joe Dancer; Modernistic Ballet; Ziegfeld Glorified Girl | Dorothy Flood |
@@ -1266,7 +987,6 @@ No pre-Broadway engagement recorded.
 | Jack | Jack Gifford |
 | Jerome Underwood | Spencer Charters |
 | Jim Carson; Tejou; Timothy Sloane | Jack Shaw |
-| Joe | Bob Rice |
 | Joe; Morton | Bob Rice |
 | Judson Morgan | Louis Morrell |
 | Leslie Daw | Ruth Etting |
@@ -1274,60 +994,36 @@ No pre-Broadway engagement recorded.
 | Ma-ta-pe | Sylvia Adam |
 | Mable; Ziegfeld Glorified Girl | Josephine Adair |
 | Mary Custer | Ethel Shutta |
-| Modernistic Ballet | Dorothy Flood |
-| Modernistic Ballet | Marion Roberts |
-| Modernistic Ballet | Olga Loft |
 | Pearl/Eleanor | Olive Brady |
 | Pete | Frank Frey |
 | Sally Morgan | Frances Upton |
 | Sheriff Bob Wells | Jack Rutherford |
-| Stetson Boy Dancer | Tom Hughes |
 | Stetson Boy Dancer | Bill Erickson |
 | Stetson Boy Dancer | Charles Mayon |
-| Stetson Boy Dancer | Chas Mayon |
-| Stetson Boy Dancer | Gil White |
-| Tejou | Jack Shaw |
 | The Padre | Frank Colleti |
-| Virginia | Myrna Darby |
 | Virginia; Ziegfeld Glorified Girl | Myrna Darby |
 | Vivian | Freda Mierse |
 | Wanenis | Paul Gregory |
 | Yolandi | Tamara Geva |
-| Ziegfeld Glorified Girl | Adele Smith |
 | Ziegfeld Glorified Girl | Betty Dumbris |
 | Ziegfeld Glorified Girl | Betty Gray |
 | Ziegfeld Glorified Girl | Valerie Raemier |
 | Ziegfeld Glorified Girl | Vivian Hall |
 | Ziegfeld Glorified Girl | Yvonne Hughes |
 | Ziegfeld Glorified Girl | Bobbie Wellsley |
-| Ziegfeld Glorified Girl | Agnes O'Laughlin |
 | Ziegfeld Glorified Girl | Catherine Moylan |
 | Ziegfeld Glorified Girl | Colette Ayers |
-| Ziegfeld Glorified Girl | Connie Owens |
-| Ziegfeld Glorified Girl | Dorothy Brown |
 | Ziegfeld Glorified Girl | Dorothy Patterson |
-| Ziegfeld Glorified Girl | Elaine Mann |
-| Ziegfeld Glorified Girl | Elsie Behrens |
 | Ziegfeld Glorified Girl | Francis Guinan |
 | Ziegfeld Glorified Girl | Frieda Mierse |
-| Ziegfeld Glorified Girl | Gladys Glad |
-| Ziegfeld Glorified Girl | Gwendolyn Milne |
 | Ziegfeld Glorified Girl | Hazel Forbes |
 | Ziegfeld Glorified Girl | Helen Lehigh |
 | Ziegfeld Glorified Girl | Helen Walsh |
-| Ziegfeld Glorified Girl | Jean Ackerman |
 | Ziegfeld Glorified Girl | Jerry Rogers |
-| Ziegfeld Glorified Girl | Josephine Adair |
 | Ziegfeld Glorified Girl | Lillian Knight |
-| Ziegfeld Glorified Girl | Lillian Ostrum |
-| Ziegfeld Glorified Girl | Louise Joyce |
-| Ziegfeld Glorified Girl | Mabel Baade |
-| Ziegfeld Glorified Girl | Mary Coyle |
 | Ziegfeld Glorified Girl | Meredith Howard |
-| Ziegfeld Glorified Girl | Muriel Finley |
 | Ziegfeld Glorified Girl | Pauline Ray |
 | Ziegfeld Glorified Girl | Peggy Bancroft |
-| Ziegfeld Glorified Girl | Rita Riecker |
 | Ziegfeld Glorified Girl | Ruth Downey |
 
 Roles are alphabetical; the source does not preserve billing order.

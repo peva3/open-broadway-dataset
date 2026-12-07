@@ -51,13 +51,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ballot Box Sam"
-      performer: "Frank Horton"
-      person_id: "35578"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Reed Harmon"
       performer: "Gay B Kingston"
       person_id: "37823"
@@ -89,13 +82,6 @@ people:
     - character: "Jack Manners"
       performer: "John Burkell"
       person_id: "56996"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Sam Raynor"
-      performer: "John O Hewitt"
-      person_id: "58266"
       billing: null
       start: null
       end: null
@@ -215,13 +201,6 @@ people:
     - character: "Ballot Box Sam; Sergeant McConnell"
       performer: "Frank Horton"
       person_id: "35578"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Steve; Steve"
-      performer: "Pat Kane"
-      person_id: "86813"
       billing: null
       start: null
       end: null
@@ -352,7 +331,6 @@ No pre-Broadway engagement recorded.
 | Alice Jones | Helen Dumas |
 | Alice Jones | Helene Dumas |
 | Badger Kate | Kay Mallory |
-| Ballot Box Sam | Frank Horton |
 | Ballot Box Sam; Sergeant McConnell | Frank Horton |
 | Bill; Sam Raynor | John O Hewitt |
 | Captain Jennings | Clifton Self |
@@ -367,11 +345,9 @@ No pre-Broadway engagement recorded.
 | Noah Withers | Will Marsh |
 | Reed Harmon | Gay B Kingston |
 | Robert Gildad | Leo Donnelly |
-| Sam Raynor | John O Hewitt |
 | Senator Stevens, "Big Bill" | Joseph Burton |
 | Smith | Charles Slattery |
 | Steve | Pat Kane |
-| Steve; Steve | Pat Kane |
 | The "Yellow Kid" | Thomas Blake |
 | The "Yellow Kid" | Tom Blake |
 | Tim Doonan | James T Ford |

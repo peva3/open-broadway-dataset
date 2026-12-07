@@ -149,23 +149,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Native Soldier"
-      performer: "M Aki"
-      person_id: "70554"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Capt. Paul Lehrisson"
       performer: "Maurice Burke"
       person_id: "77110"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Major Michaud"
-      performer: "Robert Toms"
-      person_id: "94902"
       billing: null
       start: null
       end: null
@@ -194,13 +180,6 @@ people:
     - character: "Native Secretary"
       performer: "WW Sinigh"
       person_id: "108745"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Capt. Baudoin"
-      performer: "William Boren"
-      person_id: "110275"
       billing: null
       start: null
       end: null
@@ -380,7 +359,6 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Annamite Woman | Josephine Wehn |
 | Cambodian Dancer | Helen Kim |
-| Capt. Baudoin | William Boren |
 | Capt. Baudoin; First French Soldier | William Boren |
 | Capt. Paul Lehrisson | Maurice Burke |
 | Col. Urban Chauvet | Felix Krembs |
@@ -396,13 +374,11 @@ No pre-Broadway engagement recorded.
 | Major de Brissac | Dudley Hawley |
 | Major de Brissac | H Dudley Hawley |
 | Major de Brissac | Harold Woolf |
-| Major Michaud | Robert Toms |
 | Major Michaud; Second French Soldier | Robert Toms |
 | Mama Thi-Bao | Vera G Hurst |
 | Mama Thi-Bao | Vera Hurst |
 | Nanette | Ara Gerald |
 | Native Secretary | WW Sinigh |
-| Native Soldier | M Aki |
 | Native Soldier; Orderly | M Aki |
 | Quyen | Alan Campbell |
 | Second Street Woman | Korena Rove |

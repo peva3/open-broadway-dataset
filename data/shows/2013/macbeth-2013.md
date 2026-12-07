@@ -44,13 +44,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Siward"
-      performer: "Austin Durant"
-      person_id: "7781"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "First Murderer"
       performer: "Ben Horner"
       person_id: "9217"
@@ -72,30 +65,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Bloody Sergeant"
-      performer: "Byron Jennings"
-      person_id: "13638"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "An English Doctor"
-      performer: "Christopher McHale"
-      person_id: "18118"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Macduff"
       performer: "Daniel Sunjata"
       person_id: "21073"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Lennox"
-      performer: "Derek Wilson"
-      person_id: "23137"
       billing: null
       start: null
       end: null
@@ -114,58 +86,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble"
-      performer: "Jeremiah Maestas"
-      person_id: "54705"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Porter"
-      performer: "John Glover"
-      person_id: "57566"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Cathness"
-      performer: "John Patrick Doherty"
-      person_id: "58309"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Malcolm"
       performer: "Jon Orsini"
       person_id: "59052"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Witch"
-      performer: "Malcolm Gets"
-      person_id: "71761"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Fleance"
-      performer: "Nathan Stark"
-      person_id: "83949"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Graymalkin"
-      performer: "Patrick Vaill"
-      person_id: "87267"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Paddock"
-      performer: "Paul Kite"
-      person_id: "87756"
       billing: null
       start: null
       end: null
@@ -177,44 +100,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble"
-      performer: "Ruy Iskandar"
-      person_id: "97519"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Macduff Boy"
       performer: "Sam Poon"
       person_id: "98173"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Shirine Babb"
-      person_id: "99869"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Stephanie Fieger"
-      person_id: "101134"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Menteth"
-      performer: "Triney Sandoval"
-      person_id: "106173"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Young Siward"
-      performer: "Tyler Lansing Weaks"
-      person_id: "106346"
       billing: null
       start: null
       end: null
@@ -988,28 +876,18 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| An English Doctor | Christopher McHale |
 | An Old Man/A Messenger/An English Doctor; Ensemble | Christopher McHale |
 | Banquo | Brian d'Arcy James |
-| Bloody Sergeant | Byron Jennings |
-| Cathness | John Patrick Doherty |
 | Cathness; Ensemble | John Patrick Doherty |
 | Donalbain; Ensemble | Ruy Iskandar |
 | Duncan | Richard Easton |
-| Ensemble | Stephanie Fieger |
-| Ensemble | Jeremiah Maestas |
-| Ensemble | Ruy Iskandar |
-| Ensemble | Shirine Babb |
 | First Murderer | Ben Horner |
-| Fleance | Nathan Stark |
 | Fleance; Ensemble | Nathan Stark |
-| Graymalkin | Patrick Vaill |
 | Graymalkin; Ensemble | Patrick Vaill |
 | Harpier; Ensemble | Stephanie Fieger |
 | Hecate | Francesca Faridany |
 | Lady Macbeth | Anne Marie Duff |
 | Lady Macduff | Bianca Amato |
-| Lennox | Derek Wilson |
 | Lennox; Ensemble | Derek Wilson |
 | Macbeth | Ethan Hawke |
 | Macbeth Attendant; Ensemble | Shirine Babb |
@@ -1018,21 +896,15 @@ No pre-Broadway engagement recorded.
 | Macduff Boy | Sam Poon |
 | Malcolm | Jon Orsini |
 | Malcolm (son of Duncan) | Jonny Orsini |
-| Menteth | Triney Sandoval |
 | Menteth; Ensemble | Triney Sandoval |
 | Murderer 1; Ensemble | Ben Horner |
 | Murderer 2/Siward; Ensemble | Austin Durant |
-| Paddock | Paul Kite |
 | Paddock; Ensemble | Paul Kite |
-| Porter | John Glover |
 | Rosse | Aaron Krohn |
 | Seyton; Ensemble | Jeremiah Maestas |
-| Siward | Austin Durant |
-| Witch | Malcolm Gets |
 | Witch; A Porter/Murderer 3 | John Glover |
 | Witch; Angus | Malcolm Gets |
 | Witch; Bloody Sergeant/A Lord | Byron Jennings |
-| Young Siward | Tyler Lansing Weaks |
 | Young Siward; Ensemble | Tyler Lansing Weaks |
 
 Roles are alphabetical; the source does not preserve billing order.

@@ -37,13 +37,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Julia"
-      performer: "Catherine Lacey"
-      person_id: "15403"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "A Servitor"
       performer: "Charles Crompton"
       person_id: "16129"
@@ -107,23 +100,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Tessa"
-      performer: "Marian Litenius"
-      person_id: "73219"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Marietta"
       performer: "May Ediss"
       person_id: "77620"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "A Baker's Boy"
-      performer: "Patrick Glasgow"
-      person_id: "87181"
       billing: null
       start: null
       end: null
@@ -313,7 +292,6 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| A Baker's Boy | Patrick Glasgow |
 | A Major-Domo | Edward Broadley |
 | A Servitor | Charles Crompton |
 | A Servitor | Frank Woodruff |
@@ -327,11 +305,9 @@ No pre-Broadway engagement recorded.
 | Emilia | Phoebe Coyne |
 | Francesco de' Medici | Wilfred Walter |
 | Giovanna of Austria | Lea Penman |
-| Julia | Catherine Lacey |
 | Marietta | May Ediss |
 | Piere Buonaventuri | Howard Bailey |
 | Scipio; A Baker's Boy | Patrick Glasgow |
-| Tessa | Marian Litenius |
 | Tessa; A Lady-in-Waiting | Marian Litenius |
 | Vettora | Kemble Knight |
 

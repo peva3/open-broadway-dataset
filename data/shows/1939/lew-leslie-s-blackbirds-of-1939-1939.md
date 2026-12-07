@@ -431,13 +431,6 @@ people:
       end: null
       note: null
     - character: "Performer"
-      performer: "Norma Miller"
-      person_id: "85321"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
       performer: "Norman McConny"
       person_id: "85451"
       billing: null
@@ -790,7 +783,6 @@ No pre-Broadway engagement recorded.
 | Performer | Lena Horne |
 | Performer | Lorenza Roberson |
 | Performer | Atta Blake |
-| Performer | Norma Miller |
 | Performer | Norman McConny |
 | Performer | Ralph Brown |
 | Performer; Whitey's Lindy Hoppers | Norma Miller |

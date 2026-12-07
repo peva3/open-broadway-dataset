@@ -44,13 +44,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Gabrielle Bertin"
-      performer: "Ann Hodges"
-      person_id: "5299"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Dancer"
       performer: "Anna Marie Moylan"
       person_id: "5632"
@@ -962,7 +955,6 @@ No pre-Broadway engagement recorded.
 | Dancer; Gabrielle Bertin | Ann Hodges |
 | David Jordan | John Carter |
 | David Jordan | Richard Kiley |
-| Gabrielle Bertin | Ann Hodges |
 | Jeanette Valmy | Noelle Adam |
 | Louis dePourtal | Mitchell Gregg |
 | Luc Delbert | Alvin Epstein |

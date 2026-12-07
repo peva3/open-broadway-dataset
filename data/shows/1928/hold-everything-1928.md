@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Ensemble"
-      performer: "Adele Fitzgerald"
-      person_id: "984"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Betty Dunn"
       performer: "Alice Boulden"
       person_id: "3162"
@@ -68,13 +61,6 @@ people:
     - character: "Norine Lloyd"
       performer: "Betty Compton"
       person_id: "10546"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Betty Morton"
-      person_id: "10745"
       billing: null
       start: null
       end: null
@@ -121,13 +107,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble"
-      performer: "Dorothy Graham"
-      person_id: "25108"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "\"Pop\" O'Keefe"
       performer: "Edmund Elton"
       person_id: "27293"
@@ -138,20 +117,6 @@ people:
     - character: "Lady of the Ensemble"
       performer: "Edna Burford"
       person_id: "27394"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Elinor Wheeler"
-      person_id: "29365"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Emily Losen"
-      person_id: "30734"
       billing: null
       start: null
       end: null
@@ -173,20 +138,6 @@ people:
     - character: "Lady of the Ensemble"
       performer: "Gene Brady"
       person_id: "37904"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Gene Scott"
-      person_id: "38034"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Georgianna Orr"
-      person_id: "39774"
       billing: null
       start: null
       end: null
@@ -268,27 +219,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble"
-      performer: "Jolo Marino"
-      person_id: "59007"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Katherine Black"
-      person_id: "62205"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Lylian Ojala"
-      person_id: "70348"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Lady of the Ensemble"
       performer: "May Rena Grady"
       person_id: "77757"
@@ -366,13 +296,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble"
-      performer: "Rose Doll"
-      person_id: "96087"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Lady of the Ensemble"
       performer: "Ruth Sato"
       person_id: "97400"
@@ -383,13 +306,6 @@ people:
     - character: "Gentleman of the Ensemble"
       performer: "Sol Perla"
       person_id: "100474"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Sugar O'Niell"
-      person_id: "101963"
       billing: null
       start: null
       end: null
@@ -758,24 +674,12 @@ No pre-Broadway engagement recorded.
 | Betty Dunn | Alice Boulden |
 | Bob Morgan | Robert O'Brien |
 | Dan Larkin | Frank Allworth |
-| Ensemble | Sugar O'Niell |
-| Ensemble | Betty Morton |
 | Ensemble | Wallie Gardner |
 | Ensemble | Dian La Shay |
-| Ensemble | Dorothy Graham |
-| Ensemble | Elinor Wheeler |
-| Ensemble | Emily Losen |
-| Ensemble | Gene Scott |
-| Ensemble | Georgianna Orr |
 | Ensemble | Gus Schilling |
 | Ensemble | Harry King |
 | Ensemble | Herbert Sampson |
-| Ensemble | Jolo Marino |
-| Ensemble | Katherine Black |
-| Ensemble | Lylian Ojala |
 | Ensemble | Raymond Hunt |
-| Ensemble | Rose Doll |
-| Ensemble | Adele Fitzgerald |
 | Gentleman of the Ensemble | Sol Perla |
 | Gentleman of the Ensemble | Wallie Gardner |
 | Gentleman of the Ensemble | Gus Schilling |

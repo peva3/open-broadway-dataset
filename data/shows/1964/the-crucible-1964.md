@@ -114,13 +114,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Sarah Good"
-      performer: "Mary Hara"
-      person_id: "75837"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Tituba"
       performer: "Osceola Archer"
       person_id: "86280"
@@ -371,7 +364,6 @@ No pre-Broadway engagement recorded.
 | Rebecca Nurse | Betty Sinclair |
 | Reverend John Hale | Denholm Elliott |
 | Reverend Samuel Parris | Ben Yaffee |
-| Sarah Good | Mary Hara |
 | Thomas Putnam | G Wood |
 | Tituba | Osceola Archer |
 

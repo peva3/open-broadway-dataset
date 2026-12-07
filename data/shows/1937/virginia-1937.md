@@ -240,13 +240,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Phyllis"
-      performer: "Esta Elman"
-      person_id: "31723"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble"
       performer: "Eunice Northup"
       person_id: "32553"
@@ -369,13 +362,6 @@ people:
     - character: "Corps du Ballet member"
       performer: "Harold Taub"
       person_id: "43446"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Helen Carroll"
-      person_id: "45057"
       billing: null
       start: null
       end: null
@@ -852,13 +838,6 @@ people:
     - character: "Ensemble"
       performer: "Tom Scott"
       person_id: "105604"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Major-Domo"
-      performer: "Tom Tempest"
-      person_id: "105636"
       billing: null
       start: null
       end: null
@@ -1367,7 +1346,6 @@ No pre-Broadway engagement recorded.
 | Ensemble | Gladys Haverty |
 | Ensemble | Gladys Vincent |
 | Ensemble | Gordon Felts |
-| Ensemble | Helen Carroll |
 | Ensemble | Herbert Goff |
 | Ensemble | Howard Warriner |
 | Ensemble | James Allison |
@@ -1409,11 +1387,9 @@ No pre-Broadway engagement recorded.
 | Juggler | James Evans &amp; Co. |
 | Juggler (Player of the Street Fair) | James Evans & Co. |
 | Lady Agatha | Mona Barrie |
-| Major-Domo | Tom Tempest |
 | Major-Domo; Stage Doorman | Tom Tempest |
 | Minnie Fortesque | Bertha Belmore |
 | Miranda | Avis Andrews |
-| Phyllis | Esta Elman |
 | Premier Dancer of Drury Lane | Valia Valentinoff |
 | Prima Ballerina of Drury Lane | Patricia Bowman |
 | Puppet Master | George Prentice |

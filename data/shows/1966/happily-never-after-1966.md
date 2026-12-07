@@ -30,41 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Performer"
-      performer: "Barbara Barrie"
-      person_id: "8126"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Gerald S O'Loughlin"
-      person_id: "39936"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Karen Black"
-      person_id: "61758"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Ken Kercheval"
-      person_id: "63176"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Rochelle Oliver"
-      person_id: "95235"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Joan Mills"
       performer: "Barbara Barrie"
       person_id: "8126"
@@ -341,11 +306,6 @@ No pre-Broadway engagement recorded.
 | Harry Mills | Gerald S O'Loughlin |
 | Joan Mills | Barbara Barrie |
 | Mary Kingsley | Rochelle Oliver |
-| Performer | Gerald S O'Loughlin |
-| Performer | Karen Black |
-| Performer | Ken Kercheval |
-| Performer | Barbara Barrie |
-| Performer | Rochelle Oliver |
 | Peter Kingsley | Ken Kercheval |
 | Sarah Mills | Karen Black |
 

@@ -51,27 +51,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "The Young Girl"
-      performer: "Noelle de Mosa"
-      person_id: "85126"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "The Libertine"
-      performer: "Jack Gansert"
-      person_id: "50257"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "The Young Workman"
-      performer: "Hans Zullig"
-      person_id: "43136"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ko-Ko (Lord High Executioner of Titipu)"
       performer: "Florenz Ames"
       person_id: "34329"
@@ -293,10 +272,7 @@ No pre-Broadway engagement recorded.
 | Pish-Tush (a Noble Lord) | Frederick Persson |
 | Pitti-Sing (one of Three Sisters, ward of Ko-Ko) | Mary Roche |
 | Pooh-Bah (Lord High Everything Else) | Bertram Peacock |
-| The Libertine | Jack Gansert |
 | The Mikado of Japan | Robert Pitkin |
-| The Young Girl | Noelle de Mosa |
-| The Young Workman | Hans Zullig |
 | Young Girl | Noelle de Mosa |
 | Young Workman | Hans Zullig |
 | Yum-Yum (one of Three Sisters, ward of Ko-Ko) | Kathleen Roche |

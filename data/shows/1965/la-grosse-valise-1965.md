@@ -44,20 +44,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Photographer"
-      performer: "Bernard Gauthron"
-      person_id: "9600"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "The Little Porter"
-      performer: "Bert Michaels"
-      person_id: "9897"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Nicolas"
       performer: "Brigitte Valadin"
       person_id: "13005"
@@ -100,13 +86,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "1st Scout"
-      performer: "George Tregre"
-      person_id: "39500"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Vlaminsky"
       performer: "Guy Bertil"
       person_id: "42310"
@@ -135,13 +114,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Pedralini"
-      performer: "John Maxim"
-      person_id: "58081"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Baby"
       performer: "Joyce Jillson"
       person_id: "60523"
@@ -149,30 +121,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Spanish Tourist"
-      performer: "Marcelo Gamboa"
-      person_id: "72137"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Other"
       performer: "Mary Zahn"
       person_id: "76357"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Baby's Maid"
-      performer: "Maureen Byrnes"
-      person_id: "77060"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Chief d'Etat"
-      performer: "Max Vialle"
-      person_id: "77426"
       billing: null
       start: null
       end: null
@@ -222,13 +173,6 @@ people:
     - character: "DeWalleyne"
       performer: "Sybil Bartrop"
       person_id: "102455"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "La Fouillette"
-      performer: "Tony Doonan"
-      person_id: "105876"
       billing: null
       start: null
       end: null
@@ -559,18 +503,14 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| 1st Scout | George Tregre |
 | 1st Scout; Other | George Tregre |
 | Andre | Jean Michel Mole |
 | Antoine | Michael Modo |
 | Baby | Joyce Jillson |
-| Baby's Maid | Maureen Byrnes |
 | Baby's Maid; Other | Maureen Byrnes |
-| Chief d'Etat | Max Vialle |
 | Chief of customs; Pedralini | John Maxim |
 | DeWalleyne | Sybil Bartrop |
 | Jean-Loup Roussel | Ronald Fraser |
-| La Fouillette | Tony Doonan |
 | La Fouillette; Berthozeau | Tony Doonan |
 | La Nana | France Arnell |
 | Mireille | Mireille Chazal |
@@ -585,18 +525,14 @@ No pre-Broadway engagement recorded.
 | Other | Ronn Forella |
 | Other | Diana Brill |
 | Other | Patricia Gosling |
-| Pedralini | John Maxim |
 | Pepito | Guy Grosso |
-| Photographer | Bernard Gauthron |
 | Photographer; Bald Man | Bernard Gauthron |
 | Photographer; Chief d'Etat | Max Vialle |
 | Raoul | Barry L Martin |
 | Spanish Tourist | Diane Coupé |
-| Spanish Tourist | Marcelo Gamboa |
 | Spanish Tourist; Other | Marcelo Gamboa |
 | Spanish Tourist; Other | Diane Coup&eacute; |
 | Svatsou the Clown (M. Cheri) | Victor Spinetti |
-| The Little Porter | Bert Michaels |
 | The Little Porter; Other | Bert Michaels |
 | Traveler to Bordeaux | Jacques Ebner |
 | Vlaminsky | Guy Bertil |

@@ -30,20 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Signora Cini"
-      performer: "Anita Dangler"
-      person_id: "5098"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Signora Frola"
-      performer: "Betty Miller"
-      person_id: "10739"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Signora Nenni"
       performer: "Christine Pickles"
       person_id: "17966"
@@ -86,23 +72,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Signora Ponza"
-      performer: "Esther Benson"
-      person_id: "31832"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Sirelli"
       performer: "George Pentecost"
       person_id: "39236"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Butler"
-      performer: "Gordon Gould"
-      person_id: "41282"
       billing: null
       start: null
       end: null
@@ -114,23 +86,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Centuri"
-      performer: "James Greene"
-      person_id: "51580"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Dina"
       performer: "Jennifer Harmon"
       person_id: "54538"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Agazzi"
-      performer: "Joseph Bird"
-      person_id: "59426"
       billing: null
       start: null
       end: null
@@ -145,20 +103,6 @@ people:
     - character: "Butler"
       performer: "Nicholas Martin"
       person_id: "84592"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dina"
-      performer: "Olivia Cole"
-      person_id: "86013"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Signora Ponza"
-      performer: "Patricia Conolly"
-      person_id: "86953"
       billing: null
       start: null
       end: null
@@ -205,13 +149,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Governor [Alternate]"
-      performer: "Dan Bly"
-      person_id: "20601"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Dina [Alternate]; Signora Ponza [Alternate]"
       performer: "Olivia Cole"
       person_id: "86013"
@@ -226,23 +163,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Laudisi [Alternate]"
-      performer: "Clayton Corzatte"
-      person_id: "18929"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Signora Cini [Alternate]; Signora Nenni"
       performer: "Anita Dangler"
       person_id: "5098"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Governor [Alternate]"
-      performer: "Will Geer"
-      person_id: "109957"
       billing: null
       start: null
       end: null
@@ -261,23 +184,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Signora Ponza [Alternate]"
-      performer: "Rosemary Harris"
-      person_id: "96280"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Signora Frola"
       performer: "Helen Hayes"
       person_id: "pbp-helenhayes"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Butler [Alternate]"
-      performer: "Nicholas Martin"
-      person_id: "84592"
       billing: null
       start: null
       end: null
@@ -289,23 +198,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Sirelli [Alternate]"
-      performer: "George Pentecost"
-      person_id: "39236"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Signora Nenni [Alternate]"
       performer: "Christina Pickles"
       person_id: "17872"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Governor [Alternate]"
-      performer: "Ellis Rabb"
-      person_id: "30110"
       billing: null
       start: null
       end: null
@@ -473,46 +368,31 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| Agazzi | Joseph Bird |
 | Agazzi | Richard Woods |
 | Agazzi [Alternate]; Centuri | Joseph Bird |
-| Butler | Gordon Gould |
 | Butler | Nicholas Martin |
-| Butler [Alternate] | Nicholas Martin |
 | Butler [Alternate]; Governor; Ponza [Alternate] | Gordon Gould |
 | Butler; Centuri [Alternate] | James Greene |
-| Centuri | James Greene |
 | Dina | Jennifer Harmon |
-| Dina | Olivia Cole |
 | Dina [Alternate]; Signora Ponza [Alternate] | Olivia Cole |
 | Governor | Will Geer |
 | Governor | Dan Bly |
 | Governor | Ellis Rabb |
-| Governor [Alternate] | Will Geer |
-| Governor [Alternate] | Dan Bly |
-| Governor [Alternate] | Ellis Rabb |
 | Laudisi | Clayton Corzatte |
 | Laudisi | Donald Moffat |
-| Laudisi [Alternate] | Clayton Corzatte |
 | Ponza | Sydney Walker |
 | Signora Agazzi | Dee Victor |
 | Signora Agazzi [Alternate]; Signora Ponza [Alternate]; Signora Sirelli [Alternate] | Esther Benson |
-| Signora Cini | Anita Dangler |
 | Signora Cini [Alternate]; Signora Nenni | Anita Dangler |
 | Signora Cini; Signora Frola [Alternate] | Betty Miller |
-| Signora Frola | Betty Miller |
 | Signora Frola | "i" Helen Hayes |
 | Signora Frola | Helen Hayes |
 | Signora Nenni | Christine Pickles |
 | Signora Nenni [Alternate] | Christina Pickles |
-| Signora Ponza | Esther Benson |
-| Signora Ponza | Patricia Conolly |
 | Signora Ponza | Rosemary Harris |
-| Signora Ponza [Alternate] | Rosemary Harris |
 | Signora Ponza [Alternate]; Signora Sirelli | Patricia Conolly |
 | Sirelli | George Pentecost |
 | Sirelli | Keene Curtis |
-| Sirelli [Alternate] | George Pentecost |
 
 Roles are alphabetical; the source does not preserve billing order.
 

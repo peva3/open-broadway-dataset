@@ -114,13 +114,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Mr. Jackson"
-      performer: "Chester Bree"
-      person_id: "17530"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble"
       performer: "Christine Crane"
       person_id: "17908"
@@ -240,13 +233,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Frenchie"
-      performer: "George Magis"
-      person_id: "39080"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble"
       performer: "Glenn McComas"
       person_id: "40982"
@@ -339,13 +325,6 @@ people:
       end: null
       note: null
     - character: "Ensemble"
-      performer: "Kitty Coleman"
-      person_id: "63990"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
       performer: "La Vergne Evans"
       person_id: "64455"
       billing: null
@@ -376,13 +355,6 @@ people:
     - character: "Corporal"
       performer: "Leo Mack"
       person_id: "66109"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Peon"
-      performer: "Leo Nash"
-      person_id: "66119"
       billing: null
       start: null
       end: null
@@ -478,13 +450,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Mess Sergeant"
-      performer: "Ned McGurn"
-      person_id: "84053"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble"
       performer: "Paul Taft"
       person_id: "88037"
@@ -502,20 +467,6 @@ people:
     - character: "Ensemble"
       performer: "Phyllis Buck"
       person_id: "90015"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Tough"
-      performer: "Ralph Walker"
-      person_id: "91218"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Rookie"
-      performer: "Randall Fryer"
-      person_id: "91294"
       billing: null
       start: null
       end: null
@@ -584,13 +535,6 @@ people:
       end: null
       note: null
     - character: "Ensemble"
-      performer: "Valla Valentinova"
-      person_id: "106653"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
       performer: "Victor Young"
       person_id: "107268"
       billing: null
@@ -621,13 +565,6 @@ people:
     - character: "Ensemble"
       performer: "Vladimir Chavdaroff"
       person_id: "108258"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Ward Arnold"
-      person_id: "109427"
       billing: null
       start: null
       end: null
@@ -946,7 +883,6 @@ No pre-Broadway engagement recorded.
 | Ensemble | Beth Meredith |
 | Ensemble | Thomas Dendy |
 | Ensemble | Thomas Sternfeld |
-| Ensemble | Valla Valentinova |
 | Ensemble | Victor Young |
 | Ensemble | Betty McNulty |
 | Ensemble | Vincent Curran |
@@ -955,7 +891,6 @@ No pre-Broadway engagement recorded.
 | Ensemble | Betty Sherman |
 | Ensemble | Vladimir Chavdaroff |
 | Ensemble | Betty Waxton |
-| Ensemble | Ward Arnold |
 | Ensemble | Bobbie Campbell |
 | Ensemble | Charles Mack |
 | Ensemble | Christine Crane |
@@ -987,7 +922,6 @@ No pre-Broadway engagement recorded.
 | Ensemble | Jean Watson |
 | Ensemble | Anne Austin |
 | Ensemble | John Perkins |
-| Ensemble | Kitty Coleman |
 | Ensemble | La Vergne Evans |
 | Ensemble | Larry Larkin |
 | Ensemble | Lee Byrne |
@@ -1010,21 +944,16 @@ No pre-Broadway engagement recorded.
 | Ensemble | Ruth Martin |
 | Fanny | Fanny |
 | First Private | Stewart Edwards |
-| Frenchie | George Magis |
 | Frenchie; Ensemble | George Magis |
 | Harry Stanton | Allan Prior |
 | Hattie | Sadie Black |
 | Kitty; Ensemble | Kitty Coleman |
 | Lotta | Libby Holman |
 | Major Davolo | Rupert Lucas |
-| Mess Sergeant | Ned McGurn |
 | Mess Sergeant; Ensemble | Ned McGurn |
-| Mr. Jackson | Chester Bree |
 | Mr. Jackson; Ensemble | Chester Bree |
 | Penny | Helen Lynd |
-| Peon | Leo Nash |
 | Peon; Ensemble | Leo Nash |
-| Rookie | Randall Fryer |
 | Rookie; Ensemble | Randall Fryer |
 | Second Private | Leo Dugan |
 | Senora Mendoza; Ensemble | Mary Carney |
@@ -1035,7 +964,6 @@ No pre-Broadway engagement recorded.
 | Snow Ball | May Barnes |
 | Spanish Girl; Ensemble | Valla Valentinova |
 | Third Private; Ensemble | Ward Arnold |
-| Tough | Ralph Walker |
 | Tough; Ensemble | Ralph Walker |
 | Virginia Brown | Louise Brown |
 

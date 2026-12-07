@@ -121,13 +121,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Pupil"
-      performer: "George Yesner"
-      person_id: "39633"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Miss Duffy"
       performer: "Georgiana Brand"
       person_id: "39764"
@@ -463,7 +456,6 @@ No pre-Broadway engagement recorded.
 | Pupil | Trudy Goldrich |
 | Pupil | Eleanor Scherr |
 | Pupil | Frances Victory |
-| Pupil | George Yesner |
 | Pupil | Amelia Romano |
 | Pupil | Louise Kirby |
 | Pupil | Arthur Singer |

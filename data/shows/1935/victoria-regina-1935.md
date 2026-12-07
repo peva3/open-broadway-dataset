@@ -37,13 +37,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Royal Footman"
-      performer: "Alan Bandler"
-      person_id: "1755"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Mr. Richards"
       performer: "Albert Froom"
       person_id: "2081"
@@ -388,13 +381,6 @@ people:
       end: null
       note: null
     - character: "Unnamed role"
-      performer: "Tom Woods"
-      person_id: "105681"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
       performer: "Werner Bateman"
       person_id: "109725"
       billing: null
@@ -707,7 +693,6 @@ No pre-Broadway engagement recorded.
 | Queen's Attendant | Hitous Gray |
 | Queen's Granddaughter | Shirley Poirier |
 | Queen's Grandson | Eugene Schiel |
-| Royal Footman | Alan Bandler |
 | Second Princess | Edith Carew |
 | Second Princess | Shirley Gale |
 | Second Queen's Gentleman | A. C. Fothringham Lysons |
@@ -717,7 +702,6 @@ No pre-Broadway engagement recorded.
 | Third Princess | Elise Grant |
 | Third Princess | Elizabeth Munn |
 | Third Queen's Gentleman | Edward Jones |
-| Unnamed role | Tom Woods |
 | Unnamed role | Wallace Widdecombe |
 | Unnamed role | Werner Bateman |
 | Unnamed role | Carolyn Ferriday |

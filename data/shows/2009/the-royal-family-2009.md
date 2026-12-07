@@ -135,13 +135,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "McDermott"
-      performer: "Rufus Collins"
-      person_id: "96842"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Oscar Wolfe"
       performer: "Tony Roberts"
       person_id: "105955"
@@ -927,7 +920,6 @@ No pre-Broadway engagement recorded.
 | Jo | David Greenspan |
 | Julie Cavendish | Jan Maxwell |
 | Kitty Dean | Ana Gasteyer |
-| McDermott | Rufus Collins |
 | Miss Peake | Henny Russell |
 | Oscar Wolfe | Tony Roberts |
 | Perry Stewart | Freddy Arsenault |

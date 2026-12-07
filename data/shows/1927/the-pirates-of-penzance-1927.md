@@ -45,13 +45,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Major-General Stanley's Orderly"
-      performer: "George C Lehrian"
-      person_id: "38464"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Samuel"
       performer: "J Humbird Duffey"
       person_id: "49519"
@@ -118,13 +111,6 @@ people:
     - character: "Doctor of Divinity; Major-General Stanley's Orderly"
       performer: "George C Lehrian"
       person_id: "38464"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Major General Stanley"
-      performer: "Fred Wright"
-      person_id: "36718"
       billing: null
       start: null
       end: null
@@ -263,9 +249,7 @@ No pre-Broadway engagement recorded.
 | Isabel | Bettina Hall |
 | Kate | Suissabell Sterling |
 | Mabel | Lois Bennett |
-| Major General Stanley | Fred Wright |
 | Major-General Stanley | Fred Wright |
-| Major-General Stanley's Orderly | George C Lehrian |
 | Maud | Paula Langlen |
 | Richard | John Barclay |
 | Ruth | Vera Ross |

@@ -72,13 +72,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Jethro"
-      performer: "Lucas Hall"
-      person_id: "69737"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Isabella Farnese"
       performer: "Margot White"
       person_id: "72897"
@@ -827,7 +820,6 @@ No pre-Broadway engagement recorded.
 | Farinelli | Sam Crane |
 | Isabella Farnese | Margot White |
 | Isabella Farnese | Melody Grove |
-| Jethro | Lucas Hall |
 | Jethro; Miguel | Lucas Hall |
 | John Rich | Colin Hurley |
 | King Philippe V | Mark Rylance |

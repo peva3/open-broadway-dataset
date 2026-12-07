@@ -100,20 +100,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Algernon Clive"
-      performer: "Kenneth Lawton"
-      person_id: "63385"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Sporting Gent"
-      performer: "Knox Herold"
-      person_id: "64080"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Miss Sorcerlel"
       performer: "Laura Carpenter"
       person_id: "64871"
@@ -152,13 +138,6 @@ people:
     - character: "Colonel Geraldine"
       performer: "Thomas Holding"
       person_id: "104535"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Fast Young Lady"
-      performer: "Winifred Carter"
-      person_id: "111943"
       billing: null
       start: null
       end: null
@@ -323,7 +302,6 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| Algernon Clive | Kenneth Lawton |
 | Algernon Clive; Waiter | Kenneth Lawton |
 | Carolyn Vandeleur | Marie Adels |
 | Charlie Pendragon | Milton Roberts |
@@ -331,7 +309,6 @@ No pre-Broadway engagement recorded.
 | Desborough Carrom; Sporting Gent | Knox Herold |
 | Dr. Noel | John Ivancovich |
 | Eileen O'Shea | Daphne Warren Wilson |
-| Fast Young Lady | Winifred Carter |
 | Fast Young Lady; Miss Miles | Winifred Carter |
 | Harry Hartley | Frank Hearn |
 | Kyn | John Brewster |
@@ -342,7 +319,6 @@ No pre-Broadway engagement recorded.
 | Newsboy | Eddie Edwards |
 | Prince Florizel | Gavin Muir |
 | Roland Tenby | Robert Vivian |
-| Sporting Gent | Knox Herold |
 | Teresa Valdevia | Patricia Otis |
 | The President | Hubert Druce |
 | The President | Herbert Druce |

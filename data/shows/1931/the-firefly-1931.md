@@ -128,13 +128,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Antonio Columbo"
-      performer: "Georgina Dieter"
-      person_id: "39821"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble"
       performer: "Gertrude Rittenhouse"
       person_id: "40349"
@@ -264,13 +257,6 @@ people:
     - character: "Ensemble"
       performer: "Rudy Glaisek"
       person_id: "96819"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Correlli"
-      performer: "Siegfried Langer"
-      person_id: "100202"
       billing: null
       start: null
       end: null
@@ -469,9 +455,7 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| Antonio Columbo | Georgina Dieter |
 | Antonio Columbo; Ensemble | Georgina Dieter |
-| Correlli | Siegfried Langer |
 | Correlli; Ensemble | Siegfried Langer |
 | Ensemble | Theo Van Tassell |
 | Ensemble | Vera Muller |

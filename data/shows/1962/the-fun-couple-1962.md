@@ -30,34 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Performer"
-      performer: "Ben Piazza"
-      person_id: "9270"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Dyan Cannon"
-      person_id: "25993"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Jane Fonda"
-      person_id: "52571"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Mary Mercier"
-      person_id: "76108"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Gill Stanford"
       performer: "Bradford Dillman"
       person_id: "12596"
@@ -337,10 +309,6 @@ No pre-Broadway engagement recorded.
 | Kathy | Dyan Cannon |
 | Leopold | Ben Piazza |
 | Meter Maid | Mary Mercier |
-| Performer | Dyan Cannon |
-| Performer | Jane Fonda |
-| Performer | Mary Mercier |
-| Performer | Ben Piazza |
 | Richard Dexter Wade, Jr. | Ivor Francis |
 | Tish Stanford | Jane Fonda |
 | Truck Driver | Delos V. Smith, Jr. |

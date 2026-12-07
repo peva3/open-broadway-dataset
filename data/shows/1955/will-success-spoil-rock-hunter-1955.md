@@ -108,22 +108,8 @@ people:
       end: null
       note: null
     - character: "Unnamed role"
-      performer: "David Sheiner"
-      person_id: "22275"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
       performer: "Tom Poston"
       person_id: "105568"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Michael Tolan"
-      person_id: "79233"
       billing: null
       start: null
       end: null
@@ -375,8 +361,6 @@ No pre-Broadway engagement recorded.
 | Michael Freeman | Walter Matthau |
 | Rita Marlowe | Jayne Mansfield |
 | Unnamed role | Tom Poston |
-| Unnamed role | David Sheiner |
-| Unnamed role | Michael Tolan |
 
 Roles are alphabetical; the source does not preserve billing order.
 

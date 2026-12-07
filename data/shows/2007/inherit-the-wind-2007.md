@@ -37,13 +37,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Townsperson"
-      performer: "Andrew Weems"
-      person_id: "4820"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Bertram Cates"
       performer: "Benjamin Walker"
       person_id: "9456"
@@ -65,13 +58,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Townsperson"
-      performer: "Bill Christ"
-      person_id: "11077"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Matthew Harrison Brady"
       performer: "Brian Dennehy"
       person_id: "12837"
@@ -89,13 +75,6 @@ people:
     - character: "Gospel Quartet"
       performer: "Carson Church"
       person_id: "15183"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Mrs. Krebs"
-      performer: "Charlotte Maier"
-      person_id: "17345"
       billing: null
       start: null
       end: null
@@ -142,13 +121,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Dunlap"
-      performer: "Jay Patterson"
-      person_id: "53333"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Mayor"
       performer: "Jeff Steitzer"
       person_id: "54228"
@@ -166,13 +138,6 @@ people:
     - character: "Gospel Quartet"
       performer: "Katie Klaus"
       person_id: "62764"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Townsperson"
-      performer: "Kevin Loomis"
-      person_id: "63665"
       billing: null
       start: null
       end: null
@@ -206,29 +171,8 @@ people:
       end: null
       note: null
     - character: "Townsperson"
-      performer: "Matthew Nardozzi"
-      person_id: "76745"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Townsperson"
       performer: "Philip LeStrange"
       person_id: "89768"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Townsperson"
-      performer: "Pippa Pearthree"
-      person_id: "90233"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Photographer"
-      performer: "Randall Newsome"
-      person_id: "91299"
       billing: null
       start: null
       end: null
@@ -257,13 +201,6 @@ people:
     - character: "Judge"
       performer: "Terry Beaver"
       person_id: "103517"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "E. K. Hornbeck"
-      performer: "Denis O'Hare"
-      person_id: "22947"
       billing: null
       start: null
       end: null
@@ -1045,9 +982,7 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Bertram Cates | Benjamin Walker |
-| Dunlap | Jay Patterson |
 | Dunlap; Townsperson | Jay Patterson |
-| E. K. Hornbeck | Denis O'Hare |
 | E.K. Hornbeck | Denis O'Hare |
 | Elijah | Lanny Flaherty |
 | Esterbrook; Reuter's Reporter; Townsperson | Erik Steele |
@@ -1069,10 +1004,8 @@ No pre-Broadway engagement recorded.
 | Mr. Meeker | Scott Sowers |
 | Mrs. Blair; Townsperson | Pippa Pearthree |
 | Mrs. Brady | Beth Fowler |
-| Mrs. Krebs | Charlotte Maier |
 | Mrs. Krebs; Townsperson | Charlotte Maier |
 | Mrs. Loomis; Townsperson | Anne Bowles |
-| Photographer | Randall Newsome |
 | Photographer; Townsperson | Randall Newsome |
 | Rachel Brown | Maggie Lacey |
 | Rev. Jeremiah Brown | Byron Jennings |
@@ -1080,13 +1013,8 @@ No pre-Broadway engagement recorded.
 | Timmy; Townsperson | Matthew Nardozzi |
 | Tom Davenport | Jordan Lage |
 | Townsperson | Steve Brady |
-| Townsperson | Bill Christ |
-| Townsperson | Andrew Weems |
-| Townsperson | Kevin Loomis |
 | Townsperson | Kit Flanagan |
-| Townsperson | Matthew Nardozzi |
 | Townsperson | Philip LeStrange |
-| Townsperson | Pippa Pearthree |
 | Townsperson | Sherman Howard |
 | Townsperson; Vendor | Bill Christ |
 | Unnamed role | Raynor Scheine |

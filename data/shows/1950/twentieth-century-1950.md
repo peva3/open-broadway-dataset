@@ -58,13 +58,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Red Cap"
-      performer: "Edward Platt"
-      person_id: "28211"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Sadie"
       performer: "Eva Leonard Boyne"
       person_id: "32626"
@@ -96,13 +89,6 @@ people:
     - character: "Oscar Jaffe"
       performer: "José Ferrer"
       person_id: "60417"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Second Beard"
-      performer: "Leon Askin"
-      person_id: "66166"
       billing: null
       start: null
       end: null
@@ -166,13 +152,6 @@ people:
     - character: "Red Cap"
       performer: "Vincent Donahue"
       person_id: "107412"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "First Beard"
-      performer: "Werner Klemperer"
-      person_id: "109728"
       billing: null
       start: null
       end: null
@@ -463,7 +442,6 @@ No pre-Broadway engagement recorded.
 | Anita Highland | Betty Bartley |
 | Conductor | Burton Mallory |
 | Dr. Johnson | Paula Bauersmith |
-| First Beard | Werner Klemperer |
 | First Beard (Cristus) | Werner Klemperer |
 | First Detective | Paul Lilly |
 | Flannagan | John Glendinning |
@@ -478,9 +456,7 @@ No pre-Broadway engagement recorded.
 | Porter | P Jay Sidney |
 | Pullman Conductor; Red Cap | Edward Platt |
 | Red Cap | Vincent Donahue |
-| Red Cap | Edward Platt |
 | Sadie | Eva Leonard Boyne |
-| Second Beard | Leon Askin |
 | Second Beard (Judas) | Leon Askin |
 | Second Detective | Charles Salez |
 | Train Secretary | Robinson Stone |

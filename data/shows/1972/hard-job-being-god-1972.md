@@ -30,34 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Ruth"
-      performer: "Anne Sarofeen"
-      person_id: "5909"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Moabite"
-      performer: "Gini Eastwood"
-      person_id: "40624"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Shepherd"
-      performer: "John Twomey"
-      person_id: "58706"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "David"
-      performer: "Stu Freeman"
-      person_id: "101801"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "God"
       performer: "Tom Martel"
       person_id: "105501"
@@ -307,15 +279,11 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| David | Stu Freeman |
 | David; Jacob's Son; Moabite; Moses | Stu Freeman |
 | God | Tom Martel |
 | Judean; Moabite; Pharoah's Soldier; SarahJacob's Wife; Slave; Susanna | Gini Eastwood |
 | Judean; Pharoah's Soldier; Ruth; Shepherd; Slave | Anne Sarofeen |
-| Moabite | Gini Eastwood |
 | Moabite; Shepherd; Abraham; Jacob; Judean; Pharoah | John Twomey |
-| Ruth | Anne Sarofeen |
-| Shepherd | John Twomey |
 
 Roles are alphabetical; the source does not preserve billing order.
 

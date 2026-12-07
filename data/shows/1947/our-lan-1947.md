@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Joe Ross"
-      performer: "Augustus Smith"
-      person_id: "7743"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Minnie"
       performer: "Blanche Christopher"
       person_id: "11754"
@@ -257,13 +250,6 @@ people:
     - character: "Georgana"
       performer: "Virginia Chapman"
       person_id: "107827"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "William Veasey"
-      person_id: "111639"
       billing: null
       start: null
       end: null
@@ -502,7 +488,6 @@ No pre-Broadway engagement recorded.
 | Georgana | Virginia Chapman |
 | Hank Saunders | Charles Lillienthal |
 | James | Harold Conklin |
-| Joe Ross | Augustus Smith |
 | Joe Ross | Augustus Smith Sr. |
 | John Burkhardt | Frank Tweddell |
 | Joshua Tain | William Veasey |
@@ -514,7 +499,6 @@ No pre-Broadway engagement recorded.
 | Ollie Webster | Richard Angarola |
 | Patsy Ross | Theresa Merritt |
 | Patsy Ross | Theresa Merritte |
-| Performer | William Veasey |
 | Roxanna | Margo Washington |
 | Ruth | Martha Evans |
 | Sarah | Estelle Rolle Evans |

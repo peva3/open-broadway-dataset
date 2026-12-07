@@ -66,13 +66,6 @@ people:
       end: null
       note: null
     - character: "Chorus"
-      performer: "Clifford Smith"
-      person_id: "19115"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Chorus"
       performer: "Constance Ford"
       person_id: "19554"
       billing: null
@@ -462,7 +455,6 @@ No pre-Broadway engagement recorded.
 | Chorus | Virginia Sharon |
 | Chorus | William Bartly |
 | Chorus | Agnes Kiley |
-| Chorus | Clifford Smith |
 | Chorus | Constance Ford |
 | Chorus | D Edwards |
 | Chorus | Edna Paris |

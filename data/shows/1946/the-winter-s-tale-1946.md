@@ -191,30 +191,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Archidamus"
-      performer: "Michael Bey"
-      person_id: "78468"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Time"
-      performer: "Philip Huston"
-      person_id: "89749"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Florizel"
       performer: "Robert Duke"
       person_id: "94012"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Autolycus"
-      performer: "Romney Brent"
-      person_id: "95589"
       billing: null
       start: null
       end: null
@@ -461,9 +440,7 @@ No pre-Broadway engagement recorded.
 | 3rd Lady | Jennifer Howard |
 | 3rd Lord | Frank Leslie |
 | Antigonus | Charles A Francis |
-| Archidamus | Michael Bey |
 | Archidamus; Keeper of the Jail | Michael Bey |
-| Autolycus | Romney Brent |
 | Autolycus; Prologue | Romney Brent |
 | Camillo | Colin Keith Johnston |
 | Cleomenes | Charles Atkin |
@@ -488,7 +465,6 @@ No pre-Broadway engagement recorded.
 | Polixenes | David Powell |
 | Servant | Victor Beecroft |
 | Servant | Victor R Beecroft |
-| Time | Philip Huston |
 
 Roles are alphabetical; the source does not preserve billing order.
 

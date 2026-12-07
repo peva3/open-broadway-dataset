@@ -58,20 +58,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Fortinbras"
-      performer: "David Gardner"
-      person_id: "21756"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Sailor"
-      performer: "Douglas Harris"
-      person_id: "25683"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Gravedigger"
       performer: "Dudley Jones"
       person_id: "25884"
@@ -89,20 +75,6 @@ people:
     - character: "Guildenstern"
       performer: "Gerald Harper"
       person_id: "39890"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Harold Innocent"
-      person_id: "43323"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "James Culliford"
-      person_id: "51376"
       billing: null
       start: null
       end: null
@@ -219,20 +191,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ghost"
-      performer: "Richard Wordsworth"
-      person_id: "93272"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Captain"
-      performer: "Robert Algar"
-      person_id: "93682"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Bernardo"
       performer: "Roy Patrick"
       person_id: "96598"
@@ -243,13 +201,6 @@ people:
     - character: "Ensemble"
       performer: "Simon Fraser"
       person_id: "100280"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Thomas Johnston"
-      person_id: "104575"
       billing: null
       start: null
       end: null
@@ -534,18 +485,14 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Bernardo | Roy Patrick |
-| Captain | Robert Algar |
 | Captain; Ensemble; Player | Robert Algar |
 | Claudius | Oliver Neville |
 | Ensemble | Simon Fraser |
-| Ensemble | Thomas Johnston |
 | Ensemble | Timothy Harley |
 | Ensemble | Ursula Jenkins |
 | Ensemble | William Young |
 | Ensemble | Crispian Woodgate |
 | Ensemble | Dyson Lovell |
-| Ensemble | Harold Innocent |
-| Ensemble | James Culliford |
 | Ensemble | Jennie Goossens |
 | Ensemble | John Bonney |
 | Ensemble | John Gay |
@@ -556,10 +503,8 @@ No pre-Broadway engagement recorded.
 | Ensemble; Player Prologue | James Culliford |
 | Ensemble; Priest; Sailor | Harold Innocent |
 | Ensemble; Sailor | Douglas Harris |
-| Fortinbras | David Gardner |
 | Francisco | James Mellor |
 | Gertrude | Margaret Courtenay |
-| Ghost | Richard Wordsworth |
 | Ghost; Player King | Richard Wordsworth |
 | Gravedigger | Dudley Jones |
 | Guildenstern | Gerald Harper |
@@ -573,7 +518,6 @@ No pre-Broadway engagement recorded.
 | Player Queen | Barbara Leigh Hunt |
 | Polonius | Joseph O'Conor |
 | Rosencrantz | Peter Cellier |
-| Sailor | Douglas Harris |
 | Servant | Michael Culver |
 
 Roles are alphabetical; the source does not preserve billing order.

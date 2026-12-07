@@ -37,13 +37,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Jeremy"
-      performer: "George Tawde"
-      person_id: "39469"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Tony Lumpkin"
       performer: "Glenn Hunter"
       person_id: "40973"
@@ -300,7 +293,6 @@ No pre-Broadway engagement recorded.
 | Constance Neville | Patricia Collinge |
 | Diggory | O P Heggie |
 | George Hastings | Horace Braham |
-| Jeremy | George Tawde |
 | Jeremy; Slang | George Tawde |
 | Kate Hardcastle | Fay Bainter |
 | Mat Muggins | John D Saymour |

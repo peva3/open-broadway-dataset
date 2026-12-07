@@ -51,13 +51,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "MacKillop"
-      performer: "Byron Russell"
-      person_id: "13654"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Hargest"
       performer: "C Haviland Chappell"
       person_id: "13755"
@@ -131,13 +124,6 @@ people:
     - character: "Rudge"
       performer: "Robert Vivian"
       person_id: "94934"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Chief Inspector Yorke"
-      performer: "Stapleton Kent"
-      person_id: "100991"
       billing: null
       start: null
       end: null
@@ -272,7 +258,6 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Capt. John Leigh, D.S.O. | Paul Cavanagh |
 | Charles Fox | Gerald McCarthy |
-| Chief Inspector Yorke | Stapleton Kent |
 | Chief Inspector Yorke; Lieut. Graves | Stapleton Kent |
 | Clerk | Frederick Sutton |
 | Doctor Deon | Raoul De Tisne |
@@ -282,7 +267,6 @@ No pre-Broadway engagement recorded.
 | Lady St. Arran | Marga La Rubia |
 | Lady Xandra Usher | Phoebe Foster |
 | Lord. St. Arran | Frederic Worlock |
-| MacKillop | Byron Russell |
 | MacKillop; Superintendent Drewe | Byron Russell |
 | Rudge | Robert Vivian |
 | Sir Clive Heathcote | A P Kaye |

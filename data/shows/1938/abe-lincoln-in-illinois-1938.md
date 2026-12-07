@@ -93,13 +93,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Feargus"
-      performer: "David Clarke"
-      person_id: "21619"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble"
       performer: "David Hewes"
       person_id: "21843"
@@ -138,13 +131,6 @@ people:
     - character: "Ensemble"
       performer: "Elizabeth Reller"
       person_id: "29725"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Militia Captain"
-      performer: "Everett Charlton"
-      person_id: "33058"
       billing: null
       start: null
       end: null
@@ -191,13 +177,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Jed"
-      performer: "Harry Levian"
-      person_id: "44177"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Seth Gale"
       performer: "Herbert Rudley"
       person_id: "46709"
@@ -215,13 +194,6 @@ people:
     - character: "Gobey"
       performer: "Hubert Brown"
       person_id: "47595"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "The Lincolns' Maid"
-      performer: "Iris Whitney"
-      person_id: "48642"
       billing: null
       start: null
       end: null
@@ -737,12 +709,10 @@ No pre-Broadway engagement recorded.
 | Ensemble | Ora Alexander |
 | Ensemble | Robert Fitzsimmons |
 | Ensemble | Bert Schorr |
-| Feargus | David Clarke |
 | Gobey | Hubert Brown |
 | Jack Armstrong | Howard Da Silva |
 | Jasp | Kevin McCarthy |
 | Jasp; Phil | Kevin Mccarthy |
-| Jed | Harry Levian |
 | Jed; Trum Cogdal | Harry Levian |
 | Jimmy Gale | Howard Sherman |
 | Joshua Speed | Calvin Thomas |
@@ -751,7 +721,6 @@ No pre-Broadway engagement recorded.
 | Kavanaugh | Glenn Coulter |
 | Mary Todd | Muriel Kirkland |
 | Mentor Graham | Frank Andrews |
-| Militia Captain | Everett Charlton |
 | Nancy Green | Lillian Foster |
 | Ninian Edwards | Lewis Martin |
 | Ogleby | John Triggs |
@@ -761,7 +730,6 @@ No pre-Broadway engagement recorded.
 | Sturveson | Thomas F Tracey |
 | Tad Lincoln | Lloyd Barry |
 | The Edwards' Maid | Dorothy Allan |
-| The Lincolns' Maid | Iris Whitney |
 | Unnamed role | Richard Gaines |
 | William Herndon | Wendell K Phillips |
 | Willie Lincoln | Lex Parrish |

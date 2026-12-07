@@ -142,13 +142,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Belle"
-      performer: "Bessie Guy"
-      person_id: "10210"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Pilgrim Choir"
       performer: "Blanche Eckles"
       person_id: "11769"
@@ -276,13 +269,6 @@ people:
       end: null
       note: null
     - character: "Pilgrim Choir"
-      performer: "Edward Broadnax"
-      person_id: "27726"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Pilgrim Choir"
       performer: "Effie McDowell"
       person_id: "28690"
       billing: null
@@ -320,13 +306,6 @@ people:
     - character: "Pilgrim Choir"
       performer: "Ernest Shaw"
       person_id: "31582"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Organist"
-      performer: "Esther Hall"
-      person_id: "31849"
       billing: null
       start: null
       end: null
@@ -471,13 +450,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Jeems Jackson"
-      performer: "Jimmie Waters"
-      person_id: "55630"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Pilgrim Choir"
       performer: "Katherine Ahnor"
       person_id: "62189"
@@ -555,13 +527,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Pilgrim Choir"
-      performer: "Marietta Canty"
-      person_id: "73787"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Sister Mattie Fullilove"
       performer: "Mattie Shaw"
       person_id: "76824"
@@ -579,20 +544,6 @@ people:
     - character: "Pilgrim Choir"
       performer: "Milton Lacey"
       person_id: "80096"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Brother Jo-Ba"
-      performer: "Milton Martin"
-      person_id: "80108"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Children"
-      performer: "Nell Taylor"
-      person_id: "84234"
       billing: null
       start: null
       end: null
@@ -691,13 +642,6 @@ people:
     - character: "Brother Bartholomew Little"
       performer: "Ray Yeates"
       person_id: "91655"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Sister Mahalie Ockletree"
-      performer: "Rosalie King"
-      person_id: "95949"
       billing: null
       start: null
       end: null
@@ -1005,7 +949,6 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| Belle | Bessie Guy |
 | Belle; Pilgrim Choir | Bessie Guy |
 | Bessiola Hicks; Pilgrim Choir | Marietta Canty |
 | Brother Bartholomew Little | Ray Yeates |
@@ -1013,18 +956,15 @@ No pre-Broadway engagement recorded.
 | Brother George W. Jenkins; Pilgrim Choir | Edward Broadnax |
 | Brother Goliath Simpson | Gus Simons |
 | Brother Jeremiah Johnson; Pilgrim Choir | John Milton Lacey |
-| Brother Jo-Ba | Milton Martin |
 | Brother Jo-Ba; Pilgrim Choir | Milton Martin |
 | Brother Lu-Te | James Thomas Boxwill |
 | Brother Moses | Jack Carr |
 | Children | Edna Commodore |
 | Children | Henri Wood |
-| Children | Nell Taylor |
 | Children | Bennie Tattnall |
 | Children; Tansadi Tongole | Nell Taylor |
 | Elder Tongola | Harold Sneed |
 | Ella | Edna Thomas |
-| Jeems Jackson | Jimmie Waters |
 | Jeems Jackson; Pilgrim Choir | Jimmie Waters |
 | Jim | Alston Burleigh |
 | Mag | Cecil Scott |
@@ -1039,7 +979,6 @@ No pre-Broadway engagement recorded.
 | Novitiate | Annie Jennings |
 | Novitiate | Mayme Davis |
 | Novititate | HJ Williams |
-| Organist | Esther Hall |
 | Organist; Tansadi Tongole | Esther Hall |
 | Pilgrim | Eneida Hamlett |
 | Pilgrim | Alma Reynolds |
@@ -1051,7 +990,6 @@ No pre-Broadway engagement recorded.
 | Pilgrim Choir | Carrington Lewis |
 | Pilgrim Choir | Charlie Frye |
 | Pilgrim Choir | Dorothy Perry |
-| Pilgrim Choir | Edward Broadnax |
 | Pilgrim Choir | Effie McDowell |
 | Pilgrim Choir | Ernest Baskette |
 | Pilgrim Choir | Ernest Brown |
@@ -1065,7 +1003,6 @@ No pre-Broadway engagement recorded.
 | Pilgrim Choir | Lavetta Albright |
 | Pilgrim Choir | Lucille Dickson |
 | Pilgrim Choir | Arthur Walker |
-| Pilgrim Choir | Marietta Canty |
 | Pilgrim Choir | George Clarke |
 | Pilgrim Choir | Milton Lacey |
 | Pilgrim Choir | Perrin Knight |
@@ -1082,7 +1019,6 @@ No pre-Broadway engagement recorded.
 | Sister Flossie Lou Little | Bertha Powell |
 | Sister Judy Ann Hicks | Pauline Rivers |
 | Sister Lulu Jane Hunt | Lulu Hunt |
-| Sister Mahalie Ockletree | Rosalie King |
 | Sister Mahalie Ockletree; Pilgrim Choir | Rosalie King |
 | Sister Mata | Ethel Purnello |
 | Sister Mattie Fullilove | Mattie Shaw |

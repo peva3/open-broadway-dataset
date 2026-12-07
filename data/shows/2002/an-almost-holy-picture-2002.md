@@ -44,13 +44,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Samuel Gentle [Alternate]"
-      performer: "John Dossett"
-      person_id: "57296"
-      billing: null
-      start: null
-      end: null
-      note: null
   understudies: []
   swings: []
   standbys: []
@@ -446,7 +439,6 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Samuel Gentle | John Dossett |
 | Samuel Gentle | Kevin Bacon |
-| Samuel Gentle [Alternate] | John Dossett |
 
 Roles are alphabetical; the source does not preserve billing order.
 

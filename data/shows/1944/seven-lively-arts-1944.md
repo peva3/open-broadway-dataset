@@ -58,13 +58,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "\"Scene de Ballet\" Dancer"
-      performer: "Alicia Markova"
-      person_id: "3534"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Singer"
       performer: "Allen Sharp"
       person_id: "3814"
@@ -86,13 +79,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "\"Scene de Ballet\" Dancer"
-      performer: "Anton Dolin"
-      person_id: "6319"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Corps de Ballet"
       performer: "Arlene Garver"
       person_id: "6571"
@@ -107,23 +93,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Lady Agatha Pendleton"
-      performer: "Beatrice Lillie"
-      person_id: "8829"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "\"Billy Rose Buys the Metropolitan Opera House!\" Performer"
       performer: "Benny Goodman"
       person_id: "9499"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "\"Fragonard in Pink\""
-      performer: "Bert Lahr"
-      person_id: "9880"
       billing: null
       start: null
       end: null
@@ -145,13 +117,6 @@ people:
     - character: "Playwright"
       performer: "Bill Tabbert"
       person_id: "11303"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "The Secretary"
-      performer: "Billie Worth"
-      person_id: "11441"
       billing: null
       start: null
       end: null
@@ -184,30 +149,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Lady Carleton"
-      performer: "Dennie Moore"
-      person_id: "22993"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Page Boy"
       performer: "Dickie Millard"
       person_id: "23551"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "\"Hence It Don't Make Sense\" Singer"
-      performer: "Dolores Gray"
-      person_id: "23809"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Corps de Ballet"
-      performer: "Edward Hackett"
-      person_id: "27947"
       billing: null
       start: null
       end: null
@@ -292,13 +236,6 @@ people:
     - character: "Corps de Ballet"
       performer: "Jean Harris"
       person_id: "53584"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Toreador Dancer"
-      performer: "Jere McMahon"
-      person_id: "54695"
       billing: null
       start: null
       end: null
@@ -401,13 +338,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "\"Wow-ohh-wolf!\" Singer"
-      performer: "Mary Roche"
-      person_id: "76219"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "3rd Soldier"
       performer: "\"ii\" Michael Barrett"
       person_id: "78448"
@@ -471,13 +401,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Radio Singer"
-      performer: "Paula Bane"
-      person_id: "88114"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Corps de Ballet"
       performer: "Phyllis Brown"
       person_id: "90013"
@@ -516,13 +439,6 @@ people:
     - character: "Singer"
       performer: "Richmond Page"
       person_id: "93304"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "George Jean Nathan"
-      performer: "Robert Austin"
-      person_id: "93708"
       billing: null
       start: null
       end: null
@@ -593,13 +509,6 @@ people:
     - character: "Lady of Fashion"
       performer: "Temple Texas"
       person_id: "103392"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Corps de Ballet"
-      performer: "Thomas Kenny"
-      person_id: "104584"
       billing: null
       start: null
       end: null
@@ -1124,20 +1033,15 @@ No pre-Broadway engagement recorded.
 | "Billy Rose Buys the Metropolitan Opera House!" Performer | Benny Goodman |
 | "Dancin' to a Jungle Drum" Singer; "Fragonard in Pink"; "When I Was a Little Cuckoo" Singer; Lady Agatha Pendleton; Mrs. Manningham; The Customer | Beatrice Lillie |
 | "Drink" Singer; "Fragonard in Pink"; Mr. Clarence Day; The Patient; The Stagehand | Bert Lahr |
-| "Fragonard in Pink" | Bert Lahr |
 | "Frahngee-Pahnee" Singer; Playwright; The Boy in "Only Another Boy and Girl" | William Tabbert |
 | "Hence It Don't Make Sense" Dancer; "Hence It Don't Make Sense" Singer; The Nurse; The Secretary | Billie Worth |
 | "Hence It Don't Make Sense" Dancer; Tap Dancer; The Boy in "Ev'ry Time We Say Goodbye; Toreador Dancer | Jere McMahon |
-| "Hence It Don't Make Sense" Singer | Dolores Gray |
 | "Hence It Don't Make Sense" Singer; "Is It The Girl?" Singer; "Wow-ohh-wolf!" Singer; Movie Actress | Dolores Gray |
 | "Hence It Don't Make Sense" Singer; "The Band Started Swinging a Song" Singer; "Wow-ohh-wolf!" Singer; Painter; The Girl in "Ev'ry Time We Say Goodbye" | Nan Wynn |
 | "Hence It Don't Make Sense" Singer; "Wow-ohh-wolf!" Singer; Stage Actress; The Girl in "Only Another Boy and Girl" | Mary Roche |
 | "Pas de Deux" Dancer; "Scene de Ballet" Dancer | Alicia Markova |
 | "Pas de Deux" Dancer; "Scene de Ballet" Dancer; Mr. Manningham | Anton Dolin |
-| "Scene de Ballet" Dancer | Alicia Markova |
-| "Scene de Ballet" Dancer | Anton Dolin |
 | "The Band Started Swinging a Song" Singer | "i" Nan Wynn |
-| "Wow-ohh-wolf!" Singer | Mary Roche |
 | 1st Solider; Corps de Ballet | Thomas Kenny |
 | 2nd Soldier; Corps de Ballet | Edward Hackett |
 | 3rd Soldier | "ii" Michael Barrett |
@@ -1146,12 +1050,10 @@ No pre-Broadway engagement recorded.
 | A Man in the Line | King Ross |
 | Colonel Chateris; Jeeter Lester; The Doctor; The Manager; The Producer | Albert J Carroll |
 | Corps de Ballet | Bettina Rosay |
-| Corps de Ballet | Thomas Kenny |
 | Corps de Ballet | Virginia Barnes |
 | Corps de Ballet | Bettye Durrence |
 | Corps de Ballet | Adriana Favaloro |
 | Corps de Ballet | Constance Love |
-| Corps de Ballet | Edward Hackett |
 | Corps de Ballet | Evangeline Collis |
 | Corps de Ballet | Franca Baldwin |
 | Corps de Ballet | Harriet Katzman |
@@ -1171,10 +1073,7 @@ No pre-Broadway engagement recorded.
 | Corps de Ballet | Phyllis Brown |
 | Corps de Ballet | Ray Johnson |
 | Corps de Ballet | Richard Martin |
-| George Jean Nathan | Robert Austin |
 | George Jean Nathan; Singer | Robert Austin |
-| Lady Agatha Pendleton | Beatrice Lillie |
-| Lady Carleton | Dennie Moore |
 | Lady Carleton; Mrs. Day | Dennie Moore |
 | Lady of Fashion | Susan Blanchard |
 | Lady of Fashion | Temple Texas |
@@ -1196,7 +1095,6 @@ No pre-Broadway engagement recorded.
 | Page Boy | Barry Laffin |
 | Performer | Rose Marie Elliot |
 | Playwright | Bill Tabbert |
-| Radio Singer | Paula Bane |
 | Radio Singer; The Maid | Paula Bane |
 | Singer | Stella Hughes |
 | Singer | Vincent Henry |
@@ -1221,8 +1119,6 @@ No pre-Broadway engagement recorded.
 | Singer | Robert Kimberly |
 | Singer | Rose Marie Elliott |
 | The Doctor | Albert Carroll |
-| The Secretary | Billie Worth |
-| Toreador Dancer | Jere McMahon |
 
 Roles are alphabetical; the source does not preserve billing order.
 

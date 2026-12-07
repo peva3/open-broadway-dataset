@@ -30,51 +30,9 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Chorus"
-      performer: "Al Checco"
-      person_id: "1550"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Girl"
-      performer: "Anne Renee Anderson"
-      person_id: "5900"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Antoinette Guhlke"
-      person_id: "6302"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Announcer in \"The Missing Road Company\""
-      performer: "Arthur Maxwell"
-      person_id: "7178"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Dancing Class Student"
       performer: "Betty Low"
       person_id: "10710"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Beverly Hosier"
-      person_id: "10936"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Bill Woods"
-      person_id: "11325"
       billing: null
       start: null
       end: null
@@ -86,51 +44,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "A Boss Who Dances"
-      performer: "Bob Scheerer"
-      person_id: "12141"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Singer"
-      performer: "Carol Channing"
-      person_id: "14687"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "\"Molly O'Reilly\" Dancer"
-      performer: "Dorothy Babb"
-      person_id: "24845"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Performer"
       performer: "Dorothy Babbs"
       person_id: "24846"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dancer"
-      performer: "Gene Nelson"
-      person_id: "37999"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "A Bartender"
-      performer: "George Hall"
-      person_id: "38858"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "\"Molly O'Reilly\" Singer"
-      performer: "Gloria Hamilton"
-      person_id: "41075"
       billing: null
       start: null
       end: null
@@ -142,86 +58,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Singer"
-      performer: "Jeanine Smith"
-      person_id: "53920"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "The Patient"
-      performer: "Jenny Lou Law"
-      person_id: "54664"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Policeman"
-      performer: "Larry Stewart"
-      person_id: "64808"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Performer"
       performer: "\"i\" Larry Stewart"
       person_id: "64809"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Chorus"
-      performer: "Lee Stacy"
-      person_id: "65737"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Nancy Franklin"
-      person_id: "83484"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "\"Molly O'Reilly\" Dancer"
-      performer: "Peter Conlow"
-      person_id: "89075"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "\"Friday Dancing Class\" Singer"
-      performer: "Robert Dixon"
-      person_id: "93987"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Tommy Morton"
-      person_id: "105753"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Larry Van Patten"
-      performer: "William Eythe"
-      person_id: "110575"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "\"Who Hit Me?\" Dancer"
-      performer: "William Skipper"
-      person_id: "111509"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Henry Jones' Mother"
-      performer: "Yvonne Adair"
-      person_id: "112390"
       billing: null
       start: null
       end: null
@@ -789,57 +628,34 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | "Ballade" Singer; "Three Little Queens of the Silver Screen" Singer; Chorus; Girl; Mathilda; Miss Bridey; The Patient | Jenny Lou Law |
-| "Friday Dancing Class" Singer | Robert Dixon |
 | "Friday Dancing Class" Singer; "I'm on the Lookout" Singer; "Molly O'Reilly" Singer; "When Someone You Love Loves You" Singer; Rosalie; Singer | Gloria Hamilton |
 | "Friday Dancing Class" Singer; "Molly O'Reilly" Singer; "When Someone You Love Loves You" Singer; A Boy; Chorus; Singer; The Boy | Robert Dixon |
 | "Friday Dancing Class" Singer; "Molly O'Reilly" Singer; A Boy; Announcer in "All the World's"; Announcer in "The Missing Road Company"; Boy; Singer; The Boss Who Dictates; The Boy; The Travel Agent | Arthur Maxwell |
 | "Friday Dancing Class" Singer; "Molly O'Reilly" Singer; Chorus; Singer | Beverly Hosier |
 | "Friday Dancing Class" Singer; "Molly O'Reilly" Singer; Chorus; Singer | Jeanine Smith |
 | "Friday Dancing Class" Singer; "Molly O'Reilly" Singer; Policeman; Singer | Larry Stewart |
-| "Molly O'Reilly" Dancer | Dorothy Babb |
-| "Molly O'Reilly" Dancer | Peter Conlow |
 | "Molly O'Reilly" Dancer; A Boy; Boy; Dancing Class Student; The Boss Who Dances | Peter Conlow |
 | "Molly O'Reilly" Dancer; Dancer; Girl; The Girl in "Friday Dancing Class"; The Girl in "Give Your Heart a Chance to Sing" | Dorothy Babb |
-| "Molly O'Reilly" Singer | Gloria Hamilton |
 | "Three Little Queens of the Silver Screen" Singer; Chorus; Dancing Class Student; Girl; Singer; The Nurse | Lee Stacy |
 | "Three Little Queens of the Silver Screen" Singer; Girl; Henry Jones' Mother; Mrs. Playgoer; Singer; Te Countess; Wife | Carol Channing |
 | "When Someone You Love Loves You" Dancer; "Who Hit Me?" Dancer; Dancing Class Student; The Boss Who Dances | William Skipper |
 | "When Someone You Love Loves You" Dancer; Chorus; Dancer; Dancing Class Student | Antoinette Guhlke |
-| "Who Hit Me?" Dancer | William Skipper |
 | "Who Hit Me?" Singer; Ginger O'Toole; Henry Jones' Mother; Miss Bridey; The Secretary Who Sings; The Tourist | Yvonne Adair |
-| A Bartender | George Hall |
 | A Bartender; Alberto; Boy; Chorus; Henry Jones' Friend | Al Checco |
 | A Bartender; Alberto; Husband; Skiddy Tyres | George Hall |
-| A Boss Who Dances | Bob Scheerer |
 | A Boss Who Dances; A Boy; Boy; Dancer; Henry Jones | Bob Scheerer |
 | A Boss Who Dances; Boy; Chorus; Dancing Class Student | Tommy Morton |
 | A Boss Who Dances; Dancer; Dancing Class Student | Gene Nelson |
 | A Boy; Chorus; Dancing Class Student; Henry Jones' Friend; Policeman; The Boss Who Dances; The Boy | Robert Herget |
-| Announcer in "The Missing Road Company" | Arthur Maxwell |
 | Announcer in "The Missing Road Company"; Husband; Larry Van Patten; Mr. Playgoer; Te Count; The Doctor | William Eythe |
 | Announcer in "Words Without Song" | Hal Hackett |
-| Chorus | Al Checco |
-| Chorus | Lee Stacy |
 | Chorus; Dancing Class Student; Henry Jones' Friend; Skiddy Tyres | Bill Woods |
-| Dancer | Gene Nelson |
 | Dancing Class Student | Betty Low |
 | Dancing Class Student | Nancy Franklin |
-| Girl | Anne Renee Anderson |
 | Girl; Mathilda; Singer; The Patient | Anne Renee Anderson |
-| Henry Jones' Mother | Yvonne Adair |
-| Larry Van Patten | William Eythe |
-| Performer | Tommy Morton |
-| Performer | Beverly Hosier |
-| Performer | Bill Woods |
 | Performer | Dorothy Babbs |
-| Performer | Antoinette Guhlke |
 | Performer | "i" Larry Stewart |
-| Performer | Nancy Franklin |
-| Policeman | Larry Stewart |
-| Singer | Carol Channing |
-| Singer | Jeanine Smith |
 | The Boss Who Dances | Bob Herget |
-| The Patient | Jenny Lou Law |
 
 Roles are alphabetical; the source does not preserve billing order.
 

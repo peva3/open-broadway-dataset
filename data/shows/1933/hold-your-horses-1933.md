@@ -86,13 +86,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Patron at Nigger Mike's"
-      performer: "Clarence Harvey"
-      person_id: "18620"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Showgirl"
       performer: "Colleen Cooper"
       person_id: "19348"
@@ -177,13 +170,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Second Chorus Girl"
-      performer: "Emeeta Casanova"
-      person_id: "30541"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Boy"
       performer: "Emmett O'Brien"
       person_id: "30964"
@@ -205,23 +191,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Three-Card Monte Man"
-      performer: "Eugene Winchester"
-      person_id: "32478"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Showgirl"
       performer: "Evelyn Page"
       person_id: "32971"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Showgirl"
-      performer: "Frances Ford"
-      person_id: "34629"
       billing: null
       start: null
       end: null
@@ -317,13 +289,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Diamond Jim Brady"
-      performer: "Jack Howard"
-      person_id: "50344"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Dan Guiness"
       performer: "Jack Morrissey"
       person_id: "50516"
@@ -369,13 +334,6 @@ people:
     - character: "Dancing Girl"
       performer: "Jeryl Joyce"
       person_id: "55062"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Mr. Milquetoast"
-      performer: "Jimmie Fox"
-      person_id: "55614"
       billing: null
       start: null
       end: null
@@ -443,13 +401,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "First Chorus Girl"
-      performer: "Margie Finley"
-      person_id: "72815"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Dancing Girl"
       performer: "Marguerite Kennedy"
       person_id: "72964"
@@ -467,13 +418,6 @@ people:
     - character: "Dancing Girl"
       performer: "Mary Connor"
       person_id: "75681"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Showgirl"
-      performer: "Maurine Holmes"
-      person_id: "77265"
       billing: null
       start: null
       end: null
@@ -516,13 +460,6 @@ people:
     - character: "Dancing Girl"
       performer: "Peggy Gallimore"
       person_id: "88562"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Lillian Russell"
-      performer: "Phyllis Carroll"
-      person_id: "90021"
       billing: null
       start: null
       end: null
@@ -1014,12 +951,10 @@ No pre-Broadway engagement recorded.
 | Dancing Girl | Adelaide Kaye |
 | Dancing Girl | Rosalie McCallion |
 | Dancing Girl | Ruth Gormley |
-| Diamond Jim Brady | Jack Howard |
 | Diamond Jim Brady; Dick Canfield | Jack Howard |
 | Dolly Montague | Frances Upton |
 | Dowager; Showgirl | Maurine Holmes |
 | Felix | Joe McKeon |
-| First Chorus Girl | Margie Finley |
 | First Chorus Girl; Stenographer | Margie Finley |
 | First Croupier | Jack Byrne |
 | Flash Ricardo | Douglas Gilmore |
@@ -1034,17 +969,13 @@ No pre-Broadway engagement recorded.
 | John L. Sullivan | Edwin Guhl |
 | Kid Hogan | Tom Patricola |
 | Kid Hogan's Second | Olaf Olsen |
-| Lillian Russell | Phyllis Carroll |
 | Lillian Russell; Showgirl | Phyllis Carroll |
 | Luigi | Jack Anthony |
 | Magnolia | Ernest Recco |
 | Magnolia | Jack Burleigh |
 | Marjory Ellis | Ona Munson |
-| Mr. Milquetoast | Jimmie Fox |
 | Mr. Milquetoast; Nervy Nat | Jimmie Fox |
-| Patron at Nigger Mike's | Clarence Harvey |
 | Peanut Vendor | Charles Senna |
-| Second Chorus Girl | Emeeta Casanova |
 | Second Chorus Girl; Showgirl | Emeeta Casanova |
 | Showgirl | Virginia Howard |
 | Showgirl | Carmen Cuyler |
@@ -1052,18 +983,15 @@ No pre-Broadway engagement recorded.
 | Showgirl | Colleen Cooper |
 | Showgirl | Ethel O'Dell |
 | Showgirl | Evelyn Page |
-| Showgirl | Frances Ford |
 | Showgirl | Frances Stutz |
 | Showgirl | Helen Folsom |
 | Showgirl | Jane Manners |
 | Showgirl | Julia Barker |
 | Showgirl | Lovee Sabalis |
-| Showgirl | Maurine Holmes |
 | Showgirl | Meredith Howard |
 | Spike Ahearn | WK Brady |
 | Steve Brody; Three-Card Monte Man | Eugene Winchester |
 | Third Chorus Girl | Hene Damur |
-| Three-Card Monte Man | Eugene Winchester |
 
 Roles are alphabetical; the source does not preserve billing order.
 

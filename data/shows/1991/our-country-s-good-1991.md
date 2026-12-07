@@ -30,41 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Ketch Freeman"
-      performer: "Adam LeFevre"
-      person_id: "803"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Meg Long"
-      performer: "Amelia Campbell"
-      person_id: "4249"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Liz Morden"
-      performer: "Cherry Jones"
-      person_id: "17485"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Black Caesar"
-      performer: "Gregory Wallace"
-      person_id: "42016"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "2nd Lieutenant William Faddy"
-      performer: "J Smith Cameron"
-      person_id: "49770"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Convict"
       performer: "John Hickok"
       person_id: "57719"
@@ -89,34 +54,6 @@ people:
     - character: "2nd Lieutenant Ralph Clark"
       performer: "Peter Frechette"
       person_id: "89157"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "John Wisehammer"
-      performer: "Richard Poe"
-      person_id: "93046"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Captain Jemmy Campbell"
-      performer: "Ron McLarty"
-      person_id: "95650"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Captain David Collins"
-      performer: "Sam Tsoutsouvas"
-      person_id: "98221"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Mary Brenham"
-      performer: "Tracey Ellis"
-      person_id: "106045"
       billing: null
       start: null
       end: null
@@ -617,27 +554,18 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | 2nd Lieutenant Ralph Clark | Peter Frechette |
-| 2nd Lieutenant William Faddy | J Smith Cameron |
 | 2nd Lieutenant William Faddy; Dabby Bryant | J Smith Cameron |
 | An Aboriginal Australian; Black Caesar; Captain Watkin Tench | Gregory Wallace |
-| Black Caesar | Gregory Wallace |
 | Captain Arthur Phillips; John Wisehammer | Richard Poe |
-| Captain David Collins | Sam Tsoutsouvas |
 | Captain David Collins; Robert Sideway | Sam Tsoutsouvas |
-| Captain Jemmy Campbell | Ron McLarty |
 | Captain Jemmy Campbell; John Arscott; Midshipman Harry Brewer | Ron McLarty |
 | Convict | John Hickok |
 | Convict | Neville Aurelius |
 | Duckling Smith | Orlagh Cassidy |
 | Duckling Smith; Lieutentant Will Dawes; Meg Long | Amelia Campbell |
-| John Wisehammer | Richard Poe |
-| Ketch Freeman | Adam LeFevre |
 | Ketch Freeman; Major Robbie Ross | Adam LeFevre |
 | Lieutenant George Johnston; Mary Brenham | Tracey Ellis |
-| Liz Morden | Cherry Jones |
 | Liz Morden; Reverend Johnson | Cherry Jones |
-| Mary Brenham | Tracey Ellis |
-| Meg Long | Amelia Campbell |
 
 Roles are alphabetical; the source does not preserve billing order.
 

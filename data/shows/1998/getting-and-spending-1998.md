@@ -72,13 +72,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Brother Thaddeus"
-      performer: "MacIntyre Dixon"
-      person_id: "71171"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Charles Humboldt"
       performer: "Tom Fitzsimmons"
       person_id: "105387"
@@ -415,7 +408,6 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Brother Alfred | Derek Smith |
-| Brother Thaddeus | MacIntyre Dixon |
 | Brother Thaddeus; Judge Keefe | MacIntyre Dixon |
 | Charles Humboldt | Tom Fitzsimmons |
 | Charles Humboldt | Jack Gilpin |

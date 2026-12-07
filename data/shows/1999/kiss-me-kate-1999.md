@@ -45,13 +45,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble"
-      performer: "Blake Hammond"
-      person_id: "11714"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Fred Graham / Petruchio"
       performer: "Brian Stokes Mitchell"
       person_id: "12956"
@@ -81,13 +74,6 @@ people:
       end: null
       note: null
     - character: "Ensemble"
-      performer: "Darren Lee"
-      person_id: "21328"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
       performer: "Elizabeth Mills"
       person_id: "29681"
       billing: null
@@ -97,13 +83,6 @@ people:
     - character: "Stage Manager"
       performer: "Eric Michael Gillett"
       person_id: "31208"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Cab Driver"
-      performer: "Jerome Vivona"
-      person_id: "54859"
       billing: null
       start: null
       end: null
@@ -172,13 +151,6 @@ people:
       end: null
       note: null
     - character: "Ensemble"
-      performer: "Michael X Martin"
-      person_id: "79304"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
       performer: "Nadine Isenegger"
       person_id: "83306"
       billing: null
@@ -234,13 +206,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Gregory"
-      performer: "Vince Pesce"
-      person_id: "107385"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Unnamed role"
       performer: "Carolee Carmello"
       person_id: "14884"
@@ -291,13 +256,6 @@ people:
       end: null
       note: null
     - character: "Unnamed role"
-      performer: "Kevin McCready"
-      person_id: "63679"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
       performer: "David Elder"
       person_id: "21698"
       billing: null
@@ -328,13 +286,6 @@ people:
     - character: "Unnamed role"
       performer: "Michael Arnold"
       person_id: "78423"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Lee Wilkof"
-      person_id: "65767"
       billing: null
       start: null
       end: null
@@ -2394,23 +2345,18 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | 2d Man | Michael Mulheren |
 | Bill Calhoun / Lucentio | Michael Berresse |
-| Cab Driver | Jerome Vivona |
 | Cab Driver; Nathaniel; Ensemble | Jerome Vivona |
-| Ensemble | Blake Hammond |
 | Ensemble | Carol Lee Meadows |
 | Ensemble | Cynthia Sophiea |
-| Ensemble | Darren Lee |
 | Ensemble | Elizabeth Mills |
 | Ensemble | JoAnn M Hunter |
 | Ensemble | Linda Mugleston |
-| Ensemble | Michael X Martin |
 | Ensemble | Nadine Isenegger |
 | Ensemble | Nancy Lemenager |
 | Ensemble | Patty Goble |
 | First Man | Lee Wilkof |
 | Fred Graham / Petruchio | Brian Stokes Mitchell |
 | Fred Graham / Petruchio | Merwin Foard |
-| Gregory | Vince Pesce |
 | Gregory; Ensemble | Vince Pesce |
 | Gremio (First Suitor) | Kevin Neil McCready |
 | Gremio (First Suitor); Ensemble | Kevin McCready |
@@ -2443,8 +2389,6 @@ No pre-Broadway engagement recorded.
 | Unnamed role | JoAnn M Hunter |
 | Unnamed role | John MacInnis |
 | Unnamed role | Kevin Ligon |
-| Unnamed role | Kevin McCready |
-| Unnamed role | Lee Wilkof |
 | Unnamed role | Mamie Duncan Gibbs |
 | Unnamed role | Max Perlman |
 | Unnamed role | Merwin Foard |

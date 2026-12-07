@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Performer"
-      performer: "Pauline Lord"
-      person_id: "88273"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Kathryn (Kitty) Sturdevant"
       performer: "Norma Chambers"
       person_id: "85275"
@@ -250,7 +243,6 @@ No pre-Broadway engagement recorded.
 | Kathryn (Kitty) Sturdevant | Norma Chambers |
 | Lt. ("Hank") Williams | Don Gibson |
 | Mrs. Alicia Sturdevant | Pauline Lord |
-| Performer | Pauline Lord |
 | Winifred Agate | Julie Stevens |
 
 Roles are alphabetical; the source does not preserve billing order.

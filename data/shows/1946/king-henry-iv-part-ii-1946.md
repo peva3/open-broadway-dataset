@@ -58,13 +58,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Lady Northumberland"
-      performer: "Bryony Chapman"
-      person_id: "13345"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Performer"
       performer: "Carl James"
       person_id: "14307"
@@ -75,13 +68,6 @@ people:
     - character: "The Lord Chief Justice"
       performer: "Cecil Winter"
       person_id: "15630"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Lord Hastings"
-      performer: "David Kentish"
-      person_id: "21911"
       billing: null
       start: null
       end: null
@@ -114,13 +100,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Fang"
-      performer: "Frank Duncan"
-      person_id: "35404"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Performer"
       performer: "George Cooper"
       person_id: "38541"
@@ -131,13 +110,6 @@ people:
     - character: "Pistol"
       performer: "George Relph"
       person_id: "39306"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Lord Bardolph"
-      performer: "George Rose"
-      person_id: "39328"
       billing: null
       start: null
       end: null
@@ -156,23 +128,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Wart"
-      performer: "John Garley"
-      person_id: "57527"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Performer"
       performer: "John Reilly"
       person_id: "58423"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Bullcalf"
-      performer: "Joseph James"
-      person_id: "59694"
       billing: null
       start: null
       end: null
@@ -187,13 +145,6 @@ people:
     - character: "Performer"
       performer: "Julie Harris"
       person_id: "61183"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Gower"
-      performer: "Kenneth Edwards"
-      person_id: "63332"
       billing: null
       start: null
       end: null
@@ -240,13 +191,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Earl of Northumberland"
-      performer: "Miles Malleson"
-      person_id: "79938"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "King Henry IV"
       performer: "Nicholas Hannen"
       person_id: "84574"
@@ -268,13 +212,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Earl of Westmoreland"
-      performer: "Peter Copley"
-      person_id: "89078"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Sir John Falstaff"
       performer: "Ralph Richardson"
       person_id: "91161"
@@ -285,13 +222,6 @@ people:
     - character: "Performer"
       performer: "Richard Wendley"
       person_id: "93252"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Prince John of Lancaster"
-      performer: "Robin Lloyd"
-      person_id: "95152"
       billing: null
       start: null
       end: null
@@ -310,13 +240,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Poins"
-      performer: "Sidney Tafler"
-      person_id: "100184"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Performer"
       performer: "Will Davis"
       person_id: "109943"
@@ -327,13 +250,6 @@ people:
     - character: "Davy"
       performer: "William Monk"
       person_id: "111194"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Lord Mowbray"
-      performer: "William Squire"
-      person_id: "111524"
       billing: null
       start: null
       end: null
@@ -597,31 +513,22 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Another Winedrawer; Prince John of Lancaster; Travers | Robin Lloyd |
 | Bardolph | Michael Raghan |
-| Bullcalf | Joseph James |
 | Bullcalf; Snare | Joseph James |
 | Davy | William Monk |
 | Doll Tearsheet | Joyce Redman |
-| Earl of Northumberland | Miles Malleson |
 | Earl of Northumberland; Justice Silence | Miles Malleson |
 | Earl of Warwick; Gower | Kenneth Edwards |
-| Earl of Westmoreland | Peter Copley |
 | Earl of Westmoreland; Morton | Peter Copley |
 | Falstaff's Page | Brian Parker |
-| Fang | Frank Duncan |
 | Fang; Shadow; Performer | Frank Duncan |
 | Feeble; Lord Hastings | David Kentish |
 | Francis; Prince Humphrey of Gloucester; Wart | John Garley |
-| Gower | Kenneth Edwards |
 | Henry, Prince of Wales | Michael Warre |
 | Justice Shallow | Laurence Olivier |
 | King Henry IV | Nicholas Hannen |
-| Lady Northumberland | Bryony Chapman |
 | Lady Percy | Margaret Leighton |
-| Lord Bardolph | George Rose |
 | Lord Bardolph; Mouldy; Peto; Thomas | George Rose |
 | Lord Chief Justice's Servant | Max Brent |
-| Lord Hastings | David Kentish |
-| Lord Mowbray | William Squire |
 | Mistress Quickly | Ena Burrill |
 | Performer | Will Davis |
 | Performer | Carl James |
@@ -643,14 +550,11 @@ No pre-Broadway engagement recorded.
 | Performer; Lady Northumberland | Bryony Chapman |
 | Performer; Lord Mowbray | William Squire |
 | Pistol | George Relph |
-| Poins | Sidney Tafler |
 | Poins; Sir John Coleville | Sidney Tafler |
-| Prince John of Lancaster | Robin Lloyd |
 | Rumour | Nicolette Bernard |
 | Scroop | Harry Andrews |
 | Sir John Falstaff | Ralph Richardson |
 | The Lord Chief Justice | Cecil Winter |
-| Wart | John Garley |
 
 Roles are alphabetical; the source does not preserve billing order.
 

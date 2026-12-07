@@ -30,20 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Performer"
-      performer: "Julie Bovasso"
-      person_id: "61144"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Maury Cooper"
-      person_id: "77272"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Jack Sinistre; Ensemble"
       performer: "Alex Beall"
       person_id: "pbp-alexbeall"
@@ -450,8 +436,6 @@ No pre-Broadway engagement recorded.
 | Jack Sinistre; Ensemble | Alex Beall |
 | Julius Esperanza | Kevin O'Connor |
 | Mary; Ensemble | Marie D'Elia |
-| Performer | Julie Bovasso |
-| Performer | Maury Cooper |
 | Prof. Poe; Steissbart | Herve Villechaize |
 | Psychiatrist; St. Anthony | Leonard Hicks |
 | Solange; Ensemble; St. Bernard | Daffi |

@@ -37,30 +37,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Performer"
-      performer: "Cady Huffman"
-      person_id: "13959"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Jenni Barber"
-      person_id: "54427"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ned"
       performer: "Jon Orsini"
       person_id: "59052"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Lewis J Stadlen"
-      person_id: "67033"
       billing: null
       start: null
       end: null
@@ -923,10 +902,7 @@ No pre-Broadway engagement recorded.
 | Efram | Lewis J Stadlen |
 | Joan | Jenni Barber |
 | Ned | Jon Orsini |
-| Performer | Cady Huffman |
 | Performer | AndrÃ¨a Burns |
-| Performer | Jenni Barber |
-| Performer | Lewis J Stadlen |
 | Rose, the Wardrobe Mistress | Mylinda Hull |
 | Sylvie | Cady Huffman |
 

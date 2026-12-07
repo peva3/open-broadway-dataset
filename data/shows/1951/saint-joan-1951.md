@@ -44,23 +44,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Baudricourt's Steward"
-      performer: "Burton Mallory"
-      person_id: "13581"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "John de Stogumber"
       performer: "Dion Allen"
       person_id: "23622"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Thomas de Courcelles"
-      performer: "Frederic Warriner"
-      person_id: "36842"
       billing: null
       start: null
       end: null
@@ -79,13 +65,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "A Soldier in Warwick's Army"
-      performer: "James Daly"
-      person_id: "51389"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble"
       performer: "Jill Melford"
       person_id: "55394"
@@ -96,13 +75,6 @@ people:
     - character: "The Dauphin"
       performer: "John Buckmaster"
       person_id: "56989"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Canon John D'Estivet"
-      performer: "John Straub"
-      person_id: "58619"
       billing: null
       start: null
       end: null
@@ -149,27 +121,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble"
-      performer: "Norman Roland"
-      person_id: "85482"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "A Gentleman"
-      performer: "Paul Ballantyne"
-      person_id: "87442"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Bertrand de Poulengey"
-      performer: "Preston Hanson"
-      person_id: "90388"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "A Page"
       performer: "Robert M Casper"
       person_id: "94465"
@@ -180,13 +131,6 @@ people:
     - character: "Dunois"
       performer: "Robert Pastene"
       person_id: "94642"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Sylvia Farnham"
-      person_id: "102647"
       billing: null
       start: null
       end: null
@@ -566,21 +510,15 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| A Gentleman | Paul Ballantyne |
 | A Gentleman; Captain la Hire | Paul Ballantyne |
 | A Page | Robert M Casper |
-| A Soldier in Warwick's Army | James Daly |
 | A Soldier in Warwick's Army; Robert de Baudricourt | James Daly |
-| Baudricourt's Steward | Burton Mallory |
 | Baudricourt's Steward; Ensemble | Burton Mallory |
-| Bertrand de Poulengey | Preston Hanson |
 | Bertrand de Poulengey; The Executioner | Preston Hanson |
 | Brother Martin Ladvenu | Kendall Clark |
-| Canon John D'Estivet | John Straub |
 | Canon John D'Estivet; Ensemble | John Straub |
 | Duchesse de la Trémouille; Ensemble | Sylvia Farnham |
 | Dunois | Robert Pastene |
-| Ensemble | Sylvia Farnham |
 | Ensemble | Van Williams |
 | Ensemble | Jill Melford |
 | Ensemble | Jon Dawson |
@@ -588,7 +526,6 @@ No pre-Broadway engagement recorded.
 | Ensemble | Martin Waldron |
 | Ensemble | Martine Bartlett |
 | Ensemble | Nancy Wickwire |
-| Ensemble | Norman Roland |
 | Ensemble; The Duke de la Trémouille | Norman Roland |
 | Gilles de Rais; Thomas de Courcelles | Frederic Warriner |
 | Joan | Uta Hagen |
@@ -600,7 +537,6 @@ No pre-Broadway engagement recorded.
 | The Dauphin | John Buckmaster |
 | The Earl of Warwick | Andrew Cruickshank |
 | The Inquisitor | Frederick Rolf |
-| Thomas de Courcelles | Frederic Warriner |
 
 Roles are alphabetical; the source does not preserve billing order.
 

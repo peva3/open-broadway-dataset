@@ -108,13 +108,6 @@ people:
       end: null
       note: null
     - character: "Unnamed role"
-      performer: "Jenny O'Hara"
-      person_id: "54667"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
       performer: "Brenda Vaccaro"
       person_id: "12729"
       billing: null
@@ -597,7 +590,6 @@ No pre-Broadway engagement recorded.
 | Renee | Kathleen Doyle |
 | Sylvie | Jenny O'Hara |
 | Unnamed role | Brenda Vaccaro |
-| Unnamed role | Jenny O'Hara |
 | Unnamed role | Audrie Neenan |
 | Vera | Marilyn Cooper |
 | Vera | Marilyn Pasekoff |

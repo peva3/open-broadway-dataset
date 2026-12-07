@@ -192,13 +192,6 @@ people:
       end: null
       note: null
     - character: "Unnamed role"
-      performer: "Dale Ellen Bethea"
-      person_id: "20514"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
       performer: "Mary Bell"
       person_id: "75590"
       billing: null
@@ -704,7 +697,6 @@ No pre-Broadway engagement recorded.
 | Unnamed role | Suzanne Pleshette |
 | Unnamed role | Clarice Blackburn |
 | Unnamed role | Clifford Cothren |
-| Unnamed role | Dale Ellen Bethea |
 | Unnamed role | Geoffrey Lumb |
 | Unnamed role | Jack Hollander |
 | Unnamed role | Mary Bell |

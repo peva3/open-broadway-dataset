@@ -31,50 +31,8 @@ venues:
 people:
   cast:
     - character: "Performer"
-      performer: "Alan Manson"
-      person_id: "1875"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Cathryn Damon"
-      person_id: "15506"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
       performer: "Daniel Keyes"
       person_id: "20967"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Dortha Duckworth"
-      person_id: "25521"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Konrad Matthaei"
-      person_id: "64098"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Marian Mercer"
-      person_id: "73227"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "William Mooney"
-      person_id: "111196"
       billing: null
       start: null
       end: null
@@ -329,13 +287,7 @@ No pre-Broadway engagement recorded.
 | Mr. Bigelow | Daniel Keyes |
 | Mrs. Bigelow | Dortha Duckworth |
 | Otis | Konrad Matthaei |
-| Performer | William Mooney |
-| Performer | Cathryn Damon |
-| Performer | Alan Manson |
 | Performer | Daniel Keyes |
-| Performer | Dortha Duckworth |
-| Performer | Konrad Matthaei |
-| Performer | Marian Mercer |
 | Polly | Marian Mercer |
 | Tony | Alan Manson |
 

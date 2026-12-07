@@ -58,13 +58,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Voice of Martha Corey"
-      performer: "Dale Soules"
-      person_id: "20543"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Francis Nurse"
       performer: "Frank Raiter"
       person_id: "35879"
@@ -208,13 +201,6 @@ people:
     - character: "Giles Corey"
       performer: "Tom Aldredge"
       person_id: "105275"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Girl in Courtroom"
-      performer: "Laura Breckenridge"
-      person_id: "64864"
       billing: null
       start: null
       end: null
@@ -992,7 +978,6 @@ No pre-Broadway engagement recorded.
 | Francis Nurse | Frank Raiter |
 | Giles Corey | Tom Aldredge |
 | Girl in courtroom | Laura Breckenridge |
-| Girl in Courtroom | Laura Breckenridge |
 | Hopkins | Stephen Lee Anderson |
 | John Proctor | Liam Neeson |
 | Judge Hathorne | JR Horne |
@@ -1010,7 +995,6 @@ No pre-Broadway engagement recorded.
 | Thomas Putnam | Paul O'Brien |
 | Thomas Putnam | Paul O’Brien |
 | Tituba | Patrice Johnson |
-| Voice of Martha Corey | Dale Soules |
 | Voice of Martha Corey | Marsha Stephanie Blake |
 
 Roles are alphabetical; the source does not preserve billing order.

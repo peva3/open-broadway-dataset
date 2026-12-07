@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Young Spanish Man"
-      performer: "Adrian Rosario"
-      person_id: "1171"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble"
       performer: "Alice Everett Cox"
       person_id: "3253"
@@ -65,13 +58,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Woman with Hat"
-      performer: "Celia Tackaberry"
-      person_id: "15736"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Performer"
       performer: "Chet Walker"
       person_id: "17577"
@@ -82,20 +68,6 @@ people:
     - character: "Ensemble"
       performer: "Christine Colby"
       person_id: "17902"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Rosie"
-      performer: "Dana Moore"
-      person_id: "20806"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "David Warren+Gibson"
-      person_id: "22403"
       billing: null
       start: null
       end: null
@@ -114,30 +86,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Married Couple (woman)"
-      performer: "Jan Horvath"
-      person_id: "52395"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble"
       performer: "Jane Lanier"
       person_id: "52648"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "First Young Man"
-      performer: "Jeff Shade"
-      person_id: "54223"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Kelly Patterson"
-      person_id: "63102"
       billing: null
       start: null
       end: null
@@ -187,41 +138,6 @@ people:
     - character: "Ensemble"
       performer: "Michelle O'Steen"
       person_id: "79442"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Mimi Quillin"
-      person_id: "80189"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Married Couple"
-      performer: "Quinn Baird"
-      person_id: "90603"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Stanley Wesley Perryman"
-      person_id: "100975"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Tanis Michaels"
-      person_id: "103051"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Tom Wierney"
-      person_id: "105675"
       billing: null
       start: null
       end: null
@@ -1370,20 +1286,13 @@ No pre-Broadway engagement recorded.
 | Daddy Johann Sebastian Brubeck | Irving Lee |
 | Dark Glasses; Ensemble | David Warren+Gibson |
 | Doorman; Ensemble; Waiter | Tom Wierney |
-| Ensemble | Stanley Wesley Perryman |
-| Ensemble | Tanis Michaels |
-| Ensemble | Tom Wierney |
 | Ensemble | Christine Colby |
-| Ensemble | David Warren+Gibson |
 | Ensemble | Alice Everett Cox |
 | Ensemble | Allison Reneé Manson |
 | Ensemble | Jane Lanier |
-| Ensemble | Kelly Patterson |
 | Ensemble | Kim Morgan Greene |
 | Ensemble | Michelle O'Steen |
-| Ensemble | Mimi Quillin |
 | Ensemble; Married Couple (man) | Quinn Baird |
-| First Young Man | Jeff Shade |
 | First Young Man; Ensemble | Jeff Shade |
 | Good Fairy; Panhandler; Receptionist; Woman with Hat | Celia Tackaberry |
 | Helene | Kirsten Childs |
@@ -1391,22 +1300,17 @@ No pre-Broadway engagement recorded.
 | Herman | Lee Wilkof |
 | Ice Cream Vendor; Ensemble | Kelly Patterson |
 | Manfred; Ensemble | Fred C. Mann III |
-| Married Couple | Quinn Baird |
-| Married Couple (woman) | Jan Horvath |
 | Married Couple (woman); Old Maid; Ensemble | Jan Horvath |
 | Mimi; Ensemble | Mimi Quillin |
 | Nickie | Bebe Neuwirth |
 | Oscar | Michael Licata |
 | Oscar | Michael Rupert |
 | Performer | Chet Walker |
-| Rosie | Dana Moore |
 | Rosie; Ensemble | Dana Moore |
 | Unnamed role | James Stovall |
 | Unnamed role | Ann Reinking |
 | Ursula | Carrie Nygren |
 | Vittorio Vidal | Mark Jacoby |
-| Woman with Hat | Celia Tackaberry |
-| Young Spanish Man | Adrian Rosario |
 | Young Spanish Man; Ensemble | Adrian Rosario |
 
 Roles are alphabetical; the source does not preserve billing order.

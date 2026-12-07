@@ -226,13 +226,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Doc"
-      performer: "George Magis"
-      person_id: "39080"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Girl of the Gay Nineties"
       performer: "George Raymond"
       person_id: "39297"
@@ -285,13 +278,6 @@ people:
     - character: "Old Sport"
       performer: "Harry Esmond"
       person_id: "43944"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Girl of the Gay Nineties"
-      performer: "Helen Ault"
-      person_id: "44983"
       billing: null
       start: null
       end: null
@@ -520,13 +506,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Gentleman of the Ensemble"
-      performer: "Martin Sheppard"
-      person_id: "75361"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Girl of the Gay Nineties"
       performer: "\"i\" Mary Carney"
       person_id: "75651"
@@ -586,13 +565,6 @@ people:
     - character: "Girl of the Gay Nineties"
       performer: "Paul Moran"
       person_id: "87850"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Girl of the Gay Nineties"
-      performer: "Pauline Gorin"
-      person_id: "88258"
       billing: null
       start: null
       end: null
@@ -674,27 +646,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "The Sultan"
-      performer: "Thomas Chadwick"
-      person_id: "104394"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Gentleman of the Ensemble"
-      performer: "Tom Rider"
-      person_id: "105579"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Orderly"
-      performer: "Tom Thompson"
-      person_id: "105639"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Dot"
       performer: "Violet Carlson"
       person_id: "107632"
@@ -705,13 +656,6 @@ people:
     - character: "Eddie"
       performer: "Wally Crisham"
       person_id: "108871"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Gabe Case"
-      performer: "William Sheppard"
-      person_id: "111493"
       billing: null
       start: null
       end: null
@@ -1092,16 +1036,13 @@ No pre-Broadway engagement recorded.
 | Colonel | Ben Wells |
 | Colonel; Gentleman of the Ensemble | Martin Sheppard |
 | Dan Ward | Robert Emmett Keane |
-| Doc | George Magis |
 | Doc; Gentleman of the Ensemble | George Magis |
 | Doctor | Jack Gray |
 | Dot | Violet Carlson |
 | Eddie | Wally Crisham |
 | Emil Schmidt | Robert Fischer |
-| Gabe Case | William Sheppard |
 | Gabe Case | Ben Wells |
 | Gabe Case; Head Carpenter | William Sheppard |
-| Gentleman of the Ensemble | Tom Rider |
 | Gentleman of the Ensemble | Billy Murray |
 | Gentleman of the Ensemble | Bob Shutta |
 | Gentleman of the Ensemble | Don Carter |
@@ -1115,7 +1056,6 @@ No pre-Broadway engagement recorded.
 | Gentleman of the Ensemble | Joseph Davidenko |
 | Gentleman of the Ensemble | Len Saxon |
 | Gentleman of the Ensemble | Lynn Eldridge |
-| Gentleman of the Ensemble | Martin Sheppard |
 | Gentleman of the Ensemble | Morris Tepper |
 | Gentleman of the Ensemble | Paul Moran |
 | Gentleman of the Ensemble | Robert Vernon |
@@ -1151,7 +1091,6 @@ No pre-Broadway engagement recorded.
 | Girl of the Gay Nineties | Grace La Rue |
 | Girl of the Gay Nineties | Grace Larue |
 | Girl of the Gay Nineties | Harriet Britton |
-| Girl of the Gay Nineties | Helen Ault |
 | Girl of the Gay Nineties | Helen Kelly |
 | Girl of the Gay Nineties | Helen McDonald |
 | Girl of the Gay Nineties | Helene Gardner |
@@ -1179,7 +1118,6 @@ No pre-Broadway engagement recorded.
 | Girl of the Gay Nineties | Nore Cliff |
 | Girl of the Gay Nineties | Baum Sturz |
 | Girl of the Gay Nineties | Paul Moran |
-| Girl of the Gay Nineties | Pauline Gorin |
 | Girl of the Gay Nineties | Peggy Messinger |
 | Girl of the Gay Nineties | Robertina Robertson |
 | Girl of the Gay Nineties | Ruby Nevins |
@@ -1197,7 +1135,6 @@ No pre-Broadway engagement recorded.
 | Nellie | Caryl Bergman |
 | Old Sport | Harry Esmond |
 | On the Ladder | Louis Leo |
-| Orderly | Tom Thompson |
 | Performer | Max Hoffman |
 | Props | Joe Reilly |
 | Ruppert Day | Charles Butterworth |
@@ -1206,7 +1143,6 @@ No pre-Broadway engagement recorded.
 | Sid Barnett | John Davenport Seymour |
 | Sid Barnett | John Seymour |
 | The Jester | George Djimos |
-| The Sultan | Thomas Chadwick |
 | Tom Martin | Max Hoffmann Jr. |
 | Will | Will |
 | Willie Day | Peter Bender |

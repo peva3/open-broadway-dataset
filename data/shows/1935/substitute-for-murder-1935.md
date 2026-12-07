@@ -72,13 +72,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "dick"
-      performer: "Myron McCormick"
-      person_id: "83160"
-      billing: null
-      start: null
-      end: null
-      note: null
   understudies: []
   swings: []
   standbys: []
@@ -222,7 +215,6 @@ No pre-Broadway engagement recorded.
 | Charles | Robert Sloane |
 | Cynthia | Tucker McGuire |
 | Dick | Myron McCormick |
-| dick | Myron McCormick |
 | John | Francis Lister |
 | Smittie | Ruth Gates |
 

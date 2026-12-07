@@ -135,13 +135,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Nathaniel"
-      performer: "Gilmore Bush"
-      person_id: "40572"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Horse"
       performer: "Harry Be Gar"
       person_id: "43750"
@@ -152,13 +145,6 @@ people:
     - character: "Grumio"
       performer: "Horace Sinclair"
       person_id: "47303"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Townswoman"
-      performer: "Jacqueline DeWit"
-      person_id: "50943"
       billing: null
       start: null
       end: null
@@ -240,13 +226,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "A Prisoner"
-      performer: "Stephen Sandes"
-      person_id: "101394"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Acrobat"
       performer: "Stuart Barlow"
       person_id: "101807"
@@ -271,13 +250,6 @@ people:
     - character: "Bartholomew"
       performer: "William Clifford"
       person_id: "110394"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Philip"
-      performer: "Winston Ross"
-      person_id: "112046"
       billing: null
       start: null
       end: null
@@ -489,7 +461,6 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | A Lord | Lowell Gilmore |
 | A Pedant | Robert Vivian |
-| A Prisoner | Stephen Sandes |
 | A Prisoner; Cook | Stephen Sandes |
 | Acrobat | Stuart Barlow |
 | Acrobat | George Snare |
@@ -518,14 +489,11 @@ No pre-Broadway engagement recorded.
 | Katharina | Lynn Fontanne |
 | Lucentio | Alan Hewitt |
 | Maid; Townswoman | Jacqueline DeWit |
-| Nathaniel | Gilmore Bush |
 | Officer | S Thomas Gomez |
 | Pantaloon; Tailor | LeRoi Operti |
 | Petruchio | Alfred Lunt |
-| Philip | Winston Ross |
 | Tailor | Le Roi Operti |
 | Townswoman | Ernestine De Becker |
-| Townswoman | Jacqueline DeWit |
 | Tranio | Bretaigne Windust |
 | Vincentio | David Glassford |
 | Widow | Doris Rich |

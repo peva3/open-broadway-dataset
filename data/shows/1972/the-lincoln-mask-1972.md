@@ -37,23 +37,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Lord Dundreary"
-      performer: "Alek Primrose"
-      person_id: "2418"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Asa Trenchard"
       performer: "Earl Hindman"
       person_id: "26391"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Stewart"
-      performer: "Eric Tavaris"
-      person_id: "31266"
       billing: null
       start: null
       end: null
@@ -68,20 +54,6 @@ people:
     - character: "Abraham Lincoln"
       performer: "Fred Gwynne"
       person_id: "36426"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Georgina"
-      performer: "Jean Bruno"
-      person_id: "53453"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Sir Edward"
-      performer: "Joseph Warren"
-      person_id: "60087"
       billing: null
       start: null
       end: null
@@ -414,18 +386,14 @@ No pre-Broadway engagement recorded.
 | Elizabeth Edwards | Tanny McDonald |
 | Florence | Ronnie Clair Edwards |
 | Florence ("Our American Cousin" cast member) | Ronnie Claire Edwards |
-| Georgina | Jean Bruno |
 | Georgina; Mrs. Shields | Jean Bruno |
 | Jenkins; Stewart; Vernon | Eric Tavaris |
 | Lincoln at Ford's Theater | Ray Stewart |
-| Lord Dundreary | Alek Primrose |
 | Mary Meredith | Patricia Cope |
 | Mary Todd | Eva Marie Saint |
 | Ninian Edwards | Thomas Barbour |
 | Shields | Albert Henderson |
-| Sir Edward | Joseph Warren |
 | Stephen A. Douglas | WB Brydon |
-| Stewart | Eric Tavaris |
 | William Herndon | Tom Rosqui |
 | William Herndon | William Charles Reilly |
 

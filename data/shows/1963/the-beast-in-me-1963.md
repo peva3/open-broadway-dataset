@@ -30,48 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Performer"
-      performer: "Allyn Ann McLerie"
-      person_id: "3894"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Bert Convy"
-      person_id: "9834"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "James Costigan"
-      person_id: "51364"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Kaye Ballard"
-      person_id: "62903"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Nancy Haywood"
-      person_id: "83497"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Richard Hayes"
-      person_id: "92805"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Bride; Evangelist; Gibbous Female; Mandy; Mrs. Hippo; Spouse; The Gang; Wife"
       performer: "Kaye Ballard"
       person_id: "62903"
@@ -421,12 +379,6 @@ No pre-Broadway engagement recorded.
 | Congregation; Girl; Nymph; The Gang | Nancy Haywood |
 | Man; Mervyn; Old Moth; Restauranteur; Scholarly Lemming; Waiter | James Costigan |
 | Narrator | Marc Connelly |
-| Performer | Allyn Ann McLerie |
-| Performer | James Costigan |
-| Performer | Kaye Ballard |
-| Performer | Nancy Haywood |
-| Performer | Richard Hayes |
-| Performer | Bert Convy |
 
 Roles are alphabetical; the source does not preserve billing order.
 

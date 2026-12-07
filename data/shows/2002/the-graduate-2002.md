@@ -136,13 +136,6 @@ people:
       end: null
       note: null
     - character: "Unnamed role"
-      performer: "Jason Biggs"
-      person_id: "53108"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
       performer: "Josh Radnor"
       person_id: "60322"
       billing: null
@@ -152,13 +145,6 @@ people:
     - character: "Unnamed role"
       performer: "John Lavelle"
       person_id: "pbp-johnlavelle"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Kelly Overton"
-      person_id: "63100"
       billing: null
       start: null
       end: null
@@ -860,9 +846,7 @@ No pre-Broadway engagement recorded.
 | The Stripper | Susan Cella |
 | The Stripper | Jurian Hughes |
 | Unnamed role | Colin Stinton |
-| Unnamed role | Jason Biggs |
 | Unnamed role | Josh Radnor |
-| Unnamed role | Kelly Overton |
 | Unnamed role | Mark Blum |
 | Unnamed role | Andrea Anders |
 | Unnamed role | John Lavelle |

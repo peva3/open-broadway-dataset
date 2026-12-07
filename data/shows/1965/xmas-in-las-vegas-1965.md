@@ -31,34 +31,6 @@ venues:
 people:
   cast:
     - character: "Performer"
-      performer: "Heywood Hale Broun"
-      person_id: "46936"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Joe Ponazecki"
-      person_id: "56470"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "MacIntyre Dixon"
-      person_id: "71171"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Shannon Bolin"
-      person_id: "99485"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
       performer: "Tom Ewell"
       person_id: "105380"
       billing: null
@@ -328,10 +300,6 @@ No pre-Broadway engagement recorded.
 | Michel Wellspot | Heywood Hale Broun |
 | Mrs. Edna Simon | Mabel Albertson |
 | Performer | Tom Ewell |
-| Performer | Heywood Hale Broun |
-| Performer | Joe Ponazecki |
-| Performer | MacIntyre Dixon |
-| Performer | Shannon Bolin |
 | Spiros Olympus | Robert H Harris |
 | Willy | MacIntyre Dixon |
 

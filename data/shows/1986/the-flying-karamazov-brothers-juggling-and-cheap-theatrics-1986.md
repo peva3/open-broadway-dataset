@@ -65,13 +65,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Fydor Karamazov"
-      performer: "Timothy Furst"
-      person_id: "105055"
-      billing: null
-      start: null
-      end: null
-      note: null
   understudies: []
   swings: []
   standbys: []
@@ -282,7 +275,6 @@ No pre-Broadway engagement recorded.
 | Alyosha "yellow" Karamazov | Randy Nelson |
 | Dmitri "blue" Karamazov | Paul David Magid |
 | Fydor " " Karamazov | Timothy Furst |
-| Fydor Karamazov | Timothy Furst |
 | Ivan "red" Karamazov | Howard Jay Patterson |
 | Smerdyakov "green" Karamazov | Sam Williams |
 

@@ -59,13 +59,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Mary"
-      performer: "Jacqueline Burtney"
-      person_id: "50933"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "John"
       performer: "Jason Sermonia"
       person_id: "53187"
@@ -76,20 +69,6 @@ people:
     - character: "Thomas"
       performer: "Jaz Sealey"
       person_id: "53397"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "James The Lesser"
-      performer: "Jeremy Kushnier"
-      person_id: "54739"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Phillip"
-      performer: "Jonathan Winsby"
-      person_id: "59222"
       billing: null
       start: null
       end: null
@@ -157,13 +136,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Matthew"
-      performer: "Mark Cassius"
-      person_id: "74599"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Elizabeth"
       performer: "Mary Antonini"
       person_id: "75561"
@@ -181,13 +153,6 @@ people:
     - character: "Performer"
       performer: "Matthew Rossoff"
       person_id: "76763"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Martha"
-      performer: "Melissa O’Neil"
-      person_id: "78111"
       billing: null
       start: null
       end: null
@@ -1196,7 +1161,6 @@ No pre-Broadway engagement recorded.
 | Elizabeth | Mary Antonini |
 | Esther | Katrina Reynolds |
 | James | Julius Sermonia |
-| James The Lesser | Jeremy Kushnier |
 | James the Lesser/Priest | Jeremy Kushnier |
 | Jesus Christ | Paul Alexander Nolan |
 | Jesus of Nazareth | Paul Nolan |
@@ -1204,17 +1168,13 @@ No pre-Broadway engagement recorded.
 | Jonah | Nick Cartell |
 | Judas Iscariot | Josh Young |
 | King Herod | Bruce Dow |
-| Martha | Melissa O’Neil |
 | Martha/Maid by the Fire | Melissa O’Neil |
-| Mary | Jacqueline Burtney |
 | Mary (Martha's Sister) | Jacqueline Burtney |
 | Mary Magdalene | Chilina Kennedy |
-| Matthew | Mark Cassius |
 | Matthew/High Priest | Mark Cassius |
 | Performer | Krista Leis |
 | Performer | Matthew Rossoff |
 | Peter | Mike Nadajewski |
-| Phillip | Jonathan Winsby |
 | Phillip/Soldier with Bullwhip | Jonathan Winsby |
 | Pontius Pilate | Tom Hewitt |
 | Pontius Pilate | Brent Carver |

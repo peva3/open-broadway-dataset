@@ -192,13 +192,6 @@ people:
       end: null
       note: null
     - character: "Unnamed role"
-      performer: "Gene Varrone"
-      person_id: "38047"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
       performer: "Len Cotchman"
       person_id: "pbp-lencotchman"
       billing: null
@@ -573,7 +566,6 @@ No pre-Broadway engagement recorded.
 | Susan Hollander | Anita Gillette |
 | The Sultan of Bashir | Oliver Clark |
 | Unnamed role | Dan Resin |
-| Unnamed role | Gene Varrone |
 | Unnamed role | Len Gochman |
 | Unnamed role | Peggy Cass |
 | Unnamed role | James Beard |

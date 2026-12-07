@@ -170,13 +170,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Sharpe"
-      performer: "Spencer Kimbell"
-      person_id: "100683"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Joe"
       performer: "Tom Burton"
       person_id: "105319"
@@ -371,7 +364,6 @@ No pre-Broadway engagement recorded.
 | Rizzo | Salvatore Zito |
 | Robert Martin | Henry Wadsworth |
 | Second Reporter | Britton Diller |
-| Sharpe | Spencer Kimbell |
 | Sharpe; First Reporter | Spencer Kimbell |
 | Stanley Reid | Donald Blackwell |
 | The Duke | Wallace Widdecombe |

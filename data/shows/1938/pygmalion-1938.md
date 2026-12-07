@@ -200,13 +200,6 @@ people:
       end: null
       note: null
     - character: "Ensemble"
-      performer: "Ruth Masters"
-      person_id: "97303"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
       performer: "Sonia Shand"
       person_id: "100541"
       billing: null
@@ -430,7 +423,6 @@ No pre-Broadway engagement recorded.
 | Ensemble | May Kelly |
 | Ensemble | Murray Lindsley |
 | Ensemble | Robert Youmans |
-| Ensemble | Ruth Masters |
 | Ensemble; Parlourmaid | Ruth Masters |
 | Freddy Eynsford Hill | Erford Gage |
 | Henry Higgins | Frank Daly |

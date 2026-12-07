@@ -115,13 +115,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Sarabi"
-      performer: "Gina Breedlove"
-      person_id: "40576"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Nala"
       performer: "Heather Headley"
       person_id: "44863"
@@ -622,13 +615,6 @@ people:
     - character: "Unnamed role"
       performer: "Ben Jeffrey"
       person_id: "pbp-benjeffrey"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Tom Alan Robbins"
-      person_id: "105274"
       billing: null
       start: null
       end: null
@@ -13099,7 +13085,6 @@ No pre-Broadway engagement recorded.
 | Pumbaa | Tom Alan Robbins |
 | Rafiki | "ii" Tim Hunter |
 | Rafiki | Tsidii Le Loka |
-| Sarabi | Gina Breedlove |
 | Sarabi; Ensemble Singer | Gina Breedlove |
 | Scar | John Vickery |
 | Shenzi | Tracy Nicole Chapman |
@@ -13107,7 +13092,6 @@ No pre-Broadway engagement recorded.
 | Timon | Max Casella |
 | Unnamed role | Ta’Rea Campbell |
 | Unnamed role | Timothy Gulan |
-| Unnamed role | Tom Alan Robbins |
 | Unnamed role | Tom Hewitt |
 | Unnamed role | Wallace Smith |
 | Unnamed role | Bill Bowers |

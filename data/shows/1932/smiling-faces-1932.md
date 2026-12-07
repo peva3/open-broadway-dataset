@@ -65,20 +65,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "George Black"
-      performer: "Bradford Hatton"
-      person_id: "12599"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "A Bishop"
-      performer: "Carl Duart"
-      person_id: "14261"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Arthur Lawrence"
       performer: "Charles Collins"
       person_id: "16101"
@@ -173,13 +159,6 @@ people:
     - character: "Merriel Abbott Dancer"
       performer: "Genevieve Irwin"
       person_id: "38110"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "A Bellhop"
-      performer: "Harold Offer"
-      person_id: "43391"
       billing: null
       start: null
       end: null
@@ -324,13 +303,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Boy"
-      performer: "Rex Coover"
-      person_id: "92312"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Merriel Abbott Dancer"
       performer: "Rose Kirsner"
       person_id: "96143"
@@ -341,13 +313,6 @@ people:
     - character: "Robert Bowington"
       performer: "Roy Royston"
       person_id: "96622"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "A Gangster"
-      performer: "Thomas Sternfeld"
-      person_id: "104764"
       billing: null
       start: null
       end: null
@@ -574,11 +539,8 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| A Bellhop | Harold Offer |
 | A Bellhop; Boy | Harold Offer |
-| A Bishop | Carl Duart |
 | A Bishop; Boy | Carl Duart |
-| A Gangster | Thomas Sternfeld |
 | A Gangster; Boy | Thomas Sternfeld |
 | A Minister; Boy | Rex Coover |
 | A Waiter; George Black | Bradford Hatton |
@@ -588,11 +550,9 @@ No pre-Broadway engagement recorded.
 | Boy | Frank Kimball |
 | Boy | Joe Kaye |
 | Boy | John Perkins |
-| Boy | Rex Coover |
 | Cordonia Potts | Adora Andrews |
 | Edward Richter | Eddie Garvey |
 | First Assistant | Ray Romain |
-| George Black | Bradford Hatton |
 | Helen Sydney | Barbara Williams |
 | Horatio Dalrymple | Ali Yousuff |
 | Merriel Abbott Dancer | Dorothy Bell |

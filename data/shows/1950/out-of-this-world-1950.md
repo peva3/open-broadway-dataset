@@ -325,13 +325,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Art O'Malley"
-      performer: "William Eythe"
-      person_id: "110575"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Jupiter"
       performer: "George Gaynes"
       person_id: "38775"
@@ -734,7 +727,6 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| Art O'Malley | William Eythe |
 | Art O'Malley | William Eythe |
 | Chloe | Barbara Ashley |
 | Dancer | Stanley Simmons |

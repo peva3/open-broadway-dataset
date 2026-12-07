@@ -37,51 +37,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "\"Crazy Idea of Love\" Performer"
-      performer: "Adele Hargraves"
-      person_id: "995"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Second Woman"
-      performer: "Annie Davis"
-      person_id: "6028"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Magnolia"
       performer: "Bernice Gray"
       person_id: "9742"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Captain"
-      performer: "Billy Mills"
-      person_id: "11582"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "\"The Spell of Those Harlem Nights\" Performer"
-      performer: "Eddie Rector"
-      person_id: "26805"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Sally Green"
-      performer: "Eloise Bennett"
-      person_id: "30190"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "\"Sightseeing in China\" Performer"
-      performer: "Harry Fiddler"
-      person_id: "43958"
       billing: null
       start: null
       end: null
@@ -96,13 +54,6 @@ people:
     - character: "First Girl Friend"
       performer: "Helen Heartwell"
       person_id: "45270"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "\"Give Me Your Love\" Perfomer"
-      performer: "Hilda Perleno"
-      person_id: "47016"
       billing: null
       start: null
       end: null
@@ -128,27 +79,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Razor Jim"
-      performer: "Leigh Whipper"
-      person_id: "65813"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "\"Baby, I Could Do It for You\" Performer"
-      performer: "Lily Yuen"
-      person_id: "67677"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Patient"
-      performer: "Mantan Moreland"
-      person_id: "71897"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "\"I'm Always Happy in Your Arms\" Performer"
       performer: "Marcus Slayter"
       person_id: "72235"
@@ -163,51 +93,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Third Girl Friend"
-      performer: "Millie Holmes"
-      person_id: "80011"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Hot Mamma (Harlemite)"
-      performer: "Pansey Peryment"
-      person_id: "86708"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Performer"
       performer: "Peggy Phillips"
       person_id: "88661"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "\"Qualifications\" Performer"
-      performer: "Rose Henderson"
-      person_id: "96126"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "On the Spot"
-      performer: "Russell Graves"
-      person_id: "96951"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Brother Lowdown"
-      performer: "Shorty Snowden"
-      person_id: "99996"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Doctor"
-      performer: "Walter Brogsdale"
-      person_id: "108952"
       billing: null
       start: null
       end: null
@@ -571,51 +459,35 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| "Baby, I Could Do It for You" Performer | Lily Yuen |
-| "Crazy Idea of Love" Performer | Adele Hargraves |
 | "Finale" Lead Performer; "Give Me Your Love" Perfomer; "I'm Always Happy in Your Arms" Performer; "Specialty" Performer; "The Spell of Those Harlem Nights" Performer | Eddie Rector |
-| "Give Me Your Love" Perfomer | Hilda Perleno |
 | "Gotta Get De Boat Loaded" Performers | "Yeah Man" Stevedores |
 | "I'm Always Happy in Your Arms" Performer | Marcus Slayter |
 | "Native Dance" Dancer | Larri Lorear |
-| "Qualifications" Performer | Rose Henderson |
-| "Sightseeing in China" Performer | Harry Fiddler |
 | "Specialty" Performer | "Rastus" |
 | "Specialty" Performer | "Roy" |
-| "The Spell of Those Harlem Nights" Performer | Eddie Rector |
 | A Friend | Jack Hutchins |
 | Bessie White; "Give Me Your Love" Perfomer; "I'm Always Happy in Your Arms" Performer | Hilda Perleno |
 | Brother Hightower; Doctor; Racketeer; Sheriff; The Boss | Walter Brogsdale |
-| Brother Lowdown | Shorty Snowden |
 | Brother Lowdown; Harlem Kid (Harlemite) | Shorty Snowden |
 | Brother Newcomer; "Sightseeing in China" Performer | Harry Fiddler |
 | Brother Soblack (II); "Come to Harlem" Lead Performer; "Prologue" Performer; "Qualifications" Performer; "Sightseeing in China" Performer; "That's Religion" Performer; Autoist; Beer Parader; Boy Friend; Captain | Billy Mills |
 | Brother Soblack; Lowdown; "The Spell of Those Harlem Nights" Performer; Beer Parader; Patient; Porter; The Boy | Mantan Moreland |
-| Captain | Billy Mills |
-| Doctor | Walter Brogsdale |
 | First Girl Friend | Helen Heartwell |
-| Hot Mamma (Harlemite) | Pansey Peryment |
 | Hot Mamma (Harlemite); Sister Newcomer | Pansey Peryment |
 | Magnolia | Bernice Gray |
 | Mammy; Sister Broadcast; "Prologue" Performer; "Qualifications" Performer; "The Spell of Those Harlem Nights" Performer; A Piece of Harlem Driftwood (Harlemite) | Rose Henderson |
 | Million Dollar Baby; "Crazy Idea of Love" Performer; "Shake Your Bamboo" Performer | Adele Hargraves |
 | Minnie Redd; "Act I Finale: 'It's Modernistic'" Performer; "Baby, I Could Do It for You" Performer; "Dancing Fool" Performer | Lily Yuen |
-| On the Spot | Russell Graves |
 | On the Spot; "Baby, I Could Do It for You" Performer | Russell Graves |
-| Patient | Mantan Moreland |
 | Performer | Melodee Four |
 | Performer | Peggy Phillips |
-| Razor Jim | Leigh Whipper |
 | Razor Jim; Racketeer; Ticket Agent | Leigh Whipper |
-| Sally Green | Eloise Bennett |
 | Sally Green; "At the Barbecue" Performer; "I've Got What It Takes" Performer; "Shady Dan" Peformer; Nurse | Eloise Bennett |
 | Second Girl Friend; Second Woman | Annie Davis |
-| Second Woman | Annie Davis |
 | Sister Beenyer; First Woman; Third Girl Friend | Millie Holmes |
 | Tarin Caller | Harry Priolieu |
 | Thief | Jarahal |
 | Thief | Ladislaus Fodor |
-| Third Girl Friend | Millie Holmes |
 
 Roles are alphabetical; the source does not preserve billing order.
 

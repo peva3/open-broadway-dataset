@@ -108,13 +108,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "M. Renaud"
-      performer: "Fred Applegate"
-      person_id: "36288"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Colette"
       performer: "Heather Lindell"
       person_id: "44874"
@@ -185,23 +178,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Mme. Dindon"
-      performer: "Veanne Cox"
-      person_id: "106769"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Unnamed role"
       performer: "Christopher Sieber"
       person_id: "18151"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Chris Hoch"
-      person_id: "17717"
       billing: null
       start: null
       end: null
@@ -244,20 +223,6 @@ people:
     - character: "Unnamed role"
       performer: "Allyce Beasley"
       person_id: "pbp-allycebeasley"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Veanne Cox"
-      person_id: "106769"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Heather Lindell"
-      person_id: "44874"
       billing: null
       start: null
       end: null
@@ -1647,21 +1612,16 @@ No pre-Broadway engagement recorded.
 | Jacqueline | Christine Andreas |
 | Jean-Michel | AJ Shively |
 | M. Dindon; M. Renaud | Fred Applegate |
-| M. Renaud | Fred Applegate |
 | Mercedes | Terry Lavell |
-| Mme. Dindon | Veanne Cox |
 | Mme. Dindon; Mme. Renaud | Veanne Cox |
 | Performer | Todd Lattimore |
 | Performer | Caitlin Mundth |
 | Performer | Christophe Caballero |
 | Phaedra | Sean A Carmon |
 | Tabarro | Bill Nolte |
-| Unnamed role | Veanne Cox |
 | Unnamed role | Wilson Jermaine Heredia |
-| Unnamed role | Chris Hoch |
 | Unnamed role | Christopher Sieber |
 | Unnamed role | Harvey Fierstein |
-| Unnamed role | Heather Lindell |
 | Unnamed role | Jeffrey Tambor |
 | Unnamed role | Micheal McShane |
 | Unnamed role | Allyce Beasley |

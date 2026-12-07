@@ -44,13 +44,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "A Spy"
-      performer: "BJ DeSimone"
-      person_id: "7999"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Rosencrantz"
       performer: "Brian Murray"
       person_id: "12918"
@@ -61,20 +54,6 @@ people:
     - character: "Ambassador"
       performer: "Carl Jacobs"
       person_id: "14306"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "The Poisoner"
-      performer: "Dino Laudicina"
-      person_id: "23614"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Alfred"
-      performer: "Douglas Norwick"
-      person_id: "25722"
       billing: null
       start: null
       end: null
@@ -205,13 +184,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "A Spy"
-      performer: "Roy Lozano"
-      person_id: "96573"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Courtier, Ambassador, Soldier, Attendant"
       performer: "Stephen Bernstein"
       person_id: "101201"
@@ -278,13 +250,6 @@ people:
     - character: "A Spy (Tragedian)"
       performer: "Roy Lozano"
       person_id: "96573"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Elizabeth Eis"
-      person_id: "29556"
       billing: null
       start: null
       end: null
@@ -894,11 +859,8 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| A Spy | BJ DeSimone |
-| A Spy | Roy Lozano |
 | A Spy (Tragedian) | BJ DeSimone |
 | A Spy (Tragedian) | Roy Lozano |
-| Alfred | Douglas Norwick |
 | Alfred (Tragedian) | Douglas Norwick |
 | Ambassador | Carl Jacobs |
 | Claudius | Roger Hamilton |
@@ -928,9 +890,7 @@ No pre-Broadway engagement recorded.
 | The King (Tragedian, aka "The Player King") | Roger Kemp |
 | The Player | William Countryman |
 | The Player | Paul Hecht |
-| The Poisoner | Dino Laudicina |
 | The Poisoner (Tragedian) | Dino Laudicina |
-| Unnamed role | Elizabeth Eis |
 | Unnamed role | Frank Georgianna |
 | Unnamed role | Mae Marmy |
 

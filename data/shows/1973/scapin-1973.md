@@ -30,48 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Performer"
-      performer: "David Ogden Stiers"
-      person_id: "22112"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "David Schramm"
-      person_id: "22256"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Jared Sakren"
-      person_id: "53071"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Kevin Kline"
-      person_id: "63655"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Patti LuPone"
-      person_id: "87355"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Sam Tsoutsouvas"
-      person_id: "98221"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Scapin"
       performer: "Jared Sakren"
       person_id: "53071"
@@ -335,12 +293,6 @@ No pre-Broadway engagement recorded.
 | Hyancinthe | Patti LuPone |
 | Leandre | Kevin Kline |
 | Octave | Gerald Shaw |
-| Performer | David Ogden Stiers |
-| Performer | David Schramm |
-| Performer | Jared Sakren |
-| Performer | Kevin Kline |
-| Performer | Patti LuPone |
-| Performer | Sam Tsoutsouvas |
 | Scapin | Jared Sakren |
 | Sylvestre | Sam Tsoutsouvas |
 | Zerbinette | Cynthia Herman |

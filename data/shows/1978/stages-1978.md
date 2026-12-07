@@ -37,93 +37,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Jill Kahn"
-      performer: "Caroline Kava"
-      person_id: "14923"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Butterfly"
-      performer: "Diana Davila"
-      person_id: "23261"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Maid"
-      performer: "Gretel Cummings"
-      person_id: "42097"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Trench Coat Customer"
-      performer: "Howland Chamberlin"
-      person_id: "47583"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Constantine (the Actor)"
-      performer: "Jack Warden"
-      person_id: "50729"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Blonde Sister"
-      performer: "Lois Smith"
-      person_id: "68381"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Gonzalo Bolivar"
       performer: "Manuel Martinez"
       person_id: "71921"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Arnold Glickman"
-      performer: "Max Wright"
-      person_id: "77444"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "New Member"
-      performer: "Philip Bosco"
-      person_id: "89670"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Mr. Harris"
-      performer: "Ralph Drischell"
-      person_id: "91046"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Doctor"
-      performer: "Roy Brocksmith"
-      person_id: "96494"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Redheaded Husband"
-      performer: "Tom Aldredge"
-      person_id: "105275"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Colin Dickinson"
-      performer: "William Duell"
-      person_id: "110523"
       billing: null
       start: null
       end: null
@@ -523,31 +439,19 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Abe Thibault (The Actor); Constantine (the Actor); Danny Steinman (the Actor); Jason Kahn (The Actor); The Witness (The Actor) | Jack Warden |
-| Arnold Glickman | Max Wright |
 | Arnold Glickman; Father; Jack; Trooper | Max Wright |
 | Attorney for the Witness; Colin Dickinson; Stanley; The Banker | William Duell |
 | Bill Blue; Chairman; Harold; Mr. Stevens; Redheaded Husband | Tom Aldredge |
 | Blonde Husband; Counsel; Mr. Harris | Ralph Drischell |
-| Blonde Sister | Lois Smith |
 | Blonde Sister; Lady Customer; Nurse; Silvia | Lois Smith |
-| Butterfly | Diana Davila |
 | Butterfly; Chic Lady | Diana Davila |
-| Colin Dickinson | William Duell |
-| Constantine (the Actor) | Jack Warden |
-| Doctor | Roy Brocksmith |
 | Doctor; Fat Customer; Third Member; Pianist | Roy Brocksmith |
 | Dundeen Dickinson; Maid; Redheaded Sister | Gretel Cummings |
 | Frank Faye; Jesse Thibault; New Member | Philip Bosco |
 | Gonzalo Bolivar | Manuel Martinez |
-| Jill Kahn | Caroline Kava |
 | Jill Kahn; Linda | Caroline Kava |
 | Josie | Brenda Currin |
-| Maid | Gretel Cummings |
-| Mr. Harris | Ralph Drischell |
-| New Member | Philip Bosco |
-| Redheaded Husband | Tom Aldredge |
 | Second Member; Theater Owner; Trench Coat Customer | Howland Chamberlin |
-| Trench Coat Customer | Howland Chamberlin |
 
 Roles are alphabetical; the source does not preserve billing order.
 

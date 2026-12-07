@@ -44,23 +44,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Unnamed role"
-      performer: "Pierre Marais"
-      person_id: "pbp-pierremarais"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Betty Schaefer"
       performer: "Grace Hodgett Young"
       person_id: "pbp-gracehodgettyoung"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Sydney Jones"
-      person_id: "pbp-sydneyjones"
       billing: null
       start: null
       end: null
@@ -1454,8 +1440,6 @@ No pre-Broadway engagement recorded.
 | Sammy; Ensemble | Pierre Marais |
 | Sheldrake; Ensemble | Tyler Davis |
 | Unnamed role | Jordan Donica |
-| Unnamed role | Pierre Marais |
-| Unnamed role | Sydney Jones |
 | Young Norma; Patsy; Ensemble | Hannah Yun Chamberlain |
 
 Roles are alphabetical; the source does not preserve billing order.

@@ -44,13 +44,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Unnamed role"
-      performer: "Claude Woolman"
-      person_id: "18811"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Sergeant"
       performer: "Daniel Ades"
       person_id: "20855"
@@ -68,13 +61,6 @@ people:
     - character: "Flipote"
       performer: "Diane Shalet"
       person_id: "23408"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Clerk"
-      performer: "Graham Jarvis"
-      person_id: "41777"
       billing: null
       start: null
       end: null
@@ -145,13 +131,6 @@ people:
     - character: "Mme. Pernelle"
       performer: "Patricia Roe"
       person_id: "87104"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Paul Shenar"
-      person_id: "87980"
       billing: null
       start: null
       end: null
@@ -478,7 +457,6 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Child | Brad Leigh |
 | Child | Deidre Moore |
-| Clerk | Graham Jarvis |
 | Clerk; Sergeant | Graham Jarvis |
 | Cléante | Claude Woolman |
 | Damis | Laurence Luckinbill |
@@ -498,8 +476,6 @@ No pre-Broadway engagement recorded.
 | Servant | Jack Waltzer |
 | Servant | James Greene |
 | Tartuffe | Michael O'Sullivan |
-| Unnamed role | Claude Woolman |
-| Unnamed role | Paul Shenar |
 | Valère | Paul Shenar |
 
 Roles are alphabetical; the source does not preserve billing order.

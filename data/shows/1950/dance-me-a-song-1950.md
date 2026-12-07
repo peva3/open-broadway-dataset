@@ -30,121 +30,9 @@ venues:
   tours: []
 people:
   cast:
-    - character: "\"Finale\" Performer"
-      performer: "Alan Ross"
-      person_id: "1919"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "\"Glee Club\" Performer"
-      performer: "Ann Thomas"
-      person_id: "5445"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Cook"
-      performer: "Babe Hines"
-      person_id: "8024"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Tilpin"
       performer: "Biff McGuire"
       person_id: "11011"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "\"It's The Weather\" Singer"
-      performer: "Bob Fosse"
-      person_id: "11992"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Cowboy"
-      performer: "Bob Scheerer"
-      person_id: "12141"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "\"It's The Weather\" Dancer"
-      performer: "Carmina Cansino"
-      person_id: "14650"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "\"Finale\" Performer"
-      performer: "Cliff Ferre"
-      person_id: "19031"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "\"Glee Club\" Performer"
-      performer: "Cynthia Rogers"
-      person_id: "20232"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Servant"
-      performer: "Don Little"
-      person_id: "24023"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Drunkard"
-      performer: "Donald Saddler"
-      person_id: "24365"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "\"Finale\" Performer"
-      performer: "Douglas Moppert"
-      person_id: "25718"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "\"It's The Weather\" Dancer"
-      performer: "Dusty McCaffrey"
-      person_id: "25957"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "\"Finale\" Performer"
-      performer: "Erik Rhodes"
-      person_id: "31349"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dancing Ensemble"
-      performer: "Francine Bond"
-      person_id: "34941"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Girl in \"One Is A Lonely Number\""
-      performer: "Heidi Krall"
-      person_id: "44928"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Woman"
-      performer: "Hope Foye"
-      person_id: "47236"
       billing: null
       start: null
       end: null
@@ -156,86 +44,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Girl in \"Paper!\""
-      performer: "Joan McCracken"
-      person_id: "55980"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "\"It's The Weather\" Dancer"
-      performer: "June Graham"
-      person_id: "61429"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Buck"
-      performer: "Lee Goodman"
-      person_id: "65616"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Blonde Maiden"
-      performer: "Marian Horosko"
-      person_id: "73211"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "\"Finale\" Performer"
-      performer: "Marilyn Gennaro"
-      person_id: "73834"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "\"Finale\" Performer"
-      performer: "Marion Lorne"
-      person_id: "74127"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "\"It's The Weather\" Dancer"
-      performer: "Mary Ann Niles"
-      person_id: "75546"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "\"Finale\" Performer"
-      performer: "Robert B Sola"
-      person_id: "93723"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Servant"
-      performer: "Scott Merrill"
-      person_id: "99025"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "The Serpent"
-      performer: "Tina Prescott"
-      person_id: "105143"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Man"
       performer: "Tony Albert"
       person_id: "105831"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Uncle"
-      performer: "Wally Cox"
-      person_id: "108869"
       billing: null
       start: null
       end: null
@@ -799,13 +610,6 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| "Finale" Performer | Cliff Ferre |
-| "Finale" Performer | Alan Ross |
-| "Finale" Performer | Douglas Moppert |
-| "Finale" Performer | Erik Rhodes |
-| "Finale" Performer | Marilyn Gennaro |
-| "Finale" Performer | Marion Lorne |
-| "Finale" Performer | Robert B Sola |
 | "Finale" Performer; "Glee Club" Performer; "Hello From Hollywood" Performer; Bobbie; Knight; Mad Scientist; Son | James Kirkwood |
 | "Finale" Performer; "Glee Club" Performer; "It's The Weather" Dancer; "It's The Weather" Singer; A Visitor; Dancing Ensemble; Phone Man; Policeman; Servant | Scott Merrill |
 | "Finale" Performer; "Glee Club" Performer; "It's The Weather" Dancer; "It's The Weather" Singer; Child; Dancing Ensemble; Servant | Francine Bond |
@@ -832,33 +636,13 @@ No pre-Broadway engagement recorded.
 | "Finale" Performer; Girl in "Dance Me A Song"; Girl in "Paper!"; Lynn; Nellie | Joan McCracken |
 | "Finale" Performer; Grandmother; Marion | Marion Lorne |
 | "Finale" Performer; Highboy | Robert B Sola |
-| "Glee Club" Performer | Cynthia Rogers |
-| "Glee Club" Performer | Ann Thomas |
 | "Hello From Hollywood" Performer | Jimmy Kirkwood |
-| "It's The Weather" Dancer | Carmina Cansino |
-| "It's The Weather" Dancer | Dusty McCaffrey |
-| "It's The Weather" Dancer | June Graham |
-| "It's The Weather" Dancer | Mary Ann Niles |
 | "It's The Weather" Dancer; "It's The Weather" Singer; Eve; Hilda | Mary Ann Niles |
 | "It's The Weather" Dancer; Dancing Ensemble; Servant | Carmina Cansino |
-| "It's The Weather" Singer | Bob Fosse |
-| Blonde Maiden | Marian Horosko |
-| Buck | Lee Goodman |
-| Cook | Babe Hines |
-| Cowboy | Bob Scheerer |
-| Dancing Ensemble | Francine Bond |
 | Dancing Ensemble; Servant | Don Little |
 | Dog in "Average Family"; Dog in "My Little Dog Has Ego" | Silver |
-| Drunkard | Donald Saddler |
-| Girl in "One Is A Lonely Number" | Heidi Krall |
-| Girl in "Paper!" | Joan McCracken |
 | Man | Tony Albert |
-| Servant | Don Little |
-| Servant | Scott Merrill |
-| The Serpent | Tina Prescott |
 | Tilpin | Biff McGuire |
-| Uncle | Wally Cox |
-| Woman | Hope Foye |
 
 Roles are alphabetical; the source does not preserve billing order.
 

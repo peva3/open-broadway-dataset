@@ -72,13 +72,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Singer"
-      performer: "Bette Graham"
-      person_id: "10416"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Rookie Cop"
       performer: "Bob Roman"
       person_id: "12136"
@@ -86,30 +79,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Sergeant"
-      performer: "Bruce MacKay"
-      person_id: "13213"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Singer"
       performer: "Buzz Halliday"
       person_id: "13615"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Expert"
-      performer: "Byron Mitchell"
-      person_id: "13647"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Instructor"
-      performer: "Clyde Turner"
-      person_id: "19227"
       billing: null
       start: null
       end: null
@@ -149,13 +121,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Policewoman"
-      performer: "Dorothy Aull"
-      person_id: "24844"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Slam"
       performer: "Doug Rogers"
       person_id: "25607"
@@ -173,20 +138,6 @@ people:
     - character: "Dancer"
       performer: "Ellen Hubel"
       person_id: "29949"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Singer"
-      performer: "Elmarie Wendel"
-      person_id: "30139"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Limey's Wife"
-      performer: "Elton J Warren"
-      person_id: "30467"
       billing: null
       start: null
       end: null
@@ -233,37 +184,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Dancer"
-      performer: "Jack Moore"
-      person_id: "50513"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dancer"
-      performer: "Jeff Duncan"
-      person_id: "54166"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Singer"
       performer: "Joanne Spiller"
       person_id: "56141"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Singer"
-      performer: "John Dorrin"
-      person_id: "57294"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Policewoman"
-      performer: "Joy Lane"
-      person_id: "60452"
       billing: null
       start: null
       end: null
@@ -282,20 +205,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Expert"
-      performer: "Kevin Carlisle"
-      person_id: "63606"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Rookie Cop"
-      performer: "Larry Mitchell"
-      person_id: "64755"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Singer"
       performer: "Laurie Franks"
       person_id: "65184"
@@ -306,13 +215,6 @@ people:
     - character: "Singer"
       performer: "Michael Roberts"
       person_id: "79116"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Mr. Morphky"
-      performer: "Michael Roberts"
-      person_id: "79117"
       billing: null
       start: null
       end: null
@@ -331,13 +233,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Singer"
-      performer: "Nat Wright"
-      person_id: "83764"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Brawn"
       performer: "Norma Douglas"
       person_id: "85286"
@@ -352,23 +247,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Singer"
-      performer: "Sam Greene"
-      person_id: "98093"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Dancer"
       performer: "Shawneequa Baker"
       person_id: "99598"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Expert"
-      performer: "Stan Papich"
-      person_id: "100801"
       billing: null
       start: null
       end: null
@@ -799,9 +680,7 @@ No pre-Broadway engagement recorded.
 | Dancer | Ellen Hubel |
 | Dancer | Eve Beck |
 | Dancer | Harold Pierson |
-| Dancer | Jack Moore |
 | Dancer | Anita Dencks |
-| Dancer | Jeff Duncan |
 | Dancer | Judith Coy |
 | Dancer | Kate Friedlich |
 | Dancer | Shawneequa Baker |
@@ -811,47 +690,32 @@ No pre-Broadway engagement recorded.
 | Dancer; Rookie Cop | Jack Moore |
 | Estelle O'Shea | Benay Venuta |
 | Ethel Potts | Michele Burke |
-| Expert | Stan Papich |
-| Expert | Byron Mitchell |
-| Expert | Kevin Carlisle |
 | Expert; Piggy; Singer | Byron Mitchell |
 | Expert; Rookie Cop; Singer | John Dorrin |
 | Expert; Rookie Cop; Singer | Robert Roman |
 | Expert; Rookie Cop; Singer | Sam Greene |
 | George | Dick Williams |
 | Guard; Mr. Morphky; Rookie Cop; Singer | Michael Roberts |
-| Instructor | Clyde Turner |
 | Instructor; Singer | Clyde Turner |
 | Katey O'Shea | Nancy Walker |
 | Limey | Hank Jones |
-| Limey's Wife | Elton J Warren |
 | Limey's Wife; Singer | Elton J Warren |
 | Mary Potts | Evelyn Russell |
-| Mr. Morphky | Michael Roberts |
 | Mrs. Morphky | Doreen McLean |
 | Mrs. Zimmer | Alice Nunn |
-| Policewoman | Dorothy Aull |
-| Policewoman | Joy Lane |
 | Policewoman; Professor's Girl; Singer | Bette Graham |
 | Policewoman; Singer | Dorothy Aull |
 | Policewoman; Singer; Woman in the Window | Joy Lane |
 | Principal | Alice Pearce |
 | Professor | Ernie Furtado |
 | Rookie Cop | Bob Roman |
-| Rookie Cop | Larry Mitchell |
 | Rookie Cop; Singer | Larry Mitchell |
 | Rookie Cop; Singer | Nat Wright |
-| Sergeant | Bruce MacKay |
 | Sergeant; Singer | Bruce MacKay |
-| Singer | Bette Graham |
 | Singer | Buzz Halliday |
-| Singer | Elmarie Wendel |
 | Singer | Joanne Spiller |
-| Singer | John Dorrin |
 | Singer | Laurie Franks |
 | Singer | Michael Roberts |
-| Singer | Nat Wright |
-| Singer | Sam Greene |
 | Singer; Slam's Girl | Elmarie Wendel |
 | Slam | Doug Rogers |
 | Traintime | Frank Rehak |

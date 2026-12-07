@@ -37,20 +37,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Kay Arnold"
-      performer: "Barbara Stanwyck"
-      person_id: "8396"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "\"I'll Take an Option on You\" Performer"
-      performer: "Betty Doree"
-      person_id: "10569"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "The Misses \"Tattle Tales\""
       performer: "Betty Norton"
       person_id: "10756"
@@ -86,20 +72,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "The Sneak"
-      performer: "Don Cumming"
-      person_id: "23935"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "\"Breaking Up a Rhythm\" Performer"
-      performer: "Dorothy Dell"
-      person_id: "25010"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "A Son of New Rochelle"
       performer: "Eddie Byrnbriar"
       person_id: "26701"
@@ -107,37 +79,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Dot LaMar"
-      performer: "Edith Evans"
-      person_id: "27058"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "The Misses \"Tattle Tales\""
       performer: "Elsa Walbridge"
       person_id: "30277"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "The Misses \"Tattle Tales\""
-      performer: "Evelyn Page"
-      person_id: "32971"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "\"I'll Take an Option on You\" Performer"
-      performer: "Frank Fay"
-      person_id: "35447"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "The Misses \"Tattle Tales\""
-      performer: "Helen Eades"
-      person_id: "45155"
       billing: null
       start: null
       end: null
@@ -163,41 +107,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Mrs. Strong"
-      performer: "Jane Morgan"
-      person_id: "52694"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "\"The Mind Readers\" Performer"
-      performer: "Jerry Archer"
-      person_id: "54880"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "\"The Mind Readers\" Performer"
-      performer: "John Dyer"
-      person_id: "57336"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "\"Sing American Tunes\" Performer"
-      performer: "Les Clark"
-      person_id: "66598"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "\"Jig Saw Jamboree\" Performer"
-      performer: "Lillian Reynolds"
-      person_id: "67514"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "The Misses \"Tattle Tales\""
       performer: "Lois Ackerman"
       person_id: "68289"
@@ -212,13 +121,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "\"Sing American Tunes\" Performer"
-      performer: "Mary Barnett"
-      person_id: "75583"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Mr.-Mrs. Lady"
       performer: "Tova"
       person_id: "81067"
@@ -226,30 +128,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Nathan Jackson"
-      performer: "Nick Copeland"
-      person_id: "84655"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "The Official Mr. \"Eh Eh\""
-      performer: "Ray Mayer"
-      person_id: "91577"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "The Misses \"Tattle Tales\""
       performer: "Sylvia Schiller"
       person_id: "102716"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "\"The First Spring Day\" Performer"
-      performer: "William Hargrave"
-      person_id: "110808"
       billing: null
       start: null
       end: null
@@ -633,7 +514,6 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| "Breaking Up a Rhythm" Performer | Dorothy Dell |
 | "Breaking Up a Rhythm" Performer; "Jig Saw Jamboree" Performer; "Percy With Perserverence" Performer | Lillian Reynolds |
 | "Breaking Up a Rhythm" Performer; "Sing American Tunes" Performer | Dorothy Dell |
 | "Extra Man" Performer; "Hang Up Your Hat on Broadway" Performer; "I'll Take an Option on You" Performer; "Meet Our Hero and Heavy" Performer; "Still the Nervous Waltz" Performer; "The Nervous Waltz" Performer; Col. Tapeapeek; The Abused | Frank Fay |
@@ -641,33 +521,21 @@ No pre-Broadway engagement recorded.
 | "Hasta Manana (So This is Havana)" Performer; "Valse Moderniastic" Performer; Mr.-Mrs. Lady | Miss Tova |
 | "Hasta Mañana (So This is Havana)" Performer; "The First Spring Day" Performer; Second Interviewer | William Hargrave |
 | "Hasta Mañana (So This is Havana)" Performer; "Valse Moderniatsic" Performer; Inspector of Transients | Beauvell |
-| "I'll Take an Option on You" Performer | Betty Doree |
-| "I'll Take an Option on You" Performer | Frank Fay |
 | "I'll Take an Option on You" Performer; Specialty Performer | Betty Doree |
-| "Jig Saw Jamboree" Performer | Lillian Reynolds |
 | "Jig Saw Jamboree" Performer; "Sing American Tunes" Performer; "The First Spring Day" Dancer; "You Gotta Do Better Than That" Performer | Les Clark |
 | "Jig Saw Jamboree" Performer; "Sing American Tunes" Performer; "The First Spring Day" Dancer; "You Gotta Do Better Than That" Performer | Mary Barnett |
 | "Meet Our Hero and Heavy" Performer; Retired Time Table Folder; The Sneak | Don Cumming |
-| "Sing American Tunes" Performer | Les Clark |
-| "Sing American Tunes" Performer | Mary Barnett |
 | "Still the Nervous Waltz" Performer; "The Nervous Waltz" Performer; The Misses "Tattle Tales" | Evelyn Page |
-| "The First Spring Day" Performer | William Hargrave |
-| "The Mind Readers" Performer | Jerry Archer |
-| "The Mind Readers" Performer | John Dyer |
 | "The Mind Readers" Performer; Announcer; Casting Director; First Interviewer; Hon. Wilbur Peabody | John Dyer |
 | "The Mind Readers" Performer; The Misses "Tattle Tales" | Jerry Archer |
 | A Son of New Rochelle | Eddie Byrnbriar |
 | Baggage Supervisor; Engine Co. No. 2; Sir Herbert Martin | James T Mack |
-| Dot LaMar | Edith Evans |
 | Engine Co. No. 2 | James Mack |
 | Herself; Kay Arnold | Barbara Stanwyck |
 | Hook & Eye No. 1; Information; Nathan Jackson | Nick Copeland |
-| Kay Arnold | Barbara Stanwyck |
 | Madamme YO YO; Mrs. Strong | Jane Morgan |
 | Maid; The Misses "Tattle Tales" | Helen Eades |
 | Mr.-Mrs. Lady | Tova |
-| Mrs. Strong | Jane Morgan |
-| Nathan Jackson | Nick Copeland |
 | Officer Take; The Official Mr. "Eh Eh" | Ray Mayer |
 | The Misses "Tattle Tales" | Sylvia Schiller |
 | The Misses "Tattle Tales" | Betty Norton |
@@ -677,15 +545,11 @@ No pre-Broadway engagement recorded.
 | The Misses "Tattle Tales" | Charlotte Neste |
 | The Misses "Tattle Tales" | Collece Legget |
 | The Misses "Tattle Tales" | Elsa Walbridge |
-| The Misses "Tattle Tales" | Evelyn Page |
-| The Misses "Tattle Tales" | Helen Eades |
 | The Misses "Tattle Tales" | Ione Collombe |
 | The Misses "Tattle Tales" | Jane Hayes |
 | The Misses "Tattle Tales" | Lois Ackerman |
 | The Misses "Tattle Tales" | Lucille Matthews |
 | The Misses "Tattle Tales" | Barbara Near |
-| The Official Mr. "Eh Eh" | Ray Mayer |
-| The Sneak | Don Cumming |
 | The Wife | Betty Nylander |
 
 Roles are alphabetical; the source does not preserve billing order.

@@ -51,34 +51,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Audience member"
-      performer: "Basha Regis"
-      person_id: "8652"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer of \"Street Scenes\""
-      performer: "Bette Davis"
-      person_id: "10413"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Bill Callahan"
-      person_id: "11066"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Voice"
-      performer: "Bill Crach"
-      person_id: "11091"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Performer"
       performer: "Bob Neukum"
       person_id: "12105"
@@ -86,72 +58,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "The Pianist"
-      performer: "Buzz Miller"
-      person_id: "13616"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Audience member"
-      performer: "Clifford Fearl"
-      person_id: "19076"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Melvin"
-      performer: "David Burns"
-      person_id: "21575"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Deborah Remsen"
-      person_id: "22707"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Performer"
       performer: "Doris Wolin"
       person_id: "24772"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Audience member"
-      performer: "Dorothy Hill"
-      person_id: "25143"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Horatio"
-      performer: "Earl Renard"
-      person_id: "26425"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "She"
-      performer: "Eleanor Boleyn"
-      person_id: "28985"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Singer of \"Haunted Hot Spot\""
-      performer: "Ellen Hanley"
-      person_id: "29940"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dancing Ensemble"
-      performer: "Florence Baum"
-      person_id: "33932"
       billing: null
       start: null
       end: null
@@ -164,57 +73,8 @@ people:
       end: null
       note: null
     - character: "Performer"
-      performer: "Franklin Neil"
-      person_id: "36187"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Producer"
-      performer: "George S Irving"
-      person_id: "39347"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Gilbert Shipley"
-      person_id: "40504"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dancing Ensemble"
-      performer: "Helen Murielle"
-      person_id: "45476"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Henry Mallory"
-      person_id: "46260"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Peter (\"Purple Rose\")"
-      performer: "Hiram Sherman"
-      person_id: "47087"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
       performer: "Jeanna Belkin"
       person_id: "53923"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble in \"Turn Me Loose on Broadway\""
-      performer: "Job Sanders"
-      person_id: "56155"
       billing: null
       start: null
       end: null
@@ -247,27 +107,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Dancer of \"Clear Blue Sky\""
-      performer: "Maria Karnilova"
-      person_id: "73099"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Maurice Brenner"
-      person_id: "77106"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Singing Ensemble"
-      performer: "May Muth"
-      person_id: "77741"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Rollo"
       performer: "Michael Mann"
       person_id: "78934"
@@ -275,72 +114,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Performer"
-      performer: "Nora Kaye"
-      person_id: "85195"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Norman Shobey"
-      person_id: "85495"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Oliver Wakefield"
-      person_id: "86001"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Perry Bruskin"
-      person_id: "88929"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Peter Kelley"
-      person_id: "89265"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dancing Ensemble"
-      performer: "Ralph Linn"
-      person_id: "91110"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Usher"
-      performer: "Robert Neukum"
-      person_id: "94589"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Leader of the Teen Aces"
       performer: "Robert Orton"
       person_id: "94624"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dancer in \"Roundabout\""
-      performer: "Robert Pagent"
-      person_id: "94634"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Stanley Prager"
-      person_id: "100933"
       billing: null
       start: null
       end: null
@@ -362,27 +138,6 @@ people:
     - character: "Performer"
       performer: "Sue Hight"
       person_id: "101928"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Teddy Tavenner"
-      person_id: "103358"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Singing Ensemble"
-      performer: "Tina Louise"
-      person_id: "105134"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "William Inglis"
-      person_id: "110896"
       billing: null
       start: null
       end: null
@@ -1180,9 +935,6 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Announcer | Perry Bruskin |
-| Audience member | Clifford Fearl |
-| Audience member | Dorothy Hill |
-| Audience member | Basha Regis |
 | Audience member; Dancer in "Roundabout"; Dancing Ensemble; She | Eleanor Boleyn |
 | Audience member; Dancing Ensemble | Dorothy Hill |
 | Audience member; Hilary; Singing Ensemble | Clifford Fearl |
@@ -1200,69 +952,40 @@ No pre-Broadway engagement recorded.
 | Dancer in "It Just Occurred to Me"; Dancing Ensemble; Ensemble in "Turn Me Loose on Broadway" | Job Sanders |
 | Dancer in "It Just Occurred to Me"; Dancing Ensemble; Nina | Helen Murielle |
 | Dancer in "It Just Occurred to Me"; Dancing Ensemble; Pupil | Florence Baum |
-| Dancer in "Roundabout" | Robert Pagent |
 | Dancer in "Roundabout"; Dancer in "It Just Occurred to Me"; Dancer of "Clear Blue Sky"; Dancing Ensemble; Singer/Dancer of "Turn Me Loose on Broadway" | Robert Pagent |
 | Dancer in "Roundabout"; Dancer in "It Just Occurred to Me"; Dancing Ensemble; Pupil | Barbara Heath |
 | Dancer in "Roundabout"; Dancer in "It Just Occurred to Me"; Dancing Ensemble; Singer/Dancer of "Roll Along, Sadie" | Ralph Linn |
 | Dancer in "Roundabout"; Dancing Ensemble | William Inglis |
 | Dancer in "Roundabout"; Girl; The Stripper | Nora Kaye |
-| Dancer of "Clear Blue Sky" | Maria Karnilova |
 | Dancer of "Clear Blue Sky"; Esther | Maria Karnilova |
-| Dancing Ensemble | Florence Baum |
-| Dancing Ensemble | Helen Murielle |
 | Dancing Ensemble | Jeanna Belkin |
 | Dancing Ensemble | John Kelly |
 | Dancing Ensemble | Julie Marlowe |
-| Dancing Ensemble | Ralph Linn |
 | Dancing Ensemble; Ensemble in "Turn Me Loose on Broadway"; Professor | Stanley Simmons |
 | Ensemble in "Turn Me Loose on Broadway" | Stanley Simmons |
-| Ensemble in "Turn Me Loose on Broadway" | Job Sanders |
 | Ensemble in "Turn Me Loose on Broadway"; Native; Singer/Dancer of "Roll Along, Sadie"; The Pianist | Buzz Miller |
 | Ginger; Singer of "It Just Occurred to Me"; Singing Ensemble; Voice | Deborah Remsen |
 | Harassed Gentleman; Thomaso | Stanley Prager |
 | Helen; Jezebela; Performer of "Street Scenes"; Singer of "Just Like a Man"; Singer/Dancer of "Roll Along, Sadie"; Singer/Dancer of "Turn Me Loose on Broadway"; Sybill; That One | Bette Davis |
-| Horatio | Earl Renard |
 | Introducer of "Opening - Theatre is a Lady"; Performer of "Street Scenes"; Peter ("Going to the Studio"); Peter ("Purple Rose"); Reggie; Singer of "A Man's Home"; Singer/Dancer of "Roll Along, Sadie" | Hiram Sherman |
 | J.C.; Musician; Producer; Terrance; Voice | George S Irving |
 | Leader of the Teen Aces | Robert Orton |
-| Melvin | David Burns |
-| Performer | Stanley Prager |
 | Performer | "ii" Stanley Simmons |
 | Performer | Sue Hight |
-| Performer | Teddy Tavenner |
-| Performer | Bill Callahan |
-| Performer | William Inglis |
 | Performer | Bob Neukum |
-| Performer | Deborah Remsen |
 | Performer | Doris Wolin |
-| Performer | Franklin Neil |
-| Performer | Gilbert Shipley |
-| Performer | Henry Mallory |
 | Performer | Jeanna Belkin |
 | Performer | Julie Marlowe |
 | Performer | Lenore Korman |
 | Performer | Loney Lewis |
-| Performer | Maurice Brenner |
-| Performer | Nora Kaye |
-| Performer | Norman Shobey |
-| Performer | Oliver Wakefield |
-| Performer | Perry Bruskin |
-| Performer | Peter Kelley |
-| Performer of "Street Scenes" | Bette Davis |
 | Performer of "The Voice of Inexperience" | Oliver Wakefield |
-| Peter ("Purple Rose") | Hiram Sherman |
-| Producer | George S Irving |
 | Rollo | Michael Mann |
-| She | Eleanor Boleyn |
 | Singer of "Clear Blue Sky"; Singer of "It Just Occurred to Me" | Peter Kelley |
-| Singer of "Haunted Hot Spot" | Ellen Hanley |
 | Singer of "Haunted Hot Spot"; Singer of "Roundabout" | Ellen Hanley |
-| Singing Ensemble | Tina Louise |
 | Singing Ensemble | William Krach |
 | Singing Ensemble | Doris Wolin |
 | Singing Ensemble | Lenore Korman |
 | Singing Ensemble | Art Carroll |
-| Singing Ensemble | May Muth |
 | Singing Ensemble; Audience member; Usher; Virgil | Robert Neukum |
 | Stanley; Dudley Dawson; Melvin; Strombolini | David Burns |
 | Teen Ace | Francis Edwards |
@@ -1270,9 +993,6 @@ No pre-Broadway engagement recorded.
 | Teen Ace | Henry Mallory |
 | Teen Ace | Armstead Shobey |
 | Teen Ace | Norman Shobey |
-| The Pianist | Buzz Miller |
-| Usher | Robert Neukum |
-| Voice | Bill Crach |
 
 Roles are alphabetical; the source does not preserve billing order.
 

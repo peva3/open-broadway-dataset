@@ -65,13 +65,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Marie"
-      performer: "Arvil Avery"
-      person_id: "7443"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble"
       performer: "Bernard Hassert"
       person_id: "9613"
@@ -159,13 +152,6 @@ people:
     - character: "Elsie Gobble"
       performer: "Doris Eaton"
       person_id: "24666"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "One of the Ten Little Tappers"
-      performer: "Dorothy Bow"
-      person_id: "24891"
       billing: null
       start: null
       end: null
@@ -711,7 +697,6 @@ No pre-Broadway engagement recorded.
 | Ensemble | Ruth Savoy Miller |
 | Finnie; One of the Ten Little Tappers | Dorothy Bow |
 | Irene | Irene Giersdorf |
-| Marie | Arvil Avery |
 | Marie; Specialty Dancer | Arvil Avery |
 | Maxie Squeeze | Harry Evans |
 | Member of the Rialto Trio | Edgar Fairchild |
@@ -722,7 +707,6 @@ No pre-Broadway engagement recorded.
 | One of the Ten Little Tappers | Bobbe Campbell |
 | One of the Ten Little Tappers | Bobbie Campbell |
 | One of the Ten Little Tappers | Cora Stephens |
-| One of the Ten Little Tappers | Dorothy Bow |
 | One of the Ten Little Tappers | Dorothy Patterson |
 | One of the Ten Little Tappers | Frances Stone |
 | One of the Ten Little Tappers | Geneva Duker |

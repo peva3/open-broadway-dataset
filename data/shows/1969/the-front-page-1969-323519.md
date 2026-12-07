@@ -199,13 +199,6 @@ people:
       end: null
       note: null
     - character: "Unnamed role"
-      performer: "James Flavin"
-      person_id: "51518"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
       performer: "Jan Sterling"
       person_id: "52432"
       billing: null
@@ -215,13 +208,6 @@ people:
     - character: "Unnamed role"
       performer: "Robert Alda"
       person_id: "93680"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Conrad Janis"
-      person_id: "19498"
       billing: null
       start: null
       end: null
@@ -751,11 +737,9 @@ No pre-Broadway engagement recorded.
 | Unnamed role | Will Gregory |
 | Unnamed role | Bob Larkin |
 | Unnamed role | Butterfly McQueen |
-| Unnamed role | Conrad Janis |
 | Unnamed role | Dody Goodman |
 | Unnamed role | Ed Riley |
 | Unnamed role | Jack Collard |
-| Unnamed role | James Flavin |
 | Unnamed role | Jan Sterling |
 | Unnamed role | Jesse White |
 | Unnamed role | Joseph George |

@@ -86,13 +86,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "An Hors D'oeuvre"
-      performer: "Cynthia Cavanaugh"
-      person_id: "20189"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Performer"
       performer: "David Collyer"
       person_id: "21630"
@@ -107,30 +100,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "An Hors D'oeuvre"
-      performer: "Diana Laye"
-      person_id: "23294"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Dancer"
       performer: "Edward Andrews"
       person_id: "27663"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "An Hors D'oeuvre"
-      performer: "Fay DeWitt"
-      person_id: "33510"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "An Hors D'oeuvre"
-      performer: "Felice Ingersoll"
-      person_id: "33576"
       billing: null
       start: null
       end: null
@@ -178,13 +150,6 @@ people:
       end: null
       note: null
     - character: "An Hors D'oeuvre"
-      performer: "Helen L Thompson"
-      person_id: "45341"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "An Hors D'oeuvre"
       performer: "Helene Perry"
       person_id: "45820"
       billing: null
@@ -226,13 +191,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Showgirl"
-      performer: "Jackson Jourdan"
-      person_id: "50853"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Dancer"
       performer: "Joan Bonomo"
       person_id: "55837"
@@ -268,13 +226,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "An Hors D'oeuvre"
-      performer: "June St Clair"
-      person_id: "61508"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Performer"
       performer: "Leo Anthony"
       person_id: "66031"
@@ -306,13 +257,6 @@ people:
     - character: "Performer"
       performer: "Marty May"
       person_id: "75424"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "An Hors D'oeuvre"
-      performer: "Millicent Roy"
-      person_id: "79991"
       billing: null
       start: null
       end: null
@@ -404,13 +348,6 @@ people:
     - character: "Dancer"
       performer: "Sally Sorvo"
       person_id: "97987"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "An Hors D'oeuvre"
-      performer: "Sandra Insel"
-      person_id: "98485"
       billing: null
       start: null
       end: null
@@ -779,16 +716,8 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| An Hors D'oeuvre | Cynthia Cavanaugh |
-| An Hors D'oeuvre | Diana Laye |
-| An Hors D'oeuvre | Fay DeWitt |
-| An Hors D'oeuvre | Felice Ingersoll |
-| An Hors D'oeuvre | Helen L Thompson |
 | An Hors D'oeuvre | Helene Perry |
-| An Hors D'oeuvre | June St Clair |
-| An Hors D'oeuvre | Millicent Roy |
 | An Hors D'oeuvre | Orlando Merdene |
-| An Hors D'oeuvre | Sandra Insel |
 | An Hors D'oeuvre; Showgirl | Cynthia Cavanaugh |
 | An Hors D'oeuvre; Showgirl | Diana Laye |
 | An Hors D'oeuvre; Showgirl | Felice Ingersoll |
@@ -840,7 +769,6 @@ No pre-Broadway engagement recorded.
 | Performer | Richard Clayton |
 | Performer | Robert Rossellat |
 | Performer; An Hors D'oeuvre | Fay DeWitt |
-| Showgirl | Jackson Jourdan |
 | Singer | Stacey Scott |
 | Singer | Walter Russell |
 | Singer | Bunny Lane |

@@ -58,37 +58,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Mrs. Hills"
-      performer: "Eileen Burns"
-      person_id: "28727"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Amos Ames"
-      performer: "Hansford Rowe"
-      person_id: "43138"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Capt. Peter Niles"
       performer: "Jack Ryland"
       person_id: "50627"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Minnie"
-      performer: "Jocelyn Brando"
-      person_id: "56162"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ira Mackel"
-      performer: "John Ridge"
-      person_id: "58435"
       billing: null
       start: null
       end: null
@@ -110,13 +82,6 @@ people:
     - character: "Orin Mannon"
       performer: "Stephen McHattie"
       person_id: "101341"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Everett Hills"
-      performer: "William Bush"
-      person_id: "110318"
       billing: null
       start: null
       end: null
@@ -444,7 +409,6 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Abner Small; Everett Hills; Servant of the Mannon household | William Bush |
-| Amos Ames | Hansford Rowe |
 | Amos Ames; Josiah Borden; Servant of the Mannon household | Hansford Rowe |
 | Brigadier Gen. Ezra Mannon | Donald Davis |
 | Capt. Adam Brant | Alan Mixon |
@@ -454,13 +418,9 @@ No pre-Broadway engagement recorded.
 | Dr. Joseph Blake | Daniel Keyes |
 | Dr. Joseph Blake; Joe Silva; Servant of the Mannon household | Daniel Keyes |
 | Emma Borden; Minnie; Servant of the Mannon household | Jocelyn Brando |
-| Everett Hills | William Bush |
 | Hazel Niles | Lisa Richards |
-| Ira Mackel | John Ridge |
 | Lavinia Mannon | Pamela Payton Wright |
 | Louisa Ames; Mrs. Hills; Servant of the Mannon household | Eileen Burns |
-| Minnie | Jocelyn Brando |
-| Mrs. Hills | Eileen Burns |
 | Orin Mannon | Stephen McHattie |
 | Seth Beckwith | William Hickey |
 

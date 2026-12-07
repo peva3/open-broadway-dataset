@@ -44,13 +44,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Madame Morrosini"
-      performer: "Bettina Hall"
-      person_id: "10442"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Little Hans Norgard"
       performer: "Buddy Proctor"
       person_id: "13436"
@@ -68,13 +61,6 @@ people:
     - character: "Wendolin"
       performer: "Charles Brown"
       person_id: "16013"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Karl Norgard"
-      performer: "Charles Hedley"
-      person_id: "16464"
       billing: null
       start: null
       end: null
@@ -205,13 +191,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Elsa"
-      performer: "Lillian Lane"
-      person_id: "67438"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Mrs. Munke"
       performer: "Lorraine Weimar"
       person_id: "68769"
@@ -250,13 +229,6 @@ people:
     - character: "Annette"
       performer: "Martha Lorber"
       person_id: "75117"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Mademoiselle"
-      performer: "Mary Bell"
-      person_id: "75590"
       billing: null
       start: null
       end: null
@@ -369,20 +341,6 @@ people:
     - character: "Kunz"
       performer: "Stephen Mills"
       person_id: "101348"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Charlotte"
-      performer: "Thelma Goodwin"
-      person_id: "104029"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Attendant at the Opera"
-      performer: "Tom Houston"
-      person_id: "105446"
       billing: null
       start: null
       end: null
@@ -623,15 +581,12 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Annette | Martha Lorber |
-| Attendant at the Opera | Tom Houston |
 | Attendant at the Opera; Ensemble; H.S.R. Prince von Hochberg | Tom Houston |
 | Baron von Biebitz-Biebitz | Raymond Walburn |
 | Baron von Rankenau | Edward Lester |
 | Beate-Marie; Mme. Beate | Natalie Hall |
-| Charlotte | Thelma Goodwin |
 | Charlotte; Ensemble | Thelma Goodwin |
 | Count von Rambow | John Goldsworthy |
-| Elsa | Lillian Lane |
 | Elsa; Ensemble | Lillian Lane |
 | Ensemble | Simeon Jurist |
 | Ensemble | Caven Jones |
@@ -668,13 +623,10 @@ No pre-Broadway engagement recorded.
 | Hans von Kursten | John Edwards |
 | Hans von Kursten | "ii" John Edwards |
 | Hendrick Norgard; Karl Norgard | Charles Hedley |
-| Karl Norgard | Charles Hedley |
 | Kunz | Stephen Mills |
 | Little Hans Norgard | Buddy Proctor |
 | Little Marie | Frances Hess |
-| Madame Morrosini | Bettina Hall |
 | Madame Morrosini; Marie | Bettina Hall |
-| Mademoiselle | Mary Bell |
 | Marie | Margaret Adams |
 | Mme. Beate | Natalie Hall |
 | Mrs. Munke | Lorraine Weimar |

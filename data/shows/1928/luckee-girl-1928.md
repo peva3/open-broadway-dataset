@@ -79,13 +79,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Man"
-      performer: "Clifford Smith"
-      person_id: "19115"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble"
       performer: "Dan Berrigan"
       person_id: "20599"
@@ -642,7 +635,6 @@ No pre-Broadway engagement recorded.
 | Lili | Dorothy McGushion |
 | Lucien DeGravere | Irving Fisher |
 | Lulu | Gertrude McGushion |
-| Man | Clifford Smith |
 | Mme. Falloux | Josephine Drake |
 | Mme. Pontaves | Lorraine Weimar |
 | One of four Diplomats | Hal Saliers |

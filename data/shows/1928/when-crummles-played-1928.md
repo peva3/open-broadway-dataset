@@ -30,107 +30,9 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Blun (Servant)"
-      performer: "Byron Russell"
-      person_id: "13654"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Plantaloon"
-      performer: "Geoffrey Harwood"
-      person_id: "38196"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Thorowgood"
-      performer: "Halliwell Hobbes"
-      person_id: "42997"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Mr. Folair"
-      performer: "Harry Hilliard"
-      person_id: "44048"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Officer and Jailer"
-      performer: "Hilda Plowright"
-      person_id: "47019"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Master Crummles"
-      performer: "Hugh Miller"
-      person_id: "47711"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Uncle Barnwell"
-      performer: "J P Wilson"
-      person_id: "49675"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Servant, Crowd, etc."
-      performer: "John Troughton"
-      person_id: "58700"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Mr. Fluggers"
-      performer: "Lee Elmore"
-      person_id: "65608"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Harlequin"
-      performer: "Margaret De Mille"
-      person_id: "72371"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Columbine"
-      performer: "Maureen O'Moor"
-      person_id: "77082"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Nicholas Nickleby"
       performer: "Mylor Merriam"
       person_id: "83111"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Miss Snevellicci"
-      performer: "Nancie B Marsland"
-      person_id: "83403"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Miss Bravassa"
-      performer: "Nancy Bevill"
-      person_id: "83426"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Mrs. Vincent Crummles"
-      performer: "Nell Carter"
-      person_id: "84203"
       billing: null
       start: null
       end: null
@@ -353,36 +255,22 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| Blun (Servant) | Byron Russell |
 | Blun (Servant); Mr. Snittle Timberry | Byron Russell |
-| Columbine | Maureen O'Moor |
 | Columbine; Maria; Miss Ninetta Crummles | Maureen O'Moor |
 | Frederic Trueman; Master P. Crummles; Plantaloon | Geoffrey Harwood |
 | George Barnwell; Master Crummles | Hugh Miller |
-| Harlequin | Margaret De Mille |
 | Harlequin; Miss Belvawney; Officer and Jailer | Margaret De Mille |
 | Lucy (Servant); Miss Snevellicci | Nancie B Marsland |
-| Master Crummles | Hugh Miller |
-| Miss Bravassa | Nancy Bevill |
 | Miss Bravassa; The Entertainment | Nancy Bevill |
-| Miss Snevellicci | Nancie B Marsland |
-| Mr. Fluggers | Lee Elmore |
 | Mr. Fluggers; Servant, Crowd, etc. | Lee Elmore |
-| Mr. Folair | Harry Hilliard |
 | Mr. Folair; The Entertainment | Harry Hilliard |
 | Mr. Lenville; Clown; Servant, Crowd, etc. | John Troughton |
 | Mr. Snevellicci; Uncle Barnwell | J P Wilson |
 | Mrs. Grudden; Officer and Jailer | Hilda Plowright |
 | Mrs. Millwood; Mrs. Vincent Crummles | Nell Carter |
-| Mrs. Vincent Crummles | Nell Carter |
 | Nicholas Nickleby | Mylor Merriam |
-| Officer and Jailer | Hilda Plowright |
-| Plantaloon | Geoffrey Harwood |
-| Servant, Crowd, etc. | John Troughton |
 | Smike | Parker Mills |
-| Thorowgood | Halliwell Hobbes |
 | Thorowgood; Vincent Crummles | Halliwell Hobbes |
-| Uncle Barnwell | J P Wilson |
 
 Roles are alphabetical; the source does not preserve billing order.
 

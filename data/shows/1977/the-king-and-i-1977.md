@@ -66,20 +66,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Royal Dancer"
-      performer: "Cecile Santos"
-      person_id: "15654"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Chandra Tanna"
-      person_id: "15806"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Swing Dancer"
       performer: "Ching Gonzales"
       person_id: "17624"
@@ -171,13 +157,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "The Interpreter"
-      performer: "Jae Woo Lee"
-      person_id: "51063"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble"
       performer: "Jennifer Lam"
       person_id: "54556"
@@ -199,23 +178,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble"
-      performer: "Julie Woo"
-      person_id: "61257"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Narrator (ballet)"
       performer: "June Angela"
       person_id: "61376"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Propman"
-      performer: "Kaipo Daniels"
-      person_id: "61697"
       billing: null
       start: null
       end: null
@@ -237,13 +202,6 @@ people:
     - character: "Captain Orton"
       performer: "Larry Swansen"
       person_id: "64813"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Lei Lynne Doo"
-      person_id: "65790"
       billing: null
       start: null
       end: null
@@ -304,13 +262,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble"
-      performer: "Patricia K Thomas"
-      person_id: "87020"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Angel"
       performer: "Patricia Weber"
       person_id: "87121"
@@ -346,13 +297,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Royal Dancer"
-      performer: "Simeon Den"
-      person_id: "100259"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Royal Dancer/Wife"
       performer: "Su Applegate"
       person_id: "101893"
@@ -370,13 +314,6 @@ people:
     - character: "Eliza (ballet)"
       performer: "Susan Kikuchi"
       person_id: "102120"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Sydney Smith"
-      person_id: "102578"
       billing: null
       start: null
       end: null
@@ -419,20 +356,6 @@ people:
     - character: "The King of Siam"
       performer: "Yul Brynner"
       person_id: "112343"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Michael Kermoyan"
-      person_id: "78847"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Jae Woo Lee"
-      person_id: "51063"
       billing: null
       start: null
       end: null
@@ -1210,22 +1133,17 @@ No pre-Broadway engagement recorded.
 | Eliza; Ensemble | Susan Kikuchi |
 | Ensemble | Su Applegate |
 | Ensemble | Sumiko Murashima |
-| Ensemble | Sydney Smith |
 | Ensemble | Tim Waldrip |
-| Ensemble | Chandra Tanna |
 | Ensemble | Clark Huang |
 | Ensemble | Connie Lam |
 | Ensemble | Ivan Ho |
 | Ensemble | Jennifer Lam |
 | Ensemble | Annie Lam |
-| Ensemble | Julie Woo |
 | Ensemble | Kevan Weber |
 | Ensemble | Kym Weber |
-| Ensemble | Lei Lynne Doo |
 | Ensemble | Marianne Tatum |
 | Ensemble | Mary Ann Teng |
 | Ensemble | Pamela Kalt |
-| Ensemble | Patricia K Thomas |
 | Ensemble | Paul Siu |
 | Ensemble; King Simon | Rebecca West |
 | Ensemble; Little Eva | Dale Harimoto |
@@ -1264,9 +1182,6 @@ No pre-Broadway engagement recorded.
 | Princesses & Princes | Mary Woo |
 | Princesses & Princes | Paul Siu |
 | Propman | Thomas J Rees |
-| Propman | Kaipo Daniels |
-| Royal Dancer | Simeon Den |
-| Royal Dancer | Cecile Santos |
 | Royal Dancer (ballet) | Cecile Santas |
 | Royal Dancer (ballet) | Dale Hairmoto |
 | Royal Dancer (ballet) | Faye Fujisaka Mar |
@@ -1280,14 +1195,11 @@ No pre-Broadway engagement recorded.
 | Sir Edward Ramsey | John Michael King |
 | Swing Dancer | Ching Gonzales |
 | Swing Dancer | Alis Elaine Anderson |
-| The Interpreter | Jae Woo Lee |
 | The King | Yul Brynner |
 | The King of Siam | Yul Brynner |
 | The Kralahome | Michael Kermoyan |
 | Unnamed role | Thor Fields |
 | Unnamed role | Angela Lansbury |
-| Unnamed role | Jae Woo Lee |
-| Unnamed role | Michael Kermoyan |
 | Unnamed role | Alex Winter |
 | Unnamed role | Randolph Walker |
 

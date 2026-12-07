@@ -51,13 +51,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Mr. Trevetha"
-      performer: "Fred Stewart"
-      person_id: "36652"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Miss Penrose"
       performer: "Frieda Altman"
       person_id: "37158"
@@ -82,13 +75,6 @@ people:
     - character: "Rector"
       performer: "Jay Barney"
       person_id: "53239"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Mr. Bregstocke"
-      performer: "Joseph Foley"
-      person_id: "59595"
       billing: null
       start: null
       end: null
@@ -121,23 +107,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Fisherman # 3"
-      performer: "Ross Chetwynd"
-      person_id: "96386"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Susan Pengilly"
       performer: "Shirley Booth"
       person_id: "99891"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Mr. Derby"
-      performer: "Sydney Boyd"
-      person_id: "102521"
       billing: null
       start: null
       end: null
@@ -357,7 +329,6 @@ No pre-Broadway engagement recorded.
 | Ellen Pascoe | Helen Craig |
 | Fisherman # 1; Mr. Bregstocke | Joseph Foley |
 | Fisherman # 2; Mr. Derby | Sydney Boyd |
-| Fisherman # 3 | Ross Chetwynd |
 | Fisherman # 3; Mr. Harris | Ross Chetwynd |
 | Fisherman # 4; Mr. Trevetha | Fred Stewart |
 | Grandmother Tregonny | Minnie Dupree |
@@ -365,10 +336,7 @@ No pre-Broadway engagement recorded.
 | Lize | Amelia Romano |
 | Miss Clark | Diane de Brett |
 | Miss Penrose | Frieda Altman |
-| Mr. Bregstocke | Joseph Foley |
 | Mr. Brooks | Clement Brace |
-| Mr. Derby | Sydney Boyd |
-| Mr. Trevetha | Fred Stewart |
 | Mrs. Bond | Mabel Acker |
 | Mrs. Brooks | Xenia Bank |
 | Mrs. Tregonny | Merle Maddern |

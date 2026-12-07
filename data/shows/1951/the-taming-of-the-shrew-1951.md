@@ -44,13 +44,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Tranio"
-      performer: "David Lewis"
-      person_id: "21989"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Grumio"
       performer: "Dion Allen"
       person_id: "23622"
@@ -72,20 +65,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Officer"
-      performer: "Edmund Cambridge"
-      person_id: "27282"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "A Tapster"
-      performer: "Frank Corsaro"
-      person_id: "35331"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Tailor"
       performer: "Frederic Warriner"
       person_id: "36842"
@@ -93,37 +72,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Hortensio"
-      performer: "George Roy Hill"
-      person_id: "39335"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Biondello"
-      performer: "Herbert Coleman"
-      person_id: "46561"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Bartholomew"
-      performer: "John Glennon"
-      person_id: "57565"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Baptista"
       performer: "John Straub"
       person_id: "58619"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Servant"
-      performer: "Joseph Dooley"
-      person_id: "59549"
       billing: null
       start: null
       end: null
@@ -138,13 +89,6 @@ people:
     - character: "Servant to Petruchio"
       performer: "Larry Hageman"
       person_id: "64711"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Curtis"
-      performer: "Nancy Marchand"
-      person_id: "83537"
       billing: null
       start: null
       end: null
@@ -180,20 +124,6 @@ people:
     - character: "Bianca"
       performer: "Susan Douglas"
       person_id: "102069"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Gremio"
-      performer: "Thayer David"
-      person_id: "103655"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Servant"
-      performer: "Theodore Tenley"
-      person_id: "104204"
       billing: null
       start: null
       end: null
@@ -426,35 +356,25 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | A Lord | Robert Pastene |
 | A Pedant | Donald Somers |
-| A Tapster | Frank Corsaro |
 | A Tapster; Servant to Petruchio | Frank Corsaro |
 | Baptista | John Straub |
-| Bartholomew | John Glennon |
 | Bartholomew; Servant to Petruchio | John Glennon |
 | Bianca | Susan Douglas |
-| Biondello | Herbert Coleman |
 | Biondello (Servant to Lucentio) | Herbert Coleman |
 | Christopher Sly | Larry Gates |
-| Curtis | Nancy Marchand |
 | Curtis (A Servant to Petruchio); Hostess | Nancy Marchand |
-| Gremio | Thayer David |
 | Gremio (Suitor to Bianca) | Thayer David |
 | Grumio | Dion Allen |
 | Haberdasher; Servant | Theodore Tenley |
-| Hortensio | George Roy Hill |
 | Hortensio (Suitor to Bianca) | George Roy Hill |
 | Huntsman; Servant to Petruchio | Larry Hagman |
 | Katharina | Claire Luce |
 | Lucentio | Robert Quarry |
-| Officer | Edmund Cambridge |
 | Officer; Servant | Edmund Cambridge |
 | Petruchio | Ralph Clanton |
-| Servant | Theodore Tenley |
-| Servant | Joseph Dooley |
 | Servant to Petruchio | Larry Hageman |
 | Servant; Servant to Petruchio | Joseph Dooley |
 | Tailor | Frederic Warriner |
-| Tranio | David Lewis |
 | Tranio (Servant to Lucentio) | David Lewis |
 | Troilus | Dooley Horton Hill |
 | Vincentio | Reynolds Evans |

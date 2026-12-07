@@ -86,13 +86,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Little Chita Rivera"
-      performer: "Liana Ortiz"
-      person_id: "67121"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble"
       performer: "Lloyd Culbreath"
       person_id: "68225"
@@ -110,13 +103,6 @@ people:
     - character: "Ensemble"
       performer: "Malinda Farrington"
       person_id: "71803"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Richard Amaro"
-      person_id: "92469"
       billing: null
       start: null
       end: null
@@ -916,11 +902,9 @@ No pre-Broadway engagement recorded.
 | Ensemble | Lainie Sakakura |
 | Ensemble | Lloyd Culbreath |
 | Ensemble | Malinda Farrington |
-| Ensemble | Richard Amaro |
 | Ensemble | Richard Montoya |
 | Ensemble/Tango Dancer | Richard Amaro |
 | Lisa | Jasmine Perri |
-| Little Chita Rivera | Liana Ortiz |
 | Little Chita Rivera/Lisa | Liana Ortiz |
 | Performer | Cleve Asbury |
 | Performer | Madeleine Kelly |

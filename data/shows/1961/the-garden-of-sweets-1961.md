@@ -30,48 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Performer"
-      performer: "Alan Howard"
-      person_id: "1843"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Boris Tumarin"
-      person_id: "12506"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Katina Paxinou"
-      person_id: "62779"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Lou Antonio"
-      person_id: "68867"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Madeleine Sherwood"
-      person_id: "71277"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Ted Beniades"
-      person_id: "103176"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Stavro"
       performer: "Lou Antonio"
       person_id: "68867"
@@ -343,12 +301,6 @@ No pre-Broadway engagement recorded.
 | Ida | Madeleine Sherwood |
 | Nicky | Ted Beniades |
 | Penny | Leslye Hunter |
-| Performer | Ted Beniades |
-| Performer | Boris Tumarin |
-| Performer | Alan Howard |
-| Performer | Katina Paxinou |
-| Performer | Lou Antonio |
-| Performer | Madeleine Sherwood |
 | Sophie | Eleni Kiamos |
 | Stavro | Lou Antonio |
 

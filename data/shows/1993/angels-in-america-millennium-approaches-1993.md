@@ -44,30 +44,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Prior 1"
-      performer: "David Marshall Grant"
-      person_id: "22041"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ella Chapter"
-      performer: "Ellen McLaughlin"
-      person_id: "29976"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Prior Walter"
       performer: "Jay Goede"
       person_id: "53278"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Belize"
-      performer: "Jeffrey Wright"
-      person_id: "54370"
       billing: null
       start: null
       end: null
@@ -79,37 +58,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Henry"
-      performer: "Kathleen Chalfant"
-      person_id: "62449"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Martin Heller"
-      performer: "Marcia Gay Harden"
-      person_id: "72148"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Louis Ironson"
       performer: "Matthew Sussman"
       person_id: "76782"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Roy Cohn"
-      performer: "Ron Leibman"
-      person_id: "95642"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Man in the Park"
-      performer: "Stephen Spinella"
-      person_id: "101406"
       billing: null
       start: null
       end: null
@@ -1512,24 +1463,17 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Belize | Darnell Williams |
-| Belize | Jeffrey Wright |
 | Belize; Mr. Lies | Jeffrey Wright |
-| Ella Chapter | Ellen McLaughlin |
 | Ella Chapter; Emily; The Angel; The Woman in the South Bronx | Ellen McLaughlin |
 | Ethel Rosenberg; Hannah Pitt; Henry; Rabbi Chemelwitz | Kathleen Chalfant |
 | Harper Pitt | Susan Bruce |
 | Harper Pitt; Martin Heller | Marcia Gay Harden |
-| Henry | Kathleen Chalfant |
 | Joe Pitt; Prior 1; The Eskimo | David Marshall Grant |
 | Louis Ironson | Joe Mantello |
 | Louis Ironson | Matthew Sussman |
-| Man in the Park | Stephen Spinella |
 | Man in the Park; Prior Walter | Stephen Spinella |
-| Martin Heller | Marcia Gay Harden |
-| Prior 1 | David Marshall Grant |
 | Prior 2; Roy Cohn | Ron Leibman |
 | Prior Walter | Jay Goede |
-| Roy Cohn | Ron Leibman |
 | The Angel | Beth McDonald |
 | Unnamed role | Susan Bruce |
 | Unnamed role | Tracy Sallows |

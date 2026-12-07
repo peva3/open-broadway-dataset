@@ -44,23 +44,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Drunk"
-      performer: "David Eggers"
-      person_id: "21695"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Appopolous"
       performer: "David Margulies"
       person_id: "22036"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Greenwich Villager"
-      performer: "Devin Richards"
-      person_id: "23204"
       billing: null
       start: null
       end: null
@@ -79,13 +65,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble/Other Roles"
-      performer: "JD Webster"
-      person_id: "49886"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Eileen Sherwood"
       performer: "Jennifer Westfeldt"
       person_id: "54627"
@@ -94,43 +73,8 @@ people:
       end: null
       note: null
     - character: "Ensemble/Other Roles"
-      performer: "Joyce Chittick"
-      person_id: "60497"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Policeman"
-      performer: "Ken Barnett"
-      person_id: "63136"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Greenwich Villager"
-      performer: "Linda Mugleston"
-      person_id: "67801"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
       performer: "Lisa Mayer"
       person_id: "68027"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Lorin Latarro"
-      person_id: "68668"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Kid"
-      performer: "Mark Price"
-      person_id: "74766"
       billing: null
       start: null
       end: null
@@ -191,23 +135,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Policeman"
-      performer: "Ray Wills"
-      person_id: "91650"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Wreck"
       performer: "Raymond Jaramillo McLeod"
       person_id: "91734"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Greenwich Villager"
-      performer: "Rick Faugno"
-      person_id: "93319"
       billing: null
       start: null
       end: null
@@ -226,30 +156,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Susan Derry"
-      person_id: "102066"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Officer Lonigan"
       performer: "Timothy Shew"
       person_id: "105103"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Tina Ou"
-      person_id: "105141"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Italian Chef"
-      performer: "Vince Pesce"
-      person_id: "107385"
       billing: null
       start: null
       end: null
@@ -271,20 +180,6 @@ people:
     - character: "Unnamed role"
       performer: "Tom Mardirosian"
       person_id: "105500"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Ray Wills"
-      person_id: "91650"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Joyce Chittick"
-      person_id: "60497"
       billing: null
       start: null
       end: null
@@ -1832,36 +1727,23 @@ No pre-Broadway engagement recorded.
 | Cadet; Greenwich Villager; Kid | Mark Price |
 | Cadet; Greenwich Villager; Policeman | JD Webster |
 | Chick Clark | Michael McGrath |
-| Drunk | David Eggers |
 | Eileen Sherwood | Jennifer Westfeldt |
 | Ensemble/Other Roles | Stephanie Fredricks |
-| Ensemble/Other Roles | Susan Derry |
-| Ensemble/Other Roles | Tina Ou |
-| Ensemble/Other Roles | JD Webster |
-| Ensemble/Other Roles | Joyce Chittick |
 | Ensemble/Other Roles | Lisa Mayer |
-| Ensemble/Other Roles | Lorin Latarro |
 | Ensemble/Other Roles | Matthew Shepherd |
 | Ensemble/Other Roles | Randy Donaldson |
 | Frank Lippencott | Peter Benson |
 | Greenwich Villager | Susan Derry |
 | Greenwich Villager | Tina Ou |
-| Greenwich Villager | Devin Richards |
 | Greenwich Villager | Angela Robinson |
 | Greenwich Villager | Joyce Chittick |
-| Greenwich Villager | Linda Mugleston |
 | Greenwich Villager | Lorin Latarro |
 | Greenwich Villager | Ashley Hull |
 | Greenwich Villager | Megan Sikora |
-| Greenwich Villager | Rick Faugno |
 | Greenwich Villager; Violet | Linda Mugleston |
 | Helen | Nancy Anderson |
-| Italian Chef | Vince Pesce |
-| Kid | Mark Price |
 | Mrs. Wade | Randy Danson |
 | Officer Lonigan | Timothy Shew |
-| Policeman | Ken Barnett |
-| Policeman | Ray Wills |
 | Robert Baker | Gregg Edelman |
 | Robert Baker | Matthew Shepard |
 | Ruth Sherwood | Donna Murphy |
@@ -1871,10 +1753,8 @@ No pre-Broadway engagement recorded.
 | Unnamed role | Brooke Shields |
 | Unnamed role | Darrin Baker |
 | Unnamed role | James Clow |
-| Unnamed role | Joyce Chittick |
 | Unnamed role | Kate Baldwin |
 | Unnamed role | Martha Hawley |
-| Unnamed role | Ray Wills |
 | Unnamed role | Jennifer Hope Wills |
 | Wreck | Raymond Jaramillo McLeod |
 

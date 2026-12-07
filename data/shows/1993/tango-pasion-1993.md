@@ -51,30 +51,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Unnamed role"
-      performer: "Claudia Mendoza"
-      person_id: "18852"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Rodolfo"
       performer: "Daniel Bouchet"
       person_id: "20868"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Daniela Arcuri"
-      person_id: "21105"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Fernando Jiménez"
-      person_id: "33707"
       billing: null
       start: null
       end: null
@@ -96,13 +75,6 @@ people:
     - character: "Juan Larossa"
       performer: "Gustavo Russo"
       person_id: "42295"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Jorge Romano"
-      person_id: "59286"
       billing: null
       start: null
       end: null
@@ -152,13 +124,6 @@ people:
     - character: "Lila Quintana"
       performer: "Pilar Alvarez"
       person_id: "90208"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Verónica Gardella"
-      person_id: "107054"
       billing: null
       start: null
       end: null
@@ -616,11 +581,6 @@ No pre-Broadway engagement recorded.
 | Señora Rosalinda Bertolini | Claudia Mendoza |
 | Señorita Virginia | Verónica Gardella |
 | The Lieutenant | Juan Corvalán |
-| Unnamed role | Verónica Gardella |
-| Unnamed role | Claudia Mendoza |
-| Unnamed role | Daniela Arcuri |
-| Unnamed role | Fernando Jiménez |
-| Unnamed role | Jorge Romano |
 | Zully | Viviana Laguzzi |
 
 Roles are alphabetical; the source does not preserve billing order.

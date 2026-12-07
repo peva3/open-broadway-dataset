@@ -38,13 +38,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Neighbor"
-      performer: "Barbara Saxby"
-      person_id: "8375"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Tessie"
       performer: "Bernadette Peters"
       person_id: "9560"
@@ -66,13 +59,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Bob LaCrosse"
-      person_id: "12059"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Pasquale"
       performer: "Bruce MacKay"
       person_id: "13213"
@@ -83,34 +69,6 @@ people:
     - character: "All the Neighbors and All the Neighbors' Neighbors"
       performer: "Del Horstmann"
       person_id: "22820"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "All the Neighbors and All the Neighbors' Neighbors"
-      performer: "Fred Conway"
-      person_id: "36354"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "All the Neighbors and All the Neighbors' Neighbors"
-      performer: "Garold Gardner"
-      person_id: "37623"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "George Zima"
-      person_id: "39638"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "All the Neighbors and All the Neighbors' Neighbors"
-      performer: "Gloria Kaye"
-      person_id: "41086"
       billing: null
       start: null
       end: null
@@ -136,13 +94,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Clem"
-      performer: "James Schlader"
-      person_id: "52135"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "All the Neighbors and All the Neighbors' Neighbors"
       performer: "James Senn"
       person_id: "52142"
@@ -150,30 +101,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Jan Canada"
-      person_id: "52381"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "All the Neighbors and All the Neighbors' Neighbors"
       performer: "Jeanne Schlegel"
       person_id: "54028"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "All the Neighbors and All the Neighbors' Neighbors"
-      performer: "Jessica Albright"
-      person_id: "55145"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Neighbor"
-      performer: "John Dorrin"
-      person_id: "57294"
       billing: null
       start: null
       end: null
@@ -213,20 +143,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Kenny Adams"
-      person_id: "63488"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Waitress"
-      performer: "Kitty Malone"
-      person_id: "64029"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "The Postman"
       performer: "Lee Cass"
       person_id: "65585"
@@ -241,37 +157,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Lorrie Bentley"
-      person_id: "68774"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Neighbor's Lady"
-      performer: "Maggie Task"
-      person_id: "71653"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "All the Neighbors and All the Neighbors' Neighbors"
       performer: "Mary Anne Heitzig"
       person_id: "75558"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "All the Neighbors and All the Neighbors' Neighbors"
-      performer: "Mary Sue Berry"
-      person_id: "76280"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ciccio"
-      performer: "Michael Davis"
-      person_id: "78590"
       billing: null
       start: null
       end: null
@@ -311,23 +199,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "All the Neighbors and All the Neighbors' Neighbors"
-      performer: "Roy Lazarus"
-      person_id: "96568"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble/Other Roles"
       performer: "Sheila Swenson"
       person_id: "99654"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Sheldon Ossosky"
-      person_id: "99687"
       billing: null
       start: null
       end: null
@@ -339,37 +213,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "All the Neighbors and All the Neighbors' Neighbors"
-      performer: "Sherry McCutcheon"
-      person_id: "99828"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Waitress"
-      performer: "Sybil Scotford"
-      person_id: "102479"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Terry DeLiva"
-      person_id: "103530"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Neighbor's Lady"
       performer: "Theodora Brandon"
       person_id: "104099"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Max"
-      performer: "Win Mayo"
-      person_id: "111916"
       billing: null
       start: null
       end: null
@@ -731,23 +577,16 @@ No pre-Broadway engagement recorded.
 | All the Neighbors and All the Neighbors' Neighbors | Bettye Jenkins |
 | All the Neighbors and All the Neighbors' Neighbors | Bob LaCrosse |
 | All the Neighbors and All the Neighbors' Neighbors | Del Horstmann |
-| All the Neighbors and All the Neighbors' Neighbors | Fred Conway |
-| All the Neighbors and All the Neighbors' Neighbors | Garold Gardner |
-| All the Neighbors and All the Neighbors' Neighbors | Gloria Kaye |
 | All the Neighbors and All the Neighbors' Neighbors | Jack McCann |
 | All the Neighbors and All the Neighbors' Neighbors | Jack McMinn |
 | All the Neighbors and All the Neighbors' Neighbors | James Senn |
 | All the Neighbors and All the Neighbors' Neighbors | Jan Canada |
 | All the Neighbors and All the Neighbors' Neighbors | Jeanne Schlegel |
-| All the Neighbors and All the Neighbors' Neighbors | Jessica Albright |
 | All the Neighbors and All the Neighbors' Neighbors | Lorrie Bentley |
 | All the Neighbors and All the Neighbors' Neighbors | Mary Anne Heitzig |
-| All the Neighbors and All the Neighbors' Neighbors | Mary Sue Berry |
 | All the Neighbors and All the Neighbors' Neighbors | Michael Scrittorale |
 | All the Neighbors and All the Neighbors' Neighbors | Robert Ethridge |
-| All the Neighbors and All the Neighbors' Neighbors | Roy Lazarus |
 | All the Neighbors and All the Neighbors' Neighbors | Shelia Swenson |
-| All the Neighbors and All the Neighbors' Neighbors | Sherry McCutcheon |
 | All the Neighbors and All the Neighbors' Neighbors; Ciccio | Michael Davis |
 | All the Neighbors and All the Neighbors' Neighbors; City Boy | Garold Gardner |
 | All the Neighbors and All the Neighbors' Neighbors; Clem | James Schlader |
@@ -766,29 +605,16 @@ No pre-Broadway engagement recorded.
 | All the Neighbors and All the Neighbors' Neighbors; Waitress | Sybil Scotford |
 | All the Neighbors and All the Neighbors' Neighbors; Waitress | Kitty Malone |
 | All the Neighbors and All the Neighbors' Neighbors; Waitress | Sherry McCutcheon |
-| Ciccio | Michael Davis |
-| Clem | James Schlader |
 | Cleo | Libi Staiger |
-| Ensemble/Other Roles | Terry DeLiva |
 | Ensemble/Other Roles | Betty Jenkins |
-| Ensemble/Other Roles | Bob LaCrosse |
-| Ensemble/Other Roles | George Zima |
-| Ensemble/Other Roles | Jan Canada |
 | Ensemble/Other Roles | Jordan Howard |
-| Ensemble/Other Roles | Kenny Adams |
-| Ensemble/Other Roles | Lorrie Bentley |
 | Ensemble/Other Roles | Sheila Swenson |
-| Ensemble/Other Roles | Sheldon Ossosky |
 | Giuseppe | Kenneth Lane |
 | Gussie | Johnny Borden |
 | Herman | Jack De+Leon |
 | Joe | Art Lund |
 | Marie | Muriel Birkhead |
-| Max | Win Mayo |
-| Neighbor | John Dorrin |
-| Neighbor | Barbara Saxby |
 | Neighbor's Lady | Theodora Brandon |
-| Neighbor's Lady | Maggie Task |
 | Pasquale | Bruce MacKay |
 | Rosabella | Paula Stewart |
 | Tessie | Bernadette Peters |
@@ -796,8 +622,6 @@ No pre-Broadway engagement recorded.
 | The Doctor | Keith Kaldenberg |
 | The Postman | Lee Cass |
 | Tony | Norman Atkins |
-| Waitress | Sybil Scotford |
-| Waitress | Kitty Malone |
 
 Roles are alphabetical; the source does not preserve billing order.
 

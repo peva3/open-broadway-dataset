@@ -30,20 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Performer"
-      performer: "Barry Goss"
-      person_id: "8535"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "James Callahan"
-      person_id: "51303"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Daniel A. Brophy"
       performer: "James Callahan"
       person_id: "51303"
@@ -264,8 +250,6 @@ No pre-Broadway engagement recorded.
 | Kitty Brophy | Sarah Hardy |
 | Marvo the Wonder Dog | Marvo the Wonder Dog |
 | May Walker | Ann Thomas |
-| Performer | James Callahan |
-| Performer | Barry Goss |
 
 Roles are alphabetical; the source does not preserve billing order.
 

@@ -31,22 +31,8 @@ venues:
 people:
   cast:
     - character: "Performer"
-      performer: "Donald Madden"
-      person_id: "24315"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
       performer: "Gary Merrill"
       person_id: "37742"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Pauline Flanagan"
-      person_id: "88248"
       billing: null
       start: null
       end: null
@@ -349,9 +335,7 @@ No pre-Broadway engagement recorded.
 | Mark Hurlbird | Donald Madden |
 | Mike | William H Bassett |
 | Naomi Mazer | Maggie McNamara |
-| Performer | Donald Madden |
 | Performer | Gary Merrill |
-| Performer | Pauline Flanagan |
 | Peter Culhane | Dan Ferrone |
 
 Roles are alphabetical; the source does not preserve billing order.

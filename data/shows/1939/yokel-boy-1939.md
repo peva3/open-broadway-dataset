@@ -86,13 +86,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Doorman"
-      performer: "Dick Langdon"
-      person_id: "23493"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Tiny"
       performer: "Dixie Dunbar"
       person_id: "23653"
@@ -173,20 +166,6 @@ people:
     - character: "Yokel Girl"
       performer: "Helen Dell"
       person_id: "45122"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Angelina Bouchet"
-      performer: "Helene Standish"
-      person_id: "45836"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Another Gateman"
-      performer: "Jack Richards"
-      person_id: "50601"
       billing: null
       start: null
       end: null
@@ -429,20 +408,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Marie"
-      performer: "Ruth Rathbun"
-      person_id: "97370"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Gateman"
-      performer: "Sid Salzer"
-      person_id: "100041"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Yokel Girl"
       performer: "Tina Rigat"
       person_id: "105145"
@@ -474,13 +439,6 @@ people:
     - character: "Spud"
       performer: "Jack Heller"
       person_id: "50326"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "James L. A. Burrell"
-      person_id: "pbp-jameslaburrell"
       billing: null
       start: null
       end: null
@@ -767,18 +725,14 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | "Punko" Parks | Phil Silvers |
-| Angelina Bouchet | Helene Standish |
 | Angelina Bouchet; Lady of the Ensemble | Helene Standish |
 | Annie | Ann Canova |
-| Another Gateman | Jack Richards |
 | Another Gateman; Yokel Boy | Jack Richards |
 | Assistant to "Punko" Parks | Ray Clarke |
 | Blacksmith | Mark Plant |
 | Cliff Hawkins | Ralph Riggs |
-| Doorman | Dick Langdon |
 | Doorman; Yokel Boy | Dick Langdon |
 | Elmer Whipple | Buddy Ebsen |
-| Gateman | Sid Salzer |
 | Gateman; Yokel Boy | Sid Salzer |
 | Grandpa Hawkins, Mayor | Charles Althoff |
 | Hank | Zeke Canova |
@@ -790,7 +744,6 @@ No pre-Broadway engagement recorded.
 | Lady of the Ensemble | Lorraine Belore |
 | Lady of the Ensemble | Marguerite De Coursey |
 | Lady of the Ensemble | Maxine Moore |
-| Marie | Ruth Rathbun |
 | Marie; Yokel Girl | Ruth Rathbun |
 | Mary Hawkins | Lois January |
 | Minute Man from Lexington | Turnley Walker |
@@ -810,7 +763,6 @@ No pre-Broadway engagement recorded.
 | Spud | Jack Heller |
 | Spud | Jackie Heller |
 | Tiny | Dixie Dunbar |
-| Unnamed role | James L. A. Burrell |
 | Yokel Boy | Bob Beh |
 | Yokel Boy | Eddie Murray |
 | Yokel Boy | Mortimer O'Brien |

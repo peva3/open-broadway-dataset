@@ -38,13 +38,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble"
-      performer: "Alexa De Barr"
-      person_id: "2567"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Bernardo"
       performer: "Amar Ramasar"
       person_id: "4211"
@@ -80,20 +73,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble"
-      performer: "Corey John Snide"
-      person_id: "19749"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Daniel Ching"
-      person_id: "20877"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Doc"
       performer: "Daniel Oreskes"
       person_id: "21029"
@@ -111,13 +90,6 @@ people:
     - character: "Riff"
       performer: "Dharon E Jones"
       person_id: "23227"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Gabi Campo"
-      person_id: "37421"
       billing: null
       start: null
       end: null
@@ -164,13 +136,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble"
-      performer: "Jennifer Gruener"
-      person_id: "54534"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Tony"
       performer: "Jordan Dobson"
       person_id: "59251"
@@ -185,37 +150,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble"
-      performer: "Kevin Zambrano"
-      person_id: "63731"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Shark Girl"
       performer: "Lorna Courtney"
       person_id: "68681"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Madison Vomastek"
-      person_id: "71485"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Marc Crousillat"
-      person_id: "71991"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Marlon Feliz"
-      person_id: "74891"
       billing: null
       start: null
       end: null
@@ -241,20 +178,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble"
-      performer: "Michaela Marfori"
-      person_id: "79320"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Michelle Mercedes"
-      person_id: "79434"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Glad Hand"
       performer: "Pippa Pearthree"
       person_id: "90233"
@@ -262,44 +185,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble"
-      performer: "Ricky Ubeda"
-      person_id: "93388"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Roman Cruz"
-      person_id: "95580"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Satori Folkes Stone"
-      person_id: "98860"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Sheldon True"
-      person_id: "99694"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Maria"
       performer: "Shereen Pimentel"
       person_id: "99759"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Stephanie Crousillat"
-      person_id: "101127"
       billing: null
       start: null
       end: null
@@ -1568,31 +1456,15 @@ No pre-Broadway engagement recorded.
 | Consuelo | Gabi Campo |
 | Diesel | Ahmad Simmons |
 | Doc | Daniel Oreskes |
-| Ensemble | Stephanie Crousillat |
 | Ensemble | Tony Ward |
 | Ensemble | Tyler Eisenreich |
 | Ensemble | Bridget Whitman |
 | Ensemble | Carlos Gonzalez |
 | Ensemble | Constance Francois |
-| Ensemble | Corey John Snide |
-| Ensemble | Daniel Ching |
-| Ensemble | Alexa De Barr |
-| Ensemble | Gabi Campo |
 | Ensemble | Gino Cosculluela |
 | Ensemble | Jarred Manista |
-| Ensemble | Jennifer Gruener |
-| Ensemble | Kevin Zambrano |
 | Ensemble | Armando Eleazar |
-| Ensemble | Madison Vomastek |
-| Ensemble | Marc Crousillat |
-| Ensemble | Marlon Feliz |
 | Ensemble | Michael Seltzer |
-| Ensemble | Michaela Marfori |
-| Ensemble | Michelle Mercedes |
-| Ensemble | Ricky Ubeda |
-| Ensemble | Roman Cruz |
-| Ensemble | Satori Folkes Stone |
-| Ensemble | Sheldon True |
 | Estella | Marlon Feliz |
 | Francisca | Marissa Brown |
 | Gee-Tar | Gus Reed |

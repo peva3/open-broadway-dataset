@@ -30,44 +30,9 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Ensemble/Other Roles"
-      performer: "Alice Rietveld"
-      person_id: "3443"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Angela Robinson"
-      person_id: "4986"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Sue"
       performer: "Beth Fowler"
       person_id: "10295"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Caitlin Carter"
-      person_id: "13971"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Darren Ritchie"
-      person_id: "21333"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Larry Hastings"
-      performer: "David Brummel"
-      person_id: "21567"
       billing: null
       start: null
       end: null
@@ -79,23 +44,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Dancer"
-      performer: "Emily Hsu"
-      person_id: "30721"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ella Peterson"
       performer: "Faith Prince"
       person_id: "33387"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dancer"
-      performer: "Greg Reuter"
-      person_id: "41902"
       billing: null
       start: null
       end: null
@@ -114,51 +65,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Telephone Girl"
-      performer: "Joan Hess"
-      person_id: "55928"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Joanne Baum"
-      person_id: "56112"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Other Man"
-      performer: "Josh Rhodes"
-      person_id: "60323"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Carl"
-      performer: "Julio Agustin"
-      person_id: "61312"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Performer"
       performer: "Kelly Sullivan"
       person_id: "63110"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ludwig Smiley"
-      performer: "Lawrence Clayton"
-      person_id: "65270"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Linda Romoff"
-      person_id: "67816"
       billing: null
       start: null
       end: null
@@ -187,13 +96,6 @@ people:
     - character: "Ensemble"
       performer: "Roy Harcourt"
       person_id: "96545"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Shane Kirkpatrick"
-      person_id: "99474"
       billing: null
       start: null
       end: null
@@ -1201,10 +1103,7 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Blake Barton; Ensemble | Darren Ritchie |
 | Bridgette; Dancer; Ensemble; Mrs. Mallet; Mrs. Simms; Telephone Girl | Joan Hess |
-| Carl | Julio Agustin |
 | Carl; Ensemble | Julio Agustin |
-| Dancer | Emily Hsu |
-| Dancer | Greg Reuter |
 | Dancer; Ensemble; Joey; TV Announcer | Shane Kirkpatrick |
 | Dancer; Ensemble; Louie; Man from Corvello Mob | Greg Reuter |
 | Dancer; Ensemble; Olga; Telephone Girl | Caitlin Carter |
@@ -1214,14 +1113,7 @@ No pre-Broadway engagement recorded.
 | Dr. Joe Kitchell, DDS | Martin Moran |
 | Dr. Kitchell | Martin Moran |
 | Ella Peterson | Faith Prince |
-| Ensemble | Caitlin Carter |
-| Ensemble | Darren Ritchie |
 | Ensemble | Roy Harcourt |
-| Ensemble/Other Roles | Alice Rietveld |
-| Ensemble/Other Roles | Angela Robinson |
-| Ensemble/Other Roles | Joanne Baum |
-| Ensemble/Other Roles | Linda Romoff |
-| Ensemble/Other Roles | Shane Kirkpatrick |
 | Ensemble; Gwynne | Angela Robinson |
 | Ensemble; Larry Hastings; Man from Corvello Mob | David Brummel |
 | Ensemble; Ludwig Smiley; Paul Arnold | Lawrence Clayton |
@@ -1233,16 +1125,12 @@ No pre-Broadway engagement recorded.
 | Inspector Barnes | Robert Ari |
 | Jeff Moss | Marc Kudisch |
 | Jeffrey Moss | Marc Kudisch |
-| Larry Hastings | David Brummel |
-| Ludwig Smiley | Lawrence Clayton |
-| Other Man | Josh Rhodes |
 | Performer | Stacey Harris |
 | Performer | James Hadley |
 | Performer | Kelly Sullivan |
 | Performer | Marc Oka |
 | Sandor | David Garrison |
 | Sue | Beth Fowler |
-| Telephone Girl | Joan Hess |
 
 Roles are alphabetical; the source does not preserve billing order.
 

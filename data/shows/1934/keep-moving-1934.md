@@ -44,20 +44,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "\"Lovely, Lovely Day\" Performer"
-      performer: "Billy Taylor"
-      person_id: "11623"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Lady of the Dancing Ensemble"
-      performer: "Carol Pillard"
-      person_id: "14801"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "\"Before the Curtain\" Performer"
       performer: "Charles Becker"
       person_id: "15963"
@@ -65,30 +51,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Girl in Waiting (But What For)"
-      performer: "Charlotte Lorraine"
-      person_id: "17343"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Dancer"
       performer: "Cliff Crane"
       person_id: "19026"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Barker"
-      performer: "Clyde Hagar"
-      person_id: "19213"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "\"Come to the Aid of the Party\" Peformer"
-      performer: "Dan Carthay"
-      person_id: "20613"
       billing: null
       start: null
       end: null
@@ -114,27 +79,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Lady of the Dancing Ensemble"
-      performer: "Florence Hayes"
-      person_id: "34073"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "\"When Knighthood Flowered\" Performer"
-      performer: "Freddie Retter"
-      person_id: "36760"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "\"Cartoonist's Dream\" Performer"
-      performer: "Fritz Tarabula"
-      person_id: "37215"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Performer"
       performer: "George H Shelton"
       person_id: "38847"
@@ -145,48 +89,6 @@ people:
     - character: "The Metropolitan Octette"
       performer: "George W Meyer"
       person_id: "39559"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "\"A Bit of Optimism\" Performer"
-      performer: "Harriet Hutchins"
-      person_id: "43553"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Lady of the Dancing Ensemble"
-      performer: "Hazel Hayes"
-      person_id: "44766"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "The Other Four, and Two More"
-      performer: "Helen Hampton"
-      person_id: "45251"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Lady of the Dancing Ensemble"
-      performer: "Jerry Rogers"
-      person_id: "55012"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "\"Hotcha Chiquita\" Performer"
-      performer: "Joan Abbott"
-      person_id: "55807"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "\"Before the Curtain\" Performer"
-      performer: "John Adair"
-      person_id: "56736"
       billing: null
       start: null
       end: null
@@ -219,27 +121,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Girl with Wedding Cake"
-      performer: "Kay Picture"
-      person_id: "62875"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Lady of the Dancing Ensemble"
-      performer: "Mary Dailey"
-      person_id: "75692"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "\"Hotcha Chiquita\" Assistant"
-      performer: "Meta Carlyle"
-      person_id: "78344"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "\"The Candy Store\" Performer"
       performer: "Michael Balluch"
       person_id: "78442"
@@ -254,13 +135,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Terpsichorines"
-      performer: "Nayan Pearce"
-      person_id: "83995"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "The Metropolitan Octette"
       performer: "Petrea Murray"
       person_id: "89506"
@@ -268,72 +142,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "\"Midtown\" Performer"
-      performer: "Sally Gooding"
-      person_id: "97924"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "\"Cartoonist's Dream\" Performer"
-      performer: "Singers' Midgets"
-      person_id: "100334"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Hula Dancer"
       performer: "Sonia Kasten"
       person_id: "100527"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "\"Command to Love\" Dancer"
-      performer: "The Delmar Twins"
-      person_id: "103732"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Tom Howard"
-      person_id: "105447"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "The Other Four, and Two More"
-      performer: "Viola Paulson"
-      person_id: "107592"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Girl in Waiting (But What For)"
-      performer: "Virginia Case"
-      person_id: "107826"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Bystander"
-      performer: "William Redford"
-      person_id: "111369"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "\"Before the Curtain\" Performer"
-      performer: "Woods Miller"
-      person_id: "112109"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Girl in Waiting (But What For)"
-      performer: "Yvonne Harte"
-      person_id: "112416"
       billing: null
       start: null
       end: null
@@ -755,64 +566,39 @@ No pre-Broadway engagement recorded.
 | "(Wake Up.) Sleepy Moon" Performer; "Hotcha Chiquita" Assistant; "Isn't It a Funny Thing" Performer; "Midtown" Dancer; Girl with Wedding Cake | Kay Picture |
 | "(Wake Up.) Sleepy Moon" Performer; "Hotcha Chiquita" Performer; "Mother Eve" Performer | Joan Abbott |
 | "(Wake Up.) Sleepy Moon" Performer; "Isn't It a Funny Thing" Performer; "Lovely, Lovely Day" Performer; "Street Scene" Performer; Manhattan Knights | Billy Taylor |
-| "A Bit of Optimism" Performer | Harriet Hutchins |
 | "A Bit of Optimism" Performer; "The Torch Singer" Performer; Chicago; Gertrude Stein | Harriet Hutchins |
-| "Before the Curtain" Performer | Woods Miller |
 | "Before the Curtain" Performer | Charles Becker |
-| "Before the Curtain" Performer | John Adair |
 | "Before the Curtain" Performer; "Cartoonist's Dream" Performer; "Interlude" Performer; "Street Scene" Performer; Manhattan Knights | John Adair |
 | "Broadway Episode" Performer; "Two Strangers" Performer; Barker | Clyde Hagar |
-| "Cartoonist's Dream" Performer | Singers' Midgets |
-| "Cartoonist's Dream" Performer | Fritz Tarabula |
 | "Cartoonist's Dream" Performer | Karl Florian |
 | "Cartoonist's Dream" Performer; "Hotcha Chiquita" Assistant; Cocktail Orchestra; The Metropolitan Octette | Singers' Midgets |
 | "Cartoonist's Dream" Performer; "Street Scene" Performer; "Two Strangers" Performer; "When Knighthood Flowered" Performer; Bystander; Golf Scientist | William Redford |
 | "Cartoonist's Dream" Performer; "When Knighthood Flowered" Performer | Fritz Tarabula |
-| "Come to the Aid of the Party" Peformer | Dan Carthay |
 | "Come to the Aid of the Party" Peformer; "Matrimonial Interlude" Performer; "Midtown" Dancer; "When Knighthood Flowered" Performer; Terpsichorines | Nayan Pearce |
 | "Come to the Aid of the Party" Peformer; "Midtown" Dancer; Terpsichorines | Dan Carthay |
-| "Command to Love" Dancer | The Delmar Twins |
 | "Command to Love" Dancer | Nita |
 | "Command to Love" Dancer; "Hotcha Chiquita" Assistant; "Lovely, Lovely Day" Performer; "Midtown" Dancer; Lights and Shadows | Meta Carlyle |
 | "Command to Love" Dancer; "Hotcha Chiquita" Assistant; "Midtown" Dancer; Performer; Two Other People | The Delmar Twins |
-| "Hotcha Chiquita" Assistant | Meta Carlyle |
-| "Hotcha Chiquita" Performer | Joan Abbott |
-| "Lovely, Lovely Day" Performer | Billy Taylor |
 | "Matrimonial Interlude" Performer | Ernest Lambart |
 | "Matrimonial Interlude" Performer; Jeeves | Ernest Lambert |
-| "Midtown" Performer | Sally Gooding |
 | "Midtown" Performer; "Superstition" Performer | Sally Gooding |
 | "The Candy Store" Performer | Fini Balluch |
 | "The Candy Store" Performer | Michael Balluch |
 | "The Candy Store" Performer; "When Knighthood Flowered" Performer | Freddie Retter |
 | "The Candy Store" Performer; "When Knighthood Flowered" Performer; Bystander | Tom Howard |
-| "When Knighthood Flowered" Performer | Freddie Retter |
-| Barker | Clyde Hagar |
-| Bystander | William Redford |
 | Dancer | Cliff Crane |
-| Girl in Waiting (But What For) | Virginia Case |
-| Girl in Waiting (But What For) | Yvonne Harte |
-| Girl in Waiting (But What For) | Charlotte Lorraine |
 | Girl in Waiting (But What For); Lady of the Dancing Ensemble | Virginia Case |
 | Girl in Waiting (But What For); Lady of the Dancing Ensemble | Yvonne Harte |
 | Girl in Waiting (But What For); Lady of the Dancing Ensemble | Carol Pillard |
 | Girl in Waiting (But What For); Lady of the Dancing Ensemble | Charlotte Lorraine |
-| Girl with Wedding Cake | Kay Picture |
 | Hula Dancer | Sonia Kasten |
-| Lady of the Dancing Ensemble | Carol Pillard |
-| Lady of the Dancing Ensemble | Florence Hayes |
-| Lady of the Dancing Ensemble | Hazel Hayes |
-| Lady of the Dancing Ensemble | Jerry Rogers |
-| Lady of the Dancing Ensemble | Mary Dailey |
 | Lady of the Dancing Ensemble; The Other Four, And Two More | Viola Paulson |
 | Lady of the Dancing Ensemble; The Other Four, and Two More | Florence Hayes |
 | Lady of the Dancing Ensemble; The Other Four, and Two More | Hazel Hayes |
 | Lady of the Dancing Ensemble; The Other Four, and Two More | Helen Hampton |
 | Lady of the Dancing Ensemble; The Other Four, and Two More | Jerry Rogers |
 | Lady of the Dancing Ensemble; The Other Four, and Two More | Mary Dailey |
-| Performer | Tom Howard |
 | Performer | George H Shelton |
-| Terpsichorines | Nayan Pearce |
 | The Metropolitan Octette | Alexander Ancharoff |
 | The Metropolitan Octette | Elinor Walden |
 | The Metropolitan Octette | George W Meyer |
@@ -821,8 +607,6 @@ No pre-Broadway engagement recorded.
 | The Metropolitan Octette | Joy Sweet |
 | The Metropolitan Octette | Muriel Lake |
 | The Metropolitan Octette | Petrea Murray |
-| The Other Four, and Two More | Viola Paulson |
-| The Other Four, and Two More | Helen Hampton |
 
 Roles are alphabetical; the source does not preserve billing order.
 

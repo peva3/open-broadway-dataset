@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Mickey Mantle"
-      performer: "Bill Dawes"
-      person_id: "11099"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Babe Ruth"
       performer: "C J Wilson"
       person_id: "13770"
@@ -51,13 +44,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Derek Jeter"
-      performer: "Christopher Jackson"
-      person_id: "18098"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Jackson"
       performer: "Francois Battiste"
       person_id: "35138"
@@ -68,13 +54,6 @@ people:
     - character: "Lou Gehrig"
       performer: "John Wernke"
       person_id: "58815"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Billy Martin"
-      performer: "Keith Nobbs"
-      person_id: "63006"
       billing: null
       start: null
       end: null
@@ -534,15 +513,12 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Babe Ruth | C J Wilson |
 | Babe Ruth | CJ Wilson |
-| Billy Martin | Keith Nobbs |
 | Billy Martin/Mark | Keith Nobbs |
 | Bobby Sturges/Derek Jeter | Christopher Jackson |
 | Carmen Berra | Tracy Shayne |
-| Derek Jeter | Christopher Jackson |
 | Jackson | Francois Battiste |
 | Joe DiMaggio | Chris Henry Coffey |
 | Lou Gehrig | John Wernke |
-| Mickey Mantle | Bill Dawes |
 | Reggie Jackson/Elston Howard | Francois Battiste |
 | Thurman Munson/Mickey Mantle | Bill Dawes |
 | Yogi | Peter Scolari |

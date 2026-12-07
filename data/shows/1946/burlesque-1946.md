@@ -163,13 +163,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "A Bell Boy"
-      performer: "Norman Morgan"
-      person_id: "85459"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Sammy"
       performer: "Robert Weil"
       person_id: "94978"
@@ -448,7 +441,6 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| A Bell Boy | Norman Morgan |
 | A Bell Boy; A Fireman | Norman Morgan |
 | Blossom | Ruth Maitland |
 | Bonny | Fay McKenzie |

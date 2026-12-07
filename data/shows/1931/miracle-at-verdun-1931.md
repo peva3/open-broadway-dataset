@@ -65,30 +65,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Young Italian"
-      performer: "Ari Kutai"
-      person_id: "6514"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "General Lamarque"
-      performer: "Carlos Zizold"
-      person_id: "14543"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Smith"
       performer: "Caryl Gillin"
       person_id: "15219"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Lamparenne"
-      performer: "Claude Rains"
-      person_id: "18802"
       billing: null
       start: null
       end: null
@@ -100,13 +79,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Professor Dr. Steppach"
-      performer: "Con MacSunday"
-      person_id: "19411"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Fritzchen"
       performer: "David Gorcey"
       person_id: "21783"
@@ -114,23 +86,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Second Priest"
-      performer: "Douglas Garden"
-      person_id: "25669"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "First Villager"
       performer: "Edouard La Roche"
       person_id: "27602"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dr. Paetz"
-      performer: "Edward Arnold"
-      person_id: "27666"
       billing: null
       start: null
       end: null
@@ -149,65 +107,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Mazas"
-      performer: "George Magis"
-      person_id: "39080"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Mme. Duvernois"
-      performer: "Germaine Giroux"
-      person_id: "40069"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Young Japanese"
-      performer: "Hanaki Yoshiwara"
-      person_id: "43033"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Wittekind"
       performer: "Hans Hansen"
       person_id: "43103"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Frau Paetz"
-      performer: "Helene Salinger"
-      person_id: "45829"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Second Villager"
-      performer: "Hilda Case"
-      person_id: "46977"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Old Japanese"
-      performer: "J Kunihari"
-      person_id: "49580"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Lord Grathford"
-      performer: "J W Austin"
-      person_id: "49800"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Interrupter"
-      performer: "Jacob Bleifer"
-      person_id: "50864"
       billing: null
       start: null
       end: null
@@ -247,13 +149,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Premier Delcampe"
-      performer: "Jules Epailly"
-      person_id: "60852"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Representative of Poland"
       performer: "Lucien Girardin"
       person_id: "69799"
@@ -282,23 +177,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Brohl"
-      performer: "Max Willenz"
-      person_id: "77440"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Lehmann"
       performer: "Michael Rosenberg"
       person_id: "79125"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Mme. Vadinet"
-      performer: "Miriam Elias"
-      person_id: "80391"
       billing: null
       start: null
       end: null
@@ -331,30 +212,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Jackson"
-      performer: "Robert Middlemass"
-      person_id: "94541"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Old Italian"
-      performer: "Salvatore Zito"
-      person_id: "98022"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Miss Greeley"
       performer: "Shirley Gale"
       person_id: "99910"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Spaerlich"
-      performer: "Sidney Stavro"
-      person_id: "100181"
       billing: null
       start: null
       end: null
@@ -693,51 +553,36 @@ No pre-Broadway engagement recorded.
 | Andre Verron | Peter Wayne |
 | Baillard | Percy Woodley |
 | Bertolotti; Old Italian | Salvatore Zito |
-| Brohl | Max Willenz |
 | Brohl; General Von Gadenau | Max Willenz |
 | Cardinal Dupin; First Priest; Pastor | Juan De La Cruz |
 | Charrier; Mazas; Interrupter; Policeman | George Magis |
 | Chief Rabbi Dr. Sorgenreich; Spaerlich | Sidney Stavro |
 | Clarkson; Jackson | Robert Middlemass |
 | Dorothy | Valerie Cossart |
-| Dr. Paetz | Edward Arnold |
 | Dr. Paetz; Reich Chancellor Overtuesch | Edward Arnold |
 | Dubois | Ali Yousuff |
 | First Villager | Edouard La Roche |
 | First Villager | Edouard Laroche |
 | Frau Overtuesch; Frau Paetz | Helene Salinger |
-| Frau Paetz | Helene Salinger |
 | Frau Von Henkel | Joan Grahn |
 | French Officer | Alexander Danaroff |
 | Fritzchen | David Gorcey |
-| General Lamarque | Carlos Zizold |
 | General Lamarque; Lerat | Carlos Zizold |
 | German Officer | Francis Schaeger |
 | German Officer | Joseph Lazarovici |
 | Hessel | Alexander Ivo |
-| Interrupter | Jacob Bleifer |
-| Jackson | Robert Middlemass |
 | Jacques; Pillwein; French Officer; Radio Officer | John Hoyt |
 | Jeannette; Mme. Duvernois; Odette Lefevre | Germaine Giroux |
-| Lamparenne | Claude Rains |
 | Lamparenne; Heydner; Messenger | Claude Rains |
 | Leeds; Marshall; The Secretary | Thomas Braidon |
 | Lehmann | Michael Rosenberg |
-| Lord Grathford | J W Austin |
 | Lord Grathford; Sharpe | J W Austin |
 | Marshall | Thomas A Braidon |
-| Mazas | George Magis |
 | Miss Greeley | Shirley Gale |
-| Mme. Duvernois | Germaine Giroux |
 | Mme. Lerat; Mme. Vadinet | Miriam Elias |
-| Mme. Vadinet | Miriam Elias |
 | Mme. Verron | Marion Stephenson |
 | Morel | Clement Wilenchick |
-| Old Italian | Salvatore Zito |
-| Old Japanese | J Kunihari |
 | Pillwein | John Hoysradt |
-| Premier Delcampe | Jules Epailly |
-| Professor Dr. Steppach | Con MacSunday |
 | Professor Dr. Steppach; Von Henkel | Con MacSunday |
 | Remusat; Premier Delcampe | Jules Epailly |
 | Representative of Czecho-Slovakia | Mario Majeroni |
@@ -748,11 +593,8 @@ No pre-Broadway engagement recorded.
 | Roubeau | Akim Tamiroff |
 | Schmidt | Anthony Baker |
 | Schroeder | George Brant |
-| Second Priest | Douglas Garden |
-| Second Villager | Hilda Case |
 | Smith | Caryl Gillin |
 | Sonneborn | Walter Dressel |
-| Spaerlich | Sidney Stavro |
 | Superintendent General Palm; Second Priest | Douglas Garden |
 | Third Villager | Martin Cravath |
 | Trolliet; Vernier; First Villager | Edward La Roche |
@@ -763,8 +605,6 @@ No pre-Broadway engagement recorded.
 | Weber; Interrupter | Jacob Bleifer |
 | Wittekind | Hans Hansen |
 | Yoshitomo; Old Japanese | J Kunihari |
-| Young Italian | Ari Kutai |
-| Young Japanese | Hanaki Yoshiwara |
 
 Roles are alphabetical; the source does not preserve billing order.
 

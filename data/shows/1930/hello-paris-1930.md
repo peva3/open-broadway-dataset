@@ -38,13 +38,6 @@ people:
       end: null
       note: null
     - character: "Ensemble"
-      performer: "Alicia Parnahay"
-      person_id: "3537"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
       performer: "Carl Taylor"
       person_id: "14398"
       billing: null
@@ -68,13 +61,6 @@ people:
     - character: "Clark McGurley"
       performer: "Charles Columbus"
       person_id: "16103"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "A Devoted Husband"
-      performer: "Charles Garland"
-      person_id: "16334"
       billing: null
       start: null
       end: null
@@ -171,13 +157,6 @@ people:
       end: null
       note: null
     - character: "Ensemble"
-      performer: "Freddie Packard"
-      person_id: "36759"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
       performer: "George McLean"
       person_id: "39119"
       billing: null
@@ -226,34 +205,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble"
-      performer: "Harry Sanger"
-      person_id: "44371"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Helen Thompson"
-      person_id: "45641"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Miss Clark"
-      performer: "Iris Hald"
-      person_id: "48611"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "A Tourist"
-      performer: "J Clifford Rice"
-      person_id: "49332"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ross Peters"
       performer: "Jack Good"
       person_id: "50277"
@@ -275,20 +226,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Deck Steward"
-      performer: "Jester Hairston"
-      person_id: "55319"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Jimmy Ardell"
-      person_id: "55637"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble"
       performer: "Joe Kaye"
       person_id: "56360"
@@ -299,13 +236,6 @@ people:
     - character: "Ensemble"
       performer: "Larri Lorear"
       person_id: "64630"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Specialty"
-      performer: "Lois Deppe"
-      person_id: "68312"
       billing: null
       start: null
       end: null
@@ -436,13 +366,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Major Domo"
-      performer: "Roy Peck"
-      person_id: "96599"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble"
       performer: "S E Bell"
       person_id: "97599"
@@ -509,13 +432,6 @@ people:
     - character: "Deck Steward; Ensemble"
       performer: "Jester Hairston"
       person_id: "55319"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Freddie Packard"
-      person_id: "36759"
       billing: null
       start: null
       end: null
@@ -820,10 +736,8 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| A Devoted Husband | Charles Garland |
 | A Devoted Husband; Clearwater Band Drummer; Ensemble; The Chemist | Charles Garland |
 | A Passenger; Ensemble | Helen Thompson |
-| A Tourist | J Clifford Rice |
 | Anita | Olga Markoff |
 | Another Passenger; Ensemble | Jimmy Ardell |
 | Aunt Minnie | Stella Mayhew |
@@ -831,7 +745,6 @@ No pre-Broadway engagement recorded.
 | Captain S.S. Ile de France; Major Domo; Wheel Wilson | Roy Peck |
 | Captain; Specialty | Lois Deppe |
 | Clark McGurley | Charles Columbus |
-| Deck Steward | Jester Hairston |
 | Deck Steward; Ensemble | Jester Hairston |
 | Ed Eggars | Nat C Haines |
 | Ensemble | Snippy Mason |
@@ -852,19 +765,14 @@ No pre-Broadway engagement recorded.
 | Ensemble | Ethel Thorsen |
 | Ensemble | F Barclay Trigg |
 | Ensemble | Frances Lopez |
-| Ensemble | Alicia Parnahay |
-| Ensemble | Freddie Packard |
 | Ensemble | George McLean |
 | Ensemble | George Oliver |
 | Ensemble | Gladys Granzow |
 | Ensemble | Halle Howard |
 | Ensemble | Hamilton McLean |
 | Ensemble | Harold Thompson |
-| Ensemble | Harry Sanger |
-| Ensemble | Helen Thompson |
 | Ensemble | Jackie Paige |
 | Ensemble | Jean McGee |
-| Ensemble | Jimmy Ardell |
 | Ensemble | Joe Kaye |
 | Ensemble | Larri Lorear |
 | Ensemble | Lucille LaMar |
@@ -885,23 +793,19 @@ No pre-Broadway engagement recorded.
 | Lady Wolvertress | Claire Hooper |
 | Lem Putt; Pike Peters | Charles "Chic" Sale |
 | Lulu | Riva Reyes |
-| Major Domo | Roy Peck |
 | Marquis De Coudray | Maurice Lapue |
 | Miss Banker; Ensemble | Alicia Parnahay |
-| Miss Clark | Iris Hald |
 | Miss Clark; Ensemble; The Devoted Husband's Very Sick Wife | Iris Hald |
 | Mons. Ville | Ray Honheimer |
 | Newsboy | Don Morrell |
 | Opal Peters | Polly Walker |
 | Pike Peters | "Chic" Charles Sale |
 | Ross Peters | Jack Good |
-| Specialty | Lois Deppe |
 | The Donation Collector | Marie Starner |
 | The Lover | Neville Goddard |
 | The Wife | Amerique |
 | The Wife | Mlle. Amerique |
 | Tony | Louis La Granna |
-| Unnamed role | Freddie Packard |
 | Unnamed role | Glen Dale |
 | Unnamed role | Eileen Dougal |
 

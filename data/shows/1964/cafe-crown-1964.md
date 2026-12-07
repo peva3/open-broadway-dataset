@@ -37,20 +37,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Singer"
-      performer: "Ann Marisse"
-      person_id: "5351"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Singer"
-      performer: "Betty Aberlin"
-      person_id: "10449"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Dancer"
       performer: "Betty Rosebrock"
       person_id: "10792"
@@ -96,13 +82,6 @@ people:
     - character: "Burton"
       performer: "Edwin Bruce"
       person_id: "28443"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Singer"
-      performer: "Fay Reed"
-      person_id: "33526"
       billing: null
       start: null
       end: null
@@ -156,23 +135,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Passerby"
-      performer: "Ken Richards"
-      person_id: "63222"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Max the Beggar"
       performer: "Leo Bloom"
       person_id: "66039"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Singer"
-      performer: "Ludmilla Tchor"
-      person_id: "70081"
       billing: null
       start: null
       end: null
@@ -275,13 +240,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "3rd Woman"
-      performer: "Stephanie Winters"
-      person_id: "101180"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Mr. Morris"
       performer: "Ted Thurston"
       person_id: "103295"
@@ -306,13 +264,6 @@ people:
     - character: "David Cole"
       performer: "Tommy Rall"
       person_id: "105762"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Kaplan"
-      performer: "Val Avery"
-      person_id: "106522"
       billing: null
       start: null
       end: null
@@ -710,7 +661,6 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | 1st Woman; Singer | Shirley Leinwand |
 | 2nd Woman; Singer | Fay Reed |
-| 3rd Woman | Stephanie Winters |
 | 3rd Woman; Singer | Stephanie Winters |
 | Beck | Roy Stuart |
 | Bloom | Joe Ross |
@@ -735,7 +685,6 @@ No pre-Broadway engagement recorded.
 | Hymie | Sam Levene |
 | Hymie the Busboy | Sam Levene |
 | Ida Polan | Renee Orin |
-| Kaplan | Val Avery |
 | Kaplan; Petty Officer | Val Avery |
 | Lipsky | Michael Vale |
 | Max the Beggar | Leo Bloom |
@@ -749,18 +698,13 @@ No pre-Broadway engagement recorded.
 | Mrs. Perlman | Francine Beers |
 | Nathan the Waiter | Norman Shelly |
 | Norma Roberts | Monte Amundsen |
-| Passerby | Ken Richards |
 | Passerby; Singer | Ken Richards |
 | Rubin | Robert Penn |
 | Samuel Cole | Theodore Bikel |
 | Sarah; Singer | Betty Aberlin |
 | Ship's Captain | John Anania |
-| Singer | Betty Aberlin |
 | Singer | Bonnie Brody |
-| Singer | Fay Reed |
-| Singer | Ann Marisse |
 | Singer | John Wheeler |
-| Singer | Ludmilla Tchor |
 | Singer | Marilyn Murphy |
 
 Roles are alphabetical; the source does not preserve billing order.

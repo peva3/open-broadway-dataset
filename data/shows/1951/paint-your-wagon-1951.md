@@ -65,13 +65,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Sam"
-      performer: "Delbert Anderson"
-      person_id: "22834"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Dancer"
       performer: "Dick Price"
       person_id: "23512"
@@ -121,30 +114,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Yvonne Sorel"
-      performer: "Gemze de Lappe"
-      person_id: "37882"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Singer"
       performer: "Gino Baldi"
       person_id: "40639"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Elsie"
-      performer: "Gisella Svetlik"
-      person_id: "40676"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Reuben Sloane"
-      performer: "Gordon Dilworth"
-      person_id: "41266"
       billing: null
       start: null
       end: null
@@ -187,13 +159,6 @@ people:
     - character: "Pete Billings"
       performer: "James Mitchell"
       person_id: "51925"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Rocky"
-      performer: "James Tarbutton"
-      person_id: "52212"
       billing: null
       start: null
       end: null
@@ -310,13 +275,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Suzanne Duval"
-      performer: "Mary Burr"
-      person_id: "75637"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Dancer"
       performer: "Mavis Ray"
       person_id: "77282"
@@ -334,13 +292,6 @@ people:
     - character: "Jennifer Rumson"
       performer: "Nola Fairbanks"
       person_id: "85133"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Joe"
-      performer: "Norman Weise"
-      person_id: "85518"
       billing: null
       start: null
       end: null
@@ -418,13 +369,6 @@ people:
     - character: "Dancer"
       performer: "Tamara Chapman"
       person_id: "102978"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Singer"
-      performer: "Ted Thurston"
-      person_id: "103295"
       billing: null
       start: null
       end: null
@@ -1077,28 +1021,22 @@ No pre-Broadway engagement recorded.
 | Dutchie | Jack Sheehan |
 | Edgar Crocker | Richard Aherne |
 | Elizabeth Woodling | Marijane Maricle |
-| Elsie | Gisella Svetlik |
 | Jacob Woodling | Josh Wheeler |
 | Jake Whippany | Robert Penn |
 | Jasper; Singer | Ted Thurston |
 | Jennifer Rumson | Nola Fairbanks |
 | Jennifer Rumson | Olga San Juan |
-| Joe | Norman Weise |
 | Joe; Singer | Norman Weise |
 | Julio Valveras | Tony Bavaar |
 | Lee Zen | Stephen Cheng |
 | Mike Mooney | John Randolph |
 | Pete Billings | James Mitchell |
 | Raymond Janney; Reuben Sloane | Gordon Dilworth |
-| Reuben Sloane | Gordon Dilworth |
-| Rocky | James Tarbutton |
 | Salem Trumbull | Ralph Bunker |
-| Sam | Delbert Anderson |
 | Sam; Singer | Delbert Anderson |
 | Sandy Twist | Jared Reed |
 | Sarah Woodling | Jan Sherwood |
 | Sing Yuy | Tom Ai |
-| Singer | Ted Thurston |
 | Singer | "ii" David Thomas |
 | Singer | Edgar Thompson |
 | Singer | Edward Becker |
@@ -1113,13 +1051,11 @@ No pre-Broadway engagement recorded.
 | Singer | Newton Sullivan |
 | Singer | Robert Flavelle |
 | Steve Bullnack | Rufus Smith |
-| Suzanne Duval | Mary Burr |
 | Unnamed role | Burl Ives |
 | Unnamed role | Ann Crowley |
 | Unnamed role | Eddie Dowling |
 | Walt | Bert Matthews |
 | Yvonne Sorel | Gemze De+Lappe |
-| Yvonne Sorel | Gemze de Lappe |
 
 Roles are alphabetical; the source does not preserve billing order.
 

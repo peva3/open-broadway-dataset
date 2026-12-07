@@ -86,13 +86,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "St. Eustace"
-      performer: "Charles Colman"
-      person_id: "16102"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "St. Stephen"
       performer: "Clyde Turner"
       person_id: "19227"
@@ -142,13 +135,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "St. Jan"
-      performer: "George Goodman"
-      person_id: "38794"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Male Saint"
       performer: "George Royston"
       person_id: "39337"
@@ -187,13 +173,6 @@ people:
     - character: "Male Saint"
       performer: "Hugh L Hurd"
       person_id: "47692"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "St. Electra"
-      performer: "Ida Johnson"
-      person_id: "48035"
       billing: null
       start: null
       end: null
@@ -299,13 +278,6 @@ people:
     - character: "St. Chavez"
       performer: "Rawn Spearman"
       person_id: "91458"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Male Saint"
-      performer: "Rayfield du Bard"
-      person_id: "91658"
       billing: null
       start: null
       end: null
@@ -602,17 +574,13 @@ No pre-Broadway engagement recorded.
 | Male Saint | Kelsey Pharr |
 | Male Saint | Nat Wright |
 | Male Saint | Ned Wright |
-| Male Saint | Rayfield du Bard |
 | Male Saint; St. Eustace | Charles Colman |
 | Male Saint; St. Jan | George Goodman |
 | Male Saint; St. Vincent | Rayfield du Bard |
 | St. Cecelia | Leontyne Price |
 | St. Chavez | Dawn Spearman |
 | St. Chavez | Rawn Spearman |
-| St. Electra | Ida Johnson |
-| St. Eustace | Charles Colman |
 | St. Ignatius | Edward Matthews |
-| St. Jan | George Goodman |
 | St. Plan | Calvin Dash |
 | St. Sara | Doris Mayes |
 | St. Settlement | Martha Flowers |

@@ -72,30 +72,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Uday"
-      performer: "Hrach Titizian"
-      person_id: "47586"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Leper"
-      performer: "Necar Zadegan"
-      person_id: "84026"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Tiger"
       performer: "Robin Williams"
       person_id: "95194"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Hadia"
-      performer: "Sheila Vand"
-      person_id: "99658"
       billing: null
       start: null
       end: null
@@ -864,19 +843,16 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Arabic Vocals; Iraqi Woman; Leper | Necar Zadegan |
-| Hadia | Sheila Vand |
 | Hadia; Iraqi Teenager | Sheila Vand |
 | Iraqi Man; Uday | Hrach Titizian |
 | Kev | Brad Fleischer |
 | Leper | Hend Ayoub |
-| Leper | Necar Zadegan |
 | Musa | Daoud Heidami |
 | Musa | Arian Moayed |
 | Tiger | Robin Williams |
 | Tiger | Sherman Howard |
 | Tom | Corey Brill |
 | Tom | Glenn Davis |
-| Uday | Hrach Titizian |
 
 Roles are alphabetical; the source does not preserve billing order.
 

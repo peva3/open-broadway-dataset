@@ -30,27 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Performer"
-      performer: "Cush Jumbo"
-      person_id: "20152"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Hugh Jackman"
-      person_id: "47684"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Laura Donnelly"
-      person_id: "64890"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "The Man"
       performer: "Hugh Jackman"
       person_id: "47684"
@@ -489,9 +468,6 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| Performer | Cush Jumbo |
-| Performer | Hugh Jackman |
-| Performer | Laura Donnelly |
 | The Man | Hugh Jackman |
 | The Other Woman | Laura Donnelly |
 | The Woman | Cush Jumbo |

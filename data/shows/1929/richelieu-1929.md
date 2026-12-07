@@ -72,13 +72,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "First Secretary of State"
-      performer: "Edwin Cushman"
-      person_id: "28462"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Chevalier De Mauprat"
       performer: "Ernest Rowan"
       person_id: "31572"
@@ -89,13 +82,6 @@ people:
     - character: "Third Secretary of State"
       performer: "Franklin Salisbury"
       person_id: "36197"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Second Secretary of State"
-      performer: "Gage Bennett"
-      person_id: "37495"
       billing: null
       start: null
       end: null
@@ -321,7 +307,6 @@ No pre-Broadway engagement recorded.
 | Duran | Robert C Schnitzer |
 | First Gamester | Clark Hundley |
 | First Guard | Stephen Irving |
-| First Secretary of State | Edwin Cushman |
 | First Secretary of State; One of the Twenty | Edwin Cushman |
 | Francois | Charles McCarthy |
 | Gaston | Louis Polan |
@@ -331,7 +316,6 @@ No pre-Broadway engagement recorded.
 | Louis XIII | Dallas Anderson |
 | Marion De Lorme | Caroline Meade |
 | Second Guard | Harold Williams |
-| Second Secretary of State | Gage Bennett |
 | Sieur De Beringhen | Gordon Hart |
 | Third Secretary of State | Franklin Salisbury |
 

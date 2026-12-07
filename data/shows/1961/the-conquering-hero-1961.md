@@ -65,20 +65,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Effie"
-      performer: "Brina Dexter"
-      person_id: "13006"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Singer"
-      performer: "Burt Bier"
-      person_id: "13539"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Singer"
       performer: "Charles Rule"
       person_id: "16922"
@@ -103,13 +89,6 @@ people:
     - character: "Dancer"
       performer: "Dick Korthaze"
       person_id: "23489"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Conductor"
-      performer: "Don Morgan"
-      person_id: "24048"
       billing: null
       start: null
       end: null
@@ -177,13 +156,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "The Enemy Captain"
-      performer: "John Aristides"
-      person_id: "56786"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Forrest Noble"
       performer: "John McMartin"
       person_id: "58130"
@@ -212,13 +184,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Doorman"
-      performer: "Lee Barry"
-      person_id: "65559"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Sgt. Murdock"
       performer: "Lionel Stander"
       person_id: "67936"
@@ -236,13 +201,6 @@ people:
     - character: "Singer"
       performer: "Marianne Gale"
       person_id: "73281"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Singer"
-      performer: "Marilyn Stark"
-      person_id: "73881"
       billing: null
       start: null
       end: null
@@ -303,13 +261,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Doc Johnson"
-      performer: "T J Halligan"
-      person_id: "102798"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Woodrow Truesmith"
       performer: "Tom Poston"
       person_id: "105568"
@@ -334,13 +285,6 @@ people:
     - character: "Dancer"
       performer: "William Guske"
       person_id: "110720"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Judge Callan"
-      performer: "William LeMassena"
-      person_id: "111054"
       billing: null
       start: null
       end: null
@@ -740,7 +684,6 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | A General; Doc Johnson | T J Halligan |
 | Bartender | Samye Van |
-| Conductor | Don Morgan |
 | Conductor; Singer | Don Morgan |
 | Cpl. Ganz | Bill McDonald |
 | Dancer | Betty Hyatt Linton |
@@ -760,15 +703,11 @@ No pre-Broadway engagement recorded.
 | Dancer | Betty Linton |
 | Dancer; The Enemy Captain | John Aristides |
 | Dancer; Waiter | Eric Kristen |
-| Doc Johnson | T J Halligan |
-| Doorman | Lee Barry |
 | Doorman; Singer | Lee Barry |
-| Effie | Brina Dexter |
 | Effie; Singer | Brina Dexter |
 | Forrest Noble | John McMartin |
 | Gene | Kenneth Kealey |
 | Gene | Kenny Kealy |
-| Judge Callan | William LeMassena |
 | Judge Callan; Nightclub Manager | William LeMassena |
 | Libby Callan | Kay Brown |
 | Master of Ceremonies | Bob Kaliban |
@@ -785,17 +724,14 @@ No pre-Broadway engagement recorded.
 | Ronnie | Richard Buckley |
 | Sgt. Murdock | Lionel Stander |
 | Singer | Tony Craig |
-| Singer | Burt Bier |
 | Singer | Charles Rule |
 | Singer | Charlotte Frazier |
 | Singer | Edgar A Mastin |
 | Singer | Georgia Creighton |
 | Singer | Marianne Gale |
-| Singer | Marilyn Stark |
 | Singer | Shirley Chester |
 | Singer | Ed Mastin |
 | Sue Anne Barnes | Jane Mason |
-| The Enemy Captain | John Aristides |
 | Woodrow Truesmith | Tom Poston |
 
 Roles are alphabetical; the source does not preserve billing order.

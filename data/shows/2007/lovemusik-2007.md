@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Brecht's Woman"
-      performer: "Ann Morrison"
-      person_id: "5369"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Bertolt Brecht"
       performer: "David Pittu"
       person_id: "22143"
@@ -54,27 +47,6 @@ people:
     - character: "Performer"
       performer: "Edwin Cahill"
       person_id: "28451"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Handyman"
-      performer: "Erik Liberman"
-      person_id: "31345"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Allen Lake"
-      performer: "Graham Rowat"
-      person_id: "41786"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Magistrate/Judge"
-      performer: "Herndon Lackey"
-      person_id: "46885"
       billing: null
       start: null
       end: null
@@ -103,13 +75,6 @@ people:
     - character: "Kurt Weill"
       performer: "Michael Cerveris"
       person_id: "78530"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Auditioner"
-      performer: "Rachel Ulanet"
-      person_id: "90883"
       billing: null
       start: null
       end: null
@@ -1211,19 +1176,14 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| Allen Lake | Graham Rowat |
-| Auditioner | Rachel Ulanet |
 | Auditioner; Brecht's Woman; Court Secretary | Rachel Ulanet |
 | Auditioner; Magistrate/Judge | Herndon Lackey |
 | Bertolt Brecht | David Pittu |
-| Brecht's Woman | Ann Morrison |
 | Brecht's Woman; Photographer | Ann Morrison |
 | George Davis | John Scherer |
-| Handyman | Erik Liberman |
 | Handyman; Interviewer | Erik Liberman |
 | Kurt Weill | Michael Cerveris |
 | Lotte Lenya | Donna Murphy |
-| Magistrate/Judge | Herndon Lackey |
 | Otto; Allen Lake | Graham Rowat |
 | Performer | Edwin Cahill |
 | Performer | Jessica Wright |

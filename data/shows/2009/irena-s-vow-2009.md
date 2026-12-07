@@ -72,27 +72,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Mayor of Jerusalem"
-      performer: "Peter Reznikoff"
-      person_id: "89398"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Rokita's Secretary"
-      performer: "Sandi Carroll"
-      person_id: "98450"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Polish Worker"
-      performer: "Scott Klavan"
-      person_id: "99006"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Schultz"
       performer: "Steven Hauck"
       person_id: "101658"
@@ -651,12 +630,9 @@ No pre-Broadway engagement recorded.
 | Irena Gut Opdyke | Tovah Feldshuh |
 | Lazar Hallar | Gene Silvers |
 | Major Rugemer | Thomas Ryan |
-| Mayor of Jerusalem | Peter Reznikoff |
 | Mayor of Jerusalem; SS Officer | Peter Reznikoff |
 | Polish Worker | Kevin O'Donnell |
-| Polish Worker | Scott Klavan |
 | Polish Worker; The Visitor | Scott Klavan |
-| Rokita's Secretary | Sandi Carroll |
 | Schultz | Steven Hauck |
 | Schultz | Paul O'Brien |
 | Sturmbannführer Rokita | John Stanisci |

@@ -94,20 +94,6 @@ people:
       end: null
       note: null
     - character: "The Company of The Ballet Lermontov"
-      performer: "Daniel Wright"
-      person_id: "21097"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Jean-Louis"
-      performer: "Don Bellamy"
-      person_id: "23909"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "The Company of The Ballet Lermontov"
       performer: "Geralyn Del Corso"
       person_id: "40023"
       billing: null
@@ -131,20 +117,6 @@ people:
     - character: "The Company of The Ballet Lermontov"
       performer: "James Weatherstone"
       person_id: "52282"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "The Company of The Ballet Lermontov"
-      performer: "Jamie Chandler Torns"
-      person_id: "52339"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "The Company of The Ballet Lermontov"
-      performer: "Jeff Lander"
-      person_id: "54194"
       billing: null
       start: null
       end: null
@@ -191,23 +163,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "The Company of The Ballet Lermontov"
-      performer: "Laurie Gamache"
-      person_id: "65186"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Irina Boronskaya"
       performer: "Leslie Browne"
       person_id: "66660"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "The Company of The Ballet Lermontov"
-      performer: "Lydia Gaston"
-      person_id: "70295"
       billing: null
       start: null
       end: null
@@ -254,20 +212,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Livy"
-      performer: "Robert Jensen"
-      person_id: "94308"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "The Company of The Ballet Lermontov"
-      performer: "Scott Fowler"
-      person_id: "98974"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Boris Lermontov"
       performer: "Steve Barton"
       person_id: "101477"
@@ -292,13 +236,6 @@ people:
     - character: "Grisha Ljubov"
       performer: "George de la Peña"
       person_id: "pbp-georgedelapena"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Victoria Page [Alternate]"
-      performer: "Amy Wilder"
-      person_id: "4455"
       billing: null
       start: null
       end: null
@@ -1173,11 +1110,9 @@ No pre-Broadway engagement recorded.
 | Ivan Boleslavsky | Jon Marshall Sharp |
 | Ivan Boleslavsky | Jonathan Sharp |
 | James; Jean-Louis; The Company of The Ballet Lermontov | Scott Fowler |
-| Jean-Louis | Don Bellamy |
 | Jean-Louis [Alternate]; The Company of The Ballet Lermontov | Don Bellamy |
 | Julian Craster | Hugh Panaro |
 | Lady Ottoline Neston | Pamela Burrell |
-| Livy | Robert Jensen |
 | Livy; The Company of The Ballet Lermontov; The Priest | Robert Jensen |
 | Marguerite; The Company of The Ballet Lermontov | Jamie Chandler Torns |
 | Miss Hardiman; The Company of The Ballet Lermontov | Lydia Gaston |
@@ -1191,29 +1126,22 @@ No pre-Broadway engagement recorded.
 | The Angel; The Company of The Ballet Lermontov | Jeff Lander |
 | The Company of The Ballet Lermontov | Christina Johnson |
 | The Company of The Ballet Lermontov | Christina Marie Norrup |
-| The Company of The Ballet Lermontov | Daniel Wright |
 | The Company of The Ballet Lermontov | Geralyn Del Corso |
 | The Company of The Ballet Lermontov | Anita Intrieri |
 | The Company of The Ballet Lermontov | James Weatherstone |
-| The Company of The Ballet Lermontov | Jamie Chandler Torns |
-| The Company of The Ballet Lermontov | Jeff Lander |
 | The Company of The Ballet Lermontov | Jennifer Alexander |
 | The Company of The Ballet Lermontov | Joan Tsao |
 | The Company of The Ballet Lermontov | Jonathan Riseling |
 | The Company of The Ballet Lermontov | Keith LaMelle Thomas |
 | The Company of The Ballet Lermontov | Antonia Franceschi |
-| The Company of The Ballet Lermontov | Laurie Gamache |
-| The Company of The Ballet Lermontov | Lydia Gaston |
 | The Company of The Ballet Lermontov | Marie Santell |
 | The Company of The Ballet Lermontov | Marie Santella |
 | The Company of The Ballet Lermontov | Mucuy Bolles |
 | The Company of The Ballet Lermontov | Nina Goldman |
 | The Company of The Ballet Lermontov | Oscar Ruge |
-| The Company of The Ballet Lermontov | Scott Fowler |
 | Unnamed role | Roger Rees |
 | Victoria Page | Amy Wilder |
 | Victoria Page | Margaret Illmann |
-| Victoria Page [Alternate] | Amy Wilder |
 
 Roles are alphabetical; the source does not preserve billing order.
 

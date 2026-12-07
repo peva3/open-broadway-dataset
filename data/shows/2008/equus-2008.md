@@ -100,13 +100,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Young Horseman"
-      performer: "Lorenzo Pisoni"
-      person_id: "68570"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Horse"
       performer: "Marc Spaulding"
       person_id: "72059"
@@ -835,7 +828,6 @@ No pre-Broadway engagement recorded.
 | Nugget; Young Horseman | Lorenzo Pisoni |
 | Nurse | Susan Pellegrino |
 | Nurse | Sandra Shipley |
-| Young Horseman | Lorenzo Pisoni |
 
 Roles are alphabetical; the source does not preserve billing order.
 

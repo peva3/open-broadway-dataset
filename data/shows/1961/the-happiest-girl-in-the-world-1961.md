@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "1st Courier"
-      performer: "Alton Ruff"
-      person_id: "4060"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Singer"
       performer: "Arthur Tookoyan"
       person_id: "7351"
@@ -75,27 +68,6 @@ people:
     - character: "Dancer"
       performer: "Carmen Morales"
       person_id: "14636"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "A Playwright"
-      performer: "Cyril Ritchard"
-      person_id: "20275"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Singer"
-      performer: "David Canary"
-      person_id: "21598"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "A Herald"
-      performer: "Don Atkinson"
-      person_id: "23904"
       billing: null
       start: null
       end: null
@@ -142,13 +114,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Dancer"
-      performer: "Janice Painchaud"
-      person_id: "52998"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Diana"
       performer: "Janice Rule"
       person_id: "53002"
@@ -163,30 +128,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Apollo"
-      performer: "John Napier"
-      person_id: "58223"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Captain Crito"
       performer: "\"ii\" John Napier"
       person_id: "58224"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ataraxohymonides"
-      performer: "John Wheeler"
-      person_id: "58825"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Aphrodite"
-      performer: "Joy Claussen"
-      person_id: "60438"
       billing: null
       start: null
       end: null
@@ -201,13 +145,6 @@ people:
     - character: "Dancer"
       performer: "Kenneth Scott"
       person_id: "63448"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Singer"
-      performer: "Lainie Kazan"
-      person_id: "64515"
       billing: null
       start: null
       end: null
@@ -240,23 +177,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Juno"
-      performer: "Lu Leonard"
-      person_id: "69710"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Singer"
       performer: "Mark Tully"
       person_id: "74828"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Singer"
-      performer: "Maura K Wedge"
-      person_id: "77051"
       billing: null
       start: null
       end: null
@@ -268,23 +191,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Singer"
-      performer: "Nancy Windsor"
-      person_id: "83623"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Dancer"
       performer: "Natasha Grishin"
       person_id: "83877"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Daphne"
-      performer: "Norma Donaldson"
-      person_id: "85285"
       billing: null
       start: null
       end: null
@@ -299,20 +208,6 @@ people:
     - character: "2d Minister"
       performer: "Renato Cibelli"
       person_id: "92137"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Singer"
-      performer: "Richard Winter"
-      person_id: "93269"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Singer"
-      performer: "Rita Metzger"
-      person_id: "93509"
       billing: null
       start: null
       end: null
@@ -334,13 +229,6 @@ people:
     - character: "Dancer"
       performer: "Susan May"
       person_id: "102144"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Bacchus"
-      performer: "Ted Thurston"
-      person_id: "103295"
       billing: null
       start: null
       end: null
@@ -905,7 +793,6 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| 1st Courier | Alton Ruff |
 | 1st Courier; Dancer | Alton Ruff |
 | 1st Minister; Bacchus | Ted Thurston |
 | 2d Courier | Ron Stratton |
@@ -915,16 +802,10 @@ No pre-Broadway engagement recorded.
 | 2nd Minister; Sergeant | Don Crabtree |
 | 3rd Minister; Neptune; Singer; Ulysses | Richard Winter |
 | A Gay Blade; A Heckler; A Playwright; A Wine Smuggler; An Ambassador; Chief of State; Pluto; The Pied Piper of Hamelin | Cyril Ritchard |
-| A Herald | Don Atkinson |
 | A Herald; Dancer; Mercury | Don Atkinson |
-| A Playwright | Cyril Ritchard |
 | Amaryllis; Aphrodite; Singer | Joy Claussen |
-| Aphrodite | Joy Claussen |
-| Apollo | John Napier |
 | Apollo; Captain Crito | John Napier |
-| Ataraxohymonides | John Wheeler |
 | Ataraxohymonides; Singer | John Wheeler |
-| Bacchus | Ted Thurston |
 | Captain Crito | "ii" John Napier |
 | Dancer | Susan May |
 | Dancer | Victor Duntiere |
@@ -934,7 +815,6 @@ No pre-Broadway engagement recorded.
 | Dancer | Carmen Morales |
 | Dancer | Gloria Kaye |
 | Dancer | Grant Delaney |
-| Dancer | Janice Painchaud |
 | Dancer | Judith Haskell |
 | Dancer | Kenneth Scott |
 | Dancer | Lisa James |
@@ -942,32 +822,24 @@ No pre-Broadway engagement recorded.
 | Dancer | Natasha Grishin |
 | Dancer | Ron Sequoio |
 | Dancer; Rhodope | Janice Painchaud |
-| Daphne | Norma Donaldson |
 | Daphne; Singer | Norma Donaldson |
 | Diana | Janice Rule |
 | Diana | Leila Martin |
 | General Kinesias | Bruce Yarnell |
 | Hector; Singer | David Canary |
-| Juno | Lu Leonard |
 | Juno; Myrrhina | Lu Leonard |
 | Jupiter | Michael Kermoyan |
 | Lysistrata | Dran Seitz |
 | Phoebe; Singer | Rita Metzger |
 | Sentinal; Singer | Nancy Windsor |
 | Singer | Theodore Morill |
-| Singer | David Canary |
 | Singer | Elaine Spaulding |
 | Singer | Ellen Berse |
 | Singer | Jeff Killion |
-| Singer | Lainie Kazan |
 | Singer | Leonora Lanzillotti |
 | Singer | Arthur Tookoyan |
 | Singer | Mark Tully |
-| Singer | Maura K Wedge |
-| Singer | Nancy Windsor |
 | Singer | Paul Merrill |
-| Singer | Richard Winter |
-| Singer | Rita Metzger |
 | Singer; Spartan Woman | Maura K Wedge |
 | Singer; Theodora | Lainie Kazan |
 

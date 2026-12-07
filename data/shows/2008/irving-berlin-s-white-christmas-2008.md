@@ -38,29 +38,8 @@ people:
       end: null
       note: null
     - character: "Performer"
-      performer: "Amy Justman"
-      person_id: "4384"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Anne Horak"
-      person_id: "5835"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
       performer: "Athena Ripka"
       person_id: "7534"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Chad Seib"
-      person_id: "15777"
       billing: null
       start: null
       end: null
@@ -87,22 +66,8 @@ people:
       end: null
       note: null
     - character: "Performer"
-      performer: "Drew Humphrey"
-      person_id: "25821"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
       performer: "Jacob ben Widmar"
       person_id: "50910"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Jarran Muse"
-      person_id: "53087"
       billing: null
       start: null
       end: null
@@ -110,13 +75,6 @@ people:
     - character: "Phil Davis"
       performer: "Jeffry Denman"
       person_id: "54374"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Katherine Tokarz"
-      person_id: "62399"
       billing: null
       start: null
       end: null
@@ -131,13 +89,6 @@ people:
     - character: "Betty Haynes"
       performer: "Kerry O'Malley"
       person_id: "63566"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Kevin Worley"
-      person_id: "63730"
       billing: null
       start: null
       end: null
@@ -240,23 +191,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Performer"
-      performer: "Stephen Carrasco"
-      person_id: "101219"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Martha Watson"
       performer: "Susan Mansur"
       person_id: "102140"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Wendy James"
-      person_id: "109697"
       billing: null
       start: null
       end: null
@@ -1143,19 +1080,10 @@ No pre-Broadway engagement recorded.
 | Judy Haynes | Meredith Patterson |
 | Martha Watson | Susan Mansur |
 | Mike Nulty | Sheffield Chastian |
-| Performer | Stephen Carrasco |
-| Performer | Wendy James |
-| Performer | Chad Seib |
 | Performer | Con O'Shea Creal |
 | Performer | Alessa Neeck |
-| Performer | Drew Humphrey |
-| Performer | Amy Justman |
 | Performer | Jacob ben Widmar |
-| Performer | Jarran Muse |
-| Performer | Anne Horak |
-| Performer | Katherine Tokarz |
 | Performer | Kelly Sheehan |
-| Performer | Kevin Worley |
 | Performer | Kiira Schmidt |
 | Performer | Margot de+la+Barre |
 | Performer | Athena Ripka |

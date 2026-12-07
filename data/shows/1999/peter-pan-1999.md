@@ -31,13 +31,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Jane"
-      performer: "Aileen Quinn"
-      person_id: "1465"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Curly"
       performer: "Alon Williams"
       person_id: "4010"
@@ -45,30 +38,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Mrs. Darling"
-      performer: "Barbara McCulloh"
-      person_id: "8315"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "John Darling"
       performer: "Barry Cavanagh"
       person_id: "8516"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Indian"
-      performer: "Brian Shepard"
-      person_id: "12951"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Indian"
-      performer: "Buck Mason"
-      person_id: "13359"
       billing: null
       start: null
       end: null
@@ -83,13 +55,6 @@ people:
     - character: "Peter Pan"
       performer: "Cathy Rigby"
       person_id: "15527"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Tiger Lily"
-      performer: "Dana Solimando"
-      person_id: "20814"
       billing: null
       start: null
       end: null
@@ -137,13 +102,6 @@ people:
       end: null
       note: null
     - character: "Indian"
-      performer: "Jeffrey Elsass"
-      person_id: "54291"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Indian"
       performer: "Kim Arnett"
       person_id: "63778"
       billing: null
@@ -164,44 +122,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Captain Hook"
-      performer: "Paul Schoeffler"
-      person_id: "87975"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Indian"
-      performer: "Randy A Davis"
-      person_id: "91345"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Indian"
-      performer: "Roger Preston Smith"
-      person_id: "95447"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Pirate"
-      performer: "Sam Zeller"
-      person_id: "98240"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Slightly"
       performer: "Scott Bridges"
       person_id: "98940"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Cecco"
-      performer: "Tony Spinosa"
-      person_id: "105970"
       billing: null
       start: null
       end: null
@@ -848,22 +771,14 @@ No pre-Broadway engagement recorded.
 | 2nd Twin | Doreen Chila |
 | 2nd Twin | Michelle Berti |
 | Bill Jukes; Crocodile; Indian; Nana | Buck Mason |
-| Captain Hook | Paul Schoeffler |
 | Captain Hook; Mr. Darling | Paul Schoeffler |
-| Cecco | Tony Spinosa |
 | Cecco; Indian | Tony Spinosa |
 | Curly | Alon Williams |
 | Gentleman Starkey; Pirate | Sam Zeller |
-| Indian | Brian Shepard |
-| Indian | Buck Mason |
-| Indian | Jeffrey Elsass |
 | Indian | Kim Arnett |
-| Indian | Randy A Davis |
-| Indian | Roger Preston Smith |
 | Indian; Noodler | Randy A Davis |
 | Indian; Pirate | Brian Shepard |
 | Indian; Pirate | Roger Preston Smith |
-| Jane | Aileen Quinn |
 | Jane | Hally McGehean |
 | Jane; Tootles | Aileen Quinn |
 | John Darling | Barry Cavanagh |
@@ -872,14 +787,11 @@ No pre-Broadway engagement recorded.
 | Michael Darling | Drake English |
 | Michael Darling | Harrison Chad |
 | Mr. Smee | Michael Nostrand |
-| Mrs. Darling | Barbara McCulloh |
 | Performer | William Alan Coats |
 | Peter Pan | Cathy Rigby |
 | Pirate | Casey Miles Good |
-| Pirate | Sam Zeller |
 | Pirate; Indian | Jeffrey Elsass |
 | Slightly | Scott Bridges |
-| Tiger Lily | Dana Solimando |
 | Wendy Darling | Elisa Sagardia |
 
 Roles are alphabetical; the source does not preserve billing order.

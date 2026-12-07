@@ -37,13 +37,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Frau Burgomaster"
-      performer: "Bonnie Gallup"
-      person_id: "12415"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Frau Schill"
       performer: "\"US\" Charlotte Moore"
       person_id: "17353"
@@ -61,20 +54,6 @@ people:
     - character: "Police Chief Schultz"
       performer: "Curt Karibalis"
       person_id: "20112"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Athlete"
-      performer: "David Dukes"
-      person_id: "21685"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Reporter"
-      performer: "Ellen Tovatt"
-      person_id: "30018"
       billing: null
       start: null
       end: null
@@ -135,13 +114,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "The Painter"
-      performer: "Ralph Drischell"
-      person_id: "91046"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Boby"
       performer: "Richard Venture"
       person_id: "93218"
@@ -152,13 +124,6 @@ people:
     - character: "Ottilie Schill"
       performer: "Robin Pearson Rose"
       person_id: "95165"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Karl Schill"
-      performer: "Thomas A Stewart"
-      person_id: "104329"
       billing: null
       start: null
       end: null
@@ -536,7 +501,6 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Anton Schill | John McMartin |
-| Athlete | David Dukes |
 | Athlete; Husbands #7, #8, #9 | David Dukes |
 | Boby | Richard Venture |
 | Burgomaster | George Ede |
@@ -545,11 +509,9 @@ No pre-Broadway engagement recorded.
 | Doctor Nusslin; The Painter | Ralph Drischell |
 | First Conductor; Karl Schill | Thomas A Stewart |
 | First Woman; Reporter | Ellen Tovatt |
-| Frau Burgomaster | Bonnie Gallup |
 | Frau Burgomaster; Second Woman | Bonnie Gallup |
 | Frau Schill | "US" Charlotte Moore |
 | Frau Schill | Charlotte Moore |
-| Karl Schill | Thomas A Stewart |
 | Koby | George Pentecost |
 | Loby | Nicholas Hormann |
 | Max | Chip Lucia |
@@ -558,9 +520,7 @@ No pre-Broadway engagement recorded.
 | Pastor | Merwin Goldsmith |
 | Police Chief Schultz | Curt Karibalis |
 | Professor Muller | John Glover |
-| Reporter | Ellen Tovatt |
 | Station Master | Bill Moor |
-| The Painter | Ralph Drischell |
 | Truck Driver | Valentine Mayer |
 
 Roles are alphabetical; the source does not preserve billing order.

@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Osric"
-      performer: "Charles Desheim"
-      person_id: "16170"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Second Gravedigger"
       performer: "Claudius Mintz"
       person_id: "18883"
@@ -138,13 +131,6 @@ people:
     - character: "Gertrude"
       performer: "Virginia Bronson"
       person_id: "107807"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Priest"
-      performer: "Wilfred Mallory"
-      person_id: "109879"
       billing: null
       start: null
       end: null
@@ -306,11 +292,9 @@ No pre-Broadway engagement recorded.
 | Laertes | Lawrence H Cecil |
 | Marcellus | Robert Allen |
 | Ophelia | Marie Carroll |
-| Osric | Charles Desheim |
 | Osric; Second Player | Charles Desheim |
 | Player Queen | Vera Allen |
 | Polonius | Philip Quin |
-| Priest | Wilfred Mallory |
 | Rosencrantz | Thayer Roberts |
 | Second Gravedigger | Claudius Mintz |
 

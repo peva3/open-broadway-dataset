@@ -30,41 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Blair Daniels"
-      performer: "Barbara Bryne"
-      person_id: "8158"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dot"
-      performer: "Bernadette Peters"
-      person_id: "9560"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dennis"
-      performer: "Bruce Adler"
-      person_id: "13115"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Jules"
-      performer: "Charles Kimbrough"
-      person_id: "16566"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Yvonne"
-      performer: "Dana Ivey"
-      person_id: "20792"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Louise"
       performer: "Danielle Ferland"
       person_id: "21117"
@@ -72,72 +37,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Alex"
-      performer: "Howard McGillin"
-      person_id: "47485"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Louis"
-      performer: "Jeff Keller"
-      person_id: "54188"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Man with bicycle"
       performer: "John Jellison"
       person_id: "57838"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Harriet Pawling"
-      performer: "Judith Moore"
-      person_id: "60721"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Mr."
-      performer: "Kurt Knudson"
-      person_id: "64226"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "George (Act I)"
-      performer: "Mandy Patinkin"
-      person_id: "71856"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Celeste #2"
-      performer: "Mary D'Arcy"
-      person_id: "75690"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Waitress"
-      performer: "Melanie Vaughan"
-      person_id: "78051"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Frieda"
-      performer: "Nancy Opel"
-      person_id: "83558"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Boatman"
-      performer: "William Parry"
-      person_id: "111294"
       billing: null
       start: null
       end: null
@@ -431,35 +333,21 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| Alex | Howard McGillin |
 | Alex; Soldier | Howard McGillin |
 | Betty; Frieda | Nancy Opel |
 | Billy Webster; Louis | Jeff Keller |
-| Blair Daniels | Barbara Bryne |
 | Blair Daniels; Old Lady | Barbara Bryne |
-| Boatman | William Parry |
 | Boatman; Charles Redmond | William Parry |
 | Bob Greenberg; Jules | Charles Kimbrough |
 | Celeste #1; Waitress | Melanie Vaughan |
-| Celeste #2 | Mary D'Arcy |
 | Celeste #2; Elaine | Mary D'Arcy |
-| Dennis | Bruce Adler |
 | Dennis; Franz | Bruce Adler |
-| Dot | Bernadette Peters |
 | Dot; Marie | Bernadette Peters |
-| Frieda | Nancy Opel |
-| George (Act I) | Mandy Patinkin |
 | George (Act I); George (Act II) | Mandy Patinkin |
-| Harriet Pawling | Judith Moore |
 | Harriet Pawling; Mrs.; Nurse | Judith Moore |
-| Jules | Charles Kimbrough |
 | Lee Randolph; Mr. | Kurt Knudson |
-| Louis | Jeff Keller |
 | Louise | Danielle Ferland |
 | Man with bicycle | John Jellison |
-| Mr. | Kurt Knudson |
-| Waitress | Melanie Vaughan |
-| Yvonne | Dana Ivey |
 | Yvonne; Naomi Eisen | Dana Ivey |
 
 Roles are alphabetical; the source does not preserve billing order.

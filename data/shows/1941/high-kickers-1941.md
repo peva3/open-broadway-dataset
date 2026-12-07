@@ -44,13 +44,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Mamie"
-      performer: "Betty Bruce"
-      person_id: "10510"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Betty Jane"
       performer: "Betty Jane Smith"
       person_id: "10658"
@@ -68,20 +61,6 @@ people:
     - character: "The Candy Spieler"
       performer: "Billy Vine"
       person_id: "11629"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "The Stylish Four"
-      performer: "Bob Bay"
-      person_id: "11928"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Stuart Morgan Dancer"
-      performer: "Bob Shaw"
-      person_id: "12147"
       billing: null
       start: null
       end: null
@@ -163,23 +142,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "George M. Krause, Sr."
-      performer: "George Jessel"
-      person_id: "38940"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Stuart Morgan Dancer"
       performer: "Gloria Brewster"
       person_id: "41031"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Stuart Morgan Dancer"
-      performer: "Harold Young"
-      person_id: "43491"
       billing: null
       start: null
       end: null
@@ -229,13 +194,6 @@ people:
     - character: "Schultz"
       performer: "Joe Marks"
       person_id: "56406"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "American Showgirl"
-      performer: "Joyce Mathews"
-      person_id: "60534"
       billing: null
       start: null
       end: null
@@ -317,13 +275,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Stuart Morgan Dancer"
-      performer: "Rose Teed"
-      person_id: "96232"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Sophie Tucker"
       performer: "Sophie Tucker"
       person_id: "100631"
@@ -348,13 +299,6 @@ people:
     - character: "The Pianist"
       performer: "Ted Shapiro"
       person_id: "103276"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Stuart Morgan Dancer"
-      performer: "Victor Griffin"
-      person_id: "107166"
       billing: null
       start: null
       end: null
@@ -587,7 +531,6 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | A Stage Hand | Chaz Chase |
-| American Showgirl | Joyce Mathews |
 | American Showgirl; Stuart Morgan Dancer | Joyce Mathews |
 | American Showgirl; Stuart Morgan Dancer | Rose Teed |
 | Betty Jane | Betty Jane Smith |
@@ -597,11 +540,9 @@ No pre-Broadway engagement recorded.
 | Frank Whipple | Franklyn Fox |
 | George M. Krause, Jr. | Dick Monahan |
 | George M. Krause, Jr.; George M. Krause, Sr. | George Jessel |
-| George M. Krause, Sr. | George Jessel |
 | Hortense Wilberforce | Rose King |
 | Jimmy Wilberforce | Lee Sullivan |
 | Kitty McKay | Lois January |
-| Mamie | Betty Bruce |
 | Mayor John Wilberforce | Chick York |
 | S. Kaufman Hart | Jack Mann |
 | Schultz | Joe Marks |
@@ -609,9 +550,7 @@ No pre-Broadway engagement recorded.
 | Sophie Tucker | Sophie Tucker |
 | Stuart Morgan Dancer | Stephanie Cekan |
 | Stuart Morgan Dancer | Sunny Ainsworth |
-| Stuart Morgan Dancer | Victor Griffin |
 | Stuart Morgan Dancer | Betty Stewart |
-| Stuart Morgan Dancer | Bob Shaw |
 | Stuart Morgan Dancer | Bobbie Prieser |
 | Stuart Morgan Dancer | Bonita Edwards |
 | Stuart Morgan Dancer | Donald Weissmuller |
@@ -620,7 +559,6 @@ No pre-Broadway engagement recorded.
 | Stuart Morgan Dancer | Ellen Howard |
 | Stuart Morgan Dancer | Frances Hammond |
 | Stuart Morgan Dancer | Gloria Brewster |
-| Stuart Morgan Dancer | Harold Young |
 | Stuart Morgan Dancer | Harry Mack |
 | Stuart Morgan Dancer | Helen Barrie |
 | Stuart Morgan Dancer | Helen Spruill |
@@ -633,7 +571,6 @@ No pre-Broadway engagement recorded.
 | Stuart Morgan Dancer | Mary Robin Marlow |
 | Stuart Morgan Dancer | Barbara Brewster |
 | Stuart Morgan Dancer | Ray McGregor |
-| Stuart Morgan Dancer | Rose Teed |
 | Stuart Morgan Dancer; The Stylish Four | Victor Griffin |
 | Stuart Morgan Dancer; The Stylish Four | Bob Bay |
 | Stuart Morgan Dancer; The Stylish Four | Bob Shaw |
@@ -641,7 +578,6 @@ No pre-Broadway engagement recorded.
 | The Candy Spieler | Billy Vine |
 | The Doctor | Rollin Bauer |
 | The Pianist | Ted Shapiro |
-| The Stylish Four | Bob Bay |
 
 Roles are alphabetical; the source does not preserve billing order.
 

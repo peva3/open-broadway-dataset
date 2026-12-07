@@ -51,13 +51,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Performer"
-      performer: "Arnold Brown"
-      person_id: "6700"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble"
       performer: "Beatrice Wilson"
       person_id: "8918"
@@ -68,13 +61,6 @@ people:
     - character: "Chick"
       performer: "Ben Carswell"
       person_id: "9155"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Mun Fang"
-      performer: "Billy Sobel"
-      person_id: "11619"
       billing: null
       start: null
       end: null
@@ -135,13 +121,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Performer"
-      performer: "Edward Allen"
-      person_id: "27660"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble"
       performer: "Elsie Lawritson"
       person_id: "30380"
@@ -184,13 +163,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Performer"
-      performer: "Jack Bruns"
-      person_id: "50104"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble"
       performer: "Jack Mead"
       person_id: "50493"
@@ -215,13 +187,6 @@ people:
     - character: "Ensemble"
       performer: "Jeanne West"
       person_id: "54055"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Jerome Daley"
-      person_id: "54793"
       billing: null
       start: null
       end: null
@@ -282,13 +247,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Performer"
-      performer: "Louise Groody"
-      person_id: "69468"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Four Mandarins"
       performer: "Lyric Quartette"
       person_id: "70533"
@@ -339,13 +297,6 @@ people:
       end: null
       note: null
     - character: "Ensemble"
-      performer: "Nancy Corrigan"
-      person_id: "83447"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
       performer: "Olive Pierson"
       person_id: "85906"
       billing: null
@@ -362,20 +313,6 @@ people:
     - character: "Ensemble"
       performer: "Rachel Chester"
       person_id: "90833"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Robert Duenwihe"
-      person_id: "94011"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Roger Gray"
-      person_id: "95387"
       billing: null
       start: null
       end: null
@@ -751,7 +688,6 @@ No pre-Broadway engagement recorded.
 | Ensemble | "i" Mary Carney |
 | Ensemble | May Hunter |
 | Ensemble | Murray Browne |
-| Ensemble | Nancy Corrigan |
 | Ensemble | Olive Pierson |
 | Ensemble | Beatrice Wilson |
 | Ensemble | Rachel Chester |
@@ -766,15 +702,7 @@ No pre-Broadway engagement recorded.
 | Loulou | Louise Groody |
 | Marine | Jack Bruns |
 | Mat | Roger Gray |
-| Mun Fang | Billy Sobel |
 | Mun Fang; Ensemble | Billy Sobel |
-| Performer | Edward Allen |
-| Performer | Jack Bruns |
-| Performer | Jerome Daley |
-| Performer | Arnold Brown |
-| Performer | Louise Groody |
-| Performer | Robert Duenwihe |
-| Performer | Roger Gray |
 | Rita | Peggy Conway |
 | Toddy Gaie | Bobbie Perkins |
 | Toddy Gaie | Beatrice Perkins |

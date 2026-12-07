@@ -37,13 +37,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Guard"
-      performer: "Allan Frank"
-      person_id: "3668"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Boy"
       performer: "Allan Vaughan"
       person_id: "3723"
@@ -135,23 +128,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Foreman"
-      performer: "Paul Weaver"
-      person_id: "88078"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Marya"
       performer: "Priscilla Jamison"
       person_id: "90428"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Bill the Riveter"
-      performer: "Richard Cahill"
-      person_id: "92571"
       billing: null
       start: null
       end: null
@@ -335,16 +314,13 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| Bill the Riveter | Richard Cahill |
 | Bill the Riveter; First Shoveler; O'Toole | Richard Cahill |
 | Boy | Allan Vaughan |
 | Butch Mullins | Will Kuluva |
 | Davies | Arthur Lithgow |
 | First Neighbor | Oma Hagar |
-| Foreman | Paul Weaver |
 | Foreman; Old Peter | Paul Weaver |
 | Fourth Neighbor | Bertha Van Zee |
-| Guard | Allan Frank |
 | Guard; Pete | Allan Frank |
 | Hunky | Don DeFore |
 | Joe | Vito Scotti |

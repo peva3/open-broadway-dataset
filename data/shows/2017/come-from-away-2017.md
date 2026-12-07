@@ -30,86 +30,9 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Beulah"
-      performer: "Astrid Van Wieren"
-      person_id: "7521"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Caesar Samayoa"
-      person_id: "13961"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Chad Kimball"
-      person_id: "15769"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Oz"
-      performer: "Geno Carr"
-      person_id: "38159"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Beverley"
-      performer: "Jenn Colella"
-      person_id: "54409"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Claude"
-      performer: "Joel Hatch"
-      person_id: "56583"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Nick"
       performer: "Josh Breckenridge"
       person_id: "60290"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Doug"
-      performer: "Lee MacDougall"
-      person_id: "65660"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Bonnie"
-      performer: "Petrina Bromley"
-      person_id: "89507"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Q Smith"
-      person_id: "90559"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Rodney Hicks"
-      person_id: "95312"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Sharon Wheatley"
-      person_id: "99558"
       billing: null
       start: null
       end: null
@@ -2570,31 +2493,20 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Beulah | Susan Dunstan |
-| Beulah | Astrid Van Wieren |
 | Beulah & others | Astrid Van Wieren |
-| Beverley | Jenn Colella |
 | Beverley/Annette & others | Jenn Colella |
 | Bob & others | Rodney Hicks |
 | Bonnie | Tamika Lawrence |
-| Bonnie | Petrina Bromley |
 | Bonnie & others | Petrina Bromley |
 | Claude | Tony LePage |
-| Claude | Joel Hatch |
 | Claude & others | Joel Hatch |
 | Diane & others | Sharon Wheatley |
-| Doug | Lee MacDougall |
-| Ensemble | Caesar Samayoa |
-| Ensemble | Chad Kimball |
-| Ensemble | Q Smith |
-| Ensemble | Rodney Hicks |
-| Ensemble | Sharon Wheatley |
 | Hannah & others | Q Smith |
 | Janice & others | Kendra Kassebaum |
 | Kevin J./Ali & others | Caesar Samayoa |
 | Kevin T./Garth & others | Chad Kimball |
 | Nick | Josh Breckenridge |
 | Nick/Doug & others | Lee MacDougall |
-| Oz | Geno Carr |
 | Oz & others | Geno Carr |
 | Unnamed role | Alex Finke |
 | Unnamed role | James Seol |

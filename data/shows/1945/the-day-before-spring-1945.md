@@ -37,13 +37,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Susan"
-      performer: "Arlouine Goodjohn"
-      person_id: "6623"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Vocal Ensemble"
       performer: "Bernard Tunisse"
       person_id: "9703"
@@ -54,20 +47,6 @@ people:
     - character: "Bill Tompkins"
       performer: "Bert Freed"
       person_id: "9854"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Lucille"
-      performer: "Bette Anderson"
-      person_id: "10409"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Vocal Ensemble"
-      performer: "Betty Jean Smythe"
-      person_id: "10662"
       billing: null
       start: null
       end: null
@@ -124,13 +103,6 @@ people:
     - character: "Vocal Ensemble"
       performer: "Ernest Taylor"
       person_id: "31589"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Vocal Ensemble"
-      performer: "Estelle Loring"
-      person_id: "31785"
       billing: null
       start: null
       end: null
@@ -213,13 +185,6 @@ people:
       end: null
       note: null
     - character: "Vocal Ensemble"
-      performer: "Karol Loraine"
-      person_id: "61954"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Vocal Ensemble"
       performer: "Keny McCord"
       person_id: "63533"
       billing: null
@@ -236,13 +201,6 @@ people:
     - character: "May Tompkins"
       performer: "Lucille Benson"
       person_id: "69852"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Leonore"
-      performer: "Lucille Floetman"
-      person_id: "69887"
       billing: null
       start: null
       end: null
@@ -699,25 +657,19 @@ No pre-Broadway engagement recorded.
 | Joe McDonald | Don Mayo |
 | Katherine | Mary Ellen Moylan |
 | Katherine Townsend | Irene Manning |
-| Leonore | Lucille Floetman |
 | Leonore; Vocal Ensemble | Lucille Floetman |
-| Lucille | Bette Anderson |
 | Lucille; Vocal Ensemble | Bette Anderson |
 | Marie; Vocal Ensemble | Karol Loraine |
 | Marjorie; Vocal Ensemble | Estelle Loring |
 | May Tompkins | Lucille Benson |
 | Peter Townsend | John Archer |
 | Plato | Ralph Glover |
-| Susan | Arlouine Goodjohn |
 | Susan; Vocal Ensemble | Arlouine Goodjohn |
 | Vocal Ensemble | Tommy Matthews |
-| Vocal Ensemble | Betty Jean Smythe |
 | Vocal Ensemble | Charles Danford |
 | Vocal Ensemble | Alfred Sukey |
 | Vocal Ensemble | Ernest Taylor |
-| Vocal Ensemble | Estelle Loring |
 | Vocal Ensemble | Jeffrey Warren |
-| Vocal Ensemble | Karol Loraine |
 | Vocal Ensemble | Keny McCord |
 | Vocal Ensemble | Lois Eastman |
 | Vocal Ensemble | Nina Dean |

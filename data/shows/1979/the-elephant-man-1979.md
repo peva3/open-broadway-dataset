@@ -30,20 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Pinhead"
-      performer: "Carole Shelley"
-      person_id: "14880"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Countess"
-      performer: "Cordis Heard"
-      person_id: "19734"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Cellist"
       performer: "David Heiss"
       person_id: "21834"
@@ -79,20 +65,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Will"
-      performer: "John Neville Andrews"
-      person_id: "58234"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Belgian Policeman"
-      performer: "Kevin Conway"
-      person_id: "63616"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Cellist"
       performer: "Michael Goldschlager"
       person_id: "78709"
@@ -103,13 +75,6 @@ people:
     - character: "John Merrick"
       performer: "Philip Anglim"
       person_id: "89652"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Carr Gomm"
-      performer: "Richard Clarke"
-      person_id: "92600"
       billing: null
       start: null
       end: null
@@ -1295,15 +1260,12 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| Belgian Policeman | Kevin Conway |
 | Belgian Policeman; Frederick Treves | Kevin Conway |
 | Bishop Walsham How | I M Hobson |
 | Bishop Walsham How; Ross; Snork | IM Hobson |
-| Carr Gomm | Richard Clarke |
 | Carr Gomm; Conductor | Richard Clarke |
 | Cellist | David Heiss |
 | Cellist | Michael Goldschlager |
-| Countess | Cordis Heard |
 | Countess | JoAnne Belanger |
 | Countess; Miss Sandwich; Pinhead; Princess Alexandra | Cordis Heard |
 | Earl; London Policeman; Lord John; Pinhead Manager; Will | John Neville Andrews |
@@ -1311,7 +1273,6 @@ No pre-Broadway engagement recorded.
 | John Merrick | Philip Anglim |
 | Mrs. Kendal; Pinhead | Carole Shelley |
 | Orderly | Dennis Creaghan |
-| Pinhead | Carole Shelley |
 | Unnamed role | Tom Fitzsimmons |
 | Unnamed role | Bruce Davison |
 | Unnamed role | Concetta Tomei |
@@ -1327,7 +1288,6 @@ No pre-Broadway engagement recorded.
 | Unnamed role | Patricia Elliott |
 | Unnamed role | Benjamin Hendrickson |
 | Unnamed role | David Bowie |
-| Will | John Neville Andrews |
 
 Roles are alphabetical; the source does not preserve billing order.
 

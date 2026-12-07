@@ -58,13 +58,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ned Spangler"
-      performer: "Clancy Cooper"
-      person_id: "18442"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble"
       performer: "Douglas Stark"
       person_id: "25748"
@@ -156,23 +149,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Lieut. Baker"
-      performer: "Howard Ferguson"
-      person_id: "47404"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble"
       performer: "Jill Abbott"
       person_id: "55360"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Deery"
-      performer: "John L Kearney"
-      person_id: "57925"
       billing: null
       start: null
       end: null
@@ -219,13 +198,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Mrs. Lincoln"
-      performer: "Mary Dorne"
-      person_id: "75708"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble"
       performer: "Molly Sherman"
       person_id: "81569"
@@ -240,13 +212,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "1st Soldier"
-      performer: "Pendleton Harrison"
-      person_id: "88744"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "John Wilkes Booth"
       performer: "Richard Waring"
       person_id: "93241"
@@ -257,13 +222,6 @@ people:
     - character: "Ensemble"
       performer: "Robert Delaney"
       person_id: "93975"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "1st Congressman"
-      performer: "Robert Pitkin"
-      person_id: "94671"
       billing: null
       start: null
       end: null
@@ -285,20 +243,6 @@ people:
     - character: "Samuel Cox"
       performer: "Whitford Kane"
       person_id: "109795"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "2nd Congressman"
-      performer: "Willard Foster"
-      person_id: "110094"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Parker"
-      performer: "William Hitch"
-      person_id: "110855"
       billing: null
       start: null
       end: null
@@ -508,11 +452,8 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| 1st Congressman | Robert Pitkin |
 | 1st Congressman; Col. Lafayette C. Baker | Robert Pitkin |
-| 1st Soldier | Pendleton Harrison |
 | 1st Soldier; Sergeant Boston Corbett | Pendleton Harrison |
-| 2nd Congressman | Willard Foster |
 | 2nd Congressman; Garrett | Willard Foster |
 | 2nd Soldier; Ned Spangler | Clancy Cooper |
 | A Waiter | Horace McNally |
@@ -521,7 +462,6 @@ No pre-Broadway engagement recorded.
 | Carland | Franklin Bendsten |
 | Colonel Conger; Parker | William Hitch |
 | Davy Herold | Sam Byrd |
-| Deery | John L Kearney |
 | Deery; Murphy | John L Kearney |
 | Ensemble | Douglas Stark |
 | Ensemble | Elaine Kent |
@@ -541,7 +481,6 @@ No pre-Broadway engagement recorded.
 | John Surratt | Martin Blaine |
 | John Wilkes Booth | Richard Waring |
 | Lewis Paine | John Morny |
-| Lieut. Baker | Howard Ferguson |
 | Lieut. Baker; Officer | Howard Ferguson |
 | Lieut. Doherty | L Lawrence Weber |
 | Lloyd | Frank McCormack |
@@ -549,9 +488,6 @@ No pre-Broadway engagement recorded.
 | Major Rathbone | Blaine Harris |
 | Miss Clara Harris | Gloria Washburn |
 | Mrs. Garrett; Mrs. Lincoln | Mary Dorne |
-| Mrs. Lincoln | Mary Dorne |
-| Ned Spangler | Clancy Cooper |
-| Parker | William Hitch |
 | President Lincoln | Charles Keane |
 | Samuel Cox | Whitford Kane |
 | Senator Talbot | Joseph Kramm |

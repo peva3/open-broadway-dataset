@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Ensemble"
-      performer: "\"Scotty\" Bates"
-      person_id: "25"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "\"Tub\" Washburn"
       performer: "Al Nord"
       person_id: "1649"
@@ -68,13 +61,6 @@ people:
     - character: "Ensemble"
       performer: "Barton Smith"
       person_id: "8644"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "One of the Nimble Westleyans"
-      performer: "Betty Reddick"
-      person_id: "10782"
       billing: null
       start: null
       end: null
@@ -485,13 +471,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Duke"
-      performer: "Walter Reddick"
-      person_id: "109272"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble"
       performer: "Will I Townsend"
       person_id: "109983"
@@ -768,7 +747,6 @@ No pre-Broadway engagement recorded.
 | Chet | Joseph Fay |
 | Cicero | George Haggerty |
 | Dale Hartley | Ruth Sennott |
-| Duke | Walter Reddick |
 | Duke; One of the Nimble Westleyans | Walter Reddick |
 | Ensemble | Sue Hardy |
 | Ensemble | Sunny Young |
@@ -784,7 +762,6 @@ No pre-Broadway engagement recorded.
 | Ensemble | Clare Hanlon |
 | Ensemble | D Wade Schlegel |
 | Ensemble | Doris St Clare |
-| Ensemble | "Scotty" Bates |
 | Ensemble | Dulcy Dowd |
 | Ensemble | Eddie Radel |
 | Ensemble | Eleanor LaFleur |
@@ -830,7 +807,6 @@ No pre-Broadway engagement recorded.
 | Kate Stevens | Edythe Maye |
 | Mrs. McLauren | Lucy Monroe |
 | Nell; One of the Nimble Westleyans | Betty Reddick |
-| One of the Nimble Westleyans | Betty Reddick |
 | One of the Nimble Westleyans | Jimmy Ray |
 | Polly | Evelyn Nair |
 | Professor Sutton | William Robertson |

@@ -100,13 +100,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "The General"
-      performer: "Nicolas Coster"
-      person_id: "84758"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "William Collins"
       performer: "Patrick Tull"
       person_id: "87265"
@@ -131,13 +124,6 @@ people:
     - character: "Lesbia Grantham"
       performer: "Victoria Tennant"
       person_id: "107321"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Oliver Cromwell Soames"
-      performer: "Walter Bobbie"
-      person_id: "108942"
       billing: null
       start: null
       end: null
@@ -494,13 +480,11 @@ No pre-Broadway engagement recorded.
 | Lesbia Grantham | Alexandra O'Karma |
 | Mrs. Bridgenorth | Elizabeth Franz |
 | Mrs. George Collins | Linda Thorson |
-| Oliver Cromwell Soames | Walter Bobbie |
 | Oliver Cromwell Soames (Anthony) | Walter Bobbie |
 | Reginald Bridgenorth | Simon Jones |
 | St. John Hotchkiss | Scott Wentworth |
 | The Beadle | Guy Paul |
 | The Bishop | Lee Richardson |
-| The General | Nicolas Coster |
 | The General (Boxer) | Nicolas Coster |
 | William Collins | Burt Edwards |
 | William Collins | Patrick Tull |

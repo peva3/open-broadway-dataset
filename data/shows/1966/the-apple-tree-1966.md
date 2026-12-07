@@ -38,20 +38,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Unnamed role"
-      performer: "Barbara Harris"
-      person_id: "8245"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Barbara Lang"
-      person_id: "8283"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Performer"
       performer: "Bill Reilly"
       person_id: "11249"
@@ -59,37 +45,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Carmen Alvarez"
-      person_id: "14601"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Performer"
       performer: "Ceil Delli"
       person_id: "15694"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Jackie Cronin"
-      person_id: "50793"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Jaclynn Villamil"
-      person_id: "50860"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Prisoner"
-      performer: "Jay Norman"
-      person_id: "53328"
       billing: null
       start: null
       end: null
@@ -108,44 +66,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Balladeer"
-      performer: "Larry Blyden"
-      person_id: "64651"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Producer"
-      performer: "Marc Jordan"
-      person_id: "72013"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Mary Louise"
-      person_id: "76012"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "King Arik's Court"
-      performer: "Michael Davis"
-      person_id: "78590"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble"
       performer: "Neil F Jones"
       person_id: "84120"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Robert Klein"
-      person_id: "94354"
       billing: null
       start: null
       end: null
@@ -794,13 +717,9 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Adam (Part 1); Captain Sanjar (Part 2); Flip, the Prince, Charming (Part 3) | Alan Alda |
 | Adam/Captain Sanjar/Flip, The Prince Charming | Alan Alda |
-| Balladeer | Larry Blyden |
 | Balladeer (Part 2); Narrator (Part 3); Snake (Part 1) | Larry Blyden |
 | Ella and Passionella (Part 3); Eve (Part 1); Princess Barbára (Part 2) | Barbara Harris |
-| Ensemble | Jackie Cronin |
-| Ensemble | Jaclynn Villamil |
 | Ensemble | Neil F Jones |
-| Ensemble | Robert Klein |
 | Ensemble (Part 3); Guard (Part 2); Mr. Fallible (Part 3) | Robert Klein |
 | Ensemble (Part 3); King Arik (Part 2); Producer (Part 3) | Marc Jordan |
 | Ensemble (Part 3); King Arik's Court (Part 2) | Jackie Cronin |
@@ -811,17 +730,10 @@ No pre-Broadway engagement recorded.
 | Ensemble (Part 3); Nadjira (Part 2) | Carmen Alvarez |
 | Ensemble (Part 3); Prisoner (Part 2) | Jay Norman |
 | Ensemble (Part 3); Prisoner's Bride (Part 2) | Jaclynn Villamil |
-| Ensemble/Other Roles | Carmen Alvarez |
-| Ensemble/Other Roles | Mary Louise |
-| Ensemble/Other Roles | Barbara Lang |
-| King Arik's Court | Michael Davis |
 | Narrator | Ken Kercheval |
 | Performer | Bill Reilly |
 | Performer | Ceil Delli |
-| Prisoner | Jay Norman |
-| Producer | Marc Jordan |
 | Snake/Balladeer/Narrator | Larry BIyden |
-| Unnamed role | Barbara Harris |
 
 Roles are alphabetical; the source does not preserve billing order.
 

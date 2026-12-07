@@ -37,20 +37,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Candy Brown"
-      person_id: "14141"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Charlene Ryan"
-      person_id: "15845"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Liz"
       performer: "Cheryl Clark"
       person_id: "17493"
@@ -72,23 +58,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Gary Gendell"
-      person_id: "37700"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Aaron"
       performer: "Gene Foote"
       person_id: "37935"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Graciela Daniele"
-      person_id: "41747"
       billing: null
       start: null
       end: null
@@ -177,20 +149,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Richard Korthaze"
-      person_id: "92889"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Ron Schwinn"
-      person_id: "95685"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Unnamed role"
       performer: "Lenora Nemetz"
       person_id: "65993"
@@ -215,13 +173,6 @@ people:
     - character: "Unnamed role"
       performer: "Rex Everhart"
       person_id: "92318"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Richard Korthaze"
-      person_id: "92889"
       billing: null
       start: null
       end: null
@@ -975,12 +926,6 @@ No pre-Broadway engagement recorded.
 | Court Clerk | Gary Gendell |
 | Dance Alternate | Hank Brunjes |
 | Dance Alternate | Monica Tiller |
-| Ensemble/Other Roles | Candy Brown |
-| Ensemble/Other Roles | Charlene Ryan |
-| Ensemble/Other Roles | Gary Gendell |
-| Ensemble/Other Roles | Graciela Daniele |
-| Ensemble/Other Roles | Richard Korthaze |
-| Ensemble/Other Roles | Ron Schwinn |
 | Fred Casely | Christopher Chadman |
 | Go-To-Hell-Kitty | Charlene Ryan |
 | Harry | Paul Solen |
@@ -1003,7 +948,6 @@ No pre-Broadway engagement recorded.
 | Unnamed role | Liza Minnelli |
 | Unnamed role | Peter Marinos |
 | Unnamed role | Rex Everhart |
-| Unnamed role | Richard Korthaze |
 | Velma Kelly | Chita Rivera |
 
 Roles are alphabetical; the source does not preserve billing order.

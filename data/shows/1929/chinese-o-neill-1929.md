@@ -37,13 +37,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Malays"
-      performer: "Arthur Rossman"
-      person_id: "7269"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "The Hon. Nancy Beresford"
       performer: "Audrey Ridgwell"
       person_id: "7643"
@@ -68,13 +61,6 @@ people:
     - character: "Chinese"
       performer: "Fah Lo"
       person_id: "33361"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Louisiana"
-      performer: "Frank De Silva"
-      person_id: "35368"
       billing: null
       start: null
       end: null
@@ -325,9 +311,7 @@ No pre-Broadway engagement recorded.
 | Hsi San | Frank G Bond |
 | Lady Agatha Beresford | Lenore Chippendale |
 | Lord Gerbert Lenox | Edward Rigby |
-| Louisiana | Frank De Silva |
 | Louisiana; Malays | Frank De Silva |
-| Malays | Arthur Rossman |
 | Millie | Josephine Evans |
 | Mississippi; Malays | Arthur Rossman |
 | Soy Yong | Howard Hall |

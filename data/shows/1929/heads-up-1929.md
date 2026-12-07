@@ -52,13 +52,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble"
-      performer: "Chester Bree"
-      person_id: "17530"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Jack Mason"
       performer: "Jack Whiting"
       person_id: "50748"
@@ -87,30 +80,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble"
-      performer: "Lewis Parker"
-      person_id: "67049"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Louis Delgado"
-      person_id: "69043"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Georgie"
       performer: "Ray Bolger"
       person_id: "91473"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dillon"
-      performer: "Richard Macaleese"
-      person_id: "92941"
       billing: null
       start: null
       end: null
@@ -347,11 +319,7 @@ No pre-Broadway engagement recorded.
 | Bob; Harry | Atlas and La Mar |
 | Captain Denny | Robert Gleckler |
 | Carson; Ensemble | Louis Delgado |
-| Dillon | Richard Macaleese |
 | Dillon; Ensemble | Richard Macaleese |
-| Ensemble | Chester Bree |
-| Ensemble | Lewis Parker |
-| Ensemble | Louis Delgado |
 | Ensemble; Hanson | Chester Bree |
 | Ensemble; James Clarke | Lewis Parker |
 | Georgie | Ray Bolger |

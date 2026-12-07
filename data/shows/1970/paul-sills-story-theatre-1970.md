@@ -51,58 +51,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Performer"
-      performer: "Mary Frann"
-      person_id: "75789"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Melinda Dillon"
-      person_id: "78075"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble"
       performer: "Molly McKasson"
       person_id: "81548"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Cowherd"
-      performer: "Paul Sand"
-      person_id: "87968"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Flounder"
-      performer: "Peter Bonerz"
-      person_id: "89033"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Count"
-      performer: "Richard Libertini"
-      person_id: "92921"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "One of the Robbers"
-      performer: "Richard Schaal"
-      person_id: "93123"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Rich Peasant"
-      performer: "Valerie Harper"
-      person_id: "106598"
       billing: null
       start: null
       end: null
@@ -542,9 +493,7 @@ No pre-Broadway engagement recorded.
 | Cat; Maiden; Rich Peasant; Second Daughter | Mary Frann |
 | Clerk; Cowherd; Hound; Rich Peasant; Robber Bridegroom; Simpleton; Soldier; Turkey Lurkey | Paul Sand |
 | Cock; Count; Fisherman; Foxy Woxy; One of the Robbers; Parson; Second Son; Sexton | Richard Libertini |
-| Count | Richard Libertini |
 | Countess; Eldest Daughter; Farmer's Wife; Henny Penny; Mother; Old Woman; Rich Peasant; Robber; Venus | Valerie Harper |
-| Cowherd | Paul Sand |
 | Crow #2; Ducky Daddles; Ensemble; King; Little Gray Man; Little Peasant; Man #1; Narrator; Robber; Soldier; Soldier | Hamilton Camp |
 | Daughter; Goosey Poosey; Peasant's Wife; Princess; Rich Peasant; The Fisherman's Wife; Wife | Melinda Dillon |
 | Ensemble | Hamid Hamilton Camp |
@@ -552,12 +501,7 @@ No pre-Broadway engagement recorded.
 | Ensemble | Molly McKasson |
 | Ensemble [Alternate] | Lewis Arquette |
 | Ensemble [Alternate] | Molly McKasson |
-| Flounder | Peter Bonerz |
-| One of the Robbers | Richard Schaal |
 | Performer | Lewis Ross |
-| Performer | Mary Frann |
-| Performer | Melinda Dillon |
-| Rich Peasant | Valerie Harper |
 
 Roles are alphabetical; the source does not preserve billing order.
 

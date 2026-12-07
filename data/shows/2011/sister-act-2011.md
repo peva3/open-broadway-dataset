@@ -30,30 +30,9 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Performer"
-      performer: "Alan H Green"
-      person_id: "1831"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Alena Watters"
-      person_id: "2434"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Sister Mary Lazarus"
       performer: "Audrie Neenan"
       person_id: "7659"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Blake Hammond"
-      person_id: "11714"
       billing: null
       start: null
       end: null
@@ -129,13 +108,6 @@ people:
       end: null
       note: null
     - character: "Performer"
-      performer: "Holly Davis"
-      person_id: "47142"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
       performer: "Jennifer Allen"
       person_id: "54496"
       billing: null
@@ -199,13 +171,6 @@ people:
       end: null
       note: null
     - character: "Performer"
-      performer: "Madeleine Doherty"
-      person_id: "71250"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
       performer: "Marissa Perry"
       person_id: "74284"
       billing: null
@@ -234,13 +199,6 @@ people:
       end: null
       note: null
     - character: "Performer"
-      performer: "Rashidra Scott"
-      person_id: "91437"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
       performer: "Roberta Wall"
       person_id: "95085"
       billing: null
@@ -261,23 +219,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Performer"
-      performer: "Wendy James"
-      person_id: "109697"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Unnamed role"
       performer: "Raven-Symoné"
       person_id: "pbp-ravensymone"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Rashidra Scott"
-      person_id: "91437"
       billing: null
       start: null
       end: null
@@ -2088,17 +2032,12 @@ No pre-Broadway engagement recorded.
 | Monsignor O'Hara | Fred Applegate |
 | Mother Superior | Victoria Clark |
 | Pablo | Caesar Samayoa |
-| Performer | Wendy James |
-| Performer | Blake Hammond |
 | Performer | CJ Greer |
 | Performer | Charl Brown |
 | Performer | Chris Bohannon |
 | Performer | Christina DeCicco |
-| Performer | Alan H Green |
 | Performer | Corbin Reid |
-| Performer | Alena Watters |
 | Performer | Ernie Pruneda |
-| Performer | Holly Davis |
 | Performer | Jennifer Allen |
 | Performer | Jennifer Simard |
 | Performer | Kevin Ligon |
@@ -2106,10 +2045,8 @@ No pre-Broadway engagement recorded.
 | Performer | Lael Van+Keuren |
 | Performer | Lance Roberts |
 | Performer | Louise Madison |
-| Performer | Madeleine Doherty |
 | Performer | Marissa Perry |
 | Performer | Natalie Bradshaw |
-| Performer | Rashidra Scott |
 | Performer | Roberta Wall |
 | Sister Mary Lazarus | Audrie Neenan |
 | Sister Mary Patrick | Sarah Bolt |
@@ -2117,7 +2054,6 @@ No pre-Broadway engagement recorded.
 | TJ | Demond Green |
 | Unnamed role | Carolee Carmello |
 | Unnamed role | Jennifer Allen |
-| Unnamed role | Rashidra Scott |
 | Unnamed role | Raven-Symoné |
 
 Roles are alphabetical; the source does not preserve billing order.

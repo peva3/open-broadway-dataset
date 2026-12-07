@@ -213,13 +213,6 @@ people:
       end: null
       note: null
     - character: "Chorus"
-      performer: "Jackie Hurlbut"
-      person_id: "50807"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Chorus"
       performer: "Jean Russell"
       person_id: "53734"
       billing: null
@@ -647,7 +640,6 @@ No pre-Broadway engagement recorded.
 | Chorus | George Oliver |
 | Chorus | Harry Kirby |
 | Chorus | Jack Edwards |
-| Chorus | Jackie Hurlbut |
 | Chorus | Ann Loomis |
 | Chorus | Jean Russell |
 | Chorus | Jimmy Ardell |

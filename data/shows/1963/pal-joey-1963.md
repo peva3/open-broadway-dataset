@@ -45,13 +45,6 @@ people:
       end: null
       note: null
     - character: "Ensemble/Other Roles"
-      performer: "Art Barnett"
-      person_id: "6774"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
       performer: "Babs Warden"
       person_id: "8052"
       billing: null
@@ -101,20 +94,6 @@ people:
       end: null
       note: null
     - character: "Dancer"
-      performer: "Carole Kroon"
-      person_id: "14868"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Charles Basile"
-      person_id: "15957"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dancer"
       performer: "Daniel Jasinski"
       person_id: "20957"
       billing: null
@@ -128,20 +107,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Dancer"
-      performer: "Dorothy D'Honau"
-      person_id: "24976"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dancer"
-      performer: "Dorothy Dushock"
-      person_id: "25052"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Gladys Bumps"
       performer: "Elaine Dunn"
       person_id: "28863"
@@ -149,23 +114,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Emory Bass"
-      person_id: "30985"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Commissioner O'Brien"
       performer: "George Church"
       person_id: "38515"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dancer"
-      performer: "George Zima"
-      person_id: "39638"
       billing: null
       start: null
       end: null
@@ -191,23 +142,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Dancer"
-      performer: "Jann Le Prade"
-      person_id: "53035"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble/Other Roles"
       performer: "Jim Hovis"
       person_id: "55492"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "John Coyle"
-      person_id: "57178"
       billing: null
       start: null
       end: null
@@ -243,27 +180,6 @@ people:
     - character: "Dancer"
       performer: "Larry Davids"
       person_id: "64674"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Lester Wilson"
-      person_id: "66879"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dancer"
-      performer: "Marilyn D'Honau"
-      person_id: "73825"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Sandra"
-      performer: "Mercedes Ellington"
-      person_id: "78205"
       billing: null
       start: null
       end: null
@@ -313,13 +229,6 @@ people:
     - character: "Ensemble/Other Roles"
       performer: "Shelia Cass"
       person_id: "99697"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Shellie Farrell"
-      person_id: "99726"
       billing: null
       start: null
       end: null
@@ -712,21 +621,15 @@ No pre-Broadway engagement recorded.
 | Dancer | Sigyn Lund |
 | Dancer | Carmen Morales |
 | Dancer | Carol Carlin |
-| Dancer | Carole Kroon |
 | Dancer | Alan Castner |
 | Dancer | Daniel Jasinski |
 | Dancer | David Lober |
 | Dancer | "ii" David Lober |
-| Dancer | Dorothy D'Honau |
-| Dancer | Dorothy Dushock |
-| Dancer | George Zima |
 | Dancer | Gerard Brentte |
 | Dancer | Hamp Dickens |
-| Dancer | Jann Le Prade |
 | Dancer | Jim Hovis |
 | Dancer | Judith Haskell |
 | Dancer | Larry Davids |
-| Dancer | Marilyn D'Honau |
 | Dancer | Babs Warden |
 | Dancer | Nancy Baron |
 | Dancer | Barbara Richman |
@@ -745,19 +648,13 @@ No pre-Broadway engagement recorded.
 | Dancer; Schultz | George Zima |
 | Ensemble/Other Roles | Sigyn Lund |
 | Ensemble/Other Roles | Carol Carlin |
-| Ensemble/Other Roles | Charles Basile |
 | Ensemble/Other Roles | Alan Castner |
-| Ensemble/Other Roles | Emory Bass |
 | Ensemble/Other Roles | Jim Hovis |
-| Ensemble/Other Roles | John Coyle |
 | Ensemble/Other Roles | John D Seymour |
-| Ensemble/Other Roles | Lester Wilson |
-| Ensemble/Other Roles | Art Barnett |
 | Ensemble/Other Roles | Babs Warden |
 | Ensemble/Other Roles | Nancy Baron |
 | Ensemble/Other Roles | Roy Smith |
 | Ensemble/Other Roles | Shelia Cass |
-| Ensemble/Other Roles | Shellie Farrell |
 | Ernest | Emory Bass |
 | Gladys Bumps | Elaine Dunn |
 | Joey Evans | Bob Fosse |
@@ -770,7 +667,6 @@ No pre-Broadway engagement recorded.
 | Melba Snyder | Kay Medford |
 | Mike Spears | Art Barnett |
 | Mr. Hoople | John Davenport Seymour |
-| Sandra | Mercedes Ellington |
 | Valerie | Betty Hyatt Linton |
 | Valerie | Betty Linton |
 | Vera Simpson | Viveca Lindfors |

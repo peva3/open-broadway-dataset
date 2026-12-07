@@ -121,23 +121,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "John Claggart, Master-At-Arms"
-      performer: "John Devlin"
-      person_id: "57267"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "John Thorp"
       performer: "Joseph Della Sorte"
       person_id: "59537"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Marine Corporal"
-      performer: "Laried Montgomery"
-      person_id: "64621"
       billing: null
       start: null
       end: null
@@ -774,12 +760,10 @@ No pre-Broadway engagement recorded.
 | Grimer | De Wayne Oliver |
 | Harker | Ron Tassone |
 | John Claggart | John Devlin |
-| John Claggart, Master-At-Arms | John Devlin |
 | John Thorp | Joseph Della Sorte |
 | Lt. Roger Mordant | Michael Tartel |
 | Lt. William Radcliffe | William Countryman |
 | Marine Corporal | Danny Villa |
-| Marine Corporal | Laried Montgomery |
 | Marine Corporal; Stoker | Laried Montgomery |
 | Marsten | Tim Ramirez |
 | Molly | Susan Hufford |

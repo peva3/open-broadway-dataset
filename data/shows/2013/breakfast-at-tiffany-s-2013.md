@@ -37,27 +37,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Performer"
-      performer: "Danny Binstock"
-      person_id: "21148"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Eddie Korbich"
-      person_id: "26768"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Elisabeth Anthony Gray"
-      person_id: "29391"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Holly Golightly"
       performer: "Emilia Clarke"
       person_id: "30625"
@@ -68,69 +47,6 @@ people:
     - character: "Doc Golightly"
       performer: "George Wendt"
       person_id: "39597"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "James Yaegashi"
-      person_id: "52314"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "John Rothman"
-      person_id: "58461"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Kate Cullen Roberts"
-      person_id: "62014"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Lee Wilkof"
-      person_id: "65767"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Murphy Guyer"
-      person_id: "83012"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Paolo Montalban"
-      person_id: "86718"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Pedro Carmo"
-      person_id: "88432"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Suzanne Bertish"
-      person_id: "102304"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Tony Torn"
-      person_id: "105981"
       billing: null
       start: null
       end: null
@@ -776,18 +692,6 @@ No pre-Broadway engagement recorded.
 | Madame Spanella; Stern Lady Boss | Suzanne Bertish |
 | Mag Wildwood | Kate Cullen Roberts |
 | OJ Berman | Lee Wilkof |
-| Performer | Suzanne Bertish |
-| Performer | Tony Torn |
-| Performer | Danny Binstock |
-| Performer | Eddie Korbich |
-| Performer | Elisabeth Anthony Gray |
-| Performer | James Yaegashi |
-| Performer | John Rothman |
-| Performer | Kate Cullen Roberts |
-| Performer | Lee Wilkof |
-| Performer | Murphy Guyer |
-| Performer | Paolo Montalban |
-| Performer | Pedro Carmo |
 | Reporter and others | Danny Binstock |
 | Rusty Trawler | Tony Torn |
 | Rusty's Servant and others | Paolo Montalban |

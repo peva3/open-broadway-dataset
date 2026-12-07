@@ -31,13 +31,6 @@ venues:
 people:
   cast:
     - character: "Ensemble"
-      performer: "Albert Popwell"
-      person_id: "2198"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
       performer: "Amy Rousselle"
       person_id: "4425"
       billing: null
@@ -68,20 +61,6 @@ people:
     - character: "Eddie Satin"
       performer: "\"ii\" Billy Daniels"
       person_id: "11496"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Bob Daley"
-      person_id: "11970"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Hoodlum"
-      performer: "Buck Heller"
-      person_id: "13355"
       billing: null
       start: null
       end: null
@@ -156,13 +135,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble"
-      performer: "Lester Wilson"
-      person_id: "66879"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Lola"
       performer: "Lola Falana"
       person_id: "68414"
@@ -180,13 +152,6 @@ people:
     - character: "Lopez"
       performer: "Louise Quick"
       person_id: "69585"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Mabel Robinson"
-      person_id: "71090"
       billing: null
       start: null
       end: null
@@ -848,15 +813,11 @@ No pre-Broadway engagement recorded.
 | Eddie Satin | "ii" Billy Daniels |
 | Ensemble | Stephen Taylor |
 | Ensemble | Theresa Merritt |
-| Ensemble | Bob Daley |
-| Ensemble | Albert Popwell |
 | Ensemble | Harold Pierson |
 | Ensemble | Amy Rousselle |
 | Ensemble | Kenneth Scott |
 | Ensemble | Lamont Washington |
-| Ensemble | Lester Wilson |
 | Ensemble | Louise Quick |
-| Ensemble | Mabel Robinson |
 | Ensemble | Marguerite Delain |
 | Ensemble | Baayork Lee |
 | Ensemble | Ralph Vucci |
@@ -870,7 +831,6 @@ No pre-Broadway engagement recorded.
 | Fight Announcer | Maxwell Glanville |
 | Frank | Louis Gossett |
 | Frank | Louis Gossett, Jr. |
-| Hoodlum | Buck Heller |
 | Joe Wellington | Sammy Davis Jr. |
 | Lola | Lola Falana |
 | Lopez | Jaime Rogers |

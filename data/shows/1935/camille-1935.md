@@ -121,20 +121,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "The Doctor"
-      performer: "Walter Beck"
-      person_id: "108930"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Arthur"
-      performer: "William Phillips"
-      person_id: "111312"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Count De Giray; The Doctor"
       performer: "Walter Beck"
       person_id: "108930"
@@ -308,7 +294,6 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Anais | Genevieve Frizzell |
 | Armand Duval | Richard Waring |
-| Arthur | William Phillips |
 | Arthur; Servant | William Phillips |
 | Baron De Varville | Averell Harris |
 | Count De Giray; The Doctor | Walter Beck |
@@ -325,7 +310,6 @@ No pre-Broadway engagement recorded.
 | Saint Gaudens | Sayre Crawley |
 | Servant | Pedro A Galvan |
 | Servant | Pedro Galvan |
-| The Doctor | Walter Beck |
 
 Roles are alphabetical; the source does not preserve billing order.
 

@@ -121,13 +121,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Mrs. Bean"
-      performer: "Margaret Barker"
-      person_id: "72287"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Belle"
       performer: "Marie Hunt"
       person_id: "73523"
@@ -391,7 +384,6 @@ No pre-Broadway engagement recorded.
 | Hap Nichols | John Garfield |
 | Hap Nichols | Jules Garfield |
 | Homer Jobes | Art Smith |
-| Mrs. Bean | Margaret Barker |
 | Mrs. Bean; Mrs. Carsons | Margaret Barker |
 | Mrs. Walters | Tony Kraber |
 | Mrs. Walters | Hildur Lanmark |

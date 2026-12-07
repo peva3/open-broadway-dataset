@@ -44,13 +44,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "English Servant"
-      performer: "Amanda Leigh Cobb"
-      person_id: "4187"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Nicholas Chernyshevsky"
       performer: "Andrew McGinn"
       person_id: "4763"
@@ -100,23 +93,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Semlov"
-      performer: "Brian Sgambati"
-      person_id: "12950"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Perotkin"
       performer: "David Christopher Wells"
       person_id: "21617"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Zenkowicz"
-      performer: "David Cromwell"
-      person_id: "21646"
       billing: null
       start: null
       end: null
@@ -131,20 +110,6 @@ people:
     - character: "Gottfried Kinkel"
       performer: "David Manis"
       person_id: "22029"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Vetoshnikov"
-      performer: "David Pittu"
-      person_id: "22143"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Polish émigré"
-      performer: "Denis Butkus"
-      person_id: "22934"
       billing: null
       start: null
       end: null
@@ -212,13 +177,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Olga, as a child"
-      performer: "Kat Peters"
-      person_id: "61975"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Mary Sutherland"
       performer: "Kellie Overbey"
       person_id: "63065"
@@ -236,20 +194,6 @@ people:
     - character: "Natasha Tuchkov Ogarev"
       performer: "Martha Plimpton"
       person_id: "75148"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "English Servant"
-      performer: "Matt Dickson"
-      person_id: "76569"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Rose"
-      performer: "Mia Barron"
-      person_id: "78372"
       billing: null
       start: null
       end: null
@@ -292,13 +236,6 @@ people:
     - character: "Ensemble"
       performer: "Sophie Rudin"
       person_id: "100626"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Henry"
-      performer: "Tolan Aman"
-      person_id: "105267"
       billing: null
       start: null
       end: null
@@ -1172,8 +1109,6 @@ No pre-Broadway engagement recorded.
 | Doctor at the Seashore | David Harbour |
 | Emily Jones | Jenn Lyon |
 | Emily Jones | Jennifer Lyon |
-| English Servant | Amanda Leigh Cobb |
-| English Servant | Matt Dickson |
 | English Servant; Giuseppe Mazzini; Semlov | Brian Sgambati |
 | English Servant; Henry | Tolan Aman |
 | English Servant; Olga | Amanda Leigh Cobb |
@@ -1182,7 +1117,6 @@ No pre-Broadway engagement recorded.
 | Ensemble | Beckett Melville |
 | Ernest Jones | Robert Stanton |
 | Gottfried Kinkel | David Manis |
-| Henry | Tolan Aman |
 | Ivan Turgenev | Jason Butler Harner |
 | Joanna Kinkel | Bianca Amato |
 | Karl Marx | Adam Dannheisser |
@@ -1197,21 +1131,15 @@ No pre-Broadway engagement recorded.
 | Natasha Tuchkov Ogarev | Martha Plimpton |
 | Nicholas Chernyshevsky | Andrew McGinn |
 | Nicholas Ogarev | Josh Hamilton |
-| Olga, as a child | Kat Peters |
 | Olga, as a young child | Vivien Kells |
 | Perotkin | David Christopher Wells |
-| Polish émigré | Denis Butkus |
-| Rose | Mia Barron |
 | Rose; Teresina | Mia Barron |
 | Sasha, as a child | Evan Daves |
-| Semlov | Brian Sgambati |
 | Sleptsov | Scott Parkinson |
 | Tata | Annie Purcell |
 | Tchorzewski | Michael Carlsen |
 | Teresa Kossuth | Erika Rolfsrud |
-| Vetoshnikov | David Pittu |
 | Waiter | Eric Sheffer Stevens |
-| Zenkowicz | David Cromwell |
 
 Roles are alphabetical; the source does not preserve billing order.
 

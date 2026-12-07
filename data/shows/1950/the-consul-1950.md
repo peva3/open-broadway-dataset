@@ -191,13 +191,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "The Secretary"
-      performer: "Gloria Lane"
-      person_id: "41092"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Chief Police Agent"
       performer: "Leon Lischiner"
       person_id: "pbp-leonlischiner"
@@ -215,13 +208,6 @@ people:
     - character: "Unnamed role"
       performer: "Norman Kelley"
       person_id: "85426"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Lydia Summers"
-      person_id: "70321"
       billing: null
       start: null
       end: null
@@ -722,10 +708,8 @@ No pre-Broadway engagement recorded.
 | Secretary | Gloria Lane |
 | The Foreign Woman | Maria Marlo |
 | The Mother | Marie Powers |
-| The Secretary | Gloria Lane |
 | The Secretary | Rosemary Kuhlman |
 | Unnamed role | David Aiken |
-| Unnamed role | Lydia Summers |
 | Unnamed role | Norman Kelley |
 | Unnamed role | Russell George |
 | Unnamed role | Bruni Falcon |

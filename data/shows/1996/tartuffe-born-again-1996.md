@@ -100,23 +100,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Unnamed role"
-      performer: "Richard Bekins"
-      person_id: "92511"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ms. De Salle"
       performer: "Susie Duff"
       person_id: "102265"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "T Scott Cunningham"
-      person_id: "102840"
       billing: null
       start: null
       end: null
@@ -412,8 +398,6 @@ No pre-Broadway engagement recorded.
 | Orgon | David Schramm |
 | Production Assistant | Jeanne Hime |
 | Tartuffe | John Glover |
-| Unnamed role | T Scott Cunningham |
-| Unnamed role | Richard Bekins |
 | Valère | T Scott Cunningham |
 | Visitor | Peter Rini |
 

@@ -37,13 +37,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "First Soldier"
-      performer: "Coburn Goodwin"
-      person_id: "19241"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Inn Keeper"
       performer: "D M Bishop"
       person_id: "20354"
@@ -79,13 +72,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Second Peasant Girl"
-      performer: "Helen Wilson"
-      person_id: "45702"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Francesca"
       performer: "Jane Cowl"
       person_id: "52523"
@@ -110,13 +96,6 @@ people:
     - character: "Lucrezia"
       performer: "Katherine Emmett"
       person_id: "62248"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Marco"
-      performer: "Lewis Martin"
-      person_id: "67040"
       billing: null
       start: null
       end: null
@@ -333,14 +312,12 @@ No pre-Broadway engagement recorded.
 | Corrado | Hale Norcross |
 | Costanza; Second Peasant Girl | Helen Wilson |
 | First Peasant Girl | Marion Evenson |
-| First Soldier | Coburn Goodwin |
 | First Soldier; Messenger | Coburn Goodwin |
 | Francesca | Jane Cowl |
 | Giovanni | Guy Standing |
 | Inn Keeper | D M Bishop |
 | Lucrezia | Katherine Emmett |
 | Luigi | Robert Lowe |
-| Marco | Lewis Martin |
 | Marco; First Courier | Lewis Martin |
 | Mirra | Virginia Norton |
 | Nita | Joyce Carey |
@@ -348,7 +325,6 @@ No pre-Broadway engagement recorded.
 | Pulci | Lionel Hogarth |
 | Second Courier | George Graves |
 | Second Courier; Sergeant | George L Graves |
-| Second Peasant Girl | Helen Wilson |
 | Second Soldier | Franc C Strang |
 | Tessa; First Peasant Girl | Marion Evensen |
 | Valentino | William R Randall |

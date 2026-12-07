@@ -31,13 +31,6 @@ venues:
 people:
   cast:
     - character: "Corps de Ballet"
-      performer: "Arthur Partington"
-      person_id: "7227"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Corps de Ballet"
       performer: "Audrey Peters"
       person_id: "7639"
       billing: null
@@ -54,13 +47,6 @@ people:
     - character: "Corps de Ballet"
       performer: "Betty Hyatt"
       person_id: "10649"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Shirley Simpkins"
-      performer: "Carole Coleman"
-      person_id: "14860"
       billing: null
       start: null
       end: null
@@ -226,13 +212,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "A Popular Girl"
-      performer: "Jacqueline Dodge"
-      person_id: "50945"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Corps de Ballet"
       performer: "Jean Marie Caples"
       person_id: "53648"
@@ -332,13 +311,6 @@ people:
       end: null
       note: null
     - character: "Singer"
-      performer: "Nathaniel Frey"
-      person_id: "83963"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Singer"
       performer: "Neil Harwood"
       person_id: "84129"
       billing: null
@@ -355,13 +327,6 @@ people:
     - character: "Harrison Floy"
       performer: "Phil Silvers"
       person_id: "89628"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "A Popular Gril's Friend"
-      performer: "Raul Celada"
-      person_id: "91446"
       billing: null
       start: null
       end: null
@@ -397,20 +362,6 @@ people:
     - character: "Corps de Ballet"
       performer: "Roy Tobias"
       person_id: "96640"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Playmate of the Boy at the Picnic"
-      performer: "Sondra Lee"
-      person_id: "100513"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Coach"
-      performer: "Tom Glennon"
-      person_id: "105407"
       billing: null
       start: null
       end: null
@@ -467,27 +418,6 @@ people:
     - character: "Unnamed role"
       performer: "Joan Roberts"
       person_id: "56012"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Joey Faye"
-      person_id: "56655"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Hubert Ogglethorpe; Hubert Ogglethorpe"
-      performer: "Mark Dawson"
-      person_id: "74610"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Fran; Fran"
-      performer: "Lois Lee"
-      person_id: "68349"
       billing: null
       start: null
       end: null
@@ -1048,12 +978,9 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | A Betting Man | George Spelvin |
 | A Boy at the Picnic; Corps de Ballet | Arthur Partington |
-| A Popular Girl | Jacqueline Dodge |
 | A Popular Girl; Corps de Ballet | Jacqueline Dodge |
-| A Popular Gril's Friend | Raul Celada |
 | A Popular Gril's Friend; Corps de Ballet | Raul Celada |
 | Another Betting Man | Howard Lenters |
-| Coach | Tom Glennon |
 | Coach; Singer | Tom Glennon |
 | Corps de Ballet | Tommy Morton |
 | Corps de Ballet | Toni Stuart |
@@ -1078,7 +1005,6 @@ No pre-Broadway engagement recorded.
 | Corps de Ballet | Kenneth Spaulding |
 | Corps de Ballet | Leonard Claret |
 | Corps de Ballet | Louisa Lewis |
-| Corps de Ballet | Arthur Partington |
 | Corps de Ballet | Audrey Peters |
 | Corps de Ballet | Ray Kirchner |
 | Corps de Ballet | Roy Tobias |
@@ -1087,19 +1013,15 @@ No pre-Broadway engagement recorded.
 | Elmer Simpkins, Jr. | Donald Harris |
 | Elmer Simpkins; Singer | Nathaniel Frey |
 | Fran | Lois Lee |
-| Fran; Fran | Lois Lee |
 | General Longstreet | Clay Clement |
 | Harrison Floy | Phil Silvers |
 | Henry Longstreet | Jack McCauley |
 | Henry Longstreet | John McCauley |
 | Hubert Ogglethorpe | Mark Dawson |
-| Hubert Ogglethorpe; Hubert Ogglethorpe | Mark Dawson |
 | Mr. Anderson | William David |
 | Mr. Pontdue | Joey Faye |
 | Nancy | Helen Gallagher |
-| Playmate of the Boy at the Picnic | Sondra Lee |
 | Sara Longstreet | Nanette Fabray |
-| Shirley Simpkins | Carole Coleman |
 | Shirley Simpkins; Singer | Carole Coleman |
 | Singer | Dorothy Karrol |
 | Singer | Edward Cole |
@@ -1113,7 +1035,6 @@ No pre-Broadway engagement recorded.
 | Singer | John Dennis |
 | Singer | Margaret Gavan |
 | Singer | Nancy Babcock |
-| Singer | Nathaniel Frey |
 | Singer | Neil Harwood |
 | Singer | Ray Cook |
 | Singer | "i" Ray Cook |
@@ -1122,7 +1043,6 @@ No pre-Broadway engagement recorded.
 | Stevie Longstreet | Johnny Stewart |
 | Uncle Willie | Paul Godkin |
 | Unnamed role | Joan Roberts |
-| Unnamed role | Joey Faye |
 
 Roles are alphabetical; the source does not preserve billing order.
 

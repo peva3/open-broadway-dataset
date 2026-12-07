@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Chorus Boy"
-      performer: "Arthur Grahl"
-      person_id: "7026"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Chorus Girl"
       performer: "Barbara Michaels"
       person_id: "8323"
@@ -86,23 +79,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Lola"
-      performer: "Dorene Kilmer"
-      person_id: "24590"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Chorus Boy"
       performer: "Edward Kerrigan"
       person_id: "28039"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Vassilli"
-      performer: "Edward Pfeiffer"
-      person_id: "28206"
       billing: null
       start: null
       end: null
@@ -145,13 +124,6 @@ people:
     - character: "Phil Dolan II"
       performer: "Jack Williams"
       person_id: "50756"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Chorus Boy"
-      performer: "John Nola"
-      person_id: "58241"
       billing: null
       start: null
       end: null
@@ -282,13 +254,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Leon"
-      performer: "Robert Lindgren"
-      person_id: "94426"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Chorus Girl"
       performer: "Ruth Sobotka"
       person_id: "97424"
@@ -299,13 +264,6 @@ people:
     - character: "Chorus Girl"
       performer: "Sonya Lindgren"
       person_id: "100585"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Chorus Boy"
-      performer: "Ted Adkins"
-      person_id: "103161"
       billing: null
       start: null
       end: null
@@ -608,14 +566,11 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Anushka | Patricia Wilkes |
 | Ballet Stage Manager | Bertram Wood |
-| Chorus Boy | Ted Adkins |
 | Chorus Boy | Tim Everett |
 | Chorus Boy | Timmy Everett |
 | Chorus Boy | Edward Kerrigan |
 | Chorus Boy | Jack Leigh |
-| Chorus Boy | John Nola |
 | Chorus Boy | Johnny Bowen |
-| Chorus Boy | Arthur Grahl |
 | Chorus Boy | Marvin Arnold |
 | Chorus Boy; Cop | Arthur Grahl |
 | Chorus Boy; Dimitri | Ted Adkins |
@@ -643,9 +598,7 @@ No pre-Broadway engagement recorded.
 | Frankie Frayne | Kay Coulter |
 | Junior | Bobby Van |
 | Konstantine Morrosine | Nicholas Orloff |
-| Leon | Robert Lindgren |
 | Lil Dolan | Eleanor Williams |
-| Lola | Dorene Kilmer |
 | Mishka | Patrick Welch |
 | Peggy Porterfield | Elaine Stritch |
 | Phil Dolan II | Jack Williams |
@@ -655,7 +608,6 @@ No pre-Broadway engagement recorded.
 | Sidney Cohn | Joshua Shelley |
 | Stage Manager | George Church |
 | Thug | Nathaniel Frey |
-| Vassilli | Edward Pfeiffer |
 | Vera Barnova | Vera Zorina |
 | Young Phil Dolan III | David Winters |
 

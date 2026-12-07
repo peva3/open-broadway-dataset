@@ -31,13 +31,6 @@ venues:
 people:
   cast:
     - character: "Citizen of New York"
-      performer: "Amanda McBroom"
-      person_id: "4189"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Citizen of New York"
       performer: "Anita Morris"
       person_id: "5144"
       billing: null
@@ -54,20 +47,6 @@ people:
     - character: "Citizen of New York"
       performer: "Bobby Johnson"
       person_id: "12297"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Citizen of New York"
-      performer: "Cathy Brewer Moore"
-      person_id: "15514"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Cecelia Norfleet"
-      person_id: "15556"
       billing: null
       start: null
       end: null
@@ -108,22 +87,8 @@ people:
       end: null
       note: null
     - character: "Citizen of New York"
-      performer: "Felix Greco"
-      person_id: "33617"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Citizen of New York"
       performer: "Frank Pietri"
       person_id: "35858"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Citizen of New York"
-      performer: "Gerry O'Hara"
-      person_id: "40121"
       billing: null
       start: null
       end: null
@@ -156,13 +121,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Citizen of New York"
-      performer: "Judy McCauley"
-      person_id: "60803"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Jerry Ryan"
       performer: "\"i\" Ken Howard"
       person_id: "63168"
@@ -187,13 +145,6 @@ people:
     - character: "Performer"
       performer: "Merel Poloway"
       person_id: "78245"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Michele Lee"
-      person_id: "79383"
       billing: null
       start: null
       end: null
@@ -257,13 +208,6 @@ people:
     - character: "Citizen of New York"
       performer: "Thomas J Walsh"
       person_id: "104566"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dentist"
-      performer: "Tom Urich"
-      person_id: "105656"
       billing: null
       start: null
       end: null
@@ -1162,20 +1106,15 @@ No pre-Broadway engagement recorded.
 | Citizen of New York | William Swiggard |
 | Citizen of New York | Yolanda Raven |
 | Citizen of New York | Bobby Johnson |
-| Citizen of New York | Cathy Brewer Moore |
 | Citizen of New York | Chris Wilzak |
 | Citizen of New York | Clyde Walker |
 | Citizen of New York | Don Swanson |
 | Citizen of New York | Dona D Vaughn |
 | Citizen of New York | Eileen Casey |
-| Citizen of New York | Felix Greco |
 | Citizen of New York | Frank Pietri |
-| Citizen of New York | Gerry O'Hara |
-| Citizen of New York | Amanda McBroom |
 | Citizen of New York | Anita Morris |
 | Citizen of New York | John Almberg |
 | Citizen of New York | Judy Gibson |
-| Citizen of New York | Judy McCauley |
 | Citizen of New York | Michael Reed |
 | Citizen of New York | Michon Peacock |
 | Citizen of New York | Baayork Lee |
@@ -1190,17 +1129,14 @@ No pre-Broadway engagement recorded.
 | Citizen of New York; Oscar | Gerry O'Hara |
 | Citizen of New York; Tess | Amanda McBroom |
 | David | Tommy Tune |
-| Dentist | Tom Urich |
 | Gittel Mosca | Michele Lee |
 | Gittel Mosca | Patti Karr |
 | Jerry Ryan | Ken Howard |
 | Jerry Ryan | "i" Ken Howard |
 | Julio Gonzales | Giancarlo Esposito |
 | Loida Gonzales | Loida Iglesias |
-| Performer | Cecelia Norfleet |
 | Performer | Jerry Yoder |
 | Performer | Merel Poloway |
-| Performer | Michele Lee |
 | Sophie | Cecelia Norfleet |
 | Sparkle | LaMonté Peterson |
 | Unnamed role | Joshie Jo Armstead |

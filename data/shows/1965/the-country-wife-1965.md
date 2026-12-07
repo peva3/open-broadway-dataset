@@ -30,37 +30,9 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Ensemble"
-      performer: "Amy Irving"
-      person_id: "4378"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Angela Wood"
-      person_id: "4996"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Barry Symonds"
-      person_id: "8597"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Mrs. Squeamish"
       performer: "Beatrice Manley"
       person_id: "8837"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Carlo Mazzone Clementi"
-      person_id: "14482"
       billing: null
       start: null
       end: null
@@ -72,30 +44,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble"
-      performer: "Craig Ward"
-      person_id: "20005"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "David Sullivan"
-      person_id: "22328"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Old Lady Squeamish"
       performer: "Edith Gresham"
       person_id: "27078"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Edward Cicciarelli"
-      person_id: "27768"
       billing: null
       start: null
       end: null
@@ -107,23 +58,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble"
-      performer: "Elaine Eldridge"
-      person_id: "28864"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Mrs. Margery Pinchwife"
       performer: "Elizabeth Huddle"
       person_id: "29616"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Erica Yohn"
-      person_id: "31315"
       billing: null
       start: null
       end: null
@@ -135,48 +72,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble"
-      performer: "Glenn Maze"
-      person_id: "40981"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Jack Waltzer"
-      person_id: "50728"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "James Dukas"
-      person_id: "51430"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Jeff David"
-      person_id: "54163"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Lincoln Kilpatrick"
-      person_id: "67709"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Louis Zorich"
-      person_id: "69312"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Lucy"
       performer: "Marcie Hubert"
       person_id: "72199"
@@ -184,23 +79,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble"
-      performer: "Mariclare Costello"
-      person_id: "73303"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "A Quack"
       performer: "Michael Granger"
       person_id: "78725"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Paul Dwyer"
-      person_id: "87573"
       billing: null
       start: null
       end: null
@@ -219,23 +100,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble"
-      performer: "Richard Levy"
-      person_id: "92919"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Mr. Pinchwife"
       performer: "Robert Haswell"
       person_id: "94227"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Robert Phalen"
-      person_id: "94663"
       billing: null
       start: null
       end: null
@@ -254,13 +121,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble"
-      performer: "Ruth Attaway"
-      person_id: "97046"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Mrs. Dainty Fidget"
       performer: "Shirley Jac Wagner"
       person_id: "99920"
@@ -271,27 +131,6 @@ people:
     - character: "Mr. Horner"
       performer: "Stacy Keach"
       person_id: "100766"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Stanley Beck"
-      person_id: "100842"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Tom Rosqui"
-      person_id: "105591"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Victoria Symonds"
-      person_id: "107320"
       billing: null
       start: null
       end: null
@@ -752,29 +591,6 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | A Quack | Michael Granger |
-| Ensemble | Stanley Beck |
-| Ensemble | Tom Rosqui |
-| Ensemble | Victoria Symonds |
-| Ensemble | Carlo Mazzone Clementi |
-| Ensemble | Craig Ward |
-| Ensemble | David Sullivan |
-| Ensemble | Edward Cicciarelli |
-| Ensemble | Elaine Eldridge |
-| Ensemble | Erica Yohn |
-| Ensemble | Glenn Maze |
-| Ensemble | Amy Irving |
-| Ensemble | Angela Wood |
-| Ensemble | Jack Waltzer |
-| Ensemble | James Dukas |
-| Ensemble | Jeff David |
-| Ensemble | Lincoln Kilpatrick |
-| Ensemble | Louis Zorich |
-| Ensemble | Mariclare Costello |
-| Ensemble | Barry Symonds |
-| Ensemble | Paul Dwyer |
-| Ensemble | Richard Levy |
-| Ensemble | Robert Phalen |
-| Ensemble | Ruth Attaway |
 | Lucy | Marcie Hubert |
 | Matou | Frank Bayer |
 | Merchants, thieves, pimps and bawds | Stanley Beck |

@@ -51,27 +51,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Psychiatrist"
-      performer: "Alicia Irving"
-      person_id: "3530"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Young Writer"
-      performer: "Bryan Batt"
-      person_id: "13289"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "3rd Harem Girl (Jean)"
-      performer: "Colleen Dunn"
-      person_id: "19354"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Joanna"
       performer: "Darlene Wilson"
       person_id: "21300"
@@ -82,13 +61,6 @@ people:
     - character: "Morino"
       performer: "Darrin Baker"
       person_id: "21337"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Sammy"
-      performer: "David Eric"
-      person_id: "21710"
       billing: null
       start: null
       end: null
@@ -121,51 +93,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Lisa"
-      performer: "Kim Huber"
-      person_id: "63799"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "2nd Harem Girl"
-      performer: "Lada Boder"
-      person_id: "64488"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Mary"
       performer: "Lauren Kennedy"
       person_id: "65076"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Cliff"
-      performer: "Matthew Dickens"
-      person_id: "76681"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Film Actor"
-      performer: "Rich Hebert"
-      person_id: "92438"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Manfred"
-      performer: "Rick Podell"
-      person_id: "93349"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Choreographer"
-      performer: "Rick Sparks"
-      person_id: "93361"
       billing: null
       start: null
       end: null
@@ -177,51 +107,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Police Chief"
-      performer: "Sal Mistretta"
-      person_id: "97834"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Beautician"
-      performer: "Sandra Allen"
-      person_id: "98460"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Salesman"
-      performer: "Steven Stein Grainger"
-      person_id: "101714"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Heather"
-      performer: "Susan Dawn Carson"
-      person_id: "102064"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "2nd Financeman"
-      performer: "Tom Alan Robbins"
-      person_id: "105274"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Artie Green"
       performer: "Vincent Tumeo"
       person_id: "107480"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Joanna"
-      performer: "Wendy Walter"
-      person_id: "109715"
       billing: null
       start: null
       end: null
@@ -243,13 +131,6 @@ people:
     - character: "Unnamed role"
       performer: "John Barrowman"
       person_id: "56851"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Steven Stein Grainger"
-      person_id: "101714"
       billing: null
       start: null
       end: null
@@ -2302,56 +2183,39 @@ No pre-Broadway engagement recorded.
 | 1st Financeman; Film Actor; Salesman | Rich Hebert |
 | 1st Harem Girl; Beautician | Sandra Allen |
 | 1st Masseuse; Mary | Lauren Kennedy Brady |
-| 2nd Financeman | Tom Alan Robbins |
 | 2nd Financeman; Party Guest; Salesman | Tom Alan Robbins |
-| 2nd Harem Girl | Lada Boder |
 | 2nd Harem Girl; Beautician | Lada Boder |
 | 2nd Masseuse; Heather | Susan Dawn Carson |
-| 3rd Harem Girl (Jean) | Colleen Dunn |
 | 3rd Harem Girl (Jean); Beautician; Hedy Lamarr | Colleen Dunn |
 | Artie Green | Vincent Tumeo |
 | Astrologer; Joanna | Wendy Walter |
-| Beautician | Sandra Allen |
 | Betty Schaefer | Alice Ripley |
 | Cecil B. DeMille | Alan Oppenheimer |
-| Choreographer | Rick Sparks |
 | Choreographer; Salesman | Rick Sparks |
-| Cliff | Matthew Dickens |
 | Cliff; Salesman; Young Guard | Matthew Dickens |
 | DeMille's Assistant; Salesman; Young Writer | Bryan Batt |
 | Doctor; Lisa | Kim Huber |
-| Film Actor | Rich Hebert |
-| Heather | Susan Dawn Carson |
 | Hedy Lamarr | Rosemary Loar |
 | Hog Eye; Morino; Salesman | Steven Stein Grainger |
-| Joanna | Wendy Walter |
 | Joanna | Darlene Wilson |
 | Joe Gillis | Alan Campbell |
 | John; Salesman; Victor Mature | Mark Morales |
 | Jonesy; Salesman; Sammy | David Eric |
 | Katherine; Psychiatrist | Alicia Irving |
-| Lisa | Kim Huber |
-| Manfred | Rick Podell |
 | Manfred; Myron | Rick Podell |
 | Mary | Lauren Kennedy |
 | Max von Mayerling | George Hearn |
 | Morino | Darrin Baker |
 | Norma Desmond | Glenn Close |
 | Norma Desmond | Karen Mason |
-| Police Chief | Sal Mistretta |
-| Psychiatrist | Alicia Irving |
-| Salesman | Steven Stein Grainger |
-| Sammy | David Eric |
 | Sheldrake | Harvey Evans |
 | Sheldrake; Police Chief | Sal Mistretta |
-| Unnamed role | Steven Stein Grainger |
 | Unnamed role | Betty Buckley |
 | Unnamed role | Dale Hensley |
 | Unnamed role | Elaine Paige |
 | Unnamed role | John Barrowman |
 | Unnamed role | Jordan Leeds |
 | Unnamed role | Rod Loomis |
-| Young Writer | Bryan Batt |
 
 Roles are alphabetical; the source does not preserve billing order.
 

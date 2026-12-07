@@ -101,13 +101,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Kate"
-      performer: "Frances Moore"
-      person_id: "34760"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble"
       performer: "Frank Clarke"
       person_id: "35304"
@@ -118,13 +111,6 @@ people:
     - character: "Jack Point"
       performer: "Frank Moulan"
       person_id: "35793"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Second Yeoman"
-      performer: "Frederick Grieve"
-      person_id: "36927"
       billing: null
       start: null
       end: null
@@ -164,23 +150,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "First Citizen"
-      performer: "Harrison Fuller"
-      person_id: "43679"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Sergeant Meryll"
       performer: "Herbert Waterous"
       person_id: "46754"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "First Yeoman"
-      performer: "Hobson Young"
-      person_id: "47107"
       billing: null
       start: null
       end: null
@@ -244,13 +216,6 @@ people:
     - character: "Ensemble"
       performer: "Mary Hennessy"
       person_id: "75862"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Norman Van Emburgh"
-      person_id: "85514"
       billing: null
       start: null
       end: null
@@ -511,7 +476,6 @@ No pre-Broadway engagement recorded.
 | Ensemble | Madeline de Souter |
 | Ensemble | Margaret Walker |
 | Ensemble | Mary Hennessy |
-| Ensemble | Norman Van Emburgh |
 | Ensemble | Olga Schumacher |
 | Ensemble | Basil Prock |
 | Ensemble | Rudolph Glaisek |
@@ -521,13 +485,9 @@ No pre-Broadway engagement recorded.
 | Ensemble; Kate | Frances Moore |
 | Ensemble; Second Yeoman | Frederick Grieve |
 | Ensemble; The Headsman | Norman Van Emburgh |
-| First Citizen | Harrison Fuller |
-| First Yeoman | Hobson Young |
 | Jack Point | Frank Moulan |
-| Kate | Frances Moore |
 | Leonard Meryll | Allen Waterous |
 | Phoebe Meryll | Laura Ferguson |
-| Second Yeoman | Frederick Grieve |
 | Sergeant Meryll | Herbert Waterous |
 | Sir Richard Cholmondeley | Frederick Persson |
 | Wilfred Shadbolt | William Danforth |

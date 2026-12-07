@@ -93,13 +93,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Kid in the Show"
-      performer: "Elliott Gould"
-      person_id: "30074"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Mr. Schneider"
       performer: "Gordon B Clarke"
       person_id: "41236"
@@ -117,20 +110,6 @@ people:
     - character: "Pilot Roy Peters"
       performer: "Jack Manning"
       person_id: "50461"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Photographer"
-      performer: "Jack Naughton"
-      person_id: "50527"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Tatiana"
-      performer: "Jean Mattox"
-      person_id: "53656"
       billing: null
       start: null
       end: null
@@ -157,13 +136,6 @@ people:
       end: null
       note: null
     - character: "Kid in the Show"
-      performer: "Kelly Leigh"
-      person_id: "63091"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Kid in the Show"
       performer: "Marcella Dodge"
       person_id: "72109"
       billing: null
@@ -180,13 +152,6 @@ people:
     - character: "Rex Dexter"
       performer: "Mitchell Gregg"
       person_id: "81194"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Accompanist"
-      performer: "Peter Howard"
-      person_id: "89231"
       billing: null
       start: null
       end: null
@@ -243,13 +208,6 @@ people:
     - character: "Sideman"
       performer: "Walter Marshall"
       person_id: "109192"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Arlene McKee"
-      performer: "Wana Allison"
-      person_id: "109385"
       billing: null
       start: null
       end: null
@@ -655,9 +613,7 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| Accompanist | Peter Howard |
 | Accompanist; Sideman | Peter Howard |
-| Arlene McKee | Wana Allison |
 | Arlene McKee; Kid in the Show | Wana Allison |
 | Boris Reshevsky | Matt Mattox |
 | Charlie Williams | Robert Downing |
@@ -672,16 +628,13 @@ No pre-Broadway engagement recorded.
 | Kid in the Show | Calvin von Reinhold |
 | Kid in the Show | Carolyn Morris |
 | Kid in the Show | Charles Morrell |
-| Kid in the Show | Elliott Gould |
 | Kid in the Show | Julie Marlowe |
-| Kid in the Show | Kelly Leigh |
 | Kid in the Show | Marcella Dodge |
 | Kid in the Show | Barbara Hoyt |
 | Kid in the Show | Richard Tone |
 | Maurice | Colin Romoff |
 | Morty Krebs | Walter Klavun |
 | Mr. Schneider | Gordon B Clarke |
-| Photographer | Jack Naughton |
 | Photographer; Waiter | Jack Naughton |
 | Pilot Roy Peters | Jack Manning |
 | Rex Dexter | Mitchell Gregg |
@@ -692,7 +645,6 @@ No pre-Broadway engagement recorded.
 | Schatzie Harris | Horace McMahon |
 | Sideman | Walter Marshall |
 | Sideman | Wendell Marshall |
-| Tatiana | Jean Mattox |
 | Ted Snow | Robert Morse |
 
 Roles are alphabetical; the source does not preserve billing order.

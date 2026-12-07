@@ -171,13 +171,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Field Marshall"
-      performer: "Roger Hamilton"
-      person_id: "95392"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Theo"
       performer: "Shane Nickerson"
       person_id: "99476"
@@ -265,13 +258,6 @@ people:
     - character: "Unnamed role"
       performer: "Samuel E Wright"
       person_id: "98331"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Ben Vereen"
-      person_id: "9327"
       billing: null
       start: null
       end: null
@@ -1376,7 +1362,6 @@ No pre-Broadway engagement recorded.
 | Dance Alternate | Cheryl Clark |
 | Dance Alternate | Roger A Bigelow |
 | Fastrada | Leland Palmer |
-| Field Marshall | Roger Hamilton |
 | Field Marshall; The Head | Roger Hamilton |
 | Leading Player | Northern J Calloway |
 | Leading Player | Ben Vereen |
@@ -1404,7 +1389,6 @@ No pre-Broadway engagement recorded.
 | Unnamed role | Patti Karr |
 | Unnamed role | Priscilla Lopez |
 | Unnamed role | Ben Harney |
-| Unnamed role | Ben Vereen |
 | Unnamed role | Samuel E Wright |
 
 Roles are alphabetical; the source does not preserve billing order.

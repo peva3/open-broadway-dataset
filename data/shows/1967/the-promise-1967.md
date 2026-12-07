@@ -52,13 +52,6 @@ people:
       end: null
       note: null
     - character: "Marat"
-      performer: "Ian McShane"
-      person_id: "47946"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Marat"
       performer: "Leon Russom"
       person_id: "66267"
       billing: null
@@ -264,7 +257,6 @@ No pre-Broadway engagement recorded.
 | Leonidik | Ian McKellen |
 | Lika | Eileen Atkins |
 | Lika | Nancy Acly |
-| Marat | Ian McShane |
 | Marat | Leon Russom |
 | Marat (Marik) | Ian McShane |
 

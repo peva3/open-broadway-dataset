@@ -163,13 +163,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Unnamed role"
-      performer: "Pedro De Cordoba"
-      person_id: "88433"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Rev. Charles I. Keene, S.J."
       performer: "Philip Wood"
       person_id: "89875"
@@ -447,7 +440,6 @@ No pre-Broadway engagement recorded.
 | Rev. Robert Stuart, S.J. | Thomas Findlay |
 | Rev. Thomas Rawleigh, S.J. | John Litel |
 | Rt. Rev. Monsignor Michael Curry | Whitford Kane |
-| Unnamed role | Pedro De Cordoba |
 
 Roles are alphabetical; the source does not preserve billing order.
 

@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Chrissy"
-      performer: "Lily Tomlin"
-      person_id: "67671"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Agnus Angst; Brandy; Chrissy; Edie; Judith Beasley; Kate; Lily; Lud; Lynn; Marge; Marie; Tina; Trudy; Vince"
       performer: "Lily Tomlin"
       person_id: "67671"
@@ -684,7 +677,6 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Agnus Angst; Brandy; Chrissy; Edie; Judith Beasley; Kate; Lily; Lud; Lynn; Marge; Marie; Tina; Trudy; Vince | Lily Tomlin |
-| Chrissy | Lily Tomlin |
 
 Roles are alphabetical; the source does not preserve billing order.
 

@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Performer"
-      performer: "Christopher St John"
-      person_id: "18156"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Gabe Gabriel"
       performer: "Ron O'Neal"
       person_id: "95663"
@@ -438,7 +431,6 @@ No pre-Broadway engagement recorded.
 | Mary Lou Bolton | Laurie Crews |
 | Melvin Smeltz | Henry Baker |
 | Mike Maffucci | Nick Lewis |
-| Performer | Christopher St John |
 | Sergeant Cappaletti | Charles Seals |
 | Shanty Mulligan | Ronnie Thompson |
 | Sweets Crane | Walter Jones |

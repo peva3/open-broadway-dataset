@@ -31,13 +31,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Tootles"
-      performer: "Aileen Quinn"
-      person_id: "1465"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Curly"
       performer: "Alon Williams"
       person_id: "4010"
@@ -52,27 +45,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Pirate"
-      performer: "Brian Shepard"
-      person_id: "12951"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Indian"
-      performer: "Buck Mason"
-      person_id: "13359"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Casey Miles Good"
-      person_id: "15243"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Peter Pan"
       performer: "Cathy Rigby"
       person_id: "15527"
@@ -83,13 +55,6 @@ people:
     - character: "John Darling"
       performer: "Chase Kniffen"
       person_id: "17430"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Tiger Lily"
-      performer: "Dana Solimando"
-      person_id: "20814"
       billing: null
       start: null
       end: null
@@ -129,13 +94,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Pirate"
-      performer: "Jeffrey Elsass"
-      person_id: "54291"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Indian"
       performer: "Kim Arnett"
       person_id: "63778"
@@ -171,30 +129,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Noodler"
-      performer: "Randy A Davis"
-      person_id: "91345"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble"
       performer: "Randy Davis"
       person_id: "91358"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Roger Preston Smith"
-      person_id: "95447"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Sam Zeller"
-      person_id: "98240"
       billing: null
       start: null
       end: null
@@ -206,30 +143,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Cecco"
-      performer: "Tony Spinosa"
-      person_id: "105970"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Performer"
       performer: "William Alan Coats"
       person_id: "110170"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Captain Hook; Mr. Darling"
-      performer: "Paul Schoeffler"
-      person_id: "87975"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Mermaid; Mrs. Darling; Wendy (Grown Up)"
-      performer: "Barbara McCulloh"
-      person_id: "8315"
       billing: null
       start: null
       end: null
@@ -1277,16 +1193,10 @@ No pre-Broadway engagement recorded.
 | 2nd Twin | Doreen Chila |
 | 2nd Twin | Michelle Berti |
 | Bill Jukes; Crocodile; Nana; Indian | Buck Mason |
-| Captain Hook; Mr. Darling | Paul Schoeffler |
-| Cecco | Tony Spinosa |
 | Cecco; Indian | Tony Spinosa |
 | Curly | Alon Williams |
-| Ensemble | Casey Miles Good |
 | Ensemble | Randy Davis |
-| Ensemble | Roger Preston Smith |
-| Ensemble | Sam Zeller |
 | Gentleman Starkey; Pirate | Sam Zeller |
-| Indian | Buck Mason |
 | Indian | Kim Arnett |
 | Indian; Pirate | Brian Shepard |
 | Indian; Pirate | Casey Miles Good |
@@ -1295,22 +1205,16 @@ No pre-Broadway engagement recorded.
 | Jane; Tootles | Aileen Quinn |
 | John Darling | Chase Kniffen |
 | Liza; Tiger Lily | Dana Solimando |
-| Mermaid; Mrs. Darling; Wendy (Grown Up) | Barbara McCulloh |
 | Michael Darling | Drake English |
 | Michael Darling | Harrison Chad |
 | Michael Darling | Michael Kirsch |
 | Mr. Darling/Captain Hook | Paul Schoeffler |
 | Mr. Smee | Michael Nostrand |
 | Mrs. Darling/Mermaid/Wendy (Grown-Up) | Barbara McCulloh |
-| Noodler | Randy A Davis |
 | Noodler; Indian | Randy A Davis |
 | Performer | William Alan Coats |
 | Peter Pan | Cathy Rigby |
-| Pirate | Brian Shepard |
-| Pirate | Jeffrey Elsass |
 | Slightly | Scott Bridges |
-| Tiger Lily | Dana Solimando |
-| Tootles | Aileen Quinn |
 | Unnamed role | Hally McGehean |
 | Unnamed role | Barry Cavanagh |
 | Unnamed role | Steven Petrillo |

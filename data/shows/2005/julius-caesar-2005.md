@@ -37,30 +37,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Second Soldier"
-      performer: "Christopher McHale"
-      person_id: "18118"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Cassius"
       performer: "Colm Feore"
       person_id: "19382"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Dan Moran"
-      person_id: "20709"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Cinna, the Poet"
-      performer: "David Cromwell"
-      person_id: "21646"
       billing: null
       start: null
       end: null
@@ -79,23 +58,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Cato"
-      performer: "Ed Onipede Blunt"
-      person_id: "26608"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble"
       performer: "Effie Johnson"
       person_id: "28684"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Trebonius"
-      performer: "Henry Woronicz"
-      person_id: "46469"
       billing: null
       start: null
       end: null
@@ -107,13 +72,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble"
-      performer: "Howard W Overshown"
-      person_id: "47558"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Casca"
       performer: "Jack Willis"
       person_id: "50757"
@@ -121,114 +79,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Artemidora"
-      performer: "Jacqueline Antaramian"
-      person_id: "50925"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Popilius Lena"
-      performer: "Jason Manuel Olazábal"
-      person_id: "53157"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Jessica Hecht"
-      person_id: "55166"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Flavius"
-      performer: "John Douglas Thompson"
-      person_id: "57299"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "A Cobbler"
-      performer: "Keith Davis"
-      person_id: "62975"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Octavius Caesar"
-      performer: "Kelly AuCoin"
-      person_id: "63070"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble"
       performer: "Kurt Rhoads"
       person_id: "64231"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Mark Mineart"
-      person_id: "74733"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Lucius"
-      performer: "Maurice Jones"
-      person_id: "77172"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Messala"
-      performer: "Patrick Page"
-      person_id: "87246"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Lucilius"
-      performer: "Peter Jay Fernandez"
-      person_id: "89247"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Clitus"
-      performer: "Quentin Maré"
-      person_id: "90590"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Lepidus"
-      performer: "Richard Topol"
-      person_id: "93205"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "First Soldier"
-      performer: "Seth Fisher"
-      person_id: "99335"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "A Soothsayer"
-      performer: "Stephen Lee Anderson"
-      person_id: "101322"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Calpurnia"
-      performer: "Tamara Tunie"
-      person_id: "102998"
       billing: null
       start: null
       end: null
@@ -981,34 +834,23 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | A Carpenter; Dardanius; Ensemble | Howard W Overshown |
-| A Cobbler | Keith Davis |
 | A Cobbler; Ensemble; Pindarus | Keith Davis |
-| A Soothsayer | Stephen Lee Anderson |
 | A Soothsayer; Ensemble; Titinius | Stephen Lee Anderson |
-| Artemidora | Jacqueline Antaramian |
 | Artemidora; Ensemble | Jacqueline Antaramian |
 | Caesar's Servant; Ensemble; First Soldier | Seth Fisher |
-| Calpurnia | Tamara Tunie |
 | Calpurnia; Ensemble | Tamara Tunie |
 | Casca | Jack Willis |
 | Cassius | Colm Feore |
-| Cato | Ed Onipede Blunt |
 | Cato; Ensemble; Servant To Antony | Ed Onipede Blunt |
 | Cicero; Cinna, the Poet; Ensemble | David Cromwell |
-| Cinna, the Poet | David Cromwell |
 | Cinna; Ensemble; Lepidus | Richard Topol |
-| Clitus | Quentin Maré |
 | Clitus; Ensemble; Messenger; Servant to Octavius Caesar | Quentin Maré |
 | Decius Brutus; Ensemble; Messala | Patrick Page |
 | Ensemble | Ty Jones |
-| Ensemble | Dan Moran |
 | Ensemble | Effie Johnson |
 | Ensemble | Howard Overshown |
-| Ensemble | Howard W Overshown |
 | Ensemble | Aaron Krohn |
-| Ensemble | Jessica Hecht |
 | Ensemble | Kurt Rhoads |
-| Ensemble | Mark Mineart |
 | Ensemble; Flavius | John Douglas Thompson |
 | Ensemble; Guard to Caesar | Mark Mineart |
 | Ensemble; Guard to Caesar; Volumnius | Dan Moran |
@@ -1019,20 +861,10 @@ No pre-Broadway engagement recorded.
 | Ensemble; Popilius Lena | Jason Manuel Olazábal |
 | Ensemble; Portia | Jessica Hecht |
 | Ensemble; Second Soldier | Christopher McHale |
-| First Soldier | Seth Fisher |
-| Flavius | John Douglas Thompson |
 | Julius Caesar | William Sadler |
-| Lepidus | Richard Topol |
-| Lucilius | Peter Jay Fernandez |
-| Lucius | Maurice Jones |
 | Marc Antony | Eamon Walker |
 | Marc Antony | Eamonn Walker |
 | Marcus Brutus | Denzel Washington |
-| Messala | Patrick Page |
-| Octavius Caesar | Kelly AuCoin |
-| Popilius Lena | Jason Manuel Olazábal |
-| Second Soldier | Christopher McHale |
-| Trebonius | Henry Woronicz |
 
 Roles are alphabetical; the source does not preserve billing order.
 

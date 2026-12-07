@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Gnessia"
-      performer: "Ada Tal"
-      person_id: "730"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Raphael"
       performer: "Aharon Meskin"
       person_id: "1407"
@@ -93,44 +86,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Talmudist III"
-      performer: "Israel Rubinczyk"
-      person_id: "49063"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Meir"
-      performer: "Itzchak Bareket"
-      person_id: "49077"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Henoch"
-      performer: "Jehuda Efroni"
-      person_id: "54378"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dresl"
-      performer: "Judith Kronenfeld"
-      person_id: "60709"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Meir"
       performer: "Nachum Buchman"
       person_id: "83283"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Hanan"
-      performer: "Nissim Azikri"
-      person_id: "85022"
       billing: null
       start: null
       end: null
@@ -145,13 +103,6 @@ people:
     - character: "Leah"
       performer: "Pnina Perah"
       person_id: "90260"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Michael"
-      performer: "Raphael Klachkin"
-      person_id: "91416"
       billing: null
       start: null
       end: null
@@ -173,13 +124,6 @@ people:
     - character: "Reb Sender"
       performer: "Shmuel Rodensky"
       person_id: "99981"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Asher"
-      performer: "Shmuel Segal"
-      person_id: "99982"
       billing: null
       start: null
       end: null
@@ -236,13 +180,6 @@ people:
     - character: "Dresl; Gnessia"
       performer: "Judith Kronenfeld"
       person_id: "60709"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Leah [Alternate]"
-      performer: "Pnina Perah"
-      person_id: "90260"
       billing: null
       start: null
       end: null
@@ -440,29 +377,21 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | A Relative; Meir [Alternate] | Itzchak Bareket |
-| Asher | Shmuel Segal |
 | Asher; Mendal | Shmuel Segal |
 | Batia | Tikva Mor |
 | Bobcha | Hanelle Hendler |
 | Dalfon; Michael | Raphael Klachkin |
-| Dresl | Judith Kronenfeld |
 | Dresl; Gnessia | Judith Kronenfeld |
 | Dwossia | Niura Shein |
 | Elke | Yael Druyanof |
 | Frieda | Batami |
 | Gittel; Gnessia [Alternate] | Ada Tal |
-| Gnessia | Ada Tal |
-| Hanan | Nissim Azikri |
 | Hanan [Alternate]; Henoch | Nissim Azikri |
 | Hanan; Henoch [Alternate] | Jehuda Efroni |
-| Henoch | Jehuda Efroni |
 | Leah | Eva Lion |
 | Leah | Pnina Perah |
-| Leah [Alternate] | Pnina Perah |
-| Meir | Itzchak Bareket |
 | Meir | Nachum Buchman |
 | Messenger | Ari Kutai |
-| Michael | Raphael Klachkin |
 | Nachman | David Baruch |
 | Rabbi Anzriel | Shimon Finkel |
 | Raphael | Aharon Meskin |
@@ -470,7 +399,6 @@ No pre-Broadway engagement recorded.
 | Shalom; Talmudist III [Alternate] | Israel Rubinczyk |
 | Talmudist I | Haim Amitai |
 | Talmudist II | Shlomo Brook |
-| Talmudist III | Israel Rubinczyk |
 | Talmudist III | Avraham Ninio |
 | Yachna | Ahuva Inbary |
 

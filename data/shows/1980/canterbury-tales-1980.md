@@ -30,58 +30,9 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Friar"
-      performer: "Andrew Traines"
-      person_id: "4810"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "King Arthur"
-      performer: "Andy Ferrell"
-      person_id: "4865"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Nicholas"
       performer: "David Asher"
       person_id: "21505"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Chaucer"
-      performer: "Earl McCarroll"
-      person_id: "26413"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Pluto"
-      performer: "George Maguire"
-      person_id: "39081"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Nun"
-      performer: "K K Preece"
-      person_id: "61652"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Guenevere"
-      performer: "Kaylyn Dillehay"
-      person_id: "62920"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Alan"
-      performer: "Kelly Walters"
-      person_id: "63112"
       billing: null
       start: null
       end: null
@@ -93,44 +44,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "The Sweetheart"
-      performer: "Krista Neumann"
-      person_id: "64124"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Pardoner"
-      performer: "Martin Walsh"
-      person_id: "75388"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Old Woman"
-      performer: "Maureen Sadusk"
-      person_id: "77088"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Prioress"
       performer: "Mimi Sherwin"
       person_id: "80193"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Duenna"
-      performer: "Polly Pen"
-      person_id: "90302"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Horse"
-      performer: "Richard Stillman"
-      person_id: "93173"
       billing: null
       start: null
       end: null
@@ -142,30 +58,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Squire"
-      performer: "Robert Tetirick"
-      person_id: "94888"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Steward"
-      performer: "Ted Houck Jr."
-      person_id: "103222"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "May"
       performer: "Tricia Witham"
       person_id: "106168"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Merchant"
-      performer: "Vance Mizelle"
-      person_id: "106698"
       billing: null
       start: null
       end: null
@@ -632,42 +527,27 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Absalon; Alan; Summoner | Kelly Walters |
-| Alan | Kelly Walters |
 | Alison; The Sweetheart | Krista Neumann |
-| Chaucer | Earl McCarroll |
 | Chaucer; January | Earl McCarroll |
 | Clerk; Horse; Page; Robin | Richard Stillman |
 | Cook; Duenna; Miller's Wife | Polly Pen |
 | Damian; Horse; Nicholas; Squire | Robert Tetirick |
-| Duenna | Polly Pen |
 | Executioner; Pardoner | Martin Walsh |
-| Friar | Andrew Traines |
 | Friar; Justinus | Andrew Traines |
 | Gervase; Merchant | Vance Mizelle |
-| Guenevere | Kaylyn Dillehay |
 | Guenevere; Molly | Kaylyn Dillehay |
-| Horse | Richard Stillman |
 | Host; Pluto | George Maguire |
 | John; King Arthur; Yeoman | Andy Ferrell |
-| King Arthur | Andy Ferrell |
 | Knight | Robert Stoeckle |
 | May | Tricia Witham |
-| Merchant | Vance Mizelle |
 | Miller | Win Atkins |
 | Miller | Irwin Atkins |
 | Molly | Kim Morgan |
 | Nicholas | David Asher |
-| Nun | K K Preece |
 | Nun; Proserpina | K K Preece |
-| Old Woman | Maureen Sadusk |
 | Old Woman; Wife of Bath | Maureen Sadusk |
-| Pardoner | Martin Walsh |
 | Placebo; Steward; The Carpenter | Ted Houck Jr. |
-| Pluto | George Maguire |
 | Prioress | Mimi Sherwin |
-| Squire | Robert Tetirick |
-| Steward | Ted Houck Jr. |
-| The Sweetheart | Krista Neumann |
 
 Roles are alphabetical; the source does not preserve billing order.
 

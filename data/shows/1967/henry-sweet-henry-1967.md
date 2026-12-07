@@ -44,23 +44,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Miss Cooney"
-      performer: "Barbara Beck"
-      person_id: "8130"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Mrs. Boyd"
       performer: "Carol Bruce"
       person_id: "14679"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Policeman"
-      performer: "Charles Rule"
-      person_id: "16922"
       billing: null
       start: null
       end: null
@@ -93,20 +79,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Knickerbocker Grey"
-      performer: "George NeJame"
-      person_id: "39176"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Adult Ensemble"
-      performer: "Gerard Brentte"
-      person_id: "40026"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Norton School Student"
       performer: "Gina Page"
       person_id: "40595"
@@ -128,13 +100,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Russ"
-      performer: "John Mineo"
-      person_id: "58173"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Henry Orient"
       performer: "Joseph Leon"
       person_id: "59762"
@@ -152,13 +117,6 @@ people:
     - character: "Norton School Student"
       performer: "Joyce James"
       person_id: "60521"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Usherette"
-      performer: "Julie Sargant"
-      person_id: "61239"
       billing: null
       start: null
       end: null
@@ -303,13 +261,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Hal"
-      performer: "Robert Iscove"
-      person_id: "94285"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Valerie Boyd"
       performer: "Robin Wilson"
       person_id: "95195"
@@ -320,13 +271,6 @@ people:
     - character: "Norton School Student"
       performer: "Terry Forman"
       person_id: "103539"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Adult Ensemble"
-      performer: "Trudy Wallace"
-      person_id: "106259"
       billing: null
       start: null
       end: null
@@ -791,10 +735,8 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| Adult Ensemble | Trudy Wallace |
 | Adult Ensemble | Bob Avian |
 | Adult Ensemble | Gene Castle |
-| Adult Ensemble | Gerard Brentte |
 | Adult Ensemble | Julie Sargent |
 | Adult Ensemble | Laried Montgomery |
 | Adult Ensemble | Lee Lund |
@@ -811,19 +753,16 @@ No pre-Broadway engagement recorded.
 | Adult Ensemble; Policeman | Gerard Brentte |
 | Big Val | K C Townsend |
 | Captain Kenneth; Knickerbocker Grey | George NeJame |
-| Hal | Robert Iscove |
 | Hal; Knickerbocker Grey | Robert Iscove |
 | Henry Orient | Don Ameche |
 | Henry Orient | Joseph Leon |
 | Kafritz | Alice Playten |
 | Knickerbocker Grey | Craig Wineline |
-| Knickerbocker Grey | George NeJame |
 | Knickerbocker Grey | Joe Mazzello |
 | Knickerbocker Grey | Kim Milford |
 | Knickerbocker Grey | Paul Charles |
 | Knickerbocker Grey; Russ | John Mineo |
 | Marian Gilbert | Neva Small |
-| Miss Cooney | Barbara Beck |
 | Mr. Boyd | Milo Boulton |
 | Mrs. Boyd | Carol Bruce |
 | Norton School Student | Terry Forman |
@@ -837,11 +776,8 @@ No pre-Broadway engagement recorded.
 | Norton School Student | Pia Zadora |
 | Norton School Student | Rebecca Urich |
 | Norton School Student | Rebecca York |
-| Policeman | Charles Rule |
-| Russ | John Mineo |
 | Stella | Leila Martin |
 | Stella | Louise Lasser |
-| Usherette | Julie Sargant |
 | Usherette; Adult Ensemble | Julie Sargant |
 | Valerie Boyd | Robin Wilson |
 

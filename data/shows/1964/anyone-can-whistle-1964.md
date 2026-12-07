@@ -31,13 +31,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Cookie, nurse, deputy, townsperson, pilgrim, tourist"
-      performer: "Alan Johnson"
-      person_id: "1852"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Cora Hoover Hooper"
       performer: "Angela Lansbury"
       person_id: "4963"
@@ -95,13 +88,6 @@ people:
       end: null
       note: null
     - character: "Cookie, nurse, deputy, townsperson, pilgrim, tourist"
-      performer: "Eleonore Treiber"
-      person_id: "29276"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Cookie, nurse, deputy, townsperson, pilgrim, tourist"
       performer: "Eugene Edwards"
       person_id: "32344"
       billing: null
@@ -111,13 +97,6 @@ people:
     - character: "Comptroller Schub"
       performer: "Gabriel Dell"
       person_id: "37431"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Cookie, nurse, deputy, townsperson, pilgrim, tourist"
-      performer: "Georgia Creighton"
-      person_id: "39701"
       billing: null
       start: null
       end: null
@@ -136,13 +115,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "John"
-      performer: "Harvey Evans"
-      person_id: "44563"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Cookie, nurse, deputy, townsperson, pilgrim, tourist"
       performer: "Jack Murray"
       person_id: "50522"
@@ -157,13 +129,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Cookie, nurse, deputy, townsperson, pilgrim, tourist"
-      performer: "Janet Hayes"
-      person_id: "52874"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Baby Joan"
       performer: "Jeanne Tanzy"
       person_id: "54041"
@@ -171,30 +136,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Cookie, nurse, deputy, townsperson, pilgrim, tourist"
-      performer: "Jeff Killion"
-      person_id: "54189"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "One of the boys"
-      performer: "Larry Roquemore"
-      person_id: "64787"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Fay Apple"
       performer: "Lee Remick"
       person_id: "65712"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Cookie, nurse, deputy, townsperson, pilgrim, tourist"
-      performer: "Lester Wilson"
-      person_id: "66879"
       billing: null
       start: null
       end: null
@@ -230,13 +174,6 @@ people:
     - character: "Mrs. Schroeder"
       performer: "Peg Murray"
       person_id: "88454"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "One of the boys"
-      performer: "Sterling Clark"
-      person_id: "101448"
       billing: null
       start: null
       end: null
@@ -630,18 +567,12 @@ No pre-Broadway engagement recorded.
 | Cookie, nurse, deputy, townsperson, pilgrim, tourist | Susan Borree |
 | Cookie, nurse, deputy, townsperson, pilgrim, tourist | Bettye Jenkins |
 | Cookie, nurse, deputy, townsperson, pilgrim, tourist | William Reilly |
-| Cookie, nurse, deputy, townsperson, pilgrim, tourist | Alan Johnson |
 | Cookie, nurse, deputy, townsperson, pilgrim, tourist | Dick Ensslen |
 | Cookie, nurse, deputy, townsperson, pilgrim, tourist | Don Stewart |
 | Cookie, nurse, deputy, townsperson, pilgrim, tourist | Donald Stewart |
-| Cookie, nurse, deputy, townsperson, pilgrim, tourist | Eleonore Treiber |
 | Cookie, nurse, deputy, townsperson, pilgrim, tourist | Eugene Edwards |
-| Cookie, nurse, deputy, townsperson, pilgrim, tourist | Georgia Creighton |
 | Cookie, nurse, deputy, townsperson, pilgrim, tourist | Hanne Marie Reiner |
 | Cookie, nurse, deputy, townsperson, pilgrim, tourist | Jack Murray |
-| Cookie, nurse, deputy, townsperson, pilgrim, tourist | Janet Hayes |
-| Cookie, nurse, deputy, townsperson, pilgrim, tourist | Jeff Killion |
-| Cookie, nurse, deputy, townsperson, pilgrim, tourist | Lester Wilson |
 | Cookie, nurse, deputy, townsperson, pilgrim, tourist | Loren Hightower |
 | Cookie, nurse, deputy, townsperson, pilgrim, tourist | Barbara Lang |
 | Cookie, nurse, deputy, townsperson, pilgrim, tourist | Barbara Monte |
@@ -664,10 +595,7 @@ No pre-Broadway engagement recorded.
 | Dr. Detmold | Don Doherty |
 | Fay Apple | Lee Remick |
 | J. Bowden Hapgood | Harry Guardino |
-| John | Harvey Evans |
 | Mrs. Schroeder | Peg Murray |
-| One of the boys | Sterling Clark |
-| One of the boys | Larry Roquemore |
 | Treasurer Cooley | Arnold Soboloff |
 
 Roles are alphabetical; the source does not preserve billing order.

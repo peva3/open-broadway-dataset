@@ -58,23 +58,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Elizabeth Mills"
-      person_id: "29681"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Luciana"
       performer: "Erin Dilly"
       person_id: "31373"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Fred Inkley"
-      person_id: "36464"
       billing: null
       start: null
       end: null
@@ -173,13 +159,6 @@ people:
     - character: "Merchant of Ephesus"
       performer: "Scott Robertson"
       person_id: "99047"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Teri Hansen"
-      person_id: "103473"
       billing: null
       start: null
       end: null
@@ -890,9 +869,6 @@ No pre-Broadway engagement recorded.
 | Dromio of Syracuse | Lee Wilkof |
 | Duke of Ephesus | J C Montgomery |
 | Duke of Ephesus | JC Montgomery |
-| Ensemble/Other Roles | Teri Hansen |
-| Ensemble/Other Roles | Elizabeth Mills |
-| Ensemble/Other Roles | Fred Inkley |
 | Luce | Toni diBuono |
 | Luciana | Erin Dilly |
 | Madam | Jackée Harry |

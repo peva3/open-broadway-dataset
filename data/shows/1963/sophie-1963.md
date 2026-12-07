@@ -37,13 +37,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble"
-      performer: "Bella Shalom"
-      person_id: "9051"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Mama"
       performer: "Berta Gersten"
       person_id: "9948"
@@ -58,13 +51,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Nora Bayes"
-      performer: "Betty Colby"
-      person_id: "10541"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble"
       performer: "Carol Carlin"
       person_id: "14683"
@@ -75,27 +61,6 @@ people:
     - character: "Harry Emerson"
       performer: "\"ii\" David Thomas"
       person_id: "22339"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Theona"
-      performer: "Diana Hunter"
-      person_id: "23284"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Schmidt"
-      performer: "Don Crabtree"
-      person_id: "23931"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Moe"
-      performer: "Douglas Clarke"
-      person_id: "25648"
       billing: null
       start: null
       end: null
@@ -128,30 +93,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble"
-      performer: "Janet Gaylord"
-      person_id: "52866"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Reporter"
-      performer: "John Drew"
-      person_id: "57306"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Stage Manager"
       performer: "\"ii\" John Drew"
       person_id: "57308"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Jordan Bowers"
-      person_id: "59247"
       billing: null
       start: null
       end: null
@@ -177,27 +121,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Queenie"
-      performer: "Maralyn Thoma"
-      person_id: "71969"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Michael Nestor"
-      person_id: "79010"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Nat Horne"
-      person_id: "83725"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Sylvain Krouse"
       performer: "Patsi King"
       person_id: "87289"
@@ -212,30 +135,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Policeman"
-      performer: "Ralph McWilliams"
-      person_id: "91122"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Sandy"
-      performer: "Richard Hermany"
-      person_id: "92814"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Mollie"
       performer: "Rosetta LeNoire"
       person_id: "96322"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Juggler"
-      performer: "Stuart Hodes"
-      person_id: "101836"
       billing: null
       start: null
       end: null
@@ -247,23 +149,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Theatre Manager"
-      performer: "Ted Thurston"
-      person_id: "103295"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble"
       performer: "Tim Harum"
       person_id: "104949"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Urylee Leonardos"
-      person_id: "106476"
       billing: null
       start: null
       end: null
@@ -709,18 +597,12 @@ No pre-Broadway engagement recorded.
 | Chris Brown; Julian Mitchell; Theatre Manager | Ted Thurston |
 | Ensemble | Beti Seay |
 | Ensemble | Tim Harum |
-| Ensemble | Urylee Leonardos |
 | Ensemble | Carol Carlin |
 | Ensemble | Elizabeth Wullen |
 | Ensemble | Ellen Graff |
 | Ensemble | Florence Hayle |
-| Ensemble | Janet Gaylord |
-| Ensemble | Jordan Bowers |
 | Ensemble | Kelli Scott |
 | Ensemble | Louise Ferrand |
-| Ensemble | Michael Nestor |
-| Ensemble | Nat Horne |
-| Ensemble | Bella Shalom |
 | Ensemble; Girl | Bella Shalom |
 | Ensemble; Juggler | Stuart Hodes |
 | Ensemble; Moe | Douglas Clarke |
@@ -738,23 +620,13 @@ No pre-Broadway engagement recorded.
 | Frank Westphal | Art Lund |
 | Harry Emerson | "ii" David Thomas |
 | Harry Emerson; Marcus Loew; Metropole Manager; Mr. Kilby | David Thomas |
-| Juggler | Stuart Hodes |
 | Mama | Berta Gersten |
 | Mickey Muldoon | Eddie Roll |
-| Moe | Douglas Clarke |
 | Mollie | Rosetta LeNoire |
-| Nora Bayes | Betty Colby |
-| Policeman | Ralph McWilliams |
-| Queenie | Maralyn Thoma |
-| Reporter | John Drew |
 | Reporter; Schmidt | Don Crabtree |
-| Sandy | Richard Hermany |
-| Schmidt | Don Crabtree |
 | Sophie Tucker | Libi Staiger |
 | Stage Manager | "ii" John Drew |
 | Sylvain Krouse | Patsi King |
-| Theatre Manager | Ted Thurston |
-| Theona | Diana Hunter |
 | William Morris | Phil Leeds |
 
 Roles are alphabetical; the source does not preserve billing order.

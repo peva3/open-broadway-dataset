@@ -408,13 +408,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Unnamed role"
-      performer: "Yvonne Printemps"
-      person_id: "112438"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Child"
       performer: "Joe Benny"
       person_id: "56231"
@@ -744,7 +737,6 @@ No pre-Broadway engagement recorded.
 | The Duke of Beneden | Athole Stewart |
 | The Earl of Harringford | "i" George Sanders |
 | The Marquis of Sheere | Carl Harbord |
-| Unnamed role | Yvonne Printemps |
 
 Roles are alphabetical; the source does not preserve billing order.
 

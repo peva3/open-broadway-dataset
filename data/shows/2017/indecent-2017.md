@@ -93,13 +93,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Performer"
-      performer: "Tom Nelis"
-      person_id: "105533"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Actor"
       performer: "Katrina Lenk"
       person_id: "62785"
@@ -992,7 +985,6 @@ No pre-Broadway engagement recorded.
 | Lemml | Richard Topol |
 | Menke | Katrina Lenk |
 | Nakhmen | Steven Rattazzi |
-| Performer | Tom Nelis |
 | Performer | Eleanor Reissa |
 | Performer | Andrea Goss |
 | Performer | Ben Cherry |

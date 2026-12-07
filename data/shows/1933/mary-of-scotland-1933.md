@@ -93,13 +93,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Lord Erskine"
-      performer: "George Coulouris"
-      person_id: "38546"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Mary Stuart"
       performer: "\"i\" Helen Hayes"
       person_id: "45267"
@@ -124,13 +117,6 @@ people:
     - character: "Tammas"
       performer: "Jock McGraw"
       person_id: "56178"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Duc de Chatelherault"
-      performer: "Leonard Willey"
-      person_id: "66471"
       billing: null
       start: null
       end: null
@@ -393,7 +379,6 @@ No pre-Broadway engagement recorded.
 | A Warder | Quentin Anderson |
 | Chatelard | Edward Trevor |
 | David Rizzio | Philip Leigh |
-| Duc de Chatelherault | Leonard Willey |
 | Duc de Chatelherault; Lord Ruthven | Leonard Willey |
 | Elizabeth Tudor | Helen Menken |
 | Graeme | Maurice F Manson |
@@ -405,7 +390,6 @@ No pre-Broadway engagement recorded.
 | Lord Burghley; Lord Erskine | George Coulouris |
 | Lord Darnley | Anthony Kemble Cooper |
 | Lord Douglas | Edgar Barrier |
-| Lord Erskine | George Coulouris |
 | Lord Gordon | Philip Foster |
 | Lord Huntley | Charles Dalton |
 | Lord Morton | Stanley Ridges |

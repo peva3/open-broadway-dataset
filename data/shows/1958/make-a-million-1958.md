@@ -86,13 +86,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Bradford"
-      performer: "Ed Crowley"
-      person_id: "26546"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Lt. Friedlander"
       performer: "Edgar Hess"
       person_id: "26912"
@@ -180,13 +173,6 @@ people:
     - character: "Harold Fairbanks"
       performer: "Ty Perry"
       person_id: "pbp-typerry"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Charles Welch"
-      person_id: "17136"
       billing: null
       start: null
       end: null
@@ -391,7 +377,6 @@ No pre-Broadway engagement recorded.
 | Bernie Leeds | William Hickey |
 | Bernie Leeds | Bill Hickey |
 | Betty Phillips | Joy Harmon |
-| Bradford | Ed Crowley |
 | Bradford; Reardon | Ed Crowley |
 | Claire Manning | Neva Patterson |
 | Ferris | Richard Blair |
@@ -409,7 +394,6 @@ No pre-Broadway engagement recorded.
 | Mrs. Winters | Barbara Barkley |
 | Reeves | Dennis Richards |
 | Sid Gray | Sam Levene |
-| Unnamed role | Charles Welch |
 | Unnamed role | Howard Freeman |
 
 Roles are alphabetical; the source does not preserve billing order.

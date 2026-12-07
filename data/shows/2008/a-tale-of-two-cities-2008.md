@@ -93,30 +93,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble"
-      performer: "Devin Richards"
-      person_id: "23204"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Drew Aber"
-      person_id: "25812"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Performer"
       performer: "Eric Van Tielen"
       person_id: "31278"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Stryver"
-      performer: "Fred Inkley"
-      person_id: "36464"
       billing: null
       start: null
       end: null
@@ -138,20 +117,6 @@ people:
     - character: "Sydney Carton"
       performer: "James Barbour"
       person_id: "51196"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "James Moye"
-      person_id: "51948"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Turnkey"
-      performer: "Jay Lusteck"
-      person_id: "53312"
       billing: null
       start: null
       end: null
@@ -184,23 +149,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Gabelle"
-      performer: "Kevin Greene"
-      person_id: "63641"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Marquis St. Evremonde"
       performer: "Les Minski"
       person_id: "66606"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Mackenzie Mauzy"
-      person_id: "71172"
       billing: null
       start: null
       end: null
@@ -255,13 +206,6 @@ people:
       end: null
       note: null
     - character: "Ensemble"
-      performer: "Raymond Jaramillo McLeod"
-      person_id: "91734"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
       performer: "Rebecca Robbins"
       person_id: "91891"
       billing: null
@@ -271,27 +215,6 @@ people:
     - character: "Ensemble"
       performer: "Rob Richardson"
       person_id: "93621"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Tim Hartman"
-      person_id: "104948"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Walter Winston Oneil"
-      person_id: "109373"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "William Thomas Evans"
-      person_id: "111594"
       billing: null
       start: null
       end: null
@@ -1416,22 +1339,14 @@ No pre-Broadway engagement recorded.
 | Charles Darnay | Aaron Lazar |
 | Dr. Alexandre Manette | Gregg Edelman |
 | English Judge; Ensemble | James Moye |
-| Ensemble | Tim Hartman |
-| Ensemble | Walter Winston Oneil |
-| Ensemble | William Thomas Evans |
 | Ensemble | Catherine Brunell |
 | Ensemble | Dan Petrotta |
-| Ensemble | Devin Richards |
-| Ensemble | Drew Aber |
 | Ensemble | Alison Cimmet |
 | Ensemble | Alison Walla |
 | Ensemble | Georgi James |
-| Ensemble | James Moye |
 | Ensemble | Jennifer Smith |
 | Ensemble | Anne Tolpegin |
-| Ensemble | Mackenzie Mauzy |
 | Ensemble | Mollie Vogt Welch |
-| Ensemble | Raymond Jaramillo McLeod |
 | Ensemble | Rebecca Robbins |
 | Ensemble | Rob Richardson |
 | Ensemble; French President | Raymond Jaramillo McLeod |
@@ -1443,7 +1358,6 @@ No pre-Broadway engagement recorded.
 | Ensemble; The Young Man | Drew Aber |
 | Ensemble; Turnkey | Jay Lusteck |
 | Ernest Defarge | Kevin Earley |
-| Gabelle | Kevin Greene |
 | Gaspard | Michael Evan Halling |
 | Jerry Cruncher | Craig Bennett |
 | John Barsad | Nick Wyman |
@@ -1457,9 +1371,7 @@ No pre-Broadway engagement recorded.
 | Performer | Eric Van Tielen |
 | Performer | Jennifer Evans |
 | Performer | Randy Glass |
-| Stryver | Fred Inkley |
 | Sydney Carton | James Barbour |
-| Turnkey | Jay Lusteck |
 
 Roles are alphabetical; the source does not preserve billing order.
 

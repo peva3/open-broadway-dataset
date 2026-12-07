@@ -93,23 +93,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "A Trooper"
-      performer: "Edwin Clare"
-      person_id: "28456"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Jim Steele"
       performer: "Forrest Berkeley Boone"
       person_id: "34430"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Capt. Jack Bailey"
-      performer: "Gibbs Penrose"
-      person_id: "40418"
       billing: null
       start: null
       end: null
@@ -356,11 +342,9 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| A Trooper | Edwin Clare |
 | A Trooper; Idaho Red | Edwin Clare |
 | Bob Ashworth | Lyle Blake |
 | Cal Smith | Louis Peters |
-| Capt. Jack Bailey | Gibbs Penrose |
 | Capt. Jack Bailey; Shadow | Gibbs Penrose |
 | Colonel Purdum | H S Wilson |
 | Flint Bailey | Cameron King |

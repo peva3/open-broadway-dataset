@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Si Crowell"
-      performer: "Bryant Fraser"
-      person_id: "13324"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Rebecca Gibbs"
       performer: "Denise Nickerson"
       person_id: "22975"
@@ -68,13 +61,6 @@ people:
     - character: "Emily Webb"
       performer: "Elizabeth Hartman"
       person_id: "29594"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Woman in the Balcony"
-      performer: "Enid Kent"
-      person_id: "31032"
       billing: null
       start: null
       end: null
@@ -166,13 +152,6 @@ people:
     - character: "Mrs. Soames"
       performer: "Margaret Hamilton"
       person_id: "72447"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Baseball Player"
-      performer: "Martin Shakar"
-      person_id: "75356"
       billing: null
       start: null
       end: null
@@ -453,7 +432,6 @@ No pre-Broadway engagement recorded.
 | Baseball Player | John Tormey |
 | Baseball Player | John Ventantonio |
 | Baseball Player | Lee Danielson |
-| Baseball Player | Martin Shakar |
 | Baseball Player; Man in The Auditorium; Sam Craig | Martin Shakar |
 | Constable Warren | Milo Boulton |
 | Dr. Gibbs | Ed Begley |
@@ -470,7 +448,6 @@ No pre-Broadway engagement recorded.
 | Mrs. Webb | Irene Tedrow |
 | Professor Willard | John Fiedler |
 | Rebecca Gibbs | Denise Nickerson |
-| Si Crowell | Bryant Fraser |
 | Simon Stimson | John Beal |
 | Stage Manager | Henry Fonda |
 | Townsperson | Stellar Bennett |
@@ -482,7 +459,6 @@ No pre-Broadway engagement recorded.
 | Townsperson | Lee Sanders |
 | Townsperson | Ruth Wright |
 | Wally Webb | Stephen Gustafson |
-| Woman in the Balcony | Enid Kent |
 
 Roles are alphabetical; the source does not preserve billing order.
 

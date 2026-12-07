@@ -52,13 +52,6 @@ people:
       end: null
       note: null
     - character: "Performer"
-      performer: "Antonina Lalaew"
-      person_id: "6348"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
       performer: "Beatrice Shaw"
       person_id: "8887"
       billing: null
@@ -94,13 +87,6 @@ people:
       end: null
       note: null
     - character: "Performer"
-      performer: "Bobbe Arnst"
-      person_id: "12191"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
       performer: "Carlos Gomez"
       person_id: "14509"
       billing: null
@@ -121,37 +107,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Performer"
-      performer: "Charles Gotthold"
-      person_id: "16366"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "The Ex-King of Bulgaria"
       performer: "Clarence De Silva"
       person_id: "18604"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Clarence Oliver"
-      person_id: "18642"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Claudia Dell"
-      person_id: "18836"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Clay Clement"
-      person_id: "18894"
       billing: null
       start: null
       end: null
@@ -317,13 +275,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Performer"
-      performer: "Hazel Forbes"
-      person_id: "44752"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "The Ex-King of Prussia"
       performer: "Henri Jackin"
       person_id: "45907"
@@ -397,13 +348,6 @@ people:
     - character: "Performer"
       performer: "John McCahill"
       person_id: "58093"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Katherine Burke"
-      person_id: "62216"
       billing: null
       start: null
       end: null
@@ -912,13 +856,8 @@ No pre-Broadway engagement recorded.
 | Performer | Walter Fairmont |
 | Performer | William McVey |
 | Performer | Wilma Novak |
-| Performer | Bobbe Arnst |
 | Performer | Carlos Gomez |
 | Performer | Caryl Bergman |
-| Performer | Charles Gotthold |
-| Performer | Clarence Oliver |
-| Performer | Claudia Dell |
-| Performer | Clay Clement |
 | Performer | Colette Ayers |
 | Performer | David Labris |
 | Performer | Diana White |
@@ -937,7 +876,6 @@ No pre-Broadway engagement recorded.
 | Performer | Gladys Redmond |
 | Performer | Gladys Turner |
 | Performer | Gordon Clark |
-| Performer | Hazel Forbes |
 | Performer | Howard Phillips |
 | Performer | Jack Bauer |
 | Performer | Jack Blair |
@@ -946,8 +884,6 @@ No pre-Broadway engagement recorded.
 | Performer | Joey Benton |
 | Performer | John McCahill |
 | Performer | Anne Fallon |
-| Performer | Katherine Burke |
-| Performer | Antonina Lalaew |
 | Performer | Leon Leshay |
 | Performer | Leslie Storey |
 | Performer | Lewis Dower |

@@ -30,27 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Marsan"
-      performer: "Booth Colman"
-      person_id: "12461"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Second Indian"
-      performer: "Charles Chaplin Jr."
-      person_id: "16069"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Robert"
-      performer: "Charles Mayer"
-      person_id: "16711"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Miss Leonore Graves"
       performer: "Florence Eldridge"
       person_id: "34019"
@@ -65,44 +44,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "First Seaman"
-      performer: "Gregory Morton"
-      person_id: "41995"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Indian Drummer"
-      performer: "Harold E Gordon"
-      person_id: "43259"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Second Indian Woman"
-      performer: "Helen Seamon"
-      person_id: "45586"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Aristide"
-      performer: "Henry Guettel"
-      person_id: "46160"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Vitasse"
       performer: "Henry Lascoe"
       person_id: "46228"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Young Mother"
-      performer: "Hope Miller"
-      person_id: "47250"
       billing: null
       start: null
       end: null
@@ -121,13 +65,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "First Indian Woman"
-      performer: "Lili Valenty"
-      person_id: "67228"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Nurse"
       performer: "Marguerite Lewis"
       person_id: "72973"
@@ -142,72 +79,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "The Cure"
-      performer: "Norman Barrs"
-      person_id: "85358"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Alfonso Lopez"
-      performer: "Phillip Gordon"
-      person_id: "89912"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Colonel Laboucher"
-      performer: "Rene Paul"
-      person_id: "92160"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "The Doctor"
-      performer: "Richard Abbott"
-      person_id: "92457"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Anselmo"
       performer: "Rick Jason"
       person_id: "93332"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Fifth Indian"
-      performer: "Robert McCahon"
-      person_id: "94514"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Fifth Indian"
-      performer: "Roy Poole"
-      person_id: "96602"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "French Child"
-      performer: "Sally Anne Parsons"
-      person_id: "97883"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "M. Hufnagel"
-      performer: "Stefan Schnabel"
-      person_id: "101018"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Second Seaman"
-      performer: "Thomas Noyes"
-      person_id: "104679"
       billing: null
       start: null
       end: null
@@ -236,13 +110,6 @@ people:
     - character: "Marsan; Priest"
       performer: "Booth Colman"
       person_id: "12461"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Hope Miller"
-      person_id: "47250"
       billing: null
       start: null
       end: null
@@ -558,51 +425,32 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Albert Plaschke | Milton Parsons |
-| Alfonso Lopez | Phillip Gordon |
 | Alfonso Lopez; Indian Dancer | Phillip Gordon |
 | Anselmo | Rick Jason |
-| Aristide | Henry Guettel |
 | Aristide; Third Indian | Henry Guettel |
 | Child Passenger; French Child; Indian Child | Sally Anne Parsons |
 | Chimene | Irene Moore |
 | Clothilde; Second Indian Woman; Young Woman | Helen Seamon |
-| Colonel Laboucher | Rene Paul |
 | Colonel Laboucher; Ship's Officer | Rene Paul |
 | Don Modesto; M. Hufnagel | Stefan Schnabel |
-| Fifth Indian | Robert McCahon |
-| Fifth Indian | Roy Poole |
 | Fifth Indian; First Workman | Robert McCahon |
 | Fifth Indian; Jean | Roy Poole |
 | First Gendarme; First Seaman | Gregory Morton |
-| First Indian Woman | Lili Valenty |
 | First Indian Woman; Mille. Borotra | Lili Valenty |
-| First Seaman | Gregory Morton |
 | Fourth Indian; The Doctor | Richard Abbott |
-| French Child | Sally Anne Parsons |
 | Henri; Second Indian | Charles Chaplin Jr. |
 | His Excellency, General Leonidas Erosa | Fredric March |
-| Indian Drummer | Harold E Gordon |
 | Indian Drummer; Second Workman | Harold E Gordon |
-| M. Hufnagel | Stefan Schnabel |
 | Maria; Young Mother | Hope Miller |
-| Marsan | Booth Colman |
 | Marsan; Priest | Booth Colman |
 | Miss Leonore Graves | Florence Eldridge |
 | Nurse | Marguerite Lewis |
-| Robert | Charles Mayer |
 | Robert; The Acrobat | Charles Mayer |
 | Second Gendarme; Second Seaman | Thomas Noyes |
-| Second Indian | Charles Chaplin Jr. |
-| Second Indian Woman | Helen Seamon |
-| Second Seaman | Thomas Noyes |
 | Ship's Steward; The Cure | Norman Barrs |
-| The Cure | Norman Barrs |
-| The Doctor | Richard Abbott |
 | The Dona Bebecita | Jacqueline Dalya |
-| Unnamed role | Hope Miller |
 | Unnamed role | Irving Winter |
 | Vitasse | Henry Lascoe |
-| Young Mother | Hope Miller |
 
 Roles are alphabetical; the source does not preserve billing order.
 

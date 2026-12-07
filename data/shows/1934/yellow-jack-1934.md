@@ -149,13 +149,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "An Army Chaplain"
-      performer: "Lloyd Gough"
-      person_id: "68230"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "William H. Dean"
       performer: "Millard Mitchell"
       person_id: "79956"
@@ -184,13 +177,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Major Cartwright"
-      performer: "Robert Shayne"
-      person_id: "94809"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Busch"
       performer: "Sam Levene"
       person_id: "98139"
@@ -201,13 +187,6 @@ people:
     - character: "Dr. Carlos Finlay"
       performer: "Whitford Kane"
       person_id: "109795"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "A Commissary Sergeant"
-      performer: "Wylie Adams"
-      person_id: "112150"
       billing: null
       start: null
       end: null
@@ -395,12 +374,10 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| A Commissary Sergeant | Wylie Adams |
 | A Commissary Sergeant; Kraemer | Wylie Adams |
 | A Major of the Royal Air Force | Francis Compton |
 | Adrian Stokes | Charles Gerard |
 | Adrian Stokes | Charles K Gerard |
-| An Army Chaplain | Lloyd Gough |
 | An Army Chaplain; Laboratory Assistant | Lloyd Gough |
 | An Official of the Kenya Colony Government | Colin Hunter |
 | Aristides Agramonte | Eduardo Ciannelli |
@@ -415,7 +392,6 @@ No pre-Broadway engagement recorded.
 | Kim | Kim |
 | Laboratory Assistant | Jock Munro |
 | Laboratory Assistant | Bernard Jukes |
-| Major Cartwright | Robert Shayne |
 | McClelland | Eddie Acuff |
 | McClelland | Edward Acuff |
 | Miss Blake | Katherine Wilson |

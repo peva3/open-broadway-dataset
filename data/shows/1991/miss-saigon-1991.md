@@ -30,23 +30,9 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Ensemble"
-      performer: "Alan Ariano"
-      person_id: "1750"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Marine"
       performer: "Alton F White"
       person_id: "4056"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Bar Girl"
-      performer: "Annette Calud"
-      person_id: "5967"
       billing: null
       start: null
       end: null
@@ -66,43 +52,8 @@ people:
       end: null
       note: null
     - character: "Ensemble/Other Roles"
-      performer: "Bruce Winant"
-      person_id: "13268"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Christopher Pecaro"
-      person_id: "18132"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dragon Acrobat"
-      performer: "Darren Lee"
-      person_id: "21328"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
       performer: "Eric Chan"
       person_id: "31127"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Vietnamese Customer"
-      performer: "Francis J Cruz"
-      person_id: "35024"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Nolen"
-      performer: "Gordon Owens"
-      person_id: "41334"
       billing: null
       start: null
       end: null
@@ -121,20 +72,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Yvette"
-      performer: "Imelda de+los+Reyes"
-      person_id: "48177"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Bar Girl"
-      performer: "Jade Kaiwalani Stice"
-      person_id: "51058"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble"
       performer: "Jane Bodle"
       person_id: "52485"
@@ -145,13 +82,6 @@ people:
     - character: "Ensemble"
       performer: "\"i\" Jason Ma"
       person_id: "53156"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "JoAnn M Hunter"
-      person_id: "55798"
       billing: null
       start: null
       end: null
@@ -170,23 +100,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Marine"
-      performer: "Kris Phillips"
-      person_id: "64118"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Kim"
       performer: "Lea Salonga"
       person_id: "65479"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Leonard Joseph"
-      person_id: "66399"
       billing: null
       start: null
       end: null
@@ -205,93 +121,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Marina Chapa"
-      person_id: "73899"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Huston"
-      performer: "Matthew Pedersen"
-      person_id: "76751"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Melanie Mariko Tojio"
-      person_id: "78044"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Michael Gruber"
-      person_id: "78736"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Mirla Criste"
-      person_id: "80457"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Soldier"
-      performer: "Nephi Jay Wimmer"
-      person_id: "84418"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Gibbons"
-      performer: "Paul Dobie"
-      person_id: "87560"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Soldier"
-      performer: "Paul Matsumoto"
-      person_id: "87821"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Tam"
       performer: "Phil Kong"
       person_id: "89589"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Raquel C Brown"
-      person_id: "91424"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Ray Santos"
-      person_id: "91616"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Sala Iwamatsu"
-      person_id: "97839"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Sean McDermott"
-      person_id: "99154"
       billing: null
       start: null
       end: null
@@ -317,13 +149,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Guard"
-      performer: "Tony C Avanti"
-      person_id: "105848"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble/Other Roles"
       performer: "W Ellis Porter"
       person_id: "108398"
@@ -334,13 +159,6 @@ people:
     - character: "Chris"
       performer: "Willy Falk"
       person_id: "111826"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Barman"
-      performer: "Zar Acayan"
-      person_id: "112522"
       billing: null
       start: null
       end: null
@@ -383,13 +201,6 @@ people:
     - character: "Unnamed role"
       performer: "Alan Muraoka"
       person_id: "1892"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Lea Salonga"
-      person_id: "65479"
       billing: null
       start: null
       end: null
@@ -444,13 +255,6 @@ people:
       end: null
       note: null
     - character: "Unnamed role"
-      performer: "Billy Porter"
-      person_id: "11600"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
       performer: "Charles E Wallace"
       person_id: "16238"
       billing: null
@@ -486,13 +290,6 @@ people:
       end: null
       note: null
     - character: "Unnamed role"
-      performer: "Leonard Joseph"
-      person_id: "66399"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
       performer: "Milton Craig Nealy"
       person_id: "80065"
       billing: null
@@ -523,20 +320,6 @@ people:
     - character: "Unnamed role"
       performer: "Eric Kunze"
       person_id: "pbp-erickunze"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Christopher Pecaro"
-      person_id: "18132"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Sean McDermott"
-      person_id: "99154"
       billing: null
       start: null
       end: null
@@ -661,13 +444,6 @@ people:
       end: null
       note: null
     - character: "Unnamed role"
-      performer: "Annette Calud"
-      person_id: "5967"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
       performer: "Roxanne Taga"
       person_id: "pbp-roxannetaga"
       billing: null
@@ -691,13 +467,6 @@ people:
     - character: "Unnamed role"
       performer: "Juan P. Pineda"
       person_id: "pbp-juanppineda"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Jason Ma"
-      person_id: "pbp-jasonma"
       billing: null
       start: null
       end: null
@@ -747,13 +516,6 @@ people:
     - character: "Ensemble; Guard; Vietnamese Customer"
       performer: "Tony C Avanti"
       person_id: "105848"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Tam [Alternate]"
-      performer: "Brian R Baldomero"
-      person_id: "12933"
       billing: null
       start: null
       end: null
@@ -5463,41 +5225,24 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Antoine; Ensemble; Marine | Alton Fitzgerald White |
 | Assistant Commissar; Ensemble; Vietnamese Customer | Eric YL Chan |
-| Bar Girl | Jade Kaiwalani Stice |
-| Bar Girl | Annette Calud |
 | Bar Girl; Ensemble | Jade Kaiwalani Stice |
 | Bar Girl; Ensemble | Annette Calud |
 | Bar Girl; Ensemble | Melanie Mariko Tojio |
 | Bar Girl; Ensemble | Mirla Criste |
 | Bar Girl; Ensemble | Raquel C Brown |
-| Barman | Zar Acayan |
 | Barman; Ensemble; Hustler; Soldier | Zar Acayan |
 | Barman; Ensemble; Hustler; Soldier | Jason Ma |
 | Barman; Ensemble; Soldier | Alan Ariano |
 | Chris | Willy Falk |
-| Dragon Acrobat | Darren Lee |
 | Dragon Acrobat; Ensemble; Hustler; Soldier; Vietnamese Customer | Nephi Jay Wimmer |
 | Dragon Acrobat; Ensemble; Marine | Michael Gruber |
 | Dragon Acrobat; Ensemble; Vietnamese Customer | Darren Lee |
 | Ellen | Liz Callaway |
-| Ensemble | Alan Ariano |
 | Ensemble | Jane Bodle |
 | Ensemble | "i" Jason Ma |
-| Ensemble | Melanie Mariko Tojio |
-| Ensemble | Michael Gruber |
-| Ensemble | Mirla Criste |
-| Ensemble | Ray Santos |
-| Ensemble | Sean McDermott |
 | Ensemble/Other Roles | Thomas J O'Leary |
 | Ensemble/Other Roles | W Ellis Porter |
-| Ensemble/Other Roles | Bruce Winant |
-| Ensemble/Other Roles | Christopher Pecaro |
 | Ensemble/Other Roles | Eric Chan |
-| Ensemble/Other Roles | JoAnn M Hunter |
-| Ensemble/Other Roles | Leonard Joseph |
-| Ensemble/Other Roles | Marina Chapa |
-| Ensemble/Other Roles | Raquel C Brown |
-| Ensemble/Other Roles | Sala Iwamatsu |
 | Ensemble; Frye; Marine | Sean McDermott |
 | Ensemble; Gibbons; Marine | Paul Dobie |
 | Ensemble; Gigi | Marina Chapa |
@@ -5516,25 +5261,17 @@ No pre-Broadway engagement recorded.
 | Ensemble; Mimi | Sala Iwamatsu |
 | Ensemble; Yvette | Imelda de+los+Reyes |
 | Ensemble; Yvonne | JoAnn M Hunter |
-| Gibbons | Paul Dobie |
-| Guard | Tony C Avanti |
-| Huston | Matthew Pedersen |
 | John | Hinton Battle |
 | Kim | Kam Cheng |
 | Kim | Lea Salonga |
 | Kim [Alternate] | Kamryn Loy |
 | Marine | Alton F White |
-| Marine | Kris Phillips |
-| Nolen | Gordon Owens |
 | Performer | Sylvia Dohi |
 | Performer | Todd Zamarippa |
 | Performer | Henry Menendez |
 | Performer | Marc Oka |
-| Soldier | Nephi Jay Wimmer |
-| Soldier | Paul Matsumoto |
 | Tam | Brian R Baldomero |
 | Tam | Phil Kong |
-| Tam [Alternate] | Brian R Baldomero |
 | Tam [Alternate] | Philip Lyle Kong |
 | The Engineer | Jonathan Pryce |
 | Thuy | Barry Bernal |
@@ -5543,9 +5280,7 @@ No pre-Broadway engagement recorded.
 | Unnamed role | Tyley Ross |
 | Unnamed role | Will Chase |
 | Unnamed role | Yancey Arias |
-| Unnamed role | Billy Porter |
 | Unnamed role | Charles E Wallace |
-| Unnamed role | Christopher Pecaro |
 | Unnamed role | Alan Muraoka |
 | Unnamed role | Francis Ruivivar |
 | Unnamed role | Anastasia Barzee |
@@ -5553,10 +5288,7 @@ No pre-Broadway engagement recorded.
 | Unnamed role | Jane Bodle |
 | Unnamed role | Jarrod Emick |
 | Unnamed role | Joseph Foronda |
-| Unnamed role | Annette Calud |
 | Unnamed role | Keith Byron Kirk |
-| Unnamed role | Lea Salonga |
-| Unnamed role | Leonard Joseph |
 | Unnamed role | Matt Bogart |
 | Unnamed role | Matthew Dickens |
 | Unnamed role | Michael K Lee |
@@ -5566,7 +5298,6 @@ No pre-Broadway engagement recorded.
 | Unnamed role | Raul Aranas |
 | Unnamed role | Rona Figueroa |
 | Unnamed role | Ruthie Henshall |
-| Unnamed role | Sean McDermott |
 | Unnamed role | Alex Lee Tano |
 | Unnamed role | Candese Marchese |
 | Unnamed role | C.C. Brown |
@@ -5577,7 +5308,6 @@ No pre-Broadway engagement recorded.
 | Unnamed role | Emy Baysic |
 | Unnamed role | Eric Kunze |
 | Unnamed role | Jacquelyn Piro Donovan |
-| Unnamed role | Jason Ma |
 | Unnamed role | Joan Almedilla |
 | Unnamed role | Juan P. Pineda |
 | Unnamed role | Kristine Remigio |
@@ -5592,8 +5322,6 @@ No pre-Broadway engagement recorded.
 | Unnamed role | Roxanne Taga |
 | Unnamed role | Timothy Byron Blivens |
 | Unnamed role | Welly Yang |
-| Vietnamese Customer | Francis J Cruz |
-| Yvette | Imelda de+los+Reyes |
 
 Roles are alphabetical; the source does not preserve billing order.
 

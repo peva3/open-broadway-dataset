@@ -52,13 +52,6 @@ people:
       end: null
       note: null
     - character: "Singer"
-      performer: "Barney Johnston"
-      person_id: "8466"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Singer"
       performer: "Beverly Jane Welch"
       person_id: "10938"
       billing: null
@@ -93,23 +86,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Carol Brice"
-      person_id: "14677"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Dancer"
       performer: "Diane McDaniel"
       person_id: "23397"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "1st Deputy"
-      performer: "Don Grey"
-      person_id: "23979"
       billing: null
       start: null
       end: null
@@ -138,13 +117,6 @@ people:
     - character: "Dancer"
       performer: "Gene Gavin"
       person_id: "37946"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Og (A Leprechaun)"
-      performer: "Howard Morris"
-      person_id: "47490"
       billing: null
       start: null
       end: null
@@ -191,13 +163,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Singer"
-      performer: "Jerry Laws"
-      person_id: "54963"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Howard"
       performer: "Jim McMillan"
       person_id: "55516"
@@ -229,20 +194,6 @@ people:
     - character: "Dancer"
       performer: "Julius C Fields"
       person_id: "61332"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Singer"
-      performer: "Knute Sullivan"
-      person_id: "64089"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Singer"
-      performer: "Larry Mitchell"
-      person_id: "64755"
       billing: null
       start: null
       end: null
@@ -327,13 +278,6 @@ people:
     - character: "Dancer"
       performer: "Paul Olsen"
       person_id: "87884"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Singer"
-      performer: "Robert Guillaume"
-      person_id: "94181"
       billing: null
       start: null
       end: null
@@ -831,7 +775,6 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| 1st Deputy | Don Grey |
 | 1st Deputy | Don Grilley |
 | 1st Deputy; Singer | Don Grey |
 | 1st Geologist; Singer | Barney Johnston |
@@ -866,7 +809,6 @@ No pre-Broadway engagement recorded.
 | Dancer | Sally Lee |
 | Dancer | Sandra Roveta |
 | Diane | Patty Austin |
-| Ensemble/Other Roles | Carol Brice |
 | Finian McLonergan | Bobby Howes |
 | First Sharecropper | John McCurry |
 | Henry | Michael Darden |
@@ -876,7 +818,6 @@ No pre-Broadway engagement recorded.
 | Mr. Shears | Cris Alexander |
 | Mr. Shears | Joe Ross |
 | Og | Howard Morris |
-| Og (A Leprechaun) | Howard Morris |
 | Performer | Alyce Webb |
 | Sam | Arthur Garrison |
 | Second Passion Pilgrim Gospeller | Bill Glover |
@@ -890,16 +831,11 @@ No pre-Broadway engagement recorded.
 | Singer | Alyce Elizabeth Webb |
 | Singer | Hugh Dilworth |
 | Singer | Issa Arnal |
-| Singer | Jerry Laws |
 | Singer | John Boni |
-| Singer | Knute Sullivan |
-| Singer | Larry Mitchell |
 | Singer | Lispet Nelson |
 | Singer | Marnell Higley |
 | Singer | Mary Louise |
 | Singer | Nan Courtney |
-| Singer | Barney Johnston |
-| Singer | Robert Guillaume |
 | Susan Mahoney | Carmen Gutierrez |
 | Susan Mahoney | Anita Alvarez |
 | Third Passion Pilgrim Gospeller | Tiger Haynes |

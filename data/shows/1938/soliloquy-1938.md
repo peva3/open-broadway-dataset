@@ -156,13 +156,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Turnkey"
-      performer: "Paul Marion"
-      person_id: "87813"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Medical Examiner"
       performer: "Robert Dolan"
       person_id: "93989"
@@ -369,7 +362,6 @@ No pre-Broadway engagement recorded.
 | Sidney Tarleton | Gwyllyn Ford |
 | Stenographer; Turnkey | Paul Marion |
 | Sydney Tarleton | Glenn Ford |
-| Turnkey | Paul Marion |
 
 Roles are alphabetical; the source does not preserve billing order.
 

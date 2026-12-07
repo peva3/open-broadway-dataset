@@ -45,13 +45,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Performer"
-      performer: "Dean Dickens"
-      person_id: "22565"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Kate"
       performer: "Elizabeth Nickell Lean"
       person_id: "29695"
@@ -62,20 +55,6 @@ people:
     - character: "Ruth"
       performer: "Evelyn Gardiner"
       person_id: "32881"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Frances Baviello"
-      person_id: "34543"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Frank Moulan"
-      person_id: "35793"
       billing: null
       start: null
       end: null
@@ -150,23 +129,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Performer"
-      performer: "Vera Ross"
-      person_id: "106927"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Mabel"
       performer: "Vivian Hart"
       person_id: "108158"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "William Danforth"
-      person_id: "110467"
       billing: null
       start: null
       end: null
@@ -360,11 +325,6 @@ No pre-Broadway engagement recorded.
 | Mabel | Brenda Bennett |
 | Major General Stanley | Frank Moulan |
 | Major-General Stanley | Martyn Green |
-| Performer | Vera Ross |
-| Performer | William Danforth |
-| Performer | Dean Dickens |
-| Performer | Frances Baviello |
-| Performer | Frank Moulan |
 | Performer | Herbert Waterous |
 | Richard | Herbert Waterous |
 | Ruth | Vera Ross |

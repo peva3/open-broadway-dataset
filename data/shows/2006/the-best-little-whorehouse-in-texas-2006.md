@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Girl"
-      performer: "Amber Efé"
-      person_id: "4220"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Doatsy Mae"
       performer: "Andrea McArdle"
       person_id: "4595"
@@ -93,23 +86,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Melvin Thorpe Singer"
-      performer: "Charlie Schwartz"
-      person_id: "17236"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Bandleader"
       performer: "Christian Hoff"
       person_id: "17823"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Girl"
-      performer: "Christina Marie Norrup"
-      person_id: "17868"
       billing: null
       start: null
       end: null
@@ -135,23 +114,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Melvin Thorpe Singer"
-      performer: "Darius Nichols"
-      person_id: "21279"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Aggie"
       performer: "Dennis Stowe"
       person_id: "23085"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Melvin Thorpe Singer"
-      performer: "Ed Carlo"
-      person_id: "26541"
       billing: null
       start: null
       end: null
@@ -166,13 +131,6 @@ people:
     - character: "Angel"
       performer: "Felicia Finley"
       person_id: "33581"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Reporter"
-      performer: "Giovanni Stella"
-      person_id: "40668"
       billing: null
       start: null
       end: null
@@ -219,13 +177,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Cowboy"
-      performer: "Jeff Lewis"
-      person_id: "54196"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble"
       performer: "Jen Cody"
       person_id: "54392"
@@ -247,20 +198,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Aggie"
-      performer: "Justin Greer"
-      person_id: "61569"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Reporter"
-      performer: "Kate Pazakis"
-      person_id: "62106"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Reporter"
       performer: "Mary Ann Hu"
       person_id: "75538"
@@ -275,23 +212,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Reporter"
-      performer: "MaryAnn Hu"
-      person_id: "76367"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Cowboy"
       performer: "Matt Rossoff"
       person_id: "76623"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Cowboy"
-      performer: "Matthew Rossoff"
-      person_id: "76763"
       billing: null
       start: null
       end: null
@@ -310,44 +233,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Eloise"
-      performer: "Michelle Kittrell"
-      person_id: "79426"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Melvin Thorpe Singer"
-      performer: "Naomi Naughton"
-      person_id: "83678"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Melvin Thorpe Singer"
-      performer: "Nina Hennessey"
-      person_id: "84938"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Bandleader"
       performer: "Peter Gregus"
       person_id: "89190"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Melvin Thorpe Singer"
-      performer: "Phil Fabry"
-      person_id: "89569"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ruby Rae"
-      performer: "Rachelle Rak"
-      person_id: "90894"
       billing: null
       start: null
       end: null
@@ -369,13 +257,6 @@ people:
     - character: "Aggie"
       performer: "Rick Faugno"
       person_id: "93319"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dawn"
-      performer: "Roxane Barlow"
-      person_id: "96457"
       billing: null
       start: null
       end: null
@@ -404,34 +285,6 @@ people:
     - character: "Sheriff Ed Earl Dodd"
       performer: "Terrence Mann"
       person_id: "103492"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Edsel Mackey"
-      performer: "Tom Galantich"
-      person_id: "105397"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Reporter"
-      performer: "Trent Armand Kendall"
-      person_id: "106116"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Reporter"
-      performer: "Val Moranto"
-      person_id: "106535"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Cowboy"
-      performer: "Will Taylor"
-      person_id: "110054"
       billing: null
       start: null
       end: null
@@ -1036,7 +889,6 @@ No pre-Broadway engagement recorded.
 | Aggie | Constantine Maroulis |
 | Aggie | Dennis Stowe |
 | Aggie | Jason Patrick Sands |
-| Aggie | Justin Greer |
 | Aggie | Rick Faugno |
 | Aggie; Cowboy | Will Taylor |
 | Aggie; Cowboy | Jeff Lewis |
@@ -1064,26 +916,18 @@ No pre-Broadway engagement recorded.
 | Choir; Melvin Thorpe Singer; Reporter | Naomi Naughton |
 | Choir; Melvin Thorpe Singer; Reporter | Nina Hennessey |
 | Choir; Melvin Thorpe Singer; Reporter | Phil Fabry |
-| Cowboy | Will Taylor |
 | Cowboy | Bret Shuford |
-| Cowboy | Jeff Lewis |
 | Cowboy | Matt Rossoff |
-| Cowboy | Matthew Rossoff |
-| Dawn | Roxane Barlow |
 | Dawn; Girl | Roxane Barlow |
 | Doatsey Mae | Andrea McArdle |
 | Doatsy Mae | Andrea McArdle |
 | Durla; Girl | Christina Marie Norrup |
-| Edsel Mackey | Tom Galantich |
 | Edsel Mackey; T.V. Announcer | Tom Galantich |
-| Eloise | Michelle Kittrell |
 | Eloise; Girl | Michelle Kittrell |
 | Ensemble | Jen Cody |
 | Ginger | Angie L Schworer |
 | Ginger | Angie Schworer |
-| Girl | Christina Marie Norrup |
 | Girl | Christina Norrup |
-| Girl | Amber Efé |
 | Girl; Ruby Rae | Rachelle Rak |
 | Girl; Taddy Jo | Amber Efé |
 | Governor | Harry Groener |
@@ -1091,22 +935,10 @@ No pre-Broadway engagement recorded.
 | Linda Lou | Jennifer Cody |
 | Mayor Rufus Poindexter | Richard Poe |
 | Melvin P. Thorpe | Bob Martin |
-| Melvin Thorpe Singer | Charlie Schwartz |
-| Melvin Thorpe Singer | Darius Nichols |
-| Melvin Thorpe Singer | Ed Carlo |
-| Melvin Thorpe Singer | Naomi Naughton |
-| Melvin Thorpe Singer | Nina Hennessey |
-| Melvin Thorpe Singer | Phil Fabry |
 | Mona Stangley | Emily Skinner |
 | Reporter | Sue Goodman |
-| Reporter | Trent Armand Kendall |
-| Reporter | Val Moranto |
-| Reporter | Giovanni Stella |
-| Reporter | Kate Pazakis |
 | Reporter | Mary Ann Hu |
-| Reporter | MaryAnn Hu |
 | Richard Poe | Rufus Poindexter |
-| Ruby Rae | Rachelle Rak |
 | Senator Wingwoah | Richard Kind |
 | Sheriff Ed Earl Dodd | Terrence Mann |
 | Shy | Mary Faber |

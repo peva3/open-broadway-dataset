@@ -37,13 +37,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Another Plumber"
-      performer: "Edward Racey"
-      person_id: "28235"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Anne Jones"
       performer: "Eloise Keeler"
       person_id: "30197"
@@ -245,7 +238,6 @@ No pre-Broadway engagement recorded.
 | A Plumber | Robert Crozier |
 | A Policeman; Another Plumber | Edward Racey |
 | Anne Jones | Eloise Keeler |
-| Another Plumber | Edward Racey |
 | Billy Morgan | Jack Mead |
 | Diana Devereaux | Helen Brooks |
 | Henry Jones | Donald Meek |

@@ -58,13 +58,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Podah Singh"
-      performer: "Frank De Silva"
-      person_id: "35368"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ah Qui"
       performer: "HL Donsu"
       person_id: "42809"
@@ -286,7 +279,6 @@ No pre-Broadway engagement recorded.
 | Malaya | Suzanne Caubaye |
 | Native Dancer | Ann Caruth |
 | Native Dancer | Miriam Louis |
-| Podah Singh | Frank De Silva |
 | Punchirah | John De Silva |
 | Ricksha Boy | Marshall De Silva |
 | Ricksha Boy | Richard Wang |

@@ -30,34 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Performer"
-      performer: "Alan Webb"
-      person_id: "1955"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Doris Rich"
-      person_id: "24744"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Heather Menzies"
-      person_id: "44881"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Shirley Knight"
-      person_id: "99925"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Charles"
       performer: "Phillip Clark"
       person_id: "89904"
@@ -327,10 +299,6 @@ No pre-Broadway engagement recorded.
 | Merricat | Heather Menzies |
 | Mrs. Clarke | Doris Rich |
 | Mrs. Wright | Murial Williams |
-| Performer | Alan Webb |
-| Performer | Doris Rich |
-| Performer | Heather Menzies |
-| Performer | Shirley Knight |
 | Uncle Julian | Alan Webb |
 
 Roles are alphabetical; the source does not preserve billing order.

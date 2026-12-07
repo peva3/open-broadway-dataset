@@ -100,13 +100,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Mrs. Peachum"
-      performer: "Mary Lou Rosato"
-      person_id: "76007"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Jenny Diver"
       performer: "Mary Joan Negro"
       person_id: "76362"
@@ -466,7 +459,6 @@ No pre-Broadway engagement recorded.
 | Lucy Lockit | Patti LuPone |
 | Macheath | Kevin Kline |
 | Matt of the Mint | Richard Ooms |
-| Mrs. Peachum | Mary Lou Rosato |
 | Mrs. Trapes | Nita Angeletti |
 | Nimming Ned | Gerald Shaw |
 | Peachum | David Ogden Stiers |

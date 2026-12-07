@@ -65,13 +65,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Performer"
-      performer: "Douglas Leavitt"
-      person_id: "25703"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Chorus"
       performer: "Edith Vincent"
       person_id: "27225"
@@ -145,13 +138,6 @@ people:
     - character: "Dancer"
       performer: "Jacqueline Jacoby"
       person_id: "50963"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Jacqueline Susann"
-      person_id: "50988"
       billing: null
       start: null
       end: null
@@ -233,13 +219,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Performer"
-      performer: "Roy Cropper"
-      person_id: "96504"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Chorus"
       performer: "Vira Stowe"
       person_id: "107757"
@@ -250,13 +229,6 @@ people:
     - character: "Dancer"
       performer: "Virginia Meyer"
       person_id: "107968"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Domeyer"
-      performer: "Walter Johnson"
-      person_id: "109141"
       billing: null
       start: null
       end: null
@@ -547,7 +519,6 @@ No pre-Broadway engagement recorded.
 | Dancer | Mary Grey |
 | Dancer | Aura Vainio |
 | Dancer | Monna Montes |
-| Domeyer | Walter Johnson |
 | Domeyer; Waiter | Walter Johnson |
 | Erkmann | George Beach |
 | Flower Girl | Helen Thompson |
@@ -562,9 +533,6 @@ No pre-Broadway engagement recorded.
 | Mrs. Coberg | Pamela Dow |
 | Mrs. Kranz | Zella Russell |
 | Novotny | Harry K Morton |
-| Performer | Douglas Leavitt |
-| Performer | Jacqueline Susann |
-| Performer | Roy Cropper |
 | Rose | Helena LeBerthon |
 | Vogel | Roy Barnes |
 | Von Schwind | George Mitchell |

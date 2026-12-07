@@ -44,20 +44,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Showgirl"
-      performer: "Andrea Mann"
-      person_id: "4591"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Showgirl"
-      performer: "Anita Arden"
-      person_id: "5078"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Dancer"
       performer: "Anne Helm"
       person_id: "5834"
@@ -135,13 +121,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Showgirl"
-      performer: "Candy Jones"
-      person_id: "14145"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Dancer"
       performer: "Catherine Hyatt"
       person_id: "15391"
@@ -166,13 +145,6 @@ people:
     - character: "Lolita Cantine"
       performer: "Corinna Mura"
       person_id: "19764"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Showgirl"
-      performer: "Cynthia Cavanaugh"
-      person_id: "20189"
       billing: null
       start: null
       end: null
@@ -282,13 +254,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Showgirl"
-      performer: "Gail Banner"
-      person_id: "37502"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Singer"
       performer: "Gar Moore"
       person_id: "37576"
@@ -313,20 +278,6 @@ people:
     - character: "Singer"
       performer: "Grace Martin"
       person_id: "41618"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Child"
-      performer: "Hank Wolf"
-      person_id: "43055"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "2nd Merchant"
-      performer: "Horton Henderson"
-      person_id: "47333"
       billing: null
       start: null
       end: null
@@ -387,13 +338,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Picador"
-      performer: "Jerry Sylvon"
-      person_id: "55036"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Child"
       performer: "Jimmy Dutton"
       person_id: "55656"
@@ -415,23 +359,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Dancer"
-      performer: "John Conrad"
-      person_id: "57159"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Singer"
       performer: "John O'Neil"
       person_id: "58261"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dancer"
-      performer: "John Robinson"
-      person_id: "58447"
       billing: null
       start: null
       end: null
@@ -520,13 +450,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Showgirl"
-      performer: "Mildred Hughes"
-      person_id: "79783"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Singer"
       performer: "Morton Beck"
       person_id: "81924"
@@ -534,23 +457,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Showgirl"
-      performer: "Nancy Callahan"
-      person_id: "83436"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Singer"
       performer: "Naomi Sanders"
       person_id: "83687"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dancer"
-      performer: "Pat Vecchio"
-      person_id: "86878"
       billing: null
       start: null
       end: null
@@ -579,13 +488,6 @@ people:
     - character: "Dancer"
       performer: "Ramona Lang"
       person_id: "91260"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "1st Merchant"
-      performer: "Raul Reyes"
-      person_id: "91451"
       billing: null
       start: null
       end: null
@@ -717,13 +619,6 @@ people:
       end: null
       note: null
     - character: "Unnamed role"
-      performer: "Jeanne Shelby"
-      person_id: "54031"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
       performer: "Imogen Carpenter"
       person_id: "48179"
       billing: null
@@ -747,13 +642,6 @@ people:
     - character: "Unnamed role"
       performer: "George Marsh"
       person_id: "39093"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Dorothy Durkee"
-      person_id: "25050"
       billing: null
       start: null
       end: null
@@ -1194,9 +1082,7 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| 1st Merchant | Raul Reyes |
 | 1st Merchant; Jose | Raul Reyes |
-| 2nd Merchant | Horton Henderson |
 | 2nd Merchant; Picador | Horton Henderson |
 | 3d Merchant | Ben Hernandez |
 | 3rd Merchant | Ben Hernandez |
@@ -1208,7 +1094,6 @@ No pre-Broadway engagement recorded.
 | Chief of Police | Ricardo Bengali |
 | Chief of Police | Richard Bengali |
 | Child | Francine Fernandez |
-| Child | Hank Wolf |
 | Child | Jimmy Dutton |
 | Dagmar Marshak | Luba Malina |
 | Dancer | Ted Lund |
@@ -1231,16 +1116,13 @@ No pre-Broadway engagement recorded.
 | Dancer | Jerry Meilan |
 | Dancer | Jimmy Russell |
 | Dancer | Joe Viggiano |
-| Dancer | John Conrad |
 | Dancer | Anne Helm |
-| Dancer | John Robinson |
 | Dancer | Leon Palmer |
 | Dancer | Leonard Bushong |
 | Dancer | Malka Farber |
 | Dancer | Margaret Cuddy |
 | Dancer | Marjorie Gaye |
 | Dancer | Aura Vainio |
-| Dancer | Pat Vecchio |
 | Dancer | Peggy Holmes |
 | Dancer | Ramona Lang |
 | Dancer | Richard Andre |
@@ -1265,7 +1147,6 @@ No pre-Broadway engagement recorded.
 | Mrs. Augustus Adamson | Jean Cleveland |
 | Mrs. Molly Wincor | Jeanne Shelby |
 | Paul | Paul Haakon |
-| Picador | Jerry Sylvon |
 | Senor Martinez | David Leonard |
 | Show Girl | Candy Jones |
 | Show Girl | Cynthia Cavanaugh |
@@ -1276,13 +1157,6 @@ No pre-Broadway engagement recorded.
 | Show Girl | Martha McKinney |
 | Show Girl | Mildred Hughes |
 | Show Girl | Nancy Callahan |
-| Showgirl | Candy Jones |
-| Showgirl | Cynthia Cavanaugh |
-| Showgirl | Gail Banner |
-| Showgirl | Andrea Mann |
-| Showgirl | Anita Arden |
-| Showgirl | Mildred Hughes |
-| Showgirl | Nancy Callahan |
 | Singer | Tony Montell |
 | Singer | William Hearne |
 | Singer | Charles Flynn |
@@ -1305,11 +1179,9 @@ No pre-Broadway engagement recorded.
 | Singer | Rose Marie Patane |
 | Singer | Barry Kent |
 | Tillie Leeds | Lois Bolton |
-| Unnamed role | Dorothy Durkee |
 | Unnamed role | Erminie Randolph |
 | Unnamed role | George Marsh |
 | Unnamed role | Imogen Carpenter |
-| Unnamed role | Jeanne Shelby |
 | Unnamed role | Eloise Marguery |
 | Unnamed role | Francine Hernandez |
 | Unnamed role | Louis Altmark |

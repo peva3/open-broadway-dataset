@@ -31,120 +31,8 @@ venues:
 people:
   cast:
     - character: "Performer"
-      performer: "Barbara Loden"
-      person_id: "8297"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Barry Primus"
-      person_id: "8585"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Clinton Kimbrough"
-      person_id: "19166"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Crystal Field"
-      person_id: "20075"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "David J Stewart"
-      person_id: "21880"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Diane Shalet"
-      person_id: "23408"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Faye Dunaway"
-      person_id: "33548"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
       performer: "George Bartenieff"
       person_id: "38348"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Harold Scott"
-      person_id: "43423"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Jack Waltzer"
-      person_id: "50728"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "James Greene"
-      person_id: "51580"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "John Phillip Law"
-      person_id: "58341"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Lanna Saunders"
-      person_id: "64601"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Mariclare Costello"
-      person_id: "73303"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Michael Strong"
-      person_id: "79214"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Paul Mann"
-      person_id: "87809"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Scott Cunningham"
-      person_id: "98951"
       billing: null
       start: null
       end: null
@@ -542,23 +430,7 @@ No pre-Broadway engagement recorded.
 | Maid | Mariclare Costello |
 | Pedro | Clinton Kimbrough |
 | Performer | Wendell K Phillips |
-| Performer | Clinton Kimbrough |
-| Performer | Crystal Field |
-| Performer | David J Stewart |
-| Performer | Diane Shalet |
-| Performer | Faye Dunaway |
 | Performer | George Bartenieff |
-| Performer | Harold Scott |
-| Performer | Jack Waltzer |
-| Performer | James Greene |
-| Performer | John Phillip Law |
-| Performer | Lanna Saunders |
-| Performer | Mariclare Costello |
-| Performer | Michael Strong |
-| Performer | Barbara Loden |
-| Performer | Barry Primus |
-| Performer | Paul Mann |
-| Performer | Scott Cunningham |
 | Scullery Maid | Crystal Field |
 | Tomazo | Scott Cunningham |
 | Vermandero | Paul Mann |

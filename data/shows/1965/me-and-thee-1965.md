@@ -30,27 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Performer"
-      performer: "Barbara Britton"
-      person_id: "8151"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Charles Braswell"
-      person_id: "16004"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Durward Kirby"
-      person_id: "25950"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Dr. Grant Reeves"
       performer: "Charles Braswell"
       person_id: "16004"
@@ -267,9 +246,6 @@ No pre-Broadway engagement recorded.
 | Dr. Grant Reeves | Charles Braswell |
 | Lela | Carolan Daniels |
 | Paul Carter | Durward Kirby |
-| Performer | Charles Braswell |
-| Performer | Durward Kirby |
-| Performer | Barbara Britton |
 | Roger Carter | Randy Kirby |
 
 Roles are alphabetical; the source does not preserve billing order.

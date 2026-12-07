@@ -79,13 +79,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Custodian"
-      performer: "John Stewart"
-      person_id: "58610"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Associate Justice Harold Webb"
       performer: "John Wardwell"
       person_id: "58786"
@@ -449,7 +442,6 @@ No pre-Broadway engagement recorded.
 | Associate Justice Waldo Thompson | Maurice Copeland |
 | Blake | Ron Faber |
 | Chief Justice James Jefferson Crawford | Larry Gates |
-| Custodian | John Stewart |
 | Custodian | P J Sidney |
 | Custodian | P Jay Sidney |
 | Custodian; Photographer | John Stewart |

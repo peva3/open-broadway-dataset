@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Ensemble"
-      performer: "Albert Guerzon"
-      person_id: "2094"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Performer"
       performer: "Barry Busby"
       person_id: "8515"
@@ -47,62 +40,6 @@ people:
     - character: "Performer"
       performer: "Brendon Stimson"
       person_id: "12746"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Betsy Nolan"
-      performer: "Brynn O'Malley"
-      person_id: "13341"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Cary Tedder"
-      person_id: "15211"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Catherine Ricafort"
-      person_id: "15446"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Buddy Rocky"
-      performer: "David Josefsberg"
-      person_id: "21896"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Erica Sweany"
-      person_id: "31311"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Gaelen Gilliland"
-      person_id: "37490"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "George Merrick"
-      person_id: "39129"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Grady McLeod Bowman"
-      person_id: "41753"
       billing: null
       start: null
       end: null
@@ -121,27 +58,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble"
-      performer: "Katie Webber"
-      person_id: "62777"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Leslie Donna Flesner"
-      person_id: "66677"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Matt Allen"
-      person_id: "76544"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Johnny Sandwich"
       performer: "Matthew Saldivar"
       person_id: "76764"
@@ -156,13 +72,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble"
-      performer: "Raymond J Lee"
-      person_id: "91731"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Jack Singer"
       performer: "Rob McClure"
       person_id: "93611"
@@ -173,20 +82,6 @@ people:
     - character: "Tommy Korman"
       performer: "Tony Danza"
       person_id: "105871"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Tracee Beazer"
-      person_id: "106041"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Zachary Prince"
-      person_id: "112480"
       billing: null
       start: null
       end: null
@@ -1247,29 +1142,14 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Alex; Ensemble | Zachary Prince |
 | Bea Singer | Nancy Opel |
-| Betsy Nolan | Brynn O'Malley |
 | Betsy Nolan; Donna Korman | Brynn O'Malley |
-| Buddy Rocky | David Josefsberg |
 | Buddy Rocky; Roy Bacon | David Josefsberg |
 | Buddy's Showgirl; Ensemble | Erica Sweany |
 | Buddy's Showgirl; Rose; Ensemble | Leslie Donna Flesner |
 | Chan Elvis Park; Raymond; Flying Elvis; Ensemble | Raymond J Lee |
 | Cranberry Waitress; Sapphire de la Tour; Flying Elvis; Ensemble | Katie Webber |
 | Dougie Cataracts; Ticket Agent; Teihutu; Voiceover Announcements; Ensemble | George Merrick |
-| Ensemble | Tracee Beazer |
-| Ensemble | Zachary Prince |
-| Ensemble | Cary Tedder |
-| Ensemble | Catherine Ricafort |
-| Ensemble | Albert Guerzon |
-| Ensemble | Erica Sweany |
-| Ensemble | Gaelen Gilliland |
-| Ensemble | George Merrick |
-| Ensemble | Grady McLeod Bowman |
 | Ensemble | Jessica Naimy |
-| Ensemble | Katie Webber |
-| Ensemble | Leslie Donna Flesner |
-| Ensemble | Matt Allen |
-| Ensemble | Raymond J Lee |
 | Flying Elvis; Ensemble | Cary Tedder |
 | Flying Elvis; Ensemble | Albert Guerzon |
 | Flying Elvis; Ensemble | Grady McLeod Bowman |

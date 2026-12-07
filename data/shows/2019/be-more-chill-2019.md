@@ -65,13 +65,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Mr. Heere"
-      performer: "Jason SweetTooth Williams"
-      person_id: "53199"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "The Squip"
       performer: "Jason Tam"
       person_id: "53200"
@@ -1246,7 +1239,6 @@ No pre-Broadway engagement recorded.
 | Jeremy | Troy Iwata |
 | Jeremy Heere | Will Roland |
 | Michael Mell | George Salazar |
-| Mr. Heere | Jason SweetTooth Williams |
 | Mr. Heere; Mr. Reyes; Scary Stockboy | Jason SweetTooth Williams |
 | Rich Goranski | Gerard Canonico |
 | Scary Stockboy | Cameron Bond |

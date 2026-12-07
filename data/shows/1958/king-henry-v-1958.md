@@ -37,13 +37,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "French Soldier"
-      performer: "Crispian Woodgate"
-      person_id: "20040"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Charles VI"
       performer: "David Dodimead"
       person_id: "21673"
@@ -87,13 +80,6 @@ people:
       end: null
       note: null
     - character: "Ensemble"
-      performer: "James Culliford"
-      person_id: "51376"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
       performer: "James Mellor"
       person_id: "51913"
       billing: null
@@ -114,23 +100,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble"
-      performer: "Job Stewart"
-      person_id: "56156"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Earl of Westmoreland"
       performer: "John Bonney"
       person_id: "56929"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "John Gay"
-      person_id: "57539"
       billing: null
       start: null
       end: null
@@ -149,13 +121,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Archbishop of Canterbury"
-      performer: "Joss Ackland"
-      person_id: "60411"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Katherine"
       performer: "Judi Dench"
       person_id: "60654"
@@ -166,13 +131,6 @@ people:
     - character: "King Henry V"
       performer: "Laurence Harvey"
       person_id: "65124"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Isabel"
-      performer: "Margaret Courtenay"
-      person_id: "72350"
       billing: null
       start: null
       end: null
@@ -205,23 +163,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Court"
-      performer: "Peter Hodgson"
-      person_id: "89224"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Pistol"
       performer: "Richard Wordsworth"
       person_id: "93272"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Constable of France"
-      performer: "Robert Algar"
-      person_id: "93682"
       billing: null
       start: null
       end: null
@@ -243,13 +187,6 @@ people:
     - character: "Duke of Gloucester"
       performer: "Thomas Johnston"
       person_id: "104575"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Timothy Harley"
-      person_id: "105062"
       billing: null
       start: null
       end: null
@@ -550,15 +487,12 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Alice | Jane Downs |
-| Archbishop of Canterbury | Joss Ackland |
 | Archbishop of Canterbury; Duke of Burgundy; Duke of Orleans | Joss Ackland |
 | Bardolph; Bates; Ensemble | James Culliford |
 | Bishop of Ely; Constable of France; Governor of Harfleur | Robert Algar |
 | Boy; Ensemble | Timothy Harley |
 | Charles VI | David Dodimead |
 | Chorus | Joseph O'Conor |
-| Constable of France | Robert Algar |
-| Court | Peter Hodgson |
 | Court; Ensemble | Peter Hodgson |
 | Duke of Bedford | Michael Culver |
 | Duke of Exeter | Oliver Neville |
@@ -568,22 +502,16 @@ No pre-Broadway engagement recorded.
 | Earl of Westmoreland | John Bonney |
 | English Herald | Dyson Lovell |
 | Ensemble | Simon Fraser |
-| Ensemble | Timothy Harley |
 | Ensemble | Ursula Jenkins |
-| Ensemble | James Culliford |
 | Ensemble | James Mellor |
 | Ensemble | Jennie Goossens |
-| Ensemble | Job Stewart |
-| Ensemble | John Gay |
 | Ensemble | Barbara Leigh Hunt |
 | Ensemble | Peggy Butt |
 | Ensemble; French Soldier | Crispian Woodgate |
 | Ensemble; Nym | Job Stewart |
 | Ensemble; Sir Thomas Erpingham | John Gay |
 | Fluellen | Dudley Jones |
-| French Soldier | Crispian Woodgate |
 | Gower | David Gardner |
-| Isabel | Margaret Courtenay |
 | Isabel; Mistress Quickly | Margaret Courtenay |
 | Katherine | Judi Dench |
 | King Henry V | Laurence Harvey |

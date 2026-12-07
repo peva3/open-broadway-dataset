@@ -30,23 +30,9 @@ venues:
   tours: []
 people:
   cast:
-    - character: "A Comedienne"
-      performer: "Albon Lewis"
-      person_id: "2344"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "A Marquis"
       performer: "Arthur Gilmour"
       person_id: "7015"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Cadet of Gascoyne"
-      performer: "Bernard Fabrizi"
-      person_id: "9592"
       billing: null
       start: null
       end: null
@@ -79,13 +65,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "A Guardsman"
-      performer: "Edward Everett Hale"
-      person_id: "27853"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "A Page"
       performer: "Edwin Ross"
       person_id: "28572"
@@ -103,13 +82,6 @@ people:
     - character: "Le Bret"
       performer: "Ernest Rowan"
       person_id: "31572"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "A Man"
-      performer: "Franklin Salisbury"
-      person_id: "36197"
       billing: null
       start: null
       end: null
@@ -145,13 +117,6 @@ people:
     - character: "Ragueneau"
       performer: "Hannam Clark"
       person_id: "43083"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "A Pickpocket"
-      performer: "Harvey Sayers"
-      person_id: "44593"
       billing: null
       start: null
       end: null
@@ -219,13 +184,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Jodelet"
-      performer: "John Van Zanten"
-      person_id: "58726"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Roxane"
       performer: "Katherine Warren"
       person_id: "62407"
@@ -233,30 +191,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "A Soubrette"
-      performer: "Laura Barrett"
-      person_id: "64852"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Intellectual/Precieuses"
-      performer: "Laura Eliza Windsor"
-      person_id: "64898"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Roxane's Duenna"
       performer: "Mabel Moore"
       person_id: "71054"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Cadet of Gascoyne"
-      performer: "Marcel Dill"
-      person_id: "72076"
       billing: null
       start: null
       end: null
@@ -289,20 +226,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Cadet of Gascoyne"
-      performer: "Milo Boulton"
-      person_id: "80032"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Poet"
-      performer: "Mortimer H Weldon"
-      person_id: "81911"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Another Man"
       performer: "Murray D'Arcy"
       person_id: "83029"
@@ -327,13 +250,6 @@ people:
     - character: "Ensemble"
       performer: "Ralph Nelson"
       person_id: "91139"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Cuigy"
-      performer: "Richard Edward Bowler"
-      person_id: "92687"
       billing: null
       start: null
       end: null
@@ -390,20 +306,6 @@ people:
     - character: "Bertrandou"
       performer: "Walter Plinge"
       person_id: "109260"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "A Citizen"
-      performer: "William Grier"
-      person_id: "110711"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "William Sauter"
-      person_id: "111455"
       billing: null
       start: null
       end: null
@@ -671,14 +573,10 @@ No pre-Broadway engagement recorded.
 | A Busybody; Poet | Mortimer H Weldon |
 | A Capuchin | George Thorp |
 | A Cavalier | Herbert Vigran |
-| A Citizen | William Grier |
 | A Citizen; Cadet of Gascoyne | William Grier |
-| A Comedienne | Albon Lewis |
 | A Comedienne; Intellectual/Precieuses | Albon Lewis |
 | A Flower Girl | Clare Mason |
-| A Guardsman | Edward Everett Hale |
 | A Guardsman; Cadet of Gascoyne | Edward Everett Hale |
-| A Man | Franklin Salisbury |
 | A Man; Poet | Franklin Salisbury |
 | A Marquis | Arthur Gilmour |
 | A Musketeer | Boris Ulmar |
@@ -686,10 +584,8 @@ No pre-Broadway engagement recorded.
 | A Page | Edwin Ross |
 | A Page | Edwin Ross Jr. |
 | A Page | Michel Wardell |
-| A Pickpocket | Harvey Sayers |
 | A Pickpocket; Poet | Harvey Sayers |
 | A Porter | James Malaidy |
-| A Soubrette | Laura Barrett |
 | A Soubrette; Intellectual/Precieuses | Laura Barrett |
 | A Spanish Officer | Howard Galt |
 | An Orange Girl | Sela Krebs |
@@ -701,13 +597,9 @@ No pre-Broadway engagement recorded.
 | Bertrandou | Walter Plinge |
 | Brisaille; Cadet of Gascoyne | Milo Boulton |
 | Cadet of Gascoyne | Truman Quevli |
-| Cadet of Gascoyne | Marcel Dill |
-| Cadet of Gascoyne | Milo Boulton |
-| Cadet of Gascoyne | Bernard Fabrizi |
 | Carbon de Castel Jaloux | C Norman Hammond |
 | Christian De Neuvillette | Wilton Graff |
 | Citizen's Son | Peter Johnston |
-| Cuigy | Richard Edward Bowler |
 | Cuigy; Cadet of Gascoyne | Richard Edward Bowler |
 | Cyrano de Bergerac | Walter Hampden |
 | D'Artagnan; Cadet of Gascoyne | Bernard Fabrizi |
@@ -720,9 +612,7 @@ No pre-Broadway engagement recorded.
 | Ensemble | Richard Ross |
 | Ensemble | Rose Le Gant |
 | Intellectual/Precieuses | Jane Weldon |
-| Intellectual/Precieuses | Laura Eliza Windsor |
 | Intellectual/Precieuses | Mildred Starkweather |
-| Jodelet | John Van Zanten |
 | Jodelet; Poet | John Van Zanten |
 | Le Bret | Ernest Rowan |
 | Le Comte de Guiche | Robert Hudson |
@@ -732,13 +622,11 @@ No pre-Broadway engagement recorded.
 | Montfleury | Gerald O'Neill |
 | Mother Marguerite | Joanna Dorman |
 | Poet | Henry Lase |
-| Poet | Mortimer H Weldon |
 | Ragueneau | Hannam Clark |
 | Roxane | Katherine Warren |
 | Roxane's Duenna | Mabel Moore |
 | Sister Claire | Mildred Vail |
 | Sister Marthe | Margaret Watson |
-| Unnamed role | William Sauter |
 
 Roles are alphabetical; the source does not preserve billing order.
 

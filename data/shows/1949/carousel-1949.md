@@ -114,20 +114,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "1st Policeman"
-      performer: "Kenneth Knapp"
-      person_id: "63376"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Carnival Boy"
-      performer: "Kenneth MacKenzie"
-      person_id: "63399"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Mrs. Mullin"
       performer: "Louise Larabee"
       person_id: "69515"
@@ -393,14 +379,12 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| 1st Policeman | Kenneth Knapp |
 | 1st Policeman; Principal | Kenneth Knapp |
 | 2nd Policeman | Richmond Page |
 | Arminy Livermore | Bobra Suiter |
 | Billy Bigelow | Stephen Douglass |
 | Boatswain; Carnival Boy | Kenneth MacKenzie |
 | Captain | Warren Harr |
-| Carnival Boy | Kenneth MacKenzie |
 | Carrie Pipperidge | Margot Moser |
 | David Bascombe | Ross Chetwynd |
 | Enoch Snow | Eric Mattson |

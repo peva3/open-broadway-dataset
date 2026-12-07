@@ -37,20 +37,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Punk"
-      performer: "Frank Mastrocola"
-      person_id: "35736"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Punk"
-      performer: "Jason Alexander"
-      person_id: "53102"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Buddy"
       performer: "Jim Tushar"
       person_id: "55578"
@@ -86,13 +72,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Buddy"
-      performer: "Mel Johnson Jr."
-      person_id: "78013"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Anna"
       performer: "Patti Karr"
       person_id: "87352"
@@ -103,27 +82,6 @@ people:
     - character: "Lino"
       performer: "Rob Marshall"
       person_id: "93609"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Mrs. Silverman"
-      performer: "Ronn Carroll"
-      person_id: "95839"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Danny"
-      performer: "Scott Ellis"
-      person_id: "98960"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dino"
-      performer: "Scott Holmes"
-      person_id: "98991"
       billing: null
       start: null
       end: null
@@ -986,19 +944,13 @@ No pre-Broadway engagement recorded.
 | Arnie; Bobby Perillo; Danny; Lucky; Punk; Sugar; Suitor | Scott Ellis |
 | Ben; Dino's Father; Mrs. Silverman; Sister Philomena | Ronn Carroll |
 | Buddy | Jim Tushar |
-| Buddy | Mel Johnson Jr. |
 | Buddy; Charlie; Hiram; Junior Miller; Mrs. Jackson; Suitor | Mel Johnson Jr. |
-| Danny | Scott Ellis |
 | Debbie Duberman; Dino; Father Rocco; Guy | Scott Holmes |
-| Dino | Scott Holmes |
 | Lenny; Lino; Punk; Uncle Fausto | Jason Alexander |
 | Lino | Rob Marshall |
 | Little Girl | Kim Hauser |
 | Little Girl | Kimi Parks |
-| Mrs. Silverman | Ronn Carroll |
 | Peter Reilly; Punk; Suitor; Tom; Tony | Frank Mastrocola |
-| Punk | Frank Mastrocola |
-| Punk | Jason Alexander |
 | Unnamed role | Stockard Channing |
 
 Roles are alphabetical; the source does not preserve billing order.

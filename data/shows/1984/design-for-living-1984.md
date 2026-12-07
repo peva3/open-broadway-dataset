@@ -37,13 +37,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Matthew Birbeck"
-      performer: "Arthur French"
-      person_id: "7004"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ernest Friedman"
       performer: "Donald Buka"
       person_id: "24186"
@@ -103,13 +96,6 @@ people:
     - character: "Henry Carver"
       performer: "Robertson Carricart"
       person_id: "95109"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Ann Swift"
-      person_id: "5438"
       billing: null
       start: null
       end: null
@@ -621,13 +607,11 @@ No pre-Broadway engagement recorded.
 | Helen Carver | Anne Swift |
 | Henry Carver | Robertson Carricart |
 | Leo | Raul Julia |
-| Matthew Birbeck | Arthur French |
 | Matthew Birbeck; Photographer | Arthur French |
 | Miss Hodge | Helena Carroll |
 | Otto | Frank Langella |
 | Otto | Mart Hulswit |
 | Unnamed role | Frank Converse |
-| Unnamed role | Ann Swift |
 | Unnamed role | Jim Piddock |
 | Unnamed role | John Glover |
 

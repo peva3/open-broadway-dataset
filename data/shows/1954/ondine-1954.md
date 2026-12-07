@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Lord Chamberlain"
-      performer: "Alan Hewitt"
-      person_id: "1839"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Violante"
       performer: "Anne Meacham"
       person_id: "5875"
@@ -79,13 +72,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Trainer of Seals"
-      performer: "James Lanphier"
-      person_id: "51783"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Venus"
       performer: "Jan Sherwood"
       person_id: "52431"
@@ -103,13 +89,6 @@ people:
     - character: "Salammbo"
       performer: "Lily Paget"
       person_id: "67665"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Superintendent of the Theatre"
-      performer: "Lloyd Gough"
-      person_id: "68230"
       billing: null
       start: null
       end: null
@@ -142,13 +121,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Old One"
-      performer: "Robert Middleton"
-      person_id: "94542"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "One of The Ondines"
       performer: "Sonia Torgeson"
       person_id: "100544"
@@ -156,23 +128,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "A Lady"
-      performer: "Stacy Graham"
-      person_id: "100763"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "One of The Ondines"
       performer: "Tani Seitz"
       person_id: "103039"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Second Judge"
-      performer: "William LeMassena"
-      person_id: "111054"
       billing: null
       start: null
       end: null
@@ -530,7 +488,6 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| A Lady | Stacy Graham |
 | A Lady; Kitchen Maid | Stacy Graham |
 | A Lord; Second Judge | William LeMassena |
 | A Servant; Trainer of Seals | James Lanphier |
@@ -543,9 +500,7 @@ No pre-Broadway engagement recorded.
 | First Fisherman; Superintendent of the Theatre | Lloyd Gough |
 | First Judge; Lord Chamberlain | Alan Hewitt |
 | Illusionist; Old One; Second Fisherman | Robert Middleton |
-| Lord Chamberlain | Alan Hewitt |
 | Matho | Barry OHara |
-| Old One | Robert Middleton |
 | Ondine | Audrey Hepburn |
 | One of The Ondines | Sonia Torgeson |
 | One of The Ondines | Tani Seitz |
@@ -553,10 +508,7 @@ No pre-Broadway engagement recorded.
 | Ritter Hans | Mel Ferrer |
 | Ritter Hans | Melchor G Ferrer |
 | Salammbo | Lily Paget |
-| Second Judge | William LeMassena |
-| Superintendent of the Theatre | Lloyd Gough |
 | The King | William Podmore |
-| Trainer of Seals | James Lanphier |
 | Venus | Jan Sherwood |
 | Violante | Anne Meacham |
 

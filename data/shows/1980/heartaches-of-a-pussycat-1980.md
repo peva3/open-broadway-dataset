@@ -30,41 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Captain Horatio"
-      performer: "Alain Salomon"
-      person_id: "1733"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Pussycat"
-      performer: "Amélie Berg"
-      person_id: "4461"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Puss-in-Boots"
-      performer: "Facundo Bo"
-      person_id: "33359"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Mother of Lulu"
-      performer: "Horacio Pedrazzini"
-      person_id: "47312"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Altolaguirre"
-      performer: "Jacques Jolivet"
-      person_id: "51024"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Dog"
       performer: "Jean Jacques Guéroult"
       person_id: "53828"
@@ -79,37 +44,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Butterfly"
-      performer: "Jérôme Nicolin"
-      person_id: "61636"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Minister"
-      performer: "Larry Hager"
-      person_id: "64712"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Beauty"
       performer: "Marilù Marini"
       person_id: "73894"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Mother of Beauty"
-      performer: "Raquel Iruzubieta"
-      person_id: "91425"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Thistle"
-      performer: "Zobeïda Jaua"
-      person_id: "112610"
       billing: null
       start: null
       end: null
@@ -419,27 +356,18 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| Altolaguirre | Jacques Jolivet |
 | Altolaguirre; Christy; Doctor; Tomcat | Jacques Jolivet |
 | Arabella; Butterfly | Jérôme Nicolin |
 | Beauty | Marilù Marini |
 | Beggar; Minister; Tomcat | Larry Hager |
 | Brisquet; Miss Abigail; Puss-in-Boots | Facundo Bo |
-| Butterfly | Jérôme Nicolin |
 | Cactus; Lulu; Pussycat | Amélie Berg |
-| Captain Horatio | Alain Salomon |
 | Captain Horatio; Tomcat | Alain Salomon |
 | Dog | Jean Jacques Guéroult |
 | Lord Peacock; Thistle | Zobeïda Jaua |
-| Minister | Larry Hager |
-| Mother of Beauty | Raquel Iruzubieta |
 | Mother of Beauty; Rhoda; Rose | Raquel Iruzubieta |
-| Mother of Lulu | Horacio Pedrazzini |
 | Mother of Lulu; Sir Midas Asset | Horacio Pedrazzini |
-| Puss-in-Boots | Facundo Bo |
-| Pussycat | Amélie Berg |
 | Rabbit | Joachin Riano |
-| Thistle | Zobeïda Jaua |
 
 Roles are alphabetical; the source does not preserve billing order.
 

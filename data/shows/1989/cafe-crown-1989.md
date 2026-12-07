@@ -149,13 +149,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Beggar"
-      performer: "Sidney Armus"
-      person_id: "100058"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Lester Freed"
       performer: "Steven Skybell"
       person_id: "101711"
@@ -596,7 +589,6 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Anna Cole | Anne Jackson |
-| Beggar | Sidney Armus |
 | Beggar; Florist; Western Union Messenger | Sidney Armus |
 | David Cole | Eli Wallach |
 | George Burton | Walter Bobbie |

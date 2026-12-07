@@ -37,13 +37,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Brother Boxer (elder of the church)"
-      performer: "Chuck Cooper"
-      person_id: "18209"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Margaret Alexander"
       performer: "Denise Morgan"
       person_id: "22973"
@@ -54,20 +47,6 @@ people:
     - character: "Congregation"
       performer: "Gene Lewis"
       person_id: "37979"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Sister Boxer (elder of the church)"
-      performer: "Helena Joyce Wright"
-      person_id: "45758"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Sister Moore (elder of church)"
-      performer: "Jean Cheek"
-      person_id: "53477"
       billing: null
       start: null
       end: null
@@ -93,23 +72,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Member of the Congregation"
-      performer: "Leslie Dockery"
-      person_id: "66676"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Congregation"
       performer: "Lewis Robinson"
       person_id: "67053"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dancer"
-      performer: "Loretta Abbott"
-      person_id: "68579"
       billing: null
       start: null
       end: null
@@ -670,13 +635,11 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Brother Boxer | Chuck Cooper |
-| Brother Boxer (elder of the church) | Chuck Cooper |
 | Congregation | Cheryl Freeman |
 | Congregation | Gene Lewis |
 | Congregation | Jeffrey V Thompson |
 | Congregation | Lewis Robinson |
 | Congregation | Renee Rose |
-| Dancer | Loretta Abbott |
 | Dancer; Member of the Congregation | Leslie Dockery |
 | Dancer; Member of the Congregation | Loretta Abbott |
 | Dancer; Member of the Congregation | Renee Rose |
@@ -687,16 +650,13 @@ No pre-Broadway engagement recorded.
 | Member of the Congregation | Cheryl Freeman |
 | Member of the Congregation | Gene Lewis |
 | Member of the Congregation | Jeffery V Thompson |
-| Member of the Congregation | Leslie Dockery |
 | Member of the Congregation | Lewis Robinson |
 | Odessa | Ruth Brown |
 | Performer | Venida Evans |
 | Performer | Leonard Piggee |
 | Sister Boxer | Helena Joyce Wright |
-| Sister Boxer (elder of the church) | Helena Joyce Wright |
 | Sister Moore | Vanessa Shaw |
 | Sister Moore | Jean Cheek |
-| Sister Moore (elder of church) | Jean Cheek |
 
 Roles are alphabetical; the source does not preserve billing order.
 

@@ -107,13 +107,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Gratiano"
-      performer: "Louis Lytton"
-      person_id: "69178"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Bianca"
       performer: "Nan McFarland"
       person_id: "83369"
@@ -152,13 +145,6 @@ people:
     - character: "Ensemble"
       performer: "Robinson Stone"
       person_id: "95208"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Second Cypriot Soldier"
-      performer: "Ronald Bishop"
-      person_id: "95728"
       billing: null
       start: null
       end: null
@@ -376,14 +362,12 @@ No pre-Broadway engagement recorded.
 | Ensemble | Robinson Stone |
 | First Cypriot Soldier | Jay Brassfield |
 | First Senator; Second Cypriot Soldier | Ronald Bishop |
-| Gratiano | Louis Lytton |
 | Iago | José Ferrer |
 | Lodovico | Philip Huston |
 | Messenger | Stockman Barner |
 | Montano | Angus Cairns |
 | Othello | Paul Robeson |
 | Roderigo | Don Keefer |
-| Second Cypriot Soldier | Ronald Bishop |
 | Second Senator | Ted Varyan |
 | Third Cypriot Soldier | William Browder |
 | Third Senator | Francis Letton |

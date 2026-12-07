@@ -30,23 +30,9 @@ venues:
   tours: []
 people:
   cast:
-    - character: "An Angry Man"
-      performer: "Allen Shaw"
-      person_id: "3815"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Photographer"
       performer: "Bill Hoe"
       person_id: "11156"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "A Military Aide"
-      performer: "Carl Judd"
-      person_id: "14315"
       billing: null
       start: null
       end: null
@@ -79,13 +65,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ray"
-      performer: "Dickie Leone"
-      person_id: "23549"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Spectator / Passerby"
       performer: "Dorothy Beauvaire"
       person_id: "24864"
@@ -114,30 +93,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "A General"
-      performer: "Frank M Thomas"
-      person_id: "35706"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "A Newsreel Man"
       performer: "Frederic de Wilde"
       person_id: "36846"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Another General"
-      performer: "Guy Tano"
-      person_id: "42385"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "The Father"
-      performer: "Hugh Williamson"
-      person_id: "47752"
       billing: null
       start: null
       end: null
@@ -184,13 +142,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "A Radio Announcer"
-      performer: "Kermit Kegley"
-      person_id: "63554"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Spectator / Passerby"
       performer: "Leslie Penha"
       person_id: "66749"
@@ -208,13 +159,6 @@ people:
     - character: "Spectator / Passerby"
       performer: "Lois Harmon"
       person_id: "68331"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Johnny"
-      performer: "Mack Twamley"
-      person_id: "71199"
       billing: null
       start: null
       end: null
@@ -275,13 +219,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "The Bailiff"
-      performer: "Ronald Alexander"
-      person_id: "95721"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Mr. Blake"
       performer: "Shepperd Strudwick"
       person_id: "99756"
@@ -292,13 +229,6 @@ people:
     - character: "The Mother"
       performer: "Susan Sanderson"
       person_id: "102180"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "An Admiral"
-      performer: "Tom Morrison"
-      person_id: "105524"
       billing: null
       start: null
       end: null
@@ -549,27 +479,20 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | A Beggar | Edward Pegram |
 | A Courtroom Attendant | Raymond Van Sickle |
-| A General | Frank M Thomas |
 | A General; A Judge; The Superintendent | Frank M Thomas |
 | A Marine | Dan Frazer |
-| A Military Aide | Carl Judd |
 | A Military Aide; The Stage Manager | Carl Judd |
 | A Newsreel Man | Frederic de Wilde |
 | A Photographer | Jack Garbutt |
 | A Policeman; A Radio Announcer | Kermit Kegley |
-| A Radio Announcer | Kermit Kegley |
 | A Radio Man; Butts; The Father | Hugh Williamson |
 | A Soldier | Ira Cirker |
 | An Actress | Phyllis Tyler |
-| An Admiral | Tom Morrison |
 | An Admiral; The Doorman | Tom Morrison |
-| An Angry Man | Allen Shaw |
 | An Angry Man; Another Bailiff; Another Newsreel Man | Allen Shaw |
-| Another General | Guy Tano |
 | Another General; Photographer | Guy Tano |
 | Another Photographer | Charles S Dubin |
 | Christopher Blake | Richard Tyler |
-| Johnny | Mack Twamley |
 | Johnny; One of Three Boys | Mack Twamley |
 | Judge Adamson | Robert Harrison |
 | Miss Holly | Peggy Van Fleet |
@@ -581,7 +504,6 @@ No pre-Broadway engagement recorded.
 | One of Three Boys | Charles Nevil |
 | One of Three Boys; Ray | Dickie Leone |
 | Photographer | Bill Hoe |
-| Ray | Dickie Leone |
 | Spectator / Passerby | Diane Parker |
 | Spectator / Passerby | Dorothy Beauvaire |
 | Spectator / Passerby | Eileen Burns |
@@ -591,9 +513,7 @@ No pre-Broadway engagement recorded.
 | Spectator / Passerby | Lillian Marr |
 | Spectator / Passerby | Lois Harmon |
 | Spectator / Passerby | Maylah Bradford |
-| The Bailiff | Ronald Alexander |
 | The Bailiff; The Headmaster | Ronald Alexander |
-| The Father | Hugh Williamson |
 | The Janitor | Maximilian Schultz |
 | The Mother | Susan Sanderson |
 | The President | Irving Fisher |

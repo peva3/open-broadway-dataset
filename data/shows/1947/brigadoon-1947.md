@@ -51,23 +51,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Arthur Horn"
-      person_id: "7073"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Singer"
       performer: "Betty Templeton"
       person_id: "10830"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Fishmonger"
-      performer: "Bunty Kelley"
-      person_id: "13484"
       billing: null
       start: null
       end: null
@@ -86,23 +72,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Stuart Dalrymple"
-      performer: "Delbert Anderson"
-      person_id: "22834"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Dancer"
       performer: "Dorothy Hill"
       person_id: "25143"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Singer"
-      performer: "Earl Redding"
-      person_id: "26424"
       billing: null
       start: null
       end: null
@@ -145,13 +117,6 @@ people:
     - character: "Jane Ashton"
       performer: "Frances Charles"
       person_id: "34570"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Sword Dancer"
-      performer: "George Drake"
-      person_id: "38626"
       billing: null
       start: null
       end: null
@@ -205,13 +170,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Sandy Dean"
-      performer: "Jeffrey Warren"
-      person_id: "54365"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Frank"
       performer: "John Paul"
       person_id: "58315"
@@ -261,13 +219,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Maggie Anderson"
-      performer: "Lidija Franklin"
-      person_id: "67168"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Singer"
       performer: "Linda Mason"
       person_id: "67792"
@@ -285,13 +236,6 @@ people:
     - character: "Singer"
       performer: "Lydia Fredericks"
       person_id: "70294"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Kate MacQueen"
-      performer: "Margaret Hunter"
-      person_id: "72474"
       billing: null
       start: null
       end: null
@@ -369,13 +313,6 @@ people:
     - character: "Singer"
       performer: "Robert Lussier"
       person_id: "94460"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Sword Dancer"
-      performer: "Roland Guerard"
-      person_id: "95499"
       billing: null
       start: null
       end: null
@@ -1036,27 +973,21 @@ No pre-Broadway engagement recorded.
 | Dancer; Maggie Anderson | Lidija Franklin |
 | Dancer; Sword Dancer | George Drake |
 | Dancer; Sword Dancer | Roland Guerard |
-| Ensemble/Other Roles | Arthur Horn |
 | Fiona MacLaren | Marion Bell |
-| Fishmonger | Bunty Kelley |
 | Frank | John Paul |
 | Harry Beaton | James Mitchell |
 | Jane Ashton | Frances Charles |
 | Jean MacLaren | Virginia Bosler |
 | Jeff Douglas | George Keane |
-| Kate MacQueen | Margaret Hunter |
 | Kate MacQueen; Singer | Margaret Hunter |
 | MacGregor; Singer | Earl Redding |
-| Maggie Anderson | Lidija Franklin |
 | Meg Brockie | Pamela Britton |
 | Mr. Lundie | William Hansen |
-| Sandy Dean | Jeffrey Warren |
 | Sandy Dean; Singer | Jeffrey Warren |
 | Singer | Tommy Matthews |
 | Singer | Virginia Oswald |
 | Singer | Betty Templeton |
 | Singer | Wanda Cochran |
-| Singer | Earl Redding |
 | Singer | Eleanor Parker |
 | Singer | Faye Elizabeth Smith |
 | Singer | Hayes Gordon |
@@ -1074,10 +1005,7 @@ No pre-Broadway engagement recorded.
 | Singer | Robert Lussier |
 | Singer | Shirley Robbins |
 | Singer; Stuart Dalrymple | Delbert Anderson |
-| Stuart Dalrymple | Delbert Anderson |
 | Stuart Dalrymple | Paul Anderson |
-| Sword Dancer | George Drake |
-| Sword Dancer | Roland Guerard |
 | Tommy Albright | David Brooks |
 
 Roles are alphabetical; the source does not preserve billing order.

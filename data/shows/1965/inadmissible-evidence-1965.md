@@ -121,13 +121,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Bill Maitland [Alternate]"
-      performer: "James Patterson"
-      person_id: "52018"
-      billing: null
-      start: null
-      end: null
-      note: null
   understudies:
     - character: "Hudson; Jones"
       performer: "Mitchell Erickson"
@@ -359,7 +352,6 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Bill Maitland | James Patterson |
 | Bill Maitland | Nicol Williamson |
-| Bill Maitland [Alternate] | James Patterson |
 | Hudson | Peter Sallis |
 | Jane Maitland | Jill Townsend |
 | Jones | Ted Van Griethuysen |

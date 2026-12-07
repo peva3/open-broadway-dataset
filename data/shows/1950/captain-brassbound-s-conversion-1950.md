@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Muley"
-      performer: "Alan Cahn"
-      person_id: "1778"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "First Krooboy"
       performer: "Alfred Ruscio"
       person_id: "3043"
@@ -229,13 +222,6 @@ people:
     - character: "Ensemble"
       performer: "Ted Sheraton"
       person_id: "103279"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Hassan"
-      performer: "Walt Witcover"
-      person_id: "108900"
       billing: null
       start: null
       end: null
@@ -477,12 +463,10 @@ No pre-Broadway engagement recorded.
 | Ensemble; Muley | Alan Cahn |
 | First Brassbound man | Robert Van Hooton |
 | First Krooboy | Alfred Ruscio |
-| Hassan | Walt Witcover |
 | Hassan; Third Brassbound man | Walt Witcover |
 | Johnson | Chris Gampel |
 | Lady Cicely Waynflete | Edna Best |
 | Marzo | Robert Carricart |
-| Muley | Alan Cahn |
 | Osman | Wendell Whitten |
 | Rankin | Noel Leslie |
 | Redbrook | Hughie Green |

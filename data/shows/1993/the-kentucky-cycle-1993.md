@@ -30,51 +30,9 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Sureta Biggs (1920)"
-      performer: "Gail Grate"
-      person_id: "37520"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Richard Talbert (1861)"
-      performer: "Gregory Itzin"
-      person_id: "41980"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Banjo Player"
-      performer: "James Ragland"
-      person_id: "52063"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Margaret Rowen (1954)"
-      performer: "Jeanne Paulson"
-      person_id: "54019"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble"
       performer: "Jennifer Rohn"
       person_id: "54594"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Joe Talbert (1792)"
-      performer: "John Aylward"
-      person_id: "56797"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Rebecca Talbert (1792)"
-      performer: "Katherine Hiler"
-      person_id: "62284"
       billing: null
       start: null
       end: null
@@ -86,27 +44,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Cherokee Warrior"
-      performer: "Lee Simon Jr."
-      person_id: "65732"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Lallie Rowen (1890)"
-      performer: "Lillian Garrett Groag"
-      person_id: "67373"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Greg"
-      performer: "Michael Hartman"
-      person_id: "78752"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble"
       performer: "Novel Sholars"
       person_id: "85561"
@@ -114,72 +51,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Gun Thug"
-      performer: "Patrick Page"
-      person_id: "87246"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Cherokee Warrior"
-      performer: "Philip Lehl"
-      person_id: "89770"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "William Clark Quantrill"
-      performer: "Randy Oglesby"
-      person_id: "91386"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Carl Dawkins"
-      performer: "Ronald Hippe"
-      person_id: "95767"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Taskwan"
-      performer: "Ronald William Lawrence"
-      person_id: "95823"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Scott Rowen (1954)"
-      performer: "Scott MacDonald"
-      person_id: "99017"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Michael Rowen (1792)"
-      performer: "Stacy Keach"
-      person_id: "100766"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Rebel #2"
-      performer: "Stephen Lee Anderson"
-      person_id: "101322"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble"
       performer: "Susan Pellegrino"
       person_id: "102158"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Calvin Hayes"
-      performer: "Tuck Milligan"
-      person_id: "106291"
       billing: null
       start: null
       end: null
@@ -786,15 +660,10 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Abe Steinman; Calvin Hayes; Ezekiel Rowen (1819); Frank; Jed Rowen (1861); Sam; Tommy Jackson (1890) | Tuck Milligan |
 | Andrew Talbert Winston; J. T. Wells; Jeremiah; Richard Talbert (1861); Sheriff Ray Blanko | Gregory Itzin |
-| Banjo Player | James Ragland |
 | Banjo Player; Ensemble; Guitar Player | James Ragland |
 | Boatman; Cassius Biggs (1920); Franklin Biggs (1954); Franklin Biggs (1975); Jessie Biggs; Taskwan | Ronald William Lawrence |
 | Bob Smalley; Deputy O'Sullivan; Ensemble; Greg; Man in the Woods; Union Soldier #1 | Michael Hartman |
-| Calvin Hayes | Tuck Milligan |
-| Carl Dawkins | Ronald Hippe |
 | Carl Dawkins; Joshua Rowen Jackson (1920); Randall Talbert (1861); Zachariah Rowen (1819) | Ronald Hippe |
-| Cherokee Warrior | Lee Simon Jr. |
-| Cherokee Warrior | Philip Lehl |
 | Cherokee Warrior; Chuck; Ensemble; Rebel #2 | Stephen Lee Anderson |
 | Cherokee Warrior; Ensemble; Gun Thug; Mackie; Mike; Rebel #1 | Patrick Page |
 | Cherokee Warrior; Ensemble; Jefferson Biggs (1954); Union Soldier #2 | Lee Simon Jr. |
@@ -806,25 +675,12 @@ No pre-Broadway engagement recorded.
 | Ensemble | Larry Paulson |
 | Ensemble | Novel Sholars |
 | Ezekiel Rowen (1861); Gun Thug; Jed Rowen (1890); Joshua Rowen (1954); Joshua Rowen (1975); Michael Rowen (1775); Michael Rowen (1776); Michael Rowen (1792) | Stacy Keach |
-| Greg | Michael Hartman |
-| Gun Thug | Patrick Page |
-| Joe Talbert (1792) | John Aylward |
 | Joleen Rowen (1861) (Jed's mother) | Jeanne Paulsen |
 | Joleen Rowen (1861); Margaret Rowen (1954); Mary Anne Rowen (older) (1890); Mary Anne Rowen Jackson (1920) | Jeanne Paulson |
 | Julia Anne Talbert (1861); Lallie Rowen (1890); Morning Star (1776); Mother Jones; Star (1819); Star Rowen (1792) | Lillian Garrett Groag |
-| Lallie Rowen (1890) | Lillian Garrett Groag |
 | Lana Toller; Sallie (1792); Sallie Biggs (1819); Sureta Biggs (1920) | Gail Grate |
 | Lucy; Mary Anne Rowen (younger) (1890); Rebecca Talbert (1792); Rose Anne Talbert (1861) | Katherine Hiler |
-| Margaret Rowen (1954) | Jeanne Paulson |
-| Michael Rowen (1792) | Stacy Keach |
 | Patrick Rowen (1792); Patrick Rowen (1819); Scott Rowen (1954); Silus; Tommy Nolan | Scott MacDonald |
-| Rebecca Talbert (1792) | Katherine Hiler |
-| Rebel #2 | Stephen Lee Anderson |
-| Richard Talbert (1861) | Gregory Itzin |
-| Scott Rowen (1954) | Scott MacDonald |
-| Sureta Biggs (1920) | Gail Grate |
-| Taskwan | Ronald William Lawrence |
-| William Clark Quantrill | Randy Oglesby |
 
 Roles are alphabetical; the source does not preserve billing order.
 

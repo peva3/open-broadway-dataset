@@ -30,34 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Walsingham"
-      performer: "Charles Haid"
-      person_id: "16427"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Mousorsky"
-      performer: "Dawn Siebel"
-      person_id: "22494"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Pope Gregory XIII"
-      performer: "Donald Forrest"
-      person_id: "24241"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dwarf"
-      performer: "Herve Villechaize"
-      person_id: "46908"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Performer"
       performer: "James Richardson"
       person_id: "52089"
@@ -65,51 +37,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Queen Catherine"
-      performer: "Jeanette Landis"
-      person_id: "53887"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Headsman"
-      performer: "Jeff Chandler"
-      person_id: "54154"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Burghley"
-      performer: "Jerry Cunliffe"
-      person_id: "54912"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "d'Aubigny"
-      performer: "Jerry Glover"
-      person_id: "54930"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Elizabeth the Player Queen"
       performer: "Penelope Windust"
       person_id: "88762"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Laundress"
-      performer: "Ruby Lynn Reyner"
-      person_id: "96742"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Paulet"
-      performer: "Tom Everett"
-      person_id: "105378"
       billing: null
       start: null
       end: null
@@ -435,26 +365,16 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Adelantade-Admiral; Burghley; Cambridge Dean; Muscovite; Nostradamus | Jerry Cunliffe |
 | Bowyer; Lazarus Tucker; Stubbes; Sun; Walsingham | Charles Haid |
-| Burghley | Jerry Cunliffe |
 | Cambridge Don; Crest Keeper; Dauphin; Earth; Feria; Hatton; Martin-Admiral; Paulet | Tom Everett |
 | Cecil; Dwarf; Spanish Cardinal; Warsavite | Herve Villechaize |
-| d'Aubigny | Jerry Glover |
-| Dwarf | Herve Villechaize |
 | Elizabeth the Player Queen | Penelope Windust |
 | Francis Bacon; Pope Gregory XIII; Whitgift-Archbishop of Canterbury | Donald Forrest |
 | God; Headsman; King Philip; Pipesmoker | Jeff Chandler |
-| Headsman | Jeff Chandler |
-| Laundress | Ruby Lynn Reyner |
 | Laundress; Mary of Scotland; Pipesmoker 3; Sky | Ruby Lynn Reyner |
 | Leicester; Lord Mayor; Pipesmoker 2; d'Aubigny | Jerry Glover |
 | Moon; Mousorsky; Pipesmoker 4; Witch | Dawn Siebel |
-| Mousorsky | Dawn Siebel |
-| Paulet | Tom Everett |
 | Performer | James Richardson |
-| Pope Gregory XIII | Donald Forrest |
-| Queen Catherine | Jeanette Landis |
 | Queen Catherine; Queen Elizabeth I | Jeanette Landis |
-| Walsingham | Charles Haid |
 
 Roles are alphabetical; the source does not preserve billing order.
 

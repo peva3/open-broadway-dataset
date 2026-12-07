@@ -100,20 +100,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Priest"
-      performer: "Ivan Triesault"
-      person_id: "49139"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Voltemand"
-      performer: "James Dinan"
-      person_id: "51410"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Rosencrantz"
       performer: "John Cromwell"
       person_id: "57187"
@@ -163,13 +149,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ghost"
-      performer: "Malcolm Keen"
-      person_id: "71768"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble"
       performer: "Mary Lee Logan"
       person_id: "75986"
@@ -184,13 +163,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Francisco"
-      performer: "Murvyn Vye"
-      person_id: "83085"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble"
       performer: "Neal Berry"
       person_id: "84003"
@@ -201,13 +173,6 @@ people:
     - character: "Ensemble"
       performer: "Peter Gray"
       person_id: "89187"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Bernardo"
-      performer: "Reed Herring"
-      person_id: "91946"
       billing: null
       start: null
       end: null
@@ -233,13 +198,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Lucianus"
-      performer: "Whitner Bissell"
-      person_id: "109799"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Guildenstern"
       performer: "William Roehrick"
       person_id: "111407"
@@ -257,13 +215,6 @@ people:
     - character: "Polonius"
       performer: "AS Byron"
       person_id: "431"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "William Roerick"
-      person_id: "111408"
       billing: null
       start: null
       end: null
@@ -320,13 +271,6 @@ people:
     - character: "Guildenstern"
       performer: "William Roerick"
       person_id: "111408"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Whitner Bissell"
-      person_id: "109799"
       billing: null
       start: null
       end: null
@@ -535,7 +479,6 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| Bernardo | Reed Herring |
 | Bernardo; Fortinbras | Reed Herring |
 | Captain | George Vincent |
 | Claudius; Ghost | Malcolm Keen |
@@ -552,10 +495,8 @@ No pre-Broadway engagement recorded.
 | Ensemble | Neal Berry |
 | Ensemble | Peter Gray |
 | Ensemble; Voltemand | James Dinan |
-| Francisco | Murvyn Vye |
 | Francisco; Reynaldo | Murvyn Vye |
 | Gertrude | Judith Anderson |
-| Ghost | Malcolm Keen |
 | Gravedigger | George Nash |
 | Gravedigger | Barry Kelly |
 | Gravedigger; Marcellus | Barry Kelley |
@@ -564,23 +505,18 @@ No pre-Broadway engagement recorded.
 | Hamlet | John Gielgud |
 | Horatio | Harry Andrews |
 | Laertes | John Emery |
-| Lucianus | Whitner Bissell |
 | Ophelia | Lillian Gish |
 | Osric | Morgan Farley |
 | Player King | Harry Mestayer |
 | Player Queen | Ruth March |
 | Polonius | AS Byron |
 | Polonius | Arthur Byron |
-| Priest | Ivan Triesault |
 | Priest; Prologue | Ivan Triesault |
 | Rosencrantz | John Cromwell |
 | Sailor | William Stanley |
 | Sailor Dave | William Stanley |
 | Unnamed role | Stanley Gould |
-| Unnamed role | Whitner Bissell |
-| Unnamed role | William Roerick |
 | Unnamed role | Edmond O'Brien |
-| Voltemand | James Dinan |
 
 Roles are alphabetical; the source does not preserve billing order.
 

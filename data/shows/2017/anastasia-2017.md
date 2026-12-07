@@ -51,13 +51,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Count Ipolitov"
-      performer: "Constantine Germanacos"
-      person_id: "19630"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Dmitry"
       performer: "Derek Klena"
       person_id: "23122"
@@ -75,13 +68,6 @@ people:
     - character: "Performer"
       performer: "Ian Knauer"
       person_id: "47930"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "James A. Pierce III"
-      person_id: "51136"
       billing: null
       start: null
       end: null
@@ -121,13 +107,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble"
-      performer: "Ken Krugman"
-      person_id: "63179"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Performer"
       performer: "Kristen Smith Davis"
       person_id: "64144"
@@ -138,13 +117,6 @@ people:
     - character: "Prince Siegfried"
       performer: "Kyle Brown"
       person_id: "64253"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Lauren Blackman"
-      person_id: "65060"
       billing: null
       start: null
       end: null
@@ -163,44 +135,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Young Anastasia"
-      performer: "Molly Rushing"
-      person_id: "81566"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Little Anastasia"
-      performer: "Nicole Scimeca"
-      person_id: "84796"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Gleb"
       performer: "Ramin Karimloo"
       person_id: "91239"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Shina Ann Morris"
-      person_id: "99866"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Maria Romanov"
-      performer: "Sissy Bell"
-      person_id: "100360"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Wes Hart"
-      person_id: "109734"
       billing: null
       start: null
       end: null
@@ -229,13 +166,6 @@ people:
     - character: "Vlad"
       performer: "John Bolton"
       person_id: "56925"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Constantine Germanacos"
-      person_id: "19630"
       billing: null
       start: null
       end: null
@@ -2339,7 +2269,6 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Alexei Romanov | Mckayla Twiggs |
 | Anya | Christy Altomare |
-| Count Ipolitov | Constantine Germanacos |
 | Countess Lily | Caroline O’Connor |
 | Countess Lily Malevsky-Malevitch | Caroline O'Connor |
 | Dmitry | Derek Klena |
@@ -2347,20 +2276,13 @@ No pre-Broadway engagement recorded.
 | Dowager Empress | Mary Beth Peil |
 | Dowager Empress Maria Feodorovna | Mary Beth Peil |
 | Ensemble | Beverly Ward |
-| Ensemble | Wes Hart |
 | Ensemble | Zach Adkins |
-| Ensemble | James A. Pierce III |
 | Ensemble | Janet Dickinson |
 | Ensemble | Jennifer Smith |
 | Ensemble | Johnny Stellard |
-| Ensemble | Ken Krugman |
-| Ensemble | Lauren Blackman |
-| Ensemble | Shina Ann Morris |
 | Gleb | Ramin Karimloo |
 | Gorlinksy; Count Leopold; Ensemble | Ken Krugman |
-| Little Anastasia | Nicole Scimeca |
 | Little Anastasia; Alexei Romanov | Nicole Scimeca |
-| Maria Romanov | Sissy Bell |
 | Maria Romanov; Marfa; Ensemble | Sissy Bell |
 | Odette | Allison Walsh |
 | Olga Romanov; Odette in Swan Lake; Ensemble | Allison Walsh |
@@ -2375,7 +2297,6 @@ No pre-Broadway engagement recorded.
 | Tsarina Alexandra; Ensemble | Lauren Blackman |
 | Unnamed role | Vicki Lewis |
 | Unnamed role | Zach Adkins |
-| Unnamed role | Constantine Germanacos |
 | Unnamed role | Judy Kaye |
 | Unnamed role | Max von Essen |
 | Unnamed role | Penny Fuller |
@@ -2383,7 +2304,6 @@ No pre-Broadway engagement recorded.
 | Vlad | John Bolton |
 | Vlad Popov | John Bolton |
 | Von Rothbart in Swan Lake; Ensemble | James A. Pierce III |
-| Young Anastasia | Molly Rushing |
 | Young Anastasia; Paulina; Ensemble | Molly Rushing |
 
 Roles are alphabetical; the source does not preserve billing order.

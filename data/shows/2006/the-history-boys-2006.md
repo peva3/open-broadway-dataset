@@ -191,13 +191,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Make-Up Lady"
-      performer: "Pamela Merrick"
-      person_id: "86661"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Unnamed role"
       performer: "Pippa Pearthree"
       person_id: "90233"
@@ -208,13 +201,6 @@ people:
     - character: "Unnamed role"
       performer: "Malcolm Sinclair"
       person_id: "pbp-malcolmsinclair"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Clive Merrison"
-      person_id: "19188"
       billing: null
       start: null
       end: null
@@ -1149,7 +1135,6 @@ No pre-Broadway engagement recorded.
 | Irwin | Stephen Campbell Moore |
 | Lockwood | Andrew Knott |
 | Make-up Lady | Pamela Merrick |
-| Make-Up Lady | Pamela Merrick |
 | Mrs. Lintott | Frances de la Tour |
 | Other Boy | Tom Attwood |
 | Other Boy | Joseph Attenborough |
@@ -1160,7 +1145,6 @@ No pre-Broadway engagement recorded.
 | Timms | James Corden |
 | TV Director | Colin Haigh |
 | Unnamed role | Bill Buell |
-| Unnamed role | Clive Merrison |
 | Unnamed role | Desmond Barrit |
 | Unnamed role | LeRoy McClain |
 | Unnamed role | Pippa Pearthree |

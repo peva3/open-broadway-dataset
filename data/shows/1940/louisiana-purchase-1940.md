@@ -30,20 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Dancing Ensemble"
-      performer: "Aleen Stewart"
-      person_id: "2410"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dancing Ensemble"
-      performer: "Althea Elder"
-      person_id: "4046"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Dancing Girl"
       performer: "Anitra Upton"
       person_id: "5170"
@@ -121,20 +107,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Dancing Ensemble"
-      performer: "Dorothy Hall"
-      person_id: "25125"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dancing Ensemble"
-      performer: "Dorothy Jeffers"
-      person_id: "25171"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Dancing Boy"
       performer: "Douglas Dean"
       person_id: "25656"
@@ -163,44 +135,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Dancing Ensemble"
-      performer: "George Hunter"
-      person_id: "38918"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Secretary"
-      performer: "Georgia Carroll"
-      person_id: "39698"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dancing Ensemble"
-      performer: "Grace Gillern"
-      person_id: "41519"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dancing Ensemble"
-      performer: "Harold Haskins"
-      person_id: "43305"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Dancing Boy"
       performer: "Harvey Mack"
       person_id: "44583"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dancing Ensemble"
-      performer: "Helen Vincent"
-      person_id: "45670"
       billing: null
       start: null
       end: null
@@ -240,13 +177,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Dancing Ensemble"
-      performer: "James Leland"
-      person_id: "51801"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Buccaneer"
       performer: "James Phillips"
       person_id: "52028"
@@ -264,13 +194,6 @@ people:
     - character: "The Martins"
       performer: "Jo Jean Rogers"
       person_id: "55762"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Buccaneer"
-      performer: "John Eliot"
-      person_id: "57380"
       billing: null
       start: null
       end: null
@@ -324,13 +247,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Dancing Ensemble"
-      performer: "Nancy Knott"
-      person_id: "83517"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Dancing Boy"
       performer: "Ned Coupland"
       person_id: "84036"
@@ -341,13 +257,6 @@ people:
     - character: "Lee Davis"
       performer: "Nick Long Jr."
       person_id: "84686"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dancing Ensemble"
-      performer: "Nicolai Popov"
-      person_id: "84756"
       billing: null
       start: null
       end: null
@@ -394,13 +303,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Dancing Ensemble"
-      performer: "Richard Reed"
-      person_id: "93077"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Col. Davis D. Davis, Sr."
       performer: "Robert Pitkin"
       person_id: "94671"
@@ -432,13 +334,6 @@ people:
     - character: "Senator Oliver P. Loganberry"
       performer: "Victor Moore"
       person_id: "107209"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dancing Ensemble"
-      performer: "Virginia Morris"
-      person_id: "107975"
       billing: null
       start: null
       end: null
@@ -544,13 +439,6 @@ people:
     - character: "Dancing Girl"
       performer: "Virginia Morris"
       person_id: "107975"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "A Buccaneer"
-      performer: "James Phillips"
-      person_id: "52028"
       billing: null
       start: null
       end: null
@@ -822,14 +710,12 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | A Buccaneer | Don Cortez |
-| A Buccaneer | James Phillips |
 | A Buccaneer | John Panter |
 | A Buccaneer; Sam Liebowitz | John Eliot |
 | Abner | Nicodemus |
 | Alphonse | Charles La+Torre |
 | Beatrice | Carol Bruce |
 | Buccaneer | James Phillips |
-| Buccaneer | John Eliot |
 | Col. Davis D. Davis, Sr. | Robert Pitkin |
 | Dancing Boy | Charlie Curran |
 | Dancing Boy | Clark Eggleston |
@@ -846,19 +732,6 @@ No pre-Broadway engagement recorded.
 | Dancing Boy | Ned Coupland |
 | Dancing Boy | Nicolai Popov |
 | Dancing Boy | Richard Reed |
-| Dancing Ensemble | Virginia Morris |
-| Dancing Ensemble | Aleen Stewart |
-| Dancing Ensemble | Dorothy Hall |
-| Dancing Ensemble | Dorothy Jeffers |
-| Dancing Ensemble | George Hunter |
-| Dancing Ensemble | Althea Elder |
-| Dancing Ensemble | Grace Gillern |
-| Dancing Ensemble | Harold Haskins |
-| Dancing Ensemble | Helen Vincent |
-| Dancing Ensemble | James Leland |
-| Dancing Ensemble | Nancy Knott |
-| Dancing Ensemble | Nicolai Popov |
-| Dancing Ensemble | Richard Reed |
 | Dancing Girl | Betty Luster |
 | Dancing Girl | Virginia Morris |
 | Dancing Girl | Zynaid Spencer |
@@ -895,7 +768,6 @@ No pre-Broadway engagement recorded.
 | One of The Martins | Phyllis Rogers |
 | Police Captain Whitfield | Edward H Robins |
 | Premier Danseur | Charles Laskey |
-| Secretary | Georgia Carroll |
 | Senator Oliver P. Loganberry | Victor Moore |
 | The Martins | Hugh Martin |
 | The Martins | Jo Jean Rogers |

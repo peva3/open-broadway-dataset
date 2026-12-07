@@ -37,13 +37,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Waiter"
-      performer: "Albert Amato"
-      person_id: "1999"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "The Savoy Club Boys"
       performer: "Bob Wacker"
       person_id: "12174"
@@ -121,13 +114,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Pierre Antoine"
-      performer: "Jack Buchanan"
-      person_id: "50107"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "The Savoy Club Boys"
       performer: "Jack Lathrop"
       person_id: "50404"
@@ -163,13 +149,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Unnamed role"
-      performer: "Jules Epailly"
-      person_id: "60852"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Lady Guest"
       performer: "Kay Cameron"
       person_id: "62816"
@@ -194,13 +173,6 @@ people:
     - character: "Lady Guest"
       performer: "Loretta Dennison"
       person_id: "68582"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "The Debonaires"
-      performer: "Maurice Kelly"
-      person_id: "77173"
       billing: null
       start: null
       end: null
@@ -236,13 +208,6 @@ people:
     - character: "Lady Guest"
       performer: "Tilda Getze"
       person_id: "104901"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Bartender"
-      performer: "Vernon Hammer"
-      person_id: "107003"
       billing: null
       start: null
       end: null
@@ -559,7 +524,6 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | A Debonair | Harold Voeth |
 | Annabelle Scott | Vilma Ebsen |
-| Bartender | Vernon Hammer |
 | Bartender | Ward Tallman |
 | Bartender; Lady Guest | Vernon Hammer |
 | Bartender; Lady Guest | Ward Tallmon |
@@ -588,18 +552,14 @@ No pre-Broadway engagement recorded.
 | Marie | Natasha Dana |
 | Natalie Rives | Evelyn Laye |
 | Peter Anthony; Pierre Antoine | Jack Buchanan |
-| Pierre Antoine | Jack Buchanan |
 | Raymond Mauroís | Jules Epailly |
 | The Debonaires | Buddy Hertelle |
 | The Debonaires | Edward Gale |
 | The Debonaires | Harold Murray |
 | The Debonaires | Jack Voeth |
-| The Debonaires | Maurice Kelly |
 | The Savoy Club Boys | Bob Wacker |
 | The Savoy Club Boys | Andy Love |
 | The Savoy Club Boys | Jack Lathrop |
-| Unnamed role | Jules Epailly |
-| Waiter | Albert Amato |
 
 Roles are alphabetical; the source does not preserve billing order.
 

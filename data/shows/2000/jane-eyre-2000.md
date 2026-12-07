@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Schoolgirl"
-      performer: "Andrea Bowen"
-      person_id: "4566"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Richard Mason"
       performer: "Bill Nolte"
       person_id: "11226"
@@ -65,37 +58,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Colonel Dent"
-      performer: "Don Richard"
-      person_id: "24083"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Blanche Ingram"
-      performer: "Elizabeth DeGrazia"
-      person_id: "29536"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Performer"
       performer: "Erica Schroeder"
       person_id: "31307"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Mrs. Reed"
-      performer: "Gina Ferrall"
-      person_id: "40584"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Schoolgirl"
-      performer: "Gina Lamparella"
-      person_id: "40590"
       billing: null
       start: null
       end: null
@@ -107,30 +72,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Helen Burns"
-      performer: "Jayne Paterson"
-      person_id: "53393"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Young John Reed"
-      performer: "Lee Zarrett"
-      person_id: "65775"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Young Jane"
       performer: "Lisa Musser"
       person_id: "68035"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Miss Scatcherd"
-      performer: "Marguerite MacIntyre"
-      person_id: "72979"
       billing: null
       start: null
       end: null
@@ -149,20 +93,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Mrs. Fairfax"
-      performer: "Mary Stout"
-      person_id: "76275"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Amy Eshton"
-      performer: "Nell Balaban"
-      person_id: "84194"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Schoolgirl"
       performer: "Rita Glynn"
       person_id: "93478"
@@ -173,13 +103,6 @@ people:
     - character: "Performer"
       performer: "Sandy Binion"
       person_id: "98529"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Mr. Eshton"
-      performer: "Stephen R Buntrock"
-      person_id: "101377"
       billing: null
       start: null
       end: null
@@ -1184,37 +1107,26 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Adele; Schoolgirl | Andrea Bowen |
-| Amy Eshton | Nell Balaban |
 | Amy Eshton; Grace Poole; Schoolgirl | Nell Balaban |
 | Bertha; Miss Scatcherd; Mrs. Dent | Marguerite MacIntyre |
-| Blanche Ingram | Elizabeth DeGrazia |
 | Blanche Ingram; Schoolgirl | Elizabeth DeGrazia |
-| Colonel Dent | Don Richard |
 | Colonel Dent; Mr. Brocklehurst; Vicar | Don Richard |
 | Edward Fairfax Rochester | James Barbour |
-| Helen Burns | Jayne Paterson |
 | Helen Burns; Mary Ingram | Jayne Paterson |
 | Jane Eyre | Marla Schaffel |
 | Lady Ingram; Mrs. Reed | Gina Ferrall |
 | Louisa Eshton; Schoolgirl | Gina Lamparella |
 | Marigold; Mrs. Fairfax | Mary Stout |
-| Miss Scatcherd | Marguerite MacIntyre |
-| Mr. Eshton | Stephen R Buntrock |
 | Mr. Eshton; St. John Rivers | Stephen R Buntrock |
-| Mrs. Fairfax | Mary Stout |
-| Mrs. Reed | Gina Ferrall |
 | Performer | Bradley Dean |
 | Performer | Erica Schroeder |
 | Performer | Sandy Binion |
 | Richard Mason | Bill Nolte |
 | Robert | Bruce Dow |
 | Schoolgirl | Bonnie Gleicher |
-| Schoolgirl | Gina Lamparella |
-| Schoolgirl | Andrea Bowen |
 | Schoolgirl | Rita Glynn |
 | The Gypsy | Marje Bubrosa |
 | Young Jane | Lisa Musser |
-| Young John Reed | Lee Zarrett |
 | Young John Reed; Young Lord Ingram | Lee Zarrett |
 
 Roles are alphabetical; the source does not preserve billing order.

@@ -37,20 +37,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Sunnie"
-      performer: "Betsy Friday"
-      person_id: "10387"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Stage Door Johnnie"
-      performer: "Bill Bateman"
-      person_id: "11036"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Rose"
       performer: "Chita Rivera"
       person_id: "17643"
@@ -61,13 +47,6 @@ people:
     - character: "Girl Friend"
       performer: "Christine Langner"
       person_id: "17937"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Stage Door Johnnie"
-      performer: "Cleve Asbury"
-      person_id: "19007"
       billing: null
       start: null
       end: null
@@ -93,37 +72,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "\"Filth\" Group"
-      performer: "Evan Seplow"
-      person_id: "32725"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Porter"
-      performer: "Frank DeSal"
-      person_id: "35375"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Guard"
-      performer: "Howard Parker"
-      person_id: "47503"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Indian Squaw"
       performer: "Janet Wong"
       person_id: "52966"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "\"Filth\" Group"
-      performer: "Jeb Brown"
-      person_id: "54116"
       billing: null
       start: null
       end: null
@@ -138,13 +89,6 @@ people:
     - character: "Walter"
       performer: "Kevin Petitt"
       person_id: "63700"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Indian Brave"
-      performer: "Larry Hyman"
-      person_id: "64726"
       billing: null
       start: null
       end: null
@@ -205,23 +149,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Stage Door Johnnie"
-      performer: "Peter Oliver Norman"
-      person_id: "89365"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Performer"
       performer: "Porter Hudson"
       person_id: "90349"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Chorus Girl"
-      performer: "Rebecca Renfroe"
-      person_id: "91888"
       billing: null
       start: null
       end: null
@@ -236,13 +166,6 @@ people:
     - character: "Chorus Girl"
       performer: "Vanessa Bell"
       person_id: "106709"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Effie"
-      performer: "Zoya Leporska"
-      person_id: "112640"
       billing: null
       start: null
       end: null
@@ -839,8 +762,6 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| "Filth" Group | Evan Seplow |
-| "Filth" Group | Jeb Brown |
 | "Filth" Group | Leon Evans |
 | "Filth" Group | Mark Frawley |
 | "Filth" Group; Albert, Jr. | Evan Seplow |
@@ -852,17 +773,13 @@ No pre-Broadway engagement recorded.
 | Birdette; Chorus Girl; Sunnie | Betsy Friday |
 | Cameraman | Michael Blevins |
 | Chorus Girl | Vanessa Bell |
-| Chorus Girl | Rebecca Renfroe |
-| Effie | Zoya Leporska |
 | Effie; Tourist's Wife | Zoya Leporska |
 | Girl Friend | Christine Langner |
 | Girl Friend | Julie Cohen Theobald |
 | Girl Friend | Barbara Dare Thomas |
 | Girl Friend | Julie Cohen |
-| Guard | Howard Parker |
 | Guard; Hogan; Marshall | Howard Parker |
 | House Manager; Stage Door Johnnie | Peter Oliver Norman |
-| Indian Brave | Larry Hyman |
 | Indian Brave; Reporter #3 | Larry Hyman |
 | Indian Squaw | Janet Wong |
 | Jenny | Robin Morse |
@@ -871,17 +788,12 @@ No pre-Broadway engagement recorded.
 | Mtobe | Maurice Hines |
 | Performer | Donna Ritchie |
 | Performer | Porter Hudson |
-| Porter | Frank DeSal |
 | Porter; Reporter #3; Rev. Sun; Stage Door Johnnie; Street Cleaner | Frank DeSal |
 | Reporter #1; Stage Door Johnnie; Tourist | Bill Bateman |
 | Reporter #2 | Donna Monroe |
 | Rose | Chita Rivera |
 | Rose | Michon Peacock |
 | Rose II | Lynnda Ferguson |
-| Stage Door Johnnie | Bill Bateman |
-| Stage Door Johnnie | Cleve Asbury |
-| Stage Door Johnnie | Peter Oliver Norman |
-| Sunnie | Betsy Friday |
 | Walter | Kevin Petitt |
 
 Roles are alphabetical; the source does not preserve billing order.

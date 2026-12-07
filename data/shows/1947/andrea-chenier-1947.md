@@ -37,13 +37,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Dumas"
-      performer: "Arthur Newman"
-      person_id: "7203"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Dancer"
       performer: "Cynthia Tobin"
       person_id: "20238"
@@ -350,7 +343,6 @@ No pre-Broadway engagement recorded.
 | Dancer | Joan Djorup |
 | Dancer | Job Sanders |
 | Dancer | Ruth Sabotka |
-| Dumas | Arthur Newman |
 | Dumas; Fleville | Arthur Newman |
 | Fouquier | Edwin Dunning |
 | Gerard | Enzo Mascherini |

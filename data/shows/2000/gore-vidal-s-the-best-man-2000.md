@@ -93,34 +93,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Second Reporter"
-      performer: "Joseph Costa"
-      person_id: "59505"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Delegate"
-      performer: "Joseph Culliton"
-      person_id: "59514"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Catherine"
-      performer: "Kate Hampton"
-      person_id: "62049"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Delegate"
-      performer: "Lee Mark Nelson"
-      person_id: "65663"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Dick Jensen"
       performer: "Mark Blum"
       person_id: "74587"
@@ -135,30 +107,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Dr. Artinian"
-      performer: "Michael Rudko"
-      person_id: "79133"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Third Reporter"
-      performer: "Patricia Hodges"
-      person_id: "87010"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Secretary William Russell"
       performer: "Spalding Gray"
       person_id: "100658"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "News Commentator (Voice)"
-      performer: "Walter Cronkite"
-      person_id: "109001"
       billing: null
       start: null
       end: null
@@ -799,9 +750,6 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Additional Reporter / Hotel Staff; Catherine | Kate Hampton |
 | Alice Russell | Michael Learned |
-| Catherine | Kate Hampton |
-| Delegate | Joseph Culliton |
-| Delegate | Lee Mark Nelson |
 | Delegate; Fifth Reporter | Lee Mark Nelson |
 | Delegate; First Reporter | Joseph Culliton |
 | Delegate; Fourth Reporter | CJ Wilson |
@@ -809,21 +757,17 @@ No pre-Broadway engagement recorded.
 | Delegate; Third Reporter | Patricia Hodges |
 | Dick Jensen | Mark Blum |
 | Don Blades | Jordan Lage |
-| Dr. Artinian | Michael Rudko |
 | Dr. Artinian; Additional Reporter / Hotel Staff | Michael Rudko |
 | Ex-President Arthur Hockstader | Charles Durning |
 | Fifth Reporter | Carol Halstead |
 | Fourth Reporter | C J Wilson |
 | Mabel Cantwell | Christine Ebersole |
 | Mrs. Sue-Ellen Gamadge | Elizabeth Ashley |
-| News Commentator (Voice) | Walter Cronkite |
 | News Commentator [Recorded Voice] | Walter Cronkite |
-| Second Reporter | Joseph Costa |
 | Secretary William Russell | Spalding Gray |
 | Senator Clyde Carlin | Ed Dixon |
 | Senator Joseph Cantwell | Chris Noth |
 | Sheldon Marcus | Jonathan Hadary |
-| Third Reporter | Patricia Hodges |
 
 Roles are alphabetical; the source does not preserve billing order.
 

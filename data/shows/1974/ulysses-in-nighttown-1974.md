@@ -30,107 +30,9 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Child"
-      performer: "Barbara Blair"
-      person_id: "8142"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Crab"
-      performer: "Bert Michaels"
-      person_id: "9897"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Mrs. Riordan"
-      performer: "Beulah Garrick"
-      person_id: "10896"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Yew"
-      performer: "Carolyn Kirsch"
-      person_id: "15031"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "A Pavior & Flagger"
-      performer: "Danny Meehan"
-      person_id: "21193"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Gladstone"
-      performer: "Danny Ruvolo"
-      person_id: "21202"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Bishop of Erin"
-      performer: "David Ogden Stiers"
-      person_id: "22112"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Lynch"
-      performer: "Douglas Anderson"
-      person_id: "25626"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Crone"
-      performer: "Fionnuala Flanagan"
-      person_id: "33779"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Kitty"
-      performer: "Gale Garnett"
-      person_id: "37545"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Pygmy Woman"
-      performer: "Joanna deVarona"
-      person_id: "56107"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Father Farley"
       performer: "Kevin O'Leary"
       person_id: "63689"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Virago"
-      performer: "Margery Beddow"
-      person_id: "72765"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Professor Goodwin"
-      performer: "Michael Clarke Laurence"
-      person_id: "78540"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Brother Buzz"
-      performer: "Norman Barrs"
-      person_id: "85358"
       billing: null
       start: null
       end: null
@@ -145,13 +47,6 @@ people:
     - character: "Mrs. Breen"
       performer: "Robin Howard"
       person_id: "95140"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Attendant to Bella-Bello"
-      performer: "Scott Gordon"
-      person_id: "98980"
       billing: null
       start: null
       end: null
@@ -745,42 +640,27 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | 1st Watch; Bishop of Down & Connor; Dr. Dixon; Hornblower; J. J. O'Molloy; Mayor Harrington; Professor Goodwin; Rev. Love; Simon Dedalus; Sir Frederick Falkiner | Michael Clarke Laurence |
 | 2nd Watch; Bishop of Erin; Buck Mulligan; Dr. Mulligan | David Ogden Stiers |
-| A Pavior & Flagger | Danny Meehan |
 | A Pavior & Flagger; Blazes Boylan; Dark Mercury; Drunken Navvy; Elijah; Orator; Pvt. Compton | Danny Meehan |
 | Acolyte; Attendant to Bella-Bello; Child; Davy Stephens; Rudy; Wellington | Scott Gordon |
 | Afternoon Hour; Florry; Virago; Whore; Yew | Margery Beddow |
 | Applewoman; Crone; Mary Driscoll; Molly Bloom; Mrs. Bellingham; Stephen's Mother | Fionnuala Flanagan |
-| Attendant to Bella-Bello | Scott Gordon |
 | Attendant to Bella-Bello; Balladeer; Gladstone; Idiot | Danny Ruvolo |
 | Bella Cohen; Mrs. Breen; Mrs. Riordan; Mrs. Thornton; Mrs. Yelverton Barry; Pianola; Sprawled Figure; The Old Resident | Beulah Garrick |
 | Bella-Bello | Swen Swenson |
-| Bishop of Erin | David Ogden Stiers |
 | Blind Man; Crab; Hobgoblin; Professor Maginni | Bert Michaels |
-| Brother Buzz | Norman Barrs |
 | Brother Buzz; Dr. Madden; Harry Rumbold; Martin Cunningham; Philip Beaufoy; Pvt. Carr; The Man in The McIntosh | Norman Barrs |
-| Child | Barbara Blair |
 | Child; Female Infant; Gnome; Turncoat; Whore; Yew | Barbara Blair |
 | Cissy Caffrey; Kitty; Mrs. Mervyn Talboys; The Veiled Sybil; Yew | Gale Garnett |
 | Coachman; Hollybush; Lynch; The Spy; Tom Kernan | Douglas Anderson |
-| Crab | Bert Michaels |
-| Crone | Fionnuala Flanagan |
 | Father Farley | Kevin O'Leary |
-| Gladstone | Danny Ruvolo |
-| Kitty | Gale Garnett |
 | Leopold Bloom | Zero Mostel |
-| Lynch | Douglas Anderson |
 | Morning Hour; Pygmy Woman; The Blushing Bride; The Nymph; Yew | Joanna deVarona |
 | Mrs. Breen | Robin Howard |
-| Mrs. Riordan | Beulah Garrick |
 | Narrator | WB Brydon |
 | Night Hour; Peggy Griffin; Yew; Zoe | Carolyn Kirsch |
-| Professor Goodwin | Michael Clarke Laurence |
-| Pygmy Woman | Joanna deVarona |
 | Stephen Dedalus | Tom Lee Jones |
 | Stephen Dedalus | Richard Morse |
 | Stephen Dedalus | Tommy Lee Jones |
-| Virago | Margery Beddow |
-| Yew | Carolyn Kirsch |
 
 Roles are alphabetical; the source does not preserve billing order.
 

@@ -30,20 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Performer"
-      performer: "George Voskovec"
-      person_id: "39529"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Hal Holbrook"
-      person_id: "42902"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "The Man"
       performer: "Hal Holbrook"
       person_id: "42902"
@@ -247,8 +233,6 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Dr. Neuross | George Voskovec |
-| Performer | George Voskovec |
-| Performer | Hal Holbrook |
 | The Man | Hal Holbrook |
 
 Roles are alphabetical; the source does not preserve billing order.

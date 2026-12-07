@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Performer"
-      performer: "Jay Russell"
-      person_id: "53347"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Anthony"
       performer: "Michael Cumpsty"
       person_id: "78564"
@@ -642,7 +635,6 @@ No pre-Broadway engagement recorded.
 | Judy Garland | Tracie Bennett |
 | Mickey | Tom Pelphrey |
 | Mickey Deans | Tom Pelphrey |
-| Performer | Jay Russell |
 
 Roles are alphabetical; the source does not preserve billing order.
 

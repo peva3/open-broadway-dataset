@@ -58,13 +58,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Performer"
-      performer: "Light Balance"
-      person_id: "67182"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "The Manipulator"
       performer: "Shin Lim"
       person_id: "99865"
@@ -333,7 +326,6 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| Performer | Light Balance |
 | Special Guest | Light Balance |
 | The Deductionist | Colin Cloud |
 | The Futurist | Adam Trent |

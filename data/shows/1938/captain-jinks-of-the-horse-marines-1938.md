@@ -241,13 +241,6 @@ people:
       end: null
       note: null
     - character: "Ensemble"
-      performer: "Wayland Strong"
-      person_id: "109582"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
       performer: "Willard Foster"
       person_id: "110094"
       billing: null
@@ -429,7 +422,6 @@ No pre-Broadway engagement recorded.
 | Capt. Robert Jinks | Erford Gage |
 | Charles Le Martine | Frank Daly |
 | Ensemble | Victor Casmore |
-| Ensemble | Wayland Strong |
 | Ensemble | Willard Foster |
 | Ensemble | Edward Hankel |
 | Ensemble | George Shields |

@@ -37,23 +37,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Dancer"
-      performer: "Ann Johnson"
-      person_id: "5310"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Singer"
       performer: "Austin Colyer"
       person_id: "7779"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dancer"
-      performer: "Barbara Marcon"
-      person_id: "8308"
       billing: null
       start: null
       end: null
@@ -68,13 +54,6 @@ people:
     - character: "Dancer"
       performer: "Bob Evans"
       person_id: "11982"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Singer"
-      performer: "Carol Glade"
-      person_id: "14724"
       billing: null
       start: null
       end: null
@@ -128,13 +107,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Dancer"
-      performer: "Jack Leigh"
-      person_id: "50413"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Singer"
       performer: "John Ford"
       person_id: "57468"
@@ -145,13 +117,6 @@ people:
     - character: "Frankie"
       performer: "Larry Alpert"
       person_id: "64637"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Mother"
-      performer: "Maggie Worth"
-      person_id: "71660"
       billing: null
       start: null
       end: null
@@ -177,23 +142,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Dancer"
-      performer: "Pat Turner"
-      person_id: "86877"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Audrey"
       performer: "Paula Stewart"
       person_id: "88183"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dancer"
-      performer: "Rae McLean"
-      person_id: "90923"
       billing: null
       start: null
       end: null
@@ -219,20 +170,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Birthday Girl"
-      performer: "Sally Kirk"
-      person_id: "97946"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Birthday Girl"
-      performer: "Sally Lee"
-      person_id: "97950"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Patsy"
       performer: "Sam Levene"
       person_id: "98139"
@@ -241,22 +178,8 @@ people:
       end: null
       note: null
     - character: "Dancer"
-      performer: "Sandra Devlin"
-      person_id: "98476"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dancer"
       performer: "Sandra Walsh"
       person_id: "98518"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Birthday Girl"
-      performer: "Sandy Walsh"
-      person_id: "98563"
       billing: null
       start: null
       end: null
@@ -278,13 +201,6 @@ people:
     - character: "Dancer"
       performer: "Ted Adkins"
       person_id: "103161"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Chief Schermerhorn"
-      performer: "Ted Thurston"
-      person_id: "103295"
       billing: null
       start: null
       end: null
@@ -717,9 +633,6 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Announcer's Voice; Chief Schermerhorn | Ted Thurston |
 | Audrey | Paula Stewart |
-| Birthday Girl | Sally Kirk |
-| Birthday Girl | Sally Lee |
-| Birthday Girl | Sandy Walsh |
 | Birthday Girl; Dancer | Ann Johnson |
 | Birthday Girl; Dancer | Barbara Marcon |
 | Birthday Girl; Dancer | Pat Turner |
@@ -731,21 +644,14 @@ No pre-Broadway engagement recorded.
 | Birthday Girl; Singer | Carol Glade |
 | Carver | Stanley Grover |
 | Charlie | Albert Linville |
-| Chief Schermerhorn | Ted Thurston |
 | Dancer | Ted Adkins |
 | Dancer | Vernon Lusby |
 | Dancer | Bob Evans |
 | Dancer | Dick Gingrich |
-| Dancer | Jack Leigh |
-| Dancer | Ann Johnson |
 | Dancer | Marc West |
 | Dancer | Marty Allen |
-| Dancer | Barbara Marcon |
-| Dancer | Pat Turner |
-| Dancer | Rae McLean |
 | Dancer | Rhett Dennis |
 | Dancer | Robert Bakanic |
-| Dancer | Sandra Devlin |
 | Dancer | Sandra Walsh |
 | Dancer; Singer | Jack Leigh |
 | Erwin | George Gobel |
@@ -753,13 +659,11 @@ No pre-Broadway engagement recorded.
 | Frankie | Larry Alpert |
 | Harry | Harold Gary |
 | Mabel | Barbara Nichols |
-| Mother | Maggie Worth |
 | Mother; Singer | Maggie Worth |
 | Nice Nose Brophy | Dort Clark |
 | Patsy | Sam Levene |
 | Repulski | Stanley Simmonds |
 | Singer | Virginia Perlowin |
-| Singer | Carol Glade |
 | Singer | Clifford Fearl |
 | Singer | Francine Bond |
 | Singer | Helen Baisley |

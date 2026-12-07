@@ -51,13 +51,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Company Member of \"...Forum\""
-      performer: "Andrew Grose"
-      person_id: "4711"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Jet"
       performer: "Angelo H Fraboni"
       person_id: "5023"
@@ -481,13 +474,6 @@ people:
     - character: "Unnamed role"
       performer: "Cleve Asbury"
       person_id: "19007"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Angelo Fraboni"
-      person_id: "5022"
       billing: null
       start: null
       end: null
@@ -3154,7 +3140,6 @@ No pre-Broadway engagement recorded.
 | Claire "On The Town"; Jet Girl "West Side Story"; Royal Singer "The King and I"; Singing Chorus "High Button Shoes" | Mary Ellen Stuart |
 | Collegiate "Billion Dollar Baby"; Cop "High Button Shoes"; Jet "West Side Story"; Propman "The King and I" | Angelo Fraboni |
 | Company Member of "...Forum" | Tom Robbins |
-| Company Member of "...Forum" | Andrew Grose |
 | Company Member of "...Forum"; Doorman "Billion Dollar Baby"; Motel Kamzoil "Fiddler on the Roof"; Overture Singer; Shark "West Side Story"; Singing Chorus "High Button Shoes" | Michael Sutherland Lynch |
 | Company Member of "...Forum"; Flapper "Billion Dollar Baby"; Jet Girl "West Side Story"; Louise "Gypsy" | Mary Ann Lamb |
 | Company Member of "...Forum"; Jet "West Side Story"; Sailor "On The Town"; Singing Chorus "High Button Shoes" | Kelly Patterson |
@@ -3229,7 +3214,6 @@ No pre-Broadway engagement recorded.
 | Unnamed role | Alan Ariano |
 | Unnamed role | Cleve Asbury |
 | Unnamed role | Harrison Beal |
-| Unnamed role | Angelo Fraboni |
 | Unnamed role | Jacquie Porter |
 | Unnamed role | James Rivera |
 | Unnamed role | Jeff Gardner |

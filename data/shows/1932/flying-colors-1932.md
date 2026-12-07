@@ -30,30 +30,9 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Performer"
-      performer: "Aida Conkey"
-      person_id: "1416"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Albertina Vitak"
-      person_id: "2328"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "\"Louisiana Hayride\" Performer"
       performer: "Alfreda Allman"
       person_id: "3086"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "\"Louisiana Hayride\" Performer"
-      performer: "Billie Yarbo"
-      person_id: "11442"
       billing: null
       start: null
       end: null
@@ -65,13 +44,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "\"A Shine On Your Shoes\" Performer"
-      performer: "Buddy Ebsen"
-      person_id: "13419"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "\"Mother Told Me So\" Performer"
       performer: "Carol Renwick"
       person_id: "14810"
@@ -79,44 +51,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "\"The Harvey Woofter Five Point Plan\" Performer"
-      performer: "Charles Butterworth"
-      person_id: "16030"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "\"Mein Kleine Akrobat\" Performer"
-      performer: "Clifton Webb"
-      person_id: "19138"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "\"Louisiana Hayride\" Performer"
       performer: "Consuello Harris"
       person_id: "19638"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "David Johns"
-      person_id: "21891"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Dolores Townsend"
-      person_id: "23840"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Dora White"
-      person_id: "24558"
       billing: null
       start: null
       end: null
@@ -142,20 +79,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Performer"
-      performer: "Enez Early"
-      person_id: "31015"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Evelyn Monte"
-      person_id: "32958"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "\"Mother Told Me So\" Performer"
       performer: "Florence Chumbecos"
       person_id: "33977"
@@ -163,44 +86,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Performer"
-      performer: "Frances Nevins"
-      person_id: "34771"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "\"A Christmas Card\" Performer"
-      performer: "George Kirk"
-      person_id: "38970"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "\"A Christmas Card\" Performer"
       performer: "George Magis"
       person_id: "39080"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "George Raymond"
-      person_id: "39297"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Mama"
-      performer: "Helen Carrington"
-      person_id: "45055"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "\"It Was Never Like This\" Performer"
-      performer: "Imogene Coca"
-      person_id: "48186"
       billing: null
       start: null
       end: null
@@ -226,20 +114,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Performer"
-      performer: "Jay Wilson"
-      person_id: "53368"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "\"Alone Together\" Singer"
-      performer: "Jean Sargent"
-      person_id: "53740"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "\"A Christmas Card\" Performer"
       performer: "John Walsh"
       person_id: "58778"
@@ -250,34 +124,6 @@ people:
     - character: "Performer"
       performer: "\"i\" John Walsh"
       person_id: "58779"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Katherine"
-      performer: "June Blossom"
-      person_id: "61383"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Katherine Laughlin"
-      person_id: "62312"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Katherine Mullowny"
-      person_id: "62348"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "\"A Shine On Your Shoes\" Performer"
-      performer: "Larry Adler"
-      person_id: "64634"
       billing: null
       start: null
       end: null
@@ -303,51 +149,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Performer"
-      performer: "Lucille Cole"
-      person_id: "69863"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "\"Louisiana Hayride\" Performer"
       performer: "Lucille Wilson"
       person_id: "69972"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Maxine Darrow"
-      person_id: "77475"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Mildred Davenport"
-      person_id: "79734"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "\"A Shine On Your Shoes\" Performer"
-      performer: "Monette Moore"
-      person_id: "81638"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Morrie Siegel"
-      person_id: "81838"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Muriel Cook"
-      person_id: "82912"
       billing: null
       start: null
       end: null
@@ -366,34 +170,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Performer"
-      performer: "Patsy Kelly"
-      person_id: "87307"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "\"Sister Act\" Performer"
-      performer: "Philip Loeb"
-      person_id: "89777"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Phyllis Cameron"
-      person_id: "90018"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Rosalie Trego"
-      person_id: "95963"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "\"Mother Told Me So\" Performer"
       performer: "Ruth Gormley"
       person_id: "97179"
@@ -401,37 +177,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "\"Now That The Party is Over\" Performer"
-      performer: "Tamara Geva"
-      person_id: "102987"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "\"Mother Told Me So\" Performer"
       performer: "Teddy West"
       person_id: "103366"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Vera Bracken"
-      person_id: "106827"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Mrs. Oliver"
-      performer: "Vilma Ebsen"
-      person_id: "107364"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Virginia Whitmore"
-      person_id: "108076"
       billing: null
       start: null
       end: null
@@ -446,13 +194,6 @@ people:
     - character: "\"A Christmas Card\" Performer"
       performer: "William Miley"
       person_id: "111184"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Wilma Roeloff"
-      person_id: "111854"
       billing: null
       start: null
       end: null
@@ -472,13 +213,6 @@ people:
       end: null
       note: null
     - character: "Unnamed role"
-      performer: "Irene McBride"
-      person_id: "48506"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
       performer: "Tom McLaughlin"
       person_id: "105512"
       billing: null
@@ -488,13 +222,6 @@ people:
     - character: "Unnamed role"
       performer: "Winnie Johnson"
       person_id: "112007"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Florence Chumbecos"
-      person_id: "33977"
       billing: null
       start: null
       end: null
@@ -970,7 +697,6 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | "A Christmas Card" Performer | William Miley |
 | "A Christmas Card" Performer | David Johns |
-| "A Christmas Card" Performer | George Kirk |
 | "A Christmas Card" Performer | George Magis |
 | "A Christmas Card" Performer | George Raymond |
 | "A Christmas Card" Performer | John Walsh |
@@ -978,9 +704,6 @@ No pre-Broadway engagement recorded.
 | "A Christmas Card" Performer | Morrie Siegel |
 | "A Christmas Card" Performer; "Just Around the Corner" Performer; Mr. Oliver | George Kirk |
 | "A Rainy Day" Performer; "All's Well" Performer; "Alone Together" Performer; "Day After Day" Performer; "Day After Day" Performer; "Louisiana Hayride" Performer; "Mein Kleine Akrobat" Performer; "My Heart Is Part Of You" Performer; "On the American Plan" Performer; "Sister Act" Performer; Dr. Eric Trevelyan | Clifton Webb |
-| "A Shine On Your Shoes" Performer | Buddy Ebsen |
-| "A Shine On Your Shoes" Performer | Larry Adler |
-| "A Shine On Your Shoes" Performer | Monette Moore |
 | "A Shine On Your Shoes" Performer; "It Was Never Like This" Performer | Buddy Ebsen |
 | "A Shine On Your Shoes" Performer; "It Was Never Like This" Performer; Junior | Larry Adler |
 | "A Shine On Your Shoes" Performer; "It Was Never Like This" Performer; Mrs. Oliver | Vilma Ebsen |
@@ -988,16 +711,13 @@ No pre-Broadway engagement recorded.
 | "All's Well" Performer; "Alone Together" Performer; "Louisiana Hayride" Performer; "Two-Faced Woman" Performer; "Now That The Party is Over" Performer | Tamara Geva |
 | "All's Well" Performer; "Fatal Fascination" Performer; "Lost in a Crowd" Performer; "Service" Performer; "Sister Act" Performer; "The Harvey Woofter Five Point Plan" Performer; Harold Jasper; Mr. Tillinghast | Charles Butterworth |
 | "All's Well" Performer; "Fatal Fascination" Performer; "On the American Plan" Performer; Lessie Bevis; Mrs. McVitty | Patsy Kelly |
-| "Alone Together" Singer | Jean Sargent |
 | "Alone Together" Singer; "Smokin' Reefers" Performer; Fanny | Jean Sargent |
 | "Butlers" Performer; "Louisiana Hayride" Performer | Billie Yarbo |
-| "It Was Never Like This" Performer | Imogene Coca |
 | "It Was Never Like This" Performer; Jo-Jo; Miss Maris | Imogene Coca |
 | "Just Around the Corner" Performer; "Service" Performer; "Sister Act" Performer; Dr. Kaufman; Uncle Norman | Philip Loeb |
 | "Just Around the Corner" Performer; Papa | Jay Wilson |
 | "Louisiana Hayride" Performer | Vera Bracken |
 | "Louisiana Hayride" Performer | Wilhelmina Gray |
-| "Louisiana Hayride" Performer | Billie Yarbo |
 | "Louisiana Hayride" Performer | Bobby Johns |
 | "Louisiana Hayride" Performer | Consuello Harris |
 | "Louisiana Hayride" Performer | Dolores Townsend |
@@ -1012,7 +732,6 @@ No pre-Broadway engagement recorded.
 | "Louisiana Hayride" Performer | Mildred Davenport |
 | "Louisiana Hayride" Performer | Muriel Cook |
 | "Louisiana Hayride" Performer | Myrtle Quinland |
-| "Mein Kleine Akrobat" Performer | Clifton Webb |
 | "Mother Told Me So" Performer | Teddy West |
 | "Mother Told Me So" Performer | Virginia Whitmore |
 | "Mother Told Me So" Performer | Wilma Roeloff |
@@ -1034,42 +753,11 @@ No pre-Broadway engagement recorded.
 | "Mother Told Me So" Performer | Rosalie Trego |
 | "Mother Told Me So" Performer | Ruth Gormley |
 | "My Heart Is Part Of You" Performer | Albertina Vitak |
-| "Now That The Party is Over" Performer | Tamara Geva |
-| "Sister Act" Performer | Philip Loeb |
-| "The Harvey Woofter Five Point Plan" Performer | Charles Butterworth |
 | Cousin Carrie; Katherine | June Blossom |
-| Katherine | June Blossom |
-| Mama | Helen Carrington |
 | Mama; Mrs. Balfour-Chatfield | Helen Carrington |
-| Mrs. Oliver | Vilma Ebsen |
-| Performer | Vera Bracken |
-| Performer | Virginia Whitmore |
-| Performer | Wilma Roeloff |
-| Performer | Aida Conkey |
-| Performer | David Johns |
-| Performer | Albertina Vitak |
-| Performer | Dolores Townsend |
-| Performer | Dora White |
-| Performer | Enez Early |
-| Performer | Evelyn Monte |
-| Performer | Frances Nevins |
-| Performer | George Raymond |
-| Performer | Jay Wilson |
 | Performer | "i" John Walsh |
-| Performer | Katherine Laughlin |
-| Performer | Katherine Mullowny |
-| Performer | Lucille Cole |
-| Performer | Maxine Darrow |
-| Performer | Mildred Davenport |
-| Performer | Morrie Siegel |
-| Performer | Muriel Cook |
-| Performer | Patsy Kelly |
-| Performer | Phyllis Cameron |
-| Performer | Rosalie Trego |
 | Unnamed role | Tom McLaughlin |
 | Unnamed role | Winnie Johnson |
-| Unnamed role | Florence Chumbecos |
-| Unnamed role | Irene McBride |
 | Unnamed role | Wilma Kay |
 
 Roles are alphabetical; the source does not preserve billing order.

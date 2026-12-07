@@ -44,13 +44,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Taxi Driver"
-      performer: "Neil Fitzgerald"
-      person_id: "84121"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Evelyn Ridgeway"
       performer: "Ronald Howard"
       person_id: "95769"
@@ -243,7 +236,6 @@ No pre-Broadway engagement recorded.
 | Evelyn Ridgeway | Ronald Howard |
 | Hank Thompson | Martin Rudy |
 | Nurse | Rosalynd Avery |
-| Taxi Driver | Neil Fitzgerald |
 
 Roles are alphabetical; the source does not preserve billing order.
 

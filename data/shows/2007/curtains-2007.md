@@ -171,13 +171,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Roy Stetson"
-      performer: "Kevin Bernard"
-      person_id: "63592"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Mona Page"
       performer: "Mary Ann Lamb"
       person_id: "75541"
@@ -223,13 +216,6 @@ people:
     - character: "Bobby Pepper"
       performer: "Noah Racey"
       person_id: "85061"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Jessica Cranshaw"
-      performer: "Patty Goble"
-      person_id: "87390"
       billing: null
       start: null
       end: null
@@ -2016,7 +2002,6 @@ No pre-Broadway engagement recorded.
 | Georgia Hendricks | Karen Ziemba |
 | Harv Fremont | Matt Farnsworth |
 | Jan Setler | Jennifer Dunne |
-| Jessica Cranshaw | Patty Goble |
 | Johnny Harmon | Michael X Martin |
 | Lieutenant Frank Cioffi | David Hyde Pierce |
 | Marjorie Cook | Paula Leggett Chase |
@@ -2032,7 +2017,6 @@ No pre-Broadway engagement recorded.
 | Randy Dexter | Jim Newman |
 | Roberta Wooster | Darcie Roberts |
 | Ronnie Driscoll | Joe Aaron Reid |
-| Roy Stetson | Kevin Bernard |
 | Russ Cochran | Christopher Spaulding |
 | Sasha Iljinsky | David Loud |
 | Sidney Bernstein | Ernie Sabella |

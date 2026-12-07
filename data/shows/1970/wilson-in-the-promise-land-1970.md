@@ -30,48 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Performer"
-      performer: "Ann Sachs"
-      person_id: "5408"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Barbara Meek"
-      person_id: "8320"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "George Martin"
-      person_id: "39096"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "James Eichelberger"
-      person_id: "51473"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Ronald Frazier"
-      person_id: "95757"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "William Cain"
-      person_id: "110345"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Musician"
       performer: "Robert Black"
       person_id: "93775"
@@ -409,12 +367,6 @@ No pre-Broadway engagement recorded.
 | George Washington | Martin Molson |
 | Man with Gun | Richard Steele |
 | Musician | Robert Black |
-| Performer | William Cain |
-| Performer | George Martin |
-| Performer | James Eichelberger |
-| Performer | Ann Sachs |
-| Performer | Barbara Meek |
-| Performer | Ronald Frazier |
 | Rev. Dr. Joseph Wilson | Donald Somers |
 | The Scribe | Robert J. Colonna |
 | The Youth | Richard Kavanaugh |

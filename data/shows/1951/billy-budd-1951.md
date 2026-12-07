@@ -212,20 +212,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Unnamed role"
-      performer: "Judson Pratt"
-      person_id: "60756"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Charles Carshon"
-      person_id: "16058"
-      billing: null
-      start: null
-      end: null
-      note: null
   understudies: []
   swings: []
   standbys: []
@@ -591,8 +577,6 @@ No pre-Broadway engagement recorded.
 | Surgeon | Winston Ross |
 | Talbot | James Daly |
 | The Dansker | George Fells |
-| Unnamed role | Charles Carshon |
-| Unnamed role | Judson Pratt |
 
 Roles are alphabetical; the source does not preserve billing order.
 

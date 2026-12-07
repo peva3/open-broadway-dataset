@@ -100,13 +100,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Radio Voice"
-      performer: "Theodore Hecht"
-      person_id: "104145"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "The Bookkeeper"
       performer: "Albert J Carroll"
       person_id: "2123"
@@ -238,7 +231,6 @@ No pre-Broadway engagement recorded.
 | 1st Mrs. | Grace Stickley |
 | 2nd Mrs. | Mary George |
 | Manager | George Bratt |
-| Radio Voice | Theodore Hecht |
 | Radio Voice; Worker | Theodore Hecht |
 | Sugar Daddy | Otto Hulett |
 | Sugar Daddy | Otto Hulicius |

@@ -79,13 +79,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Member of the Russo-American Ballet Company"
-      performer: "Dean Campbell"
-      person_id: "22558"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Wotan"
       performer: "Don Liberto"
       person_id: "24022"
@@ -138,13 +131,6 @@ people:
     - character: "Member of the Russo-American Ballet Company"
       performer: "Gloria Patrice"
       person_id: "41124"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Harold Lang"
-      person_id: "43345"
       billing: null
       start: null
       end: null
@@ -240,13 +226,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Performer"
-      performer: "Nancy Walker"
-      person_id: "83611"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Member of the Russo-American Ballet Company"
       performer: "Nina Frenkin"
       person_id: "84928"
@@ -268,13 +247,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Tanya's Partner"
-      performer: "Raul Celada"
-      person_id: "91446"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Member of the Russo-American Ballet Company"
       performer: "Richard D'Arcy"
       person_id: "92638"
@@ -292,13 +264,6 @@ people:
     - character: "Member of the Russo-American Ballet Company"
       performer: "Robert Tucker"
       person_id: "94909"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Sandra Deel"
-      person_id: "98474"
       billing: null
       start: null
       end: null
@@ -792,7 +757,6 @@ No pre-Broadway engagement recorded.
 | Member of the Russo-American Ballet Company | Bruce Cartwright |
 | Member of the Russo-American Ballet Company | Charles Dickson |
 | Member of the Russo-American Ballet Company | Clare Duffy |
-| Member of the Russo-American Ballet Company | Dean Campbell |
 | Member of the Russo-American Ballet Company | Dorothy Pyren |
 | Member of the Russo-American Ballet Company | Douglas Luther |
 | Member of the Russo-American Ballet Company | Eric Kristen |
@@ -817,15 +781,11 @@ No pre-Broadway engagement recorded.
 | Mr. Ferbish | Eddie Hodge |
 | Mr. Gleeb | James C Lane |
 | Mr. Gleeb | James Lane |
-| Performer | Harold Lang |
-| Performer | Nancy Walker |
-| Performer | Sandra Deel |
 | Snow White | Virginia Gorski |
 | Stage Manager | Dan Sattler |
 | Stage Manager | Dan W Sattler |
 | Suzy | Sandra Deel |
 | Tanya Drinskaya | Katharine Sergava |
-| Tanya's Partner | Raul Celada |
 | Tommy | Tommy Rall |
 | Unnamed role | Betty Lou Barto |
 | Vladimir Luboff | Alexander March |

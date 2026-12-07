@@ -30,30 +30,9 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Convict"
-      performer: "Adrian Bailey"
-      person_id: "1153"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Member of A. R.'s Gang"
-      performer: "Bobby Moya"
-      person_id: "12310"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Madge"
       performer: "Brenda Braxton"
       person_id: "12704"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Champagne Girl"
-      performer: "Carol Ann Baxter"
-      person_id: "14664"
       billing: null
       start: null
       end: null
@@ -72,44 +51,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Hotsy Totsy Girl"
-      performer: "Colleen Dunn"
-      person_id: "19354"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Performer"
       performer: "Dan O'Grady"
       person_id: "20717"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Hotsy Totsy Girl"
-      performer: "Deanna Dys"
-      person_id: "22616"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Convict"
-      performer: "Frank Cava"
-      person_id: "35291"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Hotsy Totsy Girl"
-      performer: "Gwendolyn Miller"
-      person_id: "42445"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "F. B. I. Man"
-      performer: "James Brandt"
-      person_id: "51249"
       billing: null
       start: null
       end: null
@@ -150,20 +94,6 @@ people:
       end: null
       note: null
     - character: "Tuxedo Dancer"
-      performer: "K Craig Innes"
-      person_id: "61647"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Latin Dancer"
-      performer: "Keith Tyrone"
-      person_id: "63030"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Tuxedo Dancer"
       performer: "Kevin Weldon"
       person_id: "63727"
       billing: null
@@ -173,20 +103,6 @@ people:
     - character: "Jack Diamond"
       performer: "Larry Kert"
       person_id: "64733"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Hotsy Totsy Announcer"
-      performer: "Mike O'Carroll"
-      person_id: "79627"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Latin Dancer"
-      performer: "Norman Wendall Kauahi"
-      person_id: "85521"
       billing: null
       start: null
       end: null
@@ -215,13 +131,6 @@ people:
     - character: "Convict"
       performer: "Quin Baird"
       person_id: "90597"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Convict"
-      performer: "Quinn Baird"
-      person_id: "90603"
       billing: null
       start: null
       end: null
@@ -261,23 +170,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Prison Guard"
-      performer: "Stephen Bourneuf"
-      person_id: "101208"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Performer"
       performer: "Steven Scionti"
       person_id: "101706"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Showgirl"
-      performer: "Wendy Waring"
-      person_id: "109716"
       billing: null
       start: null
       end: null
@@ -1182,38 +1077,26 @@ No pre-Broadway engagement recorded.
 | Boy from Bay Ridge; F. B. I. Man; Gangster; Member of A. R.'s Gang; Prison Guard | Rick Negron |
 | Burlesque Woman; Champagne Girl; Hotsy Totsy Girl | Gwendolyn Miller |
 | Burlesque Woman; Hotsy Totsy Girl; Showgirl | Wendy Waring |
-| Champagne Girl | Carol Ann Baxter |
 | Champagne Girl; Hotsy Totsy Girl | Carol Ann Baxter |
 | Chinese Waiter; Convict; Latin Dancer; Member of Jack's Gang | Norman Wendall Kauahi |
 | Cigarette Girl; Hotsy Totsy Girl | Deanna Dys |
-| Convict | Adrian Bailey |
-| Convict | Frank Cava |
 | Convict | Quin Baird |
-| Convict | Quinn Baird |
 | Convict; Gangster; Latin Dancer; Member of Jack's Gang; Policeman | Paul Nunes |
 | Convict; Gangster; Member of A. R.'s Gang | Quinn Baird |
 | Convict; Latin Dancer; Member of Jack's Gang | Keith Tyrone |
 | Convict; Latin Dancer; Member of Jack's Gang; Taxi Dancer | Frank Cava |
 | Devane | Pat McNamara |
-| F. B. I. Man | James Brandt |
 | F. B. I. Man; Gangster; Tropicabana Announcer | James Brandt |
 | Flo | Julie Wilson |
 | Gangster; Member of A. R.'s Gang; Tuxedo Dancer | Jonathan Cerullo |
 | Gangster; Member of Jack's Gang; Prison Guard; Tuxedo Dancer | Stephen Bourneuf |
-| Hotsy Totsy Announcer | Mike O'Carroll |
-| Hotsy Totsy Girl | Colleen Dunn |
-| Hotsy Totsy Girl | Deanna Dys |
-| Hotsy Totsy Girl | Gwendolyn Miller |
 | Hotsy Totsy Girl; Showgirl | Colleen Dunn |
 | Jack Diamond | Larry Kert |
 | Jack Diamond | Peter Allen |
 | Jack Diamond's Secretary | Shelley Wald |
 | Jack's Gang | Paul Nunes |
 | Kiki Roberts | Randall Edwards |
-| Latin Dancer | Keith Tyrone |
-| Latin Dancer | Norman Wendall Kauahi |
 | Madge | Brenda Braxton |
-| Member of A. R.'s Gang | Bobby Moya |
 | Member of A. R.'s Gang | Jonathan Stuart Cerullo |
 | Member of Jack's Gang; Taxi Dancer; Tuxedo Dancer | K Craig Innes |
 | Moran | Jim Fyfe |
@@ -1221,9 +1104,6 @@ No pre-Broadway engagement recorded.
 | Performer | Steven Scionti |
 | Performer | Dan O'Grady |
 | Performer | Jennifer Rymer |
-| Prison Guard | Stephen Bourneuf |
-| Showgirl | Wendy Waring |
-| Tuxedo Dancer | K Craig Innes |
 | Tuxedo Dancer | Kevin Weldon |
 
 Roles are alphabetical; the source does not preserve billing order.

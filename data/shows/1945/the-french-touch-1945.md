@@ -149,13 +149,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Giselle Roublard; Giselle Roublard"
-      performer: "Jacqueline Dalya"
-      person_id: "50941"
-      billing: null
-      start: null
-      end: null
-      note: null
   understudies: []
   swings: []
   standbys: []
@@ -333,7 +326,6 @@ No pre-Broadway engagement recorded.
 | Felix Von Brenner | John Wengraf |
 | Georgette | Louise Kelley |
 | Giselle Roublard | Jacqueline Dalya |
-| Giselle Roublard; Giselle Roublard | Jacqueline Dalya |
 | Henri | Jerome Thor |
 | Jacqueline Carlier | Arlene Francis |
 | Madeleine | Sara Strengell |

@@ -101,13 +101,6 @@ people:
       end: null
       note: null
     - character: "Unnamed role"
-      performer: "Jesse Aaronson"
-      person_id: "pbp-jesseaaronson"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
       performer: "Dave Register"
       person_id: "21439"
       billing: null
@@ -1264,7 +1257,6 @@ No pre-Broadway engagement recorded.
 | Unnamed role | Joshua Malina |
 | Unnamed role | Sarah Killough |
 | Unnamed role | Charlotte Graham |
-| Unnamed role | Jesse Aaronson |
 | Wilma; Rosa | Jenna Augen |
 | Young Jacob | Aaron Shuf |
 | Young Jacob | Joshua Satine |

@@ -51,13 +51,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Usher"
-      performer: "James Cahill"
-      person_id: "51301"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Freitag"
       performer: "Joseph Leon"
       person_id: "59762"
@@ -96,13 +89,6 @@ people:
     - character: "Johann Schiml"
       performer: "René Auberjonois"
       person_id: "92259"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Actor"
-      performer: "Timothy Lewis"
-      person_id: "105079"
       billing: null
       start: null
       end: null
@@ -380,7 +366,6 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| Actor | Timothy Lewis |
 | Actor; Carlo Mizzi; Coachman; Painter; Usher | James Cahill |
 | Actor; Stagehand | Timothy Lewis |
 | Actress | Natalie Norwick |
@@ -392,7 +377,6 @@ No pre-Broadway engagement recorded.
 | Imre Laszlo | David Margulies |
 | Johann Schiml | René Auberjonois |
 | Pepi Lubauer | Michael Connolly |
-| Usher | James Cahill |
 | Wardrobe Mistress | Patricia O'Connell |
 
 Roles are alphabetical; the source does not preserve billing order.

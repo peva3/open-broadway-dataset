@@ -136,13 +136,6 @@ people:
       end: null
       note: null
     - character: "Unnamed role"
-      performer: "Lamont Walker II"
-      person_id: "64540"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
       performer: "Phillip Johnson Richardson"
       person_id: "pbp-phillipjohnsonrichardson"
       billing: null
@@ -1973,7 +1966,6 @@ No pre-Broadway engagement recorded.
 | Unnamed role | Christopher Jackson |
 | Unnamed role | Donna Vivino |
 | Unnamed role | Jessica Vosk |
-| Unnamed role | Lamont Walker II |
 | Unnamed role | Amanda Reid |
 | Unnamed role | Angela Birchett |
 | Unnamed role | Durrell "Tank" Babbs |

@@ -72,13 +72,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Al Cleveland"
-      performer: "James Harder"
-      person_id: "51618"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "M. de Rougemont"
       performer: "Joel Craig"
       person_id: "56570"
@@ -664,7 +657,6 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| Al Cleveland | James Harder |
 | Al Cleveland; Steward | James Harder |
 | M. de Rougemont | Joel Craig |
 | Miss Alwys Innit | Robin Herbert |

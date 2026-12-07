@@ -37,20 +37,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Uncle Morty"
-      performer: "Adam Heller"
-      person_id: "786"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Mimsy"
-      performer: "Anne L Nathan"
-      person_id: "5851"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Murray Steinberg"
       performer: "Chip Zien"
       person_id: "17640"
@@ -1046,12 +1032,10 @@ No pre-Broadway engagement recorded.
 | Judy Steinberg | Tyne Daly |
 | Judy, Georgette, Aunt Sheila | Gina Farrell |
 | Marty Kaufman | Josh Grisetti |
-| Mimsy | Anne L Nathan |
 | Mimsy; Aunt Sheila | Anne L Nathan |
 | Murray Steinberg | Chip Zien |
 | Rebecca Steinberg | Sierra Boggess |
 | Rebecca, Annie | Jillian Louis |
-| Uncle Morty | Adam Heller |
 | Unnamed role | Aaron C. Finley |
 | Walt; Uncle Morty | Adam Heller |
 

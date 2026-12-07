@@ -30,20 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "William McCready"
-      performer: "Ben Smith"
-      person_id: "9302"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Mr. Downing"
-      performer: "Clay Clement"
-      person_id: "18894"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "The Lecturer"
       performer: "Elissa Landi"
       person_id: "29456"
@@ -65,23 +51,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Bingham"
-      performer: "James Todd"
-      person_id: "52224"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Manny"
       performer: "Lewis Charles"
       person_id: "67005"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Fraulein"
-      performer: "Merle Maddern"
-      person_id: "78269"
       billing: null
       start: null
       end: null
@@ -96,13 +68,6 @@ people:
     - character: "Weber"
       performer: "Robert Simon"
       person_id: "94818"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Laura"
-      performer: "Thelma Schnee"
-      person_id: "104063"
       billing: null
       start: null
       end: null
@@ -298,23 +263,18 @@ No pre-Broadway engagement recorded.
 | Albert Warner | Ted Newton |
 | Albert Warner | Theodore Newton |
 | Betty | Erin O'Brien Moore |
-| Bingham | James Todd |
 | Bingham; Lester Ballantine | James Todd |
 | E.B.; Mr. Downing; Mr. Warner | Clay Clement |
 | Evelyn | Peggy Allardice |
 | Florrie; Laura | Thelma Schnee |
 | Fortune Teller; Janitor | Harold Stone |
-| Fraulein | Merle Maddern |
 | Fraulein; Shoplifter | Merle Maddern |
 | Janitor | Harold J Stone |
-| Laura | Thelma Schnee |
 | Manny | Lewis Charles |
-| Mr. Downing | Clay Clement |
 | Paul Vannon; William McCready | Ben Smith |
 | The Lecturer | Elissa Landi |
 | Weber | Robert F Simon |
 | Weber | Robert Simon |
-| William McCready | Ben Smith |
 
 Roles are alphabetical; the source does not preserve billing order.
 

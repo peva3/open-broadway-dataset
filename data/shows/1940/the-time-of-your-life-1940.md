@@ -191,13 +191,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Unnamed role"
-      performer: "Ross Bagdasarian"
-      person_id: "96382"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "McCarthy"
       performer: "Tom Tully"
       person_id: "105653"
@@ -467,7 +460,6 @@ No pre-Broadway engagement recorded.
 | Unnamed role | Ann Brody |
 | Unnamed role | Leo Chalzel |
 | Unnamed role | Arthur Hunnicutt |
-| Unnamed role | Ross Bagdasarian |
 | Unnamed role | Marylin Monk |
 | Wesley | Reginald Beane |
 | Willie | Will Lee |

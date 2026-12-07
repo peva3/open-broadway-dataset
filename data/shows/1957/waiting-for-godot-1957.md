@@ -37,23 +37,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Vladimir (Didi)"
-      performer: "Earle Hyman"
-      person_id: "26475"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Lucky"
       performer: "Geoffrey Holder"
       person_id: "38199"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Estragon (Gogo)"
-      performer: "Mantan Moreland"
-      person_id: "71897"
       billing: null
       start: null
       end: null
@@ -279,11 +265,9 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Boy | Bert Chamberlain |
 | Estragon | Mantan Moreland |
-| Estragon (Gogo) | Mantan Moreland |
 | Lucky | Geoffrey Holder |
 | Pozzo | Rex Ingram |
 | Vladimir | Earle Hyman |
-| Vladimir (Didi) | Earle Hyman |
 
 Roles are alphabetical; the source does not preserve billing order.
 

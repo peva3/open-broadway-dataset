@@ -30,93 +30,9 @@ venues:
   tours: []
 people:
   cast:
-    - character: "\"Anything Can Happen In New York\" Dancer"
-      performer: "Annabelle Gold"
-      person_id: "5751"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "The Choir"
-      performer: "Barbara Weaver"
-      person_id: "8415"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Betty Lind"
-      person_id: "10698"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Passer-by"
       performer: "Biff McGuire"
       person_id: "11011"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "\"Saturday Night in Central Park\" Dancer"
-      performer: "Danny Daniels"
-      person_id: "21155"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "The Dancers"
-      performer: "Dolores Novins"
-      person_id: "23824"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "\"Anything Can Happen In New York\" Singer"
-      performer: "Ed Chappel"
-      person_id: "26542"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Girl"
-      performer: "Eleanor Bagley"
-      person_id: "28974"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "\"Anything Can Happen In New York\" Singer"
-      performer: "Eric Brotherson"
-      person_id: "31120"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "\"Anything Can Happen In New York\" Dancer"
-      performer: "Hal Loman"
-      person_id: "42912"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "\"Saturday Night in Central Park\" Dancer"
-      performer: "Ina Kurland"
-      person_id: "48210"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Jack Kilty"
-      person_id: "50382"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Mother-in-law"
-      performer: "Jean Jones"
-      person_id: "53603"
       billing: null
       start: null
       end: null
@@ -128,72 +44,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Performer"
-      performer: "Joshua Shelley"
-      person_id: "60372"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Joy Carroll"
-      person_id: "60437"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "The Customer"
-      performer: "Julie Oshins"
-      person_id: "61229"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "The Choir"
-      performer: "Kyle MacDonnell"
-      person_id: "64271"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "\"Anything Can Happen In New York\" Dancer"
       performer: "Louise Ferrand"
       person_id: "69441"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Patient"
-      performer: "Max Showalter"
-      person_id: "77410"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Perry Bruskin"
-      person_id: "88929"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Phyllis Mayo"
-      person_id: "90081"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "\"Saturday Night in Central Park\" Dancer"
-      performer: "Ray Harrison"
-      person_id: "91530"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Great Aunt"
-      performer: "Rhoda Johannson"
-      person_id: "92381"
       billing: null
       start: null
       end: null
@@ -205,86 +58,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Second Ringleader"
-      performer: "Rudy Tone"
-      person_id: "96828"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Bessie Bricker"
-      performer: "Sheila Bond"
-      person_id: "99615"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Another Delegate"
-      performer: "Sid Caesar"
-      person_id: "100023"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "\"Anything Can Happen In New York\" Dancer"
-      performer: "Skip Randall"
-      person_id: "100387"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "\"I Fell in Love With You\" Singer"
-      performer: "Stephanie Augustine"
-      person_id: "101117"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "The Actor"
       performer: "Sterling Mace"
       person_id: "101455"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Susan Svetlik"
-      person_id: "102203"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "The Villian"
-      performer: "Ted Canterbury"
-      person_id: "103184"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "\"Anything Can Happen In New York\" Dancer"
-      performer: "Therese Miele"
-      person_id: "104284"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "The Horse"
-      performer: "Tony Charmoli"
-      person_id: "105861"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "\"Anything Can Happen In New York\" Dancer"
-      performer: "Wayne Lamb"
-      person_id: "109607"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "\"Saturday Night in Central Park\" Dancer"
-      performer: "Willis Brunner"
-      person_id: "111796"
       billing: null
       start: null
       end: null
@@ -1029,13 +805,8 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | "A Night Out" Performer; "Penny Gum Machine" Performer; "The Good Old Days" Performer; A Delegate; Another Delegate; Bassett; Herman W. Willoughby, Jr.; Mr. Bigelow; Still Another Delegate; Street Cleaner | Sid Caesar |
-| "Anything Can Happen In New York" Dancer | Skip Randall |
-| "Anything Can Happen In New York" Dancer | Therese Miele |
 | "Anything Can Happen In New York" Dancer | Tommy Morton |
 | "Anything Can Happen In New York" Dancer | Betty Lind |
-| "Anything Can Happen In New York" Dancer | Wayne Lamb |
-| "Anything Can Happen In New York" Dancer | Hal Loman |
-| "Anything Can Happen In New York" Dancer | Annabelle Gold |
 | "Anything Can Happen In New York" Dancer | Louise Ferrand |
 | "Anything Can Happen In New York" Dancer | Nelle Fisher |
 | "Anything Can Happen In New York" Dancer; "Gentleman Friend" Performer; "Saturday Night in Central Park" Dancer; Dancer; The Horse | Hal Loman |
@@ -1051,8 +822,6 @@ No pre-Broadway engagement recorded.
 | "Anything Can Happen In New York" Dancer; Dancer; Passer-by; The Dancers | Susan Svetlik |
 | "Anything Can Happen In New York" Dancer; Dancer; Passer-by; The Dancers | Therese Miele |
 | "Anything Can Happen In New York" Dancer; The Lackeys | Wayne Lamb |
-| "Anything Can Happen In New York" Singer | Ed Chappel |
-| "Anything Can Happen In New York" Singer | Eric Brotherson |
 | "Anything Can Happen In New York" Singer | Larry Carr |
 | "Anything Can Happen In New York" Singer; "I Fell in Love With You" Singer; "Phil The Fiddler" Singer; "Saturday Night in Central Park" Singer; Passerby; Singer; Slovanian; The Boy; The Choir; The Clerks | Ed Chappel |
 | "Anything Can Happen In New York" Singer; "I Fell in Love With You" Singer; Ballroom Dancer; Singer; The Choir | Stephanie Augustine |
@@ -1065,42 +834,17 @@ No pre-Broadway engagement recorded.
 | "Anything Can Happen In New York" Singer; Singer; The Choir; The Clerks; The Lackeys | Eric Brotherson |
 | "Gentleman Friend" Performer; "My Brudder and Me" Performer; "Saturday Night in Central Park" Dancer; "Talk To Me" Performer; Bessie Bricker; Girl; Mamie | Sheila Bond |
 | "I Fell in Love With You" Dancer; "Saturday Night in Central Park" Dancer; Phil | Ray Harrison |
-| "I Fell in Love With You" Singer | Stephanie Augustine |
 | "I Fell in Love With You" Singer; "Saturday Night in Central Park" Singer; The Actress; The Choir; The Girl | Kyle MacDonnell |
 | "My Brudder and Me" Performer; "Ringalevio" Dancer; "Saturday Night in Central Park" Dancer; "Talk To Me" Performer; Sissy | Danny Daniels |
 | "Ringalevio" Singer; "Subway Song" Performer; "Traftz" Performer; Eddie; Jukes; Newsboy; The Billionaire; The Choir | Joshua Shelley |
-| "Saturday Night in Central Park" Dancer | Willis Brunner |
-| "Saturday Night in Central Park" Dancer | Danny Daniels |
-| "Saturday Night in Central Park" Dancer | Ina Kurland |
-| "Saturday Night in Central Park" Dancer | Ray Harrison |
 | "The Good Old Days" Performer; In front of the theatre; Mr. Rappaport; Nick; Taxi Driver; The Customer | Julie Oshins |
-| Another Delegate | Sid Caesar |
 | Assistant Photographer; Delegate's Aide; Father; Street Digger | Perry Bruskin |
-| Bessie Bricker | Sheila Bond |
-| Girl | Eleanor Bagley |
-| Great Aunt | Rhoda Johannson |
-| Mother-in-law | Jean Jones |
 | Mother; "Anything Can Happen In New York" Dancer; "Saturday Night in Central Park" Dancer; Ballroom Dancer; Dancer | Phyllis Mayo |
 | Nick (First Avenue Gets Ready) | David Burns |
 | Passer-by | Biff McGuire |
-| Patient | Max Showalter |
-| Performer | Susan Svetlik |
-| Performer | Betty Lind |
-| Performer | Jack Kilty |
-| Performer | Joshua Shelley |
-| Performer | Joy Carroll |
-| Performer | Perry Bruskin |
-| Performer | Phyllis Mayo |
 | Roumanian | Joseph Melvin |
-| Second Ringleader | Rudy Tone |
 | The Actor | Sterling Mace |
 | The Choir | Jack Kilty |
-| The Choir | Kyle MacDonnell |
-| The Choir | Barbara Weaver |
-| The Customer | Julie Oshins |
-| The Dancers | Dolores Novins |
-| The Horse | Tony Charmoli |
-| The Villian | Ted Canterbury |
 | Ukranian | Richard Arnold |
 
 Roles are alphabetical; the source does not preserve billing order.

@@ -44,30 +44,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Career Girl"
-      performer: "Barbara Sharma"
-      person_id: "8385"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble"
       performer: "Betsy Dickerson"
       person_id: "10385"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Married Couple (man)"
-      performer: "Bud Vest"
-      person_id: "13390"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Carmen"
-      performer: "Carmen Morales"
-      person_id: "14636"
       billing: null
       start: null
       end: null
@@ -93,37 +72,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ballplayer"
-      performer: "Eddie Gasper"
-      person_id: "26738"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Old Maid"
-      performer: "Elaine Cancilla"
-      person_id: "28854"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ice Cream Vendor"
-      performer: "Gene Foote"
-      person_id: "37935"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Charity Hope Valentine"
       performer: "Gwen Verdon"
       person_id: "42421"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ballplayer"
-      performer: "Harold Pierson"
-      person_id: "43397"
       billing: null
       start: null
       end: null
@@ -142,13 +93,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble"
-      performer: "IW Klein"
-      person_id: "47886"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Vittorio Vidal"
       performer: "James Luisi"
       person_id: "51828"
@@ -159,20 +103,6 @@ people:
     - character: "Oscar"
       performer: "John McMartin"
       person_id: "58130"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Football Player"
-      performer: "John Sharpe"
-      person_id: "58541"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Waiter"
-      performer: "John Stratton"
-      person_id: "58618"
       billing: null
       start: null
       end: null
@@ -191,13 +121,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Young Spanish Man"
-      performer: "Lee Roy Reams"
-      person_id: "65718"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble"
       performer: "Mary Louise"
       person_id: "76012"
@@ -205,23 +128,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Dark Glasses/Mike"
-      performer: "Michael Davis"
-      person_id: "78590"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble"
       performer: "Patrick Heim"
       person_id: "87193"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Receptionist"
-      performer: "Ruth Buzzi"
-      person_id: "97079"
       billing: null
       start: null
       end: null
@@ -250,13 +159,6 @@ people:
     - character: "Charity"
       performer: "Gwen Verdon"
       person_id: "42421"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Helen Gallagher"
-      person_id: "45199"
       billing: null
       start: null
       end: null
@@ -327,13 +229,6 @@ people:
     - character: "Unnamed role"
       performer: "Michael Vita"
       person_id: "79264"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Herman; First Cop"
-      performer: "John Wheeler"
-      person_id: "58825"
       billing: null
       start: null
       end: null
@@ -979,19 +874,14 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| Ballplayer | Eddie Gasper |
-| Ballplayer | Harold Pierson |
 | Barney; Ensemble; Second Cop | David Gold |
 | Brother Eddie; Ballplayer; Ensemble | Eddie Gasper |
 | Brother Harold; Ballplayer; Ensemble; Policeman | Harold Pierson |
 | Bystander; Waiter | John Stratton |
-| Career Girl | Barbara Sharma |
-| Carmen | Carmen Morales |
 | Carmen; Ensemble | Carmen Morales |
 | Charity | Gwen Verdon |
 | Charity Hope Valentine | Gwen Verdon |
 | Daddy Johann Sebastian Brubeck | Arnold Soboloff |
-| Dark Glasses/Mike | Michael Davis |
 | Doorman; Ensemble | IW Klein |
 | Ensemble | Suzanne Charny |
 | Ensemble | Betsy Dickerson |
@@ -1000,7 +890,6 @@ No pre-Broadway engagement recorded.
 | Ensemble | David Goldstein |
 | Ensemble | Alice Evans |
 | Ensemble | I W Klein |
-| Ensemble | IW Klein |
 | Ensemble | Kathryn Doby |
 | Ensemble | Mary Louise |
 | Ensemble | Patrick Heim |
@@ -1009,27 +898,18 @@ No pre-Broadway engagement recorded.
 | Ensemble; Married Couple (woman); Old Maid | Elaine Cancilla |
 | Ensemble; Young Spanish Man | Lee Roy Reams |
 | First Cop/Herman | John Wheeler |
-| Football Player | John Sharpe |
 | Good Fairy; Receptionist; Woman with Hat | Ruth Buzzi |
 | Helene | Thelma Oliver |
-| Herman; First Cop | John Wheeler |
-| Ice Cream Vendor | Gene Foote |
 | Manfred; Ensemble; Married Couple (man) | Bud Vest |
-| Married Couple (man) | Bud Vest |
 | Mike; Dark Glasses; Ensemble | Michael Davis |
 | Nickie | Helen Gallagher |
-| Old Maid | Elaine Cancilla |
 | Oscar | John McMartin |
-| Receptionist | Ruth Buzzi |
 | Rosie; Career Girl | Barbara Sharma |
 | Unnamed role | Carolyn Kirsch |
-| Unnamed role | Helen Gallagher |
 | Unnamed role | Marie Wallace |
 | Unnamed role | Michael Vita |
 | Ursula | Sharon Ritchie |
 | Vittorio Vidal | James Luisi |
-| Waiter | John Stratton |
-| Young Spanish Man | Lee Roy Reams |
 
 Roles are alphabetical; the source does not preserve billing order.
 

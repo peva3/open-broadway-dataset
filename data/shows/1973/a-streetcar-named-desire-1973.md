@@ -51,20 +51,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Unnamed role"
-      performer: "Donald M Griffith"
-      person_id: "24305"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Ellen Newman"
-      person_id: "29985"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Habitué of the Quarter"
       performer: "Everett McGill"
       person_id: "33071"
@@ -89,13 +75,6 @@ people:
     - character: "Habitué of the Quarter"
       performer: "James Ray Weeks"
       person_id: "52072"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "John Newton"
-      person_id: "58236"
       billing: null
       start: null
       end: null
@@ -639,10 +618,7 @@ No pre-Broadway engagement recorded.
 | Stanley Kowalski | James Farentino |
 | Stella Kowalski | Patricia Conolly |
 | Steve Hubbell | Robert Symonds |
-| Unnamed role | Donald M Griffith |
-| Unnamed role | Ellen Newman |
 | Unnamed role | Alyce E Webb |
-| Unnamed role | John Newton |
 | Woman | Rosetta LeNoire |
 | Young Collector | Brian Brownlee |
 

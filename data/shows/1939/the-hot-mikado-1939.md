@@ -184,13 +184,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Quartette"
-      performer: "Elmaurice Miller"
-      person_id: "30140"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "\"Tap-a-Teer\""
       performer: "Ernest Frazier"
       person_id: "31492"
@@ -618,23 +611,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Singing Boy"
-      performer: "Traverse Crawford"
-      person_id: "106098"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Dancing Girl"
       performer: "Valerie Black"
       person_id: "106580"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Red Cap"
-      performer: "Vincent Shields"
-      person_id: "107471"
       billing: null
       start: null
       end: null
@@ -950,15 +929,12 @@ No pre-Broadway engagement recorded.
 | Pish-Tush | James A Lilliard |
 | Pitti-Sing | Frances Brock |
 | Pooh-Bah | Maurice Ellis |
-| Quartette | Elmaurice Miller |
 | Quartette | Harry Lewis |
 | Quartette | Ortho Gains |
 | Quartette; Singing Boy | Traverse Crawford |
 | Quartette; Singing Boy | Elmaurice Miller |
 | Quartette; Singing Boy | Harry Lewis |
-| Red Cap | Vincent Shields |
 | Red Cap; Singing Boy | Vincent Shields |
-| Singing Boy | Traverse Crawford |
 | Singing Boy | Walter Mosby |
 | Singing Boy | William Barber |
 | Singing Boy | Charlie Banks |

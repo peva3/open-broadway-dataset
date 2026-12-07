@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Unnamed role"
-      performer: "Ann Dere"
-      person_id: "5245"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Thionville"
       performer: "Arthur Marlowe"
       person_id: "7171"
@@ -550,7 +543,6 @@ No pre-Broadway engagement recorded.
 | Tessier | Ted Erwin |
 | The Proprietress of the Café du Carrefour | Ann Dere |
 | Thionville | Arthur Marlowe |
-| Unnamed role | Ann Dere |
 
 Roles are alphabetical; the source does not preserve billing order.
 

@@ -31,13 +31,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Porter"
-      performer: "Adam Petroski"
-      person_id: "815"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Person of Paris"
       performer: "Alexis Hoff"
       person_id: "2809"
@@ -48,13 +41,6 @@ people:
     - character: "Jeanne de Vionnet"
       performer: "Andrea Marcovicci"
       person_id: "4592"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Betsy Ann Leadbetter"
-      person_id: "10375"
       billing: null
       start: null
       end: null
@@ -73,13 +59,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble"
-      performer: "Chester Walker"
-      person_id: "17566"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Marie de Vionnet"
       performer: "Danielle Darrieux"
       person_id: "21114"
@@ -94,20 +73,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble"
-      performer: "Dean Russell"
-      person_id: "22591"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Dixie Stewart"
-      person_id: "23668"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Person of Paris"
       performer: "Douglas E Hunnikin"
       person_id: "25658"
@@ -115,72 +80,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble"
-      performer: "Dwight Arno"
-      person_id: "25967"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Ellie Smith"
-      person_id: "30041"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Genette Lane"
-      person_id: "38065"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Gerald Haston"
-      person_id: "39891"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Lewis Lambert Strether"
       performer: "Howard Keel"
       person_id: "47452"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Guide"
-      performer: "Jack Trussel"
-      person_id: "50712"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Janis Ansley"
-      person_id: "53026"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Artist"
-      performer: "Larry Giroux"
-      person_id: "64705"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Linda Lee MacArthur"
-      person_id: "67781"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Lynn Fitzpatrick"
-      person_id: "70431"
       billing: null
       start: null
       end: null
@@ -206,13 +108,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Innkeeper's Wife"
-      performer: "Marsha Tamaroff"
-      person_id: "74959"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Bilham"
       performer: "Michael Goodwin"
       person_id: "78711"
@@ -227,13 +122,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble"
-      performer: "Nancy Lynch"
-      person_id: "83533"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Bell Boy"
       performer: "Nikolas Dante"
       person_id: "84875"
@@ -241,30 +129,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble"
-      performer: "Patricia Arnell"
-      person_id: "86916"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Phillip Filiato"
-      person_id: "89907"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Person of Paris"
       performer: "Richard Dodd"
       person_id: "92666"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Waiter"
-      performer: "Robert L Hultman"
-      person_id: "94367"
       billing: null
       start: null
       end: null
@@ -279,20 +146,6 @@ people:
     - character: "Lewis Lambert Strether"
       performer: "Steve Arlen"
       person_id: "101469"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Suzanne Sponsler"
-      person_id: "102388"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Vito Durante"
-      person_id: "108100"
       billing: null
       start: null
       end: null
@@ -756,34 +609,15 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Amelia Newsome | M'el Dowd |
-| Artist | Larry Giroux |
 | Artist; Dancing Teacher; Person of Paris | Larry Giroux |
 | Bell Boy | Nikolas Dante |
 | Bellboy; Person of Paris | Nicholas Dante |
 | Bilham | Michael Goodwin |
 | Chad | Michael Shannon |
-| Ensemble | Suzanne Sponsler |
-| Ensemble | Betsy Ann Leadbetter |
-| Ensemble | Vito Durante |
-| Ensemble | Chester Walker |
-| Ensemble | Dean Russell |
-| Ensemble | Dixie Stewart |
-| Ensemble | Dwight Arno |
-| Ensemble | Ellie Smith |
-| Ensemble | Genette Lane |
-| Ensemble | Gerald Haston |
-| Ensemble | Janis Ansley |
-| Ensemble | Linda Lee MacArthur |
-| Ensemble | Lynn Fitzpatrick |
-| Ensemble | Nancy Lynch |
-| Ensemble | Patricia Arnell |
-| Ensemble | Phillip Filiato |
 | Flower Girl; Germaine; Person of Paris | Patricia Arnell |
 | Gloriani | Carmen Mathews |
-| Guide | Jack Trussel |
 | Headwaiter; Person of Paris; Waiter | Robert L Hultman |
 | Hotel Manager; Guide; Person of Paris | Jack Trussel |
-| Innkeeper's Wife | Marsha Tamaroff |
 | Innkeeper's Wife; Person of Paris | Marsha Tamaroff |
 | Jeanne de Vionnet | Andrea Marcovicci |
 | Lady in Park; Person of Paris | Dixie Stewart |
@@ -813,8 +647,6 @@ No pre-Broadway engagement recorded.
 | Person of Paris | Salicia Saree |
 | Person of Paris; Porter | Adam Petroski |
 | Person of Paris; Waiter | Dwight Arno |
-| Porter | Adam Petroski |
-| Waiter | Robert L Hultman |
 | Waymarsh | David Sabin |
 
 Roles are alphabetical; the source does not preserve billing order.

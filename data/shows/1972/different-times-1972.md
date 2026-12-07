@@ -30,34 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Performer"
-      performer: "Barbara Williams"
-      person_id: "8421"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Candace Cooke"
-      person_id: "14118"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Don"
-      performer: "David Thomé"
-      person_id: "22343"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Linda"
-      performer: "Dorothy Frank"
-      person_id: "25089"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Gregory Adams"
       performer: "Jamie Ross"
       person_id: "52360"
@@ -65,72 +37,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Larry Lawrence Levy"
-      performer: "Joe Masiell"
-      person_id: "56411"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "One of the Hazelnuts"
-      performer: "Joyce Nolen"
-      person_id: "60542"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Mae Verne"
-      performer: "Karin Baker"
-      person_id: "61862"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "One of the Keynoters"
-      performer: "Mary Bracken Phillips"
-      person_id: "75617"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Hazel Hughes"
-      performer: "Mary Jo Catlett"
-      person_id: "75922"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Patti Karr"
-      person_id: "87352"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Officer"
-      performer: "Ronald Young"
-      person_id: "95829"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Ronnie DeMarco"
-      person_id: "95856"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Stephen Adams Levy"
       performer: "Sam Stoneburner"
       person_id: "98210"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Doughboy"
-      performer: "Terry Nicholson"
-      person_id: "103575"
       billing: null
       start: null
       end: null
@@ -587,30 +496,17 @@ No pre-Broadway engagement recorded.
 | Abigail; Elsie; One of the Keynoters | Mary Bracken Phillips |
 | Bobby; Frank; Frank Gonzales; Officer; One of the Keynoters | Ronald Young |
 | Columbia; Mae Verne; One of the Hazelnuts | Karin Baker |
-| Don | David Thomé |
 | Don; Doughboy; One of the Keynoters | David Thomé |
-| Doughboy | Terry Nicholson |
 | Doughboy; Joe; One of the Keynoters | Terry Nicholson |
 | Doughboy; Mel | Ronnie DeMarco |
 | Gregory Adams | Jamie Ross |
 | Hattie; Linda; Marianne; Marilyn; One of the Hazelnuts | Dorothy Frank |
-| Hazel Hughes | Mary Jo Catlett |
 | Hazel Hughes; Josie; Lady Ffenger; Mrs. Callahan; Mrs. Daniel Webster Hepplewhite; The Kaiser | Mary Jo Catlett |
 | Kimberly Langley; Mrs. Hepplewhite's Mother | Patti Karr |
-| Larry Lawrence Levy | Joe Masiell |
 | Larry Lawrence Levy; Stan | Joe Masiell |
-| Linda | Dorothy Frank |
-| Mae Verne | Karin Baker |
 | Margaret Adams | Barbara Williams |
 | Nelle Harper; One of the Hazelnuts | Joyce Nolen |
-| Officer | Ronald Young |
-| One of the Hazelnuts | Joyce Nolen |
 | One of the Hazelnuts; Angela Adams; Pauline | Candace Cooke |
-| One of the Keynoters | Mary Bracken Phillips |
-| Performer | Candace Cooke |
-| Performer | Barbara Williams |
-| Performer | Patti Karr |
-| Performer | Ronnie DeMarco |
 | Stephen Adams Levy | Sam Stoneburner |
 
 Roles are alphabetical; the source does not preserve billing order.

@@ -31,23 +31,9 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Ensemble"
-      performer: "Al De Sio"
-      person_id: "1559"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Solomon"
       performer: "Alfred Toigo"
       person_id: "3067"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Aviva"
-      performer: "Alice Evans"
-      person_id: "3250"
       billing: null
       start: null
       end: null
@@ -66,13 +52,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Performer"
-      performer: "Carmen Mathews"
-      person_id: "14632"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble"
       performer: "Carol Flemming"
       person_id: "14717"
@@ -83,13 +62,6 @@ people:
     - character: "Ensemble"
       performer: "Carol Manning"
       person_id: "14779"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Caryl Tenney"
-      person_id: "15223"
       billing: null
       start: null
       end: null
@@ -130,13 +102,6 @@ people:
       end: null
       note: null
     - character: "Ensemble"
-      performer: "Ed Ericksen"
-      person_id: "26556"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
       performer: "Esteban De Leon"
       person_id: "31733"
       billing: null
@@ -146,20 +111,6 @@ people:
     - character: "Ranor"
       performer: "Fred Pinkard"
       person_id: "36595"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Aide to Ranor"
-      performer: "Garrett Morris"
-      person_id: "37636"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Gordon Cook"
-      person_id: "41260"
       billing: null
       start: null
       end: null
@@ -206,27 +157,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Issac"
-      performer: "John Dorrin"
-      person_id: "57294"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Johnny La Motta"
-      person_id: "58944"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Karen Morrow"
-      person_id: "61817"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble"
       performer: "Keith Perry"
       person_id: "63011"
@@ -251,13 +181,6 @@ people:
     - character: "Ensemble"
       performer: "Kyle Weaver"
       person_id: "64281"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Bruria"
-      performer: "Lynn Archer"
-      person_id: "70403"
       billing: null
       start: null
       end: null
@@ -291,13 +214,6 @@ people:
       end: null
       note: null
     - character: "Ensemble"
-      performer: "Meir Alon"
-      person_id: "77990"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
       performer: "Miriam Ehrenberg"
       person_id: "80390"
       billing: null
@@ -307,13 +223,6 @@ people:
     - character: "Ensemble"
       performer: "Myrna White"
       person_id: "83153"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ambassador"
-      performer: "Nat Horne"
-      person_id: "83725"
       billing: null
       start: null
       end: null
@@ -363,13 +272,6 @@ people:
     - character: "Ensemble"
       performer: "Rodney Griffin"
       person_id: "95310"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Tavern Dancer"
-      performer: "Sally Neal"
-      person_id: "97962"
       billing: null
       start: null
       end: null
@@ -931,44 +833,34 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| Aide to Ranor | Garrett Morris |
 | Aide to Ranor; Ensemble | Garrett Morris |
 | Ali; Ensemble | Al De Sio |
-| Ambassador | Nat Horne |
 | Ambassador; Ensemble | Nat Horne |
-| Aviva | Alice Evans |
 | Aviva; Ensemble | Alice Evans |
 | Bathsheba | Carmen Mathews |
 | Ben-Hesed | Paul Reed |
-| Bruria | Lynn Archer |
 | Bruria; Ensemble | Lynn Archer |
 | Ensemble | Stokey Gray |
 | Ensemble | Bruce Wells |
 | Ensemble | Carol Flemming |
 | Ensemble | Carol Manning |
-| Ensemble | Caryl Tenney |
-| Ensemble | Al De Sio |
 | Ensemble | Christopher Callen |
 | Ensemble | Clay Taliaferro |
 | Ensemble | Clifford Allen |
 | Ensemble | Connie Burnett |
-| Ensemble | Ed Ericksen |
 | Ensemble | Esteban De Leon |
-| Ensemble | Gordon Cook |
 | Ensemble | Jacque Dean |
 | Ensemble | Jason Howard |
 | Ensemble | Jeffrey Shawn |
 | Ensemble | Jeri Barto |
 | Ensemble | Jerry Grimes |
 | Ensemble | Joan Tannen |
-| Ensemble | Johnny La Motta |
 | Ensemble | Keith Perry |
 | Ensemble | Ken Richards |
 | Ensemble | Kyle Weaver |
 | Ensemble | Marsha Hastings |
 | Ensemble | Martha Pollak |
 | Ensemble | Mary Jane Houdina |
-| Ensemble | Meir Alon |
 | Ensemble | Miriam Ehrenberg |
 | Ensemble | Myrna White |
 | Ensemble | Nicholas Dante |
@@ -988,22 +880,18 @@ No pre-Broadway engagement recorded.
 | Ensemble; Rachel | Caryl Tenney |
 | Ensemble; Tavern Dancer | Sally Neal |
 | F'htar | Mary Barnett |
-| Issac | John Dorrin |
 | Makedah | Salome Jens |
 | Na'Ama | Karen Morrow |
 | Other Wife | Chris Callan |
 | Performer | Stokeley Gray |
-| Performer | Carmen Mathews |
 | Performer | Christopher Callen |
 | Performer | Dick Shawn |
-| Performer | Karen Morrow |
 | Performer | Mary Jane Houdina |
 | Performer | Nicholas Dante |
 | Princess Nofrit | Barbara Webb |
 | Ranor | Fred Pinkard |
 | Solomon | Alfred Toigo |
 | Solomon; Yoni | Richy Shawn |
-| Tavern Dancer | Sally Neal |
 | Yoel | Kenneth Scott |
 
 Roles are alphabetical; the source does not preserve billing order.

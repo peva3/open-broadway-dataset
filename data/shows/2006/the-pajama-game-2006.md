@@ -128,13 +128,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Pop"
-      performer: "Michael McCormick"
-      person_id: "78958"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Hines"
       performer: "Michael McKean"
       person_id: "78974"
@@ -1439,7 +1432,6 @@ No pre-Broadway engagement recorded.
 | Performer | Amber Stone |
 | Performer | Michael O'Donnell |
 | Poopsie | Jennifer Cody |
-| Pop | Michael McCormick |
 | Prez | Peter Benson |
 | Ralph | Jeffrey Howard Schecter |
 | Ralph | Jeffrey Schecter |

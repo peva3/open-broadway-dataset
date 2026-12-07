@@ -100,13 +100,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "One of the Three"
-      performer: "Harry Hess"
-      person_id: "44047"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ross"
       performer: "Hector MacGregor"
       person_id: "44906"
@@ -117,20 +110,6 @@ people:
     - character: "Lennox"
       performer: "John Cromwell"
       person_id: "57187"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Siward"
-      performer: "John McQuade"
-      person_id: "58133"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Angus"
-      performer: "John Straub"
-      person_id: "58619"
       billing: null
       start: null
       end: null
@@ -149,13 +128,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Bleeding Child"
-      performer: "Ken Raymond"
-      person_id: "63219"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble"
       performer: "Ken Sutton"
       person_id: "63235"
@@ -170,37 +142,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble"
-      performer: "Marcia Marcus"
-      person_id: "72175"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "One of the Three"
-      performer: "Martin Balsam"
-      person_id: "75212"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Macbeth"
       performer: "Michael Redgrave"
       person_id: "79100"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Watchman at Dunsinane"
-      performer: "Michael Reilly"
-      person_id: "79105"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Murderer"
-      performer: "Paul Mann"
-      person_id: "87809"
       billing: null
       start: null
       end: null
@@ -212,27 +156,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Messenger"
-      performer: "Robinson Stone"
-      person_id: "95208"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Doctor"
-      performer: "Russell Collins"
-      person_id: "96932"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Sonny Curven"
-      person_id: "100560"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Duncan"
       performer: "Stephen Courtleigh"
       person_id: "101230"
@@ -240,23 +163,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Caithness"
-      performer: "Thomas Palmer"
-      person_id: "104694"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble"
       performer: "Whit Vernon"
       person_id: "109786"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Macduff"
-      performer: "Whitfield Connor"
-      person_id: "109793"
       billing: null
       start: null
       end: null
@@ -573,50 +482,37 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | An Armed Head; Macduff | Whitfield Connor |
-| Angus | John Straub |
 | Angus; Watchman at Dunsinane | John Straub |
 | Banquo | Geoffrey Toone |
-| Bleeding Child | Ken Raymond |
 | Bleeding Child; Fleance | Ken Raymond |
-| Caithness | Thomas Palmer |
 | Caithness; Murderer's Younger Accomplice | Thomas Palmer |
 | Child Crowned; Ensemble | Marcia Marcus |
-| Doctor | Russell Collins |
 | Doctor; Porter | Russell Collins |
 | Donalbain; Watchman at Dunsinane | Michael Reilly |
 | Duncan | Stephen Courtleigh |
-| Ensemble | Sonny Curven |
 | Ensemble | Whit Vernon |
 | Ensemble | William Skelton |
 | Ensemble | Alan McKirdy |
 | Ensemble | Dan Barton |
 | Ensemble | Ken Sutton |
-| Ensemble | Marcia Marcus |
 | Ensemble; Page | Sonny Curven |
 | Gentlewoman | Penelope Potter |
 | Lady Macbeth | Flora Robson |
 | Lady Macduff | Beatrice Straight |
 | Lennox | John Cromwell |
 | Macbeth | Michael Redgrave |
-| Macduff | Whitfield Connor |
 | Macduff's Son | Judson Rees |
 | Malcolm | Elliott Reid |
 | Menteith; Murderer | Paul Mann |
-| Messenger | Robinson Stone |
 | Messenger; One of the Three | Robinson Stone |
-| Murderer | Paul Mann |
 | Murderer; One of the Three | Martin Balsam |
 | Old Man | Blair Cutting |
-| One of the Three | Harry Hess |
-| One of the Three | Martin Balsam |
 | One of the Three; Seton | Harry Hess |
 | Performer | Lamont Johnson |
 | Ross | Hector MacGregor |
 | Singer | Arthur Keegan |
 | Singer; Siward | Arthur P Keegan |
-| Siward | John McQuade |
 | Siward; Wounded Messenger | John McQuade |
-| Watchman at Dunsinane | Michael Reilly |
 | Witch | Gillian Webb |
 | Witch | Anne Hegira |
 | Witch | Julie Harris |

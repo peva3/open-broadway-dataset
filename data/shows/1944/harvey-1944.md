@@ -247,13 +247,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ruth Kelly R.N."
-      performer: "Janet Tyler"
-      person_id: "52957"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Unnamed role"
       performer: "Mary Dallas"
       person_id: "pbp-marydallas"
@@ -691,7 +684,6 @@ No pre-Broadway engagement recorded.
 | Mr. Peeples | Lawrence Hayes |
 | Mrs. Ethel Chauvenet | Frederica Going |
 | Myrtle Mae Simmons | Jane Van Duser |
-| Ruth Kelly R.N. | Janet Tyler |
 | Ruth Kelly, R.N. | Janet Tyler |
 | Unnamed role | Thomas Coley |
 | Unnamed role | Thomas Hume |

@@ -30,44 +30,9 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Dancer"
-      performer: "Al Lanti"
-      person_id: "1623"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Flamingo"
-      performer: "Arthur Partington"
-      person_id: "7227"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Second"
-      performer: "Arthur Rubin"
-      person_id: "7274"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Snake"
-      performer: "Bert May"
-      person_id: "9891"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Marie"
       performer: "Beverly Purvin"
       person_id: "10956"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dancer"
-      performer: "Beverly Tassoni"
-      person_id: "10967"
       billing: null
       start: null
       end: null
@@ -86,13 +51,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Mimi"
-      performer: "Dania Krupska"
-      person_id: "20848"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Bailiff"
       performer: "David Collyer"
       person_id: "21630"
@@ -107,37 +65,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Jailer"
-      performer: "Deedee Wood"
-      person_id: "22781"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dancer"
-      performer: "Eddie Phillips"
-      person_id: "26799"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Hilaire Jussac"
       performer: "Erik Rhodes"
       person_id: "31349"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Customer"
-      performer: "Ferdinand Hilt"
-      person_id: "33667"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Eve"
-      performer: "Gwen Verdon"
-      person_id: "42421"
       billing: null
       start: null
       end: null
@@ -149,30 +79,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Dancer"
-      performer: "Ina Hahn"
-      person_id: "48205"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Celestine"
       performer: "Jean Kraemer"
       person_id: "53617"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Policeman"
-      performer: "Joe Cusanelli"
-      person_id: "56282"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Policeman"
-      performer: "Jon Silo"
-      person_id: "59065"
       billing: null
       start: null
       end: null
@@ -198,37 +107,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Registrar"
-      performer: "Michael Cavallaro"
-      person_id: "78527"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Dancer"
       performer: "Michael De Marco"
       person_id: "78594"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Policeman"
-      performer: "Michael DeMarco"
-      person_id: "78597"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dancer"
-      performer: "Michael Scrittorale"
-      person_id: "79156"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Leopard"
-      performer: "Pat Turner"
-      person_id: "86877"
       billing: null
       start: null
       end: null
@@ -243,13 +124,6 @@ people:
     - character: "Theophile"
       performer: "Phil Leeds"
       person_id: "89594"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Policeman"
-      performer: "Ralph Beaumont"
-      person_id: "90999"
       billing: null
       start: null
       end: null
@@ -275,44 +149,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Sea Horse"
-      performer: "Ruth Vernon"
-      person_id: "97461"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Customer"
       performer: "Sheila Arnold"
       person_id: "99613"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Flamingo"
-      performer: "Shelah Hackett"
-      person_id: "99668"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Policeman"
-      performer: "Socrates Birsky"
-      person_id: "100446"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dancer"
-      performer: "Tom Panko"
-      person_id: "105550"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dancer"
-      performer: "Vera Lee"
-      person_id: "106882"
       billing: null
       start: null
       end: null
@@ -1008,18 +847,10 @@ No pre-Broadway engagement recorded.
 | Claudine; Eve | Gwen Verdon |
 | Court President; Customer | David Thomas |
 | Customer | "ii" David Thomas |
-| Customer | Ferdinand Hilt |
 | Customer | Sheila Arnold |
 | Customer; Prosecutor; Second Waiter | Ferdinand Hilt |
-| Dancer | Tom Panko |
-| Dancer | Vera Lee |
-| Dancer | Beverly Tassoni |
-| Dancer | Al Lanti |
-| Dancer | Eddie Phillips |
-| Dancer | Ina Hahn |
 | Dancer | Meredith Baylis |
 | Dancer | Michael De Marco |
-| Dancer | Michael Scrittorale |
 | Dancer; Flamingo | Arthur Partington |
 | Dancer; Flamingo | Shelah Hackett |
 | Dancer; Frog | Vera Lee |
@@ -1039,31 +870,16 @@ No pre-Broadway engagement recorded.
 | Dancer; Snake | Bert May |
 | Doctor; Registrar | Michael Cavallaro |
 | Etienne | Richard Purdy |
-| Eve | Gwen Verdon |
-| Flamingo | Arthur Partington |
-| Flamingo | Shelah Hackett |
 | Gabrielle | Mary Ann Cohan |
 | Gabrielle | Mary Anne Cohan |
 | Hercule | Robert Penn |
 | Hilaire Jussac | Erik Rhodes |
-| Jailer | Deedee Wood |
 | Judge Aristide Forestier | Peter Cookson |
 | Judge Paul Barriere | C K Alexander |
 | La Mome Pistache | Rita Dmitri |
 | La Mome Pistache | Lilo |
-| Leopard | Pat Turner |
 | Marie | Beverly Purvin |
-| Mimi | Dania Krupska |
-| Policeman | Socrates Birsky |
-| Policeman | Joe Cusanelli |
-| Policeman | Jon Silo |
-| Policeman | Michael DeMarco |
-| Policeman | Ralph Beaumont |
 | Policeman; Second | Arthur Rubin |
-| Registrar | Michael Cavallaro |
-| Sea Horse | Ruth Vernon |
-| Second | Arthur Rubin |
-| Snake | Bert May |
 | Theophile | Phil Leeds |
 | Unnamed role | George S Irving |
 | Unnamed role | Norwood Smith |

@@ -51,13 +51,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Samurai"
-      performer: "Ernest Abuba"
-      person_id: "31436"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Denny"
       performer: "Estelle Parsons"
       person_id: "31796"
@@ -89,20 +82,6 @@ people:
     - character: "Wisteria Lady"
       performer: "Pamela Stewart"
       person_id: "86688"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Clive Beaumont"
-      performer: "Robert Joy"
-      person_id: "94318"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Jan Harding"
-      performer: "Tracy Sallows"
-      person_id: "106087"
       billing: null
       start: null
       end: null
@@ -454,7 +433,6 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Billy | Jon Matthews |
-| Clive Beaumont | Robert Joy |
 | Clive Beaumont; Mark Beaumont | Robert Joy |
 | Commandant Matsumoto | Christopher Taylor |
 | Commandant Matsumoto; Samurai | Ernest Abuba |
@@ -462,9 +440,7 @@ No pre-Broadway engagement recorded.
 | Denny | Judith Barcroft |
 | Eric Dawson | Jack Davidson |
 | Eric Dawson | Ben Gazzara |
-| Jan Harding | Tracy Sallows |
 | Jan Harding; Wisteria Lady | Tracy Sallows |
-| Samurai | Ernest Abuba |
 | Sharyn Beaumont | Ellen Burstyn |
 | Shimada; Toshio Uchiyama | Mako |
 | Wisteria Lady | Pamela Stewart |

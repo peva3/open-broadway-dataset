@@ -37,30 +37,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Luigi"
-      performer: "David Pressman"
-      person_id: "22155"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Bert"
-      performer: "Donald Stevens"
-      person_id: "24378"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "George Hand"
       performer: "Edmon Ryan"
       person_id: "27246"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Lucy Allerton"
-      performer: "Evelyn Varden"
-      person_id: "33020"
       billing: null
       start: null
       end: null
@@ -86,20 +65,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Policeman"
-      performer: "James Gregory"
-      person_id: "51581"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Headwaiter"
-      performer: "Keene Crockett"
-      person_id: "62942"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Jim Lucas"
       performer: "Kevin O'Shea"
       person_id: "63692"
@@ -110,41 +75,6 @@ people:
     - character: "Stout Woman"
       performer: "Philippa Bevans"
       person_id: "89881"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Waiter"
-      performer: "Robert Fletcher"
-      person_id: "94108"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Miriam Allerton Lucas"
-      performer: "Sonya Stokowski"
-      person_id: "100588"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Waiter"
-      performer: "Stuart Nedd"
-      person_id: "101857"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Mexican"
-      performer: "Wendell Corey"
-      person_id: "109670"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "George Allerton"
-      performer: "William A Lee"
-      person_id: "110155"
       billing: null
       start: null
       end: null
@@ -439,31 +369,21 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Antonio; Bert; Doctor | Donald Stevens |
 | Arabella; Miriam Allerton Lucas | Sonya Stokowski |
-| Bert | Donald Stevens |
 | Chauffeur; Waiter | Stuart Nedd |
 | Claire Blakeley | Helen Marcy |
 | Clark Redfield; Mexican | Wendell Corey |
 | District Attorney; Headwaiter; Radio Announcer | Keene Crockett |
 | Dr. J. Gilmore Percival; George Allerton; Judge; Justice of the Peace Billings; Obstetrician; Theatre Manager | William A Lee |
-| George Allerton | William A Lee |
 | George Hand | Edmon Ryan |
 | Georgina Allerton | Betty Field |
-| Headwaiter | Keene Crockett |
 | Jim Lucas | Kevin O'Shea |
-| Lucy Allerton | Evelyn Varden |
 | Lucy Allerton; Nurse | Evelyn Varden |
-| Luigi | David Pressman |
 | Luigi; Other Mexican | David Pressman |
-| Mexican | Wendell Corey |
-| Miriam Allerton Lucas | Sonya Stokowski |
 | Miss Delehanty | Helen Bennett |
 | Other Mexican; Policeman | James Gregory |
-| Policeman | James Gregory |
 | Salarino; Waiter | Robert Fletcher |
 | Stout Woman | Philippa Bevans |
 | Usher | Gaynelle Nixon |
-| Waiter | Stuart Nedd |
-| Waiter | Robert Fletcher |
 
 Roles are alphabetical; the source does not preserve billing order.
 

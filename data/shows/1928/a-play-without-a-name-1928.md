@@ -128,13 +128,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Endicott"
-      performer: "Percy Moore"
-      person_id: "88877"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Harry"
       performer: "Scott Welsh"
       person_id: "99083"
@@ -297,7 +290,6 @@ No pre-Broadway engagement recorded.
 | Billy Neuman | Katherine Wilson |
 | Central Control; Endicott | Percy Moore |
 | Crinks | John Buckler |
-| Endicott | Percy Moore |
 | Fusi | Hiroji Yano |
 | Grant | Ben Hoagland |
 | Grant | Benjamin Hoagland |

@@ -51,13 +51,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble"
-      performer: "Archie Thomson"
-      person_id: "6488"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Jane Stafford"
       performer: "Bernice Ackerman"
       person_id: "9724"
@@ -178,13 +171,6 @@ people:
       end: null
       note: null
     - character: "Ensemble"
-      performer: "Frank Sills"
-      person_id: "35958"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
       performer: "Fraun Koski"
       person_id: "36271"
       billing: null
@@ -194,13 +180,6 @@ people:
     - character: "Ensemble"
       performer: "George Ford"
       person_id: "38735"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Honorable Philander J. Wood"
-      performer: "George Harcourt"
-      person_id: "38863"
       billing: null
       start: null
       end: null
@@ -254,13 +233,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Harold"
-      performer: "Jack Bauer"
-      person_id: "50068"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble"
       performer: "Jean Watson"
       person_id: "53798"
@@ -278,13 +250,6 @@ people:
     - character: "Jack Warren"
       performer: "John Hundley"
       person_id: "57770"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Edward Chester"
-      performer: "Joseph Santley"
-      person_id: "59992"
       billing: null
       start: null
       end: null
@@ -373,13 +338,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Flora"
-      performer: "Peggy O'Neill"
-      person_id: "88647"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Mrs. Kingley Stafford"
       performer: "Peggy Whiffen"
       person_id: "88722"
@@ -422,13 +380,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Jill"
-      performer: "Thelma Edwards"
-      person_id: "104022"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble"
       performer: "Trude Marr"
       person_id: "106237"
@@ -439,13 +390,6 @@ people:
     - character: "Ensemble"
       performer: "Val Lester"
       person_id: "106531"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "A Gentlemanly Highwayman"
-      performer: "Willard Fry"
-      person_id: "110095"
       billing: null
       start: null
       end: null
@@ -723,7 +667,6 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| A Gentlemanly Highwayman | Willard Fry |
 | A Gentlemanly Highwayman; Second Alderman | Willard Fry |
 | Aunt Linda Lee | Thomas Whiffen |
 | Aunt Linda Lee | Mrs. Thomas Whiffen |
@@ -731,7 +674,6 @@ No pre-Broadway engagement recorded.
 | Charlie Van Bibber | Raymond Hitchcock |
 | Chiquita | Marguerite |
 | Chiquita | Mlle. Marguerite |
-| Edward Chester | Joseph Santley |
 | Edward Chester; His Royal Highness | Joseph Santley |
 | Ensemble | Ted Bradshaw |
 | Ensemble | Trude Marr |
@@ -751,7 +693,6 @@ No pre-Broadway engagement recorded.
 | Ensemble | Ernest Preach |
 | Ensemble | Etta Moore |
 | Ensemble | Evelyn Chilla |
-| Ensemble | Frank Sills |
 | Ensemble | Fraun Koski |
 | Ensemble | George Ford |
 | Ensemble | Gertrude Westling |
@@ -760,7 +701,6 @@ No pre-Broadway engagement recorded.
 | Ensemble | Jeane Kroll |
 | Ensemble | Kathryn Lambly |
 | Ensemble | Kaye deFranza |
-| Ensemble | Archie Thomson |
 | Ensemble | Lenore Allan |
 | Ensemble | Lester Niles |
 | Ensemble | Lillie Short |
@@ -775,18 +715,14 @@ No pre-Broadway engagement recorded.
 | Ensemble; Jimmy | Archie Thomson |
 | Ensemble; Jonsey | Frank Sills |
 | First Alderman | George Spelvin |
-| Flora | Peggy O'Neill |
 | Flora; Helen | Peggy O'Neill |
 | Geraldine de Peyster | Kathryne Burnside |
 | Gloria | Frances Nevins |
 | Griggs; Honorable Philander J. Wood | George Harcourt |
 | Hannibal | Edward Cutler |
-| Harold | Jack Bauer |
 | Harvey Warren | Harry Kendall |
-| Honorable Philander J. Wood | George Harcourt |
 | Jack Warren | John Hundley |
 | Jane Stafford | Bernice Ackerman |
-| Jill | Thelma Edwards |
 | Jill; Kay | Thelma Edwards |
 | Linda Lee Stafford | Ivy Sawyer |
 | Lola | Gertrude Lemmon |

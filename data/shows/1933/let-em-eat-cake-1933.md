@@ -79,13 +79,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Prison Guard"
-      performer: "Bruce Barclay"
-      person_id: "13121"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Men's Ensemble"
       performer: "Bryan Davis"
       person_id: "13293"
@@ -93,23 +86,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Secretary"
-      performer: "Charles Conklin"
-      person_id: "16110"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Men's Ensemble"
       performer: "Charles Flower"
       person_id: "16287"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Photographer"
-      performer: "Charles Fowler"
-      person_id: "16299"
       billing: null
       start: null
       end: null
@@ -131,13 +110,6 @@ people:
     - character: "A. Flunkey"
       performer: "David Lawrence"
       person_id: "21965"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Policeman"
-      performer: "Don Hudson"
-      person_id: "23994"
       billing: null
       start: null
       end: null
@@ -187,13 +159,6 @@ people:
     - character: "Lady's Ensemble"
       performer: "Ethel Hampton"
       person_id: "32053"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Nurse"
-      performer: "Evelyn Hannons"
-      person_id: "32900"
       billing: null
       start: null
       end: null
@@ -275,13 +240,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Pete"
-      performer: "Hazzard Newberry"
-      person_id: "44836"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Lady's Ensemble"
       performer: "Jessica Worth"
       person_id: "55215"
@@ -317,13 +275,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Passerby"
-      performer: "Leon Dunar"
-      person_id: "66199"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Mary Wintergreen"
       performer: "Lois Moran"
       person_id: "68365"
@@ -345,13 +296,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Vendor"
-      performer: "Martin Leroy"
-      person_id: "75301"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Men's Ensemble"
       performer: "Martin Sheppard"
       person_id: "75361"
@@ -362,20 +306,6 @@ people:
     - character: "Mrs. Fulton"
       performer: "Mary Jo Matthews"
       person_id: "75925"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Men's Ensemble"
-      performer: "Michael Forbes"
-      person_id: "78668"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Men's Ensemble"
-      performer: "Morris Tepper"
-      person_id: "81889"
       billing: null
       start: null
       end: null
@@ -397,13 +327,6 @@ people:
     - character: "Lady's Ensemble"
       performer: "Olgene Foster"
       person_id: "85811"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Lady's Ensemble"
-      performer: "Pat Hastings"
-      person_id: "86805"
       billing: null
       start: null
       end: null
@@ -443,13 +366,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Chief Justice of the Supreme Court"
-      performer: "Ralph Riggs"
-      person_id: "91162"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Men's Ensemble"
       performer: "Ray Clarke"
       person_id: "91483"
@@ -467,13 +383,6 @@ people:
     - character: "John P. Tweedledee"
       performer: "Richard Temple"
       person_id: "93190"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Men's Ensemble"
-      performer: "Robert Burton"
-      person_id: "93826"
       billing: null
       start: null
       end: null
@@ -506,13 +415,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Lady's Ensemble"
-      performer: "Terry Lawlor"
-      person_id: "103565"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Men's Ensemble"
       performer: "Tom Curley"
       person_id: "105342"
@@ -523,13 +425,6 @@ people:
     - character: "Men's Ensemble"
       performer: "Tom Harris"
       person_id: "105432"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Men's Ensemble"
-      performer: "Vance Elliott"
-      person_id: "106697"
       billing: null
       start: null
       end: null
@@ -914,7 +809,6 @@ No pre-Broadway engagement recorded.
 | A. Flunkey | David Lawrence |
 | A. Flunkey; Men's Ensemble; Photographer | David Lawrence |
 | Alexander Throttlebottom | Victor Moore |
-| Chief Justice of the Supreme Court | Ralph Riggs |
 | Chief Justice of the Supreme Court; President of the Union League Club | Ralph Riggs |
 | Customer; Lady's Ensemble | Terry Lawlor |
 | Customer; Lady's Ensemble | Pat Hastings |
@@ -926,7 +820,6 @@ No pre-Broadway engagement recorded.
 | John P. Tweedledee | Richard Temple |
 | John P. Wintergreen | William Gaxton |
 | Kruger | Philip Loeb |
-| Lady's Ensemble | Terry Lawlor |
 | Lady's Ensemble | Betty Lee |
 | Lady's Ensemble | Viola Hunter |
 | Lady's Ensemble | Wanda Wood |
@@ -946,7 +839,6 @@ No pre-Broadway engagement recorded.
 | Lady's Ensemble | Martha Tibbetts |
 | Lady's Ensemble | Nonie Dale |
 | Lady's Ensemble | Olgene Foster |
-| Lady's Ensemble | Pat Hastings |
 | Lady's Ensemble | Baun Sturtz |
 | Lady's Ensemble | Peggy Bancroft |
 | Lady's Ensemble | Peggy Green |
@@ -960,7 +852,6 @@ No pre-Broadway engagement recorded.
 | Men's Ensemble | Steward Steppler |
 | Men's Ensemble | Tom Curley |
 | Men's Ensemble | Tom Harris |
-| Men's Ensemble | Vance Elliott |
 | Men's Ensemble | Victor Pullman |
 | Men's Ensemble | Bryan Davis |
 | Men's Ensemble | Al LeFebevre |
@@ -973,14 +864,11 @@ No pre-Broadway engagement recorded.
 | Men's Ensemble | Harold Sternberg |
 | Men's Ensemble | John Walsh |
 | Men's Ensemble | Martin Sheppard |
-| Men's Ensemble | Michael Forbes |
-| Men's Ensemble | Morris Tepper |
 | Men's Ensemble | Norman Van Emburgh |
 | Men's Ensemble | Paul Brachard |
 | Men's Ensemble | Phil King |
 | Men's Ensemble | Ray Clarke |
 | Men's Ensemble | Richard Neely |
-| Men's Ensemble | Robert Burton |
 | Men's Ensemble | Robert Lewis |
 | Men's Ensemble; Passerby | Leon Dunar |
 | Men's Ensemble; Passerby | Michael Forbes |
@@ -995,20 +883,12 @@ No pre-Broadway engagement recorded.
 | Mrs. Jones | Vivian Barry |
 | Mrs. Lippman | Grenna Sloane |
 | Mrs. Lyons | Consuelo Flowerton |
-| Nurse | Evelyn Hannons |
-| Passerby | Leon Dunar |
-| Pete | Hazzard Newberry |
-| Photographer | Charles Fowler |
 | Photographer; Snodgrass | Charles Fowler |
-| Policeman | Don Hudson |
-| Prison Guard | Bruce Barclay |
-| Secretary | Charles Conklin |
 | Senator Carver Jones | Edward H Robins |
 | Senator Robert E. Lyons | George E Mack |
 | Trixie Flynn | Grace Worth |
 | Uncle William | W Francis Robertson |
 | Uncle William | W. Francis Robinson |
-| Vendor | Martin Leroy |
 
 Roles are alphabetical; the source does not preserve billing order.
 

@@ -72,13 +72,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Banjo Player"
-      performer: "Everett Cheetham"
-      person_id: "33059"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Girl"
       performer: "Faith Hope"
       person_id: "33385"
@@ -451,7 +444,6 @@ No pre-Broadway engagement recorded.
 | Ado Annie Carnes | Ruth Chorpenning |
 | Another Cowboy | Paul Ravell |
 | Aunt Eller Murphy | Helen Westley |
-| Banjo Player | Everett Cheetham |
 | Banjo Player; Farmer | Everett Cheetham |
 | Cowboy | Slim Cavanaugh |
 | Cowboy | Tex Ritter |

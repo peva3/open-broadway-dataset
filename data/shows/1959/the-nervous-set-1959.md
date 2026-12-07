@@ -58,23 +58,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Brad"
-      performer: "Don Heller"
-      person_id: "23988"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Danny's Girl"
       performer: "Elvira Pallas"
       person_id: "30492"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Landlady"
-      performer: "Florence Gassner"
-      person_id: "34048"
       billing: null
       start: null
       end: null
@@ -371,7 +357,6 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| Brad | Don Heller |
 | Brad | Richard Hayes |
 | Brad; Irving | Don Heller |
 | Bummy Carwell | Larry Hagman |
@@ -383,7 +368,6 @@ No pre-Broadway engagement recorded.
 | Jan | Tani Seitz |
 | Joan | Arlene Corwin |
 | Katherine Sloan-Wittiker; Landlady | Florence Gassner |
-| Landlady | Florence Gassner |
 | Max the Millionaire | Gerald Hiken |
 | Rejected Boy | Zale Kessler |
 | Sari Shaw | Janice Meshkoff |

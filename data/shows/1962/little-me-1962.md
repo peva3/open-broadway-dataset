@@ -51,13 +51,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Singer"
-      performer: "Burt Bier"
-      person_id: "13539"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Steward"
       performer: "David Goldstein"
       person_id: "21778"
@@ -68,20 +61,6 @@ people:
     - character: "Dancer"
       performer: "Dounia Rathbone"
       person_id: "25777"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Courier"
-      performer: "Eddie Gasper"
-      person_id: "26738"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ramona"
-      performer: "Else Olufsen"
-      person_id: "30288"
       billing: null
       start: null
       end: null
@@ -100,30 +79,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ms. Kepplewhite"
-      performer: "Gretchen Cryer"
-      person_id: "42062"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Bentley"
-      performer: "Harris Hawkins"
-      person_id: "43650"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Dancer"
       performer: "James Kirby"
       person_id: "51755"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Bruce"
-      performer: "James Senn"
-      person_id: "52142"
       billing: null
       start: null
       end: null
@@ -135,51 +93,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Butler"
-      performer: "John Anania"
-      person_id: "56773"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "George Musgrove, as a boy"
-      performer: "John Sharpe"
-      person_id: "58541"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Singer"
-      performer: "Ken Ayers"
-      person_id: "63134"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Singer"
       performer: "Lory Stark"
       person_id: "68779"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Victor"
-      performer: "Marc Jordan"
-      person_id: "72013"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Secretary"
-      performer: "Marcia Gilford"
-      person_id: "72149"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Nurse"
-      performer: "Margery Beddow"
-      person_id: "72765"
       billing: null
       start: null
       end: null
@@ -192,22 +108,8 @@ people:
       end: null
       note: null
     - character: "Dancer"
-      performer: "Michael Smuin"
-      person_id: "79189"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dancer"
       performer: "Michel Stuart"
       person_id: "79367"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "German Soldier"
-      performer: "Mickey Deems"
-      person_id: "79480"
       billing: null
       start: null
       end: null
@@ -261,30 +163,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Singer"
-      performer: "Sandra Stahl"
-      person_id: "98514"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Mr. Pinchley"
-      performer: "Sid Caesar"
-      person_id: "100023"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "George Musgrove"
       performer: "Swen Swenson"
       person_id: "102440"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Baby Belle"
-      performer: "Virginia Martin"
-      person_id: "107955"
       billing: null
       start: null
       end: null
@@ -949,23 +830,17 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| Baby Belle | Virginia Martin |
 | Baby; Belle | Virginia Martin |
 | Belle (today) | Nancy Andrews |
 | Benny Buchsbaum | Mort Marshall |
-| Bentley | Harris Hawkins |
 | Bentley; Singer | Harris Hawkins |
 | Bernie Buchsbaum | Joey Faye |
-| Bruce | James Senn |
 | Bruce; Dancer | James Senn |
-| Butler | John Anania |
 | Butler; Singer | John Anania |
-| Courier | Eddie Gasper |
 | Courier; Dancer | Eddie Gasper |
 | Dancer | Dounia Rathbone |
 | Dancer | Gene Gavin |
 | Dancer | James Kirby |
-| Dancer | Michael Smuin |
 | Dancer | Michel Stuart |
 | Dancer | Barbara Beck |
 | Dancer | Barbara Sharma |
@@ -980,32 +855,21 @@ No pre-Broadway engagement recorded.
 | Fred Poitrine; Mr. Pinchley; Noble Eggleston; Noble Junior; Otto Schnitzler; Prince Cherney; Val du Val | Sid Caesar |
 | General; Singer | Michael Quinn |
 | George Musgrove | Swen Swenson |
-| George Musgrove, as a boy | John Sharpe |
-| German Soldier | Mickey Deems |
 | Kleeg; Singer | Burt Bier |
 | Miss Poitrine, Today | Nancy Andrews |
 | Momma | Adnia Rice |
-| Mr. Pinchley | Sid Caesar |
 | Mrs. Eggleston | Evelyn Page |
 | Mrs. Eggleston | Nancy Cushman |
-| Ms. Kepplewhite | Gretchen Cryer |
 | Ms. Kepplewhite; Singer | Gretchen Cryer |
-| Nurse | Margery Beddow |
 | Patrick Dennis | Peter Turgeon |
 | Preacher; Singer | Ken Ayers |
-| Ramona | Else Olufsen |
 | Ramona; Singer | Else Olufsen |
 | Red Cross Nurse; Singer | Sandra Stahl |
-| Secretary | Marcia Gilford |
 | Secretary; Singer | Marcia Gilford |
-| Singer | Burt Bier |
-| Singer | Ken Ayers |
 | Singer | Lory Stark |
 | Singer | "ii" Michael Quinn |
-| Singer | Sandra Stahl |
 | Singer; Victor | Marc Jordan |
 | Steward | David Goldstein |
-| Victor | Marc Jordan |
 
 Roles are alphabetical; the source does not preserve billing order.
 

@@ -30,20 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Priest"
-      performer: "Cain Richards"
-      person_id: "13964"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Nubian Slave"
-      performer: "Charles Turner"
-      person_id: "17067"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ptolemy"
       performer: "Christopher Weddle"
       person_id: "18172"
@@ -633,9 +619,7 @@ No pre-Broadway engagement recorded.
 | Lucius Septimus | John Bergstrom |
 | Major Domo | Paul Rosson |
 | Musician; Nubian Slave | Charles Turner |
-| Nubian Slave | Charles Turner |
 | Pothinus | Patrick Hines |
-| Priest | Cain Richards |
 | Priest | Ian Stuart |
 | Priest; Slave | Cain Richards |
 | Ptolemy | Christopher Weddle |

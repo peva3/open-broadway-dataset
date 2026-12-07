@@ -31,71 +31,8 @@ venues:
 people:
   cast:
     - character: "Performer"
-      performer: "Beatrice Manley"
-      person_id: "8837"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Boris Tumarin"
-      person_id: "12506"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Brock Peters"
-      person_id: "13046"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Carolyn Coates"
-      person_id: "14994"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Edith Gresham"
-      person_id: "27078"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
       performer: "Edward Winter"
       person_id: "28393"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Elizabeth Huddle"
-      person_id: "29616"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "James Dukas"
-      person_id: "51430"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Judith Lowry"
-      person_id: "60715"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Marcie Hubert"
-      person_id: "72199"
       billing: null
       start: null
       end: null
@@ -122,57 +59,8 @@ people:
       end: null
       note: null
     - character: "Performer"
-      performer: "Ray Fry"
-      person_id: "91512"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Robert Haswell"
-      person_id: "94227"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Robert Phalen"
-      person_id: "94663"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Robert Stattel"
-      person_id: "94840"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Robert Symonds"
-      person_id: "94863"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
       performer: "Ronald Weyand"
       person_id: "95822"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Ruth Attaway"
-      person_id: "97046"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Shirley Jac Wagner"
-      person_id: "99920"
       billing: null
       start: null
       end: null
@@ -584,27 +472,11 @@ No pre-Broadway engagement recorded.
 | Peasant | Judith Lowry |
 | Performer | Stacy Keach |
 | Performer | Tom Rosqui |
-| Performer | Boris Tumarin |
-| Performer | Brock Peters |
-| Performer | Carolyn Coates |
-| Performer | Edith Gresham |
 | Performer | Edward Winter |
-| Performer | Elizabeth Huddle |
-| Performer | James Dukas |
-| Performer | Judith Lowry |
-| Performer | Marcie Hubert |
 | Performer | Michael Granger |
 | Performer | Murvyn Vye |
-| Performer | Beatrice Manley |
 | Performer | Priscilla Pointer |
-| Performer | Ray Fry |
-| Performer | Robert Haswell |
-| Performer | Robert Phalen |
-| Performer | Robert Stattel |
-| Performer | Robert Symonds |
 | Performer | Ronald Weyand |
-| Performer | Ruth Attaway |
-| Performer | Shirley Jac Wagner |
 | Servant | David Sullivan |
 | Servant | Robert Stattel |
 | Shalva Tzereteli, adjutant | John Devlin |

@@ -66,13 +66,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Princess"
-      performer: "Chris Karner"
-      person_id: "17725"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Sir Harry"
       performer: "Dan Resin"
       person_id: "20733"
@@ -1081,7 +1074,6 @@ No pre-Broadway engagement recorded.
 | Prince (Prologue) | Jim Maher |
 | Prince Dauntless | Joe Bova |
 | Prince Dauntless | Joseph Bova |
-| Princess | Chris Karner |
 | Princess Number Twelve | Mary Stanton |
 | Princess Winnifred | Carol Burnett |
 | Queen (Prologue) | Dorothy Frank |

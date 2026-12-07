@@ -37,20 +37,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Performer"
-      performer: "Norman Allen"
-      person_id: "85353"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Peter Bayliss"
-      person_id: "89017"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Tom Rockefeller"
       performer: "Norman Allen"
       person_id: "85353"
@@ -312,8 +298,6 @@ No pre-Broadway engagement recorded.
 | Lynx Eye; Patridge Eye | John Golightly |
 | Pamela Rockefeller | Jennie Woodford |
 | Performer | Bruce Heighley |
-| Performer | Norman Allen |
-| Performer | Peter Bayliss |
 | Tom Rockefeller | Norman Allen |
 | Virginia | Ann Hamilton |
 | Wayne Nelson | Simon Oates |

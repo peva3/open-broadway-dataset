@@ -38,22 +38,8 @@ people:
       end: null
       note: null
     - character: "Performer"
-      performer: "Arnie Burton"
-      person_id: "6687"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
       performer: "Betsy Hogg"
       person_id: "10392"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Carson Elrod"
-      person_id: "15185"
       billing: null
       start: null
       end: null
@@ -73,27 +59,6 @@ people:
       end: null
       note: null
     - character: "Performer"
-      performer: "David Rossmer"
-      person_id: "22217"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Greg Hildreth"
-      person_id: "41885"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Isaiah Johnson"
-      person_id: "49016"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
       performer: "Jason Ralph"
       person_id: "53177"
       billing: null
@@ -101,36 +66,8 @@ people:
       end: null
       note: null
     - character: "Performer"
-      performer: "Kevin Del+Aguila"
-      person_id: "63629"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Matt D'Amico"
-      person_id: "76566"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
       performer: "Orville Mendoza"
       person_id: "86184"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Rick Holmes"
-      person_id: "93331"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Teddy Bergman"
-      person_id: "103326"
       billing: null
       start: null
       end: null
@@ -1108,18 +1045,9 @@ No pre-Broadway engagement recorded.
 | Lord Aster | Rick Holmes |
 | Molly | Celia Keenan Bolger |
 | Mrs. Bumbrake | Arnie Burton |
-| Performer | Teddy Bergman |
 | Performer | Betsy Hogg |
-| Performer | Carson Elrod |
-| Performer | David Rossmer |
-| Performer | Greg Hildreth |
-| Performer | Isaiah Johnson |
 | Performer | Jason Ralph |
-| Performer | Kevin Del+Aguila |
-| Performer | Arnie Burton |
-| Performer | Matt D'Amico |
 | Performer | Orville Mendoza |
-| Performer | Rick Holmes |
 | Prentiss | Carson Elrod |
 | Slank/Hawking Clam | Matt D'Amico |
 | Smee | Kevin Del+Aguila |

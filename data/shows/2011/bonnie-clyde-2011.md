@@ -31,13 +31,6 @@ venues:
 people:
   cast:
     - character: "Ensemble"
-      performer: "Alison Cimmet"
-      person_id: "3586"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
       performer: "Cassie Okenka"
       person_id: "15276"
       billing: null
@@ -54,13 +47,6 @@ people:
     - character: "Ensemble"
       performer: "Dan Cooney"
       person_id: "20620"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Garrett Long"
-      person_id: "37633"
       billing: null
       start: null
       end: null
@@ -82,13 +68,6 @@ people:
     - character: "Sheriff Schmid"
       performer: "Joe Hart"
       person_id: "56340"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Jon Fletcher"
-      person_id: "59030"
       billing: null
       start: null
       end: null
@@ -121,13 +100,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Governor Ferguson"
-      performer: "Leslie Becker"
-      person_id: "66654"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ted Hinton"
       performer: "Louis Hobson"
       person_id: "69123"
@@ -135,30 +107,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble"
-      performer: "Marissa McGowan"
-      person_id: "74282"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Bud"
-      performer: "Matt Lutz"
-      person_id: "76602"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Blanche Barrow"
       performer: "Melissa van+der+Schyff"
       person_id: "78120"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Michael Lanning"
-      person_id: "78879"
       billing: null
       start: null
       end: null
@@ -184,23 +135,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble"
-      performer: "Tad Wilson"
-      person_id: "102925"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Young Clyde"
       performer: "Talon Ackerman"
       person_id: "102968"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Victor Hernandez"
-      person_id: "107175"
       billing: null
       start: null
       end: null
@@ -1138,26 +1075,17 @@ No pre-Broadway engagement recorded.
 | Blanche Barrow | Melissa van+der+Schyff |
 | Bonnie Parker | Laura Osnes |
 | Buck Barrow | Claybourne Elder |
-| Bud | Matt Lutz |
 | Bud; Ensemble | Matt Lutz |
 | Clyde Barrow | Jeremy Jordan |
 | Cumie Barrow; Governor Ferguson | Leslie Becker |
 | Eleanore; Ensemble | Garrett Long |
 | Emma | Mimi Bessette |
 | Emma Parker | Mimi Bessette |
-| Ensemble | Tad Wilson |
-| Ensemble | Victor Hernandez |
 | Ensemble | Cassie Okenka |
 | Ensemble | Dan Cooney |
-| Ensemble | Alison Cimmet |
-| Ensemble | Garrett Long |
-| Ensemble | Jon Fletcher |
 | Ensemble | Justin Matthew Sargent |
 | Ensemble | Katie Klaus |
-| Ensemble | Marissa McGowan |
-| Ensemble | Michael Lanning |
 | First Judge; Bank Teller; Captain Frank Hamer; Ensemble | Tad Wilson |
-| Governor Ferguson | Leslie Becker |
 | Henry Barrow | Victor Hernandez |
 | Minister; First Penitentiary Guard; Detective Alcorn; Ensemble | Daniel Cooney |
 | Performer | Sean Jenness |

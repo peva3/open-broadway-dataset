@@ -93,13 +93,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble"
-      performer: "Grasan Kingsberry"
-      person_id: "41843"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Mister"
       performer: "Isaiah Johnson"
       person_id: "49016"
@@ -1470,7 +1463,6 @@ No pre-Broadway engagement recorded.
 | Ensemble | Carla R Stewart |
 | Ensemble | Akron Watson |
 | Ensemble | Dwayne Clark |
-| Ensemble | Grasan Kingsberry |
 | Ensemble | Kevyn Morrow |
 | Ensemble | Rema Webb |
 | Grady | Antoine L Smith |

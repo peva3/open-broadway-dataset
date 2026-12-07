@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Trip"
-      performer: "Alan Fudge"
-      person_id: "1820"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Mrs. Candour"
       performer: "Anita Dangler"
       person_id: "5098"
@@ -61,13 +54,6 @@ people:
     - character: "Charles Surface"
       performer: "Clayton Corzatte"
       person_id: "18929"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Careless"
-      performer: "Dan Bly"
-      person_id: "20601"
       billing: null
       start: null
       end: null
@@ -100,20 +86,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Sir Benjamin Backbite"
-      performer: "George Pentecost"
-      person_id: "39236"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Mr. Crabtree"
-      performer: "Gordon Gould"
-      person_id: "41282"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Mrs. Candour"
       performer: "\"i\" Helen Hayes"
       person_id: "45267"
@@ -138,20 +110,6 @@ people:
     - character: "Maria"
       performer: "Jennifer Harmon"
       person_id: "54538"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Snake"
-      performer: "Joel Stuart"
-      person_id: "56621"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Sir Oliver Surface"
-      performer: "Joseph Bird"
-      person_id: "59426"
       billing: null
       start: null
       end: null
@@ -198,13 +156,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Maria"
-      performer: "Olivia Cole"
-      person_id: "86013"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Lady Teazle"
       performer: "Patricia Conolly"
       person_id: "86953"
@@ -226,20 +177,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Epilogue"
-      performer: "Rosemary Harris"
-      person_id: "96280"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "William"
-      performer: "Stephen Peters"
-      person_id: "101367"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Sir Peter Teazle"
       performer: "Sydney Walker"
       person_id: "102585"
@@ -250,13 +187,6 @@ people:
     - character: "Sir Peter Teazle"
       performer: "Will Geer"
       person_id: "109957"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Lady Sneerwell [Alternate]"
-      performer: "Esther Benson"
-      person_id: "31832"
       billing: null
       start: null
       end: null
@@ -282,30 +212,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Lady Teazle [Alternate]"
-      performer: "Patricia Conolly"
-      person_id: "86953"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Mrs. Candour [Alternate]"
-      performer: "Anita Dangler"
-      person_id: "5098"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Nod; Trip"
       performer: "Alan Fudge"
       person_id: "1820"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Sir Peter Teazle [Alternate]"
-      performer: "Will Geer"
-      person_id: "109957"
       billing: null
       start: null
       end: null
@@ -338,20 +247,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Maria [Alternate]"
-      performer: "Betty Miller"
-      person_id: "10739"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Joseph Surface [Alternate]"
-      performer: "Donald Moffat"
-      person_id: "24336"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Careless; Sir Benjamin Backbite [Alternate]"
       performer: "George Pentecost"
       person_id: "39236"
@@ -369,13 +264,6 @@ people:
     - character: "Lady Sneerwell [Alternate]; Mrs. Candour [Alternate]"
       performer: "Christina Pickles"
       person_id: "17872"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Charles Surface [Alternate]"
-      performer: "Marco St John"
-      person_id: "72211"
       billing: null
       start: null
       end: null
@@ -602,57 +490,41 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| Careless | Dan Bly |
 | Careless [Alternate]; Numps | Dan Bly |
 | Careless; Sir Benjamin Backbite [Alternate] | George Pentecost |
 | Charles Surface | Clayton Corzatte |
 | Charles Surface | Marco St John |
-| Charles Surface [Alternate] | Marco St John |
-| Epilogue | Rosemary Harris |
 | Epilogue; Lady Teazle | Rosemary Harris |
 | Joseph Surface | Donald Moffat |
 | Joseph Surface | Ellis Rabb |
-| Joseph Surface [Alternate] | Donald Moffat |
 | Lady Sneerwell | Dee Victor |
 | Lady Sneerwell | Esther Benson |
-| Lady Sneerwell [Alternate] | Esther Benson |
 | Lady Sneerwell [Alternate]; Mrs. Candour [Alternate] | Christina Pickles |
 | Lady Teazle | Patricia Conolly |
-| Lady Teazle [Alternate] | Patricia Conolly |
 | Lisp | Paulette Waters |
 | Lisp [Alternate]; Maria [Alternate]; Sip | Olivia Cole |
 | Maria | Betty Miller |
 | Maria | Jennifer Harmon |
-| Maria | Olivia Cole |
-| Maria [Alternate] | Betty Miller |
-| Mr. Crabtree | Gordon Gould |
 | Mr. Crabtree | Richard Woods |
 | Mr. Crabtree; Rowley | Gordon Gould |
 | Mrs. Candour | Christine Pickles |
 | Mrs. Candour | "i" Helen Hayes |
 | Mrs. Candour | Anita Dangler |
 | Mrs. Candour | Helen Hayes |
-| Mrs. Candour [Alternate] | Anita Dangler |
 | Nap | Nat Simmons |
 | Nip | Nikos Kafkalis |
 | Nod; Trip | Alan Fudge |
 | Rowley; Sir Oliver Surface [Alternate] | Joseph Bird |
-| Sir Benjamin Backbite | George Pentecost |
 | Sir Benjamin Backbite | Nicholas Martin |
-| Sir Oliver Surface | Joseph Bird |
 | Sir Oliver Surface | Keene Curtis |
 | Sir Peter Teazle | Sydney Walker |
 | Sir Peter Teazle | Will Geer |
-| Sir Peter Teazle [Alternate] | Will Geer |
 | Slap | Michael Alan MacDonald |
 | Slip | James Storm |
 | Snake | James Greene |
-| Snake | Joel Stuart |
 | Snake [Alternate]; William | Joel Stuart |
-| Trip | Alan Fudge |
 | Trip; William [Alternate] | Stephen Peters |
 | Unnamed role | Anne Francine |
-| William | Stephen Peters |
 
 Roles are alphabetical; the source does not preserve billing order.
 

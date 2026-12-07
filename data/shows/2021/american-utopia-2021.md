@@ -44,13 +44,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Vocals/Dance & Vocal Captain"
-      performer: "Chris Giarmo"
-      person_id: "17710"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Percussionist"
       performer: "Daniel Freedman"
       person_id: "20923"
@@ -79,30 +72,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Keyboard/Music Director"
-      performer: "Karl Mansfield"
-      person_id: "61917"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Percussionist/Music Director"
-      performer: "Mauro Refosco"
-      person_id: "77271"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Percussionist"
       performer: "Stephane San Juan"
       person_id: "101114"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Vocals"
-      performer: "Tendayi Kuumba"
-      person_id: "103398"
       billing: null
       start: null
       end: null
@@ -486,18 +458,14 @@ No pre-Broadway engagement recorded.
 | Guitar | Angie Swan |
 | Guitar/Vocals | David Byrne |
 | Keyboard | Karl Mansfield |
-| Keyboard/Music Director | Karl Mansfield |
 | Percussionist | Stephane San Juan |
 | Percussionist | Tim Keiper |
 | Percussionist | Daniel Freedman |
 | Percussionist | Gustavo Di Dalva |
 | Percussionist | Jacquelene Acevedo |
 | Percussionist | Mauro Refosco |
-| Percussionist/Music Director | Mauro Refosco |
 | Unnamed role | Abe Nouri |
 | Unnamed role | Renée Albulario |
-| Vocals | Tendayi Kuumba |
-| Vocals/Dance & Vocal Captain | Chris Giarmo |
 | Vocals; Dance | Tendayi Kuumba |
 | Vocals; Dance | Chris Giarmo |
 

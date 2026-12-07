@@ -51,23 +51,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Mistress Quickly"
-      performer: "Caroline Meade"
-      person_id: "14935"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Fluellen"
       performer: "Cecil Yapp"
       person_id: "15632"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Scroop"
-      performer: "Charles Wright"
-      person_id: "17179"
       billing: null
       start: null
       end: null
@@ -93,30 +79,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Williams"
-      performer: "Ernest Rowan"
-      person_id: "31572"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Rambures"
-      performer: "Franklin Salisbury"
-      person_id: "36197"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Earl of Westmoreland"
       performer: "Gage Bennett"
       person_id: "37495"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Nym"
-      performer: "Gordon Hart"
-      person_id: "41290"
       billing: null
       start: null
       end: null
@@ -128,23 +93,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Duke of Salisbury"
-      performer: "Jack Gilchrist"
-      person_id: "50270"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Duke of Gloucester"
       performer: "Jan Lindermann"
       person_id: "52409"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "York"
-      performer: "Joseph Latham"
-      person_id: "59750"
       billing: null
       start: null
       end: null
@@ -201,20 +152,6 @@ people:
     - character: "Duke of Bedford"
       performer: "Robert C Schnitzer"
       person_id: "93837"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Gower"
-      performer: "Stanley Howlett"
-      person_id: "100897"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Bardolph"
-      performer: "Thomas Gomez"
-      person_id: "104488"
       billing: null
       start: null
       end: null
@@ -432,7 +369,6 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Alice | Andree Corday |
 | Archbishop of Canterbury; Gower | Stanley Howlett |
-| Bardolph | Thomas Gomez |
 | Bardolph; French Soldier | Thomas Gomez |
 | Bates; Macmorris | PJ Kelly |
 | Bishop of Ely | Edwin Cushman |
@@ -447,29 +383,21 @@ No pre-Broadway engagement recorded.
 | Duke of Burgundy; Williams | Ernest Rowan |
 | Duke of Exeter | William Sauter |
 | Duke of Gloucester | Jan Lindermann |
-| Duke of Salisbury | Jack Gilchrist |
 | Duke of Salisbury; Grey | Jack Gilchrist |
 | Earl of Warwick | Randolph Carleton |
 | Earl of Westmoreland | Gage Bennett |
 | English Herald | Murray Darcy |
 | Fluellen | Cecil Yapp |
 | Governor of Harfleur; Rambures | Franklin Salisbury |
-| Gower | Stanley Howlett |
 | Isabel; Mistress Quickly | Caroline Meade |
 | Katherine | Marie Adels |
 | King Henry V | Walter Hampden |
 | Macmorris | P J Kelly |
-| Mistress Quickly | Caroline Meade |
 | Montjoy | Lou Polan |
 | Montjoy | Louis Polan |
-| Nym | Gordon Hart |
 | Pistol | C Norman Hammond |
-| Rambures | Franklin Salisbury |
-| Scroop | Charles Wright |
 | Scroop; Court | Charles Wright |
 | Sir Thomas Erpingham | Ben Probst |
-| Williams | Ernest Rowan |
-| York | Joseph Latham |
 | York; French Attendant | Joseph Latham |
 
 Roles are alphabetical; the source does not preserve billing order.

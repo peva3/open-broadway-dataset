@@ -44,13 +44,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Show Girl"
-      performer: "Andrea Mann"
-      person_id: "4591"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "A Barber"
       performer: "Arty Conroy"
       person_id: "7439"
@@ -79,13 +72,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Andrew"
-      performer: "Bobby Clark"
-      person_id: "12259"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Singer"
       performer: "Carol Deis"
       person_id: "14703"
@@ -93,23 +79,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "\"Turkish Oomph\" Singer"
-      performer: "Carrie Finnell"
-      person_id: "15103"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Dancing Girl"
       performer: "Charlotte Lorraine"
       person_id: "17343"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Lady of the Night"
-      performer: "Cynthia Cavanaugh"
-      person_id: "20189"
       billing: null
       start: null
       end: null
@@ -124,20 +96,6 @@ people:
     - character: "Performer"
       performer: "Dorothy Bigby"
       person_id: "24880"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Lady of the Night"
-      performer: "Elnora Hayes"
-      person_id: "30187"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Council for the Defense"
-      performer: "Eppy Pearson"
-      person_id: "31086"
       billing: null
       start: null
       end: null
@@ -170,13 +128,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "\"Clap Your Hands\" Singer"
-      performer: "Georgia Sothern"
-      person_id: "39756"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Performer"
       performer: "Georgia Southern"
       person_id: "39757"
@@ -191,13 +142,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Biff"
-      performer: "Gil Maison"
-      person_id: "40442"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "The Sultan"
       performer: "Glenn Marlin"
       person_id: "40978"
@@ -208,13 +152,6 @@ people:
     - character: "Dancing Girl"
       performer: "Gloria Anderson"
       person_id: "41018"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "The Girl on the Police Gazette"
-      performer: "Gypsy Rose Lee"
-      person_id: "42489"
       billing: null
       start: null
       end: null
@@ -240,13 +177,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Show Girl"
-      performer: "Iris Marshall"
-      person_id: "48623"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Dancing Girl"
       performer: "Janice Wallace"
       person_id: "53008"
@@ -268,20 +198,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Dangerous Dan McGraw"
-      performer: "Joe Lyons"
-      person_id: "56391"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "1st Girl"
-      performer: "Juanita Rios"
-      person_id: "60627"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Dancing Girl"
       performer: "June MacLaren"
       person_id: "61460"
@@ -292,13 +208,6 @@ people:
     - character: "Dancing Girl"
       performer: "June Powers"
       person_id: "61488"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Show Girl"
-      performer: "June Sitarr"
-      person_id: "61505"
       billing: null
       start: null
       end: null
@@ -338,23 +247,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Lady of the Night"
-      performer: "Lynn Powers"
-      person_id: "70463"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Dancing Girl"
       performer: "Margaret Kayes"
       person_id: "72489"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "\"I Don't Get It\" Singer"
-      performer: "Marjorie Knapp"
-      person_id: "74426"
       billing: null
       start: null
       end: null
@@ -422,13 +317,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "District Attorney"
-      performer: "Richard Rober"
-      person_id: "93091"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Premier Dancer"
       performer: "Ricky Riccardi"
       person_id: "93383"
@@ -439,13 +327,6 @@ people:
     - character: "Singer"
       performer: "Robert Lenn"
       person_id: "94407"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Show Girl"
-      performer: "Ruth Josephs"
-      person_id: "97244"
       billing: null
       start: null
       end: null
@@ -579,13 +460,6 @@ people:
     - character: "\"I Can't Strip to Brahms\" Performer; \"Star and Garter Girls\" Singer; Gloria Pinkee; Jennie Windsor; Nurse; The Girl on the Police Gazette; The Lady that's known as \"Lou\""
       performer: "Gypsy Rose Lee"
       person_id: "42489"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dancing Girl; Dancing Girl"
-      performer: "Betty Lee"
-      person_id: "10690"
       billing: null
       start: null
       end: null
@@ -953,25 +827,18 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | "Brazilian Nuts" Performer; 1st Girl | Juanita Rios |
-| "Clap Your Hands" Singer | Georgia Sothern |
 | "Clap Your Hands" Singer; Woman Patient | Georgia Sothern |
 | "I Can't Strip to Brahms" Performer; "Star and Garter Girls" Singer; Gloria Pinkee; Jennie Windsor; Nurse; The Girl on the Police Gazette; The Lady that's known as "Lou" | Gypsy Rose Lee |
 | "I Don't Get It" Dancer | Estelle Sloan |
-| "I Don't Get It" Singer | Marjorie Knapp |
 | "I Don't Get It" Singer; "The Bunny" Singer | Marjorie Knapp |
 | "Robert the Roue" Singer; A Miner; Andrew; Judge Gabby; Patient; The Candy Butcher | Bobby Clark |
 | "The Girl on the Police Gazette" Singer | Frank Price |
-| "Turkish Oomph" Singer | Carrie Finnell |
 | "Turkish Oomph" Singer; The Favorite Wife | Carrie Finnell |
-| 1st Girl | Juanita Rios |
 | 2nd Girl | Geraldine Hudson |
 | A Barber | Arty Conroy |
-| Andrew | Bobby Clark |
 | Another Patient; Boff; The "Ragtime" Kid; The Candy Butcher; William Abernathy | Pat Harrington Sr. |
-| Biff | Gil Maison |
 | Biff; Court Recorder; Gangster | Gil Maison |
 | Card Player; Council for the Defense; The Bartender; The Candy Butcher; Victor Windsor | Eppy Pearson |
-| Council for the Defense | Eppy Pearson |
 | Court Clerk; Dangerous Dan McGraw; Gus; Mr. Wise; The Persian | Joe Lyons |
 | Dancing Girl | Sunny Wright |
 | Dancing Girl | Terry Lasky |
@@ -990,17 +857,11 @@ No pre-Broadway engagement recorded.
 | Dancing Girl | Norma Richter |
 | Dancing Girl | Puddy Smith |
 | Dancing Girl | Ruthe Reid |
-| Dancing Girl; Dancing Girl | Betty Lee |
-| Dangerous Dan McGraw | Joe Lyons |
-| District Attorney | Richard Rober |
 | District Attorney; Doctor; Narrator | Richard Rober |
 | Gangster | Dave Jones |
 | La Bumpe | La Verne Lupton |
 | Lady of the Night | Adele Jergens |
-| Lady of the Night | Cynthia Cavanaugh |
-| Lady of the Night | Elnora Hayes |
 | Lady of the Night | Helene Hudson |
-| Lady of the Night | Lynn Powers |
 | Lady of the Night; Show Girl | Cynthia Cavanaugh |
 | Lady of the Night; Show Girl | Elnora Hayes |
 | Lady of the Night; Show Girl | Helen Hudson |
@@ -1024,12 +885,8 @@ No pre-Broadway engagement recorded.
 | Premiere Danseuse | Kate Friedlich |
 | Second Premier Dancer | Wayne |
 | Show Girl | Adele Jurgens |
-| Show Girl | Andrea Mann |
-| Show Girl | Iris Marshall |
-| Show Girl | June Sitarr |
 | Show Girl | Mary Lawrence |
 | Show Girl | Audrey Westphal |
-| Show Girl | Ruth Josephs |
 | Singer | William Marel |
 | Singer | Carol Deis |
 | Singer | Helen McCartney |
@@ -1040,7 +897,6 @@ No pre-Broadway engagement recorded.
 | Singer | Robert Lenn |
 | The "Ragtime" Kid | Pat Harrington |
 | The Dancer; The Evening Breeze | Leticia |
-| The Girl on the Police Gazette | Gypsy Rose Lee |
 | The Sultan | Glenn Marlin |
 | Third Premier Dancer | Marlin |
 

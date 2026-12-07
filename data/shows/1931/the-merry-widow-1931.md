@@ -52,34 +52,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Performer"
-      performer: "Dean Dickens"
-      person_id: "22565"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Zu-Zu"
-      performer: "Dhenise Delehante"
-      person_id: "23228"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Donald Brian"
-      person_id: "24180"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Frou-Frou"
-      performer: "Dorothy Duncan"
-      person_id: "25046"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Guest, Servant, Marsovian Dancing Men, Marsovian T"
       performer: "Dorothy Watson"
       person_id: "25475"
@@ -97,20 +69,6 @@ people:
     - character: "Guest, Servant, Marsovian Dancing Men, Marsovian T"
       performer: "Frances Baldwin"
       person_id: "34540"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Guest, Servant, Marsovian Dancing Men, Marsovian T"
-      performer: "Frances Baviello"
-      person_id: "34543"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Guest, Servant, Marsovian Dancing Men, Marsovian T"
-      performer: "Frances Moore"
-      person_id: "34760"
       billing: null
       start: null
       end: null
@@ -146,13 +104,6 @@ people:
     - character: "Guest, Servant, Marsovian Dancing Men, Marsovian T"
       performer: "Lloyd Ericsson"
       person_id: "68227"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Manilla Powers"
-      person_id: "71865"
       billing: null
       start: null
       end: null
@@ -200,22 +151,8 @@ people:
       end: null
       note: null
     - character: "Guest, Servant, Marsovian Dancing Men, Marsovian T"
-      performer: "Olga Schumacher"
-      person_id: "85797"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Guest, Servant, Marsovian Dancing Men, Marsovian T"
       performer: "Otis Holwerk"
       person_id: "86317"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Roy Cropper"
-      person_id: "96504"
       billing: null
       start: null
       end: null
@@ -230,13 +167,6 @@ people:
     - character: "Natalie"
       performer: "Ruth Altman"
       person_id: "97036"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Sano Marco"
-      person_id: "98584"
       billing: null
       start: null
       end: null
@@ -270,20 +200,6 @@ people:
       end: null
       note: null
     - character: "Guest, Servant, Marsovian Dancing Men, Marsovian T"
-      performer: "Theo Van Tassell"
-      person_id: "104090"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Therese Hyle"
-      person_id: "104278"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Guest, Servant, Marsovian Dancing Men, Marsovian T"
       performer: "Thomas Green"
       person_id: "104493"
       billing: null
@@ -297,23 +213,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Guest, Servant, Marsovian Dancing Men, Marsovian T"
-      performer: "Walter Franklyn"
-      person_id: "109064"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Nish"
       performer: "Will Philbrick"
       person_id: "110028"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "William White"
-      person_id: "111704"
       billing: null
       start: null
       end: null
@@ -602,20 +504,15 @@ No pre-Broadway engagement recorded.
 | Camille de Jolidon | Roy Cropper |
 | Clo-Clo; Guest, Servant, Marsovian Dancing Men, Marsovian T | Therese Hyle |
 | Fi-Fi; Guest, Servant, Marsovian Dancing Men, Marsovian T | Theo Van Tassell |
-| Frou-Frou | Dorothy Duncan |
 | Frou-Frou; Guest, Servant, Marsovian Dancing Men, Marsovian T | Dorothy Duncan |
 | Guest, Servant, Marsovian Dancing Men, Marsovian T | Siegfried Langer |
 | Guest, Servant, Marsovian Dancing Men, Marsovian T | Sigmund Glukoff |
 | Guest, Servant, Marsovian Dancing Men, Marsovian T | Sylvia Gans |
-| Guest, Servant, Marsovian Dancing Men, Marsovian T | Theo Van Tassell |
 | Guest, Servant, Marsovian Dancing Men, Marsovian T | Thomas Green |
 | Guest, Servant, Marsovian Dancing Men, Marsovian T | Vera Muller |
-| Guest, Servant, Marsovian Dancing Men, Marsovian T | Walter Franklyn |
 | Guest, Servant, Marsovian Dancing Men, Marsovian T | Cryilla Tuite |
 | Guest, Servant, Marsovian Dancing Men, Marsovian T | Dorothy Watson |
 | Guest, Servant, Marsovian Dancing Men, Marsovian T | Frances Baldwin |
-| Guest, Servant, Marsovian Dancing Men, Marsovian T | Frances Baviello |
-| Guest, Servant, Marsovian Dancing Men, Marsovian T | Frances Moore |
 | Guest, Servant, Marsovian Dancing Men, Marsovian T | Irene Hubert |
 | Guest, Servant, Marsovian Dancing Men, Marsovian T | June Yorkin |
 | Guest, Servant, Marsovian Dancing Men, Marsovian T | Kathryn Curl |
@@ -625,7 +522,6 @@ No pre-Broadway engagement recorded.
 | Guest, Servant, Marsovian Dancing Men, Marsovian T | Mary Adeline Moss |
 | Guest, Servant, Marsovian Dancing Men, Marsovian T | Mary Rysz |
 | Guest, Servant, Marsovian Dancing Men, Marsovian T | August Loring |
-| Guest, Servant, Marsovian Dancing Men, Marsovian T | Olga Schumacher |
 | Guest, Servant, Marsovian Dancing Men, Marsovian T | Otis Holwerk |
 | Guest, Servant, Marsovian Dancing Men, Marsovian T | Rudy Glaisek |
 | Guest, Servant, Marsovian Dancing Men, Marsovian T | Serge Ury |
@@ -638,14 +534,7 @@ No pre-Broadway engagement recorded.
 | Nish | Will Philbrick |
 | Nova Kovich | William White |
 | Olga | Dean Dickens |
-| Performer | Therese Hyle |
-| Performer | William White |
-| Performer | Dean Dickens |
-| Performer | Donald Brian |
 | Performer | Hal Forde |
-| Performer | Manilla Powers |
-| Performer | Roy Cropper |
-| Performer | Sano Marco |
 | Popoff | Hal Ford |
 | Prince Danilo | Donald Brian |
 | Raoul de St. Brioche | Milton Tully |
@@ -653,7 +542,6 @@ No pre-Broadway engagement recorded.
 | Sonia | Alice MacKenzie |
 | Sonia | Manilla Powers |
 | Zo-Zo; Guest, Servant, Marsovian Dancing Men, Marsovian T | Frances Baviello |
-| Zu-Zu | Dhenise Delehante |
 | Zu-Zu; Guest, Servant, Marsovian Dancing Men, Marsovian T | Dhenise Delehante |
 
 Roles are alphabetical; the source does not preserve billing order.

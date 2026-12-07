@@ -79,37 +79,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble"
-      performer: "Ipsita Paul"
-      person_id: "48347"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "One of the Rome-Tones"
-      performer: "Jason Gillman"
-      person_id: "53123"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "The Charms"
       performer: "Jennifer Frankel"
       person_id: "54524"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Julie Connors"
-      person_id: "61156"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Julio Agustin"
-      person_id: "61312"
       billing: null
       start: null
       end: null
@@ -124,13 +96,6 @@ people:
     - character: "Ensemble"
       performer: "Kenya Unique Massey"
       person_id: "63535"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Minister"
-      performer: "Kirby Ward"
-      person_id: "63914"
       billing: null
       start: null
       end: null
@@ -187,27 +152,6 @@ people:
     - character: "The Charms"
       performer: "Roxane Barlow"
       person_id: "96457"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "One of The Charms"
-      performer: "Sally Mae Dunn"
-      person_id: "97955"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "T+Oliver Reid"
-      person_id: "102823"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Stage Manager"
-      performer: "Timothy J Alex"
-      person_id: "105069"
       billing: null
       start: null
       end: null
@@ -1242,12 +1186,8 @@ No pre-Broadway engagement recorded.
 | A Waitress; Ensemble; One of The Charms | Jennifer Frankel |
 | A Waitress; Ensemble; One of The Charms | Sally Mae Dunn |
 | Alfred J. Morgenthal | Peter Gerety |
-| Ensemble | T+Oliver Reid |
 | Ensemble | Tommar Wilson |
 | Ensemble | Greg Graham |
-| Ensemble | Ipsita Paul |
-| Ensemble | Julie Connors |
-| Ensemble | Julio Agustin |
 | Ensemble | Kenya Unique Massey |
 | Ensemble; Miss Tattersall | Julie Connors |
 | Ensemble; One of The Charms | Roxane Barlow |
@@ -1258,11 +1198,8 @@ No pre-Broadway engagement recorded.
 | Mabel Pritt | Karen Ziemba |
 | Major Bowes | Ron Orbach |
 | Margaret Chalfont | Deborah Leamy |
-| Minister | Kirby Ward |
 | Mr. Chalfont | Philip LeStrange |
 | Mr. Pangborn | Peter Bartlett |
-| One of The Charms | Sally Mae Dunn |
-| One of the Rome-Tones | Jason Gillman |
 | Penny Carroll | Nancy Lemenager |
 | Performer | Tony Yazbeck |
 | Performer | Denis Jones |
@@ -1270,7 +1207,6 @@ No pre-Broadway engagement recorded.
 | Performer | Nili Bassman |
 | Ricardo Romero | David Pittu |
 | Spud | Eugene Fleming |
-| Stage Manager | Timothy J Alex |
 | The Charms | Jennifer Frankel |
 | The Charms | Roxane Barlow |
 | Velma | Deidre Goodwin |

@@ -44,23 +44,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Kansas"
-      performer: "Benjamin Brooks Cohen"
-      person_id: "9379"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Rose"
       performer: "Bernadette Peters"
       person_id: "9560"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "L.A."
-      performer: "Brandon Espinoza"
-      person_id: "12649"
       billing: null
       start: null
       end: null
@@ -79,13 +65,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble"
-      performer: "Chandra Lee Schwartz"
-      person_id: "15805"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Farm Boy"
       performer: "David Burtka"
       person_id: "21576"
@@ -94,29 +73,8 @@ people:
       end: null
       note: null
     - character: "Ensemble"
-      performer: "Dontee Kiehn"
-      person_id: "24509"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Eamon Foley"
-      person_id: "26337"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
       performer: "Gina Lamparella"
       person_id: "40590"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Hollywood Blonde"
-      performer: "Ginifer King"
-      person_id: "40627"
       billing: null
       start: null
       end: null
@@ -142,44 +100,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble"
-      performer: "Jenna Gavigan"
-      person_id: "54416"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Farm Boy"
-      performer: "Joey Dudding"
-      person_id: "56654"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Herbie"
       performer: "John Dossett"
       person_id: "57296"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Newsboy"
-      performer: "Jordan Viscomi"
-      person_id: "59269"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Miss Cratchitt"
-      performer: "Julie Halston"
-      person_id: "61182"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Hollywood Blonde"
-      performer: "Julie Martell"
-      person_id: "61217"
       billing: null
       start: null
       end: null
@@ -198,20 +121,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble"
-      performer: "MacIntyre Dixon"
-      person_id: "71171"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Farm Boy"
-      performer: "Matt Bauer"
-      person_id: "76549"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Rose"
       performer: "Maureen Moore"
       person_id: "77080"
@@ -226,30 +135,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Balloon Girl"
-      performer: "Molly Grant Kallins"
-      person_id: "81537"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Performer"
       performer: "Pamela Remler"
       person_id: "86677"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Cow"
-      performer: "Sarah Jayne Jensen"
-      person_id: "98745"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Stephen Scott Scarpulla"
-      person_id: "101399"
       billing: null
       start: null
       end: null
@@ -261,23 +149,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Bougeron-Cochon"
-      performer: "Tim Federle"
-      person_id: "104943"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Performer"
       performer: "Wally Dunn"
       person_id: "108873"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Pop"
-      performer: "William Parry"
-      person_id: "111294"
       billing: null
       start: null
       end: null
@@ -1789,25 +1663,16 @@ No pre-Broadway engagement recorded.
 | Baby June | Alexandra Stevens |
 | Baby June | Heather Tepe |
 | Baby Louise | Addison Timlin |
-| Balloon Girl | Molly Grant Kallins |
 | Balloon Girl; Ensemble | Molly Grant Kallins |
-| Bougeron-Cochon | Tim Federle |
 | Bougeron-Cochon; Ensemble; Farm Boy | Tim Federle |
 | Chauffeur | Brooks Ashmanskas |
 | Chowsie | Coco |
 | Cigar; Uncle Jocko | Michael McCormick |
 | Clarence (and his classic clarinet); Ensemble; Newsboy | Stephen Scott Scarpulla |
-| Cow | Sarah Jayne Jensen |
 | Cow; Ensemble; Hollywood Blonde | Dontee Kiehn |
 | Cow; Ensemble; Hollywood Blonde | Sarah Jayne Jensen |
 | Electra; Miss Cratchitt | Julie Halston |
-| Ensemble | Stephen Scott Scarpulla |
-| Ensemble | Chandra Lee Schwartz |
-| Ensemble | Dontee Kiehn |
-| Ensemble | Eamon Foley |
 | Ensemble | Gina Lamparella |
-| Ensemble | Jenna Gavigan |
-| Ensemble | MacIntyre Dixon |
 | Ensemble; Farm Boy | Joey Dudding |
 | Ensemble; Farm Boy; Kansas | Benjamin Brooks Cohen |
 | Ensemble; Farm Boy; L.A. | Brandon Espinoza |
@@ -1820,25 +1685,16 @@ No pre-Broadway engagement recorded.
 | Ensemble; Phil; Weber | MacIntyre Dixon |
 | Ensemble; Rene | Cathy Trien |
 | Farm Boy | David Burtka |
-| Farm Boy | Joey Dudding |
-| Farm Boy | Matt Bauer |
 | Herbie | John Dossett |
-| Hollywood Blonde | Ginifer King |
-| Hollywood Blonde | Julie Martell |
 | June | Kate Reinders |
-| Kansas | Benjamin Brooks Cohen |
 | Kringelein; Pop | William Parry |
-| L.A. | Brandon Espinoza |
 | Louise | Tammy Blanchard |
 | Mazeppa | Kate Buddeke |
-| Miss Cratchitt | Julie Halston |
 | Mr. Goldstone; Pastey | Brooks Ashmanskas |
-| Newsboy | Jordan Viscomi |
 | Passenger | Michael McCormick |
 | Performer | Wally Dunn |
 | Performer | Graham Bowen |
 | Performer | Pamela Remler |
-| Pop | William Parry |
 | Rose | Maureen Moore |
 | Rose | Bernadette Peters |
 | Stripper | Cathy Trien |

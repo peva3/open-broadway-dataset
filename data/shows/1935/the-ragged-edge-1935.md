@@ -72,13 +72,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Bill Craigie"
-      performer: "Glen Boles"
-      person_id: "40911"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Dawson Webb"
       performer: "Leo Curley"
       person_id: "66053"
@@ -268,7 +261,6 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Agatha Drake | Clara Palmer |
-| Bill Craigie | Glen Boles |
 | Bill Craigie; Rodney Cole, Jr. | Glen Boles |
 | Dawson Webb | Leo Curley |
 | Dot Whalen | Nancy Dover |

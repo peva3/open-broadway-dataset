@@ -30,20 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Ursula / Malicia"
-      performer: "Adrienne Hurd Sharlein"
-      person_id: "1226"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Delia, the madame"
-      performer: "Dana Moore"
-      person_id: "20806"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Aurora, a child"
       performer: "Danyelle Weaver"
       person_id: "21227"
@@ -51,51 +37,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Diana"
-      performer: "Diana Laurenson"
-      person_id: "23293"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Cristina, the new whore"
-      performer: "Elizabeth Mozer"
-      person_id: "29689"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Performer"
       performer: "Frank Cava"
       person_id: "35291"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Gregorio, brother"
-      performer: "Gregory Mitchell"
-      person_id: "41993"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Antares / Altivo"
-      performer: "John Mineo"
-      person_id: "58173"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Carlos"
-      performer: "Ken Ard"
-      person_id: "63132"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Gregorio, brother"
-      performer: "Luis Perez"
-      person_id: "70137"
       billing: null
       start: null
       end: null
@@ -124,34 +68,6 @@ people:
     - character: "a child"
       performer: "Nicole Leach"
       person_id: "84785"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Felipe"
-      performer: "Philip Jerry"
-      person_id: "89754"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dicha"
-      performer: "René Ceballos"
-      person_id: "92260"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ricardo"
-      performer: "Richard Amaro"
-      person_id: "92469"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Nora / Lascivia"
-      performer: "Tina Paul"
-      person_id: "105142"
       billing: null
       start: null
       end: null
@@ -755,34 +671,22 @@ No pre-Broadway engagement recorded.
 | a child | Nicole Leach |
 | Adriana; Ursula / Malicia | Adrienne Hurd Sharlein |
 | Alberio / Ira | Marc Villa |
-| Antares / Altivo | John Mineo |
 | Antares / Altivo; Juan, brother | John Mineo |
 | Arturo / Charon / Perez; Ricardo | Richard Amaro |
 | Aurora, a child | Danyelle Weaver |
-| Carlos | Ken Ard |
 | Carlos; Pluton | Ken Ard |
 | Cleo / Envidia; Diana | Diana Laurenson |
-| Cristina, the new whore | Elizabeth Mozer |
 | Cristina, the new whore; Nora / Lascivia | Tina Paul |
 | Cristina, the new whore; Nora / Lascivia | Elizabeth Mozer |
-| Delia, the madame | Dana Moore |
 | Delia, the madame; Mira / Codicia | Dana Moore |
-| Diana | Diana Laurenson |
-| Dicha | René Ceballos |
 | Dicha; Offstage Vocals; Renata | René Ceballos |
-| Felipe | Philip Jerry |
 | Felipe; Leon / Mentira | Philip Jerry |
-| Gregorio, brother | Gregory Mitchell |
-| Gregorio, brother | Luis Perez |
 | Gregorio, brother; Orfeo | Gregory Mitchell |
 | Gregorio, brother; Orfeo | Luis Perez |
 | Lyrae / LaGula | Malinda Shaffer |
 | Lyrae / LaGula; Maria | Malinda Farrington |
-| Nora / Lascivia | Tina Paul |
 | Performer | Frank Cava |
 | Performer | Mamie Duncan Gibbs |
-| Ricardo | Richard Amaro |
-| Ursula / Malicia | Adrienne Hurd Sharlein |
 
 Roles are alphabetical; the source does not preserve billing order.
 

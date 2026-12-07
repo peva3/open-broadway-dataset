@@ -44,23 +44,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Performer"
-      performer: "Christopher Sieber"
-      person_id: "18151"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Harlequin"
       performer: "Daniel Jenkins"
       person_id: "20959"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "F Murray Abraham"
-      person_id: "33241"
       billing: null
       start: null
       end: null
@@ -89,13 +75,6 @@ people:
     - character: "Harlequin"
       performer: "Roger Bart"
       person_id: "95350"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Susan Egan"
-      person_id: "102079"
       billing: null
       start: null
       end: null
@@ -945,10 +924,7 @@ No pre-Broadway engagement recorded.
 | Harlequin | Roger Bart |
 | Hermocrates | F Murray Abraham |
 | Hesione | Betty Buckley |
-| Performer | Christopher Sieber |
-| Performer | F Murray Abraham |
 | Princess Léonide | Susan Egan |
-| Unnamed role | Susan Egan |
 | Unnamed role | Alix Korey |
 | Unnamed role | Michele Pawk |
 

@@ -51,13 +51,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble"
-      performer: "Felicia Finley"
-      person_id: "33581"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Snickers"
       performer: "Gordon Joseph Weiss"
       person_id: "41302"
@@ -86,13 +79,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Frenchie"
-      performer: "Katy Grenfell"
-      person_id: "62794"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Fleetwood"
       performer: "Kevin Ramsey"
       person_id: "63703"
@@ -114,37 +100,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble"
-      performer: "Lynn Sterling"
-      person_id: "70475"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Street Evangelist"
-      performer: "Mark Anthony Taylor"
-      person_id: "74566"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Monte Hustler"
-      performer: "Mark Bove"
-      person_id: "74589"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Jojo"
       performer: "Michael Brian Dunn"
       person_id: "78491"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Michael Gregory Gong"
-      person_id: "78730"
       billing: null
       start: null
       end: null
@@ -163,30 +121,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Enrique"
-      performer: "Rudy Roberson"
-      person_id: "96824"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Jojo"
       performer: "Sam Harris"
       person_id: "98102"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Sharon Wilkins"
-      person_id: "99559"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Stephanie Michels"
-      person_id: "101156"
       billing: null
       start: null
       end: null
@@ -1887,22 +1824,15 @@ No pre-Broadway engagement recorded.
 | Carmen; Ensemble | Lynn Sterling |
 | Chichi; Ensemble | Sharon Wilkins |
 | Doll House Dancer; Ensemble | Stephanie Michels |
-| Enrique | Rudy Roberson |
 | Enrique; Ensemble; Silky; Street Evangelist | Rudy Roberson |
-| Ensemble | Stephanie Michels |
 | Ensemble | Chris Ghelfi |
-| Ensemble | Felicia Finley |
 | Ensemble | Judine Richard |
 | Ensemble | Judine Richárd |
-| Ensemble | Lynn Sterling |
-| Ensemble | Michael Gregory Gong |
-| Ensemble | Sharon Wilkins |
 | Ensemble; Frenchie | Katy Grenfell |
 | Ensemble; Monte Hustler; Oddjob; Shoeshine | Michael Gregory Gong |
 | Ensemble; Monte Hustler; Shatellia; Slick; Street Evangelist | Mark Anthony Taylor |
 | Ensemble; Tracy | Judine Hawkins Richárd |
 | Fleetwood | Kevin Ramsey |
-| Frenchie | Katy Grenfell |
 | Jojo | Michael Brian Dunn |
 | Jojo | Sam Harris |
 | Lacy | Vernel Bagneris |
@@ -1910,13 +1840,11 @@ No pre-Broadway engagement recorded.
 | Mary | Bellamy Young |
 | Memphis | Chuck Cooper |
 | Memphis | James Stovall |
-| Monte Hustler | Mark Bove |
 | Performer | Tracy Nicole Chapman |
 | Queen | Kimberly Hawthorne |
 | Queen | Pamela Isaacs |
 | Snickers | Gordon Joseph Weiss |
 | Sonja | Lillias White |
-| Street Evangelist | Mark Anthony Taylor |
 | Unnamed role | Brian Lane Green |
 | Unnamed role | James Stovall |
 | Unnamed role | Michael Brian |

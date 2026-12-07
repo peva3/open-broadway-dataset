@@ -51,20 +51,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Transylvania Quartet"
-      performer: "Brian Shepard"
-      person_id: "12951"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Basha"
-      performer: "Christina Marie Norrup"
-      person_id: "17868"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Igor"
       performer: "Christopher Fitzgerald"
       person_id: "18069"
@@ -86,34 +72,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble"
-      performer: "Eric Jackson"
-      person_id: "31171"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Inspector Kemp"
-      performer: "Fred Applegate"
-      person_id: "36288"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Masha"
-      performer: "Heather Ayers"
-      person_id: "44846"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Mr. Hilltop"
-      performer: "Jack Doyle"
-      person_id: "50206"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Performer"
       performer: "James Gray"
       person_id: "51578"
@@ -128,30 +86,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble"
-      performer: "Jim Borstelmann"
-      person_id: "55444"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Frederick Frankenstein"
       performer: "Jon Patrick Walker"
       person_id: "59054"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Equine"
-      performer: "Justin Patterson"
-      person_id: "61589"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Kevin Ligon"
-      person_id: "63663"
       billing: null
       start: null
       end: null
@@ -163,30 +100,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble"
-      performer: "Linda Mugleston"
-      person_id: "67801"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "The Count"
-      performer: "Matthew Labanca"
-      person_id: "76721"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Elizabeth"
       performer: "Megan Mullally"
       person_id: "77967"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Transylvania Quartet"
-      performer: "Paul Castree"
-      person_id: "87505"
       billing: null
       start: null
       end: null
@@ -2014,17 +1930,12 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| Basha | Christina Marie Norrup |
 | Basha; Ensemble | Christina Marie Norrup |
 | Bob; Ensemble; Herald; Transylvania Quartet | Paul Castree |
 | Dr. Frederick Frankenstein | Roger Bart |
 | Elizabeth | Megan Mullally |
-| Ensemble | Eric Jackson |
 | Ensemble | Amy Heggins |
 | Ensemble | Jennifer Lee Crowl |
-| Ensemble | Jim Borstelmann |
-| Ensemble | Kevin Ligon |
-| Ensemble | Linda Mugleston |
 | Ensemble | Barrett Martin |
 | Ensemble | Renée Feder |
 | Ensemble | Sarrah Strimel |
@@ -2037,23 +1948,16 @@ No pre-Broadway engagement recorded.
 | Ensemble; Mr. Hilltop; Transylvania Quartet | Jack Doyle |
 | Ensemble; Tasha | Linda Mugleston |
 | Ensemble; Telegraph Boy; Transylvania Quartet | Brian Shepard |
-| Equine | Justin Patterson |
 | Frau Blucher | Andrea Martin |
 | Frederick Frankenstein | Jon Patrick Walker |
 | Hermit; Inspector Kemp | Fred Applegate |
 | Igor | Christopher Fitzgerald |
 | Inga | Sutton Foster |
-| Inspector Kemp | Fred Applegate |
-| Masha | Heather Ayers |
-| Mr. Hilltop | Jack Doyle |
 | Performer | Courtney Young |
 | Performer | Craig Waletzko |
 | Performer | James Gray |
 | Performer | Kristin Marie Johnson |
-| The Count | Matthew Labanca |
 | The Monster | Shuler Hensley |
-| Transylvania Quartet | Brian Shepard |
-| Transylvania Quartet | Paul Castree |
 | Unnamed role | Beth Leavel |
 | Unnamed role | Cory English |
 | Unnamed role | Kelly Sullivan |

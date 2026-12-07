@@ -31,37 +31,9 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Ensemble/Other Roles"
-      performer: "Anne Allgood"
-      person_id: "5770"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "All the Neighbors and All the Neighbors' Neighbors"
-      performer: "Bill Badolato"
-      person_id: "11029"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Giuseppe"
       performer: "Bill Nabel"
       person_id: "11220"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Bob Freschi"
-      person_id: "11993"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Buddy Crutchfield"
-      person_id: "13414"
       billing: null
       start: null
       end: null
@@ -80,44 +52,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "All the Neighbors and All the Neighbors' Neighbors"
-      performer: "Ed Romanoff"
-      person_id: "26625"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Gail Pennington"
-      person_id: "37532"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Tony"
       performer: "Jack Dabdoub"
       person_id: "50175"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Jane Smulyan"
-      person_id: "52760"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "John Aller"
-      person_id: "56764"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "All the Neighbors and All the Neighbors' Neighbors"
-      performer: "John Soroka"
-      person_id: "58577"
       billing: null
       start: null
       end: null
@@ -143,13 +80,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Laura Streets"
-      person_id: "65022"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Cleo"
       performer: "Liz Larsen"
       person_id: "68132"
@@ -160,34 +90,6 @@ people:
     - character: "Pasquale"
       performer: "Mark Lotito"
       person_id: "74713"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Mary Helen Fisher"
-      person_id: "75860"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Melanie Vaughan"
-      person_id: "78051"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Molly Brown"
-      person_id: "81522"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Ramon Galindo"
-      person_id: "91245"
       billing: null
       start: null
       end: null
@@ -216,27 +118,6 @@ people:
     - character: "Tony"
       performer: "Spiro Malas"
       person_id: "100702"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "T Doyle Leverett"
-      person_id: "102768"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "The Postman"
-      performer: "Tad Ingram"
-      person_id: "102922"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Thomas Titone"
-      person_id: "104774"
       billing: null
       start: null
       end: null
@@ -1180,13 +1061,10 @@ No pre-Broadway engagement recorded.
 | Al; All the Neighbors and All the Neighbors' Neighbors | Ed Romanoff |
 | All the Neighbors and All the Neighbors' Neighbors | T Doyle Leverett |
 | All the Neighbors and All the Neighbors' Neighbors | Thomas Titone |
-| All the Neighbors and All the Neighbors' Neighbors | Bill Badolato |
-| All the Neighbors and All the Neighbors' Neighbors | Ed Romanoff |
 | All the Neighbors and All the Neighbors' Neighbors | Gail Pennington |
 | All the Neighbors and All the Neighbors' Neighbors | Jane Smulyan |
 | All the Neighbors and All the Neighbors' Neighbors | John Aller |
 | All the Neighbors and All the Neighbors' Neighbors | Anne Allgood |
-| All the Neighbors and All the Neighbors' Neighbors | John Soroka |
 | All the Neighbors and All the Neighbors' Neighbors | Ken Nagy |
 | All the Neighbors and All the Neighbors' Neighbors | Kyle Craig |
 | All the Neighbors and All the Neighbors' Neighbors | Laura Streets |
@@ -1199,19 +1077,6 @@ No pre-Broadway engagement recorded.
 | All the Neighbors and All the Neighbors' Neighbors; Max; The Priest | Bill Badolato |
 | Ciccio | Buddy Crutchfield |
 | Cleo | Liz Larsen |
-| Ensemble/Other Roles | T Doyle Leverett |
-| Ensemble/Other Roles | Thomas Titone |
-| Ensemble/Other Roles | Bob Freschi |
-| Ensemble/Other Roles | Buddy Crutchfield |
-| Ensemble/Other Roles | Gail Pennington |
-| Ensemble/Other Roles | Jane Smulyan |
-| Ensemble/Other Roles | John Aller |
-| Ensemble/Other Roles | Anne Allgood |
-| Ensemble/Other Roles | Laura Streets |
-| Ensemble/Other Roles | Mary Helen Fisher |
-| Ensemble/Other Roles | Melanie Vaughan |
-| Ensemble/Other Roles | Molly Brown |
-| Ensemble/Other Roles | Ramon Galindo |
 | Giuseppe | Bill Nabel |
 | Herman | Scott Waara |
 | Joe | Charles Pistone |
@@ -1221,7 +1086,6 @@ No pre-Broadway engagement recorded.
 | Performer | Robert Ashford |
 | Rosabella | Sophie Hayden |
 | The Cashier; The Doctor; The Postman | Tad Ingram |
-| The Postman | Tad Ingram |
 | Tony | Spiro Malas |
 | Tony | Jack Dabdoub |
 

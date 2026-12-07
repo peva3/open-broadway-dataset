@@ -30,34 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Performer"
-      performer: "Betsy von Furstenberg"
-      person_id: "10407"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Bill Bixby"
-      person_id: "11044"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Joyce Bulifant"
-      person_id: "60490"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Marsha Hunt"
-      person_id: "74946"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ralph Keppleman"
       performer: "Jed Allan"
       person_id: "54120"
@@ -276,10 +248,6 @@ No pre-Broadway engagement recorded.
 | Amy Rodgers | Joyce Bulifant |
 | Charlie Rodgers | Bill Bixby |
 | Meg Tynan | Marsha Hunt |
-| Performer | Betsy von Furstenberg |
-| Performer | Bill Bixby |
-| Performer | Joyce Bulifant |
-| Performer | Marsha Hunt |
 | Ralph Keppleman | Jed Allan |
 | Sylvia Greer | Betsy von Furstenberg |
 

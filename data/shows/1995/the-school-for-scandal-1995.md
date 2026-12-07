@@ -100,13 +100,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Sneerwell Servant"
-      performer: "Kevin Shinick"
-      person_id: "63716"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Lady Teazle's Maid"
       performer: "Leslie Geraci"
       person_id: "66689"
@@ -152,13 +145,6 @@ people:
     - character: "Servant"
       performer: "Mony Damevsky"
       person_id: "81765"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Snake"
-      performer: "Norman Snow"
-      person_id: "85496"
       billing: null
       start: null
       end: null
@@ -655,8 +641,6 @@ No pre-Broadway engagement recorded.
 | Sir Oliver Surface | Ted Sorel |
 | Sir Oliver Surface | Theodore Sorel |
 | Sir Peter Teazle | Tony Randall |
-| Snake | Norman Snow |
-| Sneerwell Servant | Kevin Shinick |
 | Trip | Richard Topol |
 
 Roles are alphabetical; the source does not preserve billing order.

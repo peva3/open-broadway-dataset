@@ -51,27 +51,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Performer"
-      performer: "Betty Worth"
-      person_id: "10870"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Betzi Beaton"
-      person_id: "10885"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Model's Guild Girl"
-      performer: "Bobbie Miller"
-      person_id: "12219"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "\"A Sidewalk in Paris\" Singer"
       performer: "Brice Hutchins"
       person_id: "12981"
@@ -79,72 +58,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "4th Son"
-      performer: "Buddy Ebsen"
-      person_id: "13419"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Performer"
       performer: "Camilla Masters"
       person_id: "14069"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Carlotta Mann"
-      person_id: "14552"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Caroline Ryan"
-      person_id: "14959"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Charlotte Mann"
-      person_id: "17346"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Cherry Preisser"
-      person_id: "17486"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Clark Leston"
-      person_id: "18721"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Dinty Moore"
-      person_id: "23621"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "\"The Last Round-Up\" Singer"
-      performer: "Don Ross"
-      person_id: "24092"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "The \"Follies\" Girl"
-      performer: "Dorothy Buckley"
-      person_id: "24904"
       billing: null
       start: null
       end: null
@@ -164,29 +80,8 @@ people:
       end: null
       note: null
     - character: "Performer"
-      performer: "Edith Roark"
-      person_id: "27175"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
       performer: "Edwina Steele"
       person_id: "28622"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "The \"Follies\" Girl"
-      performer: "Ethel Thorsen"
-      person_id: "32212"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "\"The Last Round-Up\" Singer"
-      performer: "Eugene Howard"
-      person_id: "32365"
       billing: null
       start: null
       end: null
@@ -194,13 +89,6 @@ people:
     - character: "Performer"
       performer: "Eva Desca"
       person_id: "32593"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Eve Arden"
-      person_id: "32752"
       billing: null
       start: null
       end: null
@@ -222,20 +110,6 @@ people:
     - character: "Performer"
       performer: "Evelyn Nielson"
       person_id: "32968"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "The Groom"
-      performer: "Everett Marshall"
-      person_id: "33069"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "\"Sarah, The Sunshine Girl\" Singer"
-      performer: "Fanny Brice"
-      person_id: "33431"
       billing: null
       start: null
       end: null
@@ -331,23 +205,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Performer"
-      performer: "Helene Frederic"
-      person_id: "45788"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Gentleman"
       performer: "Herman Belmonte"
       person_id: "46775"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "\"That's Where We Come In\" Singer"
-      performer: "Hope Dare"
-      person_id: "47232"
       billing: null
       start: null
       end: null
@@ -366,37 +226,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "The Traffic Cop"
-      performer: "Jack Coogan"
-      person_id: "50157"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Jack Ross"
-      person_id: "50618"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Performer"
       performer: "Jacques Cartier"
       person_id: "51006"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "James Kitson"
-      person_id: "51758"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "\"Green Eyes\" Singer"
-      performer: "Jane Froman"
-      person_id: "52575"
       billing: null
       start: null
       end: null
@@ -450,58 +282,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "1st Son"
-      performer: "John Adair"
-      person_id: "56736"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "A Politician"
-      performer: "Joseph Carey"
-      person_id: "59472"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "\"That's Where We Come In\" Singer"
-      performer: "Judith Barron"
-      person_id: "60670"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Dancer"
       performer: "Julia Gorman"
       person_id: "60957"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "\"Fifth Avenue\" Dancer"
-      performer: "Julie Jenner"
-      person_id: "61198"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "A Stenographer"
-      performer: "June Preisser"
-      person_id: "61489"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Standard Bearer"
-      performer: "Leon Barte"
-      person_id: "66172"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Model's Guild Girl"
-      performer: "Leone Sousa"
-      person_id: "66489"
       billing: null
       start: null
       end: null
@@ -516,20 +299,6 @@ people:
     - character: "Dancer"
       performer: "Lonita Foster"
       person_id: "68479"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Harriet Hubbard Ayer"
-      performer: "Loretta Dennison"
-      person_id: "68582"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Louene Ambrosius"
-      person_id: "68962"
       billing: null
       start: null
       end: null
@@ -558,20 +327,6 @@ people:
     - character: "Performer"
       performer: "Maria Steele"
       person_id: "73154"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "\"That's Where We Come In\" Singer"
-      performer: "Marie Stevens"
-      person_id: "73707"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "\"That's Where We Come In\" Singer"
-      performer: "Marion Santre"
-      person_id: "74194"
       billing: null
       start: null
       end: null
@@ -632,23 +387,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Performer"
-      performer: "Oliver Wakefield"
-      person_id: "86001"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Dancer"
       performer: "Pam McAvoy"
       person_id: "86600"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "A Little Woman"
-      performer: "Patricia Bowman"
-      person_id: "86931"
       billing: null
       start: null
       end: null
@@ -688,13 +429,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "A Dowager"
-      performer: "Ruth Reiter"
-      person_id: "97375"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Performer"
       performer: "Ruth Saks"
       person_id: "97399"
@@ -730,13 +464,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "The Beaux"
-      performer: "The Vikings"
-      person_id: "103948"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Performer"
       performer: "Thora Roberts"
       person_id: "104843"
@@ -751,37 +478,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Father"
-      performer: "Victor Morley"
-      person_id: "107212"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "\"Fifth Avenue\" Dancer"
-      performer: "Vilma Ebsen"
-      person_id: "107364"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Dancer"
       performer: "Virginia Allen"
       person_id: "107778"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "\"I Like The Likes Of You\" Singer"
-      performer: "Vivian Janis"
-      person_id: "108166"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Rubinoff"
-      performer: "Willie Howard"
-      person_id: "111763"
       billing: null
       start: null
       end: null
@@ -1534,24 +1233,15 @@ No pre-Broadway engagement recorded.
 | "A Sidewalk in Paris" Singer; "That's Where We Come In" Singer; A Little Woman; An Entertainer | Judith Barron |
 | "Before the Black Cire Curtain" Performer; "That's Where We Come In" Singer; The Chaperone | Betzi Beaton |
 | "Countess Dubinsky" Singer; "Sarah, The Sunshine Girl" Singer; "Soul Saving Sadie" Singer; Annie; Baby Snooks; Julia | Fanny Brice |
-| "Fifth Avenue" Dancer | Vilma Ebsen |
-| "Fifth Avenue" Dancer | Julie Jenner |
 | "Fifth Avenue" Dancer; "I Like The Likes Of You" Dancer; "The Maxixe" Dancer; "This Is Not A Song" Dancer | Vilma Ebsen |
 | "Fifth Avenue" Dancer; "I Like The Likes Of You" Dancer; "The Maxixe" Dancer; "This Is Not A Song" Dancer; 4th Son; Constable | Buddy Ebsen |
 | "Fifth Avenue" Dancer; Dancer | Julie Jenner |
 | "Finale" Ballet; "Water Under The Bridge" Dancer; A Little Woman; The Debutante | Patricia Bowman |
-| "Green Eyes" Singer | Jane Froman |
 | "Green Eyes" Singer; "Moon About Town" Singer; "Suddenly" Singer; A Little Woman; The Bride | Jane Froman |
-| "I Like The Likes Of You" Singer | Vivian Janis |
 | "I Like The Likes Of You" Singer; "This Is Not A Song" Singer; Rosie | Vivian Janis |
-| "Sarah, The Sunshine Girl" Singer | Fanny Brice |
 | "Soul Saving Sadie" Singer | Fannie Brice |
 | "Suddenly" Singer; "To The Beat Of The Heart" Singer; "Wagon Wheels" Singer; "Water Under The Bridge" Singer; The Groom | Everett Marshall |
 | "That's Where We Come In" Singer | Carlotta Mann |
-| "That's Where We Come In" Singer | Hope Dare |
-| "That's Where We Come In" Singer | Judith Barron |
-| "That's Where We Come In" Singer | Marie Stevens |
-| "That's Where We Come In" Singer | Marion Santre |
 | "That's Where We Come In" Singer; Elizabeth Arden; The "Follies" Girl | Marion Santre |
 | "That's Where We Come In" Singer; Model's Guild Girl | Bobbie Miller |
 | "That's Where We Come In" Singer; Model's Guild Girl | Caroline Ryan |
@@ -1561,32 +1251,24 @@ No pre-Broadway engagement recorded.
 | "That's Where We Come In" Singer; Saks, Fifth Avenue; The "Follies" Girl | Marie Stevens |
 | "That's Where We Come In" Singer; The "Follies" Girl | Hope Dare |
 | "That's Where We Come In" Singer; The "Follies" Girl; "That's Where We Come In" Singer | Ethel Thorsen |
-| "The Last Round-Up" Singer | Don Ross |
-| "The Last Round-Up" Singer | Eugene Howard |
 | "The Last Round-Up" Singer; 2nd Son; A Bridge Player | James Kitson |
 | "The Last Round-Up" Singer; A Suitor | Don Ross |
 | "The Last Round-Up" Singer; Gonzales Machado; Manager; Moe; Rubinoff; Soloist; The Mayor | Willie Howard |
 | "The Last Round-Up" Singer; Revolutionist; Soloist; The Secretary | Eugene Howard |
 | "This Is Not A Song" Speciality; A Stenographer | Cherry Preisser |
 | "This Is Not A Song" Speciality; A Stenographer | June Preisser |
-| 1st Son | John Adair |
 | 1st Son; A Gentleman; President's Courier | John Adair |
-| 4th Son | Buddy Ebsen |
 | A Bridge Player | Gladine Sweetser |
 | A Bridge Player; A Military Man; Father; Meyer Lonsdale | Victor Morley |
 | A Bridge Player; Mother; Night Club Hostess; Phoebe Colt; The Wife | Eve Arden |
 | A Bridge Player; Natasha | Betty Worth |
 | A Bridge Player; The "Follies" Girl | Edith Roark |
 | A Dowager | Florence Malley |
-| A Dowager | Ruth Reiter |
 | A Dowager; The "Follies" Girl | Dorothy Buckley |
 | A Guest; A Dowager; The "Follies" Girl | Ruth Reiter |
 | A Lady; Another Guest; Harriet Hubbard Ayer | Loretta Dennison |
-| A Little Woman | Patricia Bowman |
 | A Little Woman | Ruth Kane |
-| A Politician | Joseph Carey |
 | A Politician; Gentleman | Joseph Carey |
-| A Stenographer | June Preisser |
 | Dancer | Thora Roberts |
 | Dancer | Virginia Allen |
 | Dancer | Dorothy Daly |
@@ -1620,7 +1302,6 @@ No pre-Broadway engagement recorded.
 | Dancer | Pam McAvoy |
 | Dancer | Pearl Harris |
 | Dancer | Peggy Ann |
-| Father | Victor Morley |
 | Gentleman | Sid Salzer |
 | Gentleman | Al Bloom |
 | Gentleman | Clark Leston |
@@ -1630,29 +1311,16 @@ No pre-Broadway engagement recorded.
 | Gentleman | Herman Belmonte |
 | Gentleman | Jack Ross |
 | Gentleman; The Traffic Cop | Jack Coogan |
-| Harriet Hubbard Ayer | Loretta Dennison |
-| Model's Guild Girl | Bobbie Miller |
 | Model's Guild Girl | Charlotte Mann |
-| Model's Guild Girl | Leone Sousa |
 | Performer | Sunya Shurman |
 | Performer | Susanne Remos |
 | Performer | Thora Roberts |
 | Performer | Vicki Michak |
-| Performer | Betty Worth |
-| Performer | Betzi Beaton |
 | Performer | Adlynn Swan |
 | Performer | Camilla Masters |
-| Performer | Carlotta Mann |
-| Performer | Caroline Ryan |
-| Performer | Charlotte Mann |
-| Performer | Cherry Preisser |
-| Performer | Clark Leston |
-| Performer | Dinty Moore |
 | Performer | Dorothy MacKinnon |
-| Performer | Edith Roark |
 | Performer | Edwina Steele |
 | Performer | Eva Desca |
-| Performer | Eve Arden |
 | Performer | Evelyn Laurie |
 | Performer | Evelyn Nichols |
 | Performer | Evelyn Nielson |
@@ -1661,18 +1329,14 @@ No pre-Broadway engagement recorded.
 | Performer | Gladyse Keating |
 | Performer | Gloria Cook |
 | Performer | Hazel Boffinger |
-| Performer | Helene Frederic |
 | Performer | Ina Ray |
-| Performer | Jack Ross |
 | Performer | Jacques Cartier |
-| Performer | James Kitson |
 | Performer | Jane Moxin |
 | Performer | Jean Carson |
 | Performer | Jean Stuart |
 | Performer | "i" Anna Bell |
 | Performer | Joanne Connon |
 | Performer | Lillian Mann |
-| Performer | Louene Ambrosius |
 | Performer | Lucile Stuart |
 | Performer | Marguerite White |
 | Performer | Maria Steele |
@@ -1681,7 +1345,6 @@ No pre-Broadway engagement recorded.
 | Performer | Mary Bolles |
 | Performer | Maxine Darrell |
 | Performer | Naomi Leaf |
-| Performer | Oliver Wakefield |
 | Performer | Pearl Harris |
 | Performer | Robert Cummings |
 | Performer | Rose Lipton |
@@ -1689,16 +1352,9 @@ No pre-Broadway engagement recorded.
 | Performer | Sara Mazo |
 | Performer | Anna Bell |
 | Rennie | Oliver Wakefield |
-| Rubinoff | Willie Howard |
-| Standard Bearer | Leon Barte |
 | Standard Bearer; The Man About Town; The Painter | Leon Barte |
-| The "Follies" Girl | Dorothy Buckley |
-| The "Follies" Girl | Ethel Thorsen |
 | The "Follies" Girl | Florence Mallee |
-| The Beaux | The Vikings |
 | The Beaux; Ushers | The Vikings |
-| The Groom | Everett Marshall |
-| The Traffic Cop | Jack Coogan |
 
 Roles are alphabetical; the source does not preserve billing order.
 

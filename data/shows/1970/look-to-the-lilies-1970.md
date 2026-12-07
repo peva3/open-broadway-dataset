@@ -30,76 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Performer"
-      performer: "Al Freeman Jr."
-      person_id: "1579"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Carmen Alvarez"
-      person_id: "14601"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Gary Gendell"
-      person_id: "37700"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Maggie Task"
-      person_id: "71653"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Maggie Worth"
-      person_id: "71660"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Maria Di Dia"
-      person_id: "73078"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Marian Haraldson"
-      person_id: "73208"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Patti Karr"
-      person_id: "87352"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Shirley Booth"
-      person_id: "99891"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Taina Elg"
-      person_id: "102938"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Rosita"
       performer: "Carmen Alvarez"
       person_id: "14601"
@@ -683,16 +613,6 @@ No pre-Broadway engagement recorded.
 | Mexican Wife | Tina Faye |
 | Mother Maria | Shirley Booth |
 | Msgr. O'Hara; 1st Policeman | Richard Graham |
-| Performer | Taina Elg |
-| Performer | Carmen Alvarez |
-| Performer | Al Freeman Jr. |
-| Performer | Gary Gendell |
-| Performer | Maggie Task |
-| Performer | Maggie Worth |
-| Performer | Maria Di Dia |
-| Performer | Marian Haraldson |
-| Performer | Patti Karr |
-| Performer | Shirley Booth |
 | Ranch Hand | Steven Ross |
 | Rosita | Carmen Alvarez |
 | Senora Chavales; Jewelry Vendor | Maggie Worth |

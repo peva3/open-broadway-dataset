@@ -51,13 +51,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Tailor"
-      performer: "Jim Broaddus"
-      person_id: "55447"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Second Policeman"
       performer: "John Shuman"
       person_id: "58556"
@@ -334,7 +327,6 @@ No pre-Broadway engagement recorded.
 | Moricet | Louis Jourdan |
 | Police Inspector | Ian Trigger |
 | Second Policeman | John Shuman |
-| Tailor | Jim Broaddus |
 
 Roles are alphabetical; the source does not preserve billing order.
 

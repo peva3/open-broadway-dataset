@@ -38,20 +38,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Apostle/Disciple"
-      performer: "Alexander Selma"
-      person_id: "2699"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Apostle/Disciple"
-      performer: "Andrew Wright"
-      person_id: "4823"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Apostle"
       performer: "Anthony Manough"
       person_id: "6210"
@@ -80,27 +66,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Apostle/Disciple"
-      performer: "David St Louis"
-      person_id: "22306"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Soul Girl"
-      performer: "Deidre Goodwin"
-      person_id: "22795"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Priest"
-      performer: "Devin Richards"
-      person_id: "23204"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Apostle"
       performer: "Eric Millegan"
       person_id: "31211"
@@ -122,13 +87,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Guard"
-      performer: "Hank Campbell"
-      person_id: "43045"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Disciple"
       performer: "J Todd Howell"
       person_id: "49791"
@@ -143,13 +101,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Apostle/Disciple"
-      performer: "Joseph Melendez"
-      person_id: "59849"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Performer"
       performer: "Keenah Reid"
       person_id: "62939"
@@ -160,13 +111,6 @@ people:
     - character: "Pontius Pilate"
       performer: "Kevin Gray"
       person_id: "63640"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Disciple"
-      performer: "Lana Gordon"
-      person_id: "64545"
       billing: null
       start: null
       end: null
@@ -195,13 +139,6 @@ people:
     - character: "Mary Magdalene"
       performer: "Maya Days"
       person_id: "77828"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Disciple"
-      performer: "Merle Dandridge"
-      person_id: "78260"
       billing: null
       start: null
       end: null
@@ -251,13 +188,6 @@ people:
     - character: "Disciple"
       performer: "Somer Lee Graham"
       person_id: "100509"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Guard"
-      performer: "Timothy Warmen"
-      person_id: "105114"
       billing: null
       start: null
       end: null
@@ -1255,23 +1185,15 @@ No pre-Broadway engagement recorded.
 | Apostle | Manoel Felciano |
 | Apostle | Michael Seelbach |
 | Apostle | D'Monroe |
-| Apostle/Disciple | David St Louis |
-| Apostle/Disciple | Alexander Selma |
-| Apostle/Disciple | Andrew Wright |
-| Apostle/Disciple | Joseph Melendez |
 | Caiaphas | Frederick B Owens |
 | Disciple | Somer Lee Graham |
 | Disciple | Christian Borle |
 | Disciple | Daniel C Levine |
 | Disciple | Andrew Wright |
 | Disciple | J Todd Howell |
-| Disciple | Lana Gordon |
 | Disciple | Lisa Brescia |
 | Disciple | Max von Essen |
-| Disciple | Merle Dandridge |
 | Disciple | Shayna Steele |
-| Guard | Timothy Warmen |
-| Guard | Hank Campbell |
 | Guard; Priest | Timothy Warmen |
 | Guard; Priest | Devin Richards |
 | Guard; Priest | Hank Campbell |
@@ -1284,9 +1206,7 @@ No pre-Broadway engagement recorded.
 | Performer | Bernard Dotson |
 | Peter | Rodney Hicks |
 | Pontius Pilate | Kevin Gray |
-| Priest | Devin Richards |
 | Simon Zealotes | Michael K Lee |
-| Soul Girl | Deidre Goodwin |
 | Soul Girl; Disciple | Deidre Goodwin |
 | Soul Girl; Disciple | Lana Gordon |
 | Soul Girl; Disciple | Merle Dandridge |

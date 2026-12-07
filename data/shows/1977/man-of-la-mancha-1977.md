@@ -37,13 +37,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "The Horse"
-      performer: "Ben Vargas"
-      person_id: "9325"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "The Innkeeper"
       performer: "Bob Wright"
       person_id: "12184"
@@ -61,13 +54,6 @@ people:
     - character: "Pedro"
       performer: "Chev Rodgers"
       person_id: "17578"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Fernando"
-      performer: "David Wasson"
-      person_id: "22405"
       billing: null
       start: null
       end: null
@@ -166,13 +152,6 @@ people:
     - character: "The Padre"
       performer: "Taylor Reed"
       person_id: "103142"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "The Barber"
-      performer: "Ted Forlow"
-      person_id: "103205"
       billing: null
       start: null
       end: null
@@ -563,7 +542,6 @@ No pre-Broadway engagement recorded.
 | Dr. Carrasco | Ian Sullivan |
 | Fermina | Kay Vance |
 | Fermina; Moorish Dancer | Joan Susswein Barber |
-| Fernando | David Wasson |
 | Fernando; Guard | David Wasson |
 | Guard | Michael St Paul |
 | Jorge | Edmond Varrato |
@@ -576,9 +554,7 @@ No pre-Broadway engagement recorded.
 | Pedro | Shev Rodgers |
 | Sancho Panza | Tony Martinez |
 | Tenorio; The Horse | Ben Vargas |
-| The Barber | Ted Forlow |
 | The Barber; Anselmo | Ted Forlow |
-| The Horse | Ben Vargas |
 | The Housekeeper | Margret Coleman |
 | The Innkeeper | Bob Wright |
 | The Innkeeper | "ii" Bob Wright |

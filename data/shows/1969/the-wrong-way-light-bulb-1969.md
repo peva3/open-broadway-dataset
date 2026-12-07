@@ -38,36 +38,8 @@ people:
       end: null
       note: null
     - character: "Performer"
-      performer: "Barnard Hughes"
-      person_id: "8451"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Claudia McNeil"
-      person_id: "18851"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
       performer: "Daniel Keyes"
       person_id: "20967"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Donnie Melvin"
-      person_id: "24496"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "George Guidall"
-      person_id: "38825"
       billing: null
       start: null
       end: null
@@ -80,27 +52,6 @@ people:
       end: null
       note: null
     - character: "Performer"
-      performer: "James Patterson"
-      person_id: "52018"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "John McCurry"
-      person_id: "58106"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Lawrence Cook"
-      person_id: "65273"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
       performer: "Lloyd Hollar"
       person_id: "68236"
       billing: null
@@ -108,36 +59,8 @@ people:
       end: null
       note: null
     - character: "Performer"
-      performer: "Mildred Clinton"
-      person_id: "79728"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Miriam Colon"
-      person_id: "80382"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Nancy R Pollock"
-      person_id: "83572"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
       performer: "Ralph Stanley"
       person_id: "91189"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Sammy Smith"
-      person_id: "98286"
       billing: null
       start: null
       end: null
@@ -453,22 +376,11 @@ No pre-Broadway engagement recorded.
 | Miss Sullivan | Mildred Clinton |
 | Mrs. Devereaux | Claudia McNeil |
 | Mrs. Rosen | Nancy R Pollock |
-| Performer | Claudia McNeil |
 | Performer | Daniel Keyes |
-| Performer | Donnie Melvin |
-| Performer | George Guidall |
 | Performer | Alyce Webb |
 | Performer | Irene De Bari |
-| Performer | James Patterson |
-| Performer | John McCurry |
-| Performer | Lawrence Cook |
 | Performer | Lloyd Hollar |
-| Performer | Mildred Clinton |
-| Performer | Miriam Colon |
-| Performer | Nancy R Pollock |
-| Performer | Barnard Hughes |
 | Performer | Ralph Stanley |
-| Performer | Sammy Smith |
 | Police Officer | George Guidall |
 | Sergeant Colvin | John McCurry |
 

@@ -37,13 +37,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Hot Box MC"
-      performer: "Andy Torres"
-      person_id: "4911"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Doll"
       performer: "Anna Maria Fowlkes"
       person_id: "5627"
@@ -75,13 +68,6 @@ people:
     - character: "Lieut. Brannigan"
       performer: "Clark Morgan"
       person_id: "18724"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Waiter"
-      performer: "Derrick Bell"
-      person_id: "23154"
       billing: null
       start: null
       end: null
@@ -170,13 +156,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Angie the Ox"
-      performer: "Jymie Charles"
-      person_id: "61635"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Nicely-Nicely Johnson"
       performer: "Ken Page"
       person_id: "63210"
@@ -205,23 +184,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Doll"
-      performer: "Prudence Darby"
-      person_id: "90460"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Nathan Detroit"
       performer: "Robert Guillaume"
       person_id: "94181"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Guy"
-      performer: "Sterling McQueen"
-      person_id: "101456"
       billing: null
       start: null
       end: null
@@ -903,7 +868,6 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Agatha | Irene Datcher |
-| Angie the Ox | Jymie Charles |
 | Angie the Ox; Guy | Jymie Charles |
 | Arvide Abernathy | "Babe" Emett Wallace |
 | Arvide Abernathy | Emett "Babe" Wallace |
@@ -915,11 +879,9 @@ No pre-Broadway engagement recorded.
 | Doll | Jacquelyn DuBois |
 | Doll | Anna Maria Fowlkes |
 | Doll | Julia Lema |
-| Doll | Prudence Darby |
 | Doll; Mimi | Prudence Darby |
 | Drunk; Guy; Hot Box MC | Andy Torres |
 | General Matilda B. Cartwright | Edye Byrde |
-| Guy | Sterling McQueen |
 | Guy | Toney Brealond |
 | Guy | Bill Mackey |
 | Guy | Eddie Wright Jr. |
@@ -927,7 +889,6 @@ No pre-Broadway engagement recorded.
 | Guy; Joey Biltmore; Waiter | Derrick Bell |
 | Guy; Rusty Charlie | Sterling McQueen |
 | Harry the Horse | John Russell |
-| Hot Box MC | Andy Torres |
 | Lieut. Brannigan | Clark Morgan |
 | Lt. Brannigan | Clark Morgan |
 | Martha | Marion Moore |
@@ -945,7 +906,6 @@ No pre-Broadway engagement recorded.
 | The Guys | Toney Brealond |
 | The Guys | Nathan Jennings Jr. |
 | The Guys | Bardell Conner |
-| Waiter | Derrick Bell |
 
 Roles are alphabetical; the source does not preserve billing order.
 

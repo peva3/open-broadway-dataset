@@ -157,13 +157,6 @@ people:
       end: null
       note: null
     - character: "Unnamed role"
-      performer: "Margaret Leighton"
-      person_id: "72521"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
       performer: "Felicia Montealegre"
       person_id: "33584"
       billing: null
@@ -187,13 +180,6 @@ people:
     - character: "Unnamed role"
       performer: "Liam Sullivan"
       person_id: "67116"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "EG Marshall"
-      person_id: "26277"
       billing: null
       start: null
       end: null
@@ -519,10 +505,8 @@ No pre-Broadway engagement recorded.
 | Oscar Hubbard | E G Marshall |
 | Oscar Hubbard | EG Marshall |
 | Regina Giddens | Anne Bancroft |
-| Unnamed role | EG Marshall |
 | Unnamed role | Felicia Montealegre |
 | Unnamed role | Liam Sullivan |
-| Unnamed role | Margaret Leighton |
 | Unnamed role | Scott McKay |
 | Unnamed role | Geraldine Chaplin |
 | William Marshall | William Prince |

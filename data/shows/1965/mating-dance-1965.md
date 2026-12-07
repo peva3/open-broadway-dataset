@@ -30,55 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Performer"
-      performer: "Judith Barcroft"
-      person_id: "60669"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Marian Hailey"
-      person_id: "73206"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Marian Winters"
-      person_id: "73256"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Paul Sorvino"
-      person_id: "88004"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Richard Mulligan"
-      person_id: "92997"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Rick Lenz"
-      person_id: "93335"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Van Johnson"
-      person_id: "106678"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Deedee Dinehart"
       performer: "Judith Barcroft"
       person_id: "60669"
@@ -408,13 +359,6 @@ No pre-Broadway engagement recorded.
 | Mrs. Grindell | Ruth Newton |
 | Officer Lynch | Paul Sorvino |
 | Oscar Davenport | JD Cannon |
-| Performer | Van Johnson |
-| Performer | Judith Barcroft |
-| Performer | Marian Hailey |
-| Performer | Marian Winters |
-| Performer | Paul Sorvino |
-| Performer | Richard Mulligan |
-| Performer | Rick Lenz |
 | Ramesh Ramru | Don Calfa |
 | Roger MacDougall | Richard Mulligan |
 | Senator Lucia Barrett | Marian Winters |

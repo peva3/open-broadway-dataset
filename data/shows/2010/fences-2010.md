@@ -121,20 +121,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Raynell [Alternate]"
-      performer: "Eden Duncan Smith"
-      person_id: "26858"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Raynell [Alternate]"
-      performer: "SaCha Stewart Coleman"
-      person_id: "97730"
-      billing: null
-      start: null
-      end: null
-      note: null
   understudies:
     - character: "Troy Maxson"
       performer: "Keith Randolph Smith"
@@ -908,8 +894,6 @@ No pre-Broadway engagement recorded.
 | Lyons | Russell Hornsby |
 | Raynell | Eden Duncan Smith |
 | Raynell | SaCha Stewart Coleman |
-| Raynell [Alternate] | Eden Duncan Smith |
-| Raynell [Alternate] | SaCha Stewart Coleman |
 | Rose | Viola Davis |
 | Rose | Roslyn Ruff |
 | Troy Maxson | Denzel Washington |

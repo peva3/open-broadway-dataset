@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Mannequin"
-      performer: "Amy Heggins"
-      person_id: "4373"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Lucy Schmeeler"
       performer: "Annie Golden"
       person_id: "6040"
@@ -51,13 +44,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Dance Ensemble"
-      performer: "Brad Aspel"
-      person_id: "12557"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "New Yorker"
       performer: "Chandra Wilson"
       person_id: "15807"
@@ -65,23 +51,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Policeman"
-      performer: "Christopher F Davis"
-      person_id: "18066"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ivy Smith"
       performer: "Dana Stackpole"
       person_id: "20816"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dance Ensemble"
-      performer: "Darren Gibson"
-      person_id: "21323"
       billing: null
       start: null
       end: null
@@ -121,13 +93,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Person of New York"
-      performer: "Gregory Emanuel Rahming"
-      person_id: "41963"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Claire DeLoone"
       performer: "Janet Metz"
       person_id: "52918"
@@ -145,13 +110,6 @@ people:
     - character: "Chip"
       performer: "Jesse Tyler Ferguson"
       person_id: "55132"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Quartet"
-      performer: "John Jellison"
-      person_id: "57838"
       billing: null
       start: null
       end: null
@@ -191,13 +149,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Pas de Deux Dancer"
-      performer: "Kristine Bendul"
-      person_id: "64179"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Hildy Esterhazy"
       performer: "Lea DeLaria"
       person_id: "65468"
@@ -208,20 +159,6 @@ people:
     - character: "New Yorker"
       performer: "Linda Mugleston"
       person_id: "67801"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Little Old Lady"
-      performer: "Mary Testa"
-      person_id: "76296"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Senorita Dolores Dolores"
-      performer: "Nora Cole"
-      person_id: "85179"
       billing: null
       start: null
       end: null
@@ -275,23 +212,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "New Sailor in Town"
-      performer: "Stephen Campanella"
-      person_id: "101217"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ivy Smith"
       performer: "Tai Jimenez"
       person_id: "102937"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Waldo Figment"
-      performer: "Tom Aulino"
-      person_id: "105282"
       billing: null
       start: null
       end: null
@@ -1324,8 +1247,6 @@ No pre-Broadway engagement recorded.
 | Chip | Jesse Tyler Ferguson |
 | Claire DeLoone | Janet Metz |
 | Claire DeLoone | Sarah Knowlton |
-| Dance Ensemble | Brad Aspel |
-| Dance Ensemble | Darren Gibson |
 | Dance Ensemble | Darren Lee |
 | Dance Ensemble | Edgard Gallardo |
 | Dance Ensemble | Egard Gallardo |
@@ -1347,38 +1268,29 @@ No pre-Broadway engagement recorded.
 | Hildy Esterhazy | Lea DeLaria |
 | Ivy Smith | Tai Jimenez |
 | Ivy Smith | Dana Stackpole |
-| Little Old Lady | Mary Testa |
 | Little Old Lady; Madame Maude P. Dilly | Mary Testa |
 | Lucy Schmeeler | Annie Golden |
 | Mannequin | Dottie Earle DeLuca |
-| Mannequin | Amy Heggins |
 | Mannequin | Judine Richárd |
 | Mannequin; Dance Ensemble | Dottie Earle |
 | Miss Turnstiles Announcer; Workman; Person of New York | Gregory Emanuel Rahming |
 | Mr. S. Uperman/Master of Ceremonies | Blake Hammond |
-| New Sailor in Town | Stephen Campanella |
 | New Sailor in Town; Dance Ensemble | Brad Aspel |
 | New Sailor in Town; Policeman; Quartet | Christopher F Davis |
 | New Sailor in Town; Primitive Man; Dance Ensemble | Stephen Campanella |
 | New Yorker | Chandra Wilson |
 | New Yorker | Linda Mugleston |
 | Ozzie | Robert Montano |
-| Pas de Deux Dancer | Kristine Bendul |
 | Pas de Deux Dancer; Dance Ensemble | Darren Gibson |
 | Performer | Sloan Just |
 | Performer | Wes Pope |
 | Performer | Kim Craven |
 | Performer | Rommy Sandhu |
 | Performer | Scott Spahr |
-| Person of New York | Gregory Emanuel Rahming |
 | Pitkin W. Bridgework | Jonathan Freeman |
-| Policeman | Christopher F Davis |
-| Quartet | John Jellison |
 | Quartet; Rajah Bimmy; Subway Bill Poster; Person of New York | John Jellison |
 | Quartet; Waldo Figment; Person of New York | Tom Aulino |
 | Rajah Bimmy | David Lowenstein |
-| Senorita Dolores Dolores | Nora Cole |
-| Waldo Figment | Tom Aulino |
 
 Roles are alphabetical; the source does not preserve billing order.
 

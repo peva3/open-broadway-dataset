@@ -65,13 +65,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Unnamed role"
-      performer: "Peter Coffield"
-      person_id: "89071"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Damis"
       performer: "Ray Wise"
       person_id: "91652"
@@ -124,13 +117,6 @@ people:
     - character: "Deputy"
       performer: "Timothy Landfield"
       person_id: "105077"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Victor Garber"
-      person_id: "107161"
       billing: null
       start: null
       end: null
@@ -531,8 +517,6 @@ No pre-Broadway engagement recorded.
 | Orgon | Stefan Gierasch |
 | Police Officer | Jim Broaddus |
 | Tartuffe | John Wood |
-| Unnamed role | Victor Garber |
-| Unnamed role | Peter Coffield |
 | Valère | Victor Garber |
 
 Roles are alphabetical; the source does not preserve billing order.

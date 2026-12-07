@@ -353,20 +353,6 @@ people:
       end: null
       note: null
     - character: "Unnamed role"
-      performer: "Helena Carroll"
-      person_id: "45722"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "George Priolo"
-      person_id: "39261"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
       performer: "Ronnie Kroll"
       person_id: "95864"
       billing: null
@@ -383,55 +369,6 @@ people:
     - character: "Londoner"
       performer: "Barbara Ramsay"
       person_id: "pbp-barbararamsay"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Workhouse Boy / Fagin's Gang"
-      performer: "Eugene Endon"
-      person_id: "32346"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Workhouse Boy / Fagin's Gang"
-      performer: "Bryant Fraser"
-      person_id: "13324"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Workhouse Boy / Fagin's Gang"
-      performer: "Bobby Gold"
-      person_id: "12283"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Workhouse Boy / Fagin's Gang"
-      performer: "Christopher Month"
-      person_id: "18120"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Workhouse Boy / Fagin's Gang"
-      performer: "Alan Paul"
-      person_id: "1905"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Workhouse Boy / Fagin's Gang"
-      performer: "Barry Pearl"
-      person_id: "8583"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Workhouse Boy / Fagin's Gang"
-      performer: "Robbie Reed"
-      person_id: "93647"
       billing: null
       start: null
       end: null
@@ -1204,23 +1141,14 @@ No pre-Broadway engagement recorded.
 | Old Sally | Ruth Maynard |
 | Oliver Twist | Bruce Prochnik |
 | The Artful Dodger | David Jones |
-| Unnamed role | George Priolo |
-| Unnamed role | Helena Carroll |
 | Unnamed role | Paul O'Keefe |
 | Unnamed role | Robin Ramsay |
 | Unnamed role | Ronnie Kroll |
-| Workhouse Boy / Fagin's Gang | Bobby Gold |
-| Workhouse Boy / Fagin's Gang | Bryant Fraser |
-| Workhouse Boy / Fagin's Gang | Christopher Month |
 | Workhouse Boy / Fagin's Gang | Christopher Votos |
-| Workhouse Boy / Fagin's Gang | Alan Paul |
-| Workhouse Boy / Fagin's Gang | Eugene Endon |
 | Workhouse Boy / Fagin's Gang | George Priolo |
 | Workhouse Boy / Fagin's Gang | Johnny Borden |
-| Workhouse Boy / Fagin's Gang | Barry Pearl |
 | Workhouse Boy / Fagin's Gang | Patrick O'Shaughnessy |
 | Workhouse Boy / Fagin's Gang | Randy Gaynes |
-| Workhouse Boy / Fagin's Gang | Robbie Reed |
 | Workhouse Boy / Fagin's Gang | Sal Lombardo |
 | Workhouse Boy/Fagin's Gang | Bobby Gold |
 | Workhouse Boy/Fagin's Gang | Bryant Fraser |

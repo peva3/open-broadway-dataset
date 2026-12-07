@@ -156,13 +156,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Mrs. Jenkins"
-      performer: "D Raymond"
-      person_id: "20366"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Sara Mildred Strauss Dancer"
       performer: "Dolores Campbell"
       person_id: "23792"
@@ -187,13 +180,6 @@ people:
     - character: "Showgirl"
       performer: "Eleanor Low"
       person_id: "29104"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "\"Calling All Stars\" Performer"
-      performer: "Ella Logan"
-      person_id: "29853"
       billing: null
       start: null
       end: null
@@ -226,23 +212,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Flossie, Playboy's wife"
-      performer: "Estelle Jayne"
-      person_id: "31775"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Sara Mildred Strauss Dancer"
       performer: "Eunice Altea"
       person_id: "32534"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "\"Straw Hat in the Rain\" Performer"
-      performer: "Everett Marshall"
-      person_id: "33069"
       billing: null
       start: null
       end: null
@@ -278,13 +250,6 @@ people:
     - character: "Sara Mildred Strauss Dancer"
       performer: "Gertrude Michaels"
       person_id: "40318"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "\"I'm Stepping Out of the Picture\" Performer"
-      performer: "Gertrude Niesen"
-      person_id: "40330"
       billing: null
       start: null
       end: null
@@ -331,13 +296,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Patient"
-      performer: "Harry McNaughton"
-      person_id: "44233"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Boy"
       performer: "Harry Patterson"
       person_id: "44291"
@@ -373,13 +331,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "\"If It's Love\" Performer"
-      performer: "Jack Whiting"
-      person_id: "50748"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Sara Mildred Strauss Dancer"
       performer: "Janet Abbott"
       person_id: "52821"
@@ -404,13 +355,6 @@ people:
     - character: "Showgirl"
       performer: "Joan Whitney"
       person_id: "56063"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "\"When Are Ya Comin' To See Me\" Performer"
-      performer: "Judy Canova"
-      person_id: "60766"
       billing: null
       start: null
       end: null
@@ -450,13 +394,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "\"Calling All Stars\" Performer"
-      performer: "Lou Holtz"
-      person_id: "68894"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Showgirl"
       performer: "Marguerite De Coursey"
       person_id: "72938"
@@ -485,23 +422,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "A Baby Wampus"
-      performer: "Martha Raye"
-      person_id: "75154"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Sara Mildred Strauss Dancer"
       performer: "Mary Bolles"
       person_id: "75609"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "\"I'd Like to Dunk You in My Coffee\" Performer"
-      performer: "Mitzi Mayfair"
-      person_id: "81237"
       billing: null
       start: null
       end: null
@@ -544,27 +467,6 @@ people:
     - character: "Pappy"
       performer: "Pat C Flick"
       person_id: "86769"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "\"I've Nothing to Offer\" Dancer"
-      performer: "Patricia Bowman"
-      person_id: "86931"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Porter"
-      performer: "Peter Canova"
-      person_id: "89056"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Doctor"
-      performer: "Phil Baker"
-      person_id: "89548"
       billing: null
       start: null
       end: null
@@ -635,13 +537,6 @@ people:
     - character: "Boy"
       performer: "William Meader"
       person_id: "111168"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Eppie"
-      performer: "Zeke Canova"
-      person_id: "112537"
       billing: null
       start: null
       end: null
@@ -1044,8 +939,6 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| "Calling All Stars" Performer | Ella Logan |
-| "Calling All Stars" Performer | Lou Holtz |
 | "Calling All Stars" Performer; "If It's Love" Performer; Another Baby Wampus | Ella Logan |
 | "Calling All Stars" Performer; "Opening" Performer; "When Are Ya Comin' To See Me" Performer; Harry Horowitz, Playboy; Mr. Tuxedo Fitzhugh-Tigthleigh; The Betrayer; The Scout | Lou Holtz |
 | "Calling All Stars" Performer; "When Are Ya Comin' To See Me" Performer; Doctor; George Gerswhin; Groom; Scoutmaster | Phil Baker |
@@ -1057,18 +950,11 @@ No pre-Broadway engagement recorded.
 | "He Just Beats a Tom Tom" Performer; "If It's Love" Performer; A Baby Wampus | Martha Raye |
 | "I Don't Want to Be President" Performer; "I'd Like to Dunk You in My Coffee" Performer; "If It's Love" Performer; "Thinking Out Loud" Performer | Jack Whiting |
 | "I Don't Want to Be President" Performer; "I'd Like to Dunk You in My Coffee" Performer; "Thinking Out Loud" Performer; Specialty Dancer | Mitzi Mayfair |
-| "I'd Like to Dunk You in My Coffee" Performer | Mitzi Mayfair |
-| "I'm Stepping Out of the Picture" Performer | Gertrude Niesen |
 | "I'm Stepping Out of the Picture" Performer; "Just Mention Joe" Performer | Gertrude Niesen |
-| "I've Nothing to Offer" Dancer | Patricia Bowman |
 | "I've Nothing to Offer" Dancer; "Just Mention Joe" Dancer | Patricia Bowman |
 | "I've Nothing to Offer" Performer; "My Old Hoss" Performer; "Straw Hat in the Rain" Performer | Everett Marshall |
-| "If It's Love" Performer | Jack Whiting |
 | "If It's Love" Performer; "When Are Ya Comin' To See Me" Performer; Abbey | Judy Canova |
-| "Straw Hat in the Rain" Performer | Everett Marshall |
 | "The Stein-Way" Announcer; Grandmammie; Mrs. Jenkins; Mrs. Tuxedo Fitzhugh-Tigthleigh | D Raymond |
-| "When Are Ya Comin' To See Me" Performer | Judy Canova |
-| A Baby Wampus | Martha Raye |
 | Bill Jones, Gerswhin's friend | Anthony Blair |
 | Boy | William Meader |
 | Boy | Billy Hale |
@@ -1096,18 +982,12 @@ No pre-Broadway engagement recorded.
 | Dancing Girl | Polly Sturgeon |
 | Dancing Girl | Roxy Green |
 | Dancing Girl | Ruth Morgan |
-| Doctor | Phil Baker |
-| Eppie | Zeke Canova |
 | Eppie; Officer | Zeke Canova |
-| Flossie, Playboy's wife | Estelle Jayne |
 | Mammy | Ann Canova |
-| Mrs. Jenkins | D Raymond |
 | Neighbor | Arthur Auerbach |
 | Pappy | Pat C Flick |
 | Pasty Young Man | Jack Tally |
-| Patient | Harry McNaughton |
 | Performer | Al Bernie |
-| Porter | Peter Canova |
 | Porter (Streamline) | Pete Canova |
 | Sara Mildred Strauss Dancer | Camilla Masters |
 | Sara Mildred Strauss Dancer | Dolores Campbell |

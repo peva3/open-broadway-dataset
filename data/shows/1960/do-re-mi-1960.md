@@ -44,13 +44,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Senator Rogers"
-      performer: "Albert Linville"
-      person_id: "2147"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "A Commentator"
       performer: "Allan Stevenson"
       person_id: "3717"
@@ -72,30 +65,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "A Swinger"
-      performer: "Betty Kent"
-      person_id: "10676"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Maitre D'"
       performer: "Bob McClure"
       person_id: "12090"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "A Casa Girl"
-      performer: "Carol Stevens"
-      person_id: "14830"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Member of the Public"
-      performer: "Carolyn Ragaini"
-      person_id: "15058"
       billing: null
       start: null
       end: null
@@ -142,20 +114,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Animal Girl"
-      performer: "Dean Taliaferro"
-      person_id: "22598"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "A Casa Girl"
-      performer: "Diane Ball"
-      person_id: "23339"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "The Swingers"
       performer: "Donna Sanders"
       person_id: "24479"
@@ -173,20 +131,6 @@ people:
     - character: "Member of the Public"
       performer: "Ed Pfeiffer"
       person_id: "26611"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Senator Redfield"
-      performer: "Edward Grace"
-      person_id: "27924"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Waiter"
-      performer: "Frank Derbas"
-      person_id: "35383"
       billing: null
       start: null
       end: null
@@ -254,23 +198,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Member of the Public"
-      performer: "Marc Jordan"
-      person_id: "72013"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Thelma Berman"
       performer: "Marilyn Child"
       person_id: "73817"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Casa Girl"
-      performer: "Marilynn Allwyn"
-      person_id: "73887"
       billing: null
       start: null
       end: null
@@ -282,30 +212,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Member of the Public"
-      performer: "Nancy Van+Rijn"
-      person_id: "83608"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Kay Cram"
       performer: "Nancy Walker"
       person_id: "83611"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Brains' Lawyer"
-      performer: "Pat Tolson"
-      person_id: "86875"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "An Animal Girl"
-      performer: "Patti Karr"
-      person_id: "87352"
       billing: null
       start: null
       end: null
@@ -317,51 +226,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "The Sumo Student"
-      performer: "Ray Kirchner"
-      person_id: "91555"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Member of the Public"
-      performer: "Regina Groves"
-      person_id: "91991"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Member of the Public"
       performer: "Richard Young"
       person_id: "93280"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Casa Girl"
-      performer: "Sandra Devlin"
-      person_id: "98476"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Lou"
-      performer: "Steve Roland"
-      person_id: "101579"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "The Photographer"
-      performer: "Stuart Hodes"
-      person_id: "101836"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Member of the Public"
-      performer: "Suzanne Shaw"
-      person_id: "102383"
       billing: null
       start: null
       end: null
@@ -1117,8 +984,6 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| A Casa Girl | Carol Stevens |
-| A Casa Girl | Diane Ball |
 | A Casa Girl | Nancy Van+Rhein |
 | A Casa Girl; An Animal Girl; Member of the Public | Diane Ball |
 | A Casa Girl; An Animal Girl; Member of the Public | Marilynn Allwyn |
@@ -1129,19 +994,13 @@ No pre-Broadway engagement recorded.
 | A Casa Girl; An Animal Girl; Member of the Public; Wheeler's Secretary | Dean Taliaferro |
 | A Commentator | Allan Stevenson |
 | A Commentator; Member of the Public; The Maitre D' | Robert McClure |
-| A Swinger | Betty Kent |
 | A Swinger; Gretchen; Member of the Public | Betty Kent |
 | A Swinger; Member of the Public | Suzanne Shaw |
 | A Swinger; Member of the Public | Donna Sanders |
 | A Waiter; Member of the Public | Frank Derbas |
-| An Animal Girl | Patti Karr |
 | An Animal Girl; Dance Team; Member of the Public | Patti Karr |
-| Animal Girl | Dean Taliaferro |
 | Brains Berman | David Burns |
-| Brains' Lawyer | Pat Tolson |
 | Brains' Lawyer; Member of the Public | Pat Tolson |
-| Casa Girl | Marilynn Allwyn |
-| Casa Girl | Sandra Devlin |
 | Dance Team; Member of the Public; The Sumo Student | Ray Kirchner |
 | Fatso O'Rear | George Mathews |
 | Fatso's Lawyer; Member of the Public; The Headwaiter | Marc Jordan |
@@ -1150,12 +1009,9 @@ No pre-Broadway engagement recorded.
 | James Russell Lowell, IV | Chad Block |
 | John Henry Wheeler | John Reardon |
 | Kay Cram | Nancy Walker |
-| Lou | Steve Roland |
 | Lou; Member of the Public; The Chief Counsel | Steve Roland |
 | Maitre D' | Bob McClure |
 | Marsha; Member of the Public | Carolyn Ragaini |
-| Member of the Public | Suzanne Shaw |
-| Member of the Public | Carolyn Ragaini |
 | Member of the Public | Curtis Hood |
 | Member of the Public | Daniel Jasinski |
 | Member of the Public | Dawn Nickerson |
@@ -1167,26 +1023,18 @@ No pre-Broadway engagement recorded.
 | Member of the Public | Josephine Lang |
 | Member of the Public | Ken Malone |
 | Member of the Public | Liza Stuart |
-| Member of the Public | Marc Jordan |
 | Member of the Public | Barbara Lang |
-| Member of the Public | Nancy Van+Rijn |
-| Member of the Public | Regina Groves |
 | Member of the Public | Richard Young |
 | Member of the Public; Senator Redfield | Edward Grace |
 | Member of the Public; The Interviewer | David Gold |
 | Member of the Public; The Photographer | Stuart Hodes |
 | Moe Shtarker | Al Lewis |
-| Senator Redfield | Edward Grace |
-| Senator Rogers | Albert Linville |
 | Senator Rogers; The Recording Engineer | Albert Linville |
 | Skin Demopoulos | George Givot |
 | The Interviewer | David Goldstein |
-| The Photographer | Stuart Hodes |
-| The Sumo Student | Ray Kirchner |
 | The Swingers | Donna Sanders |
 | Thelma Berman | Marilyn Child |
 | Tilda Mullen | Nancy Dussault |
-| Waiter | Frank Derbas |
 | Wolfie | Al Nesor |
 
 Roles are alphabetical; the source does not preserve billing order.

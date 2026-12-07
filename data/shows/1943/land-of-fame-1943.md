@@ -65,13 +65,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Old Villager"
-      performer: "Harron Gordon"
-      person_id: "43699"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Colonel Reinicke"
       performer: "Hunter Gardner"
       person_id: "47805"
@@ -378,7 +371,6 @@ No pre-Broadway engagement recorded.
 | Lieutenant Werner | Stefan Schnabel |
 | Major Kranz | Theo Goetz |
 | Michael | Jack Bittner |
-| Old Villager | Harron Gordon |
 | Peter Melinas | Norman Rose |
 | Schoolteacher | Charles Kuhn |
 | Sentry | George Dice |

@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Boatman"
-      performer: "Alexander Gemignani"
-      person_id: "2622"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Louise"
       performer: "Alison Horowitz"
       person_id: "3593"
@@ -51,51 +44,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Mrs."
-      performer: "Anne L Nathan"
-      person_id: "5851"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Celeste #1"
-      performer: "Brynn O'Malley"
-      person_id: "13341"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Naomi Eisen"
       performer: "Colleen Fitzpatrick"
       person_id: "19355"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "George (Act I)"
-      performer: "Daniel Evans"
-      person_id: "20910"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Lee Randolph"
-      performer: "David Turner"
-      person_id: "22366"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Louis"
-      performer: "Drew McVety"
-      person_id: "25827"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Mr."
-      performer: "Ed Dixon"
-      person_id: "26549"
       billing: null
       start: null
       end: null
@@ -110,62 +61,6 @@ people:
     - character: "Lee Randolph"
       performer: "Jeff Kready"
       person_id: "54191"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dot"
-      performer: "Jenna Russell"
-      person_id: "54420"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Celeste #2"
-      performer: "Jessica Grové"
-      person_id: "55163"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Yvonne"
-      performer: "Jessica Molaskey"
-      person_id: "55184"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Louise"
-      performer: "Kelsey Fowler"
-      person_id: "63119"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Blair Daniels"
-      performer: "Mary Beth Peil"
-      person_id: "75598"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Jules"
-      performer: "Michael Cumpsty"
-      person_id: "78564"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Bather"
-      performer: "Santino Fontana"
-      person_id: "98588"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Frieda"
-      performer: "Stacie Morgain Lewis"
-      person_id: "100759"
       billing: null
       start: null
       end: null
@@ -1429,39 +1324,24 @@ No pre-Broadway engagement recorded.
 | A Photographer | Hayley Podschun |
 | A Photographer; Celeste #2 | Jessica Grové |
 | Alex; Bather; Soldier | Santino Fontana |
-| Bather | Santino Fontana |
 | Bather; Billy Webster; Louis | Drew McVety |
 | Bather; Louise | Kelsey Fowler |
 | Bather; Louise | Alison Jaye |
 | Betty; Frieda | Stacie Morgain Lewis |
-| Blair Daniels | Mary Beth Peil |
 | Blair Daniels; Old Lady | Mary Beth Peil |
-| Boatman | Alexander Gemignani |
 | Boatman; Dennis | Alexander Gemignani |
 | Bob Greenberg | Andrew Varela |
 | Bob Greenberg; Jules | Michael Cumpsty |
-| Celeste #1 | Brynn O'Malley |
 | Celeste #1; Elaine | Brynn O'Malley |
-| Celeste #2 | Jessica Grové |
 | Charles Redmond; Mr. | Ed Dixon |
-| Dot | Jenna Russell |
 | Dot; Marie | Jenna Russell |
 | Franz; Lee Randolph | David Turner |
-| Frieda | Stacie Morgain Lewis |
-| George (Act I) | Daniel Evans |
 | George (Act I); George (Act II) | Daniel Evans |
 | Harriet Pawling; Mrs.; Nurse | Anne L Nathan |
-| Jules | Michael Cumpsty |
-| Lee Randolph | David Turner |
 | Lee Randolph | Jeff Kready |
-| Louis | Drew McVety |
 | Louise | Alison Horowitz |
-| Louise | Kelsey Fowler |
-| Mr. | Ed Dixon |
-| Mrs. | Anne L Nathan |
 | Naomi Eisen | Colleen Fitzpatrick |
 | Naomi Eisen; Yvonne | Jessica Molaskey |
-| Yvonne | Jessica Molaskey |
 
 Roles are alphabetical; the source does not preserve billing order.
 

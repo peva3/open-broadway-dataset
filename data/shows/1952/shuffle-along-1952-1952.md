@@ -240,13 +240,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Singer"
-      performer: "Leslie Scott"
-      person_id: "66763"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Dancer"
       performer: "Lew Smith"
       person_id: "66974"
@@ -261,13 +254,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Singer"
-      performer: "Louise Woods"
-      person_id: "69666"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Mable"
       performer: "Mable Lee"
       person_id: "71158"
@@ -278,13 +264,6 @@ people:
     - character: "Dancer"
       performer: "Marie Kenney"
       person_id: "73543"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Sgt. Mabel Powers"
-      performer: "Marie Young"
-      person_id: "73770"
       billing: null
       start: null
       end: null
@@ -338,13 +317,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Margie"
-      performer: "Sara Lou Harris"
-      person_id: "98645"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Dancer"
       performer: "Smalls Boykin"
       person_id: "100421"
@@ -373,13 +345,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Capt. Frederick Graham"
-      performer: "TS Krlgarin"
-      person_id: "102904"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Dancer"
       performer: "Tempy Fletcher"
       person_id: "103396"
@@ -397,20 +362,6 @@ people:
     - character: "Laura Popham"
       performer: "Urylee Leonardos"
       person_id: "106476"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Bugler"
-      performer: "William Dillard"
-      person_id: "110499"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Singer"
-      performer: "William McDaniel"
-      person_id: "111146"
       billing: null
       start: null
       end: null
@@ -692,9 +643,7 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| Bugler | William Dillard |
 | Bugler; Singer | William Dillard |
-| Capt. Frederick Graham | TS Krlgarin |
 | Capt. Frederick Graham; Singer | TS Krlgarin |
 | Capt. Harry Gaillard | Napoleon Reed |
 | Chaplain | Laurence Watson |
@@ -733,7 +682,6 @@ No pre-Broadway engagement recorded.
 | Lt. Jim Crocker | Avon Long |
 | Mable | Mable Lee |
 | Major Joseph Gantt; Singer | William McDaniel |
-| Margie | Sara Lou Harris |
 | Margie; Model | Sara Lou Harris |
 | Model | Courteney Olden |
 | Model | Lois Kibler |
@@ -742,15 +690,11 @@ No pre-Broadway engagement recorded.
 | Pvt. Longitude Lane | Hamtree Harrington |
 | Rosa Pasini; Singer | Louise Woods |
 | Sgt. Lucy Duke | Delores Martin |
-| Sgt. Mabel Powers | Marie Young |
 | Sgt. Mabel Powers; Singer | Marie Young |
 | Sgt. Rocky Mason | James E Wall |
-| Singer | William McDaniel |
 | Singer | Freddy Marshall |
 | Singer | George Fischer |
 | Singer | Henry Pierre |
-| Singer | Leslie Scott |
-| Singer | Louise Woods |
 | Singer | Audrey Vanderpool |
 | Singer | Barbara Jai |
 | Singer | Rodester Timmons |

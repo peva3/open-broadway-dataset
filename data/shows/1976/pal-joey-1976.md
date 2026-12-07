@@ -58,37 +58,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble"
-      performer: "David Hodo"
-      person_id: "21851"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Debbie"
-      performer: "Deborah Geffner"
-      person_id: "22680"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Waldo the Waiter"
-      performer: "Denny Martin Flinn"
-      person_id: "23095"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Melba"
       performer: "Dixie Carter"
       person_id: "23650"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Gail"
-      performer: "Gail Benedict"
-      person_id: "37504"
       billing: null
       start: null
       end: null
@@ -121,37 +93,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble"
-      performer: "Kenn Scalice"
-      person_id: "63276"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Performer"
       performer: "Lisa Brown"
       person_id: "67964"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Marilu Henner"
-      person_id: "73808"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Victor"
-      performer: "Michael Leeds"
-      person_id: "78889"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Murphy"
-      performer: "Murphy Cross"
-      person_id: "83011"
       billing: null
       start: null
       end: null
@@ -166,20 +110,6 @@ people:
     - character: "Performer"
       performer: "Richard Dodd"
       person_id: "92666"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Rosamond Lynn"
-      person_id: "96007"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Kid"
-      performer: "Terri Treas"
-      person_id: "103507"
       billing: null
       start: null
       end: null
@@ -634,13 +564,8 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Commissioner O'Brien | Ralph Farnworth |
-| Debbie | Deborah Geffner |
 | Debbie; Ensemble | Deborah Geffner |
 | Delivery Boy; Ensemble | Kenn Scalice |
-| Ensemble | David Hodo |
-| Ensemble | Kenn Scalice |
-| Ensemble | Marilu Henner |
-| Ensemble | Rosamond Lynn |
 | Ensemble; Gail | Gail Benedict |
 | Ensemble; Gent | David Hodo |
 | Ensemble; Marilu | Marilu Henner |
@@ -650,12 +575,10 @@ No pre-Broadway engagement recorded.
 | Ensemble; Victor | Michael Leeds |
 | Ensemble; Waldo the Waiter | Denny Martin Flinn |
 | Ernest | Austin Colyer |
-| Gail | Gail Benedict |
 | Gladys | Janie Sell |
 | Gladys Bumps | Janie Sell |
 | Joey | Christopher Chadman |
 | Joey Evans | Christopher Chadman |
-| Kid | Terri Treas |
 | Linda English | Boni Enten |
 | Louis | Adam Petroski |
 | Ludlow Lowell | Joe Sirola |
@@ -663,14 +586,11 @@ No pre-Broadway engagement recorded.
 | Melba Snyder | Dixie Carter |
 | Mike | Harold Gary |
 | Mike Spears | Harold Gary |
-| Murphy | Murphy Cross |
 | Performer | Lisa Brown |
 | Performer | Richard Dodd |
 | Unnamed role | Edward Villella |
 | Unnamed role | Eleanor Parker |
 | Vera Simpson | Joan Copeland |
-| Victor | Michael Leeds |
-| Waldo the Waiter | Denny Martin Flinn |
 
 Roles are alphabetical; the source does not preserve billing order.
 

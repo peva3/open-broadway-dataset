@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Officer"
-      performer: "Adam Dannheisser"
-      person_id: "767"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Sir Toby Belch"
       performer: "Brian Murray"
       person_id: "12918"
@@ -54,13 +47,6 @@ people:
     - character: "Feste"
       performer: "David Patrick Kelly"
       person_id: "22122"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Viola"
-      performer: "Helen Hunt"
-      person_id: "45299"
       billing: null
       start: null
       end: null
@@ -86,13 +72,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Officer"
-      performer: "Kevin Daniels"
-      person_id: "63625"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Lady in Olivia's house"
       performer: "Kim Awon"
       person_id: "63779"
@@ -103,13 +82,6 @@ people:
     - character: "Olivia"
       performer: "Kyra Sedgwick"
       person_id: "64292"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Lord in Orsino's house"
-      performer: "Matte Osian"
-      person_id: "76649"
       billing: null
       start: null
       end: null
@@ -177,13 +149,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Lady in Olivia's House"
-      performer: "Kim Awon"
-      person_id: "63779"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Lord in Orsino's House; Officer"
       performer: "Kevin Daniels"
       person_id: "63625"
@@ -194,27 +159,6 @@ people:
     - character: "Lord in Orsino's House; Officer"
       performer: "Adam Dannheisser"
       person_id: "767"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "A Priest"
-      performer: "Jack Davidson"
-      person_id: "50181"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Lady in Olivia's House"
-      performer: "Ryan Dunn"
-      person_id: "97529"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Lord in Orsino's House"
-      performer: "John Michael Gilbert"
-      person_id: "58156"
       billing: null
       start: null
       end: null
@@ -243,13 +187,6 @@ people:
     - character: "Lord in Orsino's House; Officer"
       performer: "Matte Osian"
       person_id: "76649"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Lady in Olivia's House"
-      performer: "Robin Weigert"
-      person_id: "95192"
       billing: null
       start: null
       end: null
@@ -955,28 +892,20 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| A Priest | Jack Davidson |
 | A Sea Captain | Paul O’Brien |
 | Antonio | Julio Monge |
 | Curio | Steven Ochoa |
 | Fabian | Skipp Sudduth |
 | Feste | David Patrick Kelly |
 | Lady in Olivia's house | Kim Awon |
-| Lady in Olivia's House | Kim Awon |
 | Lady in Olivia's house | Robin Weigert |
-| Lady in Olivia's House | Robin Weigert |
 | Lady in Olivia's house | Ryan Dunn |
-| Lady in Olivia's House | Ryan Dunn |
 | Lord in Orsino's house | John Michael Gilbert |
-| Lord in Orsino's House | John Michael Gilbert |
-| Lord in Orsino's house | Matte Osian |
 | Lord in Orsino's House; Officer | Kevin Daniels |
 | Lord in Orsino's House; Officer | Matte Osian |
 | Lord in Orsino's House; Officer | Adam Dannheisser |
 | Malvolio | Philip Bosco |
 | Maria | Amy Hill |
-| Officer | Kevin Daniels |
-| Officer | Adam Dannheisser |
 | Olivia | Kyra Sedgwick |
 | Orsino | Paul Rudd |
 | Priest | Jack Davidson |
@@ -985,7 +914,6 @@ No pre-Broadway engagement recorded.
 | Sir Andrew Aguecheek | Max Wright |
 | Sir Toby Belch | Brian Murray |
 | Valentine | Daniel Sunjata |
-| Viola | Helen Hunt |
 | Viola (later disguised as Cesario) | Helen Hunt |
 
 Roles are alphabetical; the source does not preserve billing order.

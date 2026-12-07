@@ -149,23 +149,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Charlie Delmonico"
-      performer: "Lenny Wolpe"
-      person_id: "65986"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Eunice Beecher"
       performer: "Linda Poser"
       person_id: "67807"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Little Girl"
-      performer: "Lora Jeanne Martens"
-      person_id: "68503"
       billing: null
       start: null
       end: null
@@ -229,13 +215,6 @@ people:
     - character: "Little Girl; Mrs. Randolph"
       performer: "Lora Jeanne Martens"
       person_id: "68503"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Randolph; Telegraph Boy"
-      performer: "Marty McDonough"
-      person_id: "75425"
       billing: null
       start: null
       end: null
@@ -724,7 +703,6 @@ No pre-Broadway engagement recorded.
 | Anthony Comstock | Jim Jansen |
 | Baxter | John Kildahl |
 | Beth Tilton | Martha Jean Sterner |
-| Charlie Delmonico | Lenny Wolpe |
 | Charlie Delmonico; Fullerton | Lenny Wolpe |
 | Congressman Butler | Ken Waller |
 | Congressman Butler | Kenneth H Waller |
@@ -737,12 +715,10 @@ No pre-Broadway engagement recorded.
 | Jim | Dan Cronin |
 | Jim's Girlfriend | Lauren Goler |
 | Johnson | Scott Fless |
-| Little Girl | Lora Jeanne Martens |
 | Little Girl; Mrs. Randolph | Lora Jeanne Martens |
 | Mrs. Baxter | Karen Gibson |
 | Mrs. Fleming | Carrie Wilder |
 | Perkins | Ian Michael Towers |
-| Randolph; Telegraph Boy | Marty McDonough |
 | Susan B. Anthony | Dorothy Holland |
 | Telegraph Boy/Randolph | Marty McDonough |
 | Tennie Claflin | Beth Austin |

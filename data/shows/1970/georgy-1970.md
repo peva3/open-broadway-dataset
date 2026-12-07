@@ -30,23 +30,9 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Ensemble"
-      performer: "Allan Sobek"
-      person_id: "3716"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Child"
       performer: "Anthony Marciona"
       person_id: "6211"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Arthur Faria"
-      person_id: "6989"
       billing: null
       start: null
       end: null
@@ -135,13 +121,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble"
-      performer: "Jane Karel"
-      person_id: "52637"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Child"
       performer: "Jeffrey Golkin"
       person_id: "54295"
@@ -177,13 +156,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble"
-      performer: "Kathryn Doby"
-      person_id: "62608"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Child"
       performer: "Kelley Boa"
       person_id: "63046"
@@ -198,37 +170,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble"
-      performer: "Margot Head"
-      person_id: "72879"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Mary Jane Houdina"
-      person_id: "75904"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Mary Zahn"
-      person_id: "76357"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Meredith"
       performer: "Melissa Hart"
       person_id: "78102"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Michon Peacock"
-      person_id: "79466"
       billing: null
       start: null
       end: null
@@ -254,13 +198,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble"
-      performer: "Patricia Garland"
-      person_id: "86987"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Party Guest / Londoner / Etc."
       performer: "Pi Douglass"
       person_id: "90131"
@@ -275,37 +212,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble"
-      performer: "Richard Quarry"
-      person_id: "93064"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Rick Atwell"
-      person_id: "93308"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Child"
       performer: "Roger Morgan"
       person_id: "95434"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Sal Pernice"
-      person_id: "97835"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Sherry Durham"
-      person_id: "99818"
       billing: null
       start: null
       end: null
@@ -320,13 +229,6 @@ people:
     - character: "Singer"
       performer: "Susan Goeppinger"
       person_id: "102095"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Tony Stevens"
-      person_id: "105971"
       billing: null
       start: null
       end: null
@@ -348,13 +250,6 @@ people:
     - character: "Party Guest / Londoner / Etc."
       performer: "Kathryn Doby"
       person_id: "62608"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Party Guest / Londoner / Etc"
-      performer: "Pi Douglass"
-      person_id: "90131"
       billing: null
       start: null
       end: null
@@ -903,21 +798,7 @@ No pre-Broadway engagement recorded.
 | Child | Kelley Boa |
 | Child | Mona Daleo |
 | Child | Roger Morgan |
-| Ensemble | Tony Stevens |
 | Ensemble | Charlie Goeddertz |
-| Ensemble | Allan Sobek |
-| Ensemble | Jane Karel |
-| Ensemble | Kathryn Doby |
-| Ensemble | Arthur Faria |
-| Ensemble | Margot Head |
-| Ensemble | Mary Jane Houdina |
-| Ensemble | Mary Zahn |
-| Ensemble | Michon Peacock |
-| Ensemble | Patricia Garland |
-| Ensemble | Richard Quarry |
-| Ensemble | Rick Atwell |
-| Ensemble | Sal Pernice |
-| Ensemble | Sherry Durham |
 | Georgy | Carol Prandis |
 | Georgy | Dilys Watling |
 | Health Officer | Cynthia Latham |
@@ -925,7 +806,6 @@ No pre-Broadway engagement recorded.
 | James Leamington | John O'Leary |
 | Jos | John Castle |
 | Meredith | Melissa Hart |
-| Party Guest / Londoner / Etc | Pi Douglass |
 | Party Guest / Londoner / Etc. | Tony Stevens |
 | Party Guest / Londoner / Etc. | Charles Goeddertz |
 | Party Guest / Londoner / Etc. | Allan Sobek |

@@ -58,13 +58,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Voice - TV Director"
-      performer: "Martin Rudy"
-      person_id: "75348"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ben Silverman"
       performer: "Matthew Arkin"
       person_id: "76656"
@@ -569,7 +562,6 @@ No pre-Broadway engagement recorded.
 | Registered Nurse | Ebony Jo Ann |
 | Sketch Nurse | Anita Dashiell |
 | Sketch Nurse | Peggy Joyce Crosby |
-| Voice - TV Director | Martin Rudy |
 | Voice / TV Director | Martin Rudy |
 | Willie Clark | Jack Klugman |
 

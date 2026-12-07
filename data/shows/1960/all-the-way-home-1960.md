@@ -199,13 +199,6 @@ people:
       end: null
       note: null
     - character: "Unnamed role"
-      performer: "Lenka Peterson"
-      person_id: "65965"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
       performer: "Elizabeth Lawrence"
       person_id: "29650"
       billing: null
@@ -635,7 +628,6 @@ No pre-Broadway engagement recorded.
 | Sally Follet | Lenka Peterson |
 | Unnamed role | Elizabeth Lawrence |
 | Unnamed role | Frank Tweddell |
-| Unnamed role | Lenka Peterson |
 
 Roles are alphabetical; the source does not preserve billing order.
 

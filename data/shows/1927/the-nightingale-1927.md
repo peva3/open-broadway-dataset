@@ -72,13 +72,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Cadet Officer"
-      performer: "Donald Black"
-      person_id: "24176"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble"
       performer: "Dorothy Johnson"
       person_id: "25174"
@@ -219,13 +212,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Butler"
-      performer: "John Gaines"
-      person_id: "57512"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble"
       performer: "John Gutscher"
       person_id: "57610"
@@ -310,13 +296,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble"
-      performer: "Neal Frank"
-      person_id: "84011"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Stephen Rutherford"
       performer: "Nicholas Joy"
       person_id: "84581"
@@ -341,13 +320,6 @@ people:
     - character: "Ensemble"
       performer: "Richard Bartlett"
       person_id: "92505"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Usher"
-      performer: "Robert Harper"
-      person_id: "94213"
       billing: null
       start: null
       end: null
@@ -432,13 +404,6 @@ people:
     - character: "P.T. Barnum"
       performer: "Tom Wise"
       person_id: "105679"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Cornelius Vanderbilt"
-      performer: "Victor Bozardt"
-      person_id: "107136"
       billing: null
       start: null
       end: null
@@ -734,14 +699,11 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Alice Wainwright | Eileen Van Biene |
-| Butler | John Gaines |
 | Butler; Colonel Wainwright | John Gaines |
-| Cadet Officer | Donald Black |
 | Cadet Officer; Ensemble | Donald Black |
 | Captain Joe Archer | Robert Hobbs |
 | Captain Rex Gurnee | Ralph Errolle |
 | Colonel Robert E. Lee; Cornelius Vanderbilt | Victor Bozardt |
-| Cornelius Vanderbilt | Victor Bozardt |
 | Dolly | Eileen Carmody |
 | Ensemble | Sonintu Syrjala |
 | Ensemble | Sydnie Smith |
@@ -782,7 +744,6 @@ No pre-Broadway engagement recorded.
 | Ensemble | Marie Chase |
 | Ensemble | Maryan Lynn |
 | Ensemble | Mimi Hayes |
-| Ensemble | Neal Frank |
 | Ensemble | Raymond Cullen |
 | Ensemble | Richard Bartlett |
 | Ensemble | Robert W Davis |
@@ -803,7 +764,6 @@ No pre-Broadway engagement recorded.
 | Stephen Rutherford | Nicholas Joy |
 | Susan | Arline Melburn |
 | Unnamed role | Glen Dale |
-| Usher | Robert Harper |
 | Usher; Ensemble | Robert Harper |
 | Whistler | Harold Woodward |
 

@@ -51,23 +51,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Unnamed role"
-      performer: "Charles Drummond"
-      person_id: "16197"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Mason"
       performer: "Charles Ellis"
       person_id: "16250"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "General Conway"
-      performer: "Charles Francis"
-      person_id: "16301"
       billing: null
       start: null
       end: null
@@ -257,13 +243,6 @@ people:
     - character: "General George Washington"
       performer: "Philip Merivale"
       person_id: "89793"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Second Soldier"
-      performer: "Philip Robinson"
-      person_id: "89828"
       billing: null
       start: null
       end: null
@@ -532,7 +511,6 @@ No pre-Broadway engagement recorded.
 | Fielding | Stephen Appleby |
 | Fielding | Stephen Ker Appleby |
 | First Soldier | Alan Bandler |
-| General Conway | Charles Francis |
 | General George Washington | Philip Merivale |
 | General Stirling | Harold Elliott |
 | General Varnum | Harold Gould |
@@ -561,13 +539,11 @@ No pre-Broadway engagement recorded.
 | Oscar | Hans Hansen |
 | Rafe | John Sennott |
 | Rover | Bingo |
-| Second Soldier | Philip Robinson |
 | Sir William Howe | Reginald Mason |
 | Spad | Alan Bunce |
 | Tavis | Frances Sage |
 | Teague | Grover Burgess |
 | Third Soldier | Wallace Acton |
-| Unnamed role | Charles Drummond |
 | Unnamed role | John Hoysradt |
 
 Roles are alphabetical; the source does not preserve billing order.

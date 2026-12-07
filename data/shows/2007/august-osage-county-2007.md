@@ -206,13 +206,6 @@ people:
       end: null
       note: null
     - character: "Unnamed role"
-      performer: "Kimberly Guerrero"
-      person_id: "63849"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
       performer: "Guy Boyd"
       person_id: "42314"
       billing: null
@@ -255,13 +248,6 @@ people:
       end: null
       note: null
     - character: "Unnamed role"
-      performer: "Mariann Mayberry"
-      person_id: "73265"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
       performer: "Amy Warren"
       person_id: "4452"
       billing: null
@@ -271,13 +257,6 @@ people:
     - character: "Unnamed role"
       performer: "Johanna Day"
       person_id: "56690"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Amy Morton"
-      person_id: "4409"
       billing: null
       start: null
       end: null
@@ -306,13 +285,6 @@ people:
     - character: "Unnamed role"
       performer: "Elizabeth Ashley"
       person_id: "29488"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Troy West"
-      person_id: "106234"
       billing: null
       start: null
       end: null
@@ -1725,19 +1697,15 @@ No pre-Broadway engagement recorded.
 | Sheriff Deon Gilbeau | Troy West |
 | Steve Heidebrecht | Brian Kerwin |
 | Steve Heidebrecht | Jay Patterson |
-| Unnamed role | Troy West |
 | Unnamed role | Dee Pelletier |
 | Unnamed role | Elizabeth Ashley |
 | Unnamed role | Estelle Parsons |
 | Unnamed role | Frank Wood |
 | Unnamed role | Guy Boyd |
-| Unnamed role | Amy Morton |
 | Unnamed role | Amy Warren |
 | Unnamed role | Jim True Frost |
 | Unnamed role | Johanna Day |
 | Unnamed role | John Cullum |
-| Unnamed role | Kimberly Guerrero |
-| Unnamed role | Mariann Mayberry |
 | Unnamed role | Michael McGuire |
 | Unnamed role | Michael Milligan |
 | Unnamed role | Molly Ranson |

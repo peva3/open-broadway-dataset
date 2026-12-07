@@ -52,13 +52,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Lollypop Girl"
-      performer: "Bettye Jenkins"
-      person_id: "10880"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Sparkenbroke (the butler)"
       performer: "Bill Richards"
       person_id: "11253"
@@ -129,30 +122,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Young Girl"
-      performer: "Hanne Marie Reiner"
-      person_id: "43084"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Singer"
       performer: "Howard Hartman"
       person_id: "47428"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Police Chief"
-      performer: "J Vernon Oaks"
-      person_id: "49797"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Bum"
-      performer: "James Moore"
-      person_id: "51931"
       billing: null
       start: null
       end: null
@@ -178,30 +150,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Dancer"
-      performer: "Kathleen Doherty"
-      person_id: "62467"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "First Young Man"
-      performer: "Larry Roquemore"
-      person_id: "64787"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Augie Masters"
       performer: "Leon Janney"
       person_id: "66224"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "One of three ladies"
-      performer: "Leslie Franzos"
-      person_id: "66685"
       billing: null
       start: null
       end: null
@@ -216,13 +167,6 @@ people:
     - character: "Three Tough Guys"
       performer: "Louis Kosman"
       person_id: "69155"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "The Redhead"
-      performer: "Lynn Fields"
-      person_id: "70430"
       billing: null
       start: null
       end: null
@@ -248,44 +192,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Second Young Man"
-      performer: "Paul Charles"
-      person_id: "87510"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Policeman"
-      performer: "Robert L Hultman"
-      person_id: "94367"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "The Drunk"
-      performer: "Ron Stratton"
-      person_id: "95695"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Chief Dignitary"
       performer: "Stanley Simmonds"
       person_id: "100955"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dancer"
-      performer: "Sterling Clark"
-      person_id: "101448"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "James"
-      performer: "Steve Elmore"
-      person_id: "101510"
       billing: null
       start: null
       end: null
@@ -733,7 +642,6 @@ No pre-Broadway engagement recorded.
 | Angela Crane | Anita Gillette |
 | Augie Masters | Leon Janney |
 | Beggar; Bum; Dancer; Sparkenbroke | Bill Richards |
-| Bum | James Moore |
 | Bum; Dancer; First Young Man | Larry Roquemore |
 | Bum; Sailor | James Moore |
 | Carruthers | Brandon Maggart |
@@ -741,8 +649,6 @@ No pre-Broadway engagement recorded.
 | Charlie Now | Joseph Elic |
 | Chief Dignitary | Stanley Simmonds |
 | Dan Kelly | Wilfrid Brambell |
-| Dancer | Sterling Clark |
-| Dancer | Kathleen Doherty |
 | Dancer; Lollypop Girl | Bettye Jenkins |
 | Dancer; One of three ladies | Eleonore Treiber |
 | Dancer; One of three ladies | Kathleen Doherty |
@@ -757,21 +663,14 @@ No pre-Broadway engagement recorded.
 | Dancer; Young Girl | Hanne Marie Reiner |
 | Englishman | Thomas Rezarf |
 | Fay Cherry | Eileen Rodgers |
-| First Young Man | Larry Roquemore |
 | Hop Kelly | Don Francks |
 | Jack Mulligan | Mickey Shaughnessy |
-| James | Steve Elmore |
 | James; Singer | Steve Elmore |
-| Lollypop Girl | Bettye Jenkins |
 | Mayor Tully | Hamilton Camp |
-| One of three ladies | Leslie Franzos |
 | One of three tough guys | Louis Kosman |
-| Police Chief | J Vernon Oaks |
 | Police Chief; Singer | J Vernon Oaks |
-| Policeman | Robert L Hultman |
 | Policeman; Singer | Robert L Hultman |
 | Sailor | "ii" James Moore |
-| Second Young Man | Paul Charles |
 | Singer | Walter P Brown |
 | Singer | William Wendt |
 | Singer | Carol Joplin |
@@ -784,14 +683,11 @@ No pre-Broadway engagement recorded.
 | Sparkenbroke (the butler) | Bill Richards |
 | Stickpin Sidney Crane | Jesse White |
 | Stickpin Sidney Crane | Jessie White |
-| The Drunk | Ron Stratton |
-| The Redhead | Lynn Fields |
 | Three Ladies | Eleonore Treiber |
 | Three Tough Guys | Anthony De Vecchi |
 | Three Tough Guys | Louis Kosman |
 | Three Tough Guys | Michael Nestor |
 | Tough Kid | Barbara Monte |
-| Young Girl | Hanne Marie Reiner |
 
 Roles are alphabetical; the source does not preserve billing order.
 

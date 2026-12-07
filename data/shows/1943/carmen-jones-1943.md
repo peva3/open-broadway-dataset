@@ -38,20 +38,6 @@ people:
       end: null
       note: null
     - character: "Ensemble/Other Roles"
-      performer: "Albert Bailey"
-      person_id: "2008"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Alford Pierre"
-      person_id: "2849"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
       performer: "Andrew Taylor"
       person_id: "4806"
       billing: null
@@ -233,13 +219,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Edward Christopher"
-      person_id: "27766"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Rum"
       performer: "Edward Lee Tyler"
       person_id: "28077"
@@ -248,22 +227,8 @@ people:
       end: null
       note: null
     - character: "Ensemble/Other Roles"
-      performer: "Edward Roche"
-      person_id: "28254"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
       performer: "Edwina Divers"
       person_id: "28613"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Soldier"
-      performer: "Elijah Hodges"
-      person_id: "29327"
       billing: null
       start: null
       end: null
@@ -285,13 +250,6 @@ people:
     - character: "Dancer"
       performer: "Erona Harris"
       person_id: "31676"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Ethel White"
-      person_id: "32233"
       billing: null
       start: null
       end: null
@@ -324,30 +282,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble"
-      performer: "Fredye Marshall"
-      person_id: "37131"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble/Other Roles"
       performer: "George Dosher"
       person_id: "38621"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "George Willis"
-      person_id: "39615"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Gilbert Irvis"
-      person_id: "40481"
       billing: null
       start: null
       end: null
@@ -408,13 +345,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble/Other Roles"
-      performer: "James Holman"
-      person_id: "51658"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Child"
       performer: "\"i\" James Scott"
       person_id: "52138"
@@ -425,13 +355,6 @@ people:
     - character: "Frankie"
       performer: "Jessica Russell"
       person_id: "55202"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Joe Green"
-      person_id: "56335"
       billing: null
       start: null
       end: null
@@ -527,13 +450,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Melvin Howard"
-      person_id: "78172"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble"
       performer: "Mildred Saffold"
       person_id: "79868"
@@ -562,23 +478,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Joe"
-      performer: "Napoleon Reed"
-      person_id: "83695"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble"
       performer: "Oliver Busch"
       person_id: "85950"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Oliver Hamilton"
-      person_id: "85972"
       billing: null
       start: null
       end: null
@@ -600,13 +502,6 @@ people:
     - character: "Ensemble/Other Roles"
       performer: "Randall Steplight"
       person_id: "91306"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dancing Boxer"
-      performer: "Randolph Sawyer"
-      person_id: "91338"
       billing: null
       start: null
       end: null
@@ -668,43 +563,8 @@ people:
       end: null
       note: null
     - character: "Ensemble/Other Roles"
-      performer: "Robert Smith"
-      person_id: "94826"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
       performer: "Robert Woodland"
       person_id: "95012"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Royce Wallace"
-      person_id: "96679"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Ruth Crumpton"
-      person_id: "97111"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dancing Boxer"
-      performer: "Sheldon B Hoskins"
-      person_id: "99676"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Sibol Cain"
-      person_id: "100014"
       billing: null
       start: null
       end: null
@@ -719,20 +579,6 @@ people:
     - character: "Ensemble/Other Roles"
       performer: "Theresa Merritte"
       person_id: "104255"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Tony Fleming Jr."
-      person_id: "105886"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Card Player"
-      performer: "Urylee Leonardos"
-      person_id: "106476"
       billing: null
       start: null
       end: null
@@ -782,13 +628,6 @@ people:
     - character: "Poncho"
       performer: "William Dillard"
       person_id: "110499"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Child"
-      performer: "William Jones"
-      person_id: "110963"
       billing: null
       start: null
       end: null
@@ -1471,13 +1310,11 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Bartender; Bullett Head; Ensemble | Melvin Howard |
 | Boy; Dancer | James Flash Riley |
-| Card Player | Urylee Leonardos |
 | Card Player; Ensemble | Urylee Leonardos |
 | Card Player; Ensemble | Ethel White |
 | Card Player; Sally; Ensemble | Sibol Cain |
 | Carmen | Muriel Rahn |
 | Carmen | Muriel Smith |
-| Child | William Jones |
 | Child | Carlos Van Puten |
 | Child | Carlos Van Putten |
 | Child | Albert Bailey |
@@ -1526,8 +1363,6 @@ No pre-Broadway engagement recorded.
 | Dancer | Randolph Scott |
 | Dancer | Rhoda Johnson |
 | Dancer | Richard James |
-| Dancing Boxer | Randolph Sawyer |
-| Dancing Boxer | Sheldon B Hoskins |
 | Dancing Boxer; Dancer | Randolph Sawyer |
 | Dancing Boxer; Dancer | Sheldon B Hoskins |
 | Dancing Girl; Ensemble | Ruth Crumpton |
@@ -1544,12 +1379,9 @@ No pre-Broadway engagement recorded.
 | Ensemble | Chauncey Reynolds |
 | Ensemble | Clarence Jones |
 | Ensemble | Clarice Crawford |
-| Ensemble | Alford Pierre |
 | Ensemble | Edwina Divers |
 | Ensemble | Elsie Kennedy |
-| Ensemble | Ethel White |
 | Ensemble | Fred Randall |
-| Ensemble | Fredye Marshall |
 | Ensemble | George Dosher |
 | Ensemble | Harold Taylor |
 | Ensemble | Howard Carter |
@@ -1570,9 +1402,7 @@ No pre-Broadway engagement recorded.
 | Ensemble | Randall Steplight |
 | Ensemble | Richard DeVaultier |
 | Ensemble | Robert Woodland |
-| Ensemble/Other Roles | Sibol Cain |
 | Ensemble/Other Roles | Theresa Merritte |
-| Ensemble/Other Roles | Tony Fleming Jr. |
 | Ensemble/Other Roles | Valerie Black |
 | Ensemble/Other Roles | Vera McNichols |
 | Ensemble/Other Roles | Betty Nichols |
@@ -1583,39 +1413,26 @@ No pre-Broadway engagement recorded.
 | Ensemble/Other Roles | Chauncey Reynolds |
 | Ensemble/Other Roles | Clarence Jones |
 | Ensemble/Other Roles | Clarice Crawford |
-| Ensemble/Other Roles | Albert Bailey |
-| Ensemble/Other Roles | Edward Christopher |
-| Ensemble/Other Roles | Edward Roche |
 | Ensemble/Other Roles | Edwina Divers |
 | Ensemble/Other Roles | George Dosher |
-| Ensemble/Other Roles | George Willis |
-| Ensemble/Other Roles | Gilbert Irvis |
 | Ensemble/Other Roles | Harold Taylor |
 | Ensemble/Other Roles | Hubert Dilworth |
 | Ensemble/Other Roles | Andrew Taylor |
 | Ensemble/Other Roles | J Prioreau Gray |
-| Ensemble/Other Roles | James Holman |
-| Ensemble/Other Roles | Joe Green |
 | Ensemble/Other Roles | Anne Dixon |
 | Ensemble/Other Roles | Maithe Marshall |
 | Ensemble/Other Roles | Marguerite Duncan |
 | Ensemble/Other Roles | Audrey Graham |
-| Ensemble/Other Roles | Melvin Howard |
 | Ensemble/Other Roles | Miriam Burton |
-| Ensemble/Other Roles | Oliver Hamilton |
 | Ensemble/Other Roles | Randall Steplight |
 | Ensemble/Other Roles | Rhoda Johnson |
 | Ensemble/Other Roles | Richard DeVaultier |
-| Ensemble/Other Roles | Robert Smith |
 | Ensemble/Other Roles | Robert Woodland |
-| Ensemble/Other Roles | Royce Wallace |
-| Ensemble/Other Roles | Ruth Crumpton |
 | Foreman; Soldier; Ensemble | Robert Clarke |
 | Frankie | Jessica Russell |
 | Girl; Dancer | Royce Wallace |
 | Husky Miller | Glenn Bryant |
 | Joe | Luther Saxon |
-| Joe | Napoleon Reed |
 | Miss Higgins; Ensemble | Fredye Marshall |
 | Mr. Higgins | P Jay Sidney |
 | Myrt | June Hawkins |
@@ -1625,7 +1442,6 @@ No pre-Broadway engagement recorded.
 | Rum | Edward Lee Tyler |
 | Sergeant Brown | Jack Carr |
 | Soldier | William Woolfolk |
-| Soldier | Elijah Hodges |
 | Soldier; Ensemble | Elijah Hodges |
 | Soldier; Ensemble | George Willis |
 | T-Bone; Ensemble | Edward Roche |

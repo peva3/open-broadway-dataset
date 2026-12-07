@@ -38,27 +38,6 @@ people:
       end: null
       note: null
     - character: "Performer"
-      performer: "Gregory Butler"
-      person_id: "41952"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Jodi Capeless"
-      person_id: "56184"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Jon Paul Mateo"
-      person_id: "59080"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
       performer: "Michael Feinstein"
       person_id: "78656"
       billing: null
@@ -614,9 +593,6 @@ No pre-Broadway engagement recorded.
 | Benito | Jon Paul Mateo |
 | Bruno | Gregory Butler |
 | Performer | Edna Everage |
-| Performer | Gregory Butler |
-| Performer | Jodi Capeless |
-| Performer | Jon Paul Mateo |
 | Performer | Michael Feinstein |
 | Performer | Barry Humphries |
 | Stage Manager | Jodi Capeless |

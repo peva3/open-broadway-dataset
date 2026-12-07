@@ -72,30 +72,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Harlequin"
-      performer: "Guy Standing"
-      person_id: "42380"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Scaramouche"
       performer: "Hale Norcross"
       person_id: "42962"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Pantaloon"
-      performer: "Harry Davenport"
-      person_id: "43890"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Columbine"
-      performer: "Jane Cowl"
-      person_id: "52523"
       billing: null
       start: null
       end: null
@@ -121,23 +100,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Peter Parrot"
-      performer: "Philip Merivale"
-      person_id: "89793"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Hamlet"
       performer: "Richard Nicholls"
       person_id: "93008"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Principe Guilio di Caravodossi"
-      performer: "Robert Lowe"
-      person_id: "94453"
       billing: null
       start: null
       end: null
@@ -335,7 +300,6 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| Columbine | Jane Cowl |
 | Columbine; Judy | Jane Cowl |
 | Desti; Harlequin | Guy Standing |
 | Doge of Venice | William Randall |
@@ -347,14 +311,10 @@ No pre-Broadway engagement recorded.
 | Gondolier | Garner Weed |
 | Gown-Boy | Ben W Barnett |
 | Hamlet | Richard Nicholls |
-| Harlequin | Guy Standing |
 | Horatio | Coburn Goodwin |
 | Joey; Principe Guilio di Caravodossi | Robert Lowe |
-| Pantaloon | Harry Davenport |
 | Pantaloon; Papa Louis | Harry Davenport |
-| Peter Parrot | Philip Merivale |
 | Peter Parrot; Pierrot | Philip Merivale |
-| Principe Guilio di Caravodossi | Robert Lowe |
 | Principessa Guilio di Caravodossi | Esther Stockton |
 | Punch | Leo Stark |
 | Scaramouche | Hale Norcross |

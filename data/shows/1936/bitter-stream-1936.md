@@ -86,23 +86,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Farmer From Sulmona"
-      performer: "Franklin Heller"
-      person_id: "36174"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble"
       performer: "Harry Davis"
       person_id: "43893"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Goriano"
-      performer: "Harry Levian"
-      person_id: "44177"
       billing: null
       start: null
       end: null
@@ -149,30 +135,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Don Abacchio"
-      performer: "Malcolm Lee Beggs"
-      person_id: "71772"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Inspector"
       performer: "Manart Kippen"
       person_id: "71844"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Angelina"
-      performer: "Marjorie Wood"
-      person_id: "74525"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Maid"
-      performer: "Millicent Green"
-      person_id: "79983"
       billing: null
       start: null
       end: null
@@ -215,13 +180,6 @@ people:
     - character: "Ensemble"
       performer: "Sam Gordon"
       person_id: "98089"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Promoter"
-      performer: "Sidney Packer"
-      person_id: "100141"
       billing: null
       start: null
       end: null
@@ -464,7 +422,6 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| Angelina | Marjorie Wood |
 | Angelina; The Promoter's Wife | Marjorie Wood |
 | Baldissera | Frank Conlan |
 | Berardo | Albert Dekker |
@@ -472,7 +429,6 @@ No pre-Broadway engagement recorded.
 | Blackshirt | Jerry Sylvan |
 | Blackshirt; Farmer From Sulmona | Franklin Heller |
 | Della Croce | Walter Beck |
-| Don Abacchio | Malcolm Lee Beggs |
 | Don Abacchio; Prison Guard | Malcolm Lee Beggs |
 | Don Circonstantza | Lee J Cobb |
 | Elvira | Lili Eisenlohr Valenty |
@@ -487,18 +443,14 @@ No pre-Broadway engagement recorded.
 | Ensemble | Sam Gordon |
 | Ensemble; Promoter | Sidney Packer |
 | Farmer | PA Xantho |
-| Farmer From Sulmona | Franklin Heller |
 | Fillipo | Sydney Mason |
-| Goriano | Harry Levian |
 | Goriano; Farmer From Sulmona | Harry Levian |
 | Inspector | Manart Kippen |
 | Lisabetta | Hester Sondergaard |
 | Losurdo | "ii" Robert Harris |
 | Losurdo | Robert Harris |
-| Maid | Millicent Green |
 | Michel Zompa | Charles Jordan |
 | Pelino; Santo | Carlos Conte |
-| Promoter | Sidney Packer |
 | Rosalia; Maid | Millicent Green |
 | Santo | Carlo Conte |
 | Scarpone | Vincent Sherman |

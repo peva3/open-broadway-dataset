@@ -59,20 +59,6 @@ people:
       end: null
       note: null
     - character: "Performer"
-      performer: "Christopher Chadman"
-      person_id: "18039"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Edward Love"
-      person_id: "28090"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
       performer: "Gail Benedict"
       person_id: "37504"
       billing: null
@@ -89,13 +75,6 @@ people:
     - character: "Performer"
       performer: "Jill Cook"
       person_id: "55375"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "John Mineo"
-      person_id: "58173"
       billing: null
       start: null
       end: null
@@ -142,13 +121,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Singer"
-      performer: "Wayne Cilento"
-      person_id: "109592"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Dance Alternate"
       performer: "William Whitener"
       person_id: "111706"
@@ -177,13 +149,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Performer; Performer"
-      performer: "Richard Korthaze"
-      person_id: "92889"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Performer; Singer"
       performer: "Edward Love"
       person_id: "28090"
@@ -194,13 +159,6 @@ people:
     - character: "Performer; Singer"
       performer: "John Mineo"
       person_id: "58173"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer; Performer"
-      performer: "Charles Ward"
-      person_id: "17122"
       billing: null
       start: null
       end: null
@@ -1496,26 +1454,20 @@ No pre-Broadway engagement recorded.
 | Performer | Vicki Frederick |
 | Performer | Blane Savage |
 | Performer | Charles Ward |
-| Performer | Christopher Chadman |
-| Performer | Edward Love |
 | Performer | Gail Benedict |
 | Performer | Gregory B Drotar |
 | Performer | Ann Reinking |
 | Performer | Jill Cook |
-| Performer | John Mineo |
 | Performer | Karen Burke |
 | Performer | Karen G Burke |
 | Performer | Linda Haberman |
 | Performer | René Ceballos |
 | Performer | Richard Korthaze |
 | Performer | Sandahl Bergman |
-| Performer; Performer | Charles Ward |
-| Performer; Performer | Richard Korthaze |
 | Performer; Singer | Wayne Cilento |
 | Performer; Singer | Christopher Chadman |
 | Performer; Singer | Edward Love |
 | Performer; Singer | John Mineo |
-| Singer | Wayne Cilento |
 
 Roles are alphabetical; the source does not preserve billing order.
 

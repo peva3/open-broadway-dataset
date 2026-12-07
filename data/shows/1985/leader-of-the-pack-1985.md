@@ -30,20 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Performer"
-      performer: "Annie Golden"
-      person_id: "6040"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Shelley"
-      performer: "Barbara Yeager"
-      person_id: "8429"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble"
       performer: "Christopher Gregory"
       person_id: "18083"
@@ -58,37 +44,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Performer"
-      performer: "Darlene Love"
-      person_id: "21297"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Dennis Bailey"
-      person_id: "22998"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Dinah Manoff"
-      person_id: "23598"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ellie Greenwich (1980's)"
       performer: "Ellie Greenwich"
       person_id: "30036"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Gina"
-      performer: "Gina Taylor"
-      person_id: "40605"
       billing: null
       start: null
       end: null
@@ -103,13 +61,6 @@ people:
     - character: "Ensemble"
       performer: "Joey Sheck"
       person_id: "56670"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Keith McDaniel"
-      person_id: "63001"
       billing: null
       start: null
       end: null
@@ -145,27 +96,6 @@ people:
     - character: "Lounge Singer"
       performer: "Pattie Darcy"
       person_id: "87373"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "D.J. Voice"
-      performer: "Peter Neptune"
-      person_id: "89353"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dance Couple - Woman"
-      performer: "Shirley Black Brown"
-      person_id: "99890"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Rosie"
-      performer: "Zora Rasmussen"
-      person_id: "112637"
       billing: null
       start: null
       end: null
@@ -878,10 +808,8 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Annie Golden | Annie Golden |
-| D.J. Voice | Peter Neptune |
 | D.J. Voice; Ensemble | Peter Neptune |
 | Dance Couple - Man; Ensemble | Keith McDaniel |
-| Dance Couple - Woman | Shirley Black Brown |
 | Dance Couple - Woman; Ensemble | Shirley Black Brown |
 | Darlene Love | Darlene Love |
 | Ellie Greenwich (1980's) | Ellie Greenwich |
@@ -890,7 +818,6 @@ No pre-Broadway engagement recorded.
 | Ensemble | Danny Herman |
 | Ensemble | Jodi Moccia |
 | Ensemble | Joey Sheck |
-| Ensemble | Keith McDaniel |
 | Ensemble | Kevyn Morrow |
 | Ensemble | Lisa Grant |
 | Ensemble | Lon Hoyt |
@@ -899,16 +826,9 @@ No pre-Broadway engagement recorded.
 | Ensemble; Mickey; Waitress | Jasmine Guy |
 | Ensemble; Rosie | Zora Rasmussen |
 | Ensemble; Shelley | Barbara Yeager |
-| Gina | Gina Taylor |
 | Gus Sharkey | Dennis Bailey |
 | Jeff Barry | Patrick Cassidy |
 | Lounge Singer | Pattie Darcy |
-| Performer | Darlene Love |
-| Performer | Dennis Bailey |
-| Performer | Dinah Manoff |
-| Performer | Annie Golden |
-| Rosie | Zora Rasmussen |
-| Shelley | Barbara Yeager |
 | Young Ellie Greenwich (1960s) | Dinah Manoff |
 
 Roles are alphabetical; the source does not preserve billing order.

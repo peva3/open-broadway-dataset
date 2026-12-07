@@ -37,13 +37,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "A Man"
-      performer: "Clark Gable"
-      person_id: "18709"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "A Boy"
       performer: "Clyde Stork"
       person_id: "19226"
@@ -79,20 +72,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "A Young Man"
-      performer: "Hal K Dawson"
-      person_id: "42906"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Another Man"
-      performer: "Hugh M Hite"
-      person_id: "47700"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "A Lawyer for Prosecution"
       performer: "\"ii\" James Macdonald"
       person_id: "51848"
@@ -117,13 +96,6 @@ people:
     - character: "A Lawyer for Defense"
       performer: "John Connery"
       person_id: "57155"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "A Bailiff"
-      performer: "John Hanley"
-      person_id: "57654"
       billing: null
       start: null
       end: null
@@ -159,13 +131,6 @@ people:
     - character: "A Nurse"
       performer: "Nancy Allen"
       person_id: "83411"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "A Court Reporter"
-      performer: "Otto Frederick"
-      person_id: "86346"
       billing: null
       start: null
       end: null
@@ -391,10 +356,8 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| A Bailiff | John Hanley |
 | A Bellboy; A Court Reporter | Otto Frederick |
 | A Boy | Clyde Stork |
-| A Court Reporter | Otto Frederick |
 | A Doctor | Monroe Childs |
 | A Filing Clerk | Leopold Badia |
 | A Girl | Zenaide Ziegfeld |
@@ -403,7 +366,6 @@ No pre-Broadway engagement recorded.
 | A Lawyer for Defense | John Connery |
 | A Lawyer for Prosecution | "ii" James Macdonald |
 | A Lawyer for Prosecution | James Macdonald |
-| A Man | Clark Gable |
 | A Man | Jess Sidney |
 | A Man (Richard Roe) | Clark Gable |
 | A Matron | Charles Willard |
@@ -417,11 +379,9 @@ No pre-Broadway engagement recorded.
 | A Stenographer | Grace Atwell |
 | A Telephone Girl | Millicent Green |
 | A Waiter; A Bailiff; A Jailer | John Hanley |
-| A Young Man | Hal K Dawson |
 | A Young Man; Third Reporter | Hal K Dawson |
 | A Young Woman | Zita Johann |
 | An Adding Clerk | Conway Washburne |
-| Another Man | Hugh M Hite |
 | Another Man; Second Reporter | Hugh M Hite |
 
 Roles are alphabetical; the source does not preserve billing order.

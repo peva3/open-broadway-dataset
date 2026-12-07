@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Ensemble"
-      performer: "Abdoulaye N'Gom"
-      person_id: "548"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Simon Pilkings"
       performer: "Alan Coates"
       person_id: "1784"
@@ -149,13 +142,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Constable"
-      performer: "Kenneth Arch Johnson"
-      person_id: "63280"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Drummer"
       performer: "Kimati Dinizulu"
       person_id: "63832"
@@ -173,13 +159,6 @@ people:
     - character: "Ensemble"
       performer: "Marilyn Buchanan"
       person_id: "73814"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Munir Salaam"
-      person_id: "82881"
       billing: null
       start: null
       end: null
@@ -215,13 +194,6 @@ people:
     - character: "H.R.H. The Prince"
       performer: "Roderick McLachlan"
       person_id: "95288"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Sylvia Best"
-      person_id: "102610"
       billing: null
       start: null
       end: null
@@ -665,7 +637,6 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Aide de Camp | Graeme Malcolm |
 | Conductor | Robert Cenedella |
-| Constable | Kenneth Arch Johnson |
 | Constable; Ensemble | Kenneth Arch Johnson |
 | Constable; Ensemble | Munir Salaam |
 | Drummer | Tunji Oyelana |
@@ -675,17 +646,14 @@ No pre-Broadway engagement recorded.
 | Ekeji-Oja | Celestine Heard |
 | Elesin | Earle Hyman |
 | Elesin | Arthur French |
-| Ensemble | Sylvia Best |
 | Ensemble | Vanessa Williams |
 | Ensemble | Wilhelmena T Taylor |
 | Ensemble | Byron Utley |
 | Ensemble | Gregory Ince |
-| Ensemble | Abdoulaye N'Gom |
 | Ensemble | John K Blandford |
 | Ensemble | Karen Thornton |
 | Ensemble | Marcya A Joseph |
 | Ensemble | Marilyn Buchanan |
-| Ensemble | Munir Salaam |
 | Ensemble | Nanama Amankwaa Moore |
 | Ensemble | Niamani Asante Rich |
 | Ensemble | Phyllis Yvonne Stickney |

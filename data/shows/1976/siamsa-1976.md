@@ -79,13 +79,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Solo Singer"
-      performer: "Liam Heaslip"
-      person_id: "67108"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Child"
       performer: "Marie O'Donoghue"
       person_id: "73631"
@@ -142,23 +135,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Solo Singer"
-      performer: "Sean Ahern"
-      person_id: "99110"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Child"
       performer: "Sean Heaslip"
       person_id: "99139"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "The Merrymaker"
-      performer: "Sean O'Mahony"
-      person_id: "99163"
       billing: null
       start: null
       end: null
@@ -397,13 +376,10 @@ No pre-Broadway engagement recorded.
 | Solo Dancer | Jimmy Smith |
 | Solo Dancer | John McCarthy |
 | Solo Dancer | Patricia Hanafin |
-| Solo Singer | Liam Heaslip |
 | Solo Singer | Mary Deady |
-| Solo Singer | Sean Ahern |
 | Solo Singer; The Gardener | Liam Heaslip |
 | Solo Singer; The Merrymaker | Sean O'Mahony |
 | Solo Singer; The Shoemaker | Sean Ahern |
-| The Merrymaker | Sean O'Mahony |
 
 Roles are alphabetical; the source does not preserve billing order.
 

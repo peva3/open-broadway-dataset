@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "\"Saturday Night\" dancer"
-      performer: "Albertina Vitak"
-      person_id: "2328"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Lady of the Ensemble"
       performer: "Alyce Downey"
       person_id: "4128"
@@ -58,23 +51,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "\"End of a Perfect Night\" performer"
-      performer: "Beatrice Lillie"
-      person_id: "8829"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Lady of the Ensemble"
       performer: "Bee Sullivan"
       person_id: "9005"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Andrew"
-      performer: "Bobby Clark"
-      person_id: "12259"
       billing: null
       start: null
       end: null
@@ -86,44 +65,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "\"Saturday Night\" dancer"
-      performer: "Dave Fitzgibbon"
-      person_id: "21404"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Lady of the Ensemble"
       performer: "Denny Wilson"
       person_id: "23099"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "\"A Penny For Your Thoughts\" performer"
-      performer: "Donald Burr"
-      person_id: "24188"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "\"Nonchalant\" dancer"
-      performer: "Dorothy Fitzgibbon"
-      person_id: "25074"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Policeman"
-      performer: "Douglas Gerard"
-      person_id: "25671"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "\"Unaccustomed As I Am\" performer"
-      performer: "Evelyn Hoey"
-      person_id: "32905"
       billing: null
       start: null
       end: null
@@ -142,30 +86,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "\"April in Paris dancer"
-      performer: "Jerome Andrews"
-      person_id: "54782"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Lady of the Ensemble"
       performer: "Joan English"
       person_id: "55897"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "\"Time and Tide\" performer"
-      performer: "John Hundley"
-      person_id: "57770"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "\"Off Again, On Again\" performer"
-      performer: "Katherine Hall"
-      person_id: "62268"
       billing: null
       start: null
       end: null
@@ -198,13 +121,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Commissar"
-      performer: "Lloyd Harris"
-      person_id: "68234"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Speciality Dancer"
       performer: "Margarete Slattery"
       person_id: "72737"
@@ -233,34 +149,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "The Bearded Stranger"
-      performer: "Owen Coll"
-      person_id: "86396"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "\"Boots\" Kaplan"
-      performer: "Patricia Dorn"
-      person_id: "86969"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "The Late Comer"
-      performer: "Paul McCullough"
-      person_id: "87829"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "\"Announcement\" performer"
-      performer: "Polly Porter"
-      person_id: "90305"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Speciality Dancer"
       performer: "Rose Tyrrel"
       person_id: "96238"
@@ -282,30 +170,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Red Guard"
-      performer: "Serge Krasnoff"
-      person_id: "99285"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Miner"
-      performer: "Stephen Irving"
-      person_id: "101295"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "\"Where Have We Met Before\" performer"
       performer: "Sue Hicks"
       person_id: "101927"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Specialty Performer"
-      performer: "Sunnie O'Dea"
-      person_id: "101991"
       billing: null
       start: null
       end: null
@@ -334,13 +201,6 @@ people:
     - character: "Lady of the Ensemble"
       performer: "Wanda Wood"
       person_id: "109415"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Miner"
-      performer: "William Culloo"
-      person_id: "110453"
       billing: null
       start: null
       end: null
@@ -738,33 +598,20 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| "A Penny For Your Thoughts" performer | Donald Burr |
 | "A Penny For Your Thoughts" performer; Specialty Performer | Sunnie O'Dea |
-| "Announcement" performer | Polly Porter |
-| "April in Paris dancer | Jerome Andrews |
 | "April in Paris dancer; "Saturday Night" dancer | Albertina Vitak |
 | "April in Paris" dancer; "Saturday Night" dancer | Jerome Andrews |
 | "April in Paris" performer; "Nonchalant" performer; "Off Again, On Again" performer; "Saturday Night" performer; "Unaccustomed As I Am" performer; A Maid in "Mayfair" | Evelyn Hoey |
-| "Boots" Kaplan | Patricia Dorn |
 | "Boots" Kaplan; "Off Again, On Again" performer; "Where Have We Met Before" performer | Patricia Dorn |
 | "Can Can/That's Life" performer; "End of a Perfect Night" performer; Andrew; Sourdough, a Miner; Sport Cardini; The Dictator | Bobby Clark |
 | "Can Can/That's Life" performer; A Bartender; Boris, his secretary; The Late Comer | Paul McCullough |
-| "End of a Perfect Night" performer | Beatrice Lillie |
 | "End of a Perfect Night" performer; "Quel Bijou" performer; Frisco Fanny; Mrs. George Buckingham; Nancy Fixit; Penelope Goldfarb | Beatrice Lillie |
-| "Nonchalant" dancer | Dorothy Fitzgibbon |
 | "Nonchalant" dancer; "Saturday Night" dancer; "Speaking of Love" performer | Dave Fitzgibbon |
-| "Off Again, On Again" performer | Katherine Hall |
-| "Saturday Night" dancer | Dave Fitzgibbon |
-| "Saturday Night" dancer | Albertina Vitak |
-| "Time and Tide" performer | John Hundley |
-| "Unaccustomed As I Am" performer | Evelyn Hoey |
 | "Where Have We Met Before" performer | Sue Hicks |
 | Alice Bread; "Nonchalant" dancer; "Saturday Night" dancer; "Speaking of Love" performer; A Maid in "The Girl Friend" | Dorothy Fitzgibbon |
 | An Actress; Lady Slosh; Windsor's Wife; "Off Again, On Again" performer | Katherine Hall |
-| Andrew | Bobby Clark |
 | Butler; Gus Windsor; Commissar; Miner | Leslie McCloud |
 | Commissar | Leslie McLeod |
-| Commissar | Lloyd Harris |
 | Commissar from the Volga; "A Penny For Your Thoughts" performer; "Speaking of Love" performer; "Unaccustomed As I Am" performer; "Where Have We Met Before" performer | Donald Burr |
 | Commissar; Miner | Stephen Irving |
 | Commissar; Miner; Policeman | Douglas Gerard |
@@ -785,13 +632,9 @@ No pre-Broadway engagement recorded.
 | Lady of the Ensemble | Ruth Porter |
 | Lady of the Ensemble; "Babs" Huneker; "Announcement" performer | Polly Porter |
 | Lord Slosh; The Bearded Stranger | Owen Coll |
-| Miner | Stephen Irving |
-| Miner | William Culloo |
 | Miner; Red Guard | William Culloo |
 | Miner; Red Guard | Serge Krasnoff |
 | Mr. George Buckingham; Stacy Updegradd; "Time and Tide" performer; "Where Have We Met Before" performer | John Hundley |
-| Policeman | Douglas Gerard |
-| Red Guard | Serge Krasnoff |
 | Speciality Dancer | Virginia Allen |
 | Speciality Dancer | Kathleen VanNoy |
 | Speciality Dancer | Kay Lazelle |
@@ -804,9 +647,6 @@ No pre-Broadway engagement recorded.
 | Speciality Dancer | Rose Tyrrel |
 | Speciality Dancer | Mary Grace Van Noy |
 | Specialty Dancer; Specialty Dancer | Kay Lazell |
-| Specialty Performer | Sunnie O'Dea |
-| The Bearded Stranger | Owen Coll |
-| The Late Comer | Paul McCullough |
 
 Roles are alphabetical; the source does not preserve billing order.
 

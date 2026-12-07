@@ -65,13 +65,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Bing Powell"
-      performer: "Bob Hope"
-      person_id: "12031"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Performer"
       performer: "\"i\" Bobby Clark"
       person_id: "12260"
@@ -89,13 +82,6 @@ people:
     - character: "Performer"
       performer: "Cass Daley"
       person_id: "15263"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Cherry Preisser"
-      person_id: "17486"
       billing: null
       start: null
       end: null
@@ -128,13 +114,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Boy Dancer"
-      performer: "Edward Browne"
-      person_id: "27729"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ziegfeld Follies Show Girl"
       performer: "Eileen O'Driscoll"
       person_id: "28792"
@@ -156,37 +135,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "The Girl in Yellow"
-      performer: "Ethel Thorsen"
-      person_id: "32212"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Lady De Vere"
-      performer: "Eve Arden"
-      person_id: "32752"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Corps de Ballet"
       performer: "Evelyn Dale"
       person_id: "32845"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ben Yost's Varsity Eight"
-      performer: "Everett West"
-      person_id: "33081"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Fanny Brice"
-      person_id: "33431"
       billing: null
       start: null
       end: null
@@ -219,20 +170,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "A Figure in Black"
-      performer: "Gene Ashley"
-      person_id: "37894"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "A Figure in Green"
-      performer: "George Church"
-      person_id: "38515"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ben Yost's Varsity Eight"
       performer: "George Enz"
       person_id: "38682"
@@ -243,13 +180,6 @@ people:
     - character: "Corps de Ballet"
       performer: "Georgia Hiden"
       person_id: "39725"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "\"Moments of Moments\" Performer"
-      performer: "Gertrude Niesen"
-      person_id: "40330"
       billing: null
       start: null
       end: null
@@ -275,13 +205,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "The Dancer"
-      performer: "Harriet Hoctor"
-      person_id: "43549"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ziegfeld Follies Dancing Girl"
       performer: "Helene Fromson"
       person_id: "45790"
@@ -296,30 +219,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Boy Dancer"
-      performer: "Herman Belmonte"
-      person_id: "46775"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Boy Dancer"
-      performer: "Howard Morgan"
-      person_id: "47489"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Performer"
       performer: "Hugh Cameron"
       person_id: "47644"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "John D. Littlefeller"
-      performer: "Hugh O'Connell"
-      person_id: "47720"
       billing: null
       start: null
       end: null
@@ -334,13 +236,6 @@ people:
     - character: "Ben Yost's Varsity Eight"
       performer: "Irving West"
       person_id: "48815"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "The Girl in Green"
-      performer: "Isabel Pulsford"
-      person_id: "48936"
       billing: null
       start: null
       end: null
@@ -366,13 +261,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Joan Crawford"
-      performer: "Jane Moxon"
-      person_id: "52700"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Performer"
       performer: "Jane Pickens"
       person_id: "52719"
@@ -380,51 +268,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Girl"
-      performer: "Jean Moorhead"
-      person_id: "53676"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ziegfeld Follies Show Girl"
-      performer: "Jessica Pepper"
-      person_id: "55193"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Charles G. Clawes"
       performer: "John Hoysradt"
       person_id: "57760"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "\"Maharanee\" Performer"
-      performer: "Josephine Baker"
-      person_id: "60136"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Elvira Mackintosh"
-      performer: "Judy Canova"
-      person_id: "60766"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "\"Sentimental Weather\" Singer/Dancer"
-      performer: "June Preisser"
-      person_id: "61489"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Mistress"
-      performer: "Lyn Leslie"
-      person_id: "70361"
       billing: null
       start: null
       end: null
@@ -457,13 +303,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ziegfeld Follies Show Girl"
-      performer: "Mary Alice Moore"
-      person_id: "75519"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ziegfeld Follies Dancing Girl"
       performer: "Maxine Darrell"
       person_id: "77474"
@@ -474,13 +313,6 @@ people:
     - character: "A Figure in Green"
       performer: "Milton Barnett"
       person_id: "80050"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Boy Dancer"
-      performer: "Milton Barnette"
-      person_id: "80051"
       billing: null
       start: null
       end: null
@@ -506,13 +338,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Nymph"
-      performer: "Peggy Quinn"
-      person_id: "88668"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ziegfeld Follies Dancing Girl"
       performer: "Peggy Thomas"
       person_id: "88705"
@@ -527,37 +352,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Doctor"
-      performer: "Ricki Tanzi"
-      person_id: "93374"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Allan"
-      performer: "Rodney McLennan"
-      person_id: "95315"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Conductor"
-      performer: "Roger Davis"
-      person_id: "95371"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Performer"
       performer: "Ruth Harrison"
       person_id: "97207"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Stan Kavanagh"
-      person_id: "100794"
       billing: null
       start: null
       end: null
@@ -583,44 +380,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "A Figure in Green"
-      performer: "Tom Draper"
-      person_id: "105367"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ziegfeld Follies Show Girl"
-      performer: "Ula Love"
-      person_id: "106389"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Nymph"
-      performer: "Vera Haal"
-      person_id: "106870"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ziegfeld Follies Dancing Girl"
       performer: "Vicki Belling"
       person_id: "107088"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Pickpocket"
-      performer: "William Quentmeyer"
-      person_id: "111344"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "The Figure With the Light"
-      performer: "Williem Van Loon"
-      person_id: "111791"
       billing: null
       start: null
       end: null
@@ -691,13 +453,6 @@ people:
     - character: "Unnamed role"
       performer: "Hugh Cameron"
       person_id: "47644"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "William Quentmeyer"
-      person_id: "111344"
       billing: null
       start: null
       end: null
@@ -1496,26 +1251,18 @@ No pre-Broadway engagement recorded.
 | "Isle in the West Indies" Dancer; "Maharanee" Performer | Josephine Baker |
 | "Isle in the West Indies" Drummer | J Ramos |
 | "Isle in the West Indies" Drummer | J Sastere |
-| "Maharanee" Performer | Josephine Baker |
-| "Moments of Moments" Performer | Gertrude Niesen |
 | "Night Flight" Dancer; The Ballerina; The Dancer | Harriet Hoctor |
-| "Sentimental Weather" Singer/Dancer | June Preisser |
-| A Figure in Black | Gene Ashley |
 | A Figure in Black; A Shadow; Boy Dancer | Gene Ashley |
 | A Figure in Black; Boy Dancer | Edward Browne |
 | A Figure in Black; Boy Dancer | Howard Morgan |
-| A Figure in Green | Tom Draper |
-| A Figure in Green | George Church |
 | A Figure in Green | Milton Barnett |
 | A Figure in Green; A Shadow; Cameraman; Casting Agent; Husband | George Church |
 | A Figure in Green; Boy Dancer | Tom Draper |
 | A Shadow; Boy Dancer | Milton Barnette |
 | A Shadow; Boy Dancer; The Figure With the Light | Williem Van Loon |
-| Allan | Rodney McLennan |
 | Allan; Clark Gable; "Dancing to Our Score" Performer; "Maharanee" Performer; "Moments of Moments" Performer | Rodney McLennan |
 | Attendant; Conductor; Photographer; Tax Collector | Roger Davis |
 | Ben Yost's Varsity Eight | Thomas Gleason |
-| Ben Yost's Varsity Eight | Everett West |
 | Ben Yost's Varsity Eight | George Enz |
 | Ben Yost's Varsity Eight | George Herman |
 | Ben Yost's Varsity Eight | Irving West |
@@ -1523,16 +1270,10 @@ No pre-Broadway engagement recorded.
 | Ben Yost's Varsity Eight | Ben Yost |
 | Ben Yost's Varsity Eight; Doctor | Ricki Tanzi |
 | Ben Yost's Varsity Eight; Pickpocket | William Quentmeyer |
-| Bing Powell | Bob Hope |
-| Boy Dancer | Edward Browne |
-| Boy Dancer | Herman Belmonte |
-| Boy Dancer | Howard Morgan |
-| Boy Dancer | Milton Barnette |
 | Boy Dancer | Prescott Brown |
 | Boy Dancer; The Grand Duke | Herman Belmonte |
 | Charles G. Clawes | John Hoysradt |
 | Charles G. Clawes; Mr. Martin; Sir Henry; Banker; Father; Official | John Hoyt |
-| Conductor | Roger Davis |
 | Corps de Ballet | Stella Clauson |
 | Corps de Ballet | Didi Skoug |
 | Corps de Ballet | Evelyn Dale |
@@ -1540,35 +1281,23 @@ No pre-Broadway engagement recorded.
 | Corps de Ballet | Georgia Hiden |
 | Corps de Ballet | Althea Elder |
 | Corps de Ballet | Marie Vanneman |
-| Doctor | Ricki Tanzi |
-| Elvira Mackintosh | Judy Canova |
 | Elvira Mackintosh; Anxious Girl; Mother | Judy Canova |
-| Girl | Jean Moorhead |
 | Girl in the Mirror | Erminie Randolph |
 | Girl; Ziegfeld Follies Dancing Girl | Jean Moorhead |
-| Joan Crawford | Jane Moxon |
 | Joan Crawford; Girl in the Mirror; Ziegfeld Follies Show Girl | Jane Moxon |
-| John D. Littlefeller | Hugh O'Connell |
 | John D. Littlefeller; Major Bones; Monty Shaeffer; Evangelist; Producer | Hugh O'Connell |
 | Juggler; Performer | Stan Kavanagh |
-| Lady De Vere | Eve Arden |
 | Lady De Vere; Miss Gherkin; Mrs. Higgins; "Dancing to Our Score" Performer; "I Can't Get Started With You" Singer; "The Economic Situation" Singer | Eve Arden |
-| Mistress | Lyn Leslie |
 | Mistress; The Girl in Blue; Ziegfeld Follies Show Girl | Lyn Leslie |
 | Mrs. Bigley (Dr. Fradler's Dilemma) | Marjorie Leach |
-| Nymph | Vera Haal |
-| Nymph | Peggy Quinn |
 | Nymph; Ziegfeld Follies Show Girl | Ula Love |
 | Nymph; Ziegfeld Follies Show Girl | Vera Haal |
 | Nymph; Ziegfeld Follies Show Girl | Mary Alice Moore |
 | Nymph; Ziegfeld Follies Show Girl | Peggy Quinn |
-| Performer | Stan Kavanagh |
 | Performer | "i" Bobby Clark |
 | Performer | California Varsity Eight |
 | Performer | Cass Daley |
-| Performer | Cherry Preisser |
 | Performer | Alex Fisher |
-| Performer | Fanny Brice |
 | Performer | Fayard Nicholas |
 | Performer | Gypsy Rose Lee |
 | Performer | Harold Nicholas |
@@ -1579,17 +1308,11 @@ No pre-Broadway engagement recorded.
 | Performer | Nicholas Brothers |
 | Performer | Ben+Yost's+Varsity+Eight |
 | Performer | Ruth Harrison |
-| Pickpocket | William Quentmeyer |
-| The Dancer | Harriet Hoctor |
-| The Figure With the Light | Williem Van Loon |
-| The Girl in Green | Isabel Pulsford |
 | The Girl in Green; Ziegfeld Follies Show Girl | Isabel Pulsford |
 | The Girl in White; Ziegfeld Follies Show Girl | Jessica Pepper |
-| The Girl in Yellow | Ethel Thorsen |
 | The Girl in Yellow; Ziegfeld Follies Show Girl | Ethel Thorsen |
 | The Singer; Alice; Dolores Del Morgan; "Isle in the West Indies" Singer; "Moments of Moments" Performer | Gertrude Niesen |
 | Unnamed role | Virginia Langdon |
-| Unnamed role | William Quentmeyer |
 | Unnamed role | Bobby Clark |
 | Unnamed role | Cass Daley |
 | Unnamed role | Alex Fisher |
@@ -1613,11 +1336,8 @@ No pre-Broadway engagement recorded.
 | Ziegfeld Follies Dancing Girl | Maxine Darrell |
 | Ziegfeld Follies Dancing Girl | Nancy Dolan |
 | Ziegfeld Follies Dancing Girl | Peggy Thomas |
-| Ziegfeld Follies Show Girl | Ula Love |
 | Ziegfeld Follies Show Girl | Eileen O'Driscoll |
 | Ziegfeld Follies Show Girl | Gloria Pierre |
-| Ziegfeld Follies Show Girl | Jessica Pepper |
-| Ziegfeld Follies Show Girl | Mary Alice Moore |
 
 Roles are alphabetical; the source does not preserve billing order.
 

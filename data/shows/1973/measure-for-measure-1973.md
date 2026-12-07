@@ -72,20 +72,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Barnardine"
-      performer: "Joel Colodner"
-      person_id: "56567"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Abhorson"
-      performer: "John Michalski"
-      person_id: "58160"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Friar Pete"
       performer: "Kevin Kline"
       person_id: "63655"
@@ -103,13 +89,6 @@ people:
     - character: "Mistress Overdone"
       performer: "Mary Lou Rosato"
       person_id: "76007"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Isabella"
-      performer: "Mary Joan Negro"
-      person_id: "76362"
       billing: null
       start: null
       end: null
@@ -463,10 +442,8 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| Abhorson | John Michalski |
 | Abhorson; Gentleman | John Michalski |
 | Angelo | David Schramm |
-| Barnardine | Joel Colodner |
 | Barnardine; Gentleman | Joel Colodner |
 | Boy | Patti LuPone |
 | Claudio | Peter Dvorsky |
@@ -475,7 +452,6 @@ No pre-Broadway engagement recorded.
 | Friar Pete | Kevin Kline |
 | Froth | Gerald Shaw |
 | Isabella | Leah Chandler |
-| Isabella | Mary Joan Negro |
 | Isabella; Mariana | Mary Joan Negro |
 | Julietta | Nita Angeletti |
 | Lady of the Town | Cynthia Herman |

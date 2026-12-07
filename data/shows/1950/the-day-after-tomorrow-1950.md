@@ -37,13 +37,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "George"
-      performer: "Bramwell Fletcher"
-      person_id: "12634"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "An Old Lady"
       performer: "Eva Leonard Boyne"
       person_id: "32626"
@@ -68,20 +61,6 @@ people:
     - character: "Ernest"
       performer: "John Merivale"
       person_id: "58148"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Venetia"
-      performer: "Madeleine Clive"
-      person_id: "71247"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Charles"
-      performer: "Melville Cooper"
-      person_id: "78150"
       billing: null
       start: null
       end: null
@@ -294,11 +273,9 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | An Old Lady | Eva Leonard Boyne |
 | Anne | Valerie Cossart |
-| Charles | Melville Cooper |
 | Charles (Lord Crayne) | Melville Cooper |
 | Dr. Shaw | George Mitchell |
 | Ernest | John Merivale |
-| George | Bramwell Fletcher |
 | George (the Duke of Bristol) | Bramwell Fletcher |
 | Gerard | Ralph Michael |
 | Helen | Monica Lang |
@@ -307,7 +284,6 @@ No pre-Broadway engagement recorded.
 | Robert Flemin | Richard Gordon |
 | The Bishop | Noel Leslie |
 | Tinne | Ralph Sumpter |
-| Venetia | Madeleine Clive |
 | Venetia (Lady Crayne) | Madeleine Clive |
 
 Roles are alphabetical; the source does not preserve billing order.

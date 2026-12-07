@@ -44,13 +44,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Unnamed role"
-      performer: "Daniel Ocko"
-      person_id: "21025"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Angela Dike"
       performer: "Gladys Feldman"
       person_id: "40770"
@@ -307,7 +300,6 @@ No pre-Broadway engagement recorded.
 | Performer | Virginia Dean |
 | Rear Admiral Wilfred Butler | Charles Wellesley |
 | Señor Miguel Arboleda | Daniel Ocko |
-| Unnamed role | Daniel Ocko |
 
 Roles are alphabetical; the source does not preserve billing order.
 

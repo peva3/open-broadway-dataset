@@ -30,44 +30,9 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Billie Bob Russell"
-      performer: "Alexander Gray"
-      person_id: "2628"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Fancy Ladies' Octette"
-      performer: "Alice White"
-      person_id: "3505"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Fancy Ladies' Octette"
-      performer: "Alyce Carter"
-      person_id: "4125"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble"
       performer: "Anne Simmons"
       person_id: "5915"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Benveneta Washington"
-      person_id: "9518"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Roustabout"
-      performer: "CW Scott"
-      person_id: "13945"
       billing: null
       start: null
       end: null
@@ -114,30 +79,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Fancy Ladies' Octette"
-      performer: "Eva Vaughan"
-      person_id: "32680"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble"
       performer: "Frederick Wilkerson"
       person_id: "37097"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "George Dickson"
-      person_id: "38610"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "George Jones Jr."
-      person_id: "38943"
       billing: null
       start: null
       end: null
@@ -191,13 +135,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Man Named Sam"
-      performer: "Joseph Attles"
-      person_id: "59395"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Blind Lemon"
       performer: "Josh White"
       person_id: "60333"
@@ -227,27 +164,6 @@ people:
       end: null
       note: null
     - character: "Ensemble"
-      performer: "Lloyd Howlett"
-      person_id: "68238"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Pimps' Quartette"
-      performer: "Louis Gilbert"
-      person_id: "69093"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Marie Fraser"
-      person_id: "73468"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
       performer: "Massie Patterson"
       person_id: "76433"
       billing: null
@@ -255,36 +171,8 @@ people:
       end: null
       note: null
     - character: "Ensemble"
-      performer: "Mattie Washington"
-      person_id: "76828"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "John Henry's Mamma"
-      performer: "Maude Simmons"
-      person_id: "77020"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
       performer: "Maudine Brown"
       person_id: "77048"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Pimps' Quartette"
-      performer: "Merritt Smith"
-      person_id: "78299"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Fancy Ladies' Octette"
-      performer: "Mildred Lassiter"
-      person_id: "79802"
       billing: null
       start: null
       end: null
@@ -338,13 +226,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "A Rouster"
-      performer: "Ray Yeates"
-      person_id: "91655"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Hell Buster"
       performer: "Robert Harvey"
       person_id: "94224"
@@ -359,20 +240,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Fancy Ladies' Octette"
-      performer: "Ruth Gibbs"
-      person_id: "97166"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Rucker's Wife"
-      performer: "Sadie McGill"
-      person_id: "97783"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble"
       performer: "Samuel A Floyd"
       person_id: "98295"
@@ -383,20 +250,6 @@ people:
     - character: "Ensemble"
       performer: "Samuel Gary"
       person_id: "98339"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "William Woolfolk"
-      person_id: "111727"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Wyer Owens Handy"
-      person_id: "112146"
       billing: null
       start: null
       end: null
@@ -765,16 +618,12 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| A Rouster | Ray Yeates |
 | A Rouster; Ensemble; Lead Heaver | Ray Yeates |
 | Bad Stacker Lee; Man Named Sam | Joseph Attles |
-| Billie Bob Russell | Alexander Gray |
 | Billie Bob Russell; Mate | Alexander Gray |
 | Blind Lemon | Josh White |
 | Carrie; Ensemble; Fancy Ladies' Octette | Benveneta Washington |
 | Deaf Man; Ensemble; John Henry's Papa | James E Lightfoot |
-| Ensemble | William Woolfolk |
-| Ensemble | Wyer Owens Handy |
 | Ensemble | Charles Welch |
 | Ensemble | Claudia Hall |
 | Ensemble | Edgar Hall |
@@ -782,8 +631,6 @@ No pre-Broadway engagement recorded.
 | Ensemble | Ernest Baskette |
 | Ensemble | Ernest Shaw |
 | Ensemble | Frederick Wilkerson |
-| Ensemble | George Dickson |
-| Ensemble | George Jones Jr. |
 | Ensemble | George Kennedy |
 | Ensemble | James Armstrong |
 | Ensemble | James B Gordon |
@@ -793,15 +640,11 @@ No pre-Broadway engagement recorded.
 | Ensemble | Kate Hall |
 | Ensemble | Katherine Hall |
 | Ensemble | Leona Avery |
-| Ensemble | Lloyd Howlett |
-| Ensemble | Marie Fraser |
 | Ensemble | Massie Patterson |
-| Ensemble | Mattie Washington |
 | Ensemble | Maudine Brown |
 | Ensemble | Nora Evans |
 | Ensemble | Oscar Brooks |
 | Ensemble | Randall Steplight |
-| Ensemble | Benveneta Washington |
 | Ensemble | Samuel A Floyd |
 | Ensemble | Samuel Gary |
 | Ensemble | Bayard Rustin |
@@ -820,28 +663,17 @@ No pre-Broadway engagement recorded.
 | Ensemble; Roustabout | CW Scott |
 | Ensemble; Rucker | George Dickson |
 | Ensemble; Rucker's Wife | Sadie McGill |
-| Fancy Ladies' Octette | Eva Vaughan |
-| Fancy Ladies' Octette | Alice White |
-| Fancy Ladies' Octette | Alyce Carter |
-| Fancy Ladies' Octette | Mildred Lassiter |
-| Fancy Ladies' Octette | Ruth Gibbs |
 | Hell Buster | Robert Harvey |
 | John Henry | Paul Robeson |
-| John Henry's Mamma | Maude Simmons |
 | John Henry's Papa | James Lightfoot |
 | Julie Anne | Ruby Elzy |
 | Julie Anne's Mamma | Henrietta Lovelace |
 | Julie Anne's Papa | George Jones Jr. |
-| Man Named Sam | Joseph Attles |
 | Mink Eye; Nud | J. De Witt Spencer |
 | Old Aunt Dinah | Minto Cato |
-| Pimps' Quartette | Louis Gilbert |
-| Pimps' Quartette | Merritt Smith |
 | Pimps' Quartette; Reader | Merritt Smith |
 | Poor Selma | Myra Johnson |
-| Roustabout | CW Scott |
 | Ruby | Musa Williams |
-| Rucker's Wife | Sadie McGill |
 | Walking Boss | Kenneth Spencer |
 
 Roles are alphabetical; the source does not preserve billing order.

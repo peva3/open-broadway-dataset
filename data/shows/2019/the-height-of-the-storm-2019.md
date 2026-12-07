@@ -30,48 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Performer"
-      performer: "Amanda Drew"
-      person_id: "4175"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Eileen Atkins"
-      person_id: "28717"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "James Hillier"
-      person_id: "51650"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Jonathan Pryce"
-      person_id: "59178"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Lisa O'Hare"
-      person_id: "68037"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Lucy Cohu"
-      person_id: "70006"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "André"
       performer: "Jonathan Pryce"
       person_id: "59178"
@@ -573,12 +531,6 @@ No pre-Broadway engagement recorded.
 | André | Jonathan Pryce |
 | Anne | Amanda Drew |
 | Madeleine | Eileen Atkins |
-| Performer | Eileen Atkins |
-| Performer | Amanda Drew |
-| Performer | James Hillier |
-| Performer | Jonathan Pryce |
-| Performer | Lisa O'Hare |
-| Performer | Lucy Cohu |
 | The Man | James Hillier |
 | The Woman | Lucy Cohu |
 | Élise | Lisa O'Hare |

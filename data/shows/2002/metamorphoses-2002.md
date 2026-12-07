@@ -30,37 +30,9 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Myrrha"
-      performer: "Anjali Bhimani"
-      person_id: "5174"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Erysichthon and others"
       performer: "Chris Kipiniak"
       person_id: "17727"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Doug Hara"
-      person_id: "25582"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Orpheus"
-      performer: "Erik Lochtefeld"
-      person_id: "31347"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Felicity Jones"
-      person_id: "33591"
       billing: null
       start: null
       end: null
@@ -82,27 +54,6 @@ people:
     - character: "Hermes and others"
       performer: "Kyle Hall"
       person_id: "64267"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Therapist"
-      performer: "Lisa Tejero"
-      person_id: "68060"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Alycon"
-      performer: "Louise Lamson"
-      person_id: "69513"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Eurydice"
-      performer: "Mariann Mayberry"
-      person_id: "73265"
       billing: null
       start: null
       end: null
@@ -989,26 +940,19 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| Alycon | Louise Lamson |
 | Alycon and others | Louise Lamson |
 | Aphrodite and others | Felicity Jones |
-| Ensemble | Doug Hara |
-| Ensemble | Felicity Jones |
 | Ensemble | Gregory Derelian |
 | Ensemble | Julienne Hanzelka Kim |
 | Erysichthon and others | Chris Kipiniak |
-| Eurydice | Mariann Mayberry |
 | Eurydice and others | Mariann Mayberry |
 | Hermes and others | Kyle Hall |
 | Midas and others | Raymond Fox |
-| Myrrha | Anjali Bhimani |
 | Myrrha and others | Anjali Bhimani |
-| Orpheus | Erik Lochtefeld |
 | Orpheus and others | Erik Lochtefeld |
 | Phaeton and others | Doug Hara |
 | Phaeton and others | Mario Campanaro |
 | Therapist | Tara Falk |
-| Therapist | Lisa Tejero |
 | Therapist and others | Lisa Tejero |
 | Unnamed role | Tara Falk |
 | Unnamed role | Christopher Donahue |

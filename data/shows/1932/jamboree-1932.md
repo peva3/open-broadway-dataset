@@ -100,13 +100,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "A Deputy Marshal"
-      performer: "Jack Clifford"
-      person_id: "50145"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Bull"
       performer: "John Alexander"
       person_id: "56758"
@@ -380,7 +373,6 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| A Deputy Marshal | Jack Clifford |
 | A Deputy Marshal; First "Bar Fly" | Jack Clifford |
 | A Gambler | Al Guin |
 | A Spokesman | John McNulty |

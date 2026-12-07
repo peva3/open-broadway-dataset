@@ -37,13 +37,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Mr. Ernest Henderson"
-      performer: "Art Barnett"
-      person_id: "6774"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Dancing Girl"
       performer: "Barbara Gaye"
       person_id: "8227"
@@ -54,13 +47,6 @@ people:
     - character: "Coolie"
       performer: "Beau Tilden"
       person_id: "8943"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Cowboy"
-      performer: "Bernard Griffin"
-      person_id: "9607"
       billing: null
       start: null
       end: null
@@ -82,13 +68,6 @@ people:
     - character: "Winnie Tate"
       performer: "Betty Anne Nyman"
       person_id: "10462"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Little Jake"
-      performer: "Bobby Hookey"
-      person_id: "12291"
       billing: null
       start: null
       end: null
@@ -142,27 +121,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Iron Tail"
-      performer: "Daniel Nagrin"
-      person_id: "21019"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Harry"
-      performer: "Don Liberto"
-      person_id: "24022"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Dorothy Richards"
-      person_id: "25356"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble"
       performer: "Duncan Noble"
       person_id: "25935"
@@ -198,13 +156,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Singer"
-      performer: "Ellen Hanley"
-      person_id: "29940"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Annie Oakley"
       performer: "Ethel Merman"
       person_id: "32134"
@@ -222,20 +173,6 @@ people:
     - character: "Dancing Girl"
       performer: "Franca Baldwin"
       person_id: "34510"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Singer"
-      performer: "Fred Rivett"
-      person_id: "36613"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Major Gordon Lillie"
-      performer: "George Lipton"
-      person_id: "39042"
       billing: null
       start: null
       end: null
@@ -310,13 +247,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Trainman"
-      performer: "John Garth III"
-      person_id: "57534"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Girl With Bouquet"
       performer: "Katrina Van Oss"
       person_id: "62790"
@@ -366,13 +296,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Mrs. Percy Ferguson"
-      performer: "Marietta Vore"
-      person_id: "73797"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Sylvia Potter-Porter"
       performer: "Marjorie Crossland"
       person_id: "74351"
@@ -415,13 +338,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble"
-      performer: "Mary Woodley"
-      person_id: "76349"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Dancing Boy"
       performer: "Michael Maule"
       person_id: "78946"
@@ -429,23 +345,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Minnie"
-      performer: "Nancy Jean Raab"
-      person_id: "83508"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Mrs. Yellow Foot"
       performer: "Nellie Ranson"
       person_id: "84342"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Louise"
-      performer: "Ostrid Lind"
-      person_id: "86295"
       billing: null
       start: null
       end: null
@@ -464,13 +366,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Timothy Gardner"
-      performer: "Pete Civello"
-      person_id: "88968"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble"
       performer: "Ray Hyson"
       person_id: "91544"
@@ -481,20 +376,6 @@ people:
     - character: "Frank Butler"
       performer: "Ray Middleton"
       person_id: "91582"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Cowboy"
-      performer: "Rob Taylor"
-      person_id: "93628"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Singer"
-      performer: "Robert Dixon"
-      person_id: "93987"
       billing: null
       start: null
       end: null
@@ -527,13 +408,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Singer"
-      performer: "Ruth Vrana"
-      person_id: "97469"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Dancing Girl"
       performer: "Tessie Carrano"
       person_id: "103606"
@@ -558,13 +432,6 @@ people:
     - character: "Singer"
       performer: "Vincent Henry"
       person_id: "107433"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Pawnee's Messenger"
-      performer: "Walter John"
-      person_id: "109139"
       billing: null
       start: null
       end: null
@@ -1697,8 +1564,6 @@ No pre-Broadway engagement recorded.
 | Col. Wm. F. Cody (Buffalo Bill) | William Oneal |
 | Coolie | Beau Tilden |
 | Cowboy | Jack Pierce |
-| Cowboy | Rob Taylor |
-| Cowboy | Bernard Griffin |
 | Cowboy; Dr. Percy Ferguson | Bernard Griffin |
 | Cowboy; John; Mr. Clay | Rob Taylor |
 | Cowgirl; Ensemble | Franca Baldwin |
@@ -1722,7 +1587,6 @@ No pre-Broadway engagement recorded.
 | Dolly Tate | Lea Penman |
 | Ensemble | Vincent Henry |
 | Ensemble | William Weslow |
-| Ensemble | Dorothy Richards |
 | Ensemble | Duncan Noble |
 | Ensemble | Dusty McCaffrey |
 | Ensemble | Edward Pfeiffer |
@@ -1732,7 +1596,6 @@ No pre-Broadway engagement recorded.
 | Ensemble | Janice Bodenhoff |
 | Ensemble | Kenneth Whelan |
 | Ensemble | Marvin Goodis |
-| Ensemble | Mary Woodley |
 | Ensemble | Ray Hyson |
 | Ensemble | Roslynd Lowe |
 | Ensemble | Roy Milton |
@@ -1751,50 +1614,35 @@ No pre-Broadway engagement recorded.
 | Freddie | Robert Dixon |
 | Girl in Pink | Christina Lind |
 | Girl With Bouquet | Katrina Van Oss |
-| Harry | Don Liberto |
 | Harry; Mr. Schuyler Adams | Don Liberto |
-| Iron Tail | Daniel Nagrin |
 | Iron Tail; The Wild Horse (Ceremonial Dancer) | Daniel Nagrin |
 | Jessie | Camilla De Witt |
 | Jessie (Another Sister) | Camilla DeWitt |
 | Little Boy | Clifford Sales |
 | Little Girl | Mary Ellen Glass |
-| Little Jake | Bobby Hookey |
 | Little Jake (Her Brother) | Bobby Hookey |
 | Little Jake (Her Brother) | Clifford Sales |
-| Louise | Ostrid Lind |
 | Mac | Cliff Dunstan |
 | Mac | Clifford Dunstan |
 | Major Domo; Trainman | John Garth III |
-| Major Gordon Lillie | George Lipton |
 | Major Gordon Lillie (Pawnee Bill) | George Lipton |
 | Mary | Ellen Hanley |
-| Minnie | Nancy Jean Raab |
 | Minnie (Annie's Sister) | Nancy Jean Raab |
-| Mr. Ernest Henderson | Art Barnett |
 | Mrs. Black Tooth | Elizabeth Malone |
 | Mrs. Ernest Henderson | Truly Barbara |
 | Mrs. Little Horse | Alma Ross |
-| Mrs. Percy Ferguson | Marietta Vore |
 | Mrs. Yellow Foot | Nellie Ranson |
 | Nellie | Marlene Cameron |
-| Pawnee's Messenger | Walter John |
 | Pawnee's Messenger; Yellow Foot | Walter John |
 | Riding Mistress | Lubov Roudenko |
 | Second Waiter | Leon Bibb |
 | Singer | Vincent Henry |
-| Singer | Ellen Hanley |
-| Singer | Fred Rivett |
 | Singer | Jack Byron |
 | Singer | Jet MacDonald |
-| Singer | Robert Dixon |
 | Singer | Ruth Strickland |
-| Singer | Ruth Vrana |
 | Sylvia Potter-Porter | Marjorie Crossland |
-| Timothy Gardner | Pete Civello |
 | Tommy Keeler | Kenneth Bowers |
 | Tommy Keeler | Kenny Bowers |
-| Trainman | John Garth III |
 | Unnamed role | Milton Watson |
 | Unnamed role | Bert Freed |
 | Winnie Tate | Betty Anne Nyman |

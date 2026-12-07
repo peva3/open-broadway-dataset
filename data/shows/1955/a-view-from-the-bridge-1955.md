@@ -51,13 +51,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Unnamed role"
-      performer: "Russell Collins"
-      person_id: "96932"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Eddie"
       performer: "Van Heflin"
       person_id: "106670"
@@ -404,7 +397,6 @@ No pre-Broadway engagement recorded.
 | Unnamed role | Jack Sheehan |
 | Unnamed role | Michael Lewin |
 | Unnamed role | Peggy Meredith |
-| Unnamed role | Russell Collins |
 
 Roles are alphabetical; the source does not preserve billing order.
 

@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Elaine (The Delights)"
-      performer: "Alyson Reed"
-      person_id: "4154"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Charles Castleton"
       performer: "Brent Barrett"
       person_id: "12752"
@@ -51,23 +44,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Hotel Guest"
-      performer: "Candy Cook"
-      person_id: "14143"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Bebe"
       performer: "Cheryl Howard"
       person_id: "17503"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ice Skater"
-      performer: "Colleen Ashton"
-      person_id: "19345"
       billing: null
       start: null
       end: null
@@ -110,13 +89,6 @@ people:
     - character: "Reverend Oliver Boyle"
       performer: "IM Hobson"
       person_id: "47884"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Hotel Guest"
-      performer: "James Fatta"
-      person_id: "51505"
       billing: null
       start: null
       end: null
@@ -191,30 +163,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Hotel Guest"
-      performer: "Peter Wandel"
-      person_id: "89465"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Bellboy"
-      performer: "Philip Mollet"
-      person_id: "89799"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Johannes Hartog"
       performer: "Reuben Singer"
       person_id: "92294"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Omaha Person"
-      performer: "Robin Stephens"
-      person_id: "95180"
       billing: null
       start: null
       end: null
@@ -728,7 +679,6 @@ No pre-Broadway engagement recorded.
 | "Harry's Double"; Harry; Hotel Guest; Waiter | Brian Sutherland |
 | A Rich Man; Hotel Guest; Rink Attendant; Violinist | James Fatta |
 | Bebe | Cheryl Howard |
-| Bellboy | Philip Mollet |
 | Bellboy; Harry; Hotel Guest | Philip Mollet |
 | Captain Mueller | Noel Craig |
 | Charles Castleton | Brent Barrett |
@@ -737,22 +687,16 @@ No pre-Broadway engagement recorded.
 | Dr. Josef Winkler | George Rose |
 | Edward Dunlop | Jeff Keller |
 | Elaine | Alyson Reed |
-| Elaine (The Delights) | Alyson Reed |
 | Harry Aikens | Len Cariou |
 | Harry's Double (Pas de deux) | Brian Sutherland |
 | Harry; Hotel Guest; Omaha Person | Peter Wandel |
 | Heinrich Halloway | Joseph Kolinski |
 | Hester Boyle | Joyce Worsley |
-| Hotel Guest | Candy Cook |
-| Hotel Guest | James Fatta |
 | Hotel Guest | Linda Poser |
 | Hotel Guest | Mary Dale |
-| Hotel Guest | Peter Wandel |
 | Hotel Guest; Ice Skater | Colleen Ashton |
 | Hotel Guest; Omaha Person | Candy Cook |
-| Ice Skater | Colleen Ashton |
 | Johannes Hartog | Reuben Singer |
-| Omaha Person | Robin Stephens |
 | Performer | Joanne Genelle |
 | Performer | Mark LaManna |
 | Reverend Oliver Boyle | I M Hobson |

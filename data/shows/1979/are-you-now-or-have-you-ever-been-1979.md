@@ -30,90 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Performer"
-      performer: "Avery Brooks"
-      person_id: "7828"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Dennis Lipscomb"
-      person_id: "23049"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Frank Gero"
-      person_id: "35480"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "James Rebhorn"
-      person_id: "52076"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Jerry ver Dorn"
-      person_id: "55059"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Mel Winkler"
-      person_id: "78030"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Mike Kellin"
-      person_id: "79606"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Raymond Baker"
-      person_id: "91665"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Sidney Eden"
-      person_id: "100093"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Tom Brennan"
-      person_id: "105308"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Tom Fuccello"
-      person_id: "105396"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Woji Gero"
-      person_id: "112070"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Larry Parkswitness"
       performer: "Raymond Baker"
       person_id: "91665"
@@ -398,18 +314,6 @@ No pre-Broadway engagement recorded.
 | Lionel Stander | Mike Kellin |
 | Narrator | Woji Gero |
 | Paul Robeson | Avery Brooks |
-| Performer | Sidney Eden |
-| Performer | Tom Brennan |
-| Performer | Tom Fuccello |
-| Performer | Woji Gero |
-| Performer | Dennis Lipscomb |
-| Performer | Frank Gero |
-| Performer | James Rebhorn |
-| Performer | Jerry ver Dorn |
-| Performer | Mel Winkler |
-| Performer | Avery Brooks |
-| Performer | Mike Kellin |
-| Performer | Raymond Baker |
 | Sam G. Woodwitness | Sidney Eden |
 
 Roles are alphabetical; the source does not preserve billing order.

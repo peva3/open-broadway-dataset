@@ -31,13 +31,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Ensemble"
-      performer: "Allan Ware"
-      person_id: "3726"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Pish-Tush"
       performer: "Allen Waterous"
       person_id: "3830"
@@ -60,13 +53,6 @@ people:
       end: null
       note: null
     - character: "Ensemble"
-      performer: "Caroline Cantlin"
-      person_id: "14903"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
       performer: "Celia Schiffrin"
       person_id: "15734"
       billing: null
@@ -83,13 +69,6 @@ people:
     - character: "Ensemble"
       performer: "Doris Reed"
       person_id: "24743"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Doris Snyder"
-      person_id: "24754"
       billing: null
       start: null
       end: null
@@ -125,13 +104,6 @@ people:
     - character: "Ensemble"
       performer: "Frank Murray"
       person_id: "35797"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Geraldine Olive"
-      person_id: "40001"
       billing: null
       start: null
       end: null
@@ -199,13 +171,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "The Mikado's Bodyguard"
-      performer: "John Willard"
-      person_id: "58836"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Peep-Bo"
       performer: "Laura Ferguson"
       person_id: "64905"
@@ -220,13 +185,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "The Mikado's Bodyguard"
-      performer: "Lloyd Ericson"
-      person_id: "68226"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble"
       performer: "Margaret Henzel"
       person_id: "72460"
@@ -237,13 +195,6 @@ people:
     - character: "Ensemble"
       performer: "Margaret Walker"
       person_id: "72705"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Olga Schumacher"
-      person_id: "85797"
       billing: null
       start: null
       end: null
@@ -265,13 +216,6 @@ people:
     - character: "Ensemble"
       performer: "Siegfried Langer"
       person_id: "100202"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "The Mikado's Bodyguard"
-      performer: "Thomas Green"
-      person_id: "104493"
       billing: null
       start: null
       end: null
@@ -521,17 +465,13 @@ No pre-Broadway engagement recorded.
 | Ensemble | Sidney Duany |
 | Ensemble | Siegfried Langer |
 | Ensemble | Walter Bartholomew |
-| Ensemble | Caroline Cantlin |
 | Ensemble | Celia Schiffrin |
 | Ensemble | Doris Reed |
-| Ensemble | Doris Snyder |
 | Ensemble | Eleanor Gilmore |
 | Ensemble | Frances Baviello |
 | Ensemble | Francis Clarke |
 | Ensemble | Frank Clarke |
 | Ensemble | Frank Murray |
-| Ensemble | Allan Ware |
-| Ensemble | Geraldine Olive |
 | Ensemble | Harrison Fuller |
 | Ensemble | Hobson Young |
 | Ensemble | Jean Chase |
@@ -542,7 +482,6 @@ No pre-Broadway engagement recorded.
 | Ensemble | Margaret Henzel |
 | Ensemble | Margaret Walker |
 | Ensemble | Barbara Martsin |
-| Ensemble | Olga Schumacher |
 | Ensemble | Beatrice Pons |
 | Ensemble; Lady of the Mikado's Suite | Caroline Cantlin |
 | Ensemble; Lady of the Mikado's Suite | Charlotte LaRose |
@@ -564,9 +503,6 @@ No pre-Broadway engagement recorded.
 | Pitti-Sing | Vivian Hart |
 | Pooh-Bah | Herbert Waterous |
 | The Mikado of Japan | William Danforth |
-| The Mikado's Bodyguard | Thomas Green |
-| The Mikado's Bodyguard | John Willard |
-| The Mikado's Bodyguard | Lloyd Ericson |
 | Yum-Yum | Hizi Koyke |
 
 Roles are alphabetical; the source does not preserve billing order.

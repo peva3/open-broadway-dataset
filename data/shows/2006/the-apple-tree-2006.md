@@ -31,20 +31,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Flip, the Prince, Charming"
-      performer: "Brian d'Arcy James"
-      person_id: "12974"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Director"
-      performer: "Dennis Stowe"
-      person_id: "23085"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Performer"
       performer: "Eric Santagata"
       person_id: "31242"
@@ -55,76 +41,6 @@ people:
     - character: "Ensemble"
       performer: "Jennifer Taylor Farrell"
       person_id: "54610"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "King Arik's Court"
-      performer: "Julie Connors"
-      person_id: "61156"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Newsboy"
-      performer: "Justin Keyes"
-      person_id: "61575"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Princess Barbára"
-      performer: "Kristin Chenoweth"
-      person_id: "64152"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Nadjira"
-      performer: "Lorin Latarro"
-      person_id: "68668"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Snake"
-      performer: "Marc Kudisch"
-      person_id: "72019"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Meggie Cansler"
-      person_id: "77980"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Prisoner"
-      performer: "Mike McGowan"
-      person_id: "79615"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Sarah Jane Everman"
-      person_id: "98742"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Sean Palmer"
-      person_id: "99164"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "King Arik"
-      performer: "Walter Charles"
-      person_id: "108975"
       billing: null
       start: null
       end: null
@@ -1062,29 +978,17 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Adam; Captain Sanjar; Flip, the Prince, Charming | Brian d'Arcy James |
-| Director | Dennis Stowe |
 | Ensemble | Jennifer Taylor Farrell |
-| Ensemble | Meggie Cansler |
-| Ensemble | Sarah Jane Everman |
-| Ensemble | Sean Palmer |
 | Eve; Princess Barbára; Ella and Passionella | Kristin Chenoweth |
-| Flip, the Prince, Charming | Brian d'Arcy James |
 | Guard; King Arik's Court; Director; Ensemble | Dennis Stowe |
-| King Arik | Walter Charles |
-| King Arik's Court | Julie Connors |
 | King Arik's Court; Ensemble | Meggie Cansler |
 | King Arik's Court; Newsboy; Ensemble | Justin Keyes |
 | King Arik's Court; Reporter; Ensemble | Julie Connors |
 | King Arik; Mr. Fallible; Producer | Walter Charles |
-| Nadjira | Lorin Latarro |
 | Nadjira; King Arik's Court; Ensemble | Lorin Latarro |
-| Newsboy | Justin Keyes |
 | Performer | Eric Santagata |
-| Princess Barbára | Kristin Chenoweth |
-| Prisoner | Mike McGowan |
 | Prisoner's Bride; King Arik's Court; Ensemble | Sarah Jane Everman |
 | Prisoner; Guard; King Arik's Court; Stage Hand; Ensemble | Mike McGowan |
-| Snake | Marc Kudisch |
 | Snake; Balladeer; Narrator | Marc Kudisch |
 | Tiger; King Arik's Court; Ensemble | Sean Palmer |
 

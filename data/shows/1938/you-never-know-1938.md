@@ -310,13 +310,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Boy"
-      performer: "Ray Dennis"
-      person_id: "91499"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Baron Ferdinand de Romer"
       performer: "Rex O'Malley"
       person_id: "92329"
@@ -362,13 +355,6 @@ people:
     - character: "Showgirl"
       performer: "Virginia Daly"
       person_id: "107845"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Louis"
-      performer: "Wesley Bender"
-      person_id: "109741"
       billing: null
       start: null
       end: null
@@ -679,7 +665,6 @@ No pre-Broadway engagement recorded.
 | Baron Ferdinand de Romer | Rex O'Malley |
 | Boy | Gus Schirmer |
 | Boy | Jack Richards |
-| Boy | Ray Dennis |
 | Boy | Robert Smith |
 | Boy; Louis | Wesley Bender |
 | Chauffeur | Eddie Gale |
@@ -703,7 +688,6 @@ No pre-Broadway engagement recorded.
 | Headwaiter | Roger Stearns |
 | Henri Baltin | Charles Kemper |
 | Ida Courtney | Toby Wing |
-| Louis | Wesley Bender |
 | Maria | Lupe Velez |
 | Mme. Baltin | Libby Holman |
 | Showgirl | Tilda Getze |

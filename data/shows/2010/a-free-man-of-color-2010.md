@@ -30,23 +30,9 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Remy Dorilante"
-      performer: "Arnie Burton"
-      person_id: "6687"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Melpomene"
       performer: "Ashley Bryant"
       person_id: "7472"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Major Walter Reed"
-      performer: "Brian Reddy"
-      person_id: "12936"
       billing: null
       start: null
       end: null
@@ -121,23 +107,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Doña Smeralda"
-      performer: "Justina Machado"
-      person_id: "61609"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Major Walter Reed"
       performer: "Kyle Fabel"
       person_id: "64265"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "King Carlos Cuarto"
-      performer: "Nick Mennell"
-      person_id: "84692"
       billing: null
       start: null
       end: null
@@ -156,44 +128,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Count Achille Creux"
-      performer: "Peter Bartlett"
-      person_id: "89015"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Slave of New Orleans"
       performer: "Postell Pringle"
       person_id: "90363"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Tallyrand"
-      performer: "Reg Rogers"
-      person_id: "91966"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Georges Feydeau"
-      performer: "Robert Stanton"
-      person_id: "94836"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "The Infanta"
-      performer: "Rosal Colon"
-      person_id: "95934"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Calliope"
-      performer: "Sara Gettelfinger"
-      person_id: "98626"
       billing: null
       start: null
       end: null
@@ -215,27 +152,6 @@ people:
     - character: "Mme. Dorilante"
       performer: "Teyonnah Parris"
       person_id: "103628"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Intendante Juan Ventura Morales"
-      performer: "Triney Sandoval"
-      person_id: "106173"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Robert Livingston"
-      performer: "Veanne Cox"
-      person_id: "106769"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Euterpe"
-      performer: "Wendy Rich Stetson"
-      person_id: "109708"
       billing: null
       start: null
       end: null
@@ -1042,33 +958,25 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Alcibiade | David Emerson Toney |
 | Alcibiade | David Toney |
-| Calliope | Sara Gettelfinger |
 | Calliope; Doña Athenee | Sara Gettelfinger |
-| Count Achille Creux | Peter Bartlett |
 | Count Achille Creux; Mercure | Peter Bartlett |
 | Cupidon Murmur (Cornet's slave) | Mos |
 | Cupidon Murmur; Toussaint Louverture | Mos Def |
 | Doña Polissena; Mme. Mandragola; Robert Livingston | Veanne Cox |
-| Doña Smeralda | Justina Machado |
 | Doña Smeralda; Josephine | Justina Machado |
 | Dr. Toubib | Joe Marcell |
 | Dr. Toubib | Joseph Marcell |
 | Euterpe | Stephanie DiMaggio |
-| Euterpe | Wendy Rich Stetson |
 | Euterpe; Lady Harcourt | Wendy Rich Stetson |
 | General LeClerc; King Carlos Cuarto; Pythagore | Nick Mennell |
-| Georges Feydeau | Robert Stanton |
 | Georges Feydeau; LeClerc's Captain; Lord Harcourt | Robert Stanton |
-| Intendante Juan Ventura Morales | Triney Sandoval |
 | Intendante Juan Ventura Morales; Napoleon Bonaparte | Triney Sandoval |
 | Jacques Cornet | Howard W Overshown |
 | Jacques Cornet | Jeffrey Wright |
 | James Monroe; Remy Dorilante | Arnie Burton |
 | Jonathan Sparks; Major Walter Reed | Brian Reddy |
-| King Carlos Cuarto | Nick Mennell |
 | LeClerc's Captain | David Graham Jones |
 | Leda; Melpomene; Mme. Dorilante | Teyonah Parris |
-| Major Walter Reed | Brian Reddy |
 | Major Walter Reed | Kyle Fabel |
 | Margery Jolicoeur | Nicole Beharie |
 | Melpomene | Ashley Bryant |
@@ -1078,8 +986,6 @@ No pre-Broadway engagement recorded.
 | Mme. Dorilante | Teyonnah Parris |
 | Mrs. Sparks; Terpsichore; The Infanta | Rosal Colon |
 | Orphee | Esau Pritchett |
-| Remy Dorilante | Arnie Burton |
-| Robert Livingston | Veanne Cox |
 | Slave | Yao Ababio |
 | Slave | Derric Harris |
 | Slave | Jerome Stigler |
@@ -1090,9 +996,7 @@ No pre-Broadway engagement recorded.
 | Slave of New Orleans | Jerome Stigler |
 | Slave of New Orleans | Postell Pringle |
 | Slave of New Orleans | Senfaub Stoney |
-| Tallyrand | Reg Rogers |
 | Tallyrand; Zeus-Marie Pincepousse | Reg Rogers |
-| The Infanta | Rosal Colon |
 | Thomas Jefferson | John McMartin |
 
 Roles are alphabetical; the source does not preserve billing order.

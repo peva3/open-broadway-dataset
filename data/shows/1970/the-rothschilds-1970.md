@@ -44,23 +44,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Second Banker"
-      performer: "Carl Nicholas"
-      person_id: "14348"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Jacob Rothschild"
       performer: "Chris Sarandon"
       person_id: "17769"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Christopher Chadman"
-      person_id: "18039"
       billing: null
       start: null
       end: null
@@ -86,13 +72,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "First Banker"
-      performer: "Elliott Savage"
-      person_id: "30086"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Mayer Rothschild"
       performer: "Hal Linden"
       person_id: "42911"
@@ -103,13 +82,6 @@ people:
     - character: "Ensemble"
       performer: "Henry Brunjes"
       person_id: "46028"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Howard Honig"
-      person_id: "47434"
       billing: null
       start: null
       end: null
@@ -131,20 +103,6 @@ people:
     - character: "Ensemble"
       performer: "John Mineo"
       person_id: "58173"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Third Vendor"
-      performer: "Jonathan Peck"
-      person_id: "59175"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Prince Metternich"
-      performer: "Keene Curtis"
-      person_id: "62943"
       billing: null
       start: null
       end: null
@@ -206,13 +164,6 @@ people:
       end: null
       note: null
     - character: "Ensemble"
-      performer: "Nina Dova"
-      person_id: "84918"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
       performer: "Patrick Cummings"
       person_id: "87165"
       billing: null
@@ -222,20 +173,6 @@ people:
     - character: "Nathan Rothschild"
       performer: "Paul Hecht"
       person_id: "87682"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "General/Sceptic"
-      performer: "Paul Tracey"
-      person_id: "88048"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Mrs. Segal"
-      performer: "Peggy Cooper"
-      person_id: "88516"
       billing: null
       start: null
       end: null
@@ -250,20 +187,6 @@ people:
     - character: "Ensemble"
       performer: "Rick Atwell"
       person_id: "93308"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Young Solomon Rothschild"
-      performer: "Robby Benson"
-      person_id: "93651"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Broker"
-      performer: "Roger Hamilton"
-      person_id: "95392"
       billing: null
       start: null
       end: null
@@ -1187,24 +1110,20 @@ No pre-Broadway engagement recorded.
 | Amshel Rothschild | Timothy Jerome |
 | Amshel Rothschild | Tim Jerome |
 | Blum; Ensemble | Howard Honig |
-| Broker | Roger Hamilton |
 | Broker; Ensemble; Guard | Roger Hamilton |
 | Budurus | Leo Leyden |
 | Ensemble | Steven Boockvor |
 | Ensemble | Ted Pejovich |
 | Ensemble | Vicki Frederick |
 | Ensemble | Wilfred Schuman |
-| Ensemble | Christopher Chadman |
 | Ensemble | Del Lewis |
 | Ensemble | Denise Pence |
 | Ensemble | Hank Brunjes |
 | Ensemble | Henry Brunjes |
-| Ensemble | Howard Honig |
 | Ensemble | Ann Hodges |
 | Ensemble | Jean Richards |
 | Ensemble | John Mineo |
 | Ensemble | Lani Sundsten |
-| Ensemble | Nina Dova |
 | Ensemble | Patrick Cummings |
 | Ensemble | Penny Guerard |
 | Ensemble | Rick Atwell |
@@ -1217,30 +1136,23 @@ No pre-Broadway engagement recorded.
 | Ensemble; Second Banker | Carl Nicholas |
 | Ensemble; Second Vendor | Kenneth Bridges |
 | Ensemble; Third Vendor | Jonathan Peck |
-| First Banker | Elliott Savage |
 | First Urchin; Young Nathan Rothschild | Michael Maitland |
-| General/Sceptic | Paul Tracey |
 | Gutele (Mama) Rothschild | Leila Martin |
 | Hannah Cohen | Jill Clayburgh |
 | Herries; Joseph Fouche; Prince Metternich; Prince William of Hesse | Keene Curtis |
 | Jacob Rothschild | Chris Sarandon |
 | Kalman Rothschild | Allan Gruet |
 | Mayer Rothschild | Hal Linden |
-| Mrs. Segal | Peggy Cooper |
 | Nathan Rothschild | Paul Hecht |
-| Prince Metternich | Keene Curtis |
-| Second Banker | Carl Nicholas |
 | Second Urchin | Kim Michels |
 | Solomon Rothschild | David Garfield |
 | Third Urchin; Young Solomon Rothschild | Robby Benson |
-| Third Vendor | Jonathan Peck |
 | Urchin | Kim Michels |
 | Urchin | Michael Maitland |
 | Vendor | Thomas Trelfa |
 | Vendor | Kenneth Bridges |
 | Young Amshel Rothschild | Lee Franklin |
 | Young Jacob Rothschild | Mitchell Spera |
-| Young Solomon Rothschild | Robby Benson |
 
 Roles are alphabetical; the source does not preserve billing order.
 

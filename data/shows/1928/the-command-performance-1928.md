@@ -65,13 +65,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Alexis, Prince of Moldavia"
-      performer: "Ian Keith"
-      person_id: "47927"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Paul Masoch"
       performer: "Ivan Simpson"
       person_id: "49133"
@@ -277,7 +270,6 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | A Sergeant of Police | George Spelvin |
-| Alexis, Prince of Moldavia | Ian Keith |
 | Alexis, Prince of Moldavia; Peter Kraditch | Ian Keith |
 | Ansche Milosovic | Zvee Scooler |
 | Blondel | Robert Clear |

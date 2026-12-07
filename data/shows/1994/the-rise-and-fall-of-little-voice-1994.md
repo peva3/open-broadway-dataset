@@ -58,13 +58,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Phone Man"
-      performer: "John Christopher Jones"
-      person_id: "57120"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Sadie"
       performer: "Karen Vaccaro"
       person_id: "61848"
@@ -478,7 +471,6 @@ No pre-Broadway engagement recorded.
 | Little Voice | Marci Kipnis |
 | Mari Hoff | Rondi Reed |
 | Mr. Boo; Phone Man | John Christopher Jones |
-| Phone Man | John Christopher Jones |
 | Ray Say | George Innes |
 | Ray Say | Martin Rayner |
 | Sadie | Karen Vaccaro |

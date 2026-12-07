@@ -72,23 +72,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Unnamed role"
-      performer: "Haviland Morris"
-      person_id: "44663"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Thomasina Coverly"
       performer: "Jennifer Dundas"
       person_id: "54515"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Augustus Coverly"
-      performer: "John Griffin"
-      person_id: "57592"
       billing: null
       start: null
       end: null
@@ -782,7 +768,6 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| Augustus Coverly | John Griffin |
 | Augustus Coverly; Gus Coverly | John Griffin |
 | Bernard Nightingale | Victor Garber |
 | Captain Brice, RN | David Manis |
@@ -799,7 +784,6 @@ No pre-Broadway engagement recorded.
 | Septimus Hodge | Billy Crudup |
 | Thomasina Coverly | Jennifer Dundas |
 | Thomasina Coverly | Mary Bacon |
-| Unnamed role | Haviland Morris |
 | Valentine Coverly | Don Reilly |
 | Valentine Coverly | Robert Sean Leonard |
 

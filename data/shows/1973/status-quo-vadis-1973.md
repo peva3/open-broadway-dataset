@@ -72,13 +72,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Mr. Grammerky"
-      performer: "John C Becher"
-      person_id: "57013"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Sarah"
       performer: "Katherine Korla"
       person_id: "62307"
@@ -366,7 +359,6 @@ No pre-Broadway engagement recorded.
 | Joyce Grishaw | Rebecca Taylor |
 | Laporski | Charles Welch |
 | Mr. Elgin | Roberts Blossom |
-| Mr. Grammerky | John C Becher |
 | Mrs. Elgin | Geraldine Kay |
 | Paul Regents III | Ted Danson |
 | Professor Russel | Kenneth Kimmins |

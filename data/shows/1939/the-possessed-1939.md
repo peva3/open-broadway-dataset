@@ -191,20 +191,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "A Theorist"
-      performer: "Sam Schatz"
-      person_id: "98193"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "A Servant at Mrs. Stavrogin's"
-      performer: "Tom Hughes"
-      person_id: "105449"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Peter Verkhovenski"
       performer: "Woodrow Chambliss"
       person_id: "112105"
@@ -370,9 +356,7 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| A Servant at Mrs. Stavrogin's | Tom Hughes |
 | A Servant at Mrs. Stavrogin's; A Teacher | Tom Hughes |
-| A Theorist | Sam Schatz |
 | A Theorist; Fedka | Sam Schatz |
 | Governor's Secretary | Bert Griscom |
 | Kirilov | Hugh Hatfield |

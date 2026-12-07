@@ -135,20 +135,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "1st Detective"
-      performer: "Michael Gray"
-      person_id: "78726"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Iceman"
-      performer: "Owen Martin"
-      person_id: "86422"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Albertina Rasch Girl"
       performer: "Patti Heaton"
       person_id: "87349"
@@ -180,13 +166,6 @@ people:
     - character: "Albertina Rasch Girl"
       performer: "Ruth Bond"
       person_id: "97063"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Postman"
-      performer: "Scott Moore"
-      person_id: "99028"
       billing: null
       start: null
       end: null
@@ -384,7 +363,6 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| 1st Detective | Michael Gray |
 | 1st Detective; Broderick | Michael Gray |
 | 2nd Detective; Iceman | Owen Martin |
 | A Singer | Frances Langford |
@@ -401,7 +379,6 @@ No pre-Broadway engagement recorded.
 | Faith McCarthy | Zelma Tiden |
 | Hinkle | Larry Bolton |
 | Homer Edwards | Charles C Leatherbee |
-| Iceman | Owen Martin |
 | James B. Mellon | Joaquin Souther |
 | Joe | Charles S Howard |
 | Johnnie Sparks | Peter Donald Jr. |
@@ -410,7 +387,6 @@ No pre-Broadway engagement recorded.
 | Matt Swann | Harold Vermilyea |
 | Otto Bauer | CH Davis |
 | Pa Sparks | Joseph Allenton |
-| Postman | Scott Moore |
 | Postman; Wilkes | Scott Moore |
 
 Roles are alphabetical; the source does not preserve billing order.

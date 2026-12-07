@@ -31,13 +31,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Dancing Ensemble"
-      performer: "Aura Vainio"
-      person_id: "7756"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Liesl Brandel"
       performer: "Barbara Cook"
       person_id: "8186"
@@ -55,13 +48,6 @@ people:
     - character: "Dancing Ensemble"
       performer: "Bonnie Brandon"
       person_id: "12401"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Headwaiter"
-      performer: "Carl Nicholas"
-      person_id: "14348"
       billing: null
       start: null
       end: null
@@ -108,20 +94,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Photographer"
-      performer: "Gerald Teijelo"
-      person_id: "39949"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Waiter"
-      performer: "Hal Norman"
-      person_id: "42921"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "The Great Gaston"
       performer: "Jack Adams"
       person_id: "50040"
@@ -153,13 +125,6 @@ people:
     - character: "Singing Ensemble"
       performer: "Joan Bishop"
       person_id: "55830"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Anna"
-      performer: "Joanne Spiller"
-      person_id: "56141"
       billing: null
       start: null
       end: null
@@ -290,37 +255,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Otto"
-      performer: "Rico Froehlich"
-      person_id: "93389"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Waiter"
-      performer: "Russell Goodwin"
-      person_id: "96950"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Anatol"
       performer: "Stephen Elliott"
       person_id: "101254"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dancing Ensemble"
-      performer: "Sterling Clark"
-      person_id: "101448"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Waiter"
-      performer: "Ted Lambrinos"
-      person_id: "103235"
       billing: null
       start: null
       end: null
@@ -894,9 +831,7 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Anatol | Stephen Elliott |
 | Anatol | Walter Chiari |
-| Anna | Joanne Spiller |
 | Anna; Singing Ensemble | Joanne Spiller |
-| Dancing Ensemble | Sterling Clark |
 | Dancing Ensemble | Thatcher Clarke |
 | Dancing Ensemble | Bettye Jenkins |
 | Dancing Ensemble | Bonnie Brandon |
@@ -910,7 +845,6 @@ No pre-Broadway engagement recorded.
 | Dancing Ensemble | Leslie Franzos |
 | Dancing Ensemble | Louis Kosman |
 | Dancing Ensemble | Marion Fels |
-| Dancing Ensemble | Aura Vainio |
 | Dancing Ensemble | Michel Stuart |
 | Dancing Ensemble | Patrick King |
 | Dancing Ensemble | Ray Kirchner |
@@ -920,7 +854,6 @@ No pre-Broadway engagement recorded.
 | Doorman; Otto | Rico Froehlich |
 | Franz | Leonard Elliott |
 | Frau Brandel | Lu Leonard |
-| Headwaiter | Carl Nicholas |
 | Headwaiter; Singing Ensemble | Carl Nicholas |
 | Helene | Jeanne Bal |
 | Herr Brandel | Loring Smith |
@@ -928,8 +861,6 @@ No pre-Broadway engagement recorded.
 | Magda | Elizabeth Allen |
 | Max | Jules Munshin |
 | Mimi | Yvonne Constant |
-| Otto | Rico Froehlich |
-| Photographer | Gerald Teijelo |
 | Proprietor | "ii" Michael Quinn |
 | Proprietor; Singing Ensemble | Michael Quinn |
 | Singing Ensemble | Tony LaRusso |
@@ -946,9 +877,6 @@ No pre-Broadway engagement recorded.
 | Singing Ensemble; Waiter | Hal Norman |
 | Singing Ensemble; Waiter | Russell Goodwin |
 | The Great Gaston | Jack Adams |
-| Waiter | Ted Lambrinos |
-| Waiter | Hal Norman |
-| Waiter | Russell Goodwin |
 
 Roles are alphabetical; the source does not preserve billing order.
 

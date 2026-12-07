@@ -31,50 +31,8 @@ venues:
 people:
   cast:
     - character: "Performer"
-      performer: "Dave Ketchum"
-      person_id: "21412"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Dick Patterson"
-      person_id: "23510"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Jack Grinnage"
-      person_id: "50289"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Jackie Joseph"
-      person_id: "50812"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
       performer: "Jo Anne Worley"
       person_id: "55751"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Joyce Jameson"
-      person_id: "60522"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Patti Regan"
-      person_id: "87364"
       billing: null
       start: null
       end: null
@@ -314,13 +272,7 @@ No pre-Broadway engagement recorded.
 | Bus Stop; Chorus Girl; Ethel; Felicia Fashion; Guenevere | Patti Regan |
 | Bus Stop; Member of the Romantic Couple; Mr. Karr; One of the boys | Ken Berry |
 | Herman Hepplewhite; King Arthur; Mr. Big Business, Sr.; The Balcony; The Boss | Dave Ketchum |
-| Performer | Dave Ketchum |
-| Performer | Dick Patterson |
-| Performer | Jack Grinnage |
-| Performer | Jackie Joseph |
 | Performer | Jo Anne Worley |
-| Performer | Joyce Jameson |
-| Performer | Patti Regan |
 
 Roles are alphabetical; the source does not preserve billing order.
 

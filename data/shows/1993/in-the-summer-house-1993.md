@@ -79,13 +79,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Chauffeur"
-      performer: "James Puig"
-      person_id: "52040"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Photographer"
       performer: "John Freeman"
       person_id: "57491"
@@ -588,7 +581,6 @@ No pre-Broadway engagement recorded.
 | Alta Gracia | Lisa Benavides |
 | Alta Gracia | Carmen De La Paz |
 | Arturo | Arturo Vera |
-| Chauffeur | James Puig |
 | Chauffeur; Photographer | James Puig |
 | Esperanza | Mary Magdalena Hernandez |
 | Figure Bearer | Robert Castro |

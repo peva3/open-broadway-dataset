@@ -93,13 +93,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Fatima Twin"
-      performer: "Evelyn Gaile"
-      person_id: "32880"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Mr. Ritchie"
       performer: "Gilbert Douglas"
       person_id: "40469"
@@ -184,13 +177,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Rathskeller Girl"
-      performer: "Mildred Stansill"
-      person_id: "79890"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Sam"
       performer: "Millard Mitchell"
       person_id: "79956"
@@ -236,13 +222,6 @@ people:
     - character: "Sailor Burke"
       performer: "Victor Kilian"
       person_id: "107189"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dowager"
-      performer: "Violet Barney"
-      person_id: "107621"
       billing: null
       start: null
       end: null
@@ -423,10 +402,8 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| Dowager | Violet Barney |
 | Dowager; La Sylphe | Violet Barney |
 | Dummy Nolan | Joe Ploski |
-| Fatima Twin | Evelyn Gaile |
 | Fatima Twin; Rathskeller Girl | Evelyn Gaile |
 | Fatima Twin; Rathskeller Girl | Mildred Stansill |
 | Gypsy Dancer | Della Lorraine |
@@ -444,7 +421,6 @@ No pre-Broadway engagement recorded.
 | Nicky | Paul Kelly |
 | Pauline | Muriel Campbell |
 | Professor Jonas | Joe Fields |
-| Rathskeller Girl | Mildred Stansill |
 | Sailor Burke | Victor Kilian |
 | Sam | Millard Mitchell |
 | Tante | Charlotte Granville |

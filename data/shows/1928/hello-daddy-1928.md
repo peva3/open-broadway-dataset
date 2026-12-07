@@ -156,13 +156,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Singer"
-      performer: "Elizabeth Crandall"
-      person_id: "29530"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Gertrude"
       performer: "Elvira Giersdorf"
       person_id: "30484"
@@ -695,7 +688,6 @@ No pre-Broadway engagement recorded.
 | Singer | Bob Burk |
 | Singer | Albert Hewitt |
 | Singer | Donn Carney |
-| Singer | Elizabeth Crandall |
 | Singer | George C Lehrian |
 | Singer | Mae Muth |
 | Singer | May Muth |

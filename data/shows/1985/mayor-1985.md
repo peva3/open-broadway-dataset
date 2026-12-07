@@ -86,13 +86,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Performer"
-      performer: "Nancy Giles"
-      person_id: "83487"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Mayor Koch"
       performer: "Scott Robertson"
       person_id: "99047"
@@ -476,7 +469,6 @@ No pre-Broadway engagement recorded.
 | Performer | Douglas Bernstein |
 | Performer | Kathryn McAteer |
 | Performer | Ken Jennings |
-| Performer | Nancy Giles |
 
 Roles are alphabetical; the source does not preserve billing order.
 

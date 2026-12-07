@@ -191,13 +191,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Porgy"
-      performer: "Irving Barnes"
-      person_id: "48719"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Child"
       performer: "Jacqueline Barnes"
       person_id: "50928"
@@ -341,13 +334,6 @@ people:
     - character: "Ensemble"
       performer: "Ruby Greene"
       person_id: "96726"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Policeman"
-      performer: "Sam Kasakoff"
-      person_id: "98119"
       billing: null
       start: null
       end: null
@@ -837,8 +823,6 @@ No pre-Broadway engagement recorded.
 | Mingo | Jerry Laws |
 | Peter | Joseph Crawford |
 | Policeman | Willis Daily |
-| Policeman | Sam Kasakoff |
-| Porgy | Irving Barnes |
 | Porgy | LeVern Hutcherson |
 | Porgy | Leslie Scott |
 | Porgy's Goat | Jebob |

@@ -37,13 +37,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Footman"
-      performer: "Carl Trees"
-      person_id: "14404"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Hilda O'Brien"
       performer: "Eva Condon"
       person_id: "32587"
@@ -65,30 +58,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Soda Jerker"
-      performer: "George Griffith"
-      person_id: "38816"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Nursemaid"
-      performer: "Gloria Hope"
-      person_id: "41079"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Miss Whiffen"
       performer: "Hilda Spong"
       person_id: "47028"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Nursemaid"
-      performer: "Hollace Shaw"
-      person_id: "47120"
       billing: null
       start: null
       end: null
@@ -107,37 +79,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Purity"
-      performer: "Jane Ball"
-      person_id: "52470"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Nursemaid"
-      performer: "Jane Richardson"
-      person_id: "52728"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ellen"
       performer: "Janet Fox"
       person_id: "52859"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "The Gorilla"
-      performer: "Joseph Granville"
-      person_id: "59627"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Cop"
-      performer: "Joseph Scandur"
-      person_id: "59998"
       billing: null
       start: null
       end: null
@@ -163,20 +107,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "The Frog"
-      performer: "Lyda Sue"
-      person_id: "70276"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Scullery Maid"
-      performer: "Marie Louise Quevli"
-      person_id: "73583"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Minnie Sorenson"
       performer: "Marie Nash"
       person_id: "73622"
@@ -198,13 +128,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Cop"
-      performer: "Richard Moore"
-      person_id: "92990"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Byng"
       performer: "Robert Chisholm"
       person_id: "93877"
@@ -212,37 +135,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Truckman"
-      performer: "Robert Rounseville"
-      person_id: "94758"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "First Cop"
-      performer: "Robert Shanley"
-      person_id: "94798"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Sandy Moore"
       performer: "Shirley Ross"
       person_id: "99951"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "The Bat"
-      performer: "Sigrid Dagnie"
-      person_id: "100234"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "The Cat"
-      performer: "Ted Adair"
-      person_id: "103160"
       billing: null
       start: null
       end: null
@@ -282,20 +177,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Byng; Byng"
-      performer: "Robert Chisholm"
-      person_id: "93877"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Hilda O'Brien; Hilda O'Brien"
-      performer: "Eva Condon"
-      person_id: "32587"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Higher and Higher Specialty Girl"
       performer: "Ronnie Cunningham"
       person_id: "95854"
@@ -306,20 +187,6 @@ people:
     - character: "Higher and Higher Specialty Girl; The Bat; The Bat"
       performer: "Sigrid Dagnie"
       person_id: "100234"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Mike O'Brien; Mike O'Brien"
-      performer: "Lee Dixon"
-      person_id: "65603"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Singing Girl; Singing Girl"
-      performer: "Kay Duncan"
-      person_id: "62830"
       billing: null
       start: null
       end: null
@@ -345,23 +212,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Patrick O'Toole; Patrick O'Toole"
-      performer: "Leif Erickson"
-      person_id: "65796"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Higher and Higher Specialty Boy"
       performer: "Cliff Ferre"
       person_id: "19031"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ellen; Ellen"
-      performer: "Janet Fox"
-      person_id: "52859"
       billing: null
       start: null
       end: null
@@ -390,13 +243,6 @@ people:
     - character: "Soda Jerker; Soda Jerker; Truckman; Truckman"
       performer: "George Griffith"
       person_id: "38816"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Zachary Ash; Zachary Ash"
-      performer: "Jack Haley"
-      person_id: "50298"
       billing: null
       start: null
       end: null
@@ -471,13 +317,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Snorri; Snorri"
-      performer: "Fin Olsen"
-      person_id: "33760"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Higher and Higher Specialty Girl"
       performer: "Kay Picture"
       person_id: "62875"
@@ -502,13 +341,6 @@ people:
     - character: "Higher and Higher Specialty Boy"
       performer: "Harry Rogue"
       person_id: "44348"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Sandy Moore; Sandy Moore"
-      performer: "Shirley Ross"
-      person_id: "99951"
       billing: null
       start: null
       end: null
@@ -562,13 +394,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Miss Whiffen; Miss Whiffen"
-      performer: "Hilda Spong"
-      person_id: "47028"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Higher and Higher Specialty Girl; The Frog; The Frog"
       performer: "Lyda Sue"
       person_id: "70276"
@@ -579,20 +404,6 @@ people:
     - character: "Footman; Footman; Higher and Higher Specialty Boy"
       performer: "Carl Trees"
       person_id: "14404"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Couturier; Couturier"
-      performer: "Jack Whitney"
-      person_id: "50750"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dottie; Dottie"
-      performer: "Billie Worth"
-      person_id: "11441"
       billing: null
       start: null
       end: null
@@ -789,21 +600,13 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Byng | Robert Chisholm |
-| Byng; Byng | Robert Chisholm |
 | Coachman; Handyman; Handyman; Higher and Higher Specialty Boy | Fred Nay |
-| Cop | Joseph Scandur |
-| Cop | Richard Moore |
 | Cop; Cop; Singing Boy | Richard Moore |
 | Cop; Cop; Singing Boy; Truckman; Truckman | Joseph Scandur |
 | Couturier | Jack Whitney |
-| Couturier; Couturier | Jack Whitney |
 | Dottie | Billie Worth |
-| Dottie; Dottie | Billie Worth |
 | Ellen | Janet Fox |
-| Ellen; Ellen | Janet Fox |
-| First Cop | Robert Shanley |
 | First Cop; First Cop; Singing Boy | Robert Shanley |
-| Footman | Carl Trees |
 | Footman; Footman; Higher and Higher Specialty Boy | Carl Trees |
 | Higher and Higher Specialty Boy | William Skipper |
 | Higher and Higher Specialty Boy | Bunnie Hightower |
@@ -826,27 +629,17 @@ No pre-Broadway engagement recorded.
 | Higher and Higher Specialty Girl; The Bat; The Bat | Sigrid Dagnie |
 | Higher and Higher Specialty Girl; The Frog; The Frog | Lyda Sue |
 | Hilda O'Brien | Eva Condon |
-| Hilda O'Brien; Hilda O'Brien | Eva Condon |
 | Ladies' Maid; Ladies' Maid; Nursemaid; Nursemaid; Singing Girl | Jane Richardson |
 | Mike O'Brien | Lee Dixon |
-| Mike O'Brien; Mike O'Brien | Lee Dixon |
 | Minnie Sorenson | Marie Nash |
 | Minnie Sorenson | Marta Eggert |
 | Minnie Sorenson | Marta Eggerth |
 | Miss Whiffen | Hilda Spong |
-| Miss Whiffen; Miss Whiffen | Hilda Spong |
-| Nursemaid | Gloria Hope |
-| Nursemaid | Hollace Shaw |
-| Nursemaid | Jane Richardson |
 | Nursemaid | Peggy Stewart |
 | Nursemaid; Nursemaid; Singing Girl | Gloria Hope |
 | Nursemaid; Nursemaid; Singing Girl | Hollace Shaw |
 | Patrick O'Toole | Leif Erickson |
-| Patrick O'Toole; Patrick O'Toole | Leif Erickson |
-| Purity | Jane Ball |
 | Sandy Moore | Shirley Ross |
-| Sandy Moore; Sandy Moore | Shirley Ross |
-| Scullery Maid | Marie Louise Quevli |
 | Scullery Maid; Scullery Maid; Singing Girl | Marie Louise Quevli |
 | Sharkey | Sharkey |
 | Singing Boy | William Geery |
@@ -854,21 +647,12 @@ No pre-Broadway engagement recorded.
 | Singing Boy; The Gorilla; The Gorilla | Joseph Granville |
 | Singing Girl | Kay Duncan |
 | Singing Girl | Marie Nash |
-| Singing Girl; Singing Girl | Kay Duncan |
 | Snorri | Fin Olsen |
-| Snorri; Snorri | Fin Olsen |
-| Soda Jerker | George Griffith |
 | Soda Jerker; Soda Jerker; Truckman; Truckman | George Griffith |
-| The Bat | Sigrid Dagnie |
-| The Cat | Ted Adair |
-| The Frog | Lyda Sue |
-| The Gorilla | Joseph Granville |
 | The Handyman | Frederic Nay |
-| Truckman | Robert Rounseville |
 | Unnamed role | Marie Nash |
 | Unnamed role | Peggy Stewart |
 | Zachary Ash | Jack Haley |
-| Zachary Ash; Zachary Ash | Jack Haley |
 
 Roles are alphabetical; the source does not preserve billing order.
 

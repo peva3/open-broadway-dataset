@@ -240,13 +240,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Mr. Mapleton"
-      performer: "Johnny Stearns"
-      person_id: "58974"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble"
       performer: "June Morrison"
       person_id: "61480"
@@ -739,7 +732,6 @@ No pre-Broadway engagement recorded.
 | Loren | Loren Welch |
 | Marge Keller | Jane Dulo |
 | Mr. Bixby | Sydney Boyd |
-| Mr. Mapleton | Johnny Stearns |
 | Office Boy | Hal Hunter |
 | Olive | Olive Shaver |
 | Policeman | Mchale |

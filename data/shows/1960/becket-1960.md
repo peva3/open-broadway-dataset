@@ -44,23 +44,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "The Duke of Arundel"
-      performer: "Claude Woolman"
-      person_id: "18811"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Henry's Elder Son"
       performer: "Dennis Rosa"
       person_id: "23076"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Cardinal Zambelli"
-      performer: "Dino Terranova"
-      person_id: "23619"
       billing: null
       start: null
       end: null
@@ -100,13 +86,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Second Servant"
-      performer: "Julian Miller"
-      person_id: "61091"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Henry's Younger Son"
       performer: "Kit Culkin"
       person_id: "63956"
@@ -117,13 +96,6 @@ people:
     - character: "Thomas Becket"
       performer: "Laurence Olivier"
       person_id: "65137"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "First English Baron"
-      performer: "Louis Zorich"
-      person_id: "69312"
       billing: null
       start: null
       end: null
@@ -145,13 +117,6 @@ people:
     - character: "The Queen Mother"
       performer: "Marie Powers"
       person_id: "73659"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "First Monk from Hastings"
-      performer: "Mel Berger"
-      person_id: "78000"
       billing: null
       start: null
       end: null
@@ -180,41 +145,6 @@ people:
     - character: "A Saxon Peasant"
       performer: "Robert Weil"
       person_id: "94978"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Second English Baron"
-      performer: "Ronald Weyand"
-      person_id: "95822"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "A Priest"
-      performer: "Sydney Walker"
-      person_id: "102585"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "A Monk"
-      performer: "Tom Leith"
-      person_id: "105484"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "The Provost Marshall"
-      performer: "Victor Thorley"
-      person_id: "107252"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "First French Baron"
-      performer: "Will Hussung"
-      person_id: "109982"
       billing: null
       start: null
       end: null
@@ -547,9 +477,7 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | A French Girl | Madeline Morgan |
 | A French Priest; Cardinal Zambelli | Dino Terranova |
-| A Monk | Tom Leith |
 | A Monk; His Son | Tom Leith |
-| A Priest | Sydney Walker |
 | A Priest; Second French Baron; The Archbishop of Canterbury | Sydney Walker |
 | A Saxon Peasant | Robert Weil |
 | A Servant | Peter De Firis |
@@ -557,11 +485,7 @@ No pre-Broadway engagement recorded.
 | A Young Footsoldier; Second Servant | Julian Miller |
 | A Young Monk | Brian Crowe |
 | An Old Footsoldier; First English Baron | Louis Zorich |
-| Cardinal Zambelli | Dino Terranova |
-| First English Baron | Louis Zorich |
-| First French Baron | Will Hussung |
 | First French Baron; The Bishop of Oxford; William of Corbeil | Will Hussung |
-| First Monk from Hastings | Mel Berger |
 | First Monk from Hastings; Third English Baron | Mel Berger |
 | Fourth English Baron | Ferdi Hoffman |
 | Gilbert Folliot | Earl Montgomery |
@@ -573,13 +497,9 @@ No pre-Broadway engagement recorded.
 | Henry's Younger Son | Kit Culkin |
 | His Daughter | Hilary Beckett |
 | Louis | Robert Eckles |
-| Second English Baron | Ronald Weyand |
 | Second English Baron; Second Monk from Hastings | Ronald Weyand |
-| Second Servant | Julian Miller |
 | The Bishop of York; The Provost Marshall | Victor Thorley |
-| The Duke of Arundel | Claude Woolman |
 | The Pope | Edward Atienza |
-| The Provost Marshall | Victor Thorley |
 | The Queen | Margaret Hall |
 | The Queen Mother | Marie Powers |
 | Thomas Becket | Laurence Olivier |

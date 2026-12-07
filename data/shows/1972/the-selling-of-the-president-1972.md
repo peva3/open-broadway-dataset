@@ -142,13 +142,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Franklin Douglass Pierce"
-      performer: "Pi Douglass"
-      person_id: "90131"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Minister"
       performer: "Ralph Reeder"
       person_id: "91160"
@@ -558,7 +551,6 @@ No pre-Broadway engagement recorded.
 | Creepy | Randall Phillips |
 | Dr. Lloyd Blenheim | Bill Rienecke |
 | Fleetwing Horn | Vilma Vaccaro |
-| Franklin Douglass Pierce | Pi Douglass |
 | Franklin Douglass Pierce; Ghoulie | Pi Douglass |
 | Ghoulie | Franklin Douglass Pierce |
 | Gloria Miller | Tasha Thomas |

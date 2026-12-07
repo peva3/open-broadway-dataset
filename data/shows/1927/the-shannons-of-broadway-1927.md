@@ -170,13 +170,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "A Departing Guest"
-      performer: "Phil Sheridan"
-      person_id: "89627"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Theresa Sutton"
       performer: "Suzanne Sheldon"
       person_id: "102384"
@@ -339,7 +332,6 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | "Chuck" Bradford | Frank Hearn |
 | "Shorty" Jones | Eddie Heron |
-| A Departing Guest | Phil Sheridan |
 | A Departing Guest; An Actor | Phil Sheridan |
 | Alice Allen | Gladys Crolius |
 | Annie Todd | Daphne Wilson |

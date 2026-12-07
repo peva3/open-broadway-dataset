@@ -30,27 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Performer"
-      performer: "Austin Willis"
-      person_id: "7808"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Joan Darling"
-      person_id: "55881"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "William Redfield"
-      person_id: "111368"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Cam Clark Jr."
       performer: "Paul Collins"
       person_id: "87521"
@@ -314,9 +293,6 @@ No pre-Broadway engagement recorded.
 | Cameron Clark | Austin Willis |
 | Gilian Walsh | Joan Darling |
 | Mary Clark | Margaret Draper |
-| Performer | William Redfield |
-| Performer | Joan Darling |
-| Performer | Austin Willis |
 | Ron Webster | William Redfield |
 
 Roles are alphabetical; the source does not preserve billing order.

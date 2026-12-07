@@ -79,13 +79,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Wyman"
-      performer: "Jeff Harris"
-      person_id: "54181"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Collins"
       performer: "John Astin"
       person_id: "56793"
@@ -212,23 +205,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Simpson"
-      performer: "Wayne Tippit"
-      person_id: "109624"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Unnamed role"
       performer: "Marion Brash"
       person_id: "pbp-marionbrash"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Bob Lynn Jr."
-      person_id: "12074"
       billing: null
       start: null
       end: null
@@ -264,13 +243,6 @@ people:
     - character: "Unnamed role"
       performer: "Richard Kutney"
       person_id: "pbp-richardkutney"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Wayne Tippit"
-      person_id: "109624"
       billing: null
       start: null
       end: null
@@ -593,10 +565,7 @@ No pre-Broadway engagement recorded.
 | Professor Leon Solomon | Hans Conried |
 | Ray Blent | Robert Elston |
 | Sandy Hardy | Mason Adams |
-| Simpson | Wayne Tippit |
 | Simpson; Walter | Wayne Tippit |
-| Unnamed role | Wayne Tippit |
-| Unnamed role | Bob Lynn Jr. |
 | Unnamed role | Edward Nayor |
 | Unnamed role | Harry Holcombe |
 | Unnamed role | Arny Freeman |
@@ -604,7 +573,6 @@ No pre-Broadway engagement recorded.
 | Unnamed role | Marion Brash |
 | Unnamed role | Richard Kutney |
 | Wesley Davis | Jamie Smith |
-| Wyman | Jeff Harris |
 
 Roles are alphabetical; the source does not preserve billing order.
 

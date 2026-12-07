@@ -37,30 +37,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Pansy"
-      performer: "Audrey Baird"
-      person_id: "7590"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "The Mistress of Ceremonies"
-      performer: "Betty Brenska"
-      person_id: "10502"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Glory"
       performer: "Catherine Dale Owen"
       person_id: "15354"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Mr. Rich"
-      performer: "Charles Slattery"
-      person_id: "16988"
       billing: null
       start: null
       end: null
@@ -72,13 +51,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Brown"
-      performer: "Donald Campbell"
-      person_id: "24198"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "John Jones"
       performer: "Donald Meek"
       person_id: "24334"
@@ -86,37 +58,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "A Gigolo"
-      performer: "Douglas R Carter"
-      person_id: "25733"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "One of the Dull Rich"
-      performer: "Edith Babson"
-      person_id: "27000"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Black"
-      performer: "Edward De Tisne"
-      person_id: "27809"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "\"Junior\" Jones"
       performer: "Evan Heflin"
       person_id: "32709"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Mr. De Lays"
-      performer: "Frank Sylvester"
-      person_id: "35999"
       billing: null
       start: null
       end: null
@@ -142,27 +86,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Mike"
-      performer: "Hamilton Mott"
-      person_id: "43017"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Rose"
-      performer: "Helen Spring"
-      person_id: "45608"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Mr. Peel"
-      performer: "James Coyle"
-      person_id: "51368"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Michael Morn, \"The Professor\""
       performer: "John D Seymour"
       person_id: "57218"
@@ -170,30 +93,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Miss Shine"
-      performer: "Lee Smith"
-      person_id: "65734"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Green, the Guard"
-      performer: "Lyons Wickland"
-      person_id: "70532"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Carrie Jones"
       performer: "Margaret Wycherly"
       person_id: "72729"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "The Dead Woman"
-      performer: "Marion Morehouse"
-      person_id: "74153"
       billing: null
       start: null
       end: null
@@ -226,23 +128,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Gray"
-      performer: "Robert Vivian"
-      person_id: "94934"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Molly Jones"
       performer: "Ruth Nugent"
       person_id: "97347"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "The Ballad-Singer"
-      performer: "Stanley Zipser"
-      person_id: "100986"
       billing: null
       start: null
       end: null
@@ -522,7 +410,6 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | "Junior" Jones | Evan Heflin |
-| A Gigolo | Douglas R Carter |
 | Another one of the Dull Rich | Ecklund |
 | Another one of the Dull Rich | Griffith |
 | Another one of the Dull Rich | Knapp |
@@ -530,18 +417,14 @@ No pre-Broadway engagement recorded.
 | Another One of the Dull Rich | Miss Griffith |
 | Another One of the Dull Rich | Miss Knapp |
 | Bee; Mike | Hamilton Mott |
-| Black | Edward De Tisne |
 | Black; Mr. Wise; The Count; A Drunken Man | Edward De Tisne |
-| Brown | Donald Campbell |
 | Brown; Dr. Pugh | Donald Campbell |
 | Carrie Jones | Margaret Wycherly |
 | David Jones | Albert Hayes |
 | David Jones | Albert Hecht |
 | Eph; Harold; A Gigolo | Douglas R Carter |
 | Glory | Catherine Dale Owen |
-| Gray | Robert Vivian |
 | Gray; Mr. Smudge | Robert Vivian |
-| Green, the Guard | Lyons Wickland |
 | Green, the Guard; Mr. Light | Lyons Wickland |
 | Her Chauffeur | Grover Burgess |
 | Her Escort | George Parker |
@@ -552,29 +435,18 @@ No pre-Broadway engagement recorded.
 | John Jones | Donald Meek |
 | Michael Morn, "The Professor" | John D Seymour |
 | Michael Morn, "The Professor" | John Davenport Seymour |
-| Mike | Hamilton Mott |
 | Miss Dee; Miss Shine; The Hotsy-Totsy Girl; Violet | Lee Smith |
 | Miss Goof; Pansy | Audrey Baird |
-| Miss Shine | Lee Smith |
 | Molly Jones | Ruth Nugent |
-| Mr. De Lays | Frank Sylvester |
 | Mr. De Lays; Mr. Smart; Pat | Frank Sylvester |
 | Mr. Moneypenny | Hale Hamilton |
-| Mr. Peel | James Coyle |
 | Mr. Peel; Queue | James Coyle |
-| Mr. Rich | Charles Slattery |
 | Mr. Rich; Murphy; The End | Charles Slattery |
 | Mrs. Chaser; Rose | Helen Spring |
-| One of the Dull Rich | Edith Babson |
 | One of the Dull Rich | Cameron |
 | One of the Dull Rich | Miss Cameron |
 | One of the Dull Rich | Mackay |
-| Pansy | Audrey Baird |
-| Rose | Helen Spring |
 | See; White; The Ballad-Singer | Stanley Zipser |
-| The Ballad-Singer | Stanley Zipser |
-| The Dead Woman | Marion Morehouse |
-| The Mistress of Ceremonies | Betty Brenska |
 
 Roles are alphabetical; the source does not preserve billing order.
 

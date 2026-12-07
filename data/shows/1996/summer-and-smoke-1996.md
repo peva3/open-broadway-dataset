@@ -184,13 +184,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Archie Kramer"
-      performer: "Todd Weeks"
-      person_id: "105259"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble"
       performer: "Will McCormack"
       person_id: "110011"
@@ -603,7 +596,6 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Alma Winemiller | Mary McDonnell |
 | Alma Winemiller | Rebecca Finnegan |
-| Archie Kramer | Todd Weeks |
 | Archie Kramer; Dusty; Vernon | Todd Weeks |
 | Dr. Buchanan | James Pritchett |
 | Dr. Buchanan | James T Pritchett |

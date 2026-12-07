@@ -79,13 +79,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Messenger"
-      performer: "Charles Bartlett"
-      person_id: "15956"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Second Watch"
       performer: "David Lenthall"
       person_id: "21980"
@@ -124,13 +117,6 @@ people:
     - character: "Conrade"
       performer: "Jack Gianino"
       person_id: "50267"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Other Watch"
-      performer: "James McGill"
-      person_id: "51894"
       billing: null
       start: null
       end: null
@@ -198,13 +184,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Other Watch"
-      performer: "Richard Casper"
-      person_id: "92585"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Townsperson"
       performer: "Richard Schneider"
       person_id: "93126"
@@ -236,13 +215,6 @@ people:
     - character: "Verges"
       performer: "Will Mackenzie"
       person_id: "110003"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Servant"
-      performer: "William Robertson"
-      person_id: "111400"
       billing: null
       start: null
       end: null
@@ -951,14 +923,10 @@ No pre-Broadway engagement recorded.
 | Hero | April Shawhan |
 | Leonato | Mark Hammer |
 | Margaret | Jeanne Hepple |
-| Messenger | Charles Bartlett |
 | Messenger; Sexton | Charles Bartlett |
-| Other Watch | James McGill |
-| Other Watch | Richard Casper |
 | Other Watch; Townsperson | James McGill |
 | Other Watch; Townsperson | Richard Casper |
 | Second Watch | David Lenthall |
-| Servant | William Robertson |
 | Servant; Townsperson | William Robertson |
 | Signior Benedick of Padua | Sam Waterston |
 | Townsperson | Cathy Greene |

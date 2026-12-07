@@ -135,13 +135,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Old Woman's Daughter"
-      performer: "Mara Kim"
-      person_id: "71955"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Lotus Blossom"
       performer: "Mariko Niki"
       person_id: "73805"
@@ -159,13 +152,6 @@ people:
     - character: "The Daughter's Child"
       performer: "Moy Moy Thom"
       person_id: "81991"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ladies League for Democratic Action"
-      performer: "Naoe Kondo"
-      person_id: "83656"
       billing: null
       start: null
       end: null
@@ -641,7 +627,6 @@ No pre-Broadway engagement recorded.
 | Col. Wainright Purdy III | Paul Ford |
 | Ladies League for Democratic Action | Vivian Thom |
 | Ladies League for Democratic Action | Mary Ann Reeve |
-| Ladies League for Democratic Action | Naoe Kondo |
 | Ladies League for Democratic Action; Old Woman | Naoe Kondo |
 | Ladies League for Democratic Action; Old Woman's Daughter | Mara Kim |
 | Lady Astor | Saki |
@@ -654,7 +639,6 @@ No pre-Broadway engagement recorded.
 | Mr. Seiko | Haim Winant |
 | Mr. Sumata | Kaie Deei |
 | Mr. Sumata's Father | Kikuo Hiromura |
-| Old Woman's Daughter | Mara Kim |
 | Sakini | David Wayne |
 | Sgt. Gregovich | Harry Jackson |
 | The Daughter's Child | Joyce Chen |

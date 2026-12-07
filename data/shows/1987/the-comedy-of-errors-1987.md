@@ -30,30 +30,9 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Second Merchant"
-      performer: "Alec Willows"
-      person_id: "2403"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "The Janitor"
-      performer: "Avner Eisenberg"
-      person_id: "7847"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble"
       performer: "Bud Chase"
       person_id: "13369"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Egeon"
-      performer: "Daniel Mankin"
-      person_id: "20995"
       billing: null
       start: null
       end: null
@@ -79,72 +58,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Emilia"
-      performer: "Ethyl Eichelberger"
-      person_id: "32266"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Gina Leishman"
-      person_id: "40591"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Antipholus of Ephesus"
-      performer: "Howard Jay Patterson"
-      person_id: "47443"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Karla Burns"
-      person_id: "61941"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Mark Sackett"
-      person_id: "74786"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Paul David Magid"
-      person_id: "87539"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dromio of Ephesus"
-      performer: "Randy Nelson"
-      person_id: "91385"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble"
       performer: "Rosalinda Rojas"
       person_id: "95994"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Sam Williams"
-      person_id: "98233"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Sophie Hayden"
-      person_id: "100609"
       billing: null
       start: null
       end: null
@@ -222,13 +138,6 @@ people:
     - character: "Egeon; Ensemble"
       performer: "Daniel Mankin"
       person_id: "20995"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Avner Eisenberg"
-      person_id: "7847"
       billing: null
       start: null
       end: null
@@ -611,7 +520,6 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Adriana; Ensemble | Sophie Hayden |
 | Angelo; Second Merchant; Ensemble | Alec Willows |
-| Antipholus of Ephesus | Howard Jay Patterson |
 | Antipholus of Ephesus; Ensemble | Howard Jay Patterson |
 | Antipholus of Syracuse | Paul Magid |
 | Antipholus of Syracuse; Ensemble | Paul David Magid |
@@ -620,31 +528,19 @@ No pre-Broadway engagement recorded.
 | Doctor Pinch | Timothy Daniel Furst |
 | Doctor Pinch; The Janitor | Avner Eisenberg |
 | Doctor Pinch; William Shakespeare; Ensemble | Timothy Furst |
-| Dromio of Ephesus | Randy Nelson |
 | Dromio of Ephesus; Ensemble | Randy Nelson |
 | Dromio of Syracuse; Ensemble | Sam Williams |
 | Duke of Ephesus; Luce; Ensemble | Karla Burns |
-| Egeon | Daniel Mankin |
 | Egeon; Ensemble | Daniel Mankin |
-| Emilia | Ethyl Eichelberger |
-| Ensemble | Sophie Hayden |
 | Ensemble | Steven Bernstein |
 | Ensemble | Wendy Parkman |
 | Ensemble | Bud Chase |
 | Ensemble | Danny Frankel |
 | Ensemble | Derique McGee |
 | Ensemble | Douglas Wieselman |
-| Ensemble | Gina Leishman |
-| Ensemble | Karla Burns |
-| Ensemble | Mark Sackett |
-| Ensemble | Paul David Magid |
 | Ensemble | Rosalinda Rojas |
-| Ensemble | Sam Williams |
 | First Merchant; Ensemble | Raz |
 | Luciana; Ensemble | Gina Leishman |
-| Second Merchant | Alec Willows |
-| The Janitor | Avner Eisenberg |
-| Unnamed role | Avner Eisenberg |
 
 Roles are alphabetical; the source does not preserve billing order.
 

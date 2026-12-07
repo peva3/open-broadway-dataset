@@ -44,37 +44,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Sir Hudson Lowe"
-      performer: "Beresford Lovett"
-      person_id: "9531"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Santini"
-      performer: "Charles Angelo"
-      person_id: "15897"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "General Gaulaincourt"
       performer: "Charles White"
       person_id: "17152"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Henri"
-      performer: "D J Hamilton"
-      person_id: "20338"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Captain Maitland"
-      performer: "Eugene Donovan"
-      person_id: "32341"
       billing: null
       start: null
       end: null
@@ -89,13 +61,6 @@ people:
     - character: "Gourgaud"
       performer: "Herbert Standing Jr."
       person_id: "46728"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dr. O'Meara"
-      performer: "J Malcolm Dunn"
-      person_id: "49623"
       billing: null
       start: null
       end: null
@@ -131,13 +96,6 @@ people:
     - character: "Meneval"
       performer: "Paul Doucet"
       person_id: "87564"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Lucien"
-      performer: "Robert Bentley"
-      person_id: "93762"
       billing: null
       start: null
       end: null
@@ -315,30 +273,24 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| Captain Maitland | Eugene Donovan |
 | Captain Maitland; Rostand | Eugene Donovan |
 | Constant; Dr. O'Meara | J Malcolm Dunn |
 | Countess Walewska | Selena Royle |
-| Dr. O'Meara | J Malcolm Dunn |
 | Fouche | Albert Bruning |
 | General Bertrand; Sir Hudson Lowe | Beresford Lovett |
 | General Gaulaincourt | Charles White |
 | Gourgaud | Herbert Standing Jr. |
-| Henri | D J Hamilton |
 | Henri; Sergeant of Guard | D J Hamilton |
 | Joan | Marie Paxton |
 | Lackey | Lionel Bevans |
 | Lafayette; Santini | Charles Angelo |
 | Landlord | Herbert Ashton |
 | Letizia | Thais Lawton |
-| Lucien | Robert Bentley |
 | Lucien; Rustam | Robert Bentley |
 | Marshal Ney | Barry Whitcomb |
 | Meneval | Paul Doucet |
 | Napoleon | Lionel Atwill |
 | Pauline | Margaret Mower |
-| Santini | Charles Angelo |
-| Sir Hudson Lowe | Beresford Lovett |
 
 Roles are alphabetical; the source does not preserve billing order.
 

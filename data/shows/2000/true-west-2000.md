@@ -37,13 +37,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Lee"
-      performer: "John C Reilly"
-      person_id: "57044"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Mom"
       performer: "Lois Markle"
       person_id: "68354"
@@ -54,13 +47,6 @@ people:
     - character: "Saul Kimmer"
       performer: "Philip LeStrange"
       person_id: "89768"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Austin"
-      performer: "Philip Seymour Hoffman"
-      person_id: "89845"
       billing: null
       start: null
       end: null
@@ -686,10 +672,8 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| Austin | Philip Seymour Hoffman |
 | Austin; Lee | John C Reilly |
 | Austin; Lee | Philip Seymour Hoffman |
-| Lee | John C Reilly |
 | Mom | Celia Weston |
 | Mom | Lois Markle |
 | Saul Kimmer | Philip LeStrange |

@@ -58,20 +58,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Carnero"
-      performer: "Emile Renan"
-      person_id: "30617"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Saffi"
-      performer: "Marguerite Piazza"
-      person_id: "73000"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Arsena"
       performer: "Marjorie King"
       person_id: "74424"
@@ -317,7 +303,6 @@ No pre-Broadway engagement recorded.
 | Arsena | Marjorie King |
 | Arsena; Saffi | Marguerite Piazza |
 | Barinkay | William Horne |
-| Carnero | Emile Renan |
 | Carnero | Paul Dennis |
 | Carnero; Zsupan | Emile Renan |
 | Count Homonnay | Carlton Gauld |
@@ -325,7 +310,6 @@ No pre-Broadway engagement recorded.
 | Czipra | Alice Howland |
 | Ottokar | Thomas Hayward |
 | Ottokar | Arthur Ulisse |
-| Saffi | Marguerite Piazza |
 | Saffi | Polyna Stoska |
 | Solo Dancer | Ruth Harris |
 | Solo Dancer | Tashamira |

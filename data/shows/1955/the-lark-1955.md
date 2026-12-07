@@ -65,13 +65,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Captain La Hire"
-      performer: "Bruce Gordon"
-      person_id: "13173"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "A Choral Singer"
       performer: "Charles Bressler"
       person_id: "16005"
@@ -82,13 +75,6 @@ people:
     - character: "Warwick"
       performer: "Christopher Plummer"
       person_id: "18134"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "A Soldier"
-      performer: "Edgar Grower"
-      person_id: "26906"
       billing: null
       start: null
       end: null
@@ -156,30 +142,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "A Soldier"
-      performer: "Michael Conrad"
-      person_id: "78547"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Brother Ladvenu"
       performer: "Michael Higgins"
       person_id: "78763"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "A Monk"
-      performer: "Michael Price"
-      person_id: "79079"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "A Soldier"
-      performer: "Milton Katselas"
-      person_id: "80091"
       billing: null
       start: null
       end: null
@@ -250,13 +215,6 @@ people:
     - character: "Joan's Father"
       performer: "Ward Costello"
       person_id: "109430"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "A Soldier"
-      performer: "William Lennard"
-      person_id: "111062"
       billing: null
       start: null
       end: null
@@ -668,7 +626,6 @@ No pre-Broadway engagement recorded.
 | A Lady of the Court | Elizabeth Lawrence |
 | A Lady of the Court | Ruth Maynard |
 | A Monk | Joe Bernard |
-| A Monk | Michael Price |
 | A Monk; A Soldier | Vincent Beck |
 | A Monk; A Soldier | William Lennard |
 | A Monk; A Soldier | Edgar Grower |
@@ -676,15 +633,10 @@ No pre-Broadway engagement recorded.
 | A Monk; A Soldier | Michael Price |
 | A Monk; A Soldier | Milton Katselas |
 | A Monk; A Soldier; Scribe | Joseph Bernard |
-| A Soldier | William Lennard |
-| A Soldier | Edgar Grower |
-| A Soldier | Michael Conrad |
-| A Soldier | Milton Katselas |
 | Agnes Sorel | Ann Hillary |
 | Archbishop of Rheims | Richard Nicholls |
 | Brother | John Reese |
 | Brother Ladvenu | Michael Higgins |
-| Captain La Hire | Bruce Gordon |
 | Captain La Hire; Monsieur de la Tremouille | Bruce Gordon |
 | Cauchon | Boris Karloff |
 | English Soldier | Edward Knight |

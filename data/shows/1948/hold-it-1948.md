@@ -58,23 +58,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Singer"
-      performer: "Buddy Rogers"
-      person_id: "13438"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "George Monopolis"
       performer: "Douglas Chandler"
       person_id: "25647"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Headwaiter"
-      performer: "Douglas Rutherford"
-      person_id: "25743"
       billing: null
       start: null
       end: null
@@ -93,30 +79,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Singer"
-      performer: "Gloria Benson"
-      person_id: "41024"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Dancer"
       performer: "Helen Kramer"
       person_id: "45338"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Mrs. Blandish"
-      performer: "Helen Wenzel"
-      person_id: "45691"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Singer"
-      performer: "Helena Schurgot"
-      person_id: "45753"
       billing: null
       start: null
       end: null
@@ -131,13 +96,6 @@ people:
     - character: "Jack"
       performer: "Jack Warner"
       person_id: "50730"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dancer"
-      performer: "Janet Bethel"
-      person_id: "52834"
       billing: null
       start: null
       end: null
@@ -170,13 +128,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Usherette"
-      performer: "Kathryne Mylroie"
-      person_id: "62702"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "\"Judge\" Rogers"
       performer: "Kenny Buffett"
       person_id: "63494"
@@ -194,13 +145,6 @@ people:
     - character: "Dancer"
       performer: "Margit DeKova"
       person_id: "72844"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Martin"
-      performer: "Martin Kraft"
-      person_id: "75293"
       billing: null
       start: null
       end: null
@@ -226,23 +170,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Dancer"
-      performer: "Paul Lyday"
-      person_id: "87794"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Mr. Jenkins"
       performer: "Paul Reed"
       person_id: "87933"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Penny"
-      performer: "Penny Carroll"
-      person_id: "88772"
       billing: null
       start: null
       end: null
@@ -261,30 +191,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Dancer"
-      performer: "Robert Evans"
-      person_id: "94070"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Mrs. Jollop"
-      performer: "Ruth Saville"
-      person_id: "97402"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "O'Brien"
       performer: "Scott Lewis"
       person_id: "99013"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Singer"
-      performer: "Sid Lawson"
-      person_id: "100032"
       billing: null
       start: null
       end: null
@@ -299,13 +208,6 @@ people:
     - character: "Dancer"
       performer: "Vernon Lusby"
       person_id: "107011"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Usherette"
-      performer: "Wana Allison"
-      person_id: "109385"
       billing: null
       start: null
       end: null
@@ -712,14 +614,11 @@ No pre-Broadway engagement recorded.
 | Dancer | Elena Salamatova |
 | Dancer | Helen Kramer |
 | Dancer | Jack Claus |
-| Dancer | Janet Bethel |
 | Dancer | John Beggs |
 | Dancer | Margit DeKova |
 | Dancer | Barbara McCutcheon |
 | Dancer | Onna White |
-| Dancer | Paul Lyday |
 | Dancer | Robert Cadwallader |
-| Dancer | Robert Evans |
 | Dancer; Helen; Mrs. Blandish | Helen Wenzel |
 | Dancer; Martin | Martin Kraft |
 | Dancer; Paul | Paul Lyday |
@@ -727,35 +626,24 @@ No pre-Broadway engagement recorded.
 | Dancer; Usherette | Janet Bethel |
 | Felix Dexter | John Kane |
 | George Monopolis | Douglas Chandler |
-| Headwaiter | Douglas Rutherford |
 | Headwaiter; Mr. Simpkins | Douglas Rutherford |
 | Jack | Jack Warner |
 | Jessica Dale | Jet MacDonald |
 | Jessica Dale | Jet McDonald |
 | Joe; Singer | Thomas Bowman |
-| Martin | Martin Kraft |
 | Millie Henderson | Ada Lynne |
 | Mr. Jenkins | Paul Reed |
-| Mrs. Blandish | Helen Wenzel |
-| Mrs. Jollop | Ruth Saville |
 | O'Brien | Scott Lewis |
 | Pamela Scott | Patrice Wymore |
 | Pamela Scott | Patricia Wymore |
-| Penny | Penny Carroll |
 | Penny; Singer; Usherette | Penny Carroll |
 | Reporter; Singer; Usherette | Helena Schurgot |
 | Rodney Trent | Bob Shawley |
 | Sid; Singer; Reporter | Sid Lawson |
-| Singer | Sid Lawson |
 | Singer | Tom Bowman |
-| Singer | Buddy Rogers |
 | Singer | Frank Stevens |
-| Singer | Gloria Benson |
-| Singer | Helena Schurgot |
 | Singer; Usherette | Gloria Benson |
 | Singer; Usherette | Kathryne Mylroie |
-| Usherette | Wana Allison |
-| Usherette | Kathryne Mylroie |
 
 Roles are alphabetical; the source does not preserve billing order.
 

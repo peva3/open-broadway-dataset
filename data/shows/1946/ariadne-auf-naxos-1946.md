@@ -44,13 +44,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "The Primadonna"
-      performer: "Ella Flesch"
-      person_id: "29840"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Major-domo"
       performer: "Gean Greenwell"
       person_id: "37863"
@@ -341,7 +334,6 @@ No pre-Broadway engagement recorded.
 | Music Master | James Pease |
 | Najade | Lillian Fawcette |
 | Scaramuccio | Hubert Norville |
-| The Primadonna | Ella Flesch |
 | The Tenor | Irwin Dillon |
 | Translation of prologue | Lewis Sydenham |
 | Truffaldin | Paul Dennis |

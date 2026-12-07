@@ -65,20 +65,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Warden"
-      performer: "Cecil Owen"
-      person_id: "15609"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Keeper"
-      performer: "Charles Henderson"
-      person_id: "16465"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble"
       performer: "Charles J Dane"
       person_id: "16514"
@@ -606,7 +592,6 @@ No pre-Broadway engagement recorded.
 | Flossie | Laine Blaire |
 | Jefferson Sparks | Paul Huber |
 | John Van Buren | Douglas Wood |
-| Keeper | Charles Henderson |
 | Loring | Dorothy Humphreys |
 | Margie | Margie Royce |
 | Mrs. Noah Z. Shrivell | Mabel Acker |
@@ -617,7 +602,6 @@ No pre-Broadway engagement recorded.
 | Simpson | John Clemson |
 | Ted Williams | Rudolph Cameron |
 | Virginia Shrivell | Lottice Howell |
-| Warden | Cecil Owen |
 
 Roles are alphabetical; the source does not preserve billing order.
 

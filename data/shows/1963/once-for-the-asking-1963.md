@@ -30,55 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Performer"
-      performer: "Dorothy Sands"
-      person_id: "25374"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Jan Sterling"
-      person_id: "52432"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Leona Powers"
-      person_id: "66323"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Martin Ross"
-      person_id: "75347"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Ralph Dunn"
-      person_id: "91048"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Scott McKay"
-      person_id: "99022"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Walter Flanagan"
-      person_id: "109057"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Doreen Krumbull"
       performer: "Fayne Blackburn"
       person_id: "pbp-fayneblackburn"
@@ -401,13 +352,6 @@ No pre-Broadway engagement recorded.
 | Martin Hollingshead | Ralph Dunn |
 | Michele Robbins | Donna Scott |
 | Mrs. Goolsby | Dorothy Sands |
-| Performer | Walter Flanagan |
-| Performer | Dorothy Sands |
-| Performer | Jan Sterling |
-| Performer | Leona Powers |
-| Performer | Martin Ross |
-| Performer | Ralph Dunn |
-| Performer | Scott McKay |
 | Sondi | Bonnie Jones |
 | Stranger | Walter Flanagan |
 | Taxi Driver | Maurice Brenner |

@@ -44,20 +44,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "An Innkeeper"
-      performer: "Bert Wilcox"
-      person_id: "9936"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "A Girl"
-      performer: "Consuelo Flowerton"
-      person_id: "19641"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Bella Griffiths"
       performer: "Dorothy Garnier"
       person_id: "25094"
@@ -72,23 +58,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Mrs. Peyton"
-      performer: "Gertrude Ritchie"
-      person_id: "40348"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Third Guard"
       performer: "Harry Watts"
       person_id: "44505"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "A Young Tramp"
-      performer: "Hilton Josephs"
-      person_id: "47076"
       billing: null
       start: null
       end: null
@@ -107,23 +79,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Foreman of the Jury"
-      performer: "Joseph Lighthill"
-      person_id: "59771"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Another Girl"
       performer: "Juliana Taberna"
       person_id: "61122"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "A Girl"
-      performer: "Lora Hays"
-      person_id: "68501"
       billing: null
       start: null
       end: null
@@ -156,20 +114,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Asa Griffiths"
-      performer: "Richard Barrow"
-      person_id: "92498"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Second Guard"
-      performer: "Robert Emory"
-      person_id: "94062"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Clyde Griffiths"
       performer: "Roy Hargrave"
       person_id: "96546"
@@ -184,23 +128,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Stuart Finchley"
-      performer: "Tom Rutherfurd"
-      person_id: "105595"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Orville Mason"
       performer: "Walter Cartwright"
       person_id: "108972"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Judge Oberwaltzer"
-      performer: "William Balfour"
-      person_id: "110219"
       billing: null
       start: null
       end: null
@@ -393,14 +323,9 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | A Deputy Sheriff; Foreman of the Jury | Joseph Lighthill |
-| A Girl | Consuelo Flowerton |
-| A Girl | Lora Hays |
 | A Guard; A Young Tramp | Hilton Josephs |
-| A Young Tramp | Hilton Josephs |
 | Alvin Belknap | Joseph Eggenton |
-| An Innkeeper | Bert Wilcox |
 | Another Girl | Juliana Taberna |
-| Asa Griffiths | Richard Barrow |
 | Asa Griffiths; Dr. Glenn | Richard Barrow |
 | Bailiff; Second Guard | Robert Emory |
 | Bella Griffiths | Dorothy Garnier |
@@ -409,22 +334,17 @@ No pre-Broadway engagement recorded.
 | Clerk of the Court | Bert Emmors |
 | Clyde Griffiths | Roy Hargrave |
 | Elvira Griffiths; Mrs. Asa Griffiths; Mrs. Peyton | Gertrude Ritchie |
-| Foreman of the Jury | Joseph Lighthill |
 | Gilbert Griffiths | Anthony Pawley |
 | Harley Baggott | Irvin Norvig |
 | Hester Griffiths | Marjorie Brown |
 | Jill Trumbull; A Girl | Consuelo Flowerton |
-| Judge Oberwaltzer | William Balfour |
 | Judge Oberwaltzer; Reverend MacMillan | William Balfour |
-| Mrs. Peyton | Gertrude Ritchie |
 | Mrs. Samuel Griffiths | Marie Burke |
 | Orville Mason | Walter Cartwright |
 | Roberta Alden | Ruth Nugent |
 | Ruben Jephson | Philip Van Zant |
 | Samuel Griffiths | Raymond Barrett |
-| Second Guard | Robert Emory |
 | Sondra Finchley | Dorothy Watson |
-| Stuart Finchley | Tom Rutherfurd |
 | Stuart Finchley; A Young Man | Tom Rutherfurd |
 | Third Guard | Harry Watts |
 

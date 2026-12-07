@@ -93,13 +93,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble"
-      performer: "Colin Cunliffe"
-      person_id: "19308"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Performer"
       performer: "Courtney Laine Mazza"
       person_id: "19907"
@@ -164,22 +157,8 @@ people:
       end: null
       note: null
     - character: "Ensemble"
-      performer: "Marty Lawson"
-      person_id: "75419"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
       performer: "Mayumi Miguel"
       person_id: "77873"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Michael Buchanan"
-      person_id: "78501"
       billing: null
       start: null
       end: null
@@ -191,20 +170,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Whiffle"
-      performer: "Nick Blaemire"
-      person_id: "84645"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Peter Matthew Smith"
-      person_id: "89325"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Judge Stone"
       performer: "Richard Poe"
       person_id: "93046"
@@ -212,23 +177,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Skippy Wagstaff"
-      performer: "Ryan Silverman"
-      person_id: "97562"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble"
       performer: "Spencer Liff"
       person_id: "100685"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Stacey Todd Holt"
-      person_id: "100750"
       billing: null
       start: null
       end: null
@@ -1416,19 +1367,14 @@ No pre-Broadway engagement recorded.
 | Dupree | Chester Gregory |
 | Dupree | Chester Gregory II |
 | Ensemble | Spencer Liff |
-| Ensemble | Stacey Todd Holt |
 | Ensemble | Cameron Adams |
 | Ensemble | Charlie Sutton |
-| Ensemble | Colin Cunliffe |
 | Ensemble | Eric L Christian |
 | Ensemble | Eric Sciotto |
 | Ensemble | Allison Spratt |
 | Ensemble | Laura Jordan |
 | Ensemble | Ashley Amber |
-| Ensemble | Marty Lawson |
 | Ensemble | Mayumi Miguel |
-| Ensemble | Michael Buchanan |
-| Ensemble | Peter Matthew Smith |
 | Ensemble; Father Officer O'Brien | Stacey Todd Holt |
 | Ensemble; Radio DJ | Michael Buchanan |
 | Ensemble; Skippy Wagstaff | Ryan Silverman |
@@ -1445,11 +1391,9 @@ No pre-Broadway engagement recorded.
 | Performer | Courtney Laine Mazza |
 | Performer | Lisa Gajda |
 | Performer | Michael D Jablonski |
-| Skippy Wagstaff | Ryan Silverman |
 | Unnamed role | Courtney Balan |
 | Wade "Cry-Baby" Walker | James Snyder |
 | Wanda | Lacey Kohl |
-| Whiffle | Nick Blaemire |
 
 Roles are alphabetical; the source does not preserve billing order.
 

@@ -51,27 +51,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Mistress of the Villa"
-      performer: "Betty Colby"
-      person_id: "10541"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Barker"
-      performer: "Fred Nay"
-      person_id: "36568"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Queenie"
-      performer: "Gloria Smith"
-      person_id: "41136"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "\"Goin' to the Moon\" Performer"
       performer: "James Shelton"
       person_id: "52147"
@@ -89,20 +68,6 @@ people:
     - character: "\"More Fish\" Performer"
       performer: "Karen Anders"
       person_id: "61752"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Wife"
-      performer: "Kay Medford"
-      person_id: "62863"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "First Man"
-      performer: "Kevin Scott"
-      person_id: "63714"
       billing: null
       start: null
       end: null
@@ -152,13 +117,6 @@ people:
     - character: "\"But It's Love\" Performer"
       performer: "Ron Cecill"
       person_id: "95604"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Tender of the Grapes"
-      performer: "Vincent Beck"
-      person_id: "107392"
       billing: null
       start: null
       end: null
@@ -563,7 +521,6 @@ No pre-Broadway engagement recorded.
 | "Why Not Me?" Performer | Phyllis Dorne |
 | A Model; Ensemble | Mildred Hughes |
 | Announcer; Ensemble; His Girl; Maxine Madison | Karen Anders |
-| Barker | Fred Nay |
 | Barker; Bartender; Street Cleaner | Fred Nay |
 | Big Queenie; Ensemble; Kitty's Roommate; Mary Smiles Winter; Ruth; Third Woman; Veracity; Wife | Kay Medford |
 | Chat Noire; Ensemble; Truth | Joan Morton |
@@ -581,12 +538,7 @@ No pre-Broadway engagement recorded.
 | Ensemble; Member of the Quartette; The Mouse | Alvin Beam |
 | Ensemble; Queenie | Gloria Smith |
 | Ensemble; Second Woman | Rita Tanno |
-| First Man | Kevin Scott |
-| Mistress of the Villa | Betty Colby |
 | Quartette | Nick Dana |
-| Queenie | Gloria Smith |
-| Tender of the Grapes | Vincent Beck |
-| Wife | Kay Medford |
 
 Roles are alphabetical; the source does not preserve billing order.
 

@@ -128,13 +128,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Performer"
-      performer: "Hal Loman"
-      person_id: "42912"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Bop Musician"
       performer: "Harold Gordon"
       person_id: "43289"
@@ -145,13 +138,6 @@ people:
     - character: "Counterman"
       performer: "Herb Fields"
       person_id: "46489"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Jack Carter"
-      person_id: "50130"
       billing: null
       start: null
       end: null
@@ -219,13 +205,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Performer"
-      performer: "Olga James"
-      person_id: "85752"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Lil Campbell"
       performer: "Pat Marshall"
       person_id: "86826"
@@ -282,20 +261,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Performer"
-      performer: "Sammy Davis Jr."
-      person_id: "98272"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Sammy Davis Sr."
-      person_id: "98273"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Sister"
       performer: "Sherry McCutcheon"
       person_id: "99828"
@@ -345,13 +310,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Performer"
-      performer: "Will Mastin"
-      person_id: "110008"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Uncle"
       performer: "Will Maston"
       person_id: "110009"
@@ -369,13 +327,6 @@ people:
     - character: "Fred Campbell"
       performer: "Jack Carter"
       person_id: "50130"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Lew Parker"
-      person_id: "66967"
       billing: null
       start: null
       end: null
@@ -899,13 +850,7 @@ No pre-Broadway engagement recorded.
 | Lil Campbell | Patricia Marshall |
 | Little Girl | Marilyn Cooper |
 | Mr. Foster | Malcolm Lee Beggs |
-| Performer | Will Mastin |
 | Performer | Will Maston Trio |
-| Performer | Hal Loman |
-| Performer | Jack Carter |
-| Performer | Olga James |
-| Performer | Sammy Davis Jr. |
-| Performer | Sammy Davis Sr. |
 | Performer | Will Mastin Trio |
 | Performer; Uncle | Will Mastin |
 | Rita Romano | Chita Rivera |
@@ -925,7 +870,6 @@ No pre-Broadway engagement recorded.
 | Uncle | Will Maston |
 | Unemployed Actress | Ann Buckles |
 | Unnamed role | Kay Medford |
-| Unnamed role | Lew Parker |
 
 Roles are alphabetical; the source does not preserve billing order.
 

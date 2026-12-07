@@ -51,13 +51,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Performer"
-      performer: "Christopher Zelno"
-      person_id: "18181"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Balbraka"
       performer: "Freida Williams"
       person_id: "37143"
@@ -75,13 +68,6 @@ people:
     - character: "Trinkulus"
       performer: "Gabriel Barre"
       person_id: "37425"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Gwen Stewart"
-      person_id: "42419"
       billing: null
       start: null
       end: null
@@ -107,30 +93,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Eleanor"
-      performer: "Liz Larsen"
-      person_id: "68132"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Mary Kate Law"
-      person_id: "75945"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Droid"
       performer: "Ric Ryder"
       person_id: "92405"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Mother"
-      performer: "Sharon McNight"
-      person_id: "99537"
       billing: null
       start: null
       end: null
@@ -779,16 +744,11 @@ No pre-Broadway engagement recorded.
 | Diva; Mother | Sharon McNight |
 | Droid | John Michael Flate |
 | Droid | Ric Ryder |
-| Eleanor | Liz Larsen |
 | Herbie Harrison | Victor Trent Cook |
 | Maligna | Janet Aldrich |
-| Mother | Sharon McNight |
 | Performer | Steven X Ward |
-| Performer | Christopher Zelno |
 | Performer | Frieda Williams |
-| Performer | Gwen Stewart |
 | Performer | Jo Vaughn |
-| Performer | Mary Kate Law |
 | Shak Graa | Ariel Grabber |
 | Shotzi | Mary Kate Law |
 | Spacepunk | Brian Lane Green |

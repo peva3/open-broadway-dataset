@@ -93,13 +93,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Unnamed role"
-      performer: "Harry Hornick"
-      person_id: "44061"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Mattie Matthews"
       performer: "Horace MacMahon"
       person_id: "47291"
@@ -382,7 +375,6 @@ No pre-Broadway engagement recorded.
 | Señor Gomez | Harry Hornick |
 | Spud Newton | Ross Hertz |
 | Texas Patton | Rod Maybee |
-| Unnamed role | Harry Hornick |
 | Wop Wilchinski | George Heller |
 
 Roles are alphabetical; the source does not preserve billing order.

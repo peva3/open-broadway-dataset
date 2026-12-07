@@ -37,13 +37,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble"
-      performer: "Alison Lory"
-      person_id: "3598"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Farleigh"
       performer: "Allen Fitzpatrick"
       person_id: "3761"
@@ -93,23 +86,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Prince of Wales"
-      performer: "David Cromwell"
-      person_id: "21646"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble"
       performer: "Don Mayo"
       person_id: "24034"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Percy Blakeney"
-      performer: "Douglas Sills"
-      person_id: "25745"
       billing: null
       start: null
       end: null
@@ -135,13 +114,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Coupeau"
-      performer: "Eric Bennyhoff"
-      person_id: "31107"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Percy Blakeney"
       performer: "George Dvorsky"
       person_id: "38637"
@@ -152,13 +124,6 @@ people:
     - character: "Armand St. Just"
       performer: "Gilles Chiasson"
       person_id: "40550"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Jessup"
-      performer: "James Dybas"
-      person_id: "51437"
       billing: null
       start: null
       end: null
@@ -201,20 +166,6 @@ people:
     - character: "Ensemble"
       performer: "Lauri Landry"
       person_id: "65167"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Madame St. Cyr"
-      performer: "Marine Jahan"
-      person_id: "73909"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Melissa Hart"
-      person_id: "78102"
       billing: null
       start: null
       end: null
@@ -2285,7 +2236,6 @@ No pre-Broadway engagement recorded.
 | Ben | Dave Clemmons |
 | Chauvelin | Terrence Mann |
 | Chloe | Alison Lory |
-| Coupeau | Eric Bennyhoff |
 | Coupeau; French jailer | Eric Bennyhoff |
 | Dewhurst | James Judy |
 | Elton | Adam Pelty |
@@ -2295,11 +2245,9 @@ No pre-Broadway engagement recorded.
 | Ensemble | "i" Charles West |
 | Ensemble | Craig Rubano |
 | Ensemble | Don Mayo |
-| Ensemble | Alison Lory |
 | Ensemble | Katie Nutt |
 | Ensemble | Kevyn Morrow |
 | Ensemble | Lauri Landry |
-| Ensemble | Melissa Hart |
 | Ensemble | Nick Cavarra |
 | Ensemble | Charles West |
 | Farleigh | Allen Fitzpatrick |
@@ -2308,13 +2256,11 @@ No pre-Broadway engagement recorded.
 | Hal | Ron Sharpe |
 | Hastings | William Thomas Evans |
 | Helene | Melissa Hart |
-| Jessup | James Dybas |
 | Jessup; Executioner | James Dybas |
 | Lady Digby | Sandy Rosenberg |
 | Lady Llewellyn | Pamela Burrell |
 | Leggett | Bill Bowers |
 | Lord Farleigh | Allen Fitzpatrick |
-| Madame St. Cyr | Marine Jahan |
 | Madame St. Cyr; Ensemble | Marine Jahan |
 | Marguerite St. Just | Christine Andreas |
 | Marie | Elizabeth Ward Land |
@@ -2322,14 +2268,12 @@ No pre-Broadway engagement recorded.
 | Mercier | Jeff Gardner |
 | Neville | R F Daley |
 | Ozzy | Ed Dixon |
-| Percy Blakeney | Douglas Sills |
 | Percy Blakeney | George Dvorsky |
 | Percy Blakeney/The Scarlet Pimpernel; Grappin | Douglas Sills |
 | Performer | Catherine LaValle |
 | Performer | Ed Sala |
 | Performer | Paul Castree |
 | Performer | Sarah Knapp |
-| Prince of Wales | David Cromwell |
 | St. Cyr | Tim Shew |
 | St. Cyr | Timothy Shew |
 | Tussaud | Philip Hoffman |

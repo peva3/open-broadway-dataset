@@ -79,13 +79,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "His Honor, the Mayor of New York City"
-      performer: "Harry Oldridge"
-      person_id: "44281"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Policeman"
       performer: "\"i\" James Scott"
       person_id: "52138"
@@ -177,13 +170,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "A Society Bud"
-      performer: "Suzanne Fleming"
-      person_id: "102333"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "A Dramatic Actress"
       performer: "Vada Alexander"
       person_id: "106514"
@@ -229,13 +215,6 @@ people:
     - character: "Helen King"
       performer: "Amy Rivere"
       person_id: "4424"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Doree Leslie"
-      person_id: "24572"
       billing: null
       start: null
       end: null
@@ -475,7 +454,6 @@ No pre-Broadway engagement recorded.
 | "Ma" Brennan | Dorothy Walters |
 | "Two-Gun" Terry; Policeman | James Scott |
 | A Dramatic Actress | Vada Alexander |
-| A Society Bud | Suzanne Fleming |
 | A Society Bud; Ruth Beverly; Tiny Forsythe | Suzanne Fleming |
 | Al | Sam Ledner |
 | Bob Sterling | Harland Dixon |
@@ -486,7 +464,6 @@ No pre-Broadway engagement recorded.
 | Helen King | Amy Revere |
 | Helen King | Amy Rivere |
 | Himself | George White |
-| His Honor, the Mayor of New York City | Harry Oldridge |
 | His Honor, the Mayor of New York City; Police Sergeant | Harry Oldridge |
 | Jimmy Moore | Paul Frawley |
 | M. Max Duval | Marcel Rousseau |
@@ -500,7 +477,6 @@ No pre-Broadway engagement recorded.
 | Show Girl | Adele Smith |
 | Themselves | McCarthy Sisters |
 | Themselves | Scott Sisters |
-| Unnamed role | Doree Leslie |
 | Unnamed role | Flo Brooks |
 | Viola Fay | Mae Clark |
 | Viola Fay | Mae Clarke |

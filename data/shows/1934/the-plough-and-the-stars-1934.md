@@ -100,13 +100,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "A Bargain"
-      performer: "PJ Carolan"
-      person_id: "86509"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Lieut. Langon"
       performer: "Udolphus Wright"
       person_id: "106384"
@@ -253,7 +246,6 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| A Bargain | PJ Carolan |
 | A Bargain; A Voice; Corporal Stoddart | PJ Carolan |
 | Bessie Burgess | Maureen Delany |
 | Capt. Brennan | Denis O'Dea |

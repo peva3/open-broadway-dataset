@@ -93,13 +93,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Apothecary"
-      performer: "Earle Grey"
-      person_id: "26472"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Mercutio"
       performer: "Edmond O'Brien"
       person_id: "27262"
@@ -191,13 +184,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Friar John"
-      performer: "Morton L Stevens"
-      person_id: "81939"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Church-going Woman"
       performer: "Nan Merriman"
       person_id: "83370"
@@ -212,23 +198,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "A Collier"
-      performer: "Oliver Cliff"
-      person_id: "85954"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "A Third Woman"
       performer: "Patricia Knight"
       person_id: "87029"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Watchman"
-      performer: "Ralph Brooke"
-      person_id: "91016"
       billing: null
       start: null
       end: null
@@ -250,13 +222,6 @@ people:
     - character: "Abraham"
       performer: "Robert Busch"
       person_id: "93828"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Page to Mercutio"
-      performer: "Ted Huish"
-      person_id: "103223"
       billing: null
       start: null
       end: null
@@ -299,13 +264,6 @@ people:
     - character: "Sampson"
       performer: "William Barrows"
       person_id: "110228"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Chorus"
-      performer: "Wilton Graff"
-      person_id: "111907"
       billing: null
       start: null
       end: null
@@ -569,24 +527,20 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | A Child | Virginia Burchfield |
-| A Collier | Oliver Cliff |
 | A Collier; Surgeon | Oliver Cliff |
 | A Cook | Nancie B Marsland |
 | A Fourth Woman | Mary Kane |
 | A Friar; Apothecary | Earle Grey |
 | A Third Woman | Patricia Knight |
 | Abraham | Robert Busch |
-| Apothecary | Earle Grey |
 | Balthasar | Jack Merivale |
 | Benvolio | Wesley Addy |
 | Capulet | Halliwell Hobbes |
 | Chief Officer of the Town | Walter Brooke |
-| Chorus | Wilton Graff |
 | Chorus; Escalus | Wilton Graff |
 | Church-going Woman | Clara Speer |
 | Church-going Woman | Nan Merriman |
 | First Peace Officer | Charles Prescott |
-| Friar John | Morton L Stevens |
 | Friar John; Old Capulet; Watchman | Morton L Stevens |
 | Friar Laurence | Alexander Knox |
 | Gregory | Joseph Tomes |
@@ -598,7 +552,6 @@ No pre-Broadway engagement recorded.
 | Nurse to Juliet | May Whitty |
 | Nurse to Juliet | Dame May Whitty |
 | Page to Benvolio | Ralph Grayson |
-| Page to Mercutio | Ted Huish |
 | Page to Mercutio; Watchman | Ted Huish |
 | Page to Paris | Brant Gorman |
 | Page to Tybalt; Watchman | Ralph Brooke |
@@ -614,7 +567,6 @@ No pre-Broadway engagement recorded.
 | Soldier | H Robert Edwards |
 | Soldier | John Straub |
 | Tybalt | Cornel Wilde |
-| Watchman | Ralph Brooke |
 
 Roles are alphabetical; the source does not preserve billing order.
 

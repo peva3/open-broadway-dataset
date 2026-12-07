@@ -30,20 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "May"
-      performer: "Amy Warren"
-      person_id: "4452"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Frieda Fishbein"
-      performer: "Andrea Martin"
-      person_id: "4593"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Eddie"
       performer: "Bill Army"
       person_id: "11026"
@@ -54,34 +40,6 @@ people:
     - character: "Ensemble"
       performer: "Bob Ari"
       person_id: "11918"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Sam Harris"
-      performer: "Bob Stillman"
-      person_id: "12160"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Phyllis"
-      performer: "Charlotte Maier"
-      person_id: "17345"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Wally"
-      performer: "Chuck Cooper"
-      person_id: "18209"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Mrs. Rosenbloom"
-      performer: "Deborah Offner"
-      person_id: "22705"
       billing: null
       start: null
       end: null
@@ -107,20 +65,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Roz"
-      performer: "Laurel Casillo"
-      person_id: "65049"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Jerry"
-      performer: "Matthew Saldivar"
-      person_id: "76764"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Mossy"
       performer: "Matthew Schechter"
       person_id: "76766"
@@ -129,22 +73,8 @@ people:
       end: null
       note: null
     - character: "Ensemble"
-      performer: "Mimi Lieber"
-      person_id: "80181"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
       performer: "Noah Marlowe"
       person_id: "85060"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Moss Hart (younger)"
-      performer: "Santino Fontana"
-      person_id: "98588"
       billing: null
       start: null
       end: null
@@ -166,20 +96,6 @@ people:
     - character: "Ensemble"
       performer: "Wendy Rich Stetson"
       person_id: "109708"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "George"
-      performer: "Will Brill"
-      person_id: "109928"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Jed Harris"
-      performer: "Will LeBow"
-      person_id: "109995"
       billing: null
       start: null
       end: null
@@ -916,33 +832,21 @@ No pre-Broadway engagement recorded.
 | Ensemble | Greg McFadden |
 | Ensemble | Jonathan Spivey |
 | Ensemble | Lance Roberts |
-| Ensemble | Mimi Lieber |
 | Ensemble | Noah Marlowe |
-| Frieda Fishbein | Andrea Martin |
-| George | Will Brill |
 | Irving | Steven Kaplan |
 | Irving Gordon, Pianist | Steven Kaplan |
-| Jed Harris | Will LeBow |
-| Jerry | Matthew Saldivar |
 | Lady Caroline, Belle, Mrs. Rosenbloom, Ida, Edna Ferber | Deborah Offner |
 | Lillie Hart, Helen | Mimi Lieber |
-| May | Amy Warren |
 | Miss Hester Worsley, Ingenue, Roz, Mary | Laurel Casillo |
 | Moss Hart | Santino Fontana |
 | Moss Hart (older) | Tony Shalhoub |
-| Moss Hart (younger) | Santino Fontana |
 | Moss Hart, Barnett Hart, George S. Kaufman | Tony Shalhoub |
 | Moss Hart, Bernie Hart | Matthew Schechter |
 | Mossy | Matthew Schechter |
 | Mr. Borofsky, Priestly Morrison, Gilpin’s Manager, Sam Harris, Pianist | Bob Stillman |
 | Mrs. Borofsky, Phyllis, Aline MacMahon, May | Charlotte Maier |
 | Mrs. Henry B. Harris, Muriel Liston, Dorothy Parker, Jean Dixon, May | Amy Warren |
-| Mrs. Rosenbloom | Deborah Offner |
-| Phyllis | Charlotte Maier |
-| Roz | Laurel Casillo |
-| Sam Harris | Bob Stillman |
 | Sir John, Joseph Regan, Jerry, Harpo Marx | Matthew Saldivar |
-| Wally | Chuck Cooper |
 | Wally, Charles Gilpin, Max Siegel, Langston Hughes | Chuck Cooper |
 
 Roles are alphabetical; the source does not preserve billing order.

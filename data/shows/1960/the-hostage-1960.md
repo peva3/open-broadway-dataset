@@ -156,13 +156,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Unnamed role"
-      performer: "Michael Forrest"
-      person_id: "78670"
-      billing: null
-      start: null
-      end: null
-      note: null
   understudies: []
   swings: []
   standbys: []
@@ -404,7 +397,6 @@ No pre-Broadway engagement recorded.
 | Rio Rita | Dudley Sutton |
 | Russian Sailor | Metro Welles |
 | Teresa | Celia Salkeld |
-| Unnamed role | Michael Forrest |
 | Unnamed role | Vincent O'Connor |
 | Volunteer | Michael Forrest |
 

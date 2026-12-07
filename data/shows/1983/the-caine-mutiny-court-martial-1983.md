@@ -38,20 +38,6 @@ people:
       end: null
       note: null
     - character: "Member of the Court"
-      performer: "Chad Burton"
-      person_id: "15764"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Officer of the Caine at hotel"
-      performer: "Clinton Allmon"
-      person_id: "19151"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Member of the Court"
       performer: "Daniel Davin"
       person_id: "20896"
       billing: null
@@ -128,13 +114,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Member of the Court"
-      performer: "Sam Coppola"
-      person_id: "98062"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Captain Blakely"
       performer: "Stephen Joyce"
       person_id: "101303"
@@ -166,13 +145,6 @@ people:
     - character: "Unnamed role"
       performer: "Philip Bosco"
       person_id: "89670"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Michael Moriarty"
-      person_id: "79002"
       billing: null
       start: null
       end: null
@@ -742,18 +714,14 @@ No pre-Broadway engagement recorded.
 | Lt. Stephen Maryk | Jay O Sanders |
 | Lt. Thomas Keefer | J Kenneth Campbell |
 | Member of the Court | Warren Ball |
-| Member of the Court | Chad Burton |
 | Member of the Court | Daniel Davin |
 | Member of the Court | Oliver Dixon |
-| Member of the Court | Sam Coppola |
 | Member of the Court; Officer of the Caine at hotel | Chad Burton |
 | Member of the Court; Officer of the Caine at hotel | Clinton Allmon |
 | Member of the Court; Officer of the Caine at hotel | Sam Coppola |
-| Officer of the Caine at hotel | Clinton Allmon |
 | Orderly | Richard Arbolino |
 | Signalman Third Class Junius Urban | Jace Alexander |
 | Stenographer | Tom Paliferro |
-| Unnamed role | Michael Moriarty |
 | Unnamed role | Philip Bosco |
 
 Roles are alphabetical; the source does not preserve billing order.

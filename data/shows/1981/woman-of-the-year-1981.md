@@ -100,13 +100,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble"
-      performer: "Helon Blount"
-      person_id: "45867"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Larry Donovan"
       performer: "Jamie Ross"
       person_id: "52360"
@@ -142,13 +135,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble"
-      performer: "Marian Haraldson"
-      person_id: "73208"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Jan Donovan"
       performer: "Marilyn Cooper"
       person_id: "73822"
@@ -166,13 +152,6 @@ people:
     - character: "Ensemble"
       performer: "Michael Kubala"
       person_id: "78866"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Chorus"
-      performer: "Michael O'Gorman"
-      person_id: "79022"
       billing: null
       start: null
       end: null
@@ -264,13 +243,6 @@ people:
     - character: "Unnamed role"
       performer: "Raquel Welch"
       person_id: "pbp-raquelwelch"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Jamie Ross"
-      person_id: "52360"
       billing: null
       start: null
       end: null
@@ -1505,7 +1477,6 @@ No pre-Broadway engagement recorded.
 | Chairperson; Cleaning Woman; Ensemble | Helon Blount |
 | Chip Salisbury | Daren Kelly |
 | Chorus | Daniel Quinn |
-| Chorus | Michael O'Gorman |
 | Chorus | Paige Massman |
 | Chorus | Richard Glendon Larson |
 | Chorus | Sergio Cal |
@@ -1517,9 +1488,7 @@ No pre-Broadway engagement recorded.
 | Ensemble | DeWight Baxter |
 | Ensemble | Donna Drake |
 | Ensemble | Gene Montoya |
-| Ensemble | Helon Blount |
 | Ensemble | Joan Bell |
-| Ensemble | Marian Haraldson |
 | Ensemble | Michael Kubala |
 | Ensemble | Paige Massman |
 | Ensemble | Richard Glendon Larson |
@@ -1541,7 +1510,6 @@ No pre-Broadway engagement recorded.
 | Sam Craig | Harry Guardino |
 | Tess Harding | Lauren Bacall |
 | Unnamed role | Debbie Reynolds |
-| Unnamed role | Jamie Ross |
 | Unnamed role | Raquel Welch |
 
 Roles are alphabetical; the source does not preserve billing order.

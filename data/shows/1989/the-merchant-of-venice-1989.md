@@ -79,13 +79,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble"
-      performer: "Elisabeth Engan"
-      person_id: "29394"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Jessica"
       performer: "Francesca Buller"
       person_id: "34896"
@@ -135,13 +128,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble"
-      performer: "John Wojda"
-      person_id: "58854"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Nerissa"
       performer: "Julia Swift"
       person_id: "61036"
@@ -173,13 +159,6 @@ people:
     - character: "Ensemble"
       performer: "Margaret Poyner"
       person_id: "72617"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Margery Daley"
-      person_id: "72772"
       billing: null
       start: null
       end: null
@@ -229,13 +208,6 @@ people:
     - character: "Ensemble"
       performer: "Taylor Young"
       person_id: "103147"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Singer - Bass"
-      performer: "Wilbur Pauley"
-      person_id: "109844"
       billing: null
       start: null
       end: null
@@ -815,13 +787,10 @@ No pre-Broadway engagement recorded.
 | Ensemble | William Beckwith |
 | Ensemble | Dale Dickey |
 | Ensemble | Denis Holmes |
-| Ensemble | Elisabeth Engan |
 | Ensemble | Gary Rayppy |
 | Ensemble | Isiah Whitlock Jr. |
 | Ensemble | John Norman Thomas |
-| Ensemble | John Wojda |
 | Ensemble | Margaret Poyner |
-| Ensemble | Margery Daley |
 | Ensemble; Singer - Bass | Wilbur Pauley |
 | Ensemble; Singer - Soprano | Elisabeth Engan |
 | Ensemble; Singer - Soprano | Margery Daley |
@@ -839,7 +808,6 @@ No pre-Broadway engagement recorded.
 | Prince of Morocco | Herb Downer |
 | Salerio | Donald Burton |
 | Shylock | Dustin Hoffman |
-| Singer - Bass | Wilbur Pauley |
 | Solanio | Gordon Gould |
 | Tubal | Leon Lissek |
 

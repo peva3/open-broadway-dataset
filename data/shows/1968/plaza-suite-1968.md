@@ -37,30 +37,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Borden Eisler"
-      performer: "Bob Balaban"
-      person_id: "11922"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Mimsey Hubley"
-      performer: "Claudette Nevins"
-      person_id: "18820"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Muriel Tate"
       performer: "Elizabeth Wilson"
       person_id: "29809"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Roy Hubley"
-      performer: "George C Scott"
-      person_id: "38473"
       billing: null
       start: null
       end: null
@@ -75,13 +54,6 @@ people:
     - character: "Jean McCormack"
       performer: "Judith Barcroft"
       person_id: "60669"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Norma Hubley"
-      performer: "Maureen Stapleton"
-      person_id: "77092"
       billing: null
       start: null
       end: null
@@ -571,15 +543,11 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Bellhop (Visitor From Mamaroneck); Borden Eisler (Visitor From Forest Hills) | Bob Balaban |
-| Borden Eisler | Bob Balaban |
 | Jean McCormack | Judith Barcroft |
 | Jean McCormack (Visitor From Mamaroneck); Mimsey Hubley (Visitor From Forest Hills) | Claudette Nevins |
 | Jesse Kiplinger (Visitor From Hollywood); Roy Hubley (Visitor From Forest Hills); Sam Nash (Visitor From Mamaroneck) | George C Scott |
 | Karen Nash (Visitor From Mamaroneck); Muriel Tate (Visitor From Hollywood); Norma Hubley (Visitor From Forest Hills) | Maureen Stapleton |
-| Mimsey Hubley | Claudette Nevins |
 | Muriel Tate | Elizabeth Wilson |
-| Norma Hubley | Maureen Stapleton |
-| Roy Hubley | George C Scott |
 | Sam Nash | Alfred Sandor |
 | Unnamed role | Dan Dailey |
 | Unnamed role | Don Porter |

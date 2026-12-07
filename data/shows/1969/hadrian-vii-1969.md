@@ -79,13 +79,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Dr. Courtleigh"
-      performer: "Gillie Fenwick"
-      person_id: "40568"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Papal Chamberlain"
       performer: "John Hallow"
       person_id: "57641"
@@ -219,23 +212,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Dr. Talacryn"
-      performer: "William Needles"
-      person_id: "111228"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Unnamed role"
       performer: "Roderick Cook"
       person_id: "95283"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Alec McCowen"
-      person_id: "2395"
       billing: null
       start: null
       end: null
@@ -721,8 +700,6 @@ No pre-Broadway engagement recorded.
 | Cardinal | Robert Hewitt |
 | Cardinal Berstein | Truman Gaige |
 | Cardinal Ragna | Louis Zorich |
-| Dr. Courtleigh | Gillie Fenwick |
-| Dr. Talacryn | William Needles |
 | Ensemble | Carl Jessop |
 | Ensemble | Alan Rachins |
 | Ensemble | John Kramer |
@@ -742,7 +719,6 @@ No pre-Broadway engagement recorded.
 | The Cardinal-Archdeacon | Richard Nicholls |
 | Unnamed role | Colin Hamilton |
 | Unnamed role | Dan Hogan |
-| Unnamed role | Alec McCowen |
 | Unnamed role | Barry Morse |
 | Unnamed role | Roderick Cook |
 

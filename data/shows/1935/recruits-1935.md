@@ -212,13 +212,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Agofonovitch"
-      performer: "M Kirsch"
-      person_id: "70701"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "First Haidamack"
       performer: "M Pitkiowitz"
       person_id: "70780"
@@ -229,13 +222,6 @@ people:
     - character: "Econom"
       performer: "M Schneiderman"
       person_id: "70810"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Second Invalid"
-      performer: "N Gwirtzman"
-      person_id: "83252"
       billing: null
       start: null
       end: null
@@ -468,7 +454,6 @@ No pre-Broadway engagement recorded.
 | A Drummer | J Gostinsky |
 | A Lackey; Agofonovitch | M Kirsch |
 | Aaron Kluger | S Eisikoff |
-| Agofonovitch | M Kirsch |
 | Bahelfer | Ch Brisman |
 | Boy | Ch Kramer |
 | Broche | Ch Shpiner |
@@ -499,7 +484,6 @@ No pre-Broadway engagement recorded.
 | Schloime Psayoches | O Schreiber |
 | Second Dayon; Second Invalid | N Gwirtzman |
 | Second Haidamack | D Farber |
-| Second Invalid | N Gwirtzman |
 | Second Tailor Apprentice | J Shrogin |
 | Tsalie | A Cohen |
 | Vasil | A Horwitz |

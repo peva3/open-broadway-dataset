@@ -156,13 +156,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Asst. Commissioner"
-      performer: "Tom Alway"
-      person_id: "105276"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Pinchard"
       performer: "Tony Van Bridge"
       person_id: "105984"
@@ -173,13 +166,6 @@ people:
     - character: "Mme. Pontignac"
       performer: "Tudi Wiggins"
       person_id: "106299"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Second Commissioner"
-      performer: "Wyman Pendleton"
-      person_id: "112153"
       billing: null
       start: null
       end: null
@@ -377,7 +363,6 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Armandine | Patricia Gage |
-| Asst. Commissioner | Tom Alway |
 | Asst. Commissioner; Second Bellboy | Tom Alway |
 | Clara | Jeanette Landis |
 | Commissioner | Hamish Robertson |
@@ -395,7 +380,6 @@ No pre-Broadway engagement recorded.
 | Pinchard | Tony Van Bridge |
 | Pontagnac | Peter Donat |
 | Roubillon | Jack Creley |
-| Second Commissioner | Wyman Pendleton |
 | Soldignac | Donald Ewer |
 | Ulla | Marilyn Gardner |
 | Vatelin | Richard Curnock |

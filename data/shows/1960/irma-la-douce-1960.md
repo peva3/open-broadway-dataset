@@ -44,23 +44,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Gendarme, Prisoner and Irma's Admirer"
-      performer: "Byron Mitchell"
-      person_id: "13647"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Bob-Le-Hotu"
       performer: "Clive Revill"
       person_id: "19190"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "A Client"
-      performer: "Eddie Gasper"
-      person_id: "26738"
       billing: null
       start: null
       end: null
@@ -72,23 +58,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Gendarme, Prisoner and Irma's Admirer"
-      performer: "Elliott Gould"
-      person_id: "30074"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Polyte-Le-Mou"
       performer: "Fred Gwynne"
       person_id: "36426"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "M. Bougne"
-      performer: "George Del Monte"
-      person_id: "38592"
       billing: null
       start: null
       end: null
@@ -114,13 +86,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Michael Fesco"
-      person_id: "78659"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "First Warder"
       performer: "Murray Gitlin"
       person_id: "83035"
@@ -131,20 +96,6 @@ people:
     - character: "Persil-Le-Noir"
       performer: "Osborne Smith"
       person_id: "86197"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Gendarme, Prisoner and Irma's Admirer"
-      performer: "Rico Froehlich"
-      person_id: "93389"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "A Tax Inspector"
-      performer: "Rudy Tronto"
-      person_id: "96830"
       billing: null
       start: null
       end: null
@@ -746,27 +697,20 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| A Client | Eddie Gasper |
 | A Client; Gendarme, Prisoner and Irma's Admirer | Eddie Gasper |
 | A Priest; An Usher; First Warder; Gendarme, Prisoner and Irma's Admirer | Elliott Gould |
-| A Tax Inspector | Rudy Tronto |
 | A Tax Inspector; Counsel for the Defense; Gendarme, Prisoner and Irma's Admirer | Rudy Tronto |
 | An Honest Man | Joe Rocco |
 | Bob-Le-Hotu | Clive Revill |
 | Counsel for the Prosecution; Gendarme, Prisoner and Irma's Admirer; Third Warder | Rico Froehlich |
 | Court Gendarme; Gendarme, Prisoner and Irma's Admirer | Byron Mitchell |
-| Ensemble/Other Roles | Michael Fesco |
 | First Warder | Murray Gitlin |
 | Frangipane | Stuart Damon |
-| Gendarme, Prisoner and Irma's Admirer | Byron Mitchell |
-| Gendarme, Prisoner and Irma's Admirer | Elliott Gould |
 | Gendarme, Prisoner and Irma's Admirer | Michael Fesco |
-| Gendarme, Prisoner and Irma's Admirer | Rico Froehlich |
 | Gendarme, Prisoner and Irma's Admirer; M. Bougne; Second Warder | George Del Monte |
 | Irma-La-Douce | Virginia Vestoff |
 | Irma-La-Douce | Elizabeth Seal |
 | Jojo-Les-Yeux-Sales | Zack Matalon |
-| M. Bougne | George Del Monte |
 | M. Bougne | Angelo Mango |
 | Nestor-Le-Fripe | Keith Michell |
 | Persil-Le-Noir | Osborne Smith |

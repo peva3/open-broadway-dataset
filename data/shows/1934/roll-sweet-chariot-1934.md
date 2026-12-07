@@ -143,13 +143,6 @@ people:
       end: null
       note: null
     - character: "Chain Gang"
-      performer: "Herbert Ellis"
-      person_id: "46587"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Chain Gang"
       performer: "Jay Thomas"
       person_id: "53359"
       billing: null
@@ -581,7 +574,6 @@ No pre-Broadway engagement recorded.
 | Chain Gang | William Hardaway |
 | Chain Gang | Billy Jones |
 | Chain Gang | Edward Pugh |
-| Chain Gang | Herbert Ellis |
 | Chain Gang | Jay Thomas |
 | Chain Gang | Joe Northern |
 | Chain Gang | Johnny Johnston |

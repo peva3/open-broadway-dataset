@@ -73,13 +73,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "The Mikado's Bodyguard"
-      performer: "Donald Smith"
-      person_id: "24375"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Kiddie"
       performer: "Donna Leonard"
       person_id: "24456"
@@ -125,13 +118,6 @@ people:
     - character: "Ko-Ko"
       performer: "Frank Moulan"
       person_id: "35793"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Frederick Grieve"
-      person_id: "36927"
       billing: null
       start: null
       end: null
@@ -202,13 +188,6 @@ people:
     - character: "Ensemble"
       performer: "John Cardini"
       person_id: "57075"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "The Mikado's Bodyguard"
-      performer: "John Willard"
-      person_id: "58836"
       billing: null
       start: null
       end: null
@@ -328,13 +307,6 @@ people:
     - character: "Lady of the Mikado's Suite"
       performer: "Ruth Dawson"
       person_id: "97121"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Thomas Green"
-      person_id: "104493"
       billing: null
       start: null
       end: null
@@ -521,7 +493,6 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| Ensemble | Thomas Green |
 | Ensemble | Adele Story |
 | Ensemble | Vera Muller |
 | Ensemble | Victoria Menou |
@@ -529,7 +500,6 @@ No pre-Broadway engagement recorded.
 | Ensemble | Frances Baviello |
 | Ensemble | Frances Moore |
 | Ensemble | Frank Clarke |
-| Ensemble | Frederick Grieve |
 | Ensemble | Geraldine Olive |
 | Ensemble | Gertrude Waldon |
 | Ensemble | Gus Loring |
@@ -570,8 +540,6 @@ No pre-Broadway engagement recorded.
 | Pitti-Sing | Ethel Clarke |
 | Pooh-Bah | Herbert Waterous |
 | The Mikado of Japan | William Danforth |
-| The Mikado's Bodyguard | Donald Smith |
-| The Mikado's Bodyguard | John Willard |
 | Yum-Yum | Hizi Koyke |
 
 Roles are alphabetical; the source does not preserve billing order.

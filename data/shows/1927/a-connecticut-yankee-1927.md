@@ -45,20 +45,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Performer"
-      performer: "Chester Bree"
-      person_id: "17530"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "The Demoiselle Alisande la Carteloise"
-      performer: "Constance Carpenter"
-      person_id: "19535"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble"
       performer: "Dan McGovern"
       person_id: "20701"
@@ -115,13 +101,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Performer"
-      performer: "Gordon Burby"
-      person_id: "41252"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble"
       performer: "Grace Connelly"
       person_id: "41447"
@@ -150,30 +129,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Gerald Lake"
-      performer: "Jack Thompson"
-      person_id: "50703"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble"
       performer: "Jane Hurd"
       person_id: "52624"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Sir Bors"
-      performer: "John Creighton"
-      person_id: "57185"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "John Morton"
-      person_id: "58202"
       billing: null
       start: null
       end: null
@@ -227,23 +185,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Fay Morgan"
-      performer: "Nana Bryant"
-      person_id: "83388"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble"
       performer: "Olive Bertram"
       person_id: "85825"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Paul Everton"
-      person_id: "87589"
       billing: null
       start: null
       end: null
@@ -258,20 +202,6 @@ people:
     - character: "Ensemble"
       performer: "Ward Arnold"
       person_id: "109427"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Martin"
-      performer: "William Gaxton"
-      person_id: "110668"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "William Norris"
-      person_id: "111247"
       billing: null
       start: null
       end: null
@@ -617,29 +547,19 @@ No pre-Broadway engagement recorded.
 | Ensemble | Olive Bertram |
 | Ensemble; Sir Bors | John Creighton |
 | Ensemble; Sir Tristan | Chester Bree |
-| Fay Morgan | Nana Bryant |
 | Fay Morgan; Queen Morgan Le Fay | Nana Bryant |
-| Gerald Lake | Jack Thompson |
 | Gerald Lake; Sir Galahad | Jack Thompson |
 | Lawrence Lake; Sir Launcelot of the Lake | William Roselle |
 | Maid Angela | Evelyn Ruh |
-| Martin | William Gaxton |
 | Martin; The Yankee | William Gaxton |
 | Merlin; Merlin (in the play) | William Norris |
 | Mistress Evelyn Al Belle-Ans | June Cochrane |
 | Mistress Phoebe Sauce de Pommes | Regina Diamond |
-| Performer | William Norris |
-| Performer | Chester Bree |
 | Performer | G Douglas Evans |
-| Performer | Gordon Burby |
-| Performer | John Morton |
-| Performer | Paul Everton |
 | Queen Guinevere | Katharine Kohler |
 | Queen Guinevere | Katherine Kohler |
-| Sir Bors | John Creighton |
 | Sir Launcelot of the Lake | William Rosell |
 | Sir Sagramor | John Morton |
-| The Demoiselle Alisande la Carteloise | Constance Carpenter |
 
 Roles are alphabetical; the source does not preserve billing order.
 

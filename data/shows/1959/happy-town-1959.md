@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Bobbie Jo Hartman"
-      performer: "Alice Clift"
-      person_id: "3202"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Craig Richards"
       performer: "Biff McGuire"
       person_id: "11011"
@@ -54,13 +47,6 @@ people:
     - character: "Bub Richards"
       performer: "Bruce MacKay"
       person_id: "13213"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Claney"
-      performer: "Charles May"
-      person_id: "16710"
       billing: null
       start: null
       end: null
@@ -275,13 +261,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Townsman of Back-A-Heap"
-      performer: "Rico Froehlich"
-      person_id: "93389"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Townsperson"
       performer: "Rita Golden"
       person_id: "93479"
@@ -292,13 +271,6 @@ people:
     - character: "Townsperson"
       performer: "Robbi Palmer"
       person_id: "93642"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Townsman of Back-A-Heap"
-      performer: "Roy Wilson"
-      person_id: "96652"
       billing: null
       start: null
       end: null
@@ -791,10 +763,8 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | A Reporter; Townsman of Back-A-Heap | Rico Froehlich |
-| Bobbie Jo Hartman | Alice Clift |
 | Bobbie Jo Hartman; Townswoman of Back-A-Heap | Alice Clift |
 | Bub Richards | Bruce MacKay |
-| Claney | Charles May |
 | Claney; Townsman of Back-A-Heap | Charles May |
 | Clint Yoder | Tom Williams |
 | Craig Richards | Biff McGuire |
@@ -823,8 +793,6 @@ No pre-Broadway engagement recorded.
 | Townsman of Back-A-Heap | James McAnany |
 | Townsman of Back-A-Heap | John Buwen |
 | Townsman of Back-A-Heap | Nixon Miller |
-| Townsman of Back-A-Heap | Rico Froehlich |
-| Townsman of Back-A-Heap | Roy Wilson |
 | Townsperson | Diana Baron |
 | Townsperson | Dori Davis |
 | Townsperson | George Jack |

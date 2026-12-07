@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Performer"
-      performer: "Ben Bonus"
-      person_id: "9146"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Drummer"
       performer: "Bernard Sauer"
       person_id: "9683"
@@ -75,41 +68,6 @@ people:
     - character: "Dancer"
       performer: "Martha Pollak"
       person_id: "75150"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Berl"
-      performer: "Max Bozyk"
-      person_id: "77301"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Minstrel"
-      performer: "Mina Bern"
-      person_id: "80204"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Neighbor"
-      performer: "Rose Bozyk"
-      person_id: "96065"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Shmulik Goldstein"
-      person_id: "99983"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Shaindele"
-      performer: "Susan Walters"
-      person_id: "102216"
       billing: null
       start: null
       end: null
@@ -360,7 +318,6 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Actor; Yosi-Ber | Ben Bonus |
 | Baile; Minstrel | Mina Bern |
-| Berl | Max Bozyk |
 | Berl; Shadchen | Max Bozyk |
 | Dancer | Tamara Woshak |
 | Dancer | Tony Masullo |
@@ -370,14 +327,9 @@ No pre-Broadway engagement recorded.
 | Dancer | Martha Pollak |
 | Drummer | Bernard Sauer |
 | Girl; Shaindele | Susan Walters |
-| Minstrel | Mina Bern |
 | Mother; Neighbor | Rose Bozyk |
-| Neighbor | Rose Bozyk |
 | Organ Grinder | Shmulik Goldstein |
 | Performer | Diane Cypkin |
-| Performer | Ben Bonus |
-| Performer | Shmulik Goldstein |
-| Shaindele | Susan Walters |
 
 Roles are alphabetical; the source does not preserve billing order.
 

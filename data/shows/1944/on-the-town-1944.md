@@ -45,13 +45,6 @@ people:
       end: null
       note: null
     - character: "Dance Ensemble"
-      performer: "Allyn Ann McLerie"
-      person_id: "3894"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dance Ensemble"
       performer: "Atty Vandenberg"
       person_id: "7557"
       billing: null
@@ -61,20 +54,6 @@ people:
     - character: "Dancing Ensemble"
       performer: "Aza Bard"
       person_id: "7883"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "3rd Ballet Girl"
-      performer: "Barbara Gaye"
-      person_id: "8227"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dancing Ensemble"
-      performer: "Ben Piazza"
-      person_id: "9270"
       billing: null
       start: null
       end: null
@@ -93,13 +72,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Passerby/Street Sweeper"
-      performer: "Carle Eberle"
-      person_id: "14443"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Chip"
       performer: "Cris Alexander"
       person_id: "20036"
@@ -107,23 +79,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Dancing Ensemble"
-      performer: "Cyprienne Gabelman"
-      person_id: "20245"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Sailor"
       performer: "Don Weissmuller"
       person_id: "24138"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Singing Ensemble"
-      performer: "Dorothy Johnson"
-      person_id: "25174"
       billing: null
       start: null
       end: null
@@ -156,13 +114,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Singer (#2)"
-      performer: "Frances Cassard"
-      person_id: "34567"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Singing Ensemble"
       performer: "Frances Lager"
       person_id: "34710"
@@ -170,30 +121,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Master of Ceremonies"
-      performer: "Frank Milton"
-      person_id: "35778"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Dance Ensemble"
       performer: "Frank Neal"
       person_id: "35804"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Boy"
-      performer: "Frank Westbrook"
-      person_id: "36082"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Singing Ensemble"
-      performer: "Herbert Greene"
-      person_id: "46612"
       billing: null
       start: null
       end: null
@@ -208,13 +138,6 @@ people:
     - character: "Dancing Ensemble"
       performer: "Jean Handy"
       person_id: "53580"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Spanish Singer"
-      performer: "Jeanne Gordon"
-      person_id: "53978"
       billing: null
       start: null
       end: null
@@ -240,51 +163,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Girl in Yellow"
-      performer: "Lavina Nielsen"
-      person_id: "65225"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Singing Ensemble"
       performer: "Lila King"
       person_id: "67201"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Policeman"
-      performer: "Lonny Jackson"
-      person_id: "68494"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dancing Ensemble"
-      performer: "Lyle Clark"
-      person_id: "70336"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dance Ensemble"
-      performer: "Malka Farber"
-      person_id: "71806"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Singing Ensemble"
-      performer: "Marion Kohler"
-      person_id: "74110"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Workman"
-      performer: "Marten Sameth"
-      person_id: "75037"
       billing: null
       start: null
       end: null
@@ -303,30 +184,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Singing Ensemble"
-      performer: "Milton Taubman"
-      person_id: "80152"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Hildy Esterhazy"
       performer: "Nancy Walker"
       person_id: "83611"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "High School Girl"
-      performer: "Nelle Fisher"
-      person_id: "84245"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "The Great Lover"
-      performer: "Ray Harrison"
-      person_id: "91530"
       billing: null
       start: null
       end: null
@@ -345,13 +205,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Tom/Sailor in Blue"
-      performer: "Richard D'Arcy"
-      person_id: "92638"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Pitkin W. Bridgework"
       performer: "Robert Chisholm"
       person_id: "93877"
@@ -359,30 +212,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Rajah Bimmy"
-      performer: "Robert Lorenz"
-      person_id: "94448"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Singing Ensemble"
-      performer: "Roger Treat"
-      person_id: "95470"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Dance Ensemble"
       performer: "Royce Wallace"
       person_id: "96679"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Singing Ensemble"
-      performer: "Sam Adams"
-      person_id: "98024"
       billing: null
       start: null
       end: null
@@ -411,27 +243,6 @@ people:
     - character: "Dance Ensemble"
       performer: "Virginia Miller"
       person_id: "107970"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Allyn Ann McLerie"
-      person_id: "3894"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Marten Sameth"
-      person_id: "75037"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "John Battles"
-      person_id: "56864"
       billing: null
       start: null
       end: null
@@ -1033,14 +844,12 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | 2nd Ballet Girl; Dance Ensemble; Doll Girl | Allyn Ann McLerie |
 | 2nd Workman; Announcer; Master of Ceremonies; Singing Ensemble | Frank Milton |
-| 3rd Ballet Girl | Barbara Gaye |
 | 3rd Ballet Girl; Dance Ensemble | Barbara Gaye |
 | 3rd Workman; Conductor; Musician; Singing Ensemble; Waiter | Herbert Greene |
 | Actor; Singing Ensemble; Singing Ensemble; Workman | Marten Sameth |
 | Andy; Boy; Dance Ensemble | Frank Westbrook |
 | Bill Poster | Larry Bolton |
 | Bill Poster | Lawrence Bolton |
-| Boy | Frank Westbrook |
 | Boy; Dance Ensemble | Ben Piazza |
 | Chip | Cris Alexander |
 | Claire DeLoone | Betty Comden |
@@ -1049,11 +858,9 @@ No pre-Broadway engagement recorded.
 | Dance Ensemble | Douglas Matheson |
 | Dance Ensemble | Duncan Noble |
 | Dance Ensemble | Frank Neal |
-| Dance Ensemble | Allyn Ann McLerie |
 | Dance Ensemble | James Flash Riley |
 | Dance Ensemble | Jean Handy |
 | Dance Ensemble | John Butler |
-| Dance Ensemble | Malka Farber |
 | Dance Ensemble | Atty Vandenberg |
 | Dance Ensemble | Aza Bard |
 | Dance Ensemble | Royce Wallace |
@@ -1064,62 +871,39 @@ No pre-Broadway engagement recorded.
 | Dance Ensemble; Passerby; Street Sweeper | Carle Eberle |
 | Dance Ensemble; Sailor | Lyle Clark |
 | Dance Ensemble; Sailor in Blue; Tom | Richard D'Arcy |
-| Dancing Ensemble | Cyprienne Gabelman |
 | Dancing Ensemble | Jean Handy |
-| Dancing Ensemble | Lyle Clark |
 | Dancing Ensemble | Aza Bard |
-| Dancing Ensemble | Ben Piazza |
 | Figment | Remo Bufano |
 | Flossie | Florence MacMichael |
 | Flossie's Friend; Singing Ensemble | Marion Kohler |
 | Gabey | John Battles |
-| Girl in Yellow | Lavina Nielsen |
-| High School Girl | Nelle Fisher |
 | Hildy Esterhazy | Nancy Walker |
 | Ivy Smith | Sono Osato |
 | Little Old Lady | Maxine Arnold |
 | Lucy Schmeeler | Alice Pearce |
 | Madame Maude P. Dilly | Susan Steell |
-| Master of Ceremonies | Frank Milton |
 | Musician; Singing Ensemble | Sam Adams |
 | Ozzie | Adolph Green |
-| Passerby/Street Sweeper | Carle Eberle |
 | Pitkin W. Bridgework | Robert Chisholm |
-| Policeman | Lonny Jackson |
 | Policeman; Singing Ensemble | Lonny Jackson |
 | Policeman; Singing Ensemble | Roger Treat |
-| Rajah Bimmy | Robert Lorenz |
 | Rajah Bimmy; Singing Ensemble | Robert Lorenz |
 | S. Uperman; Singing Ensemble | Milton Taubman |
 | Sailor | Don Weissmuller |
 | Sailor | Donald Weissmuller |
-| Singer (#2) | Frances Cassard |
 | Singer (#2); Singing Ensemble; Voice | Frances Cassard |
 | Singer; Singing Ensemble | Dorothy Johnson |
-| Singing Ensemble | Dorothy Johnson |
 | Singing Ensemble | Frances Lager |
-| Singing Ensemble | Herbert Greene |
 | Singing Ensemble | Lila King |
-| Singing Ensemble | Marion Kohler |
 | Singing Ensemble | Melvin Howard |
-| Singing Ensemble | Milton Taubman |
 | Singing Ensemble | Regina Owens |
 | Singing Ensemble | Benjamin Trotman |
-| Singing Ensemble | Roger Treat |
-| Singing Ensemble | Sam Adams |
 | Singing Ensemble | Shirley Ann Burton |
 | Singing Ensemble; Spanish Singer | Jeanne Gordon |
-| Spanish Singer | Jeanne Gordon |
-| The Great Lover | Ray Harrison |
 | The Great Lover; Dance Ensemble | Ray Harrison |
-| Tom/Sailor in Blue | Richard D'Arcy |
 | Unnamed role | Zamah Cunningham |
-| Unnamed role | Allyn Ann McLerie |
-| Unnamed role | John Battles |
 | Unnamed role | Joshua Shelley |
-| Unnamed role | Marten Sameth |
 | Unnamed role | Ruth Webb |
-| Workman | Marten Sameth |
 
 Roles are alphabetical; the source does not preserve billing order.
 

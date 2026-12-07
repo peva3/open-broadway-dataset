@@ -80,13 +80,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Herbert Coleman"
-      person_id: "46561"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Drum Major"
       performer: "J Mardo Brown"
       person_id: "49625"
@@ -122,37 +115,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Louis Sharp"
-      person_id: "69263"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "The Hostess"
       performer: "Maude Russell"
       person_id: "77015"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Merritt Smith"
-      person_id: "78299"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Milton J Williams"
-      person_id: "80088"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Milton Wood"
-      person_id: "80160"
       billing: null
       start: null
       end: null
@@ -181,13 +146,6 @@ people:
     - character: "Della Green"
       performer: "Ruby Hill"
       person_id: "96733"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Yvonne Coleman"
-      person_id: "112398"
       billing: null
       start: null
       end: null
@@ -631,12 +589,6 @@ No pre-Broadway engagement recorded.
 | Dandy Dave | Frank Green |
 | Della Green | Ruby Hill |
 | Drum Major | J Mardo Brown |
-| Ensemble/Other Roles | Yvonne Coleman |
-| Ensemble/Other Roles | Herbert Coleman |
-| Ensemble/Other Roles | Louis Sharp |
-| Ensemble/Other Roles | Merritt Smith |
-| Ensemble/Other Roles | Milton J Williams |
-| Ensemble/Other Roles | Milton Wood |
 | Jackie | Joseph Eady |
 | Jasper | Charles Welch |
 | Joshua | Lorenzo Fuller |

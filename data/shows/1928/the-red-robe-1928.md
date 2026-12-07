@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Unnamed role"
-      performer: "Alice Kennedy"
-      person_id: "3334"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Captain La Rolle"
       performer: "Barnett Parker"
       person_id: "8456"
@@ -107,13 +100,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Unnamed role"
-      performer: "Grace Driggs"
-      person_id: "41474"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Renee De Cocheforet"
       performer: "Helen Gilliland"
       person_id: "45213"
@@ -124,13 +110,6 @@ people:
     - character: "Francois"
       performer: "Hugh Chilvers"
       person_id: "47646"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "The King's Chamberlain"
-      performer: "Ivan Arbuckle"
-      person_id: "49093"
       billing: null
       start: null
       end: null
@@ -170,13 +149,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Unnamed role"
-      performer: "Nell Moran"
-      person_id: "84226"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "A Lady"
       performer: "Peggy Dolan"
       person_id: "88535"
@@ -187,13 +159,6 @@ people:
     - character: "Marquis De Pombal"
       performer: "Roy Gordon"
       person_id: "96541"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Sally Coakley"
-      person_id: "97905"
       billing: null
       start: null
       end: null
@@ -423,11 +388,6 @@ No pre-Broadway engagement recorded.
 | Sergeant Corbeau | Edward Orchard |
 | Sergeant Malpas | Fred Von Golisch |
 | Sir John Blunt | John Heath Goldsworthy |
-| The King's Chamberlain | Ivan Arbuckle |
-| Unnamed role | Alice Kennedy |
-| Unnamed role | Grace Driggs |
-| Unnamed role | Nell Moran |
-| Unnamed role | Sally Coakley |
 
 Roles are alphabetical; the source does not preserve billing order.
 

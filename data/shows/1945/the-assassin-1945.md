@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "A Captain"
-      performer: "Alan Dreeben"
-      person_id: "1803"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Gustav Boubard"
       performer: "Alfred White"
       person_id: "3078"
@@ -369,7 +362,6 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| A Captain | Alan Dreeben |
 | A Captain; Guard | Alan Dreeben |
 | A Lieutenant | Bill Weyse |
 | A Woman | Florence Robinson |

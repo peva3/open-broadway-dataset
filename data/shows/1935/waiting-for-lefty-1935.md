@@ -128,13 +128,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Fatt"
-      performer: "Russell Collins"
-      person_id: "96932"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Edna"
       performer: "Ruth Nelson"
       person_id: "97338"
@@ -393,7 +386,6 @@ No pre-Broadway engagement recorded.
 | Dr. Benjamin | Clifford Odets |
 | Edna | Ruth Nelson |
 | Ernst Taussig | Alexander Kirkland |
-| Fatt | Russell Collins |
 | Fatt; Fayette; Reilly | Russell Collins |
 | Florrie | Paula Miller |
 | Henchman | Abner Biberman |

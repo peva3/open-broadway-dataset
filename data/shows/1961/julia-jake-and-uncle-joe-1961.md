@@ -79,13 +79,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Dr. von Meinholz"
-      performer: "Herbert Jones"
-      person_id: "46641"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Russian Soldier"
       performer: "Jim Holder"
       person_id: "55490"
@@ -370,7 +363,6 @@ No pre-Broadway engagement recorded.
 | Constantin | Miles Baker |
 | Dickinson Wadsworth | Alexander Clark |
 | Dickinson Wadsworth | Alexander Clark Jr. |
-| Dr. von Meinholz | Herbert Jones |
 | Dr. von Meinholz; Major Kolnikov | Herbert Jones |
 | Elena | Ludmilla Tchor |
 | General Lopakhin | Tony Cichoke |

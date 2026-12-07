@@ -30,51 +30,9 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Performer"
-      performer: "Brenda Pressley"
-      person_id: "12725"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Dick Latessa"
-      person_id: "23494"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Nurse"
       performer: "Eva Kaminsky"
       person_id: "32613"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Gregory Wooddell"
-      person_id: "42017"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Kate Jennings Grant"
-      person_id: "62056"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Linda Lavin"
-      person_id: "67778"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Michael Esper"
-      person_id: "78638"
       billing: null
       start: null
       end: null
@@ -618,12 +576,6 @@ No pre-Broadway engagement recorded.
 | Lisa Lyons | Kate Jennings Grant |
 | Nurse | Brenda Pressley |
 | Nurse | Eva Kaminsky |
-| Performer | Brenda Pressley |
-| Performer | Dick Latessa |
-| Performer | Gregory Wooddell |
-| Performer | Kate Jennings Grant |
-| Performer | Linda Lavin |
-| Performer | Michael Esper |
 | Rita Lyons | Linda Lavin |
 | Unnamed role | Charlie Hofheimer |
 

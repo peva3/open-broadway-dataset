@@ -44,27 +44,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Daniel Barton"
-      person_id: "20863"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Citizen of Timbuktu"
-      performer: "Deborah K Brown"
-      person_id: "22691"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Child"
-      performer: "Deborah Waller"
-      person_id: "22717"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Citizen of Timbuktu"
       performer: "Dyane Harvey"
       person_id: "25994"
@@ -75,13 +54,6 @@ people:
     - character: "Shaleem-La-Lume"
       performer: "Eartha Kitt"
       person_id: "26495"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Bird in Paradise"
-      performer: "Eleanor McCoy"
-      person_id: "29117"
       billing: null
       start: null
       end: null
@@ -114,13 +86,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Citizen of Timbuktu"
-      performer: "Harold Pierson"
-      person_id: "43397"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Hadji"
       performer: "Ira Hawkins"
       person_id: "48356"
@@ -131,13 +96,6 @@ people:
     - character: "Swing Dancer"
       performer: "Jan Hazell"
       person_id: "52394"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Jimmy Justice"
-      person_id: "55668"
       billing: null
       start: null
       end: null
@@ -163,20 +121,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Beggar"
-      performer: "Louis Tucker"
-      person_id: "69290"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Citizen of Timbuktu"
-      performer: "Luther Fontaine"
-      person_id: "70248"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Citizen of Timbuktu"
       performer: "Marzetta Jones"
       person_id: "76413"
@@ -194,27 +138,6 @@ people:
     - character: "Citizen of Timbuktu"
       performer: "Michael F Harrison"
       person_id: "78645"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Miguel Godreau"
-      person_id: "79552"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Antelope"
-      performer: "Obba Babatundé"
-      person_id: "85641"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Patricia Lumpkin"
-      person_id: "87038"
       billing: null
       start: null
       end: null
@@ -247,27 +170,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "One of the Three Princesses of Baguezane"
-      performer: "Sharon Cuff"
-      person_id: "99518"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Citizen of Timbuktu"
-      performer: "Shezwae Powell"
-      person_id: "99855"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Tony Carroll"
-      person_id: "105856"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Citizen of Timbuktu"
       performer: "Tony Ndogo"
       person_id: "105942"
@@ -275,23 +177,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Vanessa Shaw"
-      person_id: "106715"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Sahleem-La-Lume"
       performer: "Eartha Kitt"
       person_id: "26495"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Vanessa Shaw"
-      person_id: "106715"
       billing: null
       start: null
       end: null
@@ -927,60 +815,44 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| Antelope | Obba Babatundé |
 | Antelope; Citizen of Timbuktu | Luther Fontaine |
 | Antelope; Citizen of Timbuktu; Orange Merchant; The Chakaba | Obba Babatundé |
-| Beggar | Louis Tucker |
 | Beggar; Citizen of Timbuktu | Louis Tucker |
 | Beggar; Citizen of Timbuktu; Witchdoctor | Harold Pierson |
 | Beggar; Citizen of Timbuktu; Woman in the Garden | Shezwae Powell |
-| Bird in Paradise | Eleanor McCoy |
 | Bird in Paradise; Munshi | Miguel Godreau |
 | Bird in Paradise; Najua | Eleanor McCoy |
 | Chief Policeman | Bruce A Hubbard |
-| Child | Deborah Waller |
 | Child; Citizen of Timbuktu | Deborah Waller |
 | Citizen of Timbuktu | Tony Carroll |
 | Citizen of Timbuktu | Tony Ndogo |
 | Citizen of Timbuktu | Cheryl Cummings |
-| Citizen of Timbuktu | Deborah K Brown |
 | Citizen of Timbuktu | Dyane Harvey |
 | Citizen of Timbuktu | Eugene Little |
 | Citizen of Timbuktu | Gregg Baker |
-| Citizen of Timbuktu | Harold Pierson |
 | Citizen of Timbuktu | Jimmy Justice |
 | Citizen of Timbuktu | Joe Lynn |
 | Citizen of Timbuktu | Joella Breedlove |
-| Citizen of Timbuktu | Luther Fontaine |
 | Citizen of Timbuktu | Marzetta Jones |
 | Citizen of Timbuktu | Michael F Harrison |
 | Citizen of Timbuktu | Ray Pollard |
 | Citizen of Timbuktu | Renée Warren |
 | Citizen of TImbuktu | Ron Richardson |
 | Citizen of Timbuktu | Ronald Richardson |
-| Citizen of Timbuktu | Shezwae Powell |
 | Citizen of Timbuktu; M'Ballah of the River | Daniel Barton |
 | Citizen of Timbuktu; One of the Three Princesses of Baguezane | Deborah K Brown |
 | Citizen of Timbuktu; One of the Three Princesses of Baguezane | Patricia Lumpkin |
 | Citizen of Timbuktu; One of the Three Princesses of Baguezane | Sharon Cuff |
 | Citizen of Timbuktu; Zubbediya | Vanessa Shaw |
-| Ensemble/Other Roles | Tony Carroll |
-| Ensemble/Other Roles | Vanessa Shaw |
-| Ensemble/Other Roles | Daniel Barton |
-| Ensemble/Other Roles | Jimmy Justice |
 | Ensemble/Other Roles | "i" Joe Lynn |
-| Ensemble/Other Roles | Miguel Godreau |
-| Ensemble/Other Roles | Patricia Lumpkin |
 | Hadji | Ira Hawkins |
 | Marsinah | Melba Moore |
-| One of the Three Princesses of Baguezane | Sharon Cuff |
 | Sahleem-La-Lume | Eartha Kitt |
 | Shaleem-La-Lume | Eartha Kitt |
 | Swing Dancer | Jan Hazell |
 | Swing Dancer | Rodney Green |
 | The Mansa of Mali | Gilbert Price |
 | The Wazir | George Bell |
-| Unnamed role | Vanessa Shaw |
 
 Roles are alphabetical; the source does not preserve billing order.
 

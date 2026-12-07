@@ -37,37 +37,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Performer"
-      performer: "Janet League"
-      person_id: "52895"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Laurie Carlos"
-      person_id: "65177"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Lady in Purple"
       performer: "Michele Shay"
       person_id: "79396"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Ntozake Shange"
-      person_id: "85569"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Paula Moss"
-      person_id: "88163"
       billing: null
       start: null
       end: null
@@ -590,10 +562,6 @@ No pre-Broadway engagement recorded.
 | Lady in Red | Trezana Beverley |
 | Lady in Yellow | Aku Kadogo |
 | Performer | Trazana Beverly |
-| Performer | Janet League |
-| Performer | Laurie Carlos |
-| Performer | Ntozake Shange |
-| Performer | Paula Moss |
 | Performer | Rise Collins |
 | Performer | Seret Scott |
 

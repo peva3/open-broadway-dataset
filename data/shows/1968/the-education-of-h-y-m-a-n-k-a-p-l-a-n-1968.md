@@ -73,13 +73,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Guard"
-      performer: "David Ellin"
-      person_id: "21702"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Reben Plonsky"
       performer: "David Goldstein"
       person_id: "21778"
@@ -241,23 +234,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Jimmy (Macheath's Gang)"
-      performer: "Stephen Bolster"
-      person_id: "101206"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Dancer"
       performer: "Steven Ross"
       person_id: "101701"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dancer"
-      performer: "Susan Camber"
-      person_id: "102048"
       billing: null
       start: null
       end: null
@@ -580,7 +559,6 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Dancer | Steven Ross |
-| Dancer | Susan Camber |
 | Dancer | Takeshi Hamagaki |
 | Dancer | Yanco Inone |
 | Dancer | Eileen Woliner |
@@ -596,11 +574,9 @@ No pre-Broadway engagement recorded.
 | Eileen Higby | Dorothy Emmerson |
 | Fanny Gidwitz | Maggie Task |
 | Giovanni Pastora | Dick Latessa |
-| Guard | David Ellin |
 | Guard; Singer | David Ellin |
 | Hyman Kaplan | Tom Bosley |
 | Jimmy | Stephen Bolster |
-| Jimmy (Macheath's Gang) | Stephen Bolster |
 | Judge Mahon | Rufus Smith |
 | Kathy McKenna | Donna McKechnie |
 | Marie Vitale | Beryl Towbin |

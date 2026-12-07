@@ -107,13 +107,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Performer"
-      performer: "Harold Cromer"
-      person_id: "43243"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble"
       performer: "Helena Andreyko"
       person_id: "45718"
@@ -166,20 +159,6 @@ people:
     - character: "Soloist"
       performer: "Nancy Chismar"
       person_id: "83443"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Nancy Louise Chismar"
-      person_id: "83532"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Patti Mariano"
-      person_id: "87356"
       billing: null
       start: null
       end: null
@@ -774,13 +753,10 @@ No pre-Broadway engagement recorded.
 | Performer | Denny Shearer |
 | Performer | Gina Martin |
 | Performer | Greg Minahan |
-| Performer | Harold Cromer |
 | Performer | Amy Lester |
 | Performer | Janet Eilber |
 | Performer | Joseph Pugliese |
 | Performer | Kristine Koebel |
-| Performer | Nancy Louise Chismar |
-| Performer | Patti Mariano |
 | Soloist | Don Johanson |
 | Soloist | Louise Hickey |
 | Soloist | Nancy Chismar |

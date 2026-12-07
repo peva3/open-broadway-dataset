@@ -30,48 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Performer"
-      performer: "David Selby"
-      person_id: "22261"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Jack Axelrod"
-      person_id: "50054"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Ken Marsolais"
-      person_id: "63194"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Louis Guss"
-      person_id: "69103"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Rik Colitti"
-      person_id: "93403"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Shelly Desai"
-      person_id: "99732"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Jinnah Sahib"
       performer: "Jack Axelrod"
       person_id: "50054"
@@ -389,12 +347,6 @@ No pre-Broadway engagement recorded.
 | Mirabehn | Dina Poisner |
 | Mohandas K. Gandhi | Jack MacGowran |
 | Patel | Louis Guss |
-| Performer | David Selby |
-| Performer | Jack Axelrod |
-| Performer | Ken Marsolais |
-| Performer | Louis Guss |
-| Performer | Rik Colitti |
-| Performer | Shelly Desai |
 | Sarolini | Estelle Omens |
 | Sushila | Donna Pizzi |
 | The Antagonist | David Selby |

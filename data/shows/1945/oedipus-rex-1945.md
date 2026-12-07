@@ -30,20 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Performer"
-      performer: "Blanche Yurka"
-      person_id: "11886"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Eugene O'Neill Jr."
-      person_id: "32405"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Narrator"
       performer: "Eugene O'Neill Jr."
       person_id: "32405"
@@ -266,8 +252,6 @@ No pre-Broadway engagement recorded.
 | Jocasta | Blanche Yurka |
 | Narrator | Eugene O'Neill Jr. |
 | Oedipus | Frederic Tozere |
-| Performer | Blanche Yurka |
-| Performer | Eugene O'Neill Jr. |
 | Second Messenger | Frederic Downs |
 | Tiresias | Harry Irvine |
 

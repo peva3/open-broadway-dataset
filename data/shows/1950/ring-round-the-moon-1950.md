@@ -51,13 +51,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Frederic"
-      performer: "Denholm Elliott"
-      person_id: "22928"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Joshua"
       performer: "Francis Compton"
       person_id: "34979"
@@ -336,7 +329,6 @@ No pre-Broadway engagement recorded.
 | Diana Messerschmann | Neva Patterson |
 | Footman | William Allyn |
 | Footman | Bennett Martin |
-| Frederic | Denholm Elliott |
 | Frederic; Hugo | Denholm Elliott |
 | Isabelle | Stella Andrew |
 | Isabelle's Mother | Brenda Forbes |

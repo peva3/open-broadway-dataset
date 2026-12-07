@@ -51,13 +51,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "One of the Peasants, Soldiers, Tribesmen, etc."
-      performer: "Harold Miller"
-      person_id: "43374"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Argi"
       performer: "James Cahill"
       person_id: "51301"
@@ -89,13 +82,6 @@ people:
     - character: "Stage Manager"
       performer: "Luis Avalos"
       person_id: "70118"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Peasant Woman"
-      performer: "Marilyn Meyers"
-      person_id: "73861"
       billing: null
       start: null
       end: null
@@ -142,20 +128,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "One of the Peasants, Soldiers, Tribesmen, etc."
-      performer: "Richard Greene"
-      person_id: "92777"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "One of the Peasants, Soldiers, Tribesmen, etc."
-      performer: "Richard Kline"
-      person_id: "92881"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Heigoo"
       performer: "Robert Christian"
       person_id: "93879"
@@ -180,20 +152,6 @@ people:
     - character: "One of the Peasants, Soldiers, Tribesmen, etc."
       performer: "Ronald Roston"
       person_id: "95806"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Second Peasant"
-      performer: "Stuart Pankin"
-      person_id: "101862"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Peasant Wife"
-      performer: "Susan Sharkey"
-      person_id: "102187"
       billing: null
       start: null
       end: null
@@ -486,19 +444,13 @@ No pre-Broadway engagement recorded.
 | Man from River; One of the Peasants, Soldiers, Tribesmen, etc. | Richard Kline |
 | Man in the Sack | Ray Fry |
 | Nun; One of the Peasants, Soldiers, Tribesmen, etc.; Peasant Wife | Susan Sharkey |
-| One of the Peasants, Soldiers, Tribesmen, etc. | Harold Miller |
 | One of the Peasants, Soldiers, Tribesmen, etc. | Mark Woods |
 | One of the Peasants, Soldiers, Tribesmen, etc. | Peter Weil |
 | One of the Peasants, Soldiers, Tribesmen, etc. | Ray Stewart |
-| One of the Peasants, Soldiers, Tribesmen, etc. | Richard Greene |
-| One of the Peasants, Soldiers, Tribesmen, etc. | Richard Kline |
 | One of the Peasants, Soldiers, Tribesmen, etc. | Ronald Roston |
 | One of the Peasants, Soldiers, Tribesmen, etc.; Peasant Woman | Marilyn Meyers |
 | One of the Peasants, Soldiers, Tribesmen, etc.; Second Peasant | Stuart Pankin |
-| Peasant Wife | Susan Sharkey |
-| Peasant Woman | Marilyn Meyers |
 | Prime Minister | Philip Bosco |
-| Second Peasant | Stuart Pankin |
 | Shogo | Cleavon Little |
 | Stage Manager | Caryll Coan |
 | Stage Manager | Crickett Coan |

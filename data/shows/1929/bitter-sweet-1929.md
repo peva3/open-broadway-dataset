@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Burley"
-      performer: "Albert Chapman"
-      person_id: "2045"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Chorus"
       performer: "Alfred Fairhurst"
       person_id: "2928"
@@ -51,30 +44,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Lady James"
-      performer: "Audrey Pointing"
-      person_id: "7640"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Chorus"
       performer: "Bruce Anderson"
       person_id: "13116"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Chorus"
-      performer: "Cecile Maule Cole"
-      person_id: "15648"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Sir Arthur Fenchurch"
-      performer: "Charles Mortimer"
-      person_id: "16765"
       billing: null
       start: null
       end: null
@@ -93,30 +65,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Helen"
-      performer: "Constance Perrin"
-      person_id: "19599"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Vernon Craft"
-      performer: "Cunningham Glen"
-      person_id: "20094"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Captain August Lutte"
       performer: "Desmond Jeans"
       person_id: "23183"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Chorus"
-      performer: "Donald Gordon"
-      person_id: "24253"
       billing: null
       start: null
       end: null
@@ -135,30 +86,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Performer"
-      performer: "Douglas Graeme Brooke"
-      person_id: "25677"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Musician"
-      performer: "Eddie Lisbona"
-      person_id: "26776"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Musician"
       performer: "Edmond Ford"
       person_id: "27252"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Boy"
-      performer: "Edna Earle"
-      person_id: "27419"
       billing: null
       start: null
       end: null
@@ -184,27 +114,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Sarah Millick"
-      performer: "Evelyn Laye"
-      person_id: "32934"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Chorus"
-      performer: "George Woof"
-      person_id: "39624"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Gerald Nodin"
-      person_id: "39919"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Chorus"
       performer: "Gladys Hay Dillon"
       person_id: "40800"
@@ -220,13 +129,6 @@ people:
       end: null
       note: null
     - character: "Chorus"
-      performer: "Graham Yarborough"
-      person_id: "41793"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Chorus"
       performer: "Gustav Wallenberg"
       person_id: "42263"
       billing: null
@@ -236,20 +138,6 @@ people:
     - character: "Chorus"
       performer: "Herbert Garry"
       person_id: "46602"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Chorus"
-      performer: "Hooper Russell"
-      person_id: "47221"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Chorus"
-      performer: "Hugh Cuenod"
-      person_id: "47648"
       billing: null
       start: null
       end: null
@@ -276,20 +164,6 @@ people:
       end: null
       note: null
     - character: "Chorus"
-      performer: "Isabel Ohmead"
-      person_id: "48931"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Lady Sorrel"
-      performer: "Isla Bevan"
-      person_id: "49035"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Chorus"
       performer: "James Cameron"
       person_id: "51305"
       billing: null
@@ -310,30 +184,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Chorus"
-      performer: "Jane Moore"
-      person_id: "52693"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Chorus"
-      performer: "Joan Stanbrough"
-      person_id: "56026"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "The Marquis of Shayne"
       performer: "John Evelyn"
       person_id: "57401"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Footman"
-      performer: "John W Thompson"
-      person_id: "58768"
       billing: null
       start: null
       end: null
@@ -352,13 +205,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Chorus"
-      performer: "Kathleen Lambelet"
-      person_id: "62505"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Musician"
       performer: "Kenneth Burston"
       person_id: "63301"
@@ -369,13 +215,6 @@ people:
     - character: "Chorus"
       performer: "Leah Russell"
       person_id: "65512"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Boy"
-      performer: "Leah Warne"
-      person_id: "65514"
       billing: null
       start: null
       end: null
@@ -394,13 +233,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Mr. Vale"
-      performer: "Leslie Bannister"
-      person_id: "66649"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Lieutenant Tranisch"
       performer: "Louis E Miller"
       person_id: "69052"
@@ -411,13 +243,6 @@ people:
     - character: "Chorus"
       performer: "Marcel Turner"
       person_id: "72095"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "The Duchess of Tenterton"
-      performer: "Marjorie Raymond"
-      person_id: "74479"
       billing: null
       start: null
       end: null
@@ -471,30 +296,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Performer"
-      performer: "Nancy Brown"
-      person_id: "83432"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Chorus"
       performer: "Noel Clifford"
       person_id: "85083"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Chorus"
-      performer: "Patrick Ludlow"
-      person_id: "87218"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Chorus"
-      performer: "Paul Spender Clay"
-      person_id: "88010"
       billing: null
       start: null
       end: null
@@ -534,13 +338,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Lord Edgar James"
-      performer: "Richard Thorpe"
-      person_id: "93198"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Chorus"
       performer: "Roma Presano"
       person_id: "95564"
@@ -562,13 +359,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Chorus"
-      performer: "Sybil Davidson"
-      person_id: "102464"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Musician"
       performer: "Sydney Perlstone"
       person_id: "102565"
@@ -583,20 +373,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "The Hon. Hugh Devon"
-      performer: "Tracy Holmes"
-      person_id: "106074"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Parker"
-      performer: "Trevor Glyn"
-      person_id: "106138"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Chorus"
       performer: "Vera Caprice"
       person_id: "106835"
@@ -607,20 +383,6 @@ people:
     - character: "Musician"
       performer: "Vernon Rudolph"
       person_id: "107017"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Effie"
-      performer: "Vesta Sylva"
-      person_id: "107060"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "A Prater Girl"
-      performer: "Vicky Lynn"
-      person_id: "107121"
       billing: null
       start: null
       end: null
@@ -642,13 +404,6 @@ people:
     - character: "Chorus"
       performer: "William McGuigan"
       person_id: "111151"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Winifred Talbot"
-      person_id: "111982"
       billing: null
       start: null
       end: null
@@ -1091,57 +846,42 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| A Prater Girl | Vicky Lynn |
 | A Prater Girl; Chorus | Sybil Davidson |
 | A Prater Girl; Chorus | Vicky Lynn |
 | A Prater Girl; Chorus; Jackie | Cecile Maule Cole |
 | Accompanist; Musician | Eddie Lisbona |
 | Bertram Sellick; Chorus | Hugh Cuenod |
-| Boy | Edna Earle |
-| Boy | Leah Warne |
 | Boy | Peggy Blake |
 | Boy; Chorus | Edna Earle |
 | Boy; Chorus | Leah Warne |
-| Burley | Albert Chapman |
 | Burley; Chorus; Footman | Albert Chapman |
 | Captain August Lutte | Desmond Jeans |
 | Carl Linden | Gerald Nodin |
 | Cedrick Ballantyne; Chorus | Paul Spender Clay |
-| Chorus | Sybil Davidson |
 | Chorus | Vera Caprice |
 | Chorus | William Dawson |
 | Chorus | William Herbert |
 | Chorus | William McGuigan |
 | Chorus | Bruce Anderson |
-| Chorus | Cecile Maule Cole |
 | Chorus | Claude Brittin Eldred |
 | Chorus | Constance David |
-| Chorus | Donald Gordon |
 | Chorus | Doris Colston |
 | Chorus | Alfred Fairhurst |
 | Chorus | Elsie Hulme |
 | Chorus | Enid Settle |
 | Chorus | Eva Scott Thompson |
-| Chorus | George Woof |
 | Chorus | Gladys Hay Dillon |
 | Chorus | Gordon Brand |
-| Chorus | Graham Yarborough |
 | Chorus | Gustav Wallenberg |
 | Chorus | Herbert Garry |
-| Chorus | Hooper Russell |
-| Chorus | Hugh Cuenod |
 | Chorus | Iris Hulme |
 | Chorus | Iris White |
 | Chorus | Isabel Marden |
-| Chorus | Isabel Ohmead |
 | Chorus | James Cameron |
 | Chorus | James Prescott |
 | Chorus | James Reid |
-| Chorus | Jane Moore |
-| Chorus | Joan Stanbrough |
 | Chorus | Joyce Fletcher |
 | Chorus | Kathleen Holt |
-| Chorus | Kathleen Lambelet |
 | Chorus | Leah Russell |
 | Chorus | Leonora Hilton |
 | Chorus | Leonta Proctor |
@@ -1152,8 +892,6 @@ No pre-Broadway engagement recorded.
 | Chorus | Mildred Allen Letts |
 | Chorus | Myfany Jenkins |
 | Chorus | Noel Clifford |
-| Chorus | Patrick Ludlow |
-| Chorus | Paul Spender Clay |
 | Chorus | Pauline Desmond |
 | Chorus | Peggy Lovat |
 | Chorus | Reginald Allen |
@@ -1179,45 +917,27 @@ No pre-Broadway engagement recorded.
 | Chorus; The Hon. Hugh Devon | Tracy Holmes |
 | Chorus; Vernon Craft | Cunningham Glen |
 | Dolly Chamberlain; Harriet; Lady James | Audrey Pointing |
-| Effie | Vesta Sylva |
 | Effie; Mrs. Bethel | Vesta Sylva |
-| Footman | John W Thompson |
 | Freda | Nancy Barnett |
 | Gloria; Mrs. Proutie | Nancy Brown |
 | Gussie | Sylvia Leslie |
 | Hansi | Dorothy Debenham |
-| Helen | Constance Perrin |
 | Herr Schlick; Sir Arthur Fenchurch | Charles Mortimer |
 | Honor; Lady Sorrel | Isla Bevan |
 | Jane; Mrs. Vale | Winifred Talbot |
-| Lady James | Audrey Pointing |
-| Lady Sorrel | Isla Bevan |
 | Lieutenant Tranisch | Louis E Miller |
-| Lord Edgar James | Richard Thorpe |
 | Lotte | Zoe Gordon |
 | Manon (La Crevette) | Mireille |
-| Mr. Vale | Leslie Bannister |
 | Mrs. Millick; Chorus | Isabel Ohmead |
 | Musician | Sydney Perlstone |
 | Musician | Vernon Rudolph |
-| Musician | Eddie Lisbona |
 | Musician | Edmond Ford |
 | Musician | Kenneth Burston |
 | Musician | Arthur Woolf |
-| Parker | Trevor Glyn |
-| Performer | Winifred Talbot |
-| Performer | Douglas Graeme Brooke |
-| Performer | Gerald Nodin |
-| Performer | Nancy Brown |
 | Piccolo | Peter Donald |
-| Sarah Millick | Evelyn Laye |
 | Sarah Millick; Sari Linden; The Marchioness of Shayne | Evelyn Laye |
-| Sir Arthur Fenchurch | Charles Mortimer |
-| The Duchess of Tenterton | Marjorie Raymond |
 | The Duchess of Tenterton; Victoria | Marjorie Raymond |
-| The Hon. Hugh Devon | Tracy Holmes |
 | The Marquis of Shayne | John Evelyn |
-| Vernon Craft | Cunningham Glen |
 | Vincent Howard | Max Kirby |
 
 Roles are alphabetical; the source does not preserve billing order.

@@ -58,13 +58,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Tom; Phyllis; Leslie"
-      performer: "Robert Sella"
-      person_id: "94792"
-      billing: null
-      start: null
-      end: null
-      note: null
   understudies:
     - character: "Greg; Tom; Phyllis; Leslie"
       performer: "Tony Carlin"
@@ -553,7 +546,6 @@ No pre-Broadway engagement recorded.
 | Kate | Julie White |
 | Sylvia | Annaleigh Ashford |
 | Tom/Phyllis/Leslie | Robert Sella |
-| Tom; Phyllis; Leslie | Robert Sella |
 
 Roles are alphabetical; the source does not preserve billing order.
 

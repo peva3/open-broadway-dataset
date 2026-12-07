@@ -128,20 +128,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Unnamed role"
-      performer: "Martyn Green"
-      person_id: "75436"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Kreton [Alternate]"
-      performer: "Martyn Green"
-      person_id: "75436"
-      billing: null
-      start: null
-      end: null
-      note: null
   understudies:
     - character: "Ellen Spelding; Reba Spelding"
       performer: "Pat Fowler"
@@ -430,13 +416,11 @@ No pre-Broadway engagement recorded.
 | General Tom Powers | Eddie Mayehoff |
 | Kreton | Cyril Ritchard |
 | Kreton | Martyn Green |
-| Kreton [Alternate] | Martyn Green |
 | Reba Spelding | Sibyl Bowan |
 | Reba Spelding | Genevieve Frizzell |
 | Roger Spelding | Philip Coolidge |
 | Rosemary | Grenadier Saadi |
 | Sound Man | John Hallow |
-| Unnamed role | Martyn Green |
 
 Roles are alphabetical; the source does not preserve billing order.
 

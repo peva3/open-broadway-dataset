@@ -37,34 +37,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Customer"
-      performer: "BJ Keating"
-      person_id: "8002"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Model"
-      performer: "Basha Regis"
-      person_id: "8652"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Customer"
-      performer: "Betsy Holland"
-      person_id: "10393"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Bubble Girl"
-      performer: "Beverly Weston"
-      person_id: "10975"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Dancer"
       performer: "Bill Joyce"
       person_id: "11172"
@@ -93,23 +65,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Tommy"
-      performer: "Bob Scheerer"
-      person_id: "12141"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Mr. Parker"
       performer: "Bradford Hatton"
       person_id: "12599"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Singer"
-      performer: "Claude Heater"
-      person_id: "18785"
       billing: null
       start: null
       end: null
@@ -121,13 +79,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Announcer"
-      performer: "Dean Campbell"
-      person_id: "22558"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Stagehand"
       performer: "Don Covert"
       person_id: "23930"
@@ -135,30 +86,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Singer"
-      performer: "Don McKay"
-      person_id: "24042"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Photographer"
-      performer: "Donald Covert"
-      person_id: "24212"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Dr. LeRoy"
       performer: "Doug Luther"
       person_id: "25596"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Customer"
-      performer: "Douglas Luther"
-      person_id: "25705"
       billing: null
       start: null
       end: null
@@ -178,29 +108,8 @@ people:
       end: null
       note: null
     - character: "Dancer"
-      performer: "Eve Hebert"
-      person_id: "32765"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dancer"
-      performer: "Florence Baum"
-      person_id: "33932"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dancer"
       performer: "George Marci"
       person_id: "39088"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Bubbles"
-      performer: "Gloria Smith"
-      person_id: "41136"
       billing: null
       start: null
       end: null
@@ -240,13 +149,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Customer"
-      performer: "Joan Fields"
-      person_id: "55901"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Pinky"
       performer: "Joey Faye"
       person_id: "56655"
@@ -268,13 +170,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Dancer"
-      performer: "Joy Skylar"
-      person_id: "60468"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Sally Peters"
       performer: "Judy Lynn"
       person_id: "60800"
@@ -282,30 +177,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Singer"
-      performer: "Judy Sinclair"
-      person_id: "60815"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Photographer"
-      performer: "Ken Harvey"
-      person_id: "63162"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Dancer"
       performer: "Ken Urmston"
       person_id: "63242"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Singer"
-      performer: "Laurel Shelby"
-      person_id: "65056"
       billing: null
       start: null
       end: null
@@ -324,23 +198,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Singer"
-      performer: "Marian Burke"
-      person_id: "73187"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Model"
       performer: "Marion Burke"
       person_id: "73980"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Singer"
-      performer: "Mary Harmon"
-      person_id: "75838"
       billing: null
       start: null
       end: null
@@ -366,23 +226,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Sales Girl"
-      performer: "Polly Ward"
-      person_id: "90321"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Betty Dillon"
       performer: "Rose Marie"
       person_id: "96172"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Singer"
-      performer: "Sara Dillon"
-      person_id: "98620"
       billing: null
       start: null
       end: null
@@ -1081,20 +927,13 @@ No pre-Broadway engagement recorded.
 | "Bubbles"; Dancer | Gloria Smith |
 | A Man | Johnny Trama |
 | A Passing Girl; Singer | Mary Harmon |
-| Announcer | Dean Campbell |
 | Announcer; Singer | Dean Campbell |
 | Betty Dillon | Hope Zee |
 | Betty Dillon | Rose Marie |
-| Bubble Girl | Beverly Weston |
 | Bubble Girl; Elevator Operator; Singer | Sara Dillon |
 | Bubble Girl; Singer | Beverly Weston |
-| Bubbles | Gloria Smith |
 | Cliff Lane | Lindy Doherty |
-| Customer | Betsy Holland |
-| Customer | Douglas Luther |
-| Customer | Joan Fields |
 | Customer | B J Keating |
-| Customer | BJ Keating |
 | Customer; Dr. Leroy; Singer | Douglas Luther |
 | Customer; Featured Dancer | Joan Fields |
 | Customer; Miss Pillsbury; Singer | Betsy Holland |
@@ -1108,11 +947,8 @@ No pre-Broadway engagement recorded.
 | Dancer | Bill Joyce |
 | Dancer | Bill Summer |
 | Dancer | Bill Sumner |
-| Dancer | Eve Hebert |
-| Dancer | Florence Baum |
 | Dancer | George Marci |
 | Dancer | John Laverty |
-| Dancer | Joy Skylar |
 | Dancer | Ken Urmston |
 | Dancer | Nikki Cellini |
 | Dancer; Sales Girl | Florence Baum |
@@ -1126,14 +962,11 @@ No pre-Broadway engagement recorded.
 | Jerry Biffle | Phil Silvers |
 | Juggler; Singer | Claude Heater |
 | Model | Marion Burke |
-| Model | Basha Regis |
 | Model; Singer | Marian Burke |
 | Model; The Magician's Assistant | Basha Regis |
 | Moe | Herbie Faye |
 | Mr. Parker | Bradford Hatton |
-| Photographer | Donald Covert |
 | Photographer | Herb Fields |
-| Photographer | Ken Harvey |
 | Photographer; Singer | Don McKay |
 | Photographer; Singer | Herbert Fields |
 | Photographer; Singer; Stagehand | Donald Covert |
@@ -1142,23 +975,14 @@ No pre-Broadway engagement recorded.
 | Russ Wiswell | Zachary A Charles |
 | Russ Wiswell | Louis De+Mangus |
 | Sales Girl | Poily Ward |
-| Sales Girl | Polly Ward |
 | Sally Peters | Judy Lynn |
 | Singer | Bob Kole |
-| Singer | Claude Heater |
-| Singer | Don McKay |
-| Singer | Judy Sinclair |
-| Singer | Laurel Shelby |
-| Singer | Marian Burke |
-| Singer | Mary Harmon |
 | Singer | Robert Kole |
-| Singer | Sara Dillon |
 | Singer; The Widow | Judy Sinclair |
 | Stagehand | Don Covert |
 | Ted (Sport) Morgan | "Sport" Ted Morgan |
 | Ted (Sport) Morgan | Ted (Sport) Morgan |
 | Ted (Sport) Morgan | Ted |
-| Tommy | Bob Scheerer |
 | Vic Davis | Jack Albertson |
 | Walter | Walter Dare Wahi |
 | Walter | Walter Wahl |

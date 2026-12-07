@@ -32,13 +32,6 @@ venues:
 people:
   cast:
     - character: "Singer"
-      performer: "Andrea Mann"
-      person_id: "4591"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Singer"
       performer: "Audrey Guard"
       person_id: "7615"
       billing: null
@@ -55,13 +48,6 @@ people:
     - character: "Sally of the Alley"
       performer: "Bambi Linn"
       person_id: "8095"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Bibi Osterwald"
-      person_id: "11000"
       billing: null
       start: null
       end: null
@@ -83,13 +69,6 @@ people:
     - character: "Dancer"
       performer: "Carol Lee"
       person_id: "14761"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "The Young Waiter"
-      performer: "Charles Wood"
-      person_id: "17176"
       billing: null
       start: null
       end: null
@@ -136,13 +115,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Nadina"
-      performer: "Gloria Sullivan"
-      person_id: "41143"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Dancer"
       performer: "Gretchen Houser"
       person_id: "42073"
@@ -160,13 +132,6 @@ people:
     - character: "Shendorf"
       performer: "Henry Calvin"
       person_id: "46040"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Singer"
-      performer: "Holger Sorenson"
-      person_id: "47118"
       billing: null
       start: null
       end: null
@@ -249,13 +214,6 @@ people:
       end: null
       note: null
     - character: "Singer"
-      performer: "Lucy Hillary"
-      person_id: "70024"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Singer"
       performer: "Lynn Alden"
       person_id: "70401"
       billing: null
@@ -314,13 +272,6 @@ people:
     - character: "Dancer"
       performer: "Tommy Randall"
       person_id: "105763"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Willie Howard"
-      person_id: "111763"
       billing: null
       start: null
       end: null
@@ -655,12 +606,9 @@ No pre-Broadway engagement recorded.
 | Lily Bedlington | Bibi Osterwald |
 | Mickey Sinclair | Robert Shackleton |
 | Mrs. Vischer Van Alstyn | Kathryn Cameron |
-| Nadina | Gloria Sullivan |
 | Nadina; Singer | Gloria Sullivan |
 | Olga; Singer | Andrea Mann |
 | Otis Hooper | Jack Goode |
-| Performer | Bibi Osterwald |
-| Performer | Willie Howard |
 | Rosalind Rafferty | Kay Buckley |
 | Sally of the Alley | Bambi Linn |
 | Shendorf | Henry Calvin |
@@ -669,11 +617,8 @@ No pre-Broadway engagement recorded.
 | Singer | Eila Brynn |
 | Singer | Gloria Hayden |
 | Singer | Hank Roberts |
-| Singer | Andrea Mann |
-| Singer | Holger Sorenson |
 | Singer | Jean Olds |
 | Singer | John George |
-| Singer | Lucy Hillary |
 | Singer | Lynn Alden |
 | Singer | Audrey Guard |
 | Singer | Richard Oneto |
@@ -681,7 +626,6 @@ No pre-Broadway engagement recorded.
 | Singer; The Old Waiter | Holger Sorenson |
 | Singer; The Young Waiter | Charles Wood |
 | Singer; Toto | Lucy Hillary |
-| The Young Waiter | Charles Wood |
 
 Roles are alphabetical; the source does not preserve billing order.
 

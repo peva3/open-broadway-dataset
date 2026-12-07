@@ -65,13 +65,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Kathy"
-      performer: "Carol Flemming"
-      person_id: "14717"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "\"Scooter\""
       performer: "Danny Carroll"
       person_id: "21153"
@@ -103,13 +96,6 @@ people:
     - character: "Diane"
       performer: "Dorothy Danner"
       person_id: "24987"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Dorothy Loudon"
-      person_id: "25242"
       billing: null
       start: null
       end: null
@@ -191,20 +177,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Performer"
-      performer: "Lynn Roberts"
-      person_id: "70468"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Natalie"
-      performer: "Marilyn Cooper"
-      person_id: "73822"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Emily"
       performer: "Mary Ann Niles"
       person_id: "75546"
@@ -250,13 +222,6 @@ people:
     - character: "Thomas"
       performer: "Peter Gladke"
       person_id: "89170"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Estelle"
-      performer: "Roberta Haze"
-      person_id: "95059"
       billing: null
       start: null
       end: null
@@ -1061,27 +1026,22 @@ No pre-Broadway engagement recorded.
 | Ensemble | Richard Corrigan |
 | Ensemble; Kathy | Carol Flemming |
 | Ensemble; Natalie | Marilyn Cooper |
-| Estelle | Roberta Haze |
 | Estelle; Faye | Roberta Haze |
 | Harry "The Noodle" | Victor Griffin |
 | Helen | Sally Jane Heit |
 | Jack | John Hallow |
 | Johnny "Lightfeet" | Howard Parker |
-| Kathy | Carol Flemming |
 | Margaret | Mavis Ray |
 | Marie | Adriana Keathley |
 | Mario | Terry Violino |
 | Marlene | Lynn Roberts |
 | Martha | Barbara Erwin |
-| Natalie | Marilyn Cooper |
 | Nathan Bricker | Bernie Knee |
 | Paul | Michael Vita |
 | Pauline Krim | Janet Stewart White |
 | Performer | Svetlana McLee |
-| Performer | Dorothy Loudon |
 | Performer | Kathie Dalton |
 | Performer | Ken Urmston |
-| Performer | Lynn Roberts |
 | Petey | Gene Kelton |
 | Petey | Eugene Kelton |
 | Shirley | Liz Sheridan |

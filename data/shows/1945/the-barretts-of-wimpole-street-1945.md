@@ -114,13 +114,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Henry Moulton-Barrett"
-      performer: "Roger Stearns"
-      person_id: "95466"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Doctor Chambers"
       performer: "Russell Gaige"
       person_id: "96941"
@@ -145,13 +138,6 @@ people:
     - character: "Unnamed role"
       performer: "Peter King"
       person_id: "89270"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Stanley Parlan"
-      person_id: "100929"
       billing: null
       start: null
       end: null
@@ -352,10 +338,8 @@ No pre-Broadway engagement recorded.
 | George Moulton-Barrett | Keinert Wolff |
 | Henrietta Moulton-Barrett | Emily Lawrence |
 | Henry Bevan; Henry Moulton-Barrett | Roger Stearns |
-| Henry Moulton-Barrett | Roger Stearns |
 | Octavius Moulton-Barrett | Erik Martin |
 | Robert Browning | Brian Aherne |
-| Unnamed role | Stanley Parlan |
 | Unnamed role | Peter King |
 | Wilson | Brenda Forbes |
 

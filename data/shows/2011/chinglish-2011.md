@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Miss Qian"
-      performer: "Angela Lin"
-      person_id: "4964"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Minister Cai Guoliang"
       performer: "Brian Nishii"
       person_id: "12920"
@@ -61,13 +54,6 @@ people:
     - character: "Xi Yan"
       performer: "Jennifer Lim"
       person_id: "54564"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Bing"
-      performer: "Johnny Wu"
-      person_id: "58983"
       billing: null
       start: null
       end: null
@@ -764,13 +750,11 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| Bing | Johnny Wu |
 | Bing/Judge Xu Geming | Johnny Wu |
 | Daniel Cavanaugh | Tony Carlin |
 | Daniel Cavanaugh | Gary Wilmes |
 | Minister Cai Guoliang | Brian Nishii |
 | Minister Cai Guoliang | Larry Lei Zhang |
-| Miss Qian | Angela Lin |
 | Miss Qian/Prosecutor Li | Angela Lin |
 | Miss Zhao | Christine Lin |
 | Peter Timms | Stephen Pucci |

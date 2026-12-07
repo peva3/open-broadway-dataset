@@ -30,37 +30,9 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Ensemble/Other Roles"
-      performer: "Barbara Alston"
-      person_id: "8107"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Clifford Bradshaw"
       performer: "Bert Convy"
       person_id: "9834"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Bert Michaels"
-      person_id: "9897"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Bonnie Walker"
-      person_id: "12453"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Bruce Becker"
-      person_id: "13125"
       billing: null
       start: null
       end: null
@@ -93,13 +65,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Frank Bouley"
-      person_id: "35236"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Clifford Bradshaw"
       performer: "George Reinholt"
       person_id: "39305"
@@ -117,20 +82,6 @@ people:
     - character: "Herr Schultz"
       performer: "Jack Gilford"
       person_id: "50271"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Jayme Mylroie"
-      person_id: "53378"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Bobby"
-      performer: "Jere Admire"
-      person_id: "54689"
       billing: null
       start: null
       end: null
@@ -156,37 +107,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Texas"
-      performer: "Kathie Dalton"
-      person_id: "62427"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Fraulein Schneider"
       performer: "Lotte Lenya"
       person_id: "68807"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Lynn Winn"
-      person_id: "70483"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Mara Landi"
-      person_id: "71956"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Marianne Selbert"
-      person_id: "73290"
       billing: null
       start: null
       end: null
@@ -226,13 +149,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Ray Baron"
-      person_id: "91468"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "One of \"Two Ladies\""
       performer: "Rita O'Connor"
       person_id: "93517"
@@ -250,13 +166,6 @@ people:
     - character: "German Sailor"
       performer: "Roger Briant"
       person_id: "95358"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Sol Frieder"
-      person_id: "100466"
       billing: null
       start: null
       end: null
@@ -339,13 +248,6 @@ people:
       end: null
       note: null
     - character: "Unnamed role"
-      performer: "Peg Murray"
-      person_id: "88454"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
       performer: "Susan Willis"
       person_id: "102224"
       billing: null
@@ -355,13 +257,6 @@ people:
     - character: "Unnamed role"
       performer: "Martin Ross"
       person_id: "75347"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Mara Landi"
-      person_id: "71956"
       billing: null
       start: null
       end: null
@@ -471,13 +366,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Unnamed role"
-      performer: "Bonnie Walker"
-      person_id: "12453"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Herr Erdmann"
       performer: "Sol Frieder"
       person_id: "100466"
@@ -537,13 +425,6 @@ people:
     - character: "Fritzie (Kit Kat Girl)"
       performer: "Marianne Selbert"
       person_id: "73290"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Ray Baron"
-      person_id: "91468"
       billing: null
       start: null
       end: null
@@ -1256,22 +1137,10 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Bartender | Ray Baron |
-| Bobby | Jere Admire |
 | Bobby (Kit Kat Boy) | Jere Admire |
 | Clifford Bradshaw | George Reinholt |
 | Clifford Bradshaw | Bert Convy |
 | Custom Official | Howard Kahl |
-| Ensemble/Other Roles | Sol Frieder |
-| Ensemble/Other Roles | Bonnie Walker |
-| Ensemble/Other Roles | Bruce Becker |
-| Ensemble/Other Roles | Frank Bouley |
-| Ensemble/Other Roles | Jayme Mylroie |
-| Ensemble/Other Roles | Lynn Winn |
-| Ensemble/Other Roles | Mara Landi |
-| Ensemble/Other Roles | Marianne Selbert |
-| Ensemble/Other Roles | Barbara Alston |
-| Ensemble/Other Roles | Ray Baron |
-| Ensemble/Other Roles | Bert Michaels |
 | Ernst Ludwig | Edward Winter |
 | Felix | Robert Sharp |
 | Frau Kruger | Miriam Lehmann Haupt |
@@ -1301,12 +1170,10 @@ No pre-Broadway engagement recorded.
 | Sally Bowles | Jill Haworth |
 | Sally Bowles | Penny Fuller |
 | Telephone Girl | Tresha Kelly |
-| Texas | Kathie Dalton |
 | Texas (Kit Kat Girl) | Kathie Dalton |
 | Unnamed role | Susan Willis |
 | Unnamed role | Tandy Cronyn |
 | Unnamed role | Bill Allsbrook |
-| Unnamed role | Bonnie Walker |
 | Unnamed role | Chevi Colton |
 | Unnamed role | Curtis Hood |
 | Unnamed role | Doug Spingler |
@@ -1319,13 +1186,10 @@ No pre-Broadway engagement recorded.
 | Unnamed role | Ken Sherber |
 | Unnamed role | Larry Kert |
 | Unnamed role | Lorraine Serabian |
-| Unnamed role | Mara Landi |
 | Unnamed role | Martin Ross |
 | Unnamed role | Melissa Hart |
-| Unnamed role | Peg Murray |
 | Unnamed role | Penny Fuller |
 | Unnamed role | Ralph Nelson |
-| Unnamed role | Ray Baron |
 | Unnamed role | Ray Chabeau |
 | Unnamed role | Rhoda Gemignani |
 | Unnamed role | Despo |

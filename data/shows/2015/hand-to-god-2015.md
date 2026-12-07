@@ -79,13 +79,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Jason and Tyrone"
-      performer: "Steven Boyer"
-      person_id: "101630"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Jason/Tyrone"
       performer: "Steven Boyer"
       person_id: "101630"
@@ -861,7 +854,6 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| Jason and Tyrone | Steven Boyer |
 | Jason/Tyrone | Steven Boyer |
 | Jessica | Pamela Bob |
 | Jessica | Sarah Stiles |

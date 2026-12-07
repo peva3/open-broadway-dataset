@@ -37,107 +37,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Performer"
-      performer: "Billy DeWolfe"
-      person_id: "11499"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Chorus"
       performer: "Bob Kole"
       person_id: "12054"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Singer & Dancer, \"When Am I Going to Meet Your Mother?\""
-      performer: "Carleton Carpenter"
-      person_id: "14452"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "The Story Teller"
-      performer: "Celia Lipton"
-      person_id: "15727"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dancer in \"Hold 'Em Joe\""
-      performer: "Colleen Hutchins"
-      person_id: "19358"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Witch Doctor"
-      performer: "Dean Crane"
-      person_id: "22562"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Dorothy Dushock"
-      person_id: "25052"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Jo"
-      performer: "Elaine Dunn"
-      person_id: "28863"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Guest at the Ball"
-      performer: "George Reeder"
-      person_id: "39301"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Pierrot Ensemble"
-      performer: "Gerard Leavitt"
-      person_id: "40039"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Gloria Smith"
-      person_id: "41136"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Pierrette Ensemble"
-      performer: "Greb Lober"
-      person_id: "41866"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Gwen Neilson"
-      person_id: "42413"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Pierrot Ensemble"
-      performer: "Hank Brunjes"
-      person_id: "43044"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Harry Belafonte"
-      person_id: "43752"
       billing: null
       start: null
       end: null
@@ -149,13 +51,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Amy"
-      performer: "Hermione Gingold"
-      person_id: "46876"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Louise"
       performer: "Illona Murai"
       person_id: "48144"
@@ -163,135 +58,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Singer in \"Tin Pan Alley\""
-      performer: "Imelda De Martin"
-      person_id: "48175"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Lady"
-      performer: "Jacqueline Mickles"
-      person_id: "50976"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Pierrot"
-      performer: "James Jewell"
-      person_id: "51716"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "The Man in the Box"
-      performer: "Jay Harnick"
-      person_id: "53285"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Butler"
-      performer: "Jimmy Albright"
-      person_id: "55633"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Marmee"
-      performer: "Kay Medford"
-      person_id: "62863"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "The Butler"
       performer: "Kenneth Harvey"
       person_id: "63355"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Kenneth Urmston"
-      person_id: "63466"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Larry Kert"
-      person_id: "64733"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Singer in \"Tin Pan Alley\""
-      performer: "Lee Theodore"
-      person_id: "65748"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "The Coquette"
-      performer: "Margot Myers"
-      person_id: "72888"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Millard Thomas"
-      person_id: "79958"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Monique Van+Vooren"
-      person_id: "81681"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "The Bouquet"
-      performer: "Nanci Crompton"
-      person_id: "83399"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Singer of \"Merry Little Minuet\""
-      performer: "Orson Bean"
-      person_id: "86175"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Singer of \"I Dare to Dream\""
-      performer: "Polly Bergen"
-      person_id: "90276"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Singer in \"Tin Pan Alley\""
-      performer: "Ralph McWilliams"
-      person_id: "91122"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Ronald Cecill"
-      person_id: "95733"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Guest at the Ball"
-      performer: "Tina Louise"
-      person_id: "105134"
       billing: null
       start: null
       end: null
@@ -313,13 +82,6 @@ people:
     - character: "Meg; Singer of \"Fini\"; Singer of \"I Dare to Dream\"; Singer of \"The Earth and the Sky\""
       performer: "Polly Bergen"
       person_id: "90276"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Celia Lipton"
-      person_id: "15727"
       billing: null
       start: null
       end: null
@@ -1100,7 +862,6 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| Amy | Hermione Gingold |
 | Amy; Bobo; Miss Reingold; Mrs. A; Singer of "Which Witch?"; The Cellist; The Lady; Amy | Hermione Gingold |
 | Beth; Columbine; The Bouquet; The Nightingale | Nanci Crompton |
 | Bobo | Alice Pearce |
@@ -1112,7 +873,6 @@ No pre-Broadway engagement recorded.
 | Bridegroom; Chorus; Singer in "Tin Pan Alley" | Robert Kole |
 | Bridegroom; Guest at the Ball; Pierrot Ensemble; Singer in "Tin Pan Alley" | Hank Brunjes |
 | Bridegroom; Pierrot Ensemble; Singer in "Tin Pan Alley"; The Prince | Gerard Leavitt |
-| Butler | Jimmy Albright |
 | Butler; Guest at the Ball; Pierrot Ensemble | Jimmy Albright |
 | Butler; Singer in "Tin Pan Alley" | Kenneth Urmston |
 | Chinese Monologue performer; Mike Hammer; Singer of "Merry Little Minuet"; The New Manager | Orson Bean |
@@ -1122,62 +882,30 @@ No pre-Broadway engagement recorded.
 | Chorus; Guest at the Ball; Lady; Queen | Tina Louise |
 | Chorus; Guest at the Ball; The Summer Bride | Siri |
 | Chorus; Lady; Queen; The Autumn Bride | Jacqueline Mickles |
-| Dancer in "Hold 'Em Joe" | Colleen Hutchins |
 | Dancer in "Hold 'Em Joe"; Louise; Pierrette Ensemble; Singer in "Tin Pan Alley" | Ilona Murai |
 | Dancer in "Hold 'Em Joe"; Pierrette Ensemble; Singer in "Tin Pan Alley" | Gloria Smith |
 | David; Laurie; Mrs. B; The Butler; The Butler | Billy DeWolfe |
 | Fifi; First Secretary; Marmee; Sally Duprey | Kay Medford |
-| Guest at the Ball | Tina Louise |
-| Guest at the Ball | George Reeder |
 | Guest at the Ball; Maid; Pierrette Ensemble; Train Bearer | Gwen Neilson |
 | Guest at the Ball; Pierrette Ensemble; Singer in "Tin Pan Alley" | Greb Lober |
 | Guest at the Ball; Pierrette Ensemble; Singer in "Tin Pan Alley"; Train Bearer | Dorothy Dushock |
 | Guitarist for "Mark Twain" | Millard Thomas |
 | Harlequin; Man; Singer & Dancer, "When Am I Going to Meet Your Mother?"; The Pierrot of 1953; The Song Plugger | Carleton Carpenter |
-| Jo | Elaine Dunn |
 | Jo; Singer & Dancer, "When Am I Going to Meet Your Mother?"; The Pierrette of 1953 | Elaine Dunn |
-| Lady | Jacqueline Mickles |
 | Louise | Illona Murai |
 | Maid | Toni Wheelis |
-| Marmee | Kay Medford |
 | Meg; Singer of "Fini"; Singer of "I Dare to Dream"; Singer of "The Earth and the Sky" | Polly Bergen |
-| Performer | Billy DeWolfe |
-| Performer | Dorothy Dushock |
-| Performer | Gloria Smith |
-| Performer | Gwen Neilson |
-| Performer | Harry Belafonte |
-| Performer | Kenneth Urmston |
-| Performer | Larry Kert |
-| Performer | Millard Thomas |
-| Performer | Monique Van+Vooren |
-| Performer | Ronald Cecill |
-| Pierrette Ensemble | Greb Lober |
 | Pierrette Ensemble (Prologue: Harlequinade) | Lee Becker |
 | Pierrette Ensemble; Singer in "Tin Pan Alley"; The Coquette | Margot Myers |
 | Pierrette Ensemble; Singer in "Tin Pan Alley"; Train Bearer | Imelda De Martin |
 | Pierrette Ensemble; Singer in "Tin Pan Alley"; Train Bearer | Lee Theodore |
 | Pierrette; Rebecca; Singer of "If Every Month Were June"; The Story Teller | Celia Lipton |
-| Pierrot | James Jewell |
-| Pierrot Ensemble | Gerard Leavitt |
-| Pierrot Ensemble | Hank Brunjes |
 | Pierrot Ensemble; Singer in "Tin Pan Alley"; The Student; Witch Doctor | Dean Crane |
 | Pierrot; Singer of "Nightingale, Bring Me a Rose" | James Jewell |
 | Puncinello | Harry Mimmo |
-| Singer & Dancer, "When Am I Going to Meet Your Mother?" | Carleton Carpenter |
-| Singer in "Tin Pan Alley" | Imelda De Martin |
-| Singer in "Tin Pan Alley" | Lee Theodore |
-| Singer in "Tin Pan Alley" | Ralph McWilliams |
 | Singer of "Acorn in the Meadow"; Singer of "Hold 'Em Joe"; Singer of "Mark Twain" | Harry Belafonte |
-| Singer of "I Dare to Dream" | Polly Bergen |
-| Singer of "Merry Little Minuet" | Orson Bean |
-| The Bouquet | Nanci Crompton |
 | The Butler | Kenneth Harvey |
-| The Coquette | Margot Myers |
-| The Man in the Box | Jay Harnick |
-| The Story Teller | Celia Lipton |
 | Unnamed role | Tony Bavaar |
-| Unnamed role | Celia Lipton |
-| Witch Doctor | Dean Crane |
 
 Roles are alphabetical; the source does not preserve billing order.
 

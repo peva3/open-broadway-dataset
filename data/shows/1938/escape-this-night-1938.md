@@ -177,13 +177,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "College Boy"
-      performer: "Giles Kellogg"
-      person_id: "40541"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Library Guard"
       performer: "Harry Fisher"
       person_id: "43962"
@@ -201,13 +194,6 @@ people:
     - character: "Steve"
       performer: "Hume Cronyn"
       person_id: "47793"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Gossipy Woman"
-      performer: "Irene Cattell"
-      person_id: "48410"
       billing: null
       start: null
       end: null
@@ -255,20 +241,6 @@ people:
       end: null
       note: null
     - character: "Ensemble"
-      performer: "Peter Carhartt"
-      person_id: "89060"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Peter Kinnell"
-      person_id: "89272"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
       performer: "Phyllis Cornell"
       person_id: "90025"
       billing: null
@@ -292,13 +264,6 @@ people:
     - character: "Jimmey"
       performer: "Ronald Brogan"
       person_id: "95729"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Miss Clark"
-      performer: "Virginia Chauvenet"
-      person_id: "107828"
       billing: null
       start: null
       end: null
@@ -511,7 +476,6 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Alfred Morton | Albert Bergh |
-| College Boy | Giles Kellogg |
 | College Boy; Second Marine | Giles Kellogg |
 | Ensemble | David Wayne |
 | Ensemble | Dearon Darnay |
@@ -519,15 +483,12 @@ No pre-Broadway engagement recorded.
 | Ensemble | Frances Kay |
 | Ensemble | Gertrude Clemens |
 | Ensemble | Barbara Paige |
-| Ensemble | Peter Carhartt |
-| Ensemble | Peter Kinnell |
 | Ensemble | Phyllis Cornell |
 | Ensemble | Richard Freeman |
 | Ensemble; The Business Man | Peter Carhartt |
 | Ensemble; The Reading Boy | Peter Kinnell |
 | Eunice | Margaret Ormsby |
 | First Marine | George Mathews |
-| Gossipy Woman | Irene Cattell |
 | Gossipy Woman; Miss Clark | Virginia Chauvenet |
 | Gossipy Woman; Ruth's Mother | Irene Cattell |
 | Higgins | Donald Black |
@@ -537,7 +498,6 @@ No pre-Broadway engagement recorded.
 | Joe Gans | Frank Gould |
 | Laurence Harding | John Halloran |
 | Library Guard | Harry Fisher |
-| Miss Clark | Virginia Chauvenet |
 | Miss Ellswood | Virginia Tracy |
 | Miss Sanders | Betty Jenckes |
 | Mr. Brock | Calvin Thomas |

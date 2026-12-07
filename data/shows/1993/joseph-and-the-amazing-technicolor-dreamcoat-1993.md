@@ -45,13 +45,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Issachar"
-      performer: "Bill Nolte"
-      person_id: "11226"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Jacob/Potiphar/Guru"
       performer: "Clifford David"
       person_id: "19068"
@@ -87,13 +80,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Butler"
-      performer: "Glenn Sneed"
-      person_id: "40999"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Wife"
       performer: "Jacquie Porter"
       person_id: "51052"
@@ -118,13 +104,6 @@ people:
     - character: "Dan"
       performer: "Joseph Savant"
       person_id: "59995"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Napthali's Wife"
-      performer: "Julie Bond"
-      person_id: "61143"
       billing: null
       start: null
       end: null
@@ -199,13 +178,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Levi"
-      performer: "Robert Torti"
-      person_id: "94903"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Performer"
       performer: "Ron Kellum"
       person_id: "95637"
@@ -234,13 +206,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Apache Dancer"
-      performer: "Tim Schultheis"
-      person_id: "104997"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Asher"
       performer: "Timothy Smith"
       person_id: "105104"
@@ -248,23 +213,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Benjamin's Wife"
-      performer: "Tina Ou"
-      person_id: "105141"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Benjamin"
       performer: "Ty Taylor"
       person_id: "106336"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Jacob; Potiphar; Guru"
-      performer: "Clifford David"
-      person_id: "19068"
       billing: null
       start: null
       end: null
@@ -361,22 +312,8 @@ people:
       end: null
       note: null
     - character: "Children's Choir [Alternate]"
-      performer: "The Carolabbe Chorus"
-      person_id: "103710"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Children's Choir [Alternate]"
       performer: "The William F Halloran Vocal Ensemble"
       person_id: "pbp-thewilliamfhalloranvocalensemble"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Children's Choir [Alternate]"
-      performer: "La Petite Musicale"
-      person_id: "64450"
       billing: null
       start: null
       end: null
@@ -1198,37 +1135,28 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| Apache Dancer | Tim Schultheis |
 | Apache Dancer; Benjamin's Wife | Tina Ou |
 | Apache Dancer; Zebulon | Tim Schultheis |
 | Asher | Timothy Smith |
 | Asher's Wife | Lisa Akey |
 | Baker; Issachar | Bill Nolte |
 | Benjamin | Ty Taylor |
-| Benjamin's Wife | Tina Ou |
-| Butler | Glenn Sneed |
 | Butler; Gad | Glenn Sneed |
 | Children's Choir | The Carolabbe Chorus |
 | Children's Choir | La Petite Musicale |
-| Children's Choir [Alternate] | The Carolabbe Chorus |
-| Children's Choir [Alternate] | La Petite Musicale |
 | Children's Choir [Alternate] | Long Island Performing Arts Center Choir |
 | Children's Choir [Alternate] | The William F Halloran Vocal Ensemble |
 | Dan | Joseph Savant |
 | Dan's Wife | Sarah Miles |
 | Gad's Wife | Betsy Chang |
-| Issachar | Bill Nolte |
 | Issachar's Wife | Jacquie Porter |
 | Jacob/Potiphar/Guru | Clifford David |
-| Jacob; Potiphar; Guru | Clifford David |
 | Joseph | Michael Damian |
 | Judah | Gerry McIntyre |
 | Judah's Wife | Susan Carr George |
-| Levi | Robert Torti |
 | Levi's Wife | Jocelyn Vodovoz Cook |
 | Mrs. Potiphar; Napthali's Wife | Julie Bond |
 | Napthali | Danny Bolero |
-| Napthali's Wife | Julie Bond |
 | Narrator | Kelli Rabke |
 | Performer | Gina Trano |
 | Performer | Andrew Makay |

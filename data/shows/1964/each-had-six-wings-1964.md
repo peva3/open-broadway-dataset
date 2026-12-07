@@ -135,13 +135,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Mitelman's Mother [Alternate]"
-      performer: "Hanelle Hendler"
-      person_id: "43038"
-      billing: null
-      start: null
-      end: null
-      note: null
   understudies: []
   swings: []
   standbys: []
@@ -294,7 +287,6 @@ No pre-Broadway engagement recorded.
 | Mitelman | Israel Rubinczyk |
 | Mitelman's Mother | Hanelle Hendler |
 | Mitelman's Mother | Niura Shein |
-| Mitelman's Mother [Alternate] | Hanelle Hendler |
 | Morris | Avraham Ninio |
 | Noah Klinger | Shmuel Rodensky |
 | Rakefet | Eva Lion |

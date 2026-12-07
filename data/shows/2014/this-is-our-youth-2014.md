@@ -30,27 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Performer"
-      performer: "Kieran Culkin"
-      person_id: "63759"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Michael Cera"
-      person_id: "78529"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Tavi Gevinson"
-      person_id: "103129"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Warren Straub"
       performer: "Michael Cera"
       person_id: "78529"
@@ -595,9 +574,6 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Dennis Ziegler | Kieran Culkin |
 | Jessica Goldman | Tavi Gevinson |
-| Performer | Tavi Gevinson |
-| Performer | Kieran Culkin |
-| Performer | Michael Cera |
 | Warren Straub | Michael Cera |
 
 Roles are alphabetical; the source does not preserve billing order.

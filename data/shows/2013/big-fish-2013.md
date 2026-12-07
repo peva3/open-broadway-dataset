@@ -31,13 +31,6 @@ venues:
 people:
   cast:
     - character: "Ensemble"
-      performer: "Alex Brightman"
-      person_id: "2461"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
       performer: "Angie Schworer"
       person_id: "5039"
       billing: null
@@ -82,27 +75,6 @@ people:
     - character: "Ensemble"
       performer: "Bree Branker"
       person_id: "12695"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Bryn Dowling"
-      person_id: "13338"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Cary Tedder"
-      person_id: "15211"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Ciara Renee"
-      person_id: "18245"
       billing: null
       start: null
       end: null
@@ -177,23 +149,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Alabama Lamb"
-      performer: "Robin Campbell"
-      person_id: "95123"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Karl"
       performer: "Ryan Andes"
       person_id: "97522"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Sarrah Strimel"
-      person_id: "98845"
       billing: null
       start: null
       end: null
@@ -213,20 +171,6 @@ people:
       end: null
       note: null
     - character: "Young Will"
-      performer: "Zachary Unger"
-      person_id: "112487"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Young Will [Alternate]"
-      performer: "Anthony Pierini"
-      person_id: "6240"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Young Will [Alternate]"
       performer: "Zachary Unger"
       person_id: "112487"
       billing: null
@@ -1316,22 +1260,16 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| Alabama Lamb | Robin Campbell |
 | Amos Calloway | Brad Oscar |
 | Don Price | Ben Crawford |
 | Dr. Bennett | J C Montgomery |
 | Dr. Bennett | JC Montgomery |
 | Edward Bloom | Norbert Leo Butz |
 | Ensemble | Bree Branker |
-| Ensemble | Bryn Dowling |
-| Ensemble | Cary Tedder |
-| Ensemble | Ciara Renee |
-| Ensemble | Alex Brightman |
 | Ensemble | Angie Schworer |
 | Ensemble | Jason Lee Garrett |
 | Ensemble | Lara Seibert |
 | Ensemble | Leah Hoffman |
-| Ensemble | Sarrah Strimel |
 | Ensemble | Leah Hofmann |
 | Ensemble; Alabama Lamb | Robin Campbell |
 | Ensemble; Alabama Lamb | Lara Seibert Young |
@@ -1351,8 +1289,6 @@ No pre-Broadway engagement recorded.
 | Will Bloom | Bobby Steggert |
 | Young Will | Zachary Unger |
 | Young Will | Anthony Pierini |
-| Young Will [Alternate] | Zachary Unger |
-| Young Will [Alternate] | Anthony Pierini |
 | Zacky Price | Alex Brightman |
 
 Roles are alphabetical; the source does not preserve billing order.

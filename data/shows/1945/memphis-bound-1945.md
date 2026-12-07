@@ -72,13 +72,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Bill"
-      performer: "Charles Welch"
-      person_id: "17136"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble"
       performer: "David Perry"
       person_id: "22134"
@@ -114,20 +107,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Cherub"
-      performer: "Georgia Ann Timmons"
-      person_id: "39688"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Harriet Jackson"
-      person_id: "43558"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Penny Paradise"
       performer: "Ida James"
       person_id: "48032"
@@ -138,13 +117,6 @@ people:
     - character: "Ensemble"
       performer: "John Diggs"
       person_id: "57276"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Eulalia"
-      performer: "Joy Merrimore"
-      person_id: "60461"
       billing: null
       start: null
       end: null
@@ -192,13 +164,6 @@ people:
       end: null
       note: null
     - character: "Ensemble"
-      performer: "Marliene Strong"
-      person_id: "74882"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
       performer: "Mary Lewis"
       person_id: "75995"
       billing: null
@@ -215,13 +180,6 @@ people:
     - character: "Ensemble"
       performer: "Nell Plante"
       person_id: "84230"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Sherriff McDaniels"
-      performer: "Oscar Plante"
-      person_id: "86257"
       billing: null
       start: null
       end: null
@@ -275,13 +233,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble"
-      performer: "Timothy Grace"
-      person_id: "105057"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Delta Rhythm Boy"
       performer: "Traverse Crawford"
       person_id: "106098"
@@ -292,20 +243,6 @@ people:
     - character: "Ensemble"
       performer: "William Archer"
       person_id: "110184"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "William C Smith"
-      person_id: "110339"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Gabriel"
-      performer: "William Dillard"
-      person_id: "110499"
       billing: null
       start: null
       end: null
@@ -837,9 +774,7 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| Bill | Charles Welch |
 | Bill; Ensemble | Charles Welch |
-| Cherub | Georgia Ann Timmons |
 | Cherub; Ensemble | Georgia Ann Timmons |
 | Cherub; Ensemble | Marliene Strong |
 | Child | James Worden |
@@ -875,19 +810,15 @@ No pre-Broadway engagement recorded.
 | Delta Rhythm Boy | Lee Gaines |
 | Delta Rhythm Boy | Rene deKnight |
 | Ensemble | Theodore Brown |
-| Ensemble | Timothy Grace |
 | Ensemble | William Archer |
-| Ensemble | William C Smith |
 | Ensemble | David Perry |
 | Ensemble | Ethel White |
 | Ensemble | Eulabel Riley |
-| Ensemble | Harriet Jackson |
 | Ensemble | John Diggs |
 | Ensemble | Lee Eberle |
 | Ensemble | Leslie Gray |
 | Ensemble | Lulling Williams |
 | Ensemble | Marion Bruce |
-| Ensemble | Marliene Strong |
 | Ensemble | Mary Lewis |
 | Ensemble | Muriel Watkins |
 | Ensemble | Nell Plante |
@@ -900,8 +831,6 @@ No pre-Broadway engagement recorded.
 | Ensemble; Sarabelle | Harriet Jackson |
 | Ensemble; Sherriff McDaniels | Oscar Plante |
 | Ensemble; Timmy | Timothy Grace |
-| Eulalia | Joy Merrimore |
-| Gabriel | William Dillard |
 | Henny Paradise | Thelma Carpenter |
 | Lily Valentine | Sheila Guyse |
 | Melissa Carter | Edith Wilson |
@@ -913,7 +842,6 @@ No pre-Broadway engagement recorded.
 | Penny Paradise | Ida James |
 | Pilot Meriwether | Bill Robinson |
 | Roy Baggott | Billy Daniels |
-| Sherriff McDaniels | Oscar Plante |
 | Winfield Carter | Avon Long |
 
 Roles are alphabetical; the source does not preserve billing order.

@@ -37,20 +37,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Mushroom"
-      performer: "Celestine DeSaussure"
-      person_id: "15708"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "The White Queen"
-      performer: "Charlene Harris"
-      person_id: "15841"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Mushrooms"
       performer: "Clayton Strange"
       person_id: "18939"
@@ -68,13 +54,6 @@ people:
     - character: "Mushrooms"
       performer: "Garry Q Lewis"
       person_id: "37657"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "White Rabbit/Cheshire Cat/Mock Turtle"
-      performer: "Jeffrey Anderson Gunter"
-      person_id: "54270"
       billing: null
       start: null
       end: null
@@ -114,13 +93,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Cook"
-      performer: "Sheila Ellis"
-      person_id: "99626"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Mushroom; The Cheshire Cat; The Mock Turtle; The White Rabbit"
       performer: "Jeffrey Anderson Gunter"
       person_id: "54270"
@@ -142,23 +114,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "The Black Queen"
-      performer: "Lynne Clifton Allen"
-      person_id: "70492"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Cook; Mushroom; The Dormouse"
       performer: "Celestine DeSaussure"
       person_id: "15708"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Caterpillar; Cook; The Seven of Spades; Tweedledee"
-      performer: "Cleavant Derricks"
-      person_id: "18944"
       billing: null
       start: null
       end: null
@@ -561,15 +519,12 @@ No pre-Broadway engagement recorded.
 | Alice | Marilynn Winbush |
 | Black Queen | Lynne Clifton Allen |
 | Caterpillar/Cook/Tweedledee/Seven of Spades | Cleavant Derricks |
-| Caterpillar; Cook; The Seven of Spades; Tweedledee | Cleavant Derricks |
-| Cook | Sheila Ellis |
 | Cook; Mushroom; The Dormouse | Celestine DeSaussure |
 | Cook; The Five of Spades; The March Hare | Sheila Ellis |
 | Guard; Mushroom | Clayton Strange |
 | Guard; Mushroom | Garry Q Lewis |
 | Humpty-Dumpty; The Duchess; The King of Hearts | Reginald VelJohnson |
 | Mushroom | Brenda Braxton |
-| Mushroom | Celestine DeSaussure |
 | Mushroom | Sharon K Brooks |
 | Mushroom; The Cheshire Cat; The Mock Turtle; The White Rabbit | Jeffrey Anderson Gunter |
 | Mushrooms | Brenda Braxton |
@@ -577,12 +532,9 @@ No pre-Broadway engagement recorded.
 | Mushrooms | Garry Q Lewis |
 | Mushrooms | Sharon K Brooks |
 | Persona Non Grata | Lynne Thigpen |
-| The Black Queen | Lynne Clifton Allen |
 | The King of Hearts | Reginald Vel Johnson |
 | The Mad Hatter; The Two of Spades; Tweedledum | Jai Oscar St. John |
 | The Queen of Hearts; The White Queen | Charlene Harris |
-| The White Queen | Charlene Harris |
-| White Rabbit/Cheshire Cat/Mock Turtle | Jeffrey Anderson Gunter |
 
 Roles are alphabetical; the source does not preserve billing order.
 

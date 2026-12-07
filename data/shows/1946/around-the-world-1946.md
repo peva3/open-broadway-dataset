@@ -38,13 +38,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Kimona Man"
-      performer: "Allan Lowell"
-      person_id: "3692"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Singer"
       performer: "Arline Hanna"
       person_id: "6605"
@@ -66,37 +59,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Child (Clown)"
-      performer: "Bernard Pisarski"
-      person_id: "9665"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "British Consul (in Suez)"
       performer: "Bernard Savage"
       person_id: "9684"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dancer"
-      performer: "Billy Howell"
-      person_id: "11539"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Bank Robber"
-      performer: "Brainerd Duffield"
-      person_id: "12629"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Firemen"
-      performer: "Bruce Cartwright"
-      person_id: "13141"
       billing: null
       start: null
       end: null
@@ -109,29 +74,8 @@ people:
       end: null
       note: null
     - character: "Singer"
-      performer: "Daniel De Paolo"
-      person_id: "20899"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Mexican Dancer"
-      performer: "Dorothy Bird"
-      person_id: "24881"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Singer"
       performer: "Drucilla Strain"
       person_id: "25850"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Monkey Man"
-      performer: "Eddy Di Genova"
-      person_id: "26844"
       billing: null
       start: null
       end: null
@@ -146,13 +90,6 @@ people:
     - character: "Singer"
       performer: "Florence Gault"
       person_id: "34050"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Singer"
-      performer: "Genevieve Sauris"
-      person_id: "38128"
       billing: null
       start: null
       end: null
@@ -178,41 +115,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Another Servingman"
-      performer: "Gregory McDougall"
-      person_id: "41990"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Police Inspector"
-      performer: "Guy Spaull"
-      person_id: "42378"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Policeman"
-      performer: "Jack Cassidy"
-      person_id: "50132"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Singer"
-      performer: "Jack Pitchon"
-      person_id: "50563"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dancer"
-      performer: "Jackie Cezanne"
-      person_id: "50789"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Molly Muggins"
       performer: "Julie Warren"
       person_id: "61250"
@@ -234,13 +136,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Dancer"
-      performer: "Lee Morrison"
-      person_id: "65684"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Aerialist (Circus Artist)"
       performer: "Lee Vincent"
       person_id: "65757"
@@ -248,23 +143,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Assistant"
-      performer: "Lucas Aco"
-      person_id: "69734"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Singer"
       performer: "Marion Kohler"
       person_id: "74110"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Aerialist"
-      performer: "Mary Broussard"
-      person_id: "75631"
       billing: null
       start: null
       end: null
@@ -297,13 +178,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Daughter of Joy"
-      performer: "Nancy Newton"
-      person_id: "83552"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Singer"
       performer: "Natalye Greene"
       person_id: "83869"
@@ -311,30 +185,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Sinister Chinese"
-      performer: "Nathan Baker"
-      person_id: "83909"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dick Fix (a Copper's Knark)"
-      performer: "Orson Welles"
-      person_id: "86176"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Aerialist (Circus Artist)"
       performer: "Patricia Leith"
       person_id: "87034"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Sinister Chinese"
-      performer: "Philip King"
-      person_id: "89760"
       billing: null
       start: null
       end: null
@@ -349,13 +202,6 @@ people:
     - character: "Singer"
       performer: "Rose Marie Patane"
       person_id: "96177"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Sikh"
-      performer: "Spencer James"
-      person_id: "100681"
       billing: null
       start: null
       end: null
@@ -381,30 +227,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Singer"
-      performer: "Tony Montell"
-      person_id: "105938"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Snake Charmer"
-      performer: "Victor Savidge"
-      person_id: "107231"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Lola"
       performer: "Victoria Cordova"
       person_id: "107277"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Aerialist"
-      performer: "Virginia Morris"
-      person_id: "107975"
       billing: null
       start: null
       end: null
@@ -943,39 +768,30 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| Aerialist | Virginia Morris |
-| Aerialist | Mary Broussard |
 | Aerialist (Circus Artist) | Lee Vincent |
 | Aerialist (Circus Artist) | Patricia Leith |
 | Aerialist; Dancer | Virginia Morris |
 | Aerialist; Dancer | Lee Vincent |
 | Aerialist; Dancer | Mary Broussard |
 | Aerialist; Dancer | Patricia Leith |
-| Another Servingman | Gregory McDougall |
 | Another Servingman; Assistant; Dancer | Gregory McDougall |
 | Arab Spy; Avery Jevity; Medicine Man; Mother | Stefan Schnabel |
-| Assistant | Lucas Aco |
 | Assistant (Circus Artist) | Myron Speth |
 | Assistant; Dancer; Dancing Fella; Fakir; Jim; Sinister Chinese | Lucas Aco |
 | Assistant; Dancer; Dancing Fella; London Bobbie | Myron Speth |
 | Assistant; Dancer; Lord Upditch; Other Medicine Man; Sam; Sinister Chinese; Station Attendant | Billy Howell |
 | Attendant (Clown) | Stanley Turner |
 | Attendant; Singer; Snake Charmer | Stanley Turner |
-| Bank Robber | Brainerd Duffield |
 | Bank Robber; Mr. Benajmin Cruett-Spew; Mr. Oka Saka; Second Arab Spy; Sol | Brainerd Duffield |
 | Bartender; Monkey Man; Singer; Snake Charmer | Eddy Di Genova |
 | Bride | Cliff Chapman |
 | British Consul (in Suez) | Bernard Savage |
 | British Consul; Sir Charles Mandiboy | Bernard Savage |
 | Child | Bernard Pisarski |
-| Child (Clown) | Bernard Pisarski |
 | Contortionist | Lu |
 | Contortionist | Miss Lu |
 | Dancer | Virginia Sands |
-| Dancer | Billy Howell |
 | Dancer | Eleanore Gregory |
-| Dancer | Jackie Cezanne |
-| Dancer | Lee Morrison |
 | Dancer | Miriam Pandor |
 | Dancer; Daughter of Joy | Lee Morrison |
 | Dancer; Daughter of Joy | Nancy Newton |
@@ -984,12 +800,9 @@ No pre-Broadway engagement recorded.
 | Dancer; Firemen; Mexican Dancer; Servingman | Bruce Cartwright |
 | Dancer; Lee Toy | Jackie Cezanne |
 | Dancer; Sinister Chinese | Philip King |
-| Daughter of Joy | Nancy Newton |
 | Dick Fix | Orson Welles |
-| Dick Fix (a Copper's Knark) | Orson Welles |
 | Dragon; Singer | Daniel De Paolo |
 | Fireman (Clown) | Gordon West |
-| Firemen | Bruce Cartwright |
 | Foot Jugglers | The Three Kanasawa |
 | Groom (Clown) | Larry Laurence |
 | Groom; Passepartout | Larry Laurence |
@@ -997,42 +810,29 @@ No pre-Broadway engagement recorded.
 | High Priest; Minister; Singer | Arthur Cohen |
 | Jail Guard; Kimona Man; Singer | Allan Lowell |
 | Jake; Sikh | Spencer James |
-| Kimona Man | Allan Lowell |
 | Lady; Singer | Genevieve Sauris |
 | Lola | Victoria Cordova |
 | London Bobbie; Roustabout; Singer | Jack Pitchon |
 | Maurice Goodpile; Mr. Ralph Runcible; Police Inspector | Guy Spaull |
 | Medicine Man (of the Ojibiway) | Stefan Schnabel |
 | Meerahlah; Mexican Dancer | Dorothy Bird |
-| Mexican Dancer | Dorothy Bird |
 | Minister (Clown) | Arthur Cohen |
 | Molly Muggins | Julie Warren |
-| Monkey Man | Eddy Di Genova |
 | Mr. Phileas Fogg | Arthur Margetson |
 | Mrs. Aouda | Mary Healy |
 | Other Medicine Man | George Spelvin |
-| Police Inspector | Guy Spaull |
-| Policeman | Jack Cassidy |
 | Policeman; Singer | Jack Cassidy |
 | Rolling Globe Lady | Adelaide Corsi |
 | Roustabout; Singer | Tony Montell |
-| Sikh | Spencer James |
-| Singer | Tony Montell |
-| Singer | Daniel De Paolo |
 | Singer | Drucilla Strain |
 | Singer | Florence Gault |
-| Singer | Genevieve Sauris |
 | Singer | Gina Siena |
-| Singer | Jack Pitchon |
 | Singer | Kenneth Bonjukian |
 | Singer | Arline Hanna |
 | Singer | Marion Kohler |
 | Singer | Natalye Greene |
 | Singer | Rose Marie Patane |
 | Singer; Snake Charmer | Victor Savidge |
-| Sinister Chinese | Nathan Baker |
-| Sinister Chinese | Philip King |
-| Snake Charmer | Victor Savidge |
 | The Slide for Life | Ray Goody |
 
 Roles are alphabetical; the source does not preserve billing order.

@@ -30,37 +30,9 @@ venues:
   tours: []
 people:
   cast:
-    - character: "3rd Rube"
-      performer: "\"Hi Wilberforce\" Conley"
-      person_id: "13"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Beechum"
-      performer: "\"Peanuts\" Mann"
-      person_id: "21"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Joseph Paige"
-      performer: "\"Spike\" Hamilton"
-      person_id: "26"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble"
       performer: "Bettina Edwards"
       person_id: "10441"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Second Paperhanger"
-      performer: "Bozo Snyder"
-      person_id: "12554"
       billing: null
       start: null
       end: null
@@ -82,13 +54,6 @@ people:
     - character: "Guest"
       performer: "Clifford Guest"
       person_id: "19080"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Second Husband (\"Minnie\")"
-      performer: "Dick Dana"
-      person_id: "23454"
       billing: null
       start: null
       end: null
@@ -135,20 +100,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "The Shimmy"
-      performer: "Lilly Christine"
-      person_id: "67629"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "First Wife"
-      performer: "Lina Romay"
-      person_id: "67702"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Lydia Fitz-Hugh"
       performer: "Linda Bishop"
       person_id: "67719"
@@ -166,20 +117,6 @@ people:
     - character: "Ensemble"
       performer: "Ralph Linn"
       person_id: "91110"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "1st Rube"
-      performer: "Red Marshall"
-      person_id: "91929"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Passerby"
-      performer: "Shannon Dean"
-      person_id: "99487"
       billing: null
       start: null
       end: null
@@ -738,10 +675,7 @@ No pre-Broadway engagement recorded.
 | 'Violins From Nowhere' | Corinne Valdez |
 | 'Violins From Nowhere' | Tito Valdez |
 | 'You've Never Been Loved' | Peiro Brothers |
-| 1st Rube | Red Marshall |
 | 2nd Rube; Second Paperhanger | Bozo Snyder |
-| 3rd Rube | "Hi Wilberforce" Conley |
-| Beechum | "Peanuts" Mann |
 | Beechum; First Husband; Slicker | "Peanuts" Mann |
 | Broadway debut Ensemble | Leila Martin |
 | Dr. C. C. Chedder; 1st Rube; Banker; Second Husband | Red Marshall |
@@ -777,15 +711,12 @@ No pre-Broadway engagement recorded.
 | Ensemble | Ronan York |
 | Ensemble | Ronny Oatley |
 | Ensemble | Wendy Bartlett |
-| First Wife | Lina Romay |
 | Guest | Clifford Guest |
-| Joseph Paige | "Spike" Hamilton |
 | Joseph Paige; Butler; Detective; First Paperhanger | "Spike" Hamilton |
 | Lydia Fitz-Hugh | Linda Bishop |
 | Mlle. Dagmar Pepper; First Wife | Lina Romay |
 | Mr. Irvington Irving; Barker; Policeman; Proprietor; Second Husband ("Minnie") | Dick Dana |
 | Mrs. Irvington Irving; Passerby; Second Wife | Shannon Dean |
-| Passerby | Shannon Dean |
 | Peeper | Gwenna Lee Smith |
 | Peeper | Jeanne Tyler |
 | Peeper | June Kirby |
@@ -798,10 +729,7 @@ No pre-Broadway engagement recorded.
 | Peeper | Glen Grayson |
 | Peeper | Penny Davidson |
 | Peeper | Rosemarie Lynn |
-| Second Husband ("Minnie") | Dick Dana |
-| Second Paperhanger | Bozo Snyder |
 | The Cat Girl; The Shimmy | Lilly Christine |
-| The Shimmy | Lilly Christine |
 | Waldo Bromley; Wilbur Winterbottom; 3rd Rube; Husband | "Hi Wilberforce" Conley |
 | Wife | Christine Moll |
 

@@ -30,97 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Singer"
-      performer: "Adela Chaqueta"
-      person_id: "873"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Bailaor"
-      performer: "Angelita Vargas"
-      person_id: "5017"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dancer"
-      performer: "Antonio Montoya"
-      person_id: "6370"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Cantaor"
-      performer: "Antonio Núñez"
-      person_id: "6374"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Cantaor"
-      performer: "Diego Camacho"
-      person_id: "23563"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dancer"
-      performer: "Eduardo Serrano"
-      person_id: "27627"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Cantaor"
-      performer: "Fernanda de Utrera"
-      person_id: "33703"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dancer"
-      performer: "José Cortés"
-      person_id: "60414"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Singer"
-      performer: "Juan Fernández"
-      person_id: "60585"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Cantaor"
-      performer: "Juan José Amador"
-      person_id: "60591"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dancer"
-      performer: "Manuela Carrasco"
-      person_id: "71939"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Bailaor"
-      performer: "Pilar Montoya"
-      person_id: "90215"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Bailaor"
-      performer: "Rosario Montoya"
-      person_id: "96025"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Cantaor (Singer)"
       performer: "Juan José Amador"
       person_id: "60591"
@@ -452,9 +361,6 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| Bailaor | Angelita Vargas |
-| Bailaor | Pilar Montoya |
-| Bailaor | Rosario Montoya |
 | Bailaor (Dancer) | Eduardo Serrano |
 | Bailaor (Dancer) | Angelita Vargas |
 | Bailaor (Dancer) | José Cortés |
@@ -462,10 +368,6 @@ No pre-Broadway engagement recorded.
 | Bailaor (Dancer) | Manuela Carrasco |
 | Bailaor (Dancer) | Pilar Montoya |
 | Bailaor (Dancer) | Rosario Montoya |
-| Cantaor | Diego Camacho |
-| Cantaor | Fernanda de Utrera |
-| Cantaor | Juan José Amador |
-| Cantaor | Antonio Núñez |
 | Cantaor (Singer) | Diego Camacho |
 | Cantaor (Singer) | Fernanda de Utrera |
 | Cantaor (Singer) | Juan Fernández |
@@ -473,12 +375,6 @@ No pre-Broadway engagement recorded.
 | Cantaor (Singer) | Antonio Núñez |
 | Cantaor (Singer) | Adela Chaqueta |
 | Cantaor (Singer) | Enrique |
-| Dancer | Eduardo Serrano |
-| Dancer | José Cortés |
-| Dancer | Antonio Montoya |
-| Dancer | Manuela Carrasco |
-| Singer | Juan Fernández |
-| Singer | Adela Chaqueta |
 
 Roles are alphabetical; the source does not preserve billing order.
 

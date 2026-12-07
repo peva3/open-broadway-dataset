@@ -58,23 +58,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Chauffeur"
-      performer: "Byron Easley"
-      person_id: "13632"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble"
       performer: "Cheryl Burr"
       person_id: "17492"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Nick/Sam"
-      performer: "David Preston Sharp"
-      person_id: "22157"
       billing: null
       start: null
       end: null
@@ -89,20 +75,6 @@ people:
     - character: "Joe"
       performer: "Fracaswell Hyman"
       person_id: "34480"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Frantz Hall"
-      person_id: "36240"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Frederick J Boothe"
-      person_id: "36947"
       billing: null
       start: null
       end: null
@@ -149,23 +121,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "B.J."
-      performer: "Keith Robert Bennett"
-      person_id: "63016"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Performer"
       performer: "Ken Leigh Rogers"
       person_id: "63184"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Ken Roberson"
-      person_id: "63223"
       billing: null
       start: null
       end: null
@@ -967,24 +925,19 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | "Shorty" McGee | Helmar Augustus Cooper |
-| B.J. | Keith Robert Bennett |
 | B.J.; Ensemble | Keith Robert Bennett |
 | Billy Lyles | Gregg Burge |
-| Chauffeur | Byron Easley |
 | Chauffeur; Ensemble | Byron Easley |
 | Constance DuGrasse | Tamara Tunie |
 | Constance DuGrasse | Tamara Tunie Bouquett |
 | Dolly Greene | Kyme |
 | Ensemble | Cheryl Burr |
 | Ensemble | Elise Neal |
-| Ensemble | Frantz Hall |
-| Ensemble | Frederick J Boothe |
 | Ensemble | Garry Q Lewis |
 | Ensemble | Allyson Tucker |
 | Ensemble | Greta Martin |
 | Ensemble | Jacquelyn Bird |
 | Ensemble | Karen E Fraction |
-| Ensemble | Ken Roberson |
 | Ensemble | Mona Wyatt |
 | Ensemble | Robert Fowler |
 | Ensemble | Robert H Fowler |
@@ -999,7 +952,6 @@ No pre-Broadway engagement recorded.
 | Joe | Fracaswell Hyman |
 | Kay Jones | Angela Teek |
 | Larry Potter | Kevin Ramsey |
-| Nick/Sam | David Preston Sharp |
 | Performer | Ken Leigh Rogers |
 | Performer | Melissa Haizlip |
 | Rev. Alphonse DuGrasse | Alexander Barton |

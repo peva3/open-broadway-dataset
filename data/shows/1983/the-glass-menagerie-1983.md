@@ -65,13 +65,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "The Gentleman Caller"
-      performer: "John Heard"
-      person_id: "57684"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "The Daughter"
       performer: "Kymberly Dakin"
       person_id: "64287"
@@ -503,7 +496,6 @@ No pre-Broadway engagement recorded.
 | Laura Wingfield | Amanda Plummer |
 | The Daughter | Amanda Plummer |
 | The Daughter | Kymberly Dakin |
-| The Gentleman Caller | John Heard |
 | The Gentleman Caller | Bennett Liss |
 | The Gentleman Caller (Jim O'Connor) | John Heard |
 | The Mother | Jessica Tandy |

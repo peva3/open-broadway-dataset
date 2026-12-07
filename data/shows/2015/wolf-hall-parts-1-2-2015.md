@@ -37,86 +37,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Performer"
-      performer: "Benedict Hastings"
-      person_id: "9358"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Daniel Fraser"
-      person_id: "20921"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Edward Harrison"
-      person_id: "27955"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Giles Taylor"
-      person_id: "40545"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Jay Taylor"
-      person_id: "53358"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "JOEY BATEY"
-      person_id: "56643"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "John Ramm"
-      person_id: "58397"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Joshua Silver"
-      person_id: "60375"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Leah Brotherhead"
-      person_id: "65486"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Lucy Briers"
-      person_id: "70001"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Anne Boleyn"
       performer: "Lydia Leonard"
       person_id: "70303"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Madeleine Hyland"
-      person_id: "71257"
       billing: null
       start: null
       end: null
@@ -128,58 +51,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Performer"
-      performer: "Matthew Pidgeon"
-      person_id: "76754"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "King Henry VIII"
       performer: "Nathaniel Parker"
       person_id: "83971"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Nicholas Boulton"
-      person_id: "84538"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Nicholas Day"
-      person_id: "84556"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Nicholas Shaw"
-      person_id: "84615"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Olivia Darnley"
-      person_id: "86015"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Paul Jesson"
-      person_id: "87726"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Pierro Niel Mee"
-      person_id: "90198"
       billing: null
       start: null
       end: null
@@ -278,13 +152,6 @@ people:
     - character: "Unnamed role"
       performer: "Peter Eyre"
       person_id: "89132"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "John Ramm"
-      person_id: "58397"
       billing: null
       start: null
       end: null
@@ -1066,25 +933,7 @@ No pre-Broadway engagement recorded.
 | Lizzie Wykys; Mary Boleyn; Mary Shelton | Olivia Darnley |
 | Margery Seymour; Lady-in-waiting; Maid | Madeleine Hyland |
 | Mark Smeaton | JOEY BATEY |
-| Performer | Daniel Fraser |
-| Performer | Edward Harrison |
-| Performer | Giles Taylor |
-| Performer | Jay Taylor |
-| Performer | JOEY BATEY |
-| Performer | John Ramm |
-| Performer | Joshua Silver |
-| Performer | Leah Brotherhead |
-| Performer | Lucy Briers |
-| Performer | Madeleine Hyland |
 | Performer | Matthew Foster |
-| Performer | Matthew Pidgeon |
-| Performer | Nicholas Boulton |
-| Performer | Nicholas Day |
-| Performer | Nicholas Shaw |
-| Performer | Olivia Darnley |
-| Performer | Paul Jesson |
-| Performer | Pierro Niel Mee |
-| Performer | Benedict Hastings |
 | Performer | Robert Macpherson |
 | Princess Mary; Jane Seymour; Lady Worcester | Leah Brotherhead |
 | Rafe Sadler | Joshua Silver |
@@ -1094,7 +943,6 @@ No pre-Broadway engagement recorded.
 | Thomas Cromwell | Ben Miles |
 | Thomas Howard | Nicholas Day |
 | Thomas Wyatt; Headsman | Jay Taylor |
-| Unnamed role | John Ramm |
 | Unnamed role | Peter Eyre |
 | Wolsey's Servant; Servant; Barge-Master | Benedict Hastings |
 

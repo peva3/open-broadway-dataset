@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Sir Sagramore"
-      performer: "Andy McAvin"
-      person_id: "4887"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble"
       performer: "Ann Neville"
       person_id: "5374"
@@ -54,13 +47,6 @@ people:
     - character: "Ensemble"
       performer: "Bjarne Buchtrup"
       person_id: "11673"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Bruce Sherman"
-      person_id: "13246"
       billing: null
       start: null
       end: null
@@ -114,23 +100,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Knight of the Investiture"
-      performer: "Jack Starkey"
-      person_id: "50679"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Merlyn"
       performer: "James Valentine"
       person_id: "52240"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Jeanne Caryl"
-      person_id: "53944"
       billing: null
       start: null
       end: null
@@ -159,13 +131,6 @@ people:
     - character: "Ensemble"
       performer: "Kelby Kirk"
       person_id: "63040"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Knight of the Investiture"
-      performer: "Ken Henley"
-      person_id: "63163"
       billing: null
       start: null
       end: null
@@ -233,20 +198,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Lady Sybil"
-      performer: "Patrice Pickering"
-      person_id: "86909"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Sir Sagramore's Squire"
-      performer: "Randy Morgan"
-      person_id: "91384"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Mordred"
       performer: "Richard Backus"
       person_id: "92486"
@@ -268,13 +219,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Sir Dinadin's Squire"
-      performer: "Richard Maxon"
-      person_id: "92968"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Lancelot Du Lac"
       performer: "Richard Muenz"
       person_id: "92996"
@@ -282,30 +226,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble"
-      performer: "Robert Molnar"
-      person_id: "94558"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Ronald Bennett Stratton"
-      person_id: "95727"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Lady Anne"
       performer: "Sally Williams"
       person_id: "98003"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Steve Osborn"
-      person_id: "101564"
       billing: null
       start: null
       end: null
@@ -320,13 +243,6 @@ people:
     - character: "Friar"
       performer: "Vincenzo Prestia"
       person_id: "107497"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Sir Lionel"
-      performer: "William James"
-      person_id: "110947"
       billing: null
       start: null
       end: null
@@ -883,16 +799,13 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Arthur | Richard Harris |
 | Dap; Ensemble | Robert Molnar |
-| Ensemble | Steve Osborn |
 | Ensemble | Bjarne Buchtrup |
-| Ensemble | Bruce Sherman |
 | Ensemble | Craig Mason |
 | Ensemble | D Paul Shannon |
 | Ensemble | Dale Kristien |
 | Ensemble | Debra Dickinson |
 | Ensemble | Elaine Barnes |
 | Ensemble | Ann Neville |
-| Ensemble | Jeanne Caryl |
 | Ensemble | Joel Sager |
 | Ensemble | John Doyle |
 | Ensemble | "iii" John Doyle |
@@ -906,8 +819,6 @@ No pre-Broadway engagement recorded.
 | Ensemble | Nicki Wood |
 | Ensemble | Norb Joerder |
 | Ensemble | Norbert Joerder |
-| Ensemble | Robert Molnar |
-| Ensemble | Ronald Bennett Stratton |
 | Ensemble; Knight of the Investiture | Bruce Sherman |
 | Ensemble; Knight of the Investiture | Jack Starkey |
 | Ensemble; Knight of the Investiture | Ken Henley |
@@ -925,20 +836,13 @@ No pre-Broadway engagement recorded.
 | Horrid [Dog] | Daisy |
 | King Arthur | Richard Harris |
 | King Pellinore | Barrie Ingham |
-| Knight of the Investiture | Jack Starkey |
-| Knight of the Investiture | Ken Henley |
 | Lady Anne | Sally Williams |
-| Lady Sybil | Patrice Pickering |
 | Lancelot Du Lac | Richard Muenz |
 | Merlyn | James Valentine |
 | Mordred | Richard Backus |
 | Performer | Ellyn Arons |
 | Performer | Gary Wales |
 | Sir Dinadan | William Parry |
-| Sir Dinadin's Squire | Richard Maxon |
-| Sir Lionel | William James |
-| Sir Sagramore | Andy McAvin |
-| Sir Sagramore's Squire | Randy Morgan |
 | Tom | Thor Fields |
 | Tom of Warwick | Thor Fields |
 

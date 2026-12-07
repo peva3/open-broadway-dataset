@@ -107,13 +107,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Unnamed role"
-      performer: "John Alexander"
-      person_id: "56758"
-      billing: null
-      start: null
-      end: null
-      note: null
   understudies:
     - character: "Kate"
       performer: "Nancy Donohue"
@@ -442,7 +435,6 @@ No pre-Broadway engagement recorded.
 | Mayor Crane | John Alexander |
 | Mr. Foley | Wallace Engelhardt |
 | Policeman | Ed Griffith |
-| Unnamed role | John Alexander |
 
 Roles are alphabetical; the source does not preserve billing order.
 

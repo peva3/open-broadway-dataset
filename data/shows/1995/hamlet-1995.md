@@ -72,13 +72,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Francisco"
-      performer: "Gilly Gilchrist"
-      person_id: "40569"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Priest"
       performer: "Gordon Langford Rowe"
       person_id: "41308"
@@ -142,13 +135,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Prologue"
-      performer: "Peter Helmer"
-      person_id: "89217"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Hamlet"
       performer: "Ralph Fiennes"
       person_id: "91060"
@@ -173,20 +159,6 @@ people:
     - character: "Ophelia"
       performer: "Tara FitzGerald"
       person_id: "103080"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Player King"
-      performer: "Terence Rigby"
-      person_id: "103427"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Marcellus"
-      performer: "Terry McGinity"
-      person_id: "103573"
       billing: null
       start: null
       end: null
@@ -736,7 +708,6 @@ No pre-Broadway engagement recorded.
 | Captain; Marcellus | Terry McGinity |
 | Claudius | James Laurenson |
 | Fortinbras | Rupert Penry Jones |
-| Francisco | Gilly Gilchrist |
 | Francisco; Lucianus | Gilly Gilchrist |
 | Gentleman; Prologue | Peter Helmer |
 | Gertrude | Francesca Annis |
@@ -745,7 +716,6 @@ No pre-Broadway engagement recorded.
 | Hamlet | Ralph Fiennes |
 | Horatio | Paterson Joseph |
 | Laertes | Damian Lewis |
-| Marcellus | Terry McGinity |
 | Member of the Court | Spence White |
 | Member of the Court | Thomas Schall |
 | Member of the Court | Denis Holmes |
@@ -753,11 +723,9 @@ No pre-Broadway engagement recorded.
 | Member of the Court | Melissa Chalsma |
 | Ophelia | Tara FitzGerald |
 | Osric | Nicholas Palliser |
-| Player King | Terence Rigby |
 | Player Queen | Caroline Harris |
 | Polonius | Peter Eyre |
 | Priest | Gordon Langford Rowe |
-| Prologue | Peter Helmer |
 | Reynaldo | David Melville |
 | Rosencrantz | James Wallace |
 

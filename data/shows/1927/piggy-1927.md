@@ -240,13 +240,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Butler"
-      performer: "James Jolley"
-      person_id: "51718"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble"
       performer: "Jerry Dryden"
       person_id: "54920"
@@ -705,7 +698,6 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Betty Marshall | Marion Marchante |
 | Bobby Hunter | Brooke Johns |
-| Butler | James Jolley |
 | Butler; Inspector | James Jolley |
 | Deck Steward | John Crone |
 | Edna | Joan Carter Waddell |

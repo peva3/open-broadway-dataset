@@ -44,13 +44,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Third Girl"
-      performer: "Agatha Phillips"
-      person_id: "1268"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Lola Hopkins"
       performer: "Aileen Stanley"
       person_id: "1470"
@@ -94,13 +87,6 @@ people:
       end: null
       note: null
     - character: "Ensemble"
-      performer: "Betty Dair"
-      person_id: "10553"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
       performer: "Betty Van Allen"
       person_id: "10838"
       billing: null
@@ -138,13 +124,6 @@ people:
     - character: "Ensemble"
       performer: "Dolly Thain"
       person_id: "23777"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Jans"
-      performer: "Dorothy Drum"
-      person_id: "25044"
       billing: null
       start: null
       end: null
@@ -262,13 +241,6 @@ people:
       end: null
       note: null
     - character: "Ensemble"
-      performer: "Henrietta Livingstone"
-      person_id: "45948"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
       performer: "Irene Brown"
       person_id: "48401"
       billing: null
@@ -292,13 +264,6 @@ people:
     - character: "Ensemble"
       performer: "Jack Dayton"
       person_id: "50184"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Herman Pfeiffer"
-      performer: "Jack Pearl"
-      person_id: "50554"
       billing: null
       start: null
       end: null
@@ -408,13 +373,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Second Girl"
-      performer: "Mary Chandler"
-      person_id: "75663"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble"
       performer: "Mary Gibson"
       person_id: "75805"
@@ -485,13 +443,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Dolly"
-      performer: "Rosalind Wishon"
-      person_id: "95992"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Pepita"
       performer: "Rosita Morena"
       person_id: "96355"
@@ -516,13 +467,6 @@ people:
     - character: "Packy"
       performer: "Sam Lee"
       person_id: "98135"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Fourth Girl"
-      performer: "Sheila Burke"
-      person_id: "99618"
       billing: null
       start: null
       end: null
@@ -876,12 +820,10 @@ No pre-Broadway engagement recorded.
 | Chief of the Revenue Officers | Roland Hudson |
 | Dancers | Veloz and Yolanda |
 | Detective | George Gilday |
-| Dolly | Rosalind Wishon |
 | Dolly; Ensemble | Rosalind Wishon |
 | Eddie | Chester Herman |
 | Ensemble | Beth Meredith |
 | Ensemble | Betty Borden |
-| Ensemble | Betty Dair |
 | Ensemble | Tommy Schmidt |
 | Ensemble | Virginia May |
 | Ensemble | Vivian Morgan |
@@ -902,7 +844,6 @@ No pre-Broadway engagement recorded.
 | Ensemble | Georgette Lampsi |
 | Ensemble | Harry Gordon |
 | Ensemble | Hazzard Newberry |
-| Ensemble | Henrietta Livingstone |
 | Ensemble | Irene Brown |
 | Ensemble | Irene Peck |
 | Ensemble | Isabelle Marsh |
@@ -931,12 +872,9 @@ No pre-Broadway engagement recorded.
 | Ensemble | Lucille Osborn |
 | First Girl; Ensemble | Betty Dair |
 | First Revenue Officer | James Thompson |
-| Fourth Girl | Sheila Burke |
 | Fourth Girl; Ensemble | Sheila Burke |
-| Herman Pfeiffer | Jack Pearl |
 | Herman Pfeiffer; Rudolph Fisher | Jack Pearl |
 | Homely Girl | Allie Smith |
-| Jans | Dorothy Drum |
 | Jans; Ensemble | Dorothy Drum |
 | Lola Hopkins | Aileen Stanley |
 | Marcella Standish | Betty Bowman |
@@ -950,13 +888,11 @@ No pre-Broadway engagement recorded.
 | Phil Baker | Phil Baker |
 | Pretty Girl; Ensemble | Henrietta Livingstone |
 | Pullman Porter | Frank Jones |
-| Second Girl | Mary Chandler |
 | Second Girl; Ensemble | Mary Chandler |
 | Second Revenue Officer | John Slattery |
 | Senor Alvarez | Paco Moreno |
 | Sheriff | William Bonelli |
 | Specialty | John Humphrey Muldowney |
-| Third Girl | Agatha Phillips |
 | Third Girl; Ensemble | Agatha Phillips |
 | Tito | Tito Carol |
 | Tom Westover | Roy Hoyer |

@@ -37,23 +37,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble"
-      performer: "Frank Egan"
-      person_id: "85"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Lt. Reynolds"
       performer: "Gilbert Herman"
       person_id: "86"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Choral Group"
-      performer: "Alfred Kunz"
-      person_id: "2993"
       billing: null
       start: null
       end: null
@@ -366,13 +352,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Choral Group"
-      performer: "Mario Lanza"
-      person_id: "73926"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Miss Aldridge"
       performer: "Mary Cooper"
       person_id: "75683"
@@ -523,13 +502,6 @@ people:
     - character: "Ensemble"
       performer: "Michael Duane"
       person_id: "82781"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Milton Douglas"
-      person_id: "82783"
       billing: null
       start: null
       end: null
@@ -716,13 +688,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Choral Group"
-      performer: "Kenneth Utt"
-      person_id: "89528"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Gleason"
       performer: "Martin Ritt"
       person_id: "89529"
@@ -905,13 +870,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Choral Group"
-      performer: "Hayes Gordon"
-      person_id: "90507"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Captain Speer"
       performer: "Henry Rowland"
       person_id: "90508"
@@ -940,13 +898,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble"
-      performer: "James Rafferty"
-      person_id: "90514"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Choral Group"
       performer: "John Andes"
       person_id: "90516"
@@ -962,13 +913,6 @@ people:
       end: null
       note: null
     - character: "Ensemble"
-      performer: "John Ford"
-      person_id: "90518"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
       performer: "John Forsythe"
       person_id: "90519"
       billing: null
@@ -978,13 +922,6 @@ people:
     - character: "Choral Group"
       performer: "John Macmillan"
       person_id: "90521"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Corporal Regan"
-      performer: "John Tyers"
-      person_id: "90522"
       billing: null
       start: null
       end: null
@@ -1129,20 +1066,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Choral Group"
-      performer: "SSgt Frank Davis"
-      person_id: "97717"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Choral Group"
-      performer: "SSgt Gordon Gaines"
-      person_id: "97718"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Miguel Lopez"
       performer: "SSgt Sascha Brastoff"
       person_id: "97720"
@@ -1167,13 +1090,6 @@ people:
     - character: "Dick Talbert"
       performer: "David Calvin"
       person_id: "99415"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Sid Marshall"
-      performer: "David Durston"
-      person_id: "99416"
       billing: null
       start: null
       end: null
@@ -3199,20 +3115,14 @@ No pre-Broadway engagement recorded.
 | Choral Group | Joseph Williams |
 | Choral Group | Milton Douglas |
 | Choral Group | Richard Annis |
-| Choral Group | Alfred Kunz |
 | Choral Group | Eugene B Nelson |
-| Choral Group | Mario Lanza |
 | Choral Group | Douglas Sibole |
-| Choral Group | Kenneth Utt |
 | Choral Group | Emanuel Rosenberg |
 | Choral Group | Eugene Conley |
 | Choral Group | George Wainwright |
-| Choral Group | Hayes Gordon |
 | Choral Group | Howard Vanderberg |
 | Choral Group | John Andes |
 | Choral Group | John Macmillan |
-| Choral Group | SSgt Frank Davis |
-| Choral Group | SSgt Gordon Gaines |
 | Choral Group | D.j. Fradenburg |
 | Choral Group | Frank Chamberlin |
 | Choral Group | Horace Brynolfson |
@@ -3266,7 +3176,6 @@ No pre-Broadway engagement recorded.
 | Colonel Gibney | Pvt. Philip Bourneuf |
 | Colonel Ross | Damian O'Flynn |
 | Colonel Ross | Pvt. Damian O'Flynn |
-| Corporal Regan | John Tyers |
 | Corporal Regan | Pvt. John Tyers |
 | Corporal Regan; Choral Group | John Tyers |
 | Danny (Pinky) Scariano | Don Taylor |
@@ -3327,7 +3236,6 @@ No pre-Broadway engagement recorded.
 | Ensemble | Julian Stockdale |
 | Ensemble | Mark Daniels |
 | Ensemble | Michael Duane |
-| Ensemble | Milton Douglas |
 | Ensemble | Norman Mendelson |
 | Ensemble | Paul Kaye |
 | Ensemble | Robert Willey |
@@ -3338,7 +3246,6 @@ No pre-Broadway engagement recorded.
 | Ensemble | William Justice |
 | Ensemble | William Neil |
 | Ensemble | Barbara Williams |
-| Ensemble | Frank Egan |
 | Ensemble | Alan Jason |
 | Ensemble | Arthur Ross |
 | Ensemble | David Scott |
@@ -3359,8 +3266,6 @@ No pre-Broadway engagement recorded.
 | Ensemble | George Edwards |
 | Ensemble | Jack Willey |
 | Ensemble | Jack Williams |
-| Ensemble | James Rafferty |
-| Ensemble | John Ford |
 | Ensemble | John Forsythe |
 | Ensemble | Milton Hultgren |
 | Ensemble | Robert Blakeman |
@@ -3551,7 +3456,6 @@ No pre-Broadway engagement recorded.
 | Sergeant Everett | Edward Reardon |
 | Sergeant Everett | Sgt. Edward Reardon |
 | Sid Green | Cpl. Jerry Hilliard Adler |
-| Sid Marshall | David Durston |
 | Sid Marshall | Sgt. David Durston |
 | Sid Marshall; Choral Group | David Durston |
 | The Mayor | Sidney Bassler |

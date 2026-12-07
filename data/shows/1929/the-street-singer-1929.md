@@ -73,13 +73,6 @@ people:
       end: null
       note: null
     - character: "Ensemble"
-      performer: "Bentley Stone"
-      person_id: "9513"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
       performer: "Betty O'Day"
       person_id: "10759"
       billing: null
@@ -103,13 +96,6 @@ people:
     - character: "Ensemble"
       performer: "Clark Eggleston"
       person_id: "18708"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Don Cortez"
-      person_id: "23928"
       billing: null
       start: null
       end: null
@@ -152,13 +138,6 @@ people:
     - character: "Ensemble"
       performer: "Elsie Lauritsen"
       person_id: "30379"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Frank Gagen"
-      person_id: "35472"
       billing: null
       start: null
       end: null
@@ -275,13 +254,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Second Agent of Police"
-      performer: "Larry Hogan"
-      person_id: "64722"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Louise"
       performer: "Marian Palmer"
       person_id: "73234"
@@ -359,13 +331,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Jean Baptiste"
-      performer: "Phil Reep"
-      person_id: "89614"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Suzette"
       performer: "Queenie Smith"
       person_id: "90581"
@@ -404,13 +369,6 @@ people:
     - character: "Ensemble"
       performer: "Virla Burley"
       person_id: "108091"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Theatre Attendant"
-      performer: "Walter Johnson"
-      person_id: "109141"
       billing: null
       start: null
       end: null
@@ -681,13 +639,11 @@ No pre-Broadway engagement recorded.
 | Ensemble | Agnes Kielty |
 | Ensemble | Catherine Huth |
 | Ensemble | Clark Eggleston |
-| Ensemble | Don Cortez |
 | Ensemble | Dora Lee |
 | Ensemble | Dorothy Joy |
 | Ensemble | Dorothy Snowden |
 | Ensemble | Edith Blaire |
 | Ensemble | Elsie Lauritsen |
-| Ensemble | Frank Gagen |
 | Ensemble | George Saylor |
 | Ensemble | Grace Stogner |
 | Ensemble | Hazel Maguire |
@@ -708,7 +664,6 @@ No pre-Broadway engagement recorded.
 | Ensemble | Barbara Lee |
 | Ensemble | Peggy Tebbs |
 | Ensemble | Rita Hogan |
-| Ensemble | Bentley Stone |
 | Ensemble | Ruth Cunliffe |
 | Ensemble | Shirley Parshall |
 | Ensemble | Barrett James |
@@ -718,7 +673,6 @@ No pre-Broadway engagement recorded.
 | Ensemble; Second Tourist | Frank Gagen |
 | Erminie | Audrey Maple |
 | George | Guy Robertson |
-| Jean Baptiste | Phil Reep |
 | Jean Baptiste; Manager of Cafe Royal | Phil Reep |
 | John | Cesar Romero |
 | Louis | Harry K Morton |
@@ -729,10 +683,8 @@ No pre-Broadway engagement recorded.
 | Prefect of Police | Frank Lalor |
 | Ronnie | Marissa+Yochelson+ Nick Long |
 | Ronnie | Nick Long |
-| Second Agent of Police | Larry Hogan |
 | Suzette | Queenie Smith |
 | The Baron | Jimmy Lyman |
-| Theatre Attendant | Walter Johnson |
 | Waiter | Jack Kelley |
 
 Roles are alphabetical; the source does not preserve billing order.

@@ -31,20 +31,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Chorus"
-      performer: "Alan Spencer"
-      person_id: "1937"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Chorus"
-      performer: "Andrea Phillips"
-      person_id: "4599"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Chorus of Pirates, Police and General Stanley's Da"
       performer: "Anne Egglestone"
       person_id: "5810"
@@ -52,30 +38,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Chorus"
-      performer: "Barry Clark"
-      person_id: "8518"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Chorus"
-      performer: "Beti Lloyd Jones"
-      person_id: "10369"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Kate"
       performer: "Caroline Baker"
       person_id: "14892"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Chorus"
-      performer: "Edwin Rolles"
-      person_id: "28571"
       billing: null
       start: null
       end: null
@@ -104,13 +69,6 @@ people:
     - character: "Chorus of Pirates, Police and General Stanley's Da"
       performer: "Glynis Prendergast"
       person_id: "41179"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Chorus"
-      performer: "Guy Matthews"
-      person_id: "42354"
       billing: null
       start: null
       end: null
@@ -150,23 +108,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Chorus"
-      performer: "Josephine Hinchley"
-      person_id: "60199"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Mabel"
       performer: "Julia Goss"
       person_id: "60958"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Chorus"
-      performer: "Lorraine Dulcie Daniels"
-      person_id: "68724"
       billing: null
       start: null
       end: null
@@ -192,23 +136,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Chorus"
-      performer: "Michael Buchan"
-      person_id: "78500"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "The Sergeant of Police"
       performer: "Michael Rayner"
       person_id: "79097"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Chorus"
-      performer: "Michael Westbury"
-      person_id: "79286"
       billing: null
       start: null
       end: null
@@ -220,20 +150,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Chorus"
-      performer: "Patricia Rea"
-      person_id: "87096"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Chorus"
-      performer: "Paul Burrows"
-      person_id: "87487"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Chorus of Pirates, Police and General Stanley's Da"
       performer: "Paul Waite"
       person_id: "88072"
@@ -241,30 +157,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Chorus"
-      performer: "Roberta Morrell"
-      person_id: "95073"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Chorus"
-      performer: "Suzanne O'Keeffe"
-      person_id: "102366"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Chorus of Pirates, Police and General Stanley's Da"
       performer: "Thomas Scholey"
       person_id: "104744"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Chorus"
-      performer: "Vivian Tierney"
-      person_id: "108210"
       billing: null
       start: null
       end: null
@@ -279,13 +174,6 @@ people:
     - character: "Chorus of Pirates, Police and General Stanley's Da"
       performer: "William Strachan"
       person_id: "111545"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Major General Stanley"
-      performer: "James Conroy Ward"
-      person_id: "51353"
       billing: null
       start: null
       end: null
@@ -607,21 +495,6 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| Chorus | Suzanne O'Keeffe |
-| Chorus | Beti Lloyd Jones |
-| Chorus | Vivian Tierney |
-| Chorus | Alan Spencer |
-| Chorus | Edwin Rolles |
-| Chorus | Guy Matthews |
-| Chorus | Andrea Phillips |
-| Chorus | Josephine Hinchley |
-| Chorus | Lorraine Dulcie Daniels |
-| Chorus | Michael Buchan |
-| Chorus | Michael Westbury |
-| Chorus | Barry Clark |
-| Chorus | Patricia Rea |
-| Chorus | Paul Burrows |
-| Chorus | Roberta Morrell |
 | Chorus of Pirates, Police and General Stanley's Da | Suzanne O'Keeffe |
 | Chorus of Pirates, Police and General Stanley's Da | Beti Lloyd Jones |
 | Chorus of Pirates, Police and General Stanley's Da | Thomas Scholey |
@@ -653,7 +526,6 @@ No pre-Broadway engagement recorded.
 | Isabel | Patricia Ann Bennett |
 | Kate | Caroline Baker |
 | Mabel | Julia Goss |
-| Major General Stanley | James Conroy Ward |
 | Major-General Stanley | James Conroy Ward |
 | Ruth | Lyndsie Holland |
 | Samuel | Jon Ellison |

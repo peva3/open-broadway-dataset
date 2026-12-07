@@ -44,13 +44,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Soprano/Choir"
-      performer: "Alma L Hubbard"
-      person_id: "3943"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Noah"
       performer: "Alonzo Bosan"
       person_id: "4012"
@@ -61,20 +54,6 @@ people:
     - character: "Baritone/Choir"
       performer: "Alonzo Jones"
       person_id: "4018"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Second Cleaner"
-      performer: "Anna Mae Richardson"
-      person_id: "5621"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Head Magician"
-      performer: "Avon Long"
-      person_id: "7851"
       billing: null
       start: null
       end: null
@@ -94,20 +73,6 @@ people:
       end: null
       note: null
     - character: "Tenor/Choir"
-      performer: "Calvin Dash"
-      person_id: "14013"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "A Concubine"
-      performer: "Courtenaye Olden"
-      person_id: "19894"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Tenor/Choir"
       performer: "Curtis Hawkins"
       person_id: "20132"
       billing: null
@@ -121,37 +86,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Randolph"
-      performer: "Ernest Bloomfield"
-      person_id: "31451"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Alto/Choir"
-      performer: "Ethel Purnello"
-      person_id: "32163"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Child"
       performer: "Eugene Bloomfield"
       person_id: "32316"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Bass/Choir"
-      performer: "George Hill"
-      person_id: "38892"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Scout"
-      performer: "George O Willis"
-      person_id: "39196"
       billing: null
       start: null
       end: null
@@ -163,23 +100,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Soprano/Choir"
-      performer: "Hope Foye"
-      person_id: "47236"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Bass/Choir"
       performer: "Jack Carr"
       person_id: "50127"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Japheth"
-      performer: "James Fuller"
-      person_id: "51534"
       billing: null
       start: null
       end: null
@@ -191,13 +114,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Pharaoh"
-      performer: "John Bouie"
-      person_id: "56937"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Baritone/Choir"
       performer: "John H Rainey"
       person_id: "57627"
@@ -205,23 +121,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Mr. Deshee"
-      performer: "John Marriott"
-      person_id: "58068"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Gambler"
       performer: "John Rainey"
       person_id: "58391"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Child"
-      performer: "Joyce Gissentanner"
-      person_id: "60512"
       billing: null
       start: null
       end: null
@@ -282,13 +184,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "First Cleaner"
-      performer: "Margaret Williams"
-      person_id: "72721"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Child"
       performer: "Mary Young"
       person_id: "76356"
@@ -299,13 +194,6 @@ people:
     - character: "Soprano/Choir"
       performer: "Maudine Brown"
       person_id: "77048"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Eve"
-      performer: "Milroy Ingram"
-      person_id: "80038"
       billing: null
       start: null
       end: null
@@ -338,30 +226,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Child"
-      performer: "Philip Brinson"
-      person_id: "89674"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Child"
-      performer: "Philip Hepburn"
-      person_id: "89743"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "First Boy"
       performer: "Phillip Hepburn"
       person_id: "89914"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Child"
-      performer: "Pierre Dillard"
-      person_id: "90165"
       billing: null
       start: null
       end: null
@@ -373,20 +240,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Flatfoot"
-      performer: "Randolph Sawyer"
-      person_id: "91338"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Second Officer"
-      performer: "Robert McFerrin"
-      person_id: "94520"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Child"
       performer: "Robert Titus"
       person_id: "94900"
@@ -394,58 +247,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Tenor/Choir"
-      performer: "Rodger Alford"
-      person_id: "95293"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "A Manicurist"
-      performer: "Tina Marshall"
-      person_id: "105139"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Joshua"
-      performer: "Van Prince"
-      person_id: "106683"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Zeba"
       performer: "Vinie Burrows"
       person_id: "107505"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Hezdrel"
-      performer: "William Dillard"
-      person_id: "110499"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "A Voice"
-      performer: "William McDaniel"
-      person_id: "111146"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "First Wizard"
-      performer: "William O Davis"
-      person_id: "111260"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "First Cook"
-      performer: "William Veasey"
-      person_id: "111639"
       billing: null
       start: null
       end: null
@@ -917,25 +721,21 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | A Candidate Magician; Choir Leader; Scout; Tenor/Choir | Rodger Alford |
-| A Concubine | Courtenaye Olden |
 | A Concubine; A King's Favorite; Teacher Angel | Courtenaye Olden |
 | A General; Bass/Choir; Scout | George O Willis |
 | A King's Favorite | Yvonne Jiggets |
 | A King's Favorite | Jumel Jones |
 | A King's Favorite; Eve; First Woman; Zipporah | Milroy Ingram |
 | A King's Favorite; Soprano/Choir | Hope Foye |
-| A Manicurist | Tina Marshall |
 | A Manicurist; His Guest; Third Woman | Tina Marshall |
 | A Slender Angel; First Cleaner | Margaret Williams |
 | A Stout Angel; Second Cleaner; Second Woman; Voice in Shanty | Anna Mae Richardson |
-| A Voice | William McDaniel |
 | A Voice; Tenor/Choir | William McDaniel |
 | Aaron; Bass/Choir; First Cook; Prophet | William Veasey |
 | Abraham; Noah | Alonzo Bozan |
 | Adam; Hezdrel | William Dillard |
 | Alto/Choir | Willie Mays |
 | Alto/Choir | Alice Ajaye |
-| Alto/Choir | Ethel Purnello |
 | Alto/Choir | Leona Avery |
 | Alto/Choir | Louise Parker |
 | Alto/Choir; First Mammy Angel | Ethel Purnello |
@@ -943,7 +743,6 @@ No pre-Broadway engagement recorded.
 | Baritone/Choir | Alonzo Jones |
 | Baritone/Choir | John H Rainey |
 | Baritone/Choir | Beecher Wilson |
-| Bass/Choir | George Hill |
 | Bass/Choir | Jack Carr |
 | Bass/Choir; Gambler | George Hill |
 | Boy Gambler; Child; First Boy | Philip Hepburn |
@@ -952,51 +751,30 @@ No pre-Broadway engagement recorded.
 | Child | Dierdre Greenway |
 | Child | Eugene Bloomfield |
 | Child | Jimmie Burton |
-| Child | Joyce Gissentanner |
 | Child | Marcia Titus |
 | Child | Mary Seymour |
 | Child | Mary Young |
 | Child | Patricia Bloomfield |
 | Child | Beatrice Edwards |
-| Child | Philip Brinson |
-| Child | Philip Hepburn |
-| Child | Pierre Dillard |
 | Child | Robert Titus |
 | Child; Myrtle | Joyce Gissentanner |
 | Child; Randolph | Ernest Bloomfield |
 | Child; Second Boy | Pierre Dillard |
 | Corporal; Scout; Tenor/Choir | Calvin Dash |
 | Custard Maker; Gambler; Japheth | James Fuller |
-| Eve | Milroy Ingram |
 | First Boy | Phillip Hepburn |
-| First Cleaner | Margaret Williams |
-| First Cook | William Veasey |
 | First Man Angel; Ham; Head Magician; King of Babylon | Avon Long |
 | First Man; High Priest; Jacob; Pharaoh | John Bouie |
-| First Wizard | William O Davis |
-| Flatfoot | Randolph Sawyer |
 | Flatfoot; Master of Ceremonies | Randolph Sawyer |
 | Gabriel | Ossie Davis |
 | Gambler | John Rainey |
 | Gambler; Isaac; Second Officer; Shem; Tenor/Choir | Robert McFerrin |
 | Gambler; Tenor/Choir | George A Royston |
 | God | William Marshall |
-| Head Magician | Avon Long |
-| Hezdrel | William Dillard |
-| Japheth | James Fuller |
-| Joshua | Van Prince |
 | Moses; Mr. Deshee | John Marriott |
-| Mr. Deshee | John Marriott |
 | Noah | Alonzo Bosan |
 | Noah's Wife; Second Cook; Soprano/Choir | Alma L Hubbard |
-| Pharaoh | John Bouie |
-| Randolph | Ernest Bloomfield |
-| Scout | George O Willis |
-| Second Cleaner | Anna Mae Richardson |
 | Second Cook | Alma Hubbard |
-| Second Officer | Robert McFerrin |
-| Soprano/Choir | Alma L Hubbard |
-| Soprano/Choir | Hope Foye |
 | Soprano/Choir | Louise Hawthorne |
 | Soprano/Choir | Louvinia White |
 | Soprano/Choir | Mabel Bergen |
@@ -1004,11 +782,9 @@ No pre-Broadway engagement recorded.
 | Soprano/Choir | Maudine Brown |
 | Soprano/Choir | Miriam Burton |
 | Soprano/Choir | Oci Johnson |
-| Tenor/Choir | Calvin Dash |
 | Tenor/Choir | Curtis Hawkins |
 | Tenor/Choir | George Royston |
 | Tenor/Choir | Lawson Bates |
-| Tenor/Choir | Rodger Alford |
 | Zeba | Vinie Burrows |
 
 Roles are alphabetical; the source does not preserve billing order.

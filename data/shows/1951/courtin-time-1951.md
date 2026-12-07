@@ -227,20 +227,6 @@ people:
       end: null
       note: null
     - character: "Singing Ensemble"
-      performer: "Mary O'Fallon"
-      person_id: "76153"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Polly"
-      performer: "May Muth"
-      person_id: "77741"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Singing Ensemble"
       performer: "Michael Kingsley"
       person_id: "78852"
       billing: null
@@ -250,13 +236,6 @@ people:
     - character: "Singing Ensemble"
       performer: "Michael T Carolan"
       person_id: "79221"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dancing Ensemble"
-      performer: "Pat Poole"
-      person_id: "86853"
       billing: null
       start: null
       end: null
@@ -306,20 +285,6 @@ people:
     - character: "Sadie"
       performer: "Rosemary Kuhlman"
       person_id: "96287"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Sadie"
-      performer: "Rosemary Kuhlmann"
-      person_id: "96288"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Singing Ensemble"
-      performer: "Teddy Tavenner"
-      person_id: "103358"
       billing: null
       start: null
       end: null
@@ -677,7 +642,6 @@ No pre-Broadway engagement recorded.
 | Dancing Ensemble | Lou Yetter |
 | Dancing Ensemble | Mary Martinet |
 | Dancing Ensemble | Audrey Keane |
-| Dancing Ensemble | Pat Poole |
 | Dancing Ensemble | Patricia Casey |
 | Dancing Ensemble | Patricia Poole |
 | Dancing Ensemble | Peter Deign |
@@ -694,13 +658,10 @@ No pre-Broadway engagement recorded.
 | Mr. Hearn | Joseph F Sweeney |
 | Mr. Hearn | Joseph Sweeney |
 | Nell Rilling | Gloria Patrice |
-| Polly | May Muth |
 | Polly; Singing Ensemble | May Muth |
 | Sadie | Rosemary Kuhlman |
-| Sadie | Rosemary Kuhlmann |
 | Sadie; Singing Ensemble | Rosemary Kuhlmann |
 | Samuel Rilling | Joe E Brown |
-| Singing Ensemble | Teddy Tavenner |
 | Singing Ensemble | Betty Jane Cocho |
 | Singing Ensemble | Walter Brandin |
 | Singing Ensemble | Charles Rule |
@@ -709,7 +670,6 @@ No pre-Broadway engagement recorded.
 | Singing Ensemble | John Michael King |
 | Singing Ensemble | John Taliaferro |
 | Singing Ensemble | Lawrence Weber |
-| Singing Ensemble | Mary O'Fallon |
 | Singing Ensemble | Michael Kingsley |
 | Singing Ensemble | Michael T Carolan |
 | Singing Ensemble | Peggy Gavan |

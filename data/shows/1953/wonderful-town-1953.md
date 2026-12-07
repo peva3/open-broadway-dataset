@@ -30,30 +30,9 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Ensemble/Other Roles"
-      performer: "Albert Linville"
-      person_id: "2147"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Alvin Beam"
-      person_id: "4085"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Eileen Sherwood"
       performer: "Betty Gillette"
       person_id: "10609"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Carol Cole"
-      person_id: "14694"
       billing: null
       start: null
       end: null
@@ -79,20 +58,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Delbert Anderson"
-      person_id: "22834"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Greenwich Villager"
-      performer: "Dody Goodman"
-      person_id: "23706"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Chick Clark"
       performer: "Dort Clark"
       person_id: "25519"
@@ -110,13 +75,6 @@ people:
     - character: "Eileen Sherwood"
       performer: "Edith Adams"
       person_id: "26986"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Edward J Heim"
-      person_id: "28000"
       billing: null
       start: null
       end: null
@@ -156,13 +114,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Helena Seroy"
-      person_id: "45755"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Appopolous"
       performer: "Henry Lascoe"
       person_id: "46228"
@@ -198,30 +149,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Lee Papell"
-      person_id: "65696"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Greenwich Villager"
       performer: "Libi Staiger"
       person_id: "67155"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Margaret Caddy"
-      person_id: "72326"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Marta Becket"
-      person_id: "75021"
       billing: null
       start: null
       end: null
@@ -240,37 +170,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Policeman"
-      performer: "Nathaniel Frey"
-      person_id: "83963"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Pat Johnson"
-      person_id: "86812"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Greenwich Villager"
       performer: "Patty Wilkes"
       person_id: "87401"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Ray Dorian"
-      person_id: "91504"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Policeman"
-      performer: "Robert Kole"
-      person_id: "94356"
       billing: null
       start: null
       end: null
@@ -289,30 +191,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Victor Moreno"
-      person_id: "107210"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Officer Lonigan"
       performer: "Walter Kelvin"
       person_id: "109148"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Associate Editor"
-      performer: "Warren Galjour"
-      person_id: "109505"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "William Weslow"
-      person_id: "111698"
       billing: null
       start: null
       end: null
@@ -1163,7 +1044,6 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Appopolous | Henry Lascoe |
-| Associate Editor | Warren Galjour |
 | Associate Editor; Greenwich Villager; Policeman; Tour Guide | Warren Galjour |
 | Associate Editor; Policeman | Albert Linville |
 | Chick Clark | Dort Clark |
@@ -1173,20 +1053,7 @@ No pre-Broadway engagement recorded.
 | Eileen Sherwood | Betty Gillette |
 | Eileen Sherwood | Edith Adams |
 | Eileen Sherwood | Edie Adams |
-| Ensemble/Other Roles | Victor Moreno |
-| Ensemble/Other Roles | William Weslow |
-| Ensemble/Other Roles | Carol Cole |
-| Ensemble/Other Roles | Albert Linville |
-| Ensemble/Other Roles | Delbert Anderson |
 | Ensemble/Other Roles | Ed Balin |
-| Ensemble/Other Roles | Edward J Heim |
-| Ensemble/Other Roles | Alvin Beam |
-| Ensemble/Other Roles | Helena Seroy |
-| Ensemble/Other Roles | Lee Papell |
-| Ensemble/Other Roles | Margaret Caddy |
-| Ensemble/Other Roles | Marta Becket |
-| Ensemble/Other Roles | Pat Johnson |
-| Ensemble/Other Roles | Ray Dorian |
 | First Cadet; Greenwich Villager | David Lober |
 | Frank Lippencott | Cris Alexander |
 | Frank Lippencott | Hal Prince |
@@ -1194,7 +1061,6 @@ No pre-Broadway engagement recorded.
 | Greenwich Villager | William Weslow |
 | Greenwich Villager | Carol Cole |
 | Greenwich Villager | "ii" David Lober |
-| Greenwich Villager | Dody Goodman |
 | Greenwich Villager | Edmund Balin |
 | Greenwich Villager | Edward J Heim |
 | Greenwich Villager | Evelyn Page |
@@ -1218,8 +1084,6 @@ No pre-Broadway engagement recorded.
 | Italian Chef; Policeman; Strange Man | Nathaniel Frey |
 | Mrs. Wade | Isabella Hoopes |
 | Officer Lonigan | Walter Kelvin |
-| Policeman | Nathaniel Frey |
-| Policeman | Robert Kole |
 | Robert Baker | George Gaynes |
 | Ruth Sherwood | Rosalind Russell |
 | Ruth's Escort | "ii" Chris Robinson |

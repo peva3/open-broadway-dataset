@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Performer"
-      performer: "Slava Polunin"
-      person_id: "100412"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Yellow"
       performer: "Slava Polunin"
       person_id: "100412"
@@ -365,7 +358,6 @@ No pre-Broadway engagement recorded.
 | Member of the Green Team | Tatiana Karamysheva |
 | Member of the Green Team (at certain performances) | Johnson |
 | Member of the Green Team (at certain performances) | Ivan Polunin |
-| Performer | Slava Polunin |
 | Yellow | Slava Polunin |
 | Yellow | Robert Saralp |
 | Yellow | Derek Scott |

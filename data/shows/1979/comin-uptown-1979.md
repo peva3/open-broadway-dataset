@@ -44,30 +44,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Martha Crachit"
-      performer: "Carol Lynn Maillard"
-      person_id: "14775"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Trio"
       performer: "Deborah Burrell"
       person_id: "22667"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Salvation Army Trio Member"
-      performer: "Deborah Lynn Bridges"
-      person_id: "22697"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Young Scrooge"
-      performer: "Duane Davis"
-      person_id: "25861"
       billing: null
       start: null
       end: null
@@ -121,20 +100,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Bob Crachit"
-      performer: "John Russell"
-      person_id: "58467"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Tiny Tim"
-      performer: "Kevin Babb"
-      person_id: "63584"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Harlem Resident"
       performer: "Kevin Jeff"
       person_id: "63651"
@@ -145,13 +110,6 @@ people:
     - character: "Ensemble"
       performer: "Kiki Shepard"
       person_id: "63769"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Tenant's Representative"
-      performer: "Larry Marshall"
-      person_id: "64748"
       billing: null
       start: null
       end: null
@@ -205,13 +163,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Christmas Future"
-      performer: "Robert Jackson"
-      person_id: "94297"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Harlem Resident"
       performer: "Ronald Dunham"
       person_id: "95749"
@@ -243,13 +194,6 @@ people:
     - character: "Marley"
       performer: "Tiger Haynes"
       person_id: "104897"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Vernal Polson"
-      person_id: "106979"
       billing: null
       start: null
       end: null
@@ -852,9 +796,7 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| Bob Crachit | John Russell |
 | Bob Crachit; Deacon | John Russell |
-| Christmas Future | Robert Jackson |
 | Christmas Future; Minister | Robert Jackson |
 | Christmas Past | Otis Sallid |
 | Christmas Past; Tenant's Representative | Larry Marshall |
@@ -862,7 +804,6 @@ No pre-Broadway engagement recorded.
 | Crachit Daughter | Allison R Manson |
 | Crachit Daughter; Ensemble | Allison Reneé Manson |
 | Crachit Daughter; Ensemble | Shirley Black Brown |
-| Ensemble | Vernal Polson |
 | Ensemble | Eric Sawyer |
 | Ensemble | Faruma Williams |
 | Ensemble | Gloria Sauve |
@@ -892,22 +833,17 @@ No pre-Broadway engagement recorded.
 | Harlem Resident | Roslyn Burrough |
 | Harlem Resident | Shirley Black Brown |
 | Marley | Tiger Haynes |
-| Martha Crachit | Carol Lynn Maillard |
 | Mary (Younger) | Loretta Devine |
 | Mrs. Crachit, Deacon's Wife | Virginia McKinzie |
 | Recreation Center Director (Mary)/Christmas Present | Saundra McClain |
 | Rev. Byrd | Ned Wright |
-| Salvation Army Trio Member | Deborah Lynn Bridges |
 | Salvation Army Trio Member; Trio Member | Deborah Burrell |
 | Salvation Army Trio Member; Trio Member | Deborah Lynn Bridges |
 | Salvation Army Trio Member; Trio Member | Jenifer Lewis |
 | Scrooge | Gregory Hines |
-| Tenant's Representative | Larry Marshall |
-| Tiny Tim | Kevin Babb |
 | Trio | Deborah Burrell |
 | Trio | Jenifer Lewis |
 | Young Mary | Loretta Devine |
-| Young Scrooge | Duane Davis |
 
 Roles are alphabetical; the source does not preserve billing order.
 

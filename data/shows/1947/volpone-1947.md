@@ -100,13 +100,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Magistrate"
-      performer: "Malcolm Watson"
-      person_id: "71792"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Nano"
       performer: "Richard Blythe"
       person_id: "92534"
@@ -289,7 +282,6 @@ No pre-Broadway engagement recorded.
 | Corvino | Alexander Gauge |
 | Magistrate | George Bradford |
 | Magistrate | Josef Shear |
-| Magistrate | Malcolm Watson |
 | Magistrate; Peregrine | Malcolm Watson |
 | Mosca | John Wynyard |
 | Nano | Richard Blythe |

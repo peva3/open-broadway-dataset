@@ -37,34 +37,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Performer"
-      performer: "Michael Allinson"
-      person_id: "78410"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Nan Martin"
-      person_id: "83367"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Sorrell Booke"
-      person_id: "100643"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Soupy Sales"
-      person_id: "100648"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Tristram Hawkins"
       performer: "Michael Allinson"
       person_id: "78410"
@@ -313,11 +285,7 @@ No pre-Broadway engagement recorded.
 | Ingeborg | Hanne Bork |
 | Joanna | Marion Gray |
 | Milton Rademacher | Sorrell Booke |
-| Performer | Sorrell Booke |
-| Performer | Soupy Sales |
 | Performer | Eugene Stuckmann |
-| Performer | Michael Allinson |
-| Performer | Nan Martin |
 | Tristram Hawkins | Michael Allinson |
 
 Roles are alphabetical; the source does not preserve billing order.

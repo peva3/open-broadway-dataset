@@ -44,13 +44,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Second Carrier"
-      performer: "Alfred Paschall"
-      person_id: "3027"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Lady Mortimer"
       performer: "Carmen Mathews"
       person_id: "14632"
@@ -58,23 +51,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble"
-      performer: "Charles Bowden"
-      person_id: "15994"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Earl of Northumberland"
       performer: "Charles Dalton"
       person_id: "16147"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Gadshill"
-      performer: "Donald Arbury"
-      person_id: "24164"
       billing: null
       start: null
       end: null
@@ -107,44 +86,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Feeble"
-      performer: "Everett Ripley"
-      person_id: "33074"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Wart"
-      performer: "Frederic Carney"
-      person_id: "36784"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Justice Shallow"
-      performer: "George Graham"
-      person_id: "38803"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Page"
-      performer: "George Keane"
-      person_id: "38956"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "King Henry IV"
       performer: "Henry Edwards"
       person_id: "46107"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Justice Silence"
-      performer: "Henry Jones"
-      person_id: "46209"
       billing: null
       start: null
       end: null
@@ -177,30 +121,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Mouldy"
-      performer: "Maury Tuckerman"
-      person_id: "77277"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Bardolph"
       performer: "Reynolds Evans"
       person_id: "92347"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "First Carrier"
-      performer: "Rhys Williams"
-      person_id: "92400"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Richard Janaver"
-      person_id: "92853"
       billing: null
       start: null
       end: null
@@ -488,9 +411,7 @@ No pre-Broadway engagement recorded.
 | Earl of Northumberland | Charles Dalton |
 | Earl of Westmoreland | Alexander Scourby |
 | Earl of Worcester | Donald Randolph |
-| Ensemble | Charles Bowden |
 | Ensemble | Alex Nicol |
-| Ensemble | Richard Janaver |
 | Ensemble | Robert Brooks |
 | Ensemble; Feeble; Lord Mortimer | Everett Ripley |
 | Ensemble; Gadshill | Donald Arbury |
@@ -499,29 +420,20 @@ No pre-Broadway engagement recorded.
 | Ensemble; Servant to Hotspur | Richard Janaver |
 | Ensemble; Shadow | Charles Bowden |
 | Ensemble; Wart | Frederic Carney |
-| Feeble | Everett Ripley |
-| First Carrier | Rhys Williams |
 | First Carrier; Owen Glendower | Rhys Williams |
 | Francis; Justice Silence | Henry Jones |
-| Gadshill | Donald Arbury |
 | Henry Percy | Wesley Addy |
 | Henry, Prince of Wales | Edmond O'Brien |
 | John of Lancaster | William Prince |
-| Justice Shallow | George Graham |
 | Justice Shallow; Sheriff | George Graham |
-| Justice Silence | Henry Jones |
 | King Henry IV | Henry Edwards |
 | Lady Mortimer | Carmen Mathews |
 | Lady Percy | Mady Christians |
 | Mistress Quickly | Irene Tedrow |
-| Mouldy | Maury Tuckerman |
-| Page | George Keane |
 | Poins | Emmett Rogers |
-| Second Carrier | Alfred Paschall |
 | Sir John Falstaff | Maurice Evans |
 | Sir Richard Vernon | John Kennedy |
 | Sir Walter Blunt | Donald Cameron |
-| Wart | Frederic Carney |
 
 Roles are alphabetical; the source does not preserve billing order.
 

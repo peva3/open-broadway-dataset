@@ -30,20 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Couple #30"
-      performer: "Adam Pelty"
-      person_id: "813"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dora Foster"
-      performer: "Alison Bevan"
-      person_id: "3582"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Couple #8"
       performer: "Andy Blankenbuehler"
       person_id: "4859"
@@ -54,13 +40,6 @@ people:
     - character: "Performer"
       performer: "Angelique Ilo"
       person_id: "5016"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Couple #55"
-      performer: "Brad Bradley"
-      person_id: "12560"
       billing: null
       start: null
       end: null
@@ -79,13 +58,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Corky"
-      performer: "Casey Nicholaw"
-      person_id: "15244"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble"
       performer: "Craig Waletzko"
       person_id: "20004"
@@ -100,86 +72,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Couple #39"
-      performer: "Daniel McDonald"
-      person_id: "21004"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Shelby Stevens"
-      performer: "Debra Monk"
-      person_id: "22741"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Couple #30"
-      performer: "Elizabeth Mills"
-      person_id: "29681"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Mick Hamilton"
       performer: "Gregory Harrison"
       person_id: "41976"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Sonny"
-      performer: "Gregory Mitchell"
-      person_id: "41993"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Couple #40"
-      performer: "Ida Gilliams"
-      person_id: "48016"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Couple #18"
-      performer: "Jack Hayes"
-      person_id: "50321"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Happy McGuire"
-      performer: "Jim Newman"
-      person_id: "55527"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "A Flying Dunlap"
-      performer: "JoAnn M Hunter"
-      person_id: "55798"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Couple #17"
-      performer: "Joel Blum"
-      person_id: "56565"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Luke Adams"
-      performer: "John C Havens"
-      person_id: "57025"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dr. Johnson"
-      performer: "John MacInnis"
-      person_id: "58035"
       billing: null
       start: null
       end: null
@@ -191,27 +86,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Couple #39"
-      performer: "Karen Ziemba"
-      person_id: "61855"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Couple #4"
-      performer: "Kristin Chenoweth"
-      person_id: "64152"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Couple #14"
-      performer: "Leigh Anne Wencker"
-      person_id: "65818"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Performer"
       performer: "Leslie Bell"
       person_id: "66655"
@@ -219,37 +93,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Mick's Pick"
-      performer: "Mary Illes"
-      person_id: "75895"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Couple #11"
-      performer: "Robert Fowler"
-      person_id: "94118"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Mr. Walker"
       performer: "Ronn Carroll"
       person_id: "95839"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Couple #34"
-      performer: "Rosa Curry"
-      person_id: "95904"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Sarah Solie"
-      person_id: "98803"
       billing: null
       start: null
       end: null
@@ -264,20 +110,6 @@ people:
     - character: "Performer"
       performer: "Scott Taylor"
       person_id: "99071"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Couple #29"
-      performer: "Timothy Warmen"
-      person_id: "105114"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Bette Becker"
-      performer: "Valerie Wright"
-      person_id: "106637"
       billing: null
       start: null
       end: null
@@ -1773,66 +1605,42 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| A Flying Dunlap | JoAnn M Hunter |
 | A Flying Dunlap; Couple #11; Couple #40; Couple #56 | Robert Fowler |
 | A Flying Dunlap; Couple #14; Couple #18; Couple #56 | Leigh Anne Wencker |
 | A Flying Dunlap; Couple #18; Couple #34; Couple #50 | Jack Hayes |
 | A Flying Dunlap; Couple #3; Couple #41; Dr. Johnson | John MacInnis |
 | A Flying Dunlap; Couple #46 | JoAnn M Hunter |
-| Bette Becker | Valerie Wright |
 | Bette Becker; Couple #17 | Valerie Wright |
 | Bill Kelly | Brian Sutherland |
 | Bill Kelly; Couple #39 | Daniel McDonald |
 | Buddy Becker; Couple #17 | Joel Blum |
-| Corky | Casey Nicholaw |
 | Corky; Couple #19; Couple #51 | Casey Nicholaw |
-| Couple #11 | Robert Fowler |
 | Couple #11; Couple #3; Couple #34; Mick's Pick | Rosa Curry |
-| Couple #14 | Leigh Anne Wencker |
 | Couple #14; Couple #54; Couple #55 | Brad Bradley |
-| Couple #17 | Joel Blum |
-| Couple #18 | Jack Hayes |
 | Couple #19; Couple #29; Couple #54; Mick's Pick | Mary Illes |
 | Couple #25; Couple #46; Sonny | Gregory Mitchell |
 | Couple #25; Couple #4; Precious McGuire | Kristin Chenoweth |
 | Couple #26; Couple #29; Johnny Adel | Timothy Warmen |
 | Couple #26; Dora Foster | Alison Bevan |
-| Couple #29 | Timothy Warmen |
-| Couple #30 | Elizabeth Mills |
-| Couple #30 | Adam Pelty |
 | Couple #30; Couple #44; Preacher | Adam Pelty |
 | Couple #30; Couple #50 | Elizabeth Mills |
 | Couple #32; Luke Adams | John C Havens |
 | Couple #32; Shelby Stevens | Debra Monk |
-| Couple #34 | Rosa Curry |
-| Couple #39 | Daniel McDonald |
-| Couple #39 | Karen Ziemba |
 | Couple #39; Rita Racine | Karen Ziemba |
-| Couple #4 | Kristin Chenoweth |
-| Couple #40 | Ida Gilliams |
 | Couple #40; Couple #41; Couple #44 | Ida Gilliams |
 | Couple #4; Happy McGuire | Jim Newman |
 | Couple #51; Couple #55; Mick's Pick | Sarah Solie |
-| Couple #55 | Brad Bradley |
 | Couple #55 | Sarah Solie Shannon |
 | Couple #8 | Dana Lynn Mauro |
 | Couple #8 | Andy Blankenbuehler |
-| Dora Foster | Alison Bevan |
-| Dr. Johnson | John MacInnis |
 | Ensemble | Craig Waletzko |
-| Happy McGuire | Jim Newman |
-| Luke Adams | John C Havens |
 | Mick Hamilton | Gregory Harrison |
-| Mick's Pick | Mary Illes |
 | Mr. Walker | Ronn Carroll |
 | Performer | Angelique Ilo |
 | Performer | Julio Agustin |
 | Performer | Leslie Bell |
-| Performer | Sarah Solie |
 | Performer | Scott Taylor |
 | Shelby Stevens | Cady Huffman |
-| Shelby Stevens | Debra Monk |
-| Sonny | Gregory Mitchell |
 
 Roles are alphabetical; the source does not preserve billing order.
 

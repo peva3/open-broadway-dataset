@@ -30,20 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Performer"
-      performer: "Madhur Jaffrey"
-      person_id: "71471"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Michael Kermoyan"
-      person_id: "78847"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Villager"
       performer: "Osceola Archer"
       person_id: "86280"
@@ -363,8 +349,6 @@ No pre-Broadway engagement recorded.
 | Chandra | Peter DeAnda |
 | Devi | Madhur Jaffrey |
 | Muthu | Richard Dmitri |
-| Performer | Madhur Jaffrey |
-| Performer | Michael Kermoyan |
 | Police Officer | John Branon |
 | Raju | Zia Mohyeddin |
 | Ramu | Vikas |

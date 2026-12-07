@@ -37,13 +37,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Quito"
-      performer: "Andy Blankenbuehler"
-      person_id: "4859"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Anselmo"
       performer: "Bradley Dean"
       person_id: "12611"
@@ -68,13 +61,6 @@ people:
     - character: "Paco"
       performer: "Dennis Stowe"
       person_id: "23085"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "The Innkeeper"
-      performer: "Don Mayo"
-      person_id: "24034"
       billing: null
       start: null
       end: null
@@ -124,13 +110,6 @@ people:
     - character: "Guard"
       performer: "John Herrera"
       person_id: "57712"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Fermina"
-      performer: "Lorin Latarro"
-      person_id: "68668"
       billing: null
       start: null
       end: null
@@ -187,13 +166,6 @@ people:
     - character: "Performer"
       performer: "Richard Montoya"
       person_id: "92989"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dr. Carrasco"
-      performer: "Stephen Bogardus"
-      person_id: "101205"
       billing: null
       start: null
       end: null
@@ -1340,9 +1312,7 @@ No pre-Broadway engagement recorded.
 | Antonia | Natascia Diaz |
 | Captain of the Inquisition | Frederick B Owens |
 | Don Quixote (Cervantes) | Brian Stokes Mitchell |
-| Dr. Carrasco | Stephen Bogardus |
 | Duke/Dr. Carrasco | Stephen Bogardus |
-| Fermina | Lorin Latarro |
 | Fermina; Gypsy Dancer | Lorin Latarro |
 | Governor/Innkeeper | Don Mayo |
 | Guard | Jimmy Smagula |
@@ -1358,13 +1328,11 @@ No pre-Broadway engagement recorded.
 | Performer | Jamie Karen |
 | Performer | Richard Montoya |
 | Prisoner | Allyson Tucker |
-| Quito | Andy Blankenbuehler |
 | Sancho Panza | Ernie Sabella |
 | Tenorio | Timothy J Alex |
 | The Barber | Jamie Torcellini |
 | The Housekeeper | Michelle Rios |
 | The Housekeeper | Olga Merediz |
-| The Innkeeper | Don Mayo |
 | The Padre | Mark Jacoby |
 | Unnamed role | Marin Mazzie |
 

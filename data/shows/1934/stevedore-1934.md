@@ -44,13 +44,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Sherman"
-      performer: "Arthur Bruce"
-      person_id: "6878"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble"
       performer: "CM Bootsie Davis"
       person_id: "13925"
@@ -219,13 +212,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Mike"
-      performer: "Robert Caille"
-      person_id: "93841"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble"
       performer: "Roy Gillespie"
       person_id: "96536"
@@ -236,13 +222,6 @@ people:
     - character: "Bertha Williams"
       performer: "Susie Sutton"
       person_id: "102281"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Uncle Cato"
-      performer: "William C Elkins"
-      person_id: "110327"
       billing: null
       start: null
       end: null
@@ -535,7 +514,6 @@ No pre-Broadway engagement recorded.
 | Joe Crump | Harry Bolden |
 | Lem Morris | Neill O'Malley |
 | Lonnie Thompson | Jack Carter |
-| Mike | Robert Caille |
 | Mose Venable; Uncle Cato | William C Elkins |
 | Nanny | Gena May Brown |
 | Rag Williams | Tom Mosley |
@@ -543,10 +521,8 @@ No pre-Broadway engagement recorded.
 | Ruby Oxley | Edna Thomas |
 | Sam Oxley | Al Watts |
 | Sergeant | Jack Daley |
-| Sherman | Arthur Bruce |
 | Sherman; Victor | Arthur Bruce |
 | Steve; Al Regan | Robert Simpson |
-| Uncle Cato | William C Elkins |
 | Walcott | Thomas Coffin Cooke |
 | Walcott | Dodson Mitchell |
 

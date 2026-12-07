@@ -128,13 +128,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Arab Guide"
-      performer: "Maurice Doner"
-      person_id: "77131"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Dougie"
       performer: "Michael Ames"
       person_id: "78416"
@@ -350,7 +343,6 @@ No pre-Broadway engagement recorded.
 | 1st Sgt. Peter Moldau | Myron McCormick |
 | Abe | Joseph Dorn |
 | Arab Boy | Neil Towner |
-| Arab Guide | Maurice Doner |
 | Arab Guide; Bread Seller | Maurice Doner |
 | Arab Woman | Elizabeth Inglise |
 | Arab Woman | Julie O'Brien |

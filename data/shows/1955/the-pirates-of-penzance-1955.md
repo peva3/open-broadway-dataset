@@ -108,13 +108,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Major General Stanley"
-      performer: "Peter Pratt"
-      person_id: "89384"
-      billing: null
-      start: null
-      end: null
-      note: null
   understudies: []
   swings: []
   standbys: []
@@ -307,7 +300,6 @@ No pre-Broadway engagement recorded.
 | Isabel | Margaret Dobson |
 | Kate | Joy Mornay |
 | Mabel | Muriel Harding |
-| Major General Stanley | Peter Pratt |
 | Major-General Stanley | Peter Pratt |
 | Plaintiff | Ann Drummond Grant |
 | Ruth | Ann Drummond Grant |

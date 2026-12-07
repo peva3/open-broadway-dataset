@@ -30,20 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Performer"
-      performer: "Malcolm Gets"
-      person_id: "71761"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Will Chase"
-      person_id: "109934"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Thomas Weaver"
       performer: "Will Chase"
       person_id: "109934"
@@ -534,8 +520,6 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Alvin Kelby | Malcolm Gets |
-| Performer | Will Chase |
-| Performer | Malcolm Gets |
 | Thomas Weaver | Will Chase |
 | Voice of Young Alvin | Austin McKinnis |
 | Voice of Young Thomas | Alex Maizus |

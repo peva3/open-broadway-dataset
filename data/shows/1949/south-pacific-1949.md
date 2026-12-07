@@ -289,13 +289,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Marcel"
-      performer: "Richard Loo"
-      person_id: "92929"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Henry"
       performer: "Richard Silvera"
       person_id: "93150"
@@ -388,13 +381,6 @@ people:
       end: null
       note: null
     - character: "Unnamed role"
-      performer: "Musa Williams"
-      person_id: "83086"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
       performer: "Odette Myrtil"
       person_id: "85672"
       billing: null
@@ -444,13 +430,6 @@ people:
       end: null
       note: null
     - character: "Unnamed role"
-      performer: "Bill Dwyer"
-      person_id: "11110"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
       performer: "William McGraw"
       person_id: "111150"
       billing: null
@@ -495,27 +474,6 @@ people:
     - character: "Unnamed role"
       performer: "Mimi Kelly"
       person_id: "80179"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Jerome [Alternate]"
-      performer: "Michael De Leon"
-      person_id: "78592"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Jerome [Alternate]"
-      performer: "Noel De Leon"
-      person_id: "85091"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Don Fellows"
-      person_id: "23958"
       billing: null
       start: null
       end: null
@@ -2162,15 +2120,12 @@ No pre-Broadway engagement recorded.
 | Henry | Richard Silvera |
 | Jerome | Michael De Leon |
 | Jerome | Noel De Leon |
-| Jerome [Alternate] | Michael De Leon |
-| Jerome [Alternate] | Noel De Leon |
 | Liat | Betta St John |
 | Lt. Buzz Adams | William McGraw |
 | Lt. Buzz Adams | Don Fellows |
 | Lt. Genevieve Marshall | Jacqueline Fisher |
 | Lt. Joseph Cable, U.S.M.C. | William Tabbert |
 | Luther Billis | Myron McCormick |
-| Marcel | Richard Loo |
 | Marine Corporal Hamilton Steeves | Jim Hawthorne |
 | Ngana | Barbara Luna |
 | Petty Officer Hamilton Steves | Jim Hawthorne |
@@ -2187,20 +2142,17 @@ No pre-Broadway engagement recorded.
 | Sgt. Kenneth Johnson | Thomas Gleason |
 | Stewpot | Henry Slate |
 | Unnamed role | Webb Tilton |
-| Unnamed role | Bill Dwyer |
 | Unnamed role | William McGraw |
 | Unnamed role | Billie Worth |
 | Unnamed role | Cloris Leachman |
 | Unnamed role | Albert Popwell |
 | Unnamed role | Diosa Costello |
-| Unnamed role | Don Fellows |
 | Unnamed role | Dort Clark |
 | Unnamed role | Gene Saks |
 | Unnamed role | George Britton |
 | Unnamed role | Jack Weston |
 | Unnamed role | Martha Wright |
 | Unnamed role | Mimi Kelly |
-| Unnamed role | Musa Williams |
 | Unnamed role | Odette Myrtil |
 | Unnamed role | Ray Middleton |
 | Unnamed role | Betty Early |

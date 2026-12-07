@@ -38,27 +38,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Janitor"
-      performer: "Bob Spencer"
-      person_id: "12155"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Blue Person"
-      performer: "Bonnie Walker"
-      person_id: "12453"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Old Man"
-      performer: "Chuck Cissel"
-      person_id: "18206"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Hels"
       performer: "Damon Evans"
       person_id: "20587"
@@ -83,20 +62,6 @@ people:
     - character: "Grandmother"
       performer: "J H Washington"
       person_id: "49488"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Blue Person"
-      performer: "Jacqueline Britt"
-      person_id: "50930"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Spokesman"
-      performer: "James Dybas"
-      person_id: "51437"
       billing: null
       start: null
       end: null
@@ -136,30 +101,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Diane"
-      performer: "Livia Genise"
-      person_id: "68121"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Lady"
       performer: "Lorrie Davis"
       person_id: "68775"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Blue Person"
-      performer: "Marion Killinger"
-      person_id: "74106"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Cook"
-      performer: "Mark Baker"
-      person_id: "74570"
       billing: null
       start: null
       end: null
@@ -185,13 +129,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Mechanic"
-      performer: "Richard De Russo"
-      person_id: "92649"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Carpenter"
       performer: "Richard Ryder"
       person_id: "93108"
@@ -209,20 +146,6 @@ people:
     - character: "Doctor"
       performer: "Stan Shaw"
       person_id: "100810"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Blue Person"
-      performer: "Sylvia DiGiorgio"
-      person_id: "102637"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Blue Person"
-      performer: "Toni Lund"
-      person_id: "105803"
       billing: null
       start: null
       end: null
@@ -655,11 +578,6 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | April | Edloe |
-| Blue Person | Sylvia DiGiorgio |
-| Blue Person | Toni Lund |
-| Blue Person | Bonnie Walker |
-| Blue Person | Jacqueline Britt |
-| Blue Person | Marion Killinger |
 | Blue Person; Child | Toni Lund |
 | Blue Person; Cook | Mark Baker |
 | Blue Person; Diane; Writer | Livia Genise |
@@ -671,9 +589,7 @@ No pre-Broadway engagement recorded.
 | Blue Person; Teacher | Sylvia DiGiorgio |
 | Boy | Ralph Carter |
 | Carpenter | Richard Ryder |
-| Cook | Mark Baker |
 | Cripple | Veronica Redd |
-| Diane | Livia Genise |
 | Doctor | Stan Shaw |
 | Dr. Isaacs | Keene Curtis |
 | Entertainer; Spokesman | James Dybas |
@@ -682,19 +598,15 @@ No pre-Broadway engagement recorded.
 | Grandmother | J H Washington |
 | Hels | Damon Evans |
 | Hels | "i" Damon Evans |
-| Janitor | Bob Spencer |
 | Lady | Lorrie Davis |
-| Mechanic | Richard De Russo |
 | Mute | Lili Cockerille |
 | Mute's Friend | Robert Blankshine |
 | Nicklas | Peter Nissen |
-| Old Man | Chuck Cissel |
 | Old Man; Student | Chuck Cissel |
 | Omaha | Virginia Vestoff |
 | Politician; Blue Person | Marion Killinger |
 | Provo | Bill Starr |
 | Roustabout | Alexander |
-| Spokesman | James Dybas |
 | Storyteller | Irene Cara |
 | Swing Dancer | Jorge Diaz |
 | Tailor | James Rivers |

@@ -136,13 +136,6 @@ people:
       end: null
       note: null
     - character: "Ensemble"
-      performer: "Katrina Cunningham"
-      person_id: "62784"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
       performer: "Kevin Atherton"
       person_id: "63582"
       billing: null
@@ -241,13 +234,6 @@ people:
       end: null
       note: null
     - character: "Ensemble"
-      performer: "Sarah Meahl"
-      person_id: "98772"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
       performer: "Sheridan Mouawad"
       person_id: "99769"
       billing: null
@@ -299,13 +285,6 @@ people:
     - character: "AJ"
       performer: "Jeremy Kushnier"
       person_id: "54739"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Bret Hanna-Shuford"
-      person_id: "pbp-brethannashuford"
       billing: null
       start: null
       end: null
@@ -1357,7 +1336,6 @@ No pre-Broadway engagement recorded.
 | Ensemble | Joe McAdam |
 | Ensemble | Justin Keats |
 | Ensemble | Justin Prescott |
-| Ensemble | Katrina Cunningham |
 | Ensemble | Kevin Atherton |
 | Ensemble | Kyle Driggs |
 | Ensemble | Lee Brearley |
@@ -1370,7 +1348,6 @@ No pre-Broadway engagement recorded.
 | Ensemble | Reed Kelly |
 | Ensemble | Sam Charlton |
 | Ensemble | Sam Softich |
-| Ensemble | Sarah Meahl |
 | Ensemble | Sheridan Mouawad |
 | Ensemble | Amber Barbee Pickens |
 | Ensemble | Amber Brooke Fulljames |
@@ -1384,7 +1361,6 @@ No pre-Broadway engagement recorded.
 | Joey | Ryan Vona |
 | Lila | Katrina Cunningham |
 | Robbie | Bret Hanna-Shuford |
-| Unnamed role | Bret Hanna-Shuford |
 
 Roles are alphabetical; the source does not preserve billing order.
 

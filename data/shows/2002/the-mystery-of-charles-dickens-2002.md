@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Performer"
-      performer: "Simon Callow"
-      person_id: "100275"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Charles Dickens"
       performer: "Simon Callow"
       person_id: "100275"
@@ -299,7 +292,6 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Charles Dickens | Simon Callow |
-| Performer | Simon Callow |
 
 Roles are alphabetical; the source does not preserve billing order.
 

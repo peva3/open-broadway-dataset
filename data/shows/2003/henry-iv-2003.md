@@ -93,20 +93,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Owen Glendower"
-      performer: "Dakin Matthews"
-      person_id: "20504"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Mistress Quickly"
-      performer: "Dana Ivey"
-      person_id: "20792"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble"
       performer: "Daniel Stewart Sherman"
       person_id: "21068"
@@ -121,23 +107,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Henry Percy"
-      performer: "Ethan Hawke"
-      person_id: "31914"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Doll Tearsheet"
       performer: "Genevieve Elam"
       person_id: "38095"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Davy"
-      performer: "Jed Orlemann"
-      person_id: "54130"
       billing: null
       start: null
       end: null
@@ -236,20 +208,6 @@ people:
     - character: "Earl of Northumberland"
       performer: "Terry Beaver"
       person_id: "103517"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Justice Silence"
-      performer: "Tom Bloom"
-      person_id: "105300"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Nym"
-      performer: "Ty Jones"
-      person_id: "106333"
       billing: null
       start: null
       end: null
@@ -1152,7 +1110,6 @@ No pre-Broadway engagement recorded.
 | Archbishop of York; Justice Silence | Tom Bloom |
 | Bardolph | Stephen DeRosa |
 | Chief Justice Warwick; Owen Glendower | Dakin Matthews |
-| Davy | Jed Orlemann |
 | Davy; Ralph | Jed Orlemann |
 | Doll Tearsheet | Genevieve Elam |
 | Earl of Douglas | C J Wilson |
@@ -1171,19 +1128,14 @@ No pre-Broadway engagement recorded.
 | Ensemble; Nym | Ty Jones |
 | Francis | Aaron Krohn |
 | Henry | Michael Hayden |
-| Henry Percy | Ethan Hawke |
 | Henry Percy, "Hotspur" | Ethan Hawke |
 | John of Lancaster | Lorenzo Pisoni |
 | Justice Shallow | Jeff Weiss |
-| Justice Silence | Tom Bloom |
 | King Henry IV | Richard Easton |
 | Lady Mortimer | Anastasia Barzee |
 | Lady Northumberland; Mistress Quickly | Dana Ivey |
 | Lady Percy | Audra McDonald |
 | Lord Hastings | Stevie Ray Dallimore |
-| Mistress Quickly | Dana Ivey |
-| Nym | Ty Jones |
-| Owen Glendower | Dakin Matthews |
 | Pistol | David Manis |
 | Poins | Steve Rankin |
 | Sir John Falstaff | Kevin Kline |

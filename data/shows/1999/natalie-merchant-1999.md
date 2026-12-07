@@ -37,13 +37,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Vocalist/Pianist"
-      performer: "Natalie Merchant"
-      person_id: "83833"
-      billing: null
-      start: null
-      end: null
-      note: null
   understudies: []
   swings: []
   standbys: []
@@ -233,7 +226,6 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Vocalist, Pianist | Natalie Merchant |
-| Vocalist/Pianist | Natalie Merchant |
 
 Roles are alphabetical; the source does not preserve billing order.
 

@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Marcelle"
-      performer: "Angela Lansbury"
-      person_id: "4963"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Boniface"
       performer: "Bert Lahr"
       person_id: "9880"
@@ -44,23 +37,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Maxime"
-      performer: "Carleton Carpenter"
-      person_id: "14452"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Martin"
       performer: "Douglas Byng"
       person_id: "25640"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Third Porter"
-      performer: "Fred Baker"
-      person_id: "36298"
       billing: null
       start: null
       end: null
@@ -135,44 +114,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Policeman"
-      performer: "Neil Laurence"
-      person_id: "84139"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Paquerette"
       performer: "Patricia Fay"
       person_id: "86976"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Anniello"
-      performer: "Ronald Radd"
-      person_id: "95796"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Policeman"
-      performer: "Roy Johnson"
-      person_id: "96556"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Victoire"
-      performer: "Sondra Lee"
-      person_id: "100513"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Angelique"
-      performer: "Vera Pearce"
-      person_id: "106921"
       billing: null
       start: null
       end: null
@@ -518,9 +462,7 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | A Duke | Horace Cooper |
 | A Lady | Lucille Benson |
-| Angelique | Vera Pearce |
 | Angelique, the wife of Boniface | Vera Pearce |
-| Anniello | Ronald Radd |
 | Anniello, Manager of Hotel Paradiso | Ronald Radd |
 | Boniface | Bert Lahr |
 | Bonifacea builder | Bert Lahr |
@@ -530,24 +472,18 @@ No pre-Broadway engagement recorded.
 | Fourth Porter; Policeman | Roy Johnson |
 | Georges | "i" James Bernard |
 | Georges, a page at the Hotel Paradiso | James Bernard |
-| Marcelle | Angela Lansbury |
 | Marcelle, the wife of Cot | Angela Lansbury |
 | Marguerite | Nancy Devlin |
 | Martin | Douglas Byng |
 | Martina barrister | Douglas Byng |
-| Maxime | Carleton Carpenter |
 | Maxime, Cot's nephew | Carleton Carpenter |
 | Paquerette | Patricia Fay |
 | Pervenche | Helen Quarrier |
 | Police Inspector Boucard | George Tyne |
-| Policeman | Neil Laurence |
-| Policeman | Roy Johnson |
 | Policeman; Third Porter | Fred Baker |
 | Second Porter | Mark Lang |
 | Tabu | James Coco |
 | Tabua professor | James Coco |
-| Third Porter | Fred Baker |
-| Victoire | Sondra Lee |
 | Victoire, the maid | Sondra Lee |
 | Violette | Joan Ellen Caine |
 

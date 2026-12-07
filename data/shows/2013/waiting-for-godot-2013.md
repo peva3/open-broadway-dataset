@@ -86,20 +86,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Boy [Alternate]"
-      performer: "Colin Critchley"
-      person_id: "19307"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Boy [Alternate]"
-      performer: "Aidan Gemme"
-      person_id: "1430"
-      billing: null
-      start: null
-      end: null
-      note: null
   understudies:
     - character: "Estragon; Vladimir"
       performer: "Joel Leffert"
@@ -538,8 +524,6 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Boy | Aidan Gemme |
 | Boy | Colin Critchley |
-| Boy [Alternate] | Aidan Gemme |
-| Boy [Alternate] | Colin Critchley |
 | Estragon | Ian McKellen |
 | Lucky | Billy Crudup |
 | Pozzo | Shuler Hensley |

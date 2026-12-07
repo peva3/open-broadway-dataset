@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Performer"
-      performer: "Chris Cooper"
-      person_id: "17686"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Jacob Mercer"
       performer: "William Cain"
       person_id: "110345"
@@ -236,7 +229,6 @@ No pre-Broadway engagement recorded.
 | Ben Mercer | Chris Cooper |
 | Jacob Mercer | William Cain |
 | Mary Mercer | Mary Fogarty |
-| Performer | Chris Cooper |
 | Wiff Roach | John Leighton |
 
 Roles are alphabetical; the source does not preserve billing order.

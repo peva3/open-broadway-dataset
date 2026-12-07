@@ -30,163 +30,9 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Ex-G.I."
-      performer: "Alan Manson"
-      person_id: "1875"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Boy (Ballet)"
-      performer: "Alex Dunaeff"
-      person_id: "2477"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Applicant"
-      performer: "Alvis Tinnin"
-      person_id: "4120"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "A Waitress"
-      performer: "Betty Garrett"
-      person_id: "10603"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "The Brother's Wife"
-      performer: "Betty Gilpatrick"
-      person_id: "10610"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Girl (Ballet)"
-      performer: "Betty Lorraine"
-      person_id: "10704"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Customer"
-      performer: "Betty Lou Holland"
-      person_id: "10707"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Canteen Girl"
-      performer: "Bettye Durrence"
-      person_id: "10877"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Specialty Dancer"
-      performer: "Bill Callahan"
-      person_id: "11066"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Bruce Howard"
-      person_id: "13187"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Partner for the Hostess"
-      performer: "Chandler Cowles"
-      person_id: "15796"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Danny Scholl"
-      person_id: "21203"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Darcy Gardner"
-      person_id: "21255"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "David Nillo"
-      person_id: "22103"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Applicant"
-      performer: "Doris Parker"
-      person_id: "24737"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Other Truck Driver"
-      performer: "Edward Silkman"
-      person_id: "28296"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ex-G.I."
-      performer: "Eugene Tobin"
-      person_id: "32458"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Lucille's Mother"
-      performer: "Evelyn Shaw"
-      person_id: "33005"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ex-G.I."
-      performer: "Francis Dometrovich"
-      person_id: "34990"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Man (Second Couple)"
-      performer: "Fred Danieli"
-      person_id: "36369"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "George Hall"
-      person_id: "38858"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "The Uncle"
       performer: "George Irving"
       person_id: "38924"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Insurance Officer"
-      performer: "Glenn Turnbull"
-      person_id: "41002"
       billing: null
       start: null
       end: null
@@ -205,41 +51,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Marine"
-      performer: "Howard Malone"
-      person_id: "47477"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Sales Clerk"
-      performer: "Joan Bartels"
-      person_id: "55820"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Marine"
-      performer: "Joe Calvan"
-      person_id: "56263"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Jules Munshin"
-      person_id: "60879"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Girl (Ballet)"
-      performer: "Kate Friedlich"
-      person_id: "62036"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Applicant"
       performer: "Kevin Smith"
       person_id: "63718"
@@ -247,135 +58,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Performer"
-      performer: "Kevin Smith"
-      person_id: "63719"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "A Man"
-      performer: "Lawrence Winters"
-      person_id: "65409"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Maria Karnilova"
-      person_id: "73099"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Menu Girl"
-      performer: "Marjorie Oldroyd"
-      person_id: "74466"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Underwear Model"
-      performer: "Patricia Penso"
-      person_id: "87084"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "The Girl"
       performer: "Paula Bane"
       person_id: "88114"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Paula Purnell"
-      person_id: "88168"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Marine"
-      performer: "Peter Fara"
-      person_id: "89137"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Canteen Girl"
-      performer: "Rae MacGregor"
-      person_id: "90922"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Robert Baird"
-      person_id: "93731"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Boy (Ballet)"
-      performer: "Roy Ross"
-      person_id: "96621"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "The Girl's Co-Worker"
-      performer: "Ruth Feist"
-      person_id: "97146"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Applicant"
-      performer: "Shellie Filkins"
-      person_id: "99728"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Sales Clerk"
-      performer: "Sid Lawson"
-      person_id: "100032"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ex-G.I."
-      performer: "Steve Allison"
-      person_id: "101465"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ex-G.I."
-      performer: "Tommy Knox"
-      person_id: "105740"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Sales Clerk"
-      performer: "Virginia Davis"
-      person_id: "107848"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ex-G.I."
-      performer: "Ward Garner"
-      person_id: "109434"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Sailor"
-      performer: "William Mende"
-      person_id: "111170"
       billing: null
       start: null
       end: null
@@ -1038,7 +723,6 @@ No pre-Broadway engagement recorded.
 | A G.I.; Boy (Ballet); Ex-G.I.; Marine; Member of Trio; Wally Wilson | Joe Calvan |
 | A G.I.; Ex-G.I.; Man (First Couple); Marine; Partner for the Hostess; Boy (Ballet) | Howard Malone |
 | A G.I.; Ex-G.I.; Marine; Soldier | Tommy Knox |
-| A Man | Lawrence Winters |
 | A Man; Ex-G.I.; Soldier; Truck Driver | Lawrence Winters |
 | A Soldier; Barber; Ex-G.I.; Lucille's Father; Master Sergeant; Mulvey; Representative Snide; Senator's Song Singer; Soldier; The Sailor | Harry Clark |
 | A Soldier; Dover; Ex-G.I.; Partner for the Hostess; Sam; Soldier | Alan Manson |
@@ -1046,16 +730,12 @@ No pre-Broadway engagement recorded.
 | A WAC; Canteen Girl; Girl (Ballet); Woman (First Couple) | Betty Lorraine |
 | A WAC; Canteen Girl; Girl (Ballet); Woman (Second Couple) | Kate Friedlich |
 | A WAC; Canteen Girl; Lottie; Lucille's Mother; The Tenderneck | Evelyn Shaw |
-| A Waitress | Betty Garrett |
 | A Waitress; Customer; Mrs. Josephine Wilson; Mrs. Winthrop; The Grandmother; The Hostess; The Wave | Betty Garrett |
 | A Young Husband; Capt. Baines; Lou; Mr. Charles Wilson; Sales Clerk; Senator Dibble; The Uncle | George S Irving |
 | A Young Wife; Canape Girl; Sales Clerk; The Brother's Wife; The Girl's Co-Worker; The Wac | Betty Gilpatrick |
 | Ackerman; Ex-G.I.; Soldier; Ted (#2) | Ward Garner |
-| Applicant | Doris Parker |
-| Applicant | Alvis Tinnin |
 | Applicant | Henry Lawrence |
 | Applicant | Kevin Smith |
-| Applicant | Shellie Filkins |
 | Applicant; Cigarette Girl; Sales Clerk; The Girl's Co-Worker | Joan Bartels |
 | Applicant; Ex-G.I.; Other Truck Driver; Sailor; Sales Clerk; The Boy's Mate | Alvis Tinnin |
 | Applicant; Ex-G.I.; Other Truck Driver; Sailor; Sales Clerk; The Boy's Mate; The Brother | Robert Baird |
@@ -1073,60 +753,20 @@ No pre-Broadway engagement recorded.
 | Arthur Benson; Dental Officer; Ex-G.I.; Mac; Sailor; Sales Clerk; The Boy's Mate | Sid Lawson |
 | Bill Wilson; Ex-G.I.; Insurance Officer; Marine; Plover; Pop Higgins | Glenn Turnbull |
 | Bill; Corporal; Ex-G.I.; Soldier; Specialty Dancer; The Marine | Bill Callahan |
-| Boy (Ballet) | Alex Dunaeff |
-| Boy (Ballet) | Roy Ross |
-| Canteen Girl | Bettye Durrence |
-| Canteen Girl | Rae MacGregor |
 | Canteen Girl; Girl (Ballet); Member of Trio; Underwear Model | Bettye Durrence |
 | Canteen Girl; Girl (Ballet); Member of Trio; Underwear Model | Patricia Penso |
 | Canteen Girl; Girl (Ballet); Underwear Model | Rae MacGregor |
 | Canteen Girl; Sales Clerk; The Girl's Co-Worker | Virginia Davis |
-| Customer | Betty Lou Holland |
 | Customer; Lucille; Specialty Dancer; The Young Sister | Betty Lou Holland |
-| Ex-G.I. | Steve Allison |
-| Ex-G.I. | Tommy Knox |
-| Ex-G.I. | Ward Garner |
-| Ex-G.I. | Alan Manson |
-| Ex-G.I. | Eugene Tobin |
-| Ex-G.I. | Francis Dometrovich |
 | Ex-G.I.; Representative Gumble; Senator's Song Singer; Soldier; Stover; Paul Revere | George Hall |
 | Ex-G.I.; Sailor | Steve Allison |
 | Ex-G.I.; Soldier; The Boy | Danny Scholl |
 | Ex-G.I.; The Boy's Mate | Francis Dometrovich |
 | Floorwalker; Grover; Mike; Senator Burble; Senator's Song Singer; Sergeant; The Marine | Jules Munshin |
-| Girl (Ballet) | Betty Lorraine |
-| Girl (Ballet) | Kate Friedlich |
-| Insurance Officer | Glenn Turnbull |
-| Lucille's Mother | Evelyn Shaw |
-| Man (Second Couple) | Fred Danieli |
-| Marine | Howard Malone |
-| Marine | Joe Calvan |
-| Marine | Peter Fara |
-| Menu Girl | Marjorie Oldroyd |
-| Other Truck Driver | Edward Silkman |
-| Partner for the Hostess | Chandler Cowles |
-| Performer | Bruce Howard |
-| Performer | Danny Scholl |
-| Performer | Darcy Gardner |
-| Performer | David Nillo |
-| Performer | George Hall |
-| Performer | Jules Munshin |
-| Performer | Kevin Smith |
-| Performer | Maria Karnilova |
-| Performer | Paula Purnell |
-| Performer | Robert Baird |
 | Representative Snide | "i" Harry Clark |
-| Sailor | William Mende |
-| Sales Clerk | Sid Lawson |
-| Sales Clerk | Virginia Davis |
-| Sales Clerk | Joan Bartels |
-| Specialty Dancer | Bill Callahan |
-| The Brother's Wife | Betty Gilpatrick |
 | The Girl | Paula Bane |
 | The Girl (Ballet) | Maria Karnilova |
-| The Girl's Co-Worker | Ruth Feist |
 | The Uncle | George Irving |
-| Underwear Model | Patricia Penso |
 | Unnamed role | Jane Kean |
 
 Roles are alphabetical; the source does not preserve billing order.

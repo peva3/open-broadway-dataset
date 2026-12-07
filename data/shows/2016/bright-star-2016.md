@@ -107,13 +107,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Dr. Norquist"
-      performer: "Michael X Martin"
-      person_id: "79304"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Station Master"
       performer: "Patrick Cummings"
       person_id: "87164"
@@ -131,20 +124,6 @@ people:
     - character: "Performer"
       performer: "Richard Gatta"
       person_id: "92755"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Edna"
-      performer: "Sandra DeNise"
-      person_id: "98473"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Florence"
-      performer: "Sarah Jane Shanks"
-      person_id: "98744"
       billing: null
       start: null
       end: null
@@ -173,13 +152,6 @@ people:
     - character: "Performer"
       performer: "William Michals"
       person_id: "111181"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "William Youmans"
-      person_id: "111739"
       billing: null
       start: null
       end: null
@@ -1464,13 +1436,9 @@ No pre-Broadway engagement recorded.
 | Daddy Cane | Stephen Bogardus |
 | Daddy Murphy | Stephen Lee Anderson |
 | Daryl Ames | Jeff Blumenkrantz |
-| Dr. Norquist | Michael X Martin |
 | Dr. Norquist; Ensemble | Michael X Martin |
-| Edna | Sandra DeNise |
 | Edna; Ensemble | Sandra DeNise |
 | Ensemble | Tony Roach |
-| Ensemble | William Youmans |
-| Florence | Sarah Jane Shanks |
 | Florence; Ensemble | Sarah Jane Shanks |
 | Ivan | Tony Roach |
 | Jimmy Ray Dobbs | Paul Alexander Nolan |

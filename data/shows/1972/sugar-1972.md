@@ -66,13 +66,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Sunbather"
-      performer: "Debra Lyman"
-      person_id: "22736"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Swing Dancer"
       performer: "Denny Martin Finn"
       person_id: "23094"
@@ -87,23 +80,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Knuckles Norton"
-      performer: "Dick Bonelle"
-      person_id: "23442"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Spats's Gang"
       performer: "Don Percassi"
       person_id: "24063"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Sunbather"
-      performer: "Eileen Casey"
-      person_id: "28730"
       billing: null
       start: null
       end: null
@@ -129,13 +108,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Train Conductor"
-      performer: "George Blackwell"
-      person_id: "38387"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Dude"
       performer: "Gerard Brentte"
       person_id: "40026"
@@ -157,37 +129,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Poker Player"
-      performer: "Igors Gavon"
-      person_id: "48113"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Spats's Gang"
       performer: "John Mineo"
       person_id: "58173"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Trombone (Society Syncopaters)"
-      performer: "Kathleen Witmer"
-      person_id: "62568"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "\"Chicago\" Singer"
-      performer: "Ken Ayers"
-      person_id: "63134"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Trumpet (Society Syncopaters)"
-      performer: "Leslie Latham"
-      person_id: "66716"
       billing: null
       start: null
       end: null
@@ -199,30 +143,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Trumpet (Society Syncopaters)"
-      performer: "Marilou Sirinek"
-      person_id: "73807"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Saxophone (Society Syncopaters)"
-      performer: "Mary Zahn"
-      person_id: "76357"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Sunbathers"
       performer: "Nicole Barth"
       person_id: "84768"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Saxophone"
-      performer: "Pamela Blair"
-      person_id: "86612"
       billing: null
       start: null
       end: null
@@ -293,13 +216,6 @@ people:
     - character: "Spats Palazzo"
       performer: "Steve Condos"
       person_id: "101503"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Trombone (Society Syncopaters)"
-      performer: "Terry Cullen"
-      person_id: "103527"
       billing: null
       start: null
       end: null
@@ -1001,7 +917,6 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | "Chicago" Singer | Hal Norman |
-| "Chicago" Singer | Ken Ayers |
 | "Chicago" Singer; Cabdriver; Knuckles's Gang | Ken Ayers |
 | "Chicago" Singer; Knuckles Norton | Dick Bonelle |
 | "Chicago" Singer; Poker Player | Igors Gavon |
@@ -1013,7 +928,6 @@ No pre-Broadway engagement recorded.
 | Dude | Gerard Brentte |
 | Jerry | Robert Morse |
 | Joe | Tony Roberts |
-| Knuckles Norton | Dick Bonelle |
 | Knuckles's Gang | Dale Muchmore |
 | Knuckles's Gang | Alexander Orfaly |
 | Knuckles's Gang | Richard Maxon |
@@ -1021,10 +935,7 @@ No pre-Broadway engagement recorded.
 | Osgood Fielding, Jr. | Cyril Ritchard |
 | Performer | Denny Martin Flinn |
 | Piano | Harriett Conrad |
-| Poker Player | Igors Gavon |
 | Saxophone | Mary Zahn |
-| Saxophone | Pamela Blair |
-| Saxophone (Society Syncopaters) | Mary Zahn |
 | Saxophone (Society Syncopaters) | Sally Neal |
 | Saxophone; Sunbather | Debra Lyman |
 | Saxophone; Sunbather | Pamela Blair |
@@ -1037,8 +948,6 @@ No pre-Broadway engagement recorded.
 | Spats's Gang | Arthur Faria |
 | Spats's Gang | Roger Bigelow |
 | Sugar Kane | Elaine Joyce |
-| Sunbather | Debra Lyman |
-| Sunbather | Eileen Casey |
 | Sunbather | Pamela Sousa |
 | Sunbather | Peggy Lyman |
 | Sunbather | Robin Hoctor |
@@ -1049,15 +958,10 @@ No pre-Broadway engagement recorded.
 | Sweet Sue | Sheila Smith |
 | Swing Dancer | Denny Martin Finn |
 | Swing Dancer | Sandra Brewer |
-| Train Conductor | George Blackwell |
 | Trombone | Terry Cullen |
 | Trombone | Kathleen Witmer |
-| Trombone (Society Syncopaters) | Terry Cullen |
-| Trombone (Society Syncopaters) | Kathleen Witmer |
 | Trumpet | Leslie Latham |
 | Trumpet | Marilou Sirinek |
-| Trumpet (Society Syncopaters) | Leslie Latham |
-| Trumpet (Society Syncopaters) | Marilou Sirinek |
 
 Roles are alphabetical; the source does not preserve billing order.
 

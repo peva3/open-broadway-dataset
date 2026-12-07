@@ -93,13 +93,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Performer"
-      performer: "Jane Kean"
-      person_id: "52638"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Judge Peleg"
       performer: "John Robb"
       person_id: "58440"
@@ -107,30 +100,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Caleb"
-      performer: "Johnny Eager"
-      person_id: "58927"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Kathy Gaynes"
-      person_id: "62719"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Dance Specialists"
       performer: "Kim Gaynes"
       person_id: "63795"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Marion Niles"
-      person_id: "74164"
       billing: null
       start: null
       end: null
@@ -412,7 +384,6 @@ No pre-Broadway engagement recorded.
 | Ann Ellis | Marion Niles |
 | Betty Ellis | Pat McClarney |
 | Betty Ellis | Adelaide Bishop |
-| Caleb | Johnny Eager |
 | Caleb; Roy | Johnny Eager |
 | Captain Matthew Ellis | Billy Lynn |
 | Cornelius B. Van Winkler | Norman Roland |
@@ -429,9 +400,6 @@ No pre-Broadway engagement recorded.
 | Performer | Tom Ladd |
 | Performer | Evelyn Wyckoff |
 | Performer | James Barton |
-| Performer | Jane Kean |
-| Performer | Kathy Gaynes |
-| Performer | Marion Niles |
 | Solo Dancer | Tommy Ladd |
 | Tom Andrews | George Headley |
 

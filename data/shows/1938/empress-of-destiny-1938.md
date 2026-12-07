@@ -107,13 +107,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Bauer"
-      performer: "George Lambert"
-      person_id: "39002"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Peter"
       performer: "Glenn Hunter"
       person_id: "40973"
@@ -215,13 +208,6 @@ people:
     - character: "Orlov"
       performer: "Stiano Braggiotti"
       person_id: "101771"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Shuvalov"
-      performer: "William David"
-      person_id: "110474"
       billing: null
       start: null
       end: null
@@ -383,7 +369,6 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Alexis | Leo McCabe |
-| Bauer | George Lambert |
 | Bauer; Major Domo | George Lambert |
 | Bestushev | A J Herbert |
 | Catherine | Elissa Landi |
@@ -405,7 +390,6 @@ No pre-Broadway engagement recorded.
 | Saltycov | Damian O'Flynn |
 | Second Footman | Manuel Bernard |
 | Segur | Jean Del Val |
-| Shuvalov | William David |
 | Stephan | Fred Smith |
 | Tchoglokov | Con MacSunday |
 | Todorsky | Leo Kennedy |

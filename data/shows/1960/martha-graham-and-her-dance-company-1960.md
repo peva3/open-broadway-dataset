@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Ensemble"
-      performer: "Akiko Kanda"
-      person_id: "1522"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Orestes"
       performer: "Bertram Ross"
       person_id: "10090"
@@ -51,27 +44,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Athena"
-      performer: "Bette Shaler"
-      person_id: "10422"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "One of \"The Furies\""
-      performer: "Carol Payne"
-      person_id: "14795"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Dan Wagoner"
-      person_id: "20765"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "The Messenger of Death"
       performer: "\"ii\" David Wood"
       person_id: "22434"
@@ -79,23 +51,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "One of \"The Furies\""
-      performer: "Ellen Graff"
-      person_id: "29934"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Helen of Troy"
       performer: "Ethel Winter"
       person_id: "32238"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Paris"
-      performer: "Gene McDonald"
-      person_id: "37990"
       billing: null
       start: null
       end: null
@@ -128,20 +86,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble"
-      performer: "Lois Schlossberg"
-      person_id: "68378"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Marnie Thomas"
-      person_id: "74915"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Clytemnestra"
       performer: "Martha Graham"
       person_id: "75091"
@@ -163,23 +107,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble"
-      performer: "Nancy Stevens"
-      person_id: "83597"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Aegisthus"
       performer: "Paul Taylor"
       person_id: "88039"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Appollo"
-      performer: "Richard Kuch"
-      person_id: "92892"
       billing: null
       start: null
       end: null
@@ -486,21 +416,14 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Aegisthus | Paul Taylor |
 | Agamemnon; Ensemble | Dan Wagoner |
-| Appollo | Richard Kuch |
 | Appollo; Ensemble | Richard Kuch |
-| Athena | Bette Shaler |
 | Athena; Ensemble; One of "The Furies" | Bette Shaler |
 | Cassandra | Linda Hodes |
 | Clytemnestra | Martha Graham |
 | Electra | Helen McGehee |
-| Ensemble | Akiko Kanda |
-| Ensemble | Dan Wagoner |
 | Ensemble | James Gardner |
-| Ensemble | Lois Schlossberg |
-| Ensemble | Marnie Thomas |
 | Ensemble | Mary Hinkson |
 | Ensemble | Matt Turney |
-| Ensemble | Nancy Stevens |
 | Ensemble | Robert Powell |
 | Ensemble; One of "The Furies" | Carol Payne |
 | Ensemble; One of "The Furies" | Akiko Kanda |
@@ -511,10 +434,7 @@ No pre-Broadway engagement recorded.
 | Helen of Troy | Ethel Winter |
 | Iphigenia | Yuriko |
 | King Hades; Paris | Gene McDonald |
-| One of "The Furies" | Carol Payne |
-| One of "The Furies" | Ellen Graff |
 | Orestes | Bertram Ross |
-| Paris | Gene McDonald |
 | Soprano | Bethany Beardslee |
 | Tenor | Grant Williams |
 | The Messenger of Death | "ii" David Wood |

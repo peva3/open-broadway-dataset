@@ -30,34 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Performer"
-      performer: "Conrad Janis"
-      person_id: "19498"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Eddie Albert"
-      person_id: "26683"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Nanette Fabray"
-      person_id: "83635"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Stockard Channing"
-      person_id: "101777"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "George Bartlett"
       performer: "Eddie Albert"
       person_id: "26683"
@@ -319,10 +291,6 @@ No pre-Broadway engagement recorded.
 | George Bartlett | Eddie Albert |
 | Jimmy Skouras | Conrad Janis |
 | Joanna Wilkins | Stockard Channing |
-| Performer | Stockard Channing |
-| Performer | Conrad Janis |
-| Performer | Eddie Albert |
-| Performer | Nanette Fabray |
 | Policeman | Dino Narizzano |
 | Roberta Bartlett | Nanette Fabray |
 | Voice of Judge | Alan Manson |

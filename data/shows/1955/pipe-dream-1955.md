@@ -325,13 +325,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Joe; Joe"
-      performer: "Kenneth Harvey"
-      person_id: "63355"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Basha"
       performer: "Sigyn"
       person_id: "pbp-sigyn"
@@ -966,7 +959,6 @@ No pre-Broadway engagement recorded.
 | Hilda | Ruth Kobart |
 | Jim Blaikey | Rufus Smith |
 | Joe | Kenneth Harvey |
-| Joe; Joe | Kenneth Harvey |
 | Johnny Carriagra | Scotty Engel |
 | Kitty | Jenny Workman |
 | Mable | Jackie McElroy |

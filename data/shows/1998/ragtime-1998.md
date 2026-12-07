@@ -58,20 +58,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "2nd Bureaucrat"
-      performer: "Anne Kanengeiser"
-      person_id: "5844"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Brigit"
-      performer: "Anne L Nathan"
-      person_id: "5851"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Sarah"
       performer: "Audra McDonald"
       person_id: "7581"
@@ -89,27 +75,6 @@ people:
     - character: "Coalhouse Walker Jr."
       performer: "Brian Stokes Mitchell"
       person_id: "12956"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Doctor"
-      performer: "Bruce Winant"
-      person_id: "13268"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Colton Green"
-      person_id: "19389"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Grandfather"
-      performer: "Conrad McLaren"
-      person_id: "19503"
       billing: null
       start: null
       end: null
@@ -142,13 +107,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Matthew Henson"
-      performer: "Duane Martin Foster"
-      person_id: "25864"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble"
       performer: "Elisa Heinsohn"
       person_id: "29383"
@@ -156,23 +114,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Trolley Conductor"
-      performer: "Gordon Stanley"
-      person_id: "41355"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble"
       performer: "Jamie Chandler Torns"
       person_id: "52339"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Reporter"
-      performer: "Jeffrey Kuhn"
-      person_id: "54314"
       billing: null
       start: null
       end: null
@@ -187,13 +131,6 @@ people:
     - character: "Ensemble"
       performer: "Joe Langworth"
       person_id: "56375"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Joe Locarro"
-      person_id: "56385"
       billing: null
       start: null
       end: null
@@ -219,30 +156,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Pas de Deux"
-      performer: "Keith LaMelle Thomas"
-      person_id: "62994"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Performer"
       performer: "Kennl Hobson"
       person_id: "63487"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Stanford White"
-      performer: "Kevin Bogue"
-      person_id: "63595"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Policeman"
-      performer: "Larry Daggett"
-      person_id: "64671"
       billing: null
       start: null
       end: null
@@ -303,23 +219,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Judge"
-      performer: "Mike O'Carroll"
-      person_id: "79627"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble"
       performer: "Mimi Quillin"
       person_id: "80189"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Pas de Deux"
-      performer: "Monica L Richards"
-      person_id: "81657"
       billing: null
       start: null
       end: null
@@ -369,13 +271,6 @@ people:
     - character: "Ensemble"
       performer: "Ralph Deaton"
       person_id: "91041"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Reporter"
-      performer: "Rod Campbell"
-      person_id: "95253"
       billing: null
       start: null
       end: null
@@ -653,23 +548,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Little Coalhouse [Alternate]"
-      performer: "Michael Redd"
-      person_id: "79098"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble; Pas de Deux"
       performer: "Monica L Richards"
       person_id: "81657"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Little Coalhouse [Alternate]"
-      performer: "Shane Rogers"
-      person_id: "99478"
       billing: null
       start: null
       end: null
@@ -3117,22 +2998,18 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| 2nd Bureaucrat | Anne Kanengeiser |
 | 2nd Bureaucrat; Ensemble; Kathleen; Welfare Official | Anne Kanengeiser |
 | Admiral Peary; Ensemble; Reporter | Rod Campbell |
 | Baron's Assistant; Brigit; Ensemble | Anne L Nathan |
 | Black Lawyer; Ensemble; Gang Member; Matthew Henson | Duane Martin Foster |
 | Booker T. Washington | Tommy Hollis |
-| Brigit | Anne L Nathan |
 | Charles S. Whitman; Ensemble; Reporter; Trolley Conductor | Gordon Stanley |
 | Clerk; Ensemble; Fireman; Reporter | Jeffrey Kuhn |
 | Coalhouse Walker Jr. | Brian Stokes Mitchell |
 | Conductor; Ensemble | Joe Locarro |
 | Dirty Old Man; Doctor; Ensemble; White Lawyer | Bruce Winant |
-| Doctor | Bruce Winant |
 | Emma Goldman | Judy Kaye |
 | Ensemble | Sondra M Bonitto |
-| Ensemble | Colton Green |
 | Ensemble | Darlene Bel Grayson |
 | Ensemble | Donna Dunmire |
 | Ensemble | Elisa Heinsohn |
@@ -3140,7 +3017,6 @@ No pre-Broadway engagement recorded.
 | Ensemble | Angela Teek |
 | Ensemble | Jamie Chandler Torns |
 | Ensemble | Joe Langworth |
-| Ensemble | Joe Locarro |
 | Ensemble | Leon Williams |
 | Ensemble | Adam Dyer |
 | Ensemble | Mimi Quillin |
@@ -3157,21 +3033,14 @@ No pre-Broadway engagement recorded.
 | Ensemble; Stanford White | Kevin Bogue |
 | Evelyn Nesbit | Lynnette Perry |
 | Father | Mark Jacoby |
-| Grandfather | Conrad McLaren |
 | Grandfather; Foreman | Conrad McLaren |
 | Harry Houdini | Jim Corti |
 | Henry Ford; Policeman; Town Hall Bureaucrat | Larry Daggett |
 | J. P. Morgan; Judge | Mike O'Carroll |
-| Judge | Mike O'Carroll |
 | Little Coalhouse | Michael Redd |
 | Little Coalhouse | Shane Rogers |
-| Little Coalhouse [Alternate] | Michael Redd |
-| Little Coalhouse [Alternate] | Shane Rogers |
-| Matthew Henson | Duane Martin Foster |
 | Mother | Marin Mazzie |
 | Mother's Younger Brother | Steven Sutcliffe |
-| Pas de Deux | Keith LaMelle Thomas |
-| Pas de Deux | Monica L Richards |
 | Performer | Todd Thurston |
 | Performer | Valerie Hawkins |
 | Performer | Dioni Michelle Collins |
@@ -3180,19 +3049,14 @@ No pre-Broadway engagement recorded.
 | Performer | Kennl Hobson |
 | Performer | Mark Cassius |
 | Performer | Mary Sharon Dziedzic |
-| Policeman | Larry Daggett |
-| Reporter | Jeffrey Kuhn |
-| Reporter | Rod Campbell |
 | Sarah | Audra McDonald |
 | Sarah's Friend | Vanessa Townsell Crisp |
 | Sarah's Friend | Vanessa Townsell |
-| Stanford White | Kevin Bogue |
 | Tateh | Peter Friedman |
 | The Little Boy | Alex Strange |
 | The Little Boy | Pierce Cravens |
 | The Little Girl | Lea Michele |
 | The Little Girl | Nicole Dos Santos |
-| Trolley Conductor | Gordon Stanley |
 | Unnamed role | Thomas Toner |
 | Unnamed role | Darlesia Cearcy |
 | Unnamed role | Donna Bullock |

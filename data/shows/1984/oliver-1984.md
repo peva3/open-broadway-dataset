@@ -30,20 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Noah Claypool"
-      performer: "Alan Braunstein"
-      person_id: "1771"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Charlotte Sowerberry"
-      performer: "Andi Henig"
-      person_id: "4510"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Londoner"
       performer: "Barbara Moroz"
       person_id: "8332"
@@ -68,13 +54,6 @@ people:
     - character: "Workhouse Boy / Fagin's Gang"
       performer: "Brian Noodt"
       person_id: "12921"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Oliver Twist"
-      performer: "Cameron Johann"
-      person_id: "14044"
       billing: null
       start: null
       end: null
@@ -142,13 +121,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Londoner"
-      performer: "Frances Cuka"
-      person_id: "34583"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Bill Sikes"
       performer: "Graeme Campbell"
       person_id: "41757"
@@ -191,13 +163,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Dr. Grimwig"
-      performer: "Louis Beachner"
-      person_id: "68994"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Londoner"
       performer: "Marcia Mitzman+Gaven"
       person_id: "72178"
@@ -233,13 +198,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Mr. Bumble"
-      performer: "Michael McCarty"
-      person_id: "78956"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Nancy"
       performer: "Patti LuPone"
       person_id: "87355"
@@ -257,13 +215,6 @@ people:
     - character: "Workhouse Boy/Fagin's Gang"
       performer: "Robert David Cavanaugh"
       person_id: "93962"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Londoner"
-      performer: "Roderick Horn"
-      person_id: "95286"
       billing: null
       start: null
       end: null
@@ -387,30 +338,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Workhouse Boy / Fagin's Gang"
-      performer: "Robert David Cavanaugh"
-      person_id: "93962"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Workhouse Boy / Fagin's Gang"
-      performer: "Samir Chowdhury"
-      person_id: "98264"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Londoner; Mrs. Sowerberry"
       performer: "Frances Cuka"
       person_id: "34583"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Workhouse Boy / Fagin's Gang"
-      performer: "Roshi Handwerger"
-      person_id: "96326"
       billing: null
       start: null
       end: null
@@ -436,37 +366,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Mrs. Bedwin; Mrs. Bumble"
-      performer: "Elizabeth Larner"
-      person_id: "29648"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Bet"
       performer: "Sarah E. Litzsinger"
       person_id: "pbp-sarahelitzsinger"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Workhouse Boy / Fagin's Gang"
-      performer: "Mark Manasseri"
-      person_id: "74717"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Workhouse Boy / Fagin's Gang"
-      performer: "Michael Manasseri"
-      person_id: "78932"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Workhouse Boy / Fagin's Gang"
-      performer: "Kip Marcus"
-      person_id: "63898"
       billing: null
       start: null
       end: null
@@ -481,34 +383,6 @@ people:
     - character: "Londoner"
       performer: "Marcia Mitzman"
       person_id: "pbp-marciamitzman"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Workhouse Boy / Fagin's Gang"
-      performer: "Shawn Morgal"
-      person_id: "99591"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Workhouse Boy / Fagin's Gang"
-      performer: "Roy Nygaard"
-      person_id: "96594"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Workhouse Boy / Fagin's Gang"
-      performer: "Dennis Singletary"
-      person_id: "23082"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Workhouse Boy / Fagin's Gang"
-      performer: "Zachary A Stier"
-      person_id: "112467"
       billing: null
       start: null
       end: null
@@ -1019,9 +893,7 @@ No pre-Broadway engagement recorded.
 | Bill Sikes | Graeme Campbell |
 | Bullseye [Alternate] | Buffy |
 | Bullseye [Alternate] | Vito |
-| Charlotte Sowerberry | Andi Henig |
 | Charlotte Sowerberry; Londoner | Andi Henig |
-| Dr. Grimwig | Louis Beachner |
 | Dr. Grimwig; Londoner | Louis Beachner |
 | Fagin | Stephen Hanan |
 | Fagin | Ron Moody |
@@ -1035,45 +907,29 @@ No pre-Broadway engagement recorded.
 | Londoner | Clark Sayre |
 | Londoner | Diane Armistead |
 | Londoner | Eleanor Glockner |
-| Londoner | Frances Cuka |
 | Londoner | Gregg Edelman |
 | Londoner | Jan Horvath |
 | Londoner | Jane Strauss |
 | Londoner | Marcia Mitzman+Gaven |
 | Londoner | Martin Moran |
 | Londoner | Barbara Moroz |
-| Londoner | Roderick Horn |
 | Londoner | Marcia Mitzman |
 | Londoner; Mr. Bumble | Michael McCarty |
 | Londoner; Mr. Sowerberry | Roderick Horn |
 | Londoner; Mrs. Sowerberry | Frances Cuka |
 | Londoner; Noah Claypool | Alan Braunstein |
 | Mr. Brownlow | Michael Allinson |
-| Mr. Bumble | Michael McCarty |
-| Mrs. Bedwin; Mrs. Bumble | Elizabeth Larner |
 | Mrs. Bumble/Mrs. Bedwin | Elizabeth Larner |
 | Nancy | Patti LuPone |
-| Noah Claypool | Alan Braunstein |
 | Oliver Twist | Braden Danner |
-| Oliver Twist | Cameron Johann |
 | Oliver Twist [Alternate]; Workhouse Boy / Fagin's Gang | Cameron Johann |
 | Performer | Carrie Wilder |
 | Performer | Edward Prostak |
 | Performer | Joe Anthony Wright |
 | The Artful Dodger | David Garlick |
-| Workhouse Boy / Fagin's Gang | Zachary A Stier |
 | Workhouse Boy / Fagin's Gang | Brian Noodt |
-| Workhouse Boy / Fagin's Gang | Dennis Singletary |
-| Workhouse Boy / Fagin's Gang | Kip Marcus |
-| Workhouse Boy / Fagin's Gang | Mark Manasseri |
-| Workhouse Boy / Fagin's Gang | Michael Manasseri |
 | Workhouse Boy / Fagin's Gang | R D Robb |
-| Workhouse Boy / Fagin's Gang | Robert David Cavanaugh |
-| Workhouse Boy / Fagin's Gang | Roshi Handwerger |
-| Workhouse Boy / Fagin's Gang | Roy Nygaard |
 | Workhouse Boy / Fagin's Gang | Ruben Cuevas |
-| Workhouse Boy / Fagin's Gang | Samir Chowdhury |
-| Workhouse Boy / Fagin's Gang | Shawn Morgal |
 | Workhouse Boy / Fagin's Gang | Kipp Marcus |
 | Workhouse Boy/Fagin's Gang | Zachary A Stier |
 | Workhouse Boy/Fagin's Gang | Dennis Singletary |

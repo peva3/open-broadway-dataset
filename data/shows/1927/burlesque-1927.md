@@ -86,13 +86,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "A Fireman"
-      performer: "Jack B Shea"
-      person_id: "50058"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Girl of the Chorus"
       performer: "Jane Brew"
       person_id: "52489"
@@ -194,13 +187,6 @@ people:
     - character: "Girl of the Chorus"
       performer: "Sharon Lloyd"
       person_id: "99535"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Jack"
-      performer: "Wilkie Dodsworth"
-      person_id: "109911"
       billing: null
       start: null
       end: null
@@ -371,7 +357,6 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| A Fireman | Jack B Shea |
 | A Fireman; Scotty | Jack B Shea |
 | A Waiter; Jack | Wilkie Dodsworth |
 | Bonny | Barbara Stanwyck |
@@ -390,7 +375,6 @@ No pre-Broadway engagement recorded.
 | Girl of the Chorus | Sharon Lloyd |
 | Gussie | Pauline Dee |
 | Harvey Howell | Ralph Theodore |
-| Jack | Wilkie Dodsworth |
 | Jerry Evans | Oscar Levant |
 | Jimmy | Paul Porter |
 | Lefty | Charles D Brown |

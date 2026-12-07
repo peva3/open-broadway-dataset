@@ -44,13 +44,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Oliver"
-      performer: "Brad Bradley"
-      person_id: "12560"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble"
       performer: "Cornelius Jones Jr."
       person_id: "19819"
@@ -68,13 +61,6 @@ people:
     - character: "Laurent LeClaire"
       performer: "David New"
       person_id: "22099"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Davis Kirby"
-      person_id: "22466"
       billing: null
       start: null
       end: null
@@ -114,23 +100,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble"
-      performer: "JC Montgomery"
-      person_id: "49877"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Performer"
       performer: "James Hadley"
       person_id: "51606"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "JoAnn M Hunter"
-      person_id: "55798"
       billing: null
       start: null
       end: null
@@ -180,27 +152,6 @@ people:
     - character: "Performer"
       performer: "Pam Bradley"
       person_id: "86591"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Patrick Wetzel"
-      person_id: "87275"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Rachelle Rak"
-      person_id: "90894"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Ted L Levy"
-      person_id: "103234"
       billing: null
       start: null
       end: null
@@ -1084,20 +1035,14 @@ No pre-Broadway engagement recorded.
 | Antoine; Ensemble; Monsignor | Patrick Wetzel |
 | Busker; Ensemble; Papa Jack; Sanctify Sam | Ted L Levy |
 | Camille Raquin | Norbert Leo Butz |
-| Ensemble | Ted L Levy |
 | Ensemble | Timothy J Alex |
 | Ensemble | Cornelius Jones Jr. |
-| Ensemble | Davis Kirby |
 | Ensemble | Dylis Croman |
 | Ensemble | Ellen Harvey |
 | Ensemble | Amy Hall |
 | Ensemble | Amy Heggins |
-| Ensemble | JC Montgomery |
-| Ensemble | JoAnn M Hunter |
 | Ensemble | Kelli Severson |
 | Ensemble | Michael Goddard |
-| Ensemble | Patrick Wetzel |
-| Ensemble | Rachelle Rak |
 | Ensemble; Flim Flam | JC Montgomery |
 | Ensemble; Oliver | Brad Bradley |
 | Ensemble; Sass | Rachelle Rak |
@@ -1108,7 +1053,6 @@ No pre-Broadway engagement recorded.
 | Laurent LeClaire | David New |
 | Madame Raquin | Debra Monk |
 | Officer Michaud | Leo Burmester |
-| Oliver | Brad Bradley |
 | Performer | Emily Hsu |
 | Performer | James Hadley |
 | Performer | Kent Zimmerman |

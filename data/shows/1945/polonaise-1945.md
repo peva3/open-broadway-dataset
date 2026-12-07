@@ -44,27 +44,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Kollontaj"
-      performer: "Andrew Thurston"
-      person_id: "4807"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Female Singer"
-      performer: "Ann Dennis"
-      person_id: "5244"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Male Singer"
-      performer: "Arthur Lincoln"
-      person_id: "7148"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Female Singer"
       performer: "Barbara Barlow"
       person_id: "8123"
@@ -89,13 +68,6 @@ people:
     - character: "Princess Margarita"
       performer: "Candy Jones"
       person_id: "14145"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Female Dancer"
-      performer: "Dorothy Love"
-      person_id: "25243"
       billing: null
       start: null
       end: null
@@ -170,13 +142,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Female Dancer"
-      performer: "Jean Harris"
-      person_id: "53584"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Female Singer"
       performer: "Jeanette Weiss"
       person_id: "53907"
@@ -198,44 +163,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Captain Adams"
-      performer: "John Schmidt"
-      person_id: "58518"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "General Washington"
-      performer: "Josef Draper"
-      person_id: "59342"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Male Singer"
-      performer: "Larry Beck"
-      person_id: "64644"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Priest"
-      performer: "Larry O'Dell"
-      person_id: "64764"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Female Singer"
       performer: "Leigh Hoffman"
       person_id: "65805"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Peniatowski"
-      performer: "Lewis Appleton"
-      person_id: "66988"
       billing: null
       start: null
       end: null
@@ -250,13 +180,6 @@ people:
     - character: "Princess Anna"
       performer: "Martha Emma Watson"
       person_id: "75073"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Blacksmith"
-      performer: "Martin Cooke"
-      person_id: "75235"
       billing: null
       start: null
       end: null
@@ -367,22 +290,8 @@ people:
       end: null
       note: null
     - character: "Female Dancer"
-      performer: "Ruth Riekman"
-      person_id: "97383"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Female Dancer"
       performer: "Ruthanna Mitchell"
       person_id: "97505"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Male Dancer"
-      performer: "Sergei Ismaeloff"
-      person_id: "99299"
       billing: null
       start: null
       end: null
@@ -415,13 +324,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Private Tompkins"
-      performer: "Sidney Lawson"
-      person_id: "100121"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Male Dancer"
       performer: "Tangi Nicelli"
       person_id: "103038"
@@ -439,13 +341,6 @@ people:
     - character: "Male Dancer"
       performer: "Victor Duntiery"
       person_id: "107152"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "The Ballerina"
-      performer: "Virginia Barnes"
-      person_id: "107787"
       billing: null
       start: null
       end: null
@@ -816,32 +711,26 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| Blacksmith | Martin Cooke |
 | Blacksmith; Count Gronski; Male Singer; Private Motherwell | Martin Cooke |
 | Butcher; Male Singer | Larry Beck |
-| Captain Adams | John Schmidt |
 | Captain Adams; Male Singer | John Schmidt |
 | Colonel Hale | Martin Lewis |
 | Count Casimir Zaleski; General Washington | Josef Draper |
 | Count Gronski | Walter F Appler |
 | Countess Ludwika Zaleski | Rose Inghram |
 | Female Dancer | Bettye Durrence |
-| Female Dancer | Dorothy Love |
 | Female Dancer | Dorothy Scott |
 | Female Dancer | Alicia Krug |
 | Female Dancer | Hilda Wagner |
 | Female Dancer | Jane Collenette |
-| Female Dancer | Jean Harris |
 | Female Dancer | May Block |
 | Female Dancer | Pamela Kastner |
-| Female Dancer | Ruth Riekman |
 | Female Dancer | Ruthanna Mitchell |
 | Female Dancer; The Ballerina | Virginia Barnes |
 | Female Dancer; The Ballerina | Dorothy Love |
 | Female Dancer; The Ballerina | Jean Harris |
 | Female Dancer; The Princess | Ruth Riekman |
 | Female Singer | Eileen Ayers |
-| Female Singer | Ann Dennis |
 | Female Singer | Jean Cumming |
 | Female Singer | Jeanette Weiss |
 | Female Singer | Joan Bartels |
@@ -852,9 +741,7 @@ No pre-Broadway engagement recorded.
 | Female Singer; Princess Lydia | Ann Dennis |
 | General Boris Volfoff | Harry Bannister |
 | General Thaddeus Kosciusko | Jan Kiepura |
-| General Washington | Josef Draper |
 | King Stanislaus Augustus | James MacColl |
-| Kollontaj | Andrew Thurston |
 | Kollontaj; Male Singer | Andrew Thurston |
 | Male Dancer | Tangi Nicelli |
 | Male Dancer | Victor Duntiery |
@@ -862,12 +749,9 @@ No pre-Broadway engagement recorded.
 | Male Dancer | Hubert Bland |
 | Male Dancer | Martin Kraft |
 | Male Dancer | Martin Schneider |
-| Male Dancer | Sergei Ismaeloff |
 | Male Dancer | Shaun O'Brien |
 | Male Dancer; The Highwayman | Sergei Ismaeloff |
 | Male Singer | Allen Bindler |
-| Male Singer | Larry Beck |
-| Male Singer | Arthur Lincoln |
 | Male Singer | Michael Vertzilous |
 | Male Singer | Oakley Bailey |
 | Male Singer | Oliver Boersma |
@@ -879,18 +763,14 @@ No pre-Broadway engagement recorded.
 | Male Singer; Private Skinner | Arthur Lincoln |
 | Male Singer; Private Tompkins | Sidney Lawson |
 | Marisha | Marta Eggerth |
-| Peniatowski | Lewis Appleton |
 | Pianist | Sidney Foster |
 | Potocki | "i" Gary Green |
-| Priest | Larry O'Dell |
 | Princess Anna | Martha Emma Watson |
 | Princess Lania | Sherry Shadburne |
 | Princess Lydia | Leta Mauree |
 | Princess Margarita | Candy Jones |
-| Private Tompkins | Sidney Lawson |
 | Sergeant Wacek Zapolski | Rex Weber |
 | Tecla | Tania Riabouchinska |
-| The Ballerina | Virginia Barnes |
 | The Ballerina | Joan Collenette |
 | The Prince | Shawn O'brien |
 | Wladek | Rem Olmsted |

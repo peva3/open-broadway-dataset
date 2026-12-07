@@ -164,13 +164,6 @@ people:
       end: null
       note: null
     - character: "At the Barn Dance"
-      performer: "Molly Berger"
-      person_id: "81520"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "At the Barn Dance"
       performer: "Monty Miller"
       person_id: "81757"
       billing: null
@@ -443,7 +436,6 @@ No pre-Broadway engagement recorded.
 | At the Barn Dance | Lillian Markowitz |
 | At the Barn Dance | Lou Howitt |
 | At the Barn Dance | Mariane Allerhand |
-| At the Barn Dance | Molly Berger |
 | At the Barn Dance | Monty Miller |
 | At the Barn Dance | Murray Faymen |
 | At the Barn Dance | Benjamin Levitas |

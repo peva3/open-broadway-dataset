@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Ensemble/Other Roles"
-      performer: "Ann Needham"
-      person_id: "5373"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Local Boy"
       performer: "Arthur Schoep"
       person_id: "7289"
@@ -61,13 +54,6 @@ people:
     - character: "Local Boy"
       performer: "\"i\" Bob Gay"
       person_id: "11998"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Charles Post"
-      person_id: "16846"
       billing: null
       start: null
       end: null
@@ -149,20 +135,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Janet Hayes"
-      person_id: "52874"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Jere Stevens"
-      person_id: "54698"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Mayor Juniper"
       performer: "Jerry Stiller"
       person_id: "55031"
@@ -205,13 +177,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Lois McCauley"
-      person_id: "68357"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ajax"
       performer: "Marten Sameth"
       person_id: "75037"
@@ -229,13 +194,6 @@ people:
     - character: "Bluey"
       performer: "Murray Gitlin"
       person_id: "83035"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Nelle Fisher"
-      person_id: "84245"
       billing: null
       start: null
       end: null
@@ -275,30 +233,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Santo Anselmo"
-      person_id: "98590"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Sara Bettis"
-      person_id: "98605"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ulysses"
       performer: "Stephen Douglass"
       person_id: "101249"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Tao Strong"
-      person_id: "103070"
       billing: null
       start: null
       end: null
@@ -852,15 +789,6 @@ No pre-Broadway engagement recorded.
 | Captain Mars | Frank Seabolt |
 | Diomede | Robert Flavelle |
 | Doc MacCahan | Gary Gordon |
-| Ensemble/Other Roles | Tao Strong |
-| Ensemble/Other Roles | Charles Post |
-| Ensemble/Other Roles | Janet Hayes |
-| Ensemble/Other Roles | Ann Needham |
-| Ensemble/Other Roles | Jere Stevens |
-| Ensemble/Other Roles | Lois McCauley |
-| Ensemble/Other Roles | Nelle Fisher |
-| Ensemble/Other Roles | Santo Anselmo |
-| Ensemble/Other Roles | Sara Bettis |
 | Hector Charybdis | Jack Whiting |
 | Helen | Kaye Ballard |
 | Homer | Barton Mumaw |

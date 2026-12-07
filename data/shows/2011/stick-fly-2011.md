@@ -44,13 +44,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Flip Levay"
-      performer: "Mekhi Phifer"
-      person_id: "77995"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Kimber"
       performer: "Rosie Benton"
       person_id: "96328"
@@ -89,13 +82,6 @@ people:
     - character: "Flip (Harold) LeVay"
       performer: "Mekhi Phifer"
       person_id: "77995"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Joe LeVay"
-      performer: "Ruben Santiago Hudson"
-      person_id: "96701"
       billing: null
       start: null
       end: null
@@ -596,9 +582,7 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Cheryl | Condola Rashad |
 | Flip (Harold) LeVay | Mekhi Phifer |
-| Flip Levay | Mekhi Phifer |
 | Joe Levay | Ruben Santiago Hudson |
-| Joe LeVay | Ruben Santiago Hudson |
 | Kent "Spoon" Levay | Dulé Hill |
 | Kimber | Rosie Benton |
 | Spoon (Kent) LeVay | Dulé Hill |

@@ -44,13 +44,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Foxwell J. Sly"
-      performer: "George C Scott"
-      person_id: "38473"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Miss Fancy"
       performer: "Gretchen Wyler"
       person_id: "42091"
@@ -173,13 +166,6 @@ people:
     - character: "Unnamed role"
       performer: "George Spelvin"
       person_id: "39424"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "James Gallery"
-      person_id: "51543"
       billing: null
       start: null
       end: null
@@ -615,7 +601,6 @@ No pre-Broadway engagement recorded.
 | Captain Crouch | John Ramsey |
 | Court Clerk | Howland Chamberlin |
 | Crouch's Servant | Guy King |
-| Foxwell J. Sly | George C Scott |
 | Foxwell J. Sly; The Judge | George C Scott |
 | Jethro Crouch | Jack Gilford |
 | Lawyer Craven | "i" John Heffernan |
@@ -630,7 +615,6 @@ No pre-Broadway engagement recorded.
 | Unnamed role | Beth Austin |
 | Unnamed role | Vincent Gardenia |
 | Unnamed role | George Spelvin |
-| Unnamed role | James Gallery |
 | Unnamed role | Robert Preston |
 
 Roles are alphabetical; the source does not preserve billing order.

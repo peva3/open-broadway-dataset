@@ -30,62 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Performer"
-      performer: "Andreas Voutsinas"
-      person_id: "4616"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Brenda Vaccaro"
-      person_id: "12729"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Dolph Sweet"
-      person_id: "23848"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Doris Roberts"
-      person_id: "24745"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Ethel Griffies"
-      person_id: "32048"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Gene Hackman"
-      person_id: "37957"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Jerry Orbach"
-      person_id: "55001"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Zohra Lampert"
-      person_id: "112624"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Norman Carmichael"
       performer: "Patrick Baldauff"
       person_id: "pbp-patrickbaldauff"
@@ -340,14 +284,6 @@ No pre-Broadway engagement recorded.
 | Jane Fenice | Zohra Lampert |
 | Malcolm | Jerry Orbach |
 | Norman Carmichael | Patrick Baldauff |
-| Performer | Zohra Lampert |
-| Performer | Brenda Vaccaro |
-| Performer | Dolph Sweet |
-| Performer | Doris Roberts |
-| Performer | Ethel Griffies |
-| Performer | Gene Hackman |
-| Performer | Andreas Voutsinas |
-| Performer | Jerry Orbach |
 | Reedy Harris | Brenda Vaccaro |
 | Stever Kenny | Dolph Sweet |
 

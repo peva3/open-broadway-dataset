@@ -191,13 +191,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Pat"
-      performer: "Patricia Knight"
-      person_id: "87029"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Girl"
       performer: "Patricia Martin"
       person_id: "87044"
@@ -562,7 +555,6 @@ No pre-Broadway engagement recorded.
 | James McCracken | Rosco Ates |
 | Mildred | Rosie Moran |
 | Mrs. Alice Wytcherly | Mary Sargent |
-| Pat | Patricia Knight |
 | Pat; Girl | Patricia Knight |
 | Val Tuttle, Jr. | Derek Fairman |
 

@@ -59,30 +59,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Maurice"
-      performer: "Charles Durning"
-      person_id: "16205"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Artie"
       performer: "Coley Worth"
       person_id: "19294"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Sailor"
-      performer: "Dom Angelo"
-      person_id: "23850"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Don Crabtree"
-      person_id: "23931"
       billing: null
       start: null
       end: null
@@ -111,13 +90,6 @@ people:
     - character: "John Harmon"
       performer: "Gary Krawford"
       person_id: "37727"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Hal Norman"
-      person_id: "42921"
       billing: null
       start: null
       end: null
@@ -160,13 +132,6 @@ people:
     - character: "Duchess"
       performer: "Madge Cameron"
       person_id: "71403"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Marlena Lustik"
-      person_id: "74873"
       billing: null
       start: null
       end: null
@@ -230,13 +195,6 @@ people:
     - character: "Ensemble"
       performer: "Simon McQueen"
       person_id: "100291"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Theodore Bikel"
-      person_id: "104118"
       billing: null
       start: null
       end: null
@@ -671,7 +629,6 @@ No pre-Broadway engagement recorded.
 | Ensemble | Iva March |
 | Ensemble | Joel Conrad |
 | Ensemble | Kay Cole |
-| Ensemble | Marlena Lustik |
 | Ensemble | Martin Ross |
 | Ensemble | Mervin Crook |
 | Ensemble | Barbara Saatan |
@@ -685,18 +642,13 @@ No pre-Broadway engagement recorded.
 | Havana | Travis Hudson |
 | John Harmon | Gary Krawford |
 | Louise; Ensemble | Marlena Lustik |
-| Maurice | Charles Durning |
 | Monty | Al Nesor |
 | Paul | Don Crabtree |
-| Performer | Theodore Bikel |
-| Performer | Don Crabtree |
-| Performer | Hal Norman |
 | Performer | Jo Anna Lehmann |
 | Performer | Kay Cole |
 | Policeman | Hal Norman |
 | Professor George Ritter | Theodore Bikel |
 | Professor George Ritter | Peter Johl |
-| Sailor | Dom Angelo |
 | Solange | Lilo |
 | Sourball | Robert H Rovin |
 

@@ -107,13 +107,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Unnamed role"
-      performer: "Kate Byron"
-      person_id: "62002"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "James Larrabee"
       performer: "Montague Shaw"
       person_id: "81730"
@@ -340,7 +333,6 @@ No pre-Broadway engagement recorded.
 | Sir Edward Leighton | Byron Russell |
 | Thomas Leary | Herbert Wilson |
 | Thérèse | Kate Byron |
-| Unnamed role | Kate Byron |
 
 Roles are alphabetical; the source does not preserve billing order.
 

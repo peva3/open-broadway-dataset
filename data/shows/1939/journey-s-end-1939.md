@@ -121,13 +121,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Captain Stanhope; Captain Stanhope"
-      performer: "Colin Keith Johnston"
-      person_id: "19324"
-      billing: null
-      start: null
-      end: null
-      note: null
   understudies: []
   swings: []
   standbys: []
@@ -271,7 +264,6 @@ No pre-Broadway engagement recorded.
 | Bert | Houseley Stevens |
 | Captain Hardy | Hugh Rennie |
 | Captain Stanhope | Colin Keith Johnston |
-| Captain Stanhope; Captain Stanhope | Colin Keith Johnston |
 | Colonel | Richard Temple |
 | German Soldier | Everett Ripley |
 | Lieut. Osborne | Reginald Mason |

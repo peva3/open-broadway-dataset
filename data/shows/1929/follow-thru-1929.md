@@ -51,13 +51,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Arlyne White"
-      person_id: "6628"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "\"Mac\" Moore"
       performer: "Arthur Aylesworth"
       person_id: "6830"
@@ -65,23 +58,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Arthur Bryan"
-      person_id: "6880"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Gentleman"
       performer: "Arthur Craig"
       person_id: "6934"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Bodil Lund"
-      person_id: "12362"
       billing: null
       start: null
       end: null
@@ -96,13 +75,6 @@ people:
     - character: "Lady"
       performer: "Christine Ecklund"
       person_id: "17917"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Claire Joyce"
-      person_id: "18364"
       billing: null
       start: null
       end: null
@@ -128,30 +100,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Dorothea Dunn"
-      person_id: "24801"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Olive"
       performer: "Dorothy Christie"
       person_id: "24947"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Dorothy Day"
-      person_id: "24997"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Drucilla Strain"
-      person_id: "25850"
       billing: null
       start: null
       end: null
@@ -178,13 +129,6 @@ people:
       end: null
       note: null
     - character: "Ensemble/Other Roles"
-      performer: "Ethel Lawrence"
-      person_id: "32094"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
       performer: "Firlie Banks"
       person_id: "33785"
       billing: null
@@ -194,41 +138,6 @@ people:
     - character: "Martin Bascomb"
       performer: "Frank Kingdon"
       person_id: "35637"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Fred Kuhnly"
-      person_id: "36506"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Fred Murray"
-      person_id: "36565"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Gordon Merrick"
-      person_id: "41319"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Harry Moore"
-      person_id: "44251"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Herbert Rothwell"
-      person_id: "46707"
       billing: null
       start: null
       end: null
@@ -282,27 +191,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Jane Brown"
-      person_id: "52492"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Jerry White"
-      person_id: "55047"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Jocelyn Lyle"
-      person_id: "56169"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Jerry Downs"
       performer: "John Barker"
       person_id: "56841"
@@ -313,13 +201,6 @@ people:
     - character: "Ensemble/Other Roles"
       performer: "John Hammond"
       person_id: "57648"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "John McCahill"
-      person_id: "58093"
       billing: null
       start: null
       end: null
@@ -380,13 +261,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Maurice Siegel"
-      person_id: "77228"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Lady"
       performer: "Mildred Stevens"
       person_id: "79892"
@@ -408,20 +282,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Mortimer O'Brien"
-      person_id: "81918"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Ned Lynn"
-      person_id: "84050"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Country Club Boy"
       performer: "Oscar Ellinger"
       person_id: "86218"
@@ -436,27 +296,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Paul Mann"
-      person_id: "87809"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Phil Farley"
-      person_id: "89570"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Philip King"
-      person_id: "89760"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Lady"
       performer: "Renee Vilon"
       person_id: "92234"
@@ -467,34 +306,6 @@ people:
     - character: "Gentleman"
       performer: "Richard Neely"
       person_id: "93003"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Richard Renaud"
-      person_id: "93081"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Ruth Kent"
-      person_id: "97253"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Samuel Quinn"
-      person_id: "98403"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Sherry Pelham"
-      person_id: "99830"
       billing: null
       start: null
       end: null
@@ -523,13 +334,6 @@ people:
     - character: "Angie Howard"
       performer: "Zelma O'Neal"
       person_id: "112559"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Zilpha De+Witt"
-      person_id: "112592"
       billing: null
       start: null
       end: null
@@ -1049,38 +853,10 @@ No pre-Broadway engagement recorded.
 | Country Club Boy | Maurice Siegel |
 | Country Club Boy | Oscar Ellinger |
 | Cynthia; Lady | Sherry Pelham |
-| Ensemble/Other Roles | Zilpha De+Witt |
-| Ensemble/Other Roles | Bodil Lund |
-| Ensemble/Other Roles | Claire Joyce |
-| Ensemble/Other Roles | Dorothea Dunn |
-| Ensemble/Other Roles | Dorothy Day |
-| Ensemble/Other Roles | Drucilla Strain |
-| Ensemble/Other Roles | Ethel Lawrence |
 | Ensemble/Other Roles | Firlie Banks |
-| Ensemble/Other Roles | Fred Kuhnly |
-| Ensemble/Other Roles | Fred Murray |
-| Ensemble/Other Roles | Gordon Merrick |
-| Ensemble/Other Roles | Harry Moore |
-| Ensemble/Other Roles | Herbert Rothwell |
 | Ensemble/Other Roles | Irene Warner |
-| Ensemble/Other Roles | Jane Brown |
-| Ensemble/Other Roles | Jerry White |
-| Ensemble/Other Roles | Jocelyn Lyle |
 | Ensemble/Other Roles | John Hammond |
-| Ensemble/Other Roles | John McCahill |
 | Ensemble/Other Roles | Katharine Cornell |
-| Ensemble/Other Roles | Arlyne White |
-| Ensemble/Other Roles | Arthur Bryan |
-| Ensemble/Other Roles | Maurice Siegel |
-| Ensemble/Other Roles | Mortimer O'Brien |
-| Ensemble/Other Roles | Ned Lynn |
-| Ensemble/Other Roles | Paul Mann |
-| Ensemble/Other Roles | Phil Farley |
-| Ensemble/Other Roles | Philip King |
-| Ensemble/Other Roles | Richard Renaud |
-| Ensemble/Other Roles | Ruth Kent |
-| Ensemble/Other Roles | Samuel Quinn |
-| Ensemble/Other Roles | Sherry Pelham |
 | Gentleman | William Sahner |
 | Gentleman | Fred Murray |
 | Gentleman | Gordon Merrick |

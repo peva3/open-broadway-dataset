@@ -86,13 +86,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Crocodile"
-      performer: "Gladys Meyer"
-      person_id: "40834"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Tootles"
       performer: "Glesca Marshall"
       person_id: "41012"
@@ -107,23 +100,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Cecco"
-      performer: "Harold Moulton"
-      person_id: "43381"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Second Twin"
       performer: "Henry Melvin"
       person_id: "46274"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Jukes"
-      performer: "Herbert Shapiro"
-      person_id: "46719"
       billing: null
       start: null
       end: null
@@ -177,13 +156,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Pirate"
-      performer: "Lewis Leverett"
-      person_id: "67038"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Wolf"
       performer: "Margaret Hart"
       person_id: "72452"
@@ -212,30 +184,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "A Tramp"
-      performer: "Robert H Gordon"
-      person_id: "94187"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "A Cabman"
-      performer: "Robert Ross"
-      person_id: "94755"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Gentleman Starkey"
       performer: "Sayre Crawley"
       person_id: "98901"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Redskin"
-      performer: "Ted Fetter"
-      person_id: "103202"
       billing: null
       start: null
       end: null
@@ -511,14 +462,10 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| A Cabman | Robert Ross |
 | A Cabman; Cookson | Robert Ross |
-| A Tramp | Robert H Gordon |
 | A Tramp; Mullins | Robert H Gordon |
 | Blackman; Redskin | Ted Fetter |
-| Cecco | Harold Moulton |
 | Cecco; Ostrich | Harold Moulton |
-| Crocodile | Gladys Meyer |
 | Crocodile; Jukes | Gladys Meyer |
 | Curly | Alfred Corn |
 | First Twin | David Vivian |
@@ -526,7 +473,6 @@ No pre-Broadway engagement recorded.
 | Great Big Little Panther | J Blake Scott |
 | James Hook | Egon Brecher |
 | John Napoleon Darling | Charles McCarthy |
-| Jukes | Herbert Shapiro |
 | Jukes; Redskin | Herbert Shapiro |
 | Liza | Beatrice De Neergaard |
 | Michael Nicolas Darling | Vernon Jones |
@@ -537,9 +483,7 @@ No pre-Broadway engagement recorded.
 | Noodles | Walter Beck |
 | Peter Pan | Eva Le Gallienne |
 | Peter Pan | Eva LeGallienne |
-| Pirate | Lewis Leverett |
 | Pirate; Redskin | Lewis Leverett |
-| Redskin | Ted Fetter |
 | Redskin | Georgiana Brand |
 | Redskin | Paula Miller |
 | Redskin | Anne Dawson |

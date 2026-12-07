@@ -30,83 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Performer"
-      performer: "Al Saxe"
-      person_id: "1671"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Alfred Toigo"
-      person_id: "3067"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Bette Henritze"
-      person_id: "10418"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Claude Dauphin"
-      person_id: "18765"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Eda Heinemann"
-      person_id: "26664"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Franklin Cover"
-      person_id: "36160"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Harry Gresham"
-      person_id: "44005"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "John Call"
-      person_id: "57060"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Nancy Kelly"
-      person_id: "83513"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Paul McGrath"
-      person_id: "87832"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Perry Skaar"
-      person_id: "88950"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Libby"
       performer: "Robin Adair"
       person_id: "pbp-robinadair"
@@ -426,17 +349,6 @@ No pre-Broadway engagement recorded.
 | Mrs. Elder | Eda Heinemann |
 | Mrs. Gensup | Bette Henritze |
 | Myra Brisset | Nancy Kelly |
-| Performer | Bette Henritze |
-| Performer | Al Saxe |
-| Performer | Claude Dauphin |
-| Performer | Eda Heinemann |
-| Performer | Alfred Toigo |
-| Performer | Franklin Cover |
-| Performer | Harry Gresham |
-| Performer | John Call |
-| Performer | Nancy Kelly |
-| Performer | Paul McGrath |
-| Performer | Perry Skaar |
 
 Roles are alphabetical; the source does not preserve billing order.
 

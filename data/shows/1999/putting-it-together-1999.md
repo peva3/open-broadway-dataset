@@ -100,13 +100,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "The Wife [at certain performances]"
-      performer: "Kathie Lee Gifford"
-      person_id: "62429"
-      billing: null
-      start: null
-      end: null
-      note: null
   understudies:
     - character: "The Wife"
       performer: "Rhonda Farer"
@@ -803,7 +796,6 @@ No pre-Broadway engagement recorded.
 | The Wife | Carol Burnett |
 | The Wife | Kathie Lee Gifford |
 | The Wife | Ronnie Farer |
-| The Wife [at certain performances] | Kathie Lee Gifford |
 | The Younger Man | John Barrowman |
 | The Younger Woman | Christina Marie Norrup |
 | The Younger Woman | Ruthie Henshall |

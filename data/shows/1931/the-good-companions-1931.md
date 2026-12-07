@@ -37,30 +37,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Railway Porter"
-      performer: "Basil Hanbury"
-      person_id: "8661"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "The Dulver Family"
       performer: "Boyd Gilmour"
       person_id: "12540"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Joby Jackson"
-      performer: "Ernest Jay"
-      person_id: "31522"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ridvers"
-      performer: "Frank Petley"
-      person_id: "35853"
       billing: null
       start: null
       end: null
@@ -82,20 +61,6 @@ people:
     - character: "Inigo Jollifant"
       performer: "Hugh Sinclair"
       person_id: "47733"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Mrs. Joe"
-      performer: "Isabel Ohmead"
-      person_id: "48931"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Fauntley"
-      performer: "J C Aubrey"
-      person_id: "49294"
       billing: null
       start: null
       end: null
@@ -128,27 +93,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Linoleum Man"
-      performer: "Matthew Boulton"
-      person_id: "76665"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Albert Tuggeridge"
-      performer: "Max Kirby"
-      person_id: "77357"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Lady Partlit"
-      performer: "Mildred Cottell"
-      person_id: "79732"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "The Dulver Family"
       performer: "Minnie Pine"
       person_id: "80321"
@@ -156,30 +100,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Elsie Longstaffe"
-      performer: "Norah Wyn Clare"
-      person_id: "85237"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "The Dulver Family"
       performer: "Philip Tonge"
       person_id: "89862"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Leonard Oakroyd"
-      performer: "Robert Harrigan"
-      person_id: "94215"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Summers"
-      performer: "Roy Emerton"
-      person_id: "96521"
       billing: null
       start: null
       end: null
@@ -194,13 +117,6 @@ people:
     - character: "Susie Dean"
       performer: "Vera Lennox"
       person_id: "106883"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Mr. Tarvin"
-      performer: "Wallace Evennett"
-      person_id: "108822"
       billing: null
       start: null
       end: null
@@ -447,37 +363,25 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | A Waiter | James Jolly |
 | A Waiter; Landlord of the Crown, Gatford | James Jolley |
-| Albert Tuggeridge | Max Kirby |
 | Albert Tuggeridge; Jerry Jerningham | Max Kirby |
 | Effie Longstaffe; Elsie Longstaffe | Norah Wyn Clare |
 | Elizabeth Trant | Valerie Taylor |
-| Elsie Longstaffe | Norah Wyn Clare |
 | Ethel Georgia | Marcella Swanson |
-| Fauntley | J C Aubrey |
 | Fauntley; Mr. Gooch; The Ginger Policeman | J C Aubrey |
 | Inigo Jollifant | Hugh Sinclair |
 | Jess Oakroyd | George Carney |
 | Jimmy Nunn; Mr. Tarvin | Wallace Evennett |
-| Joby Jackson | Ernest Jay |
 | Joby Jackson; Mr. Pitzner | Ernest Jay |
 | Joe Brundit; Summers | Roy Emerton |
-| Lady Partlit | Mildred Cottell |
 | Lady Partlit; Mrs. Oakroyd | Mildred Cottell |
-| Leonard Oakroyd | Robert Harrigan |
 | Leonard Oakroyd; Professor Miro; A Photographer | Robert Harrigan |
-| Linoleum Man | Matthew Boulton |
 | Monte Mortimer | James Baber |
 | Morton Mitcham | Henry Hallatt |
 | Mr. Dulver; Railway Porter | Basil Hanbury |
-| Mr. Tarvin | Wallace Evennett |
-| Mrs. Joe | Isabel Ohmead |
 | Mrs. Joe; Mrs. Tarvin | Isabel Ohmead |
 | Mrs. Mounders | Lillian Brennard Tonge |
-| Railway Porter | Basil Hanbury |
-| Ridvers | Frank Petley |
 | Ridvers; Envelope Man; The Landlord at Tumbleby | Frank Petley |
 | Sam Oglethorpe; A Reporter; Linoleum Man | Matthew Boulton |
-| Summers | Roy Emerton |
 | Susie Dean | Vera Lennox |
 | The Dulver Family | Walter Plinge |
 | The Dulver Family | Boyd Gilmour |

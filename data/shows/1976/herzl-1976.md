@@ -51,30 +51,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Edouard Bacher"
-      performer: "Jack Axelrod"
-      person_id: "50054"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Heinrich Kana"
-      performer: "John Michalski"
-      person_id: "58160"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Julie Herzl"
       performer: "Judith Light"
       person_id: "60713"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Russian General"
-      performer: "Leo Bloom"
-      person_id: "66039"
       billing: null
       start: null
       end: null
@@ -128,13 +107,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Baron Maurice De Hirsch"
-      performer: "Richard Seff+"
-      person_id: "93135"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Theodor Herzl"
       performer: "Robert Murch"
       person_id: "94577"
@@ -149,37 +121,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Rabbi Gudeman"
-      performer: "Roy K Stevens"
-      person_id: "96559"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Martin Buber"
-      performer: "Saylor Cresswell"
-      person_id: "98899"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ibrahim"
-      performer: "Stephan Mark Weyte"
-      person_id: "101109"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Heinrich Kana"
       performer: "Steve Karp"
       person_id: "101532"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Captain Henrauch"
-      performer: "William Kiehl"
-      person_id: "110996"
       billing: null
       start: null
       end: null
@@ -549,33 +493,25 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Arthur Schnitzler; De Hirsch Butler; Russian General; Third Delegate | Leo Bloom |
-| Baron Maurice De Hirsch | Richard Seff+ |
 | Baron Maurice De Hirsch; Pope Pius X | Richard Seff+ |
-| Captain Henrauch | William Kiehl |
 | Captain Henrauch; Kaiser Wilhelm | William Kiehl |
 | Count Paul Nevlinski | Lester Rawlins |
 | David Wolffsohn | Mitchell Jason |
-| Edouard Bacher | Jack Axelrod |
 | Edouard Bacher; First Delegate | Jack Axelrod |
 | Frau Gudeman | Linda Selman |
 | Fraulein Keller | Ellen Tovatt |
 | Heinrich Kana | Steve Karp |
-| Heinrich Kana | John Michalski |
 | Heinrich Kana; The Sultan of Turkey | John Michalski |
 | Herman Bahr; Ibrahim | Stephan Mark Weyte |
-| Ibrahim | Stephan Mark Weyte |
 | Jakob Herzl | Roger De+Koven |
 | Jeanette Herzl | Eunice Anderson |
 | Julie Herzl | Judith Light |
 | Kaiser's Aide; Martin Buber | Saylor Cresswell |
-| Martin Buber | Saylor Cresswell |
 | Menachem Ussishkin | David Tress |
 | Moritz Benedikt | Louis Zorich |
 | Nachum Sokolov | Ralph Byers |
 | Nursemaid | Rebecca Schull |
-| Rabbi Gudeman | Roy K Stevens |
 | Rabbi Gudeman; Second Delegate | Roy K Stevens |
-| Russian General | Leo Bloom |
 | Theodor Herzl | Paul Hecht |
 | Theodor Herzl | Robert Murch |
 

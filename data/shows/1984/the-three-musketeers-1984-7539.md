@@ -93,13 +93,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble"
-      performer: "Faruma Williams"
-      person_id: "33484"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Innkeeper/Selenus/Major Domo"
       performer: "JP Dougherty"
       person_id: "49970"
@@ -234,29 +227,8 @@ people:
       end: null
       note: null
     - character: "Ensemble"
-      performer: "Steve Dunnington"
-      person_id: "101509"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Steve Marder"
-      person_id: "101545"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
       performer: "Steven Blanchard"
       person_id: "101624"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Susan Goodman"
-      person_id: "102096"
       billing: null
       start: null
       end: null
@@ -306,13 +278,6 @@ people:
     - character: "The Cardinal's Guard; Ensemble"
       performer: "Bill Badolato"
       person_id: "11029"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Innkeeper; Major Domo; Selenus"
-      performer: "JP Dougherty"
-      person_id: "49970"
       billing: null
       start: null
       end: null
@@ -926,16 +891,12 @@ No pre-Broadway engagement recorded.
 | Cardinal Richelieu | Ed Dixon |
 | D'Artagnan | Michael Praed |
 | De Beauverais; The Cardinal's Guard; Ensemble | Steve Dunnington |
-| Ensemble | Steve Dunnington |
-| Ensemble | Steve Marder |
 | Ensemble | Steven Blanchard |
-| Ensemble | Susan Goodman |
 | Ensemble | Susan Postel |
 | Ensemble | Terri Garcia |
 | Ensemble | Tina Belis |
 | Ensemble | Wynonna Smith |
 | Ensemble | Elisa Fiorillo |
-| Ensemble | Faruma Williams |
 | Ensemble | Janet Aldrich |
 | Ensemble | Jeff Johnson |
 | Ensemble | Patty Holley |
@@ -943,7 +904,6 @@ No pre-Broadway engagement recorded.
 | Ensemble | Sandra Zigars |
 | Ensemble | Suzan Postel |
 | Innkeeper/Selenus/Major Domo | JP Dougherty |
-| Innkeeper; Major Domo; Selenus | JP Dougherty |
 | King Louis XIII | Roy Brocksmith |
 | Lady Constance Bonacieux | Liz Callaway |
 | Lady; Laundress; Ensemble | Susan Goodman |

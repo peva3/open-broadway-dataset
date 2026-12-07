@@ -58,13 +58,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Custodian"
-      performer: "Douglas Hayle"
-      person_id: "25685"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ward V. Evans"
       performer: "Eduard Franz"
       person_id: "27613"
@@ -152,13 +145,6 @@ people:
     - character: "Walker Leroy Adams"
       performer: "Ray Stewart"
       person_id: "91629"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Stenographer"
-      performer: "Robert Molock"
-      person_id: "94559"
       billing: null
       start: null
       end: null
@@ -542,7 +528,6 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Aaron Stein | Ralph Bell |
 | Curtis Moffat Jr. | Philip Bosco |
-| Custodian | Douglas Hayle |
 | Custodian | Barnett Epstein |
 | Custodian | Patrick Horrigan |
 | Custodian; Stenographer | Douglas Hayle |
@@ -563,7 +548,6 @@ No pre-Broadway engagement recorded.
 | Security Guard | Jean Pierre Stewart |
 | Security Guard | Joseph Schroer |
 | Security Guard | Paul Rudd |
-| Stenographer | Robert Molock |
 | Thomas A. Morgan | Whitfield Connor |
 | Unnamed role | John Beal |
 | Unnamed role | Paul Sparer |

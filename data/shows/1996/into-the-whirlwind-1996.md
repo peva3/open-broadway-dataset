@@ -205,13 +205,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Prison Physician"
-      performer: "Ruslan Kovalevsky"
-      person_id: "96895"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Satrapiuk"
       performer: "Sergei Garmash"
       person_id: "99298"
@@ -303,20 +296,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Prisoner, Watcher, Guard"
-      performer: "Georgyi Bogadist"
-      person_id: "39841"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Prisoner, Watcher, Guard"
-      performer: "Valery Khlevinsky"
-      person_id: "106640"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Prison Physician; Prisoner, Watcher, Guard"
       performer: "Ruslan Kovalevsky"
       person_id: "96895"
@@ -331,23 +310,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Prisoner, Watcher, Guard"
-      performer: "Vladimir Poglazov"
-      person_id: "108272"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Katya Shirokova"
       performer: "Mariya Sitko"
       person_id: "pbp-mariyasitko"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Prisoner, Watcher, Guard"
-      performer: "Vladimir Suvorov"
-      person_id: "108276"
       billing: null
       start: null
       end: null
@@ -607,16 +572,11 @@ No pre-Broadway engagement recorded.
 | Milda | Liliya Tolmacheva |
 | Nina | Tatyana Ryasnyanskaya |
 | Paulina Myasnikova | Paulina Myasnikova |
-| Prison Physician | Ruslan Kovalevsky |
 | Prison Physician; Prisoner, Watcher, Guard | Ruslan Kovalevsky |
 | Prisoner, watcher, guard | Valery Khlevinsky |
-| Prisoner, Watcher, Guard | Valery Khlevinsky |
 | Prisoner, watcher, guard | Vladimir Poglazov |
-| Prisoner, Watcher, Guard | Vladimir Poglazov |
 | Prisoner, watcher, guard | Vladimir Suvorov |
-| Prisoner, Watcher, Guard | Vladimir Suvorov |
 | Prisoner, watcher, guard | Georgyi Bogadist |
-| Prisoner, Watcher, Guard | Georgyi Bogadist |
 | Satrapiuk | Sergei Garmash |
 | Tamara | Elena Kozelkova |
 | Tsarevsky | Mikhail Zhigalov |

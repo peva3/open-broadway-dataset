@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Performer"
-      performer: "Sam Stoneburner"
-      person_id: "98210"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Rich"
       performer: "Alan Castner"
       person_id: "1781"
@@ -227,7 +220,6 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Alice | Tara Tyson |
 | Neil | Sam Stoneburner |
-| Performer | Sam Stoneburner |
 | Rich | Alan Castner |
 | Walter | Donn Whyte |
 

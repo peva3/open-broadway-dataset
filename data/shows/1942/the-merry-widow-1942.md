@@ -66,13 +66,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Head Waiter"
-      performer: "Carl Nelson"
-      person_id: "14347"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Dancer"
       performer: "Dan Denton"
       person_id: "20632"
@@ -181,13 +174,6 @@ people:
     - character: "Dancer"
       performer: "Harriet Adler"
       person_id: "43502"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Singer"
-      performer: "Harriet Borger"
-      person_id: "43512"
       billing: null
       start: null
       end: null
@@ -713,7 +699,6 @@ No pre-Broadway engagement recorded.
 | Dancer | Peter Kite Smith |
 | Dancer | Richard Audre |
 | Dancer | Ruth Mann |
-| Head Waiter | Carl Nelson |
 | Head Waiter; Singer | Carl Nelson |
 | Khadja | Roy Johnston |
 | Madam Khadja; Singer | Harriet Borger |
@@ -726,7 +711,6 @@ No pre-Broadway engagement recorded.
 | Singer | Tonya Cherney |
 | Singer | Emily Marsh |
 | Singer | Gene Stern |
-| Singer | Harriet Borger |
 | Singer | Irene Carroll |
 | Singer | Jean Cumming |
 | Singer | Jimmy Allison |

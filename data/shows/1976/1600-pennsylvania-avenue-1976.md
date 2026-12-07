@@ -38,13 +38,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Delaware"
-      performer: "Alexander Orfaly"
-      person_id: "2683"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Dancing Ensemble"
       performer: "Allyne DeChalus"
       person_id: "3904"
@@ -62,13 +55,6 @@ people:
     - character: "Dancing Ensemble"
       performer: "Bob Heath"
       person_id: "12023"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Singing Ensemble"
-      performer: "Bruce A Hubbard"
-      person_id: "13112"
       billing: null
       start: null
       end: null
@@ -118,13 +104,6 @@ people:
     - character: "Dancing Ensemble"
       performer: "Diana Mirras"
       person_id: "23304"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Judge"
-      performer: "Edwin Steffe"
-      person_id: "28582"
       billing: null
       start: null
       end: null
@@ -185,20 +164,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Scott"
-      performer: "JT Cromwell"
-      person_id: "49996"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Joby"
-      performer: "Janette Moody"
-      person_id: "52970"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Dancing Ensemble"
       performer: "Jo Ann Baldo"
       person_id: "55793"
@@ -209,13 +174,6 @@ people:
     - character: "Dancing Ensemble"
       performer: "Joella Breedlove"
       person_id: "56636"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "North Carolina"
-      performer: "John Witham"
-      person_id: "58852"
       billing: null
       start: null
       end: null
@@ -258,13 +216,6 @@ people:
     - character: "Performer"
       performer: "Leah Randolph"
       person_id: "65510"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Mr. Henry"
-      performer: "Lee Winston"
-      person_id: "65771"
       billing: null
       start: null
       end: null
@@ -325,27 +276,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Pennsylvania (The Thirteen Delegates)"
-      performer: "Ralph Farnworth"
-      person_id: "91056"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Georgia"
-      performer: "Randolph Riscol"
-      person_id: "91334"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Singing Ensemble"
-      performer: "Raymond Bazemore"
-      person_id: "91670"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Glieg (The British)"
       performer: "Raymond Cox"
       person_id: "91690"
@@ -353,30 +283,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Cockburn"
-      performer: "Reid Shelton"
-      person_id: "92080"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Dancing Ensemble"
       performer: "Renee Rose"
       person_id: "92224"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Singing Ensemble"
-      performer: "Richard Chappell"
-      person_id: "92592"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Budgen"
-      performer: "Richard Muenz"
-      person_id: "92996"
       billing: null
       start: null
       end: null
@@ -391,13 +300,6 @@ people:
     - character: "Dancing Ensemble"
       performer: "Thomas J Stanton"
       person_id: "104565"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Rachel"
-      performer: "Urylee Leonardos"
-      person_id: "106476"
       billing: null
       start: null
       end: null
@@ -946,9 +848,7 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Auctioneer; Babcock; Barker; Mr. Henry; Rhode Island; Singing Ensemble | Lee Winston |
 | Broom; Massachusetts; Secretary of the Senate | Howard Ross |
-| Budgen | Richard Muenz |
 | Budgen; Singing Ensemble; South Carolina | Richard Muenz |
-| Cockburn | Reid Shelton |
 | Cockburn; New York; Senator Roscoe Conkling | Reid Shelton |
 | Coley (The Staff) | Carl Hall |
 | Coley; Singing Ensemble | Carl Hall |
@@ -970,41 +870,31 @@ No pre-Broadway engagement recorded.
 | Dancing Ensemble | Michael Lichtefeld |
 | Dancing Ensemble | Mimi B Wallace |
 | Dancing Ensemble | Renee Rose |
-| Delaware | Alexander Orfaly |
 | Delaware; Maitland | Alexander Orfaly |
-| Georgia | Randolph Riscol |
 | Georgia; Royal Visitor; Singing Ensemble | Randolph Riscol |
 | Glieg (The British) | Raymond Cox |
 | Glieg; Maryland; Singing Ensemble | Raymond Cox |
 | Henry; Singing Ensemble | Raymond Bazemore |
 | James Hoban; Judge; Ross; Virginia | Edwin Steffe |
 | Jim; Singing Ensemble | Cornel Richie |
-| Joby | Janette Moody |
 | Joby; Singing Ensemble | Janette Moody |
-| Judge | Edwin Steffe |
 | Little Lud | Guy Costley |
 | Little Lud | Karl M Horton |
 | Lud | Gilbert Price |
 | Lud | J Edwards Adams |
 | Massachusetts (The Thirteen Delegates) | Howard Ross |
-| Mr. Henry | Lee Winston |
 | New Hampshire; Scott; Singing Ensemble | JT Cromwell |
 | New Jersey (The Thirteen Delegates) | Walter Charles |
 | New Jersey; Ordway; Singing Ensemble | Walter Charles |
-| North Carolina | John Witham |
 | North Carolina; Pimms | John Witham |
 | Pennsylvania | Ralph Farnworth |
-| Pennsylvania (The Thirteen Delegates) | Ralph Farnworth |
 | Performer | Leah Randolph |
 | Performer | Martial Roumain |
-| Rachel | Urylee Leonardos |
 | Rachel; Singing Ensemble | Urylee Leonardos |
 | Rev. Bushrod; Singing Ensemble | Bruce A Hubbard |
 | Sally | Louise Heath |
-| Scott | JT Cromwell |
 | Seena | Emily Yancy |
 | Singing Ensemble | Beth Fowler |
-| Singing Ensemble | Bruce A Hubbard |
 | Singing Ensemble | Cornel J Richie |
 | Singing Ensemble | Elaine Bunse |
 | Singing Ensemble | J T Cromwell |
@@ -1012,8 +902,6 @@ No pre-Broadway engagement recorded.
 | Singing Ensemble | Kris Karlowski |
 | Singing Ensemble | Martha Thigpen |
 | Singing Ensemble | Nancy Callman |
-| Singing Ensemble | Raymond Bazemore |
-| Singing Ensemble | Richard Chappell |
 | Singing Ensemble | Sharon Powers |
 | The President | Ken Howard |
 | The President | "i" Ken Howard |

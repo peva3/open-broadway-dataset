@@ -86,13 +86,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Friar John"
-      performer: "David Orrick"
-      person_id: "22116"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Peter"
       performer: "David Vivian"
       person_id: "22383"
@@ -177,13 +170,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "An Old Man"
-      performer: "Joseph Roeder"
-      person_id: "59970"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Juliet"
       performer: "Katharine Cornell"
       person_id: "62156"
@@ -208,13 +194,6 @@ people:
     - character: "Romeo"
       performer: "Maurice Evans"
       person_id: "77141"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Chorus"
-      performer: "Ralph Richardson"
-      person_id: "91161"
       billing: null
       start: null
       end: null
@@ -461,13 +440,11 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Abraham | Grant Gordon |
-| An Old Man | Joseph Roeder |
 | An Old Man; Apothecary | Joseph Roeder |
 | Balthasar | Shelton Earp |
 | Benvolio | Tyrone Power Jr. |
 | Benvolio | Tyrone Power |
 | Capulet | Charles Dalton |
-| Chorus | Ralph Richardson |
 | Ensemble | William Roehrick |
 | Ensemble | William Roerick |
 | Ensemble | Charlotte Fitch |
@@ -485,7 +462,6 @@ No pre-Broadway engagement recorded.
 | Ensemble | Ruth March |
 | Ensemble | Frederick A. Thompson |
 | Escalus | Reynolds Evans |
-| Friar John | David Orrick |
 | Friar John; Sampson | David Orrick |
 | Friar Laurence | Charles Waldron |
 | Gregory | Robert Champlain |

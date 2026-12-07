@@ -58,37 +58,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Russian Captain"
-      performer: "Fred Peters"
-      person_id: "36593"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Deckhand"
-      performer: "Harold Murray"
-      person_id: "43383"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Wardheeler"
-      performer: "Jack Voeth"
-      person_id: "50721"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "French Dandy"
       performer: "Jack Whitney"
       person_id: "50750"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Joy Hodges"
-      person_id: "60450"
       billing: null
       start: null
       end: null
@@ -107,13 +79,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "First Reporter"
-      performer: "Robert Strauss"
-      person_id: "94857"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Copygirl"
       performer: "Suzie Baker"
       person_id: "102409"
@@ -124,20 +89,6 @@ people:
     - character: "Reporter"
       performer: "The Debonairs"
       person_id: "103731"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Victor Moore"
-      person_id: "107209"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Pulitzer"
-      performer: "Walter Armin"
-      person_id: "108917"
       billing: null
       start: null
       end: null
@@ -712,10 +663,8 @@ No pre-Broadway engagement recorded.
 | Dancing Girl | Nathalie Kelepovska |
 | Dancing Girl | Ronan York |
 | Dancing Girl | Sandra Scott |
-| Deckhand | Harold Murray |
 | Deckhand; Official | Harold Murray |
 | Ferry Captain; Russian Captain; Santos Dumont | Fred Peters |
-| First Reporter | Robert Strauss |
 | First Reporter; First Sheik | Robert Strauss |
 | Frank Jordan | William Gaxton |
 | French Dandy | Jack Whitney |
@@ -727,16 +676,11 @@ No pre-Broadway engagement recorded.
 | Murphy | Artells Dickson |
 | Nellie Bly | Joy Hodges |
 | Newsboy | William O'Shay |
-| Performer | Victor Moore |
-| Performer | Joy Hodges |
 | Phineas T. Fogarty | Victor Moore |
-| Pulitzer | Walter Armin |
 | Reporter | The Debonairs |
-| Russian Captain | Fred Peters |
 | Second Reporter | Larry Stuart |
 | Second Reporter; Steward; Third Sheik | Larry Laurence |
 | Third Reporter | Eddy Di Genova |
-| Wardheeler | Jack Voeth |
 
 Roles are alphabetical; the source does not preserve billing order.
 

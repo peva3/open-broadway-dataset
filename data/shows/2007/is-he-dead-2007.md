@@ -44,13 +44,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Charlie"
-      performer: "David Pittu"
-      person_id: "22143"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Marie Leroux"
       performer: "Jenn Gambatese"
       person_id: "54410"
@@ -86,20 +79,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Agamemnon Buckner"
-      performer: "Michael McGrath"
-      person_id: "78970"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Widow Daisy Tillou"
-      performer: "Norbert Leo Butz"
-      person_id: "85246"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Madame Bathilde"
       performer: "Patricia Conolly"
       person_id: "86953"
@@ -117,13 +96,6 @@ people:
     - character: "Agamemnon Buckner"
       performer: "Sheffield Chastain"
       person_id: "99611"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Hans von Bismarck"
-      performer: "Tom Alan Robbins"
-      person_id: "105274"
       billing: null
       start: null
       end: null
@@ -721,14 +693,11 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| Agamemnon Buckner | Michael McGrath |
 | Agamemnon Buckner | Sheffield Chastain |
 | Agamemnon Buckner ("Chicago") | Michael McGrath |
 | Basil Thorpe; Charlie; Claude Rivière; The King of France | David Pittu |
 | Bastien André | Byron Jennings |
 | Cecile Leroux | Bridget Regan |
-| Charlie | David Pittu |
-| Hans von Bismarck | Tom Alan Robbins |
 | Hans von Bismarck ("Dutchy") | Tom Alan Robbins |
 | Jean-François Millet; Widow Daisy Tillou | Norbert Leo Butz |
 | Madame Bathilde | Patricia Conolly |
@@ -739,7 +708,6 @@ No pre-Broadway engagement recorded.
 | Papa Leroux | Wilbur Edwin Henry |
 | Papa Leroux | John McMartin |
 | Phelim O'Shaughnessy | Jeremy Bobb |
-| Widow Daisy Tillou | Norbert Leo Butz |
 
 Roles are alphabetical; the source does not preserve billing order.
 

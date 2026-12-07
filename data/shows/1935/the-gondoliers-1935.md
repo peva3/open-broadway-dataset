@@ -66,30 +66,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Vittoria"
-      performer: "Edith Gibson"
-      person_id: "27073"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Chorus"
-      performer: "Eleanor Gilmore"
-      person_id: "29053"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Chorus"
       performer: "Elfrida Andabel"
       person_id: "29289"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Fiametta"
-      performer: "Frances Baviello"
-      person_id: "34543"
       billing: null
       start: null
       end: null
@@ -118,13 +97,6 @@ people:
     - character: "Chorus"
       performer: "George Ebert"
       person_id: "38662"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Antonio"
-      performer: "George Rogers"
-      person_id: "39323"
       billing: null
       start: null
       end: null
@@ -188,13 +160,6 @@ people:
     - character: "Chorus"
       performer: "Joan Boekholtz"
       person_id: "55836"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Giorgio"
-      performer: "John Cosby"
-      person_id: "57172"
       billing: null
       start: null
       end: null
@@ -311,13 +276,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Annibale"
-      performer: "Solon West"
-      person_id: "100503"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Chorus"
       performer: "Vera Muller"
       person_id: "106909"
@@ -349,13 +307,6 @@ people:
     - character: "Don Alhambra Del Bolero"
       performer: "William Danforth"
       person_id: "110467"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Chorus"
-      performer: "William Venturo"
-      person_id: "111640"
       billing: null
       start: null
       end: null
@@ -603,16 +554,12 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| Annibale | Solon West |
 | Annibale; Chorus | Solon West |
-| Antonio | George Rogers |
 | Antonio; Chorus | George Rogers |
 | Casilda | Margaret Daum |
 | Chorus | Siegfried Langer |
 | Chorus | Vera Muller |
-| Chorus | William Venturo |
 | Chorus | Don Becker |
-| Chorus | Eleanor Gilmore |
 | Chorus | Alfred Drake |
 | Chorus | Elfrida Andabel |
 | Chorus | Francis Clarke |
@@ -642,11 +589,9 @@ No pre-Broadway engagement recorded.
 | Chorus | Adele Drury |
 | Chorus | Serg Ury |
 | Don Alhambra Del Bolero | William Danforth |
-| Fiametta | Frances Baviello |
 | Fiametta; Chorus | Frances Baviello |
 | Francesco; Chorus | William Venturo |
 | Gianetta | Vivian Hart |
-| Giorgio | John Cosby |
 | Giorgio; Chorus | John Cosby |
 | Giulia; Chorus | Eleanor Gilmore |
 | Giuseppe Palmieri | Bertram Peacock |
@@ -656,7 +601,6 @@ No pre-Broadway engagement recorded.
 | Tessa | Peggy Strickland |
 | The Duchess of Plaza-Toro | Vera Ross |
 | The Duke of Plaza-Toro | Frank Moulan |
-| Vittoria | Edith Gibson |
 | Vittoria; Chorus | Edith Gibson |
 
 Roles are alphabetical; the source does not preserve billing order.

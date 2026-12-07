@@ -72,23 +72,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Performer"
-      performer: "David Lipman"
-      person_id: "21996"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Herb Lee"
       performer: "Ethan Phillips"
       person_id: "31919"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Evan Pappas"
-      person_id: "32722"
       billing: null
       start: null
       end: null
@@ -115,13 +101,6 @@ people:
       end: null
       note: null
     - character: "Ensemble"
-      performer: "Katie Finneran"
-      person_id: "62755"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
       performer: "Kevin Chamberlin"
       person_id: "63612"
       billing: null
@@ -131,13 +110,6 @@ people:
     - character: "Belle Steinberg Carroca"
       performer: "Lainie Kazan"
       person_id: "64515"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Lannyl Stephens"
-      person_id: "64604"
       billing: null
       start: null
       end: null
@@ -152,13 +124,6 @@ people:
     - character: "Ensemble"
       performer: "Maria Calabrese"
       person_id: "73060"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Mary Stout"
-      person_id: "76275"
       billing: null
       start: null
       end: null
@@ -219,13 +184,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Performer"
-      performer: "Thomas Ikeda"
-      person_id: "104544"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble"
       performer: "Thomas Titone"
       person_id: "104774"
@@ -236,13 +194,6 @@ people:
     - character: "Alan Swann"
       performer: "Tim Curry"
       person_id: "104936"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Tom Mardirosian"
-      person_id: "105500"
       billing: null
       start: null
       end: null
@@ -1153,7 +1104,6 @@ No pre-Broadway engagement recorded.
 | Ensemble | Colleen Dunn |
 | Ensemble | James Gerth |
 | Ensemble | Jay Poindexter |
-| Ensemble | Katie Finneran |
 | Ensemble | Kevin Chamberlin |
 | Ensemble | Leslie Bell |
 | Ensemble | Maria Calabrese |
@@ -1166,13 +1116,7 @@ No pre-Broadway engagement recorded.
 | K. C. Downing | Lannyl Stephens |
 | King Kaiser | Tom Mardirosian |
 | Leo Silver | Paul Stolarsky |
-| Performer | Thomas Ikeda |
-| Performer | Tom Mardirosian |
-| Performer | David Lipman |
-| Performer | Evan Pappas |
 | Performer | Amiee Turner |
-| Performer | Lannyl Stephens |
-| Performer | Mary Stout |
 | Performer | Robert Ashford |
 | Rookie Carroca | Thomas Ikeda |
 | Sy Benson | Josh Mostel |

@@ -37,34 +37,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Goat"
-      performer: "Claude Albert Saucier"
-      person_id: "18813"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Seven of Clubs"
-      performer: "Cliff Rakerd"
-      person_id: "19044"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "White Rabbit"
-      performer: "Curt Dawson"
-      person_id: "20106"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Old Frog"
-      performer: "Edward Hibbert"
-      person_id: "27970"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Duchess"
       performer: "Edward Zang"
       person_id: "28406"
@@ -79,23 +51,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ace of Hearts"
-      performer: "Geddeth Smith"
-      person_id: "37868"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Two of Spades"
       performer: "Geoff Garland"
       person_id: "38168"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Mock Turtle"
-      performer: "James Valentine"
-      person_id: "52240"
       billing: null
       start: null
       end: null
@@ -114,30 +72,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Lory"
-      performer: "John Miglietta"
-      person_id: "58162"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Tweedledee"
-      performer: "John Remme"
-      person_id: "58426"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Knave of Hearts"
       performer: "John Seidman"
       person_id: "58529"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "March Hare"
-      performer: "Josh Clark"
-      person_id: "60295"
       billing: null
       start: null
       end: null
@@ -170,65 +107,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Four of Hearts"
-      performer: "Mary Stuart Masterson"
-      person_id: "76279"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Singer"
-      performer: "Nancy Killmer"
-      person_id: "83515"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Duck"
-      performer: "Nicholas Martin"
-      person_id: "84592"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Eaglet"
-      performer: "Rebecca Armen"
-      person_id: "91852"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Cook"
-      performer: "Richard Sterne"
-      person_id: "93169"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "King of Hearts"
-      performer: "Richard Woods"
-      person_id: "93271"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Five of Spades"
-      performer: "Robert Ott Boyle"
-      person_id: "94625"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Three of Clubs"
       performer: "Skip Harris"
       person_id: "100382"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Seven of Spades"
-      performer: "Steve Massa"
-      person_id: "101551"
       billing: null
       start: null
       end: null
@@ -355,13 +236,6 @@ people:
     - character: "Dodo; Mock Turtle"
       performer: "James Valentine"
       person_id: "52240"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "White Queen [Alternate]"
-      performer: "Joan White"
-      person_id: "56062"
       billing: null
       start: null
       end: null
@@ -878,55 +752,37 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| Ace of Hearts | Geddeth Smith |
 | Ace of Hearts; Fish Footman; Man in White Paper; Voice of Cheshire Cat | Geddeth Smith |
 | Alice | Kate Burton |
 | Back of Horse; Seven of Clubs | Cliff Rakerd |
 | Caterpillar; Sheep; Ten of Hearts | John Heffernan |
-| Cook | Richard Sterne |
 | Cook; Nine of Hearts | Richard Sterne |
 | Dodo; Mock Turtle | James Valentine |
 | Dormouse; Duck; Train Guard | Nicholas Martin |
 | Duchess | Edward Zang |
-| Duck | Nicholas Martin |
-| Eaglet | Rebecca Armen |
 | Eaglet; Two of Hearts | Rebecca Armen |
 | Eight of Hearts; Singer | Nancy Killmer |
 | Five of Hearts; Frog Footman; Goat | Claude Albert Saucier |
-| Five of Spades | Robert Ott Boyle |
 | Five of Spades; Tweedledum | Robert Ott Boyle |
-| Four of Hearts | Mary Stuart Masterson |
 | Four of Hearts; Small White Rabbit | Mary Stuart Masterson |
 | Front of Horse; March Hare | Josh Clark |
-| Goat | Claude Albert Saucier |
 | Gryphon; Old Frog | Edward Hibbert |
-| King of Hearts | Richard Woods |
 | King of Hearts; Voice of Humpty Dumpty | Richard Woods |
 | Knave of Hearts | John Seidman |
-| Lory | John Miglietta |
 | Lory; Seven of Hearts | John Miglietta |
 | Mad Hatter | MacIntyre Dixon |
-| March Hare | Josh Clark |
-| Mock Turtle | James Valentine |
 | Mouse; Three of Hearts; Tweedledee | John Remme |
-| Old Frog | Edward Hibbert |
 | Queen of Hearts | Brian Reddy |
 | Red Queen | Mary Louise Wilson |
-| Seven of Clubs | Cliff Rakerd |
-| Seven of Spades | Steve Massa |
 | Seven of Spades; Voice of Leg of Mutton | Steve Massa |
 | Sheep | "i" John Heffernan |
-| Singer | Nancy Killmer |
 | Six of Hearts | Marti Morris |
 | Three of Clubs | Skip Harris |
-| Tweedledee | John Remme |
 | Two of Spades | Geoff Garland |
 | White Knight; White Rabbit | Curt Dawson |
 | White Queen | Eva Le Gallienne |
 | White Queen | Eva LeGallienne |
 | White Queen | Joan White |
-| White Queen [Alternate] | Joan White |
-| White Rabbit | Curt Dawson |
 
 Roles are alphabetical; the source does not preserve billing order.
 

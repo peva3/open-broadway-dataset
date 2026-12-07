@@ -31,29 +31,8 @@ venues:
 people:
   cast:
     - character: "Performer"
-      performer: "Edward Woodward"
-      person_id: "28398"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "George Segal"
-      person_id: "39386"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
       performer: "Iva Withers"
       person_id: "49087"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Tammy Grimes"
-      person_id: "103021"
       billing: null
       start: null
       end: null
@@ -283,9 +262,6 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Cyrenne | Tammy Grimes |
 | Percy | Edward Woodward |
-| Performer | Tammy Grimes |
-| Performer | Edward Woodward |
-| Performer | George Segal |
 | Performer | Iva Withers |
 | Ricard | George Segal |
 

@@ -30,30 +30,9 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Cigarette Girl"
-      performer: "Adina Porter"
-      person_id: "1094"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Peggy"
       performer: "Amy Ryan"
       person_id: "4427"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "First Salesgirl"
-      performer: "Ann Talman"
-      person_id: "5440"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Mrs. Wagstaff"
-      performer: "Barbara Marineau"
-      person_id: "8309"
       billing: null
       start: null
       end: null
@@ -65,23 +44,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Pedicurist"
-      performer: "Cheryl Stern"
-      person_id: "17515"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Mary"
       performer: "Cynthia Nixon"
       person_id: "20224"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Exercise Instructress"
-      performer: "Gayton Scott"
-      person_id: "37860"
       billing: null
       start: null
       end: null
@@ -114,13 +79,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "First Girl"
-      performer: "Jennifer Butt"
-      person_id: "54506"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Edith"
       performer: "Jennifer Coolidge"
       person_id: "54510"
@@ -131,13 +89,6 @@ people:
     - character: "Crystal Allen"
       performer: "Jennifer Tilly"
       person_id: "54611"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Mudmask"
-      performer: "Julie Halston"
-      person_id: "61182"
       billing: null
       start: null
       end: null
@@ -201,13 +152,6 @@ people:
     - character: "Countess de Lage"
       performer: "Rue McClanahan"
       person_id: "96838"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Second Saleswoman"
-      performer: "Susan Bruce"
-      person_id: "102045"
       billing: null
       start: null
       end: null
@@ -869,17 +813,13 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | A Fitter; First Girl; Olga | Jennifer Butt |
 | A Nurse; Cigarette Girl; Euphie; Miss Myrtle | Adina Porter |
-| Cigarette Girl | Adina Porter |
 | Countess de Lage | Rue McClanahan |
 | Crystal Allen | Jennifer Tilly |
 | Debutante; Helene; Princess Tamara; Second Hairdresser | Roxanna Hope Radja |
 | Dowager; Mrs. Wagstaff; Second Salesgirl | Barbara Marineau |
 | Edith | Jennifer Coolidge |
-| Exercise Instructress | Gayton Scott |
 | Exercise Instructress; First Hairdresser; Second Girl | Gayton Scott |
-| First Girl | Jennifer Butt |
 | First Model | Jen Davis |
-| First Salesgirl | Ann Talman |
 | First Salesgirl; Girl in Distress; Miss Trimmerback | Ann Talman |
 | First Saleswoman; First Woman; Lucy; Mudmask | Julie Halston |
 | Helene | Roxanna Hope |
@@ -894,13 +834,9 @@ No pre-Broadway engagement recorded.
 | Miss Shapiro; Pedicurist; Sadie | Cheryl Stern |
 | Miss Watts; Second Saleswoman; Second Woman | Susan Bruce |
 | Mrs. Morehead | Mary Louise Wilson |
-| Mrs. Wagstaff | Barbara Marineau |
-| Mudmask | Julie Halston |
 | Nancy Blake | Lisa Emery |
-| Pedicurist | Cheryl Stern |
 | Peggy | Amy Ryan |
 | Second Model | Kelly Mares |
-| Second Saleswoman | Susan Bruce |
 | Sylvia | Kristen Johnston |
 
 Roles are alphabetical; the source does not preserve billing order.

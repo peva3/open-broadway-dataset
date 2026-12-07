@@ -31,36 +31,8 @@ venues:
 people:
   cast:
     - character: "Performer"
-      performer: "Felice Orlandi"
-      person_id: "33578"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
       performer: "\"ii\" Jennifer West"
       person_id: "54625"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Leon B Stevens"
-      person_id: "66168"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Margery Maude"
-      person_id: "72782"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "William Cottrell"
-      person_id: "110431"
       billing: null
       start: null
       end: null
@@ -431,11 +403,7 @@ No pre-Broadway engagement recorded.
 | Old Man; Servant | Rene Enriquez |
 | Old Woman | Mary Bell |
 | Paulita | Jennifer West |
-| Performer | William Cottrell |
-| Performer | Felice Orlandi |
 | Performer | "ii" Jennifer West |
-| Performer | Leon B Stevens |
-| Performer | Margery Maude |
 | Portero | Louis Guss |
 | Servant | John Sarno |
 | Social Secretary | Patricia Jenkins |

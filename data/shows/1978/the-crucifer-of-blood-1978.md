@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Mohammed Singh"
-      performer: "Andrew Davis"
-      person_id: "4685"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Jonathan Small"
       performer: "Christopher Curry"
       person_id: "18050"
@@ -54,13 +47,6 @@ people:
     - character: "Major Alistair Ross"
       performer: "Dwight Schultz"
       person_id: "25985"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Inspector Lestrade"
-      performer: "Edward Zang"
-      person_id: "28406"
       billing: null
       start: null
       end: null
@@ -138,13 +124,6 @@ people:
     - character: "Tonga"
       performer: "Tobee Roberts"
       person_id: "105179"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Wali Dad"
-      performer: "Tuck Milligan"
-      person_id: "106291"
       billing: null
       start: null
       end: null
@@ -611,20 +590,17 @@ No pre-Broadway engagement recorded.
 | Durga Dass; Inspector Lestrade | Edward Zang |
 | Fung Tching | Melvin Lum |
 | Hopkins | Martin LaPlatney |
-| Inspector Lestrade | Edward Zang |
 | Irene St. Claire | Cynthia Carle |
 | Irene St. Claire | Glenn Close |
 | John Watson, M.D. | Timothy Landfield |
 | Jonathan Small | Christopher Curry |
 | Major Alistair Ross | Dwight Schultz |
-| Mohammed Singh | Andrew Davis |
 | Mohammed Singh | Mark Hoyt |
 | Mohammed Singh; Mordecai Smith | Andrew Davis |
 | Sherlock Holmes | Jeffrey Jones |
 | Sherlock Holmes | Paxton Whitehead |
 | Tonga | Tobee Roberts |
 | Tonga | Roumel Reaux |
-| Wali Dad | Tuck Milligan |
 
 Roles are alphabetical; the source does not preserve billing order.
 

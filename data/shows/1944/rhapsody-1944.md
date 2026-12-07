@@ -219,13 +219,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Greta"
-      performer: "Mildred Jocelyn"
-      person_id: "79788"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Demi-Tasse"
       performer: "Johnson"
       person_id: "82317"
@@ -271,13 +264,6 @@ people:
     - character: "Captain of the Palace Guard"
       performer: "Randolph Symonette"
       person_id: "91341"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Rhapsody Double Quintett"
-      performer: "Robert Kirland"
-      person_id: "94352"
       billing: null
       start: null
       end: null
@@ -593,7 +579,6 @@ No pre-Broadway engagement recorded.
 | Emperor Francis I | George Young |
 | Empress Maria Theresa | Annamary Dickey |
 | Frau Tina Hugenhaugen | Bertha Belmore |
-| Greta | Mildred Jocelyn |
 | Greta; Maywine Octette | Mildred Jocelyn |
 | Ilse Bonen | Patricia Bowman |
 | Ivan | George Zoritch |
@@ -610,7 +595,6 @@ No pre-Broadway engagement recorded.
 | Rhapsody Double Quintett | Bette Van |
 | Rhapsody Double Quintett | Betty Baker |
 | Rhapsody Double Quintett | Ella Mayer |
-| Rhapsody Double Quintett | Robert Kirland |
 | Rhapsody Double Quintett; Jailer | Robert Kirland |
 | Rickshaw Man | Nicolas Beriozoff |
 | Sonya | Alexandra Denisova |

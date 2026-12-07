@@ -37,13 +37,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Captain"
-      performer: "Alfred Paschall"
-      person_id: "3027"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ghost"
       performer: "Augustin Duncan"
       person_id: "7713"
@@ -107,13 +100,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble"
-      performer: "Frederic Carney"
-      person_id: "36784"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Polonius"
       performer: "George Graham"
       person_id: "38803"
@@ -121,23 +107,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Gentleman"
-      performer: "George Keane"
-      person_id: "38956"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Claudius"
       performer: "Henry Edwards"
       person_id: "46107"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Reynaldo"
-      performer: "Henry Jones"
-      person_id: "46209"
       billing: null
       start: null
       end: null
@@ -191,13 +163,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Player King"
-      performer: "Rhys Williams"
-      person_id: "92400"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble"
       performer: "Richard Janaver"
       person_id: "92853"
@@ -236,34 +201,6 @@ people:
     - character: "Ensemble"
       performer: "William Prince"
       person_id: "111336"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Hamlet; Hamlet"
-      performer: "Maurice Evans"
-      person_id: "77141"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Gertrude; Gertrude"
-      performer: "Mady Christians"
-      person_id: "71499"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Claudius; Claudius"
-      performer: "Henry Edwards"
-      person_id: "46107"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ophelia; Ophelia"
-      performer: "Katherine Locke"
-      person_id: "62321"
       billing: null
       start: null
       end: null
@@ -558,17 +495,14 @@ No pre-Broadway engagement recorded.
 | Ambassador; Guildenstern | Emmett Rogers |
 | Bernardo | Wesley Addy |
 | Bernardo; Ensemble; Player; Sailor | John McQuade |
-| Captain | Alfred Paschall |
 | Captain; Ensemble; Sailor | Alfred Paschall |
 | Claudius | Henry Edwards |
-| Claudius; Claudius | Henry Edwards |
 | Cornelius; Ensemble | Frederic Carney |
 | Ensemble | William Prince |
 | Ensemble | Carmen Mathews |
 | Ensemble | Charles Bowden |
 | Ensemble | Constance Friend |
 | Ensemble | Alexander Nicol |
-| Ensemble | Frederic Carney |
 | Ensemble | Irene Tedrow |
 | Ensemble | Jessie Dimond |
 | Ensemble | June Brown |
@@ -580,27 +514,21 @@ No pre-Broadway engagement recorded.
 | First Gravedigger; Player King | Rhys Williams |
 | Fortinbras; Ghost | John Barclay |
 | Francisco; Rosencrantz | Lauren Gilbert |
-| Gentleman | George Keane |
 | Gertrude | Mady Christians |
-| Gertrude; Gertrude | Mady Christians |
 | Ghost | Augustin Duncan |
 | Gravedigger | Whitford Kane |
 | Guildenstern | Everett Ripley |
 | Hamlet | Maurice Evans |
-| Hamlet; Hamlet | Maurice Evans |
 | Horatio | Donald Randolph |
 | Laertes | Sydney Smith |
 | Marcellus | Donald Cameron |
 | Ophelia | Katherine Locke |
-| Ophelia; Ophelia | Katherine Locke |
 | Osric | Maury Tuckerman |
 | Page; Player Queen | Kurt Richards |
 | Player | Donald Arbury |
-| Player King | Rhys Williams |
 | Polonius | George Graham |
 | Polonius | Raymond Johnson |
 | Priest; Voltemand | Walter Williams |
-| Reynaldo | Henry Jones |
 | Reynaldo; Second Gravedigger | Henry Jones |
 | Rosencrantz | Alexander Scourby |
 | Sailor | Emmett Rogers |

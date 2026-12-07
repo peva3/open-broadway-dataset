@@ -72,13 +72,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Sergeant Tinley"
-      performer: "Joseph French"
-      person_id: "59601"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Mrs. Gogan"
       performer: "Maire O'Neill"
       person_id: "71702"
@@ -138,13 +131,6 @@ people:
     - character: "Sergeant Tinley; The Figure in The Window"
       performer: "Joseph French"
       person_id: "59601"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Capt. Brennan; Capt. Brennan"
-      performer: "Harry Hutchinson"
-      person_id: "44073"
       billing: null
       start: null
       end: null
@@ -280,7 +266,6 @@ No pre-Broadway engagement recorded.
 | Bartender | E J Kennedy |
 | Bessie Burgess | Sara Allgood |
 | Capt. Brennan | Harry Hutchinson |
-| Capt. Brennan; Capt. Brennan | Harry Hutchinson |
 | Corporal Stoddart | Edwin Ellis |
 | Fluther Good | Arthur Sinclair |
 | Jack Clitheroe | Michael Scott |
@@ -292,7 +277,6 @@ No pre-Broadway engagement recorded.
 | Peter Flynn | J A O'Rourke |
 | Rosie Redmond | Cathleen Drago |
 | Rosie Redmond | Kathleen Drago |
-| Sergeant Tinley | Joseph French |
 | Sergeant Tinley; The Figure in The Window | Joseph French |
 | The Young Covey | Sydney Morgan |
 

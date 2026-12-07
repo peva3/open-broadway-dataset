@@ -86,13 +86,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Vincenzo Chiaruggi"
-      performer: "Peter Riegert"
-      person_id: "89401"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "S. K. Vogel"
       performer: "Ron Fassler"
       person_id: "95622"
@@ -103,13 +96,6 @@ people:
     - character: "Stephen"
       performer: "Stephen Collins"
       person_id: "101227"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "The Voice of The Producer"
-      performer: "Nicky Mieholes"
-      person_id: "84739"
       billing: null
       start: null
       end: null
@@ -407,8 +393,6 @@ No pre-Broadway engagement recorded.
 | S. K. Vogel; S. L. Vogel; Sauvage Sagar; Vincenzo Chiaruggi | Peter Riegert |
 | Stephen | Stephen Collins |
 | The Voice of The Author | Pete Flasher |
-| The Voice of The Producer | Nicky Mieholes |
-| Vincenzo Chiaruggi | Peter Riegert |
 | Voice of the Producer | Nicky Mieholes |
 | Walter Wilma | Edward Love |
 | Walter Wilma | Kenny Brawner |

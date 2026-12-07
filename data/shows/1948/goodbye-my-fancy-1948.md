@@ -192,13 +192,6 @@ people:
       end: null
       note: null
     - character: "Unnamed role"
-      performer: "Ralph Bunker"
-      person_id: "91022"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
       performer: "Beverly Dennis"
       person_id: "10928"
       billing: null
@@ -533,7 +526,6 @@ No pre-Broadway engagement recorded.
 | Unnamed role | Helen Seamon |
 | Unnamed role | Jean Casto |
 | Unnamed role | Patricia Jones |
-| Unnamed role | Ralph Bunker |
 | Unnamed role | Richard Hart |
 | Unnamed role | Ruth Hussey |
 | Unnamed role | Ruth Vivian |

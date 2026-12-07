@@ -30,30 +30,9 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Ensemble"
-      performer: "Alec McCowen"
-      person_id: "2395"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Centurion"
       performer: "Anthony Pelly"
       person_id: "6238"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Official at Dinner"
-      performer: "Clifford Williams"
-      person_id: "19124"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Roman Sentinel"
-      performer: "Colin Kemball"
-      person_id: "19325"
       billing: null
       start: null
       end: null
@@ -107,13 +86,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Woman of the Palace"
-      performer: "Elizabeth Kentish"
-      person_id: "29641"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Pothinus"
       performer: "Harold Kasket"
       person_id: "43335"
@@ -131,27 +103,6 @@ people:
     - character: "Wounded Soldier"
       performer: "Jack Melford"
       person_id: "50497"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Jessie Barclay"
-      person_id: "55224"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Woman of the Palace"
-      performer: "Jill Welchman"
-      person_id: "55415"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Porter"
-      performer: "John Dearth"
-      person_id: "57255"
       billing: null
       start: null
       end: null
@@ -177,13 +128,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Porter"
-      performer: "Lyndon Brook"
-      person_id: "70386"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Iris"
       performer: "Mairhi Russell"
       person_id: "71705"
@@ -191,23 +135,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "2nd Roman Auxiliary"
-      performer: "Max Gardiner"
-      person_id: "77333"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Rufio"
       performer: "Niall MacGinnis"
       person_id: "84517"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "1st Roman Auxiliary"
-      performer: "Noel Coleman"
-      person_id: "85085"
       billing: null
       start: null
       end: null
@@ -226,23 +156,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Egyptian Guardsman"
-      performer: "Patrick Troughton"
-      person_id: "87264"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Roman Soldier"
       performer: "Paul Homer"
       person_id: "87699"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Woman of the Palace"
-      performer: "Renee Goddard"
-      person_id: "92193"
       billing: null
       start: null
       end: null
@@ -264,20 +180,6 @@ people:
     - character: "Musician"
       performer: "Ronald Adam"
       person_id: "95720"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Porter"
-      performer: "Terence Owen"
-      person_id: "103425"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Teresa Moore"
-      person_id: "103451"
       billing: null
       start: null
       end: null
@@ -642,9 +544,7 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| 1st Roman Auxiliary | Noel Coleman |
 | 1st Roman Auxiliary; Roman Soldier | Noel Coleman |
-| 2nd Roman Auxiliary | Max Gardiner |
 | 2nd Roman Auxiliary; Roman Soldier | Max Gardiner |
 | Achillas | Dan Cunningham |
 | Apollodorus | Robert Helpmann |
@@ -655,16 +555,12 @@ No pre-Broadway engagement recorded.
 | Centurion | Anthony Pelly |
 | Charmian | Katharine Blake |
 | Cleopatra | Vivien Leigh |
-| Egyptian Guardsman | Patrick Troughton |
 | Egyptian Guardsman; Ensemble | Alec McCowen |
 | Egyptian Guardsman; Ensemble; Official at Dinner; Porter | Clifford Williams |
 | Egyptian Guardsman; Ensemble; Official at Dinner; Porter | John Dearth |
 | Egyptian Guardsman; Ensemble; Porter | Lyndon Brook |
 | Egyptian Guardsman; Ensemble; Porter; Priest | Terence Owen |
-| Ensemble | Teresa Moore |
 | Ensemble | Winnifred Hill |
-| Ensemble | Alec McCowen |
-| Ensemble | Jessie Barclay |
 | Ensemble; Woman of the Palace | Teresa Moore |
 | Ensemble; Woman of the Palace | Jessie Barclay |
 | Ensemble; Woman of the Palace | Jill Welchman |
@@ -677,14 +573,9 @@ No pre-Broadway engagement recorded.
 | Major Domo | Donald Pleasence |
 | Musician | Ronald Adam |
 | Nubian Sentinel | Cy Grant |
-| Official at Dinner | Clifford Williams |
 | Persian | Edmund Purdom |
-| Porter | Terence Owen |
-| Porter | John Dearth |
-| Porter | Lyndon Brook |
 | Pothinus | Harold Kasket |
 | Ptolemy | Dawson France |
-| Roman Sentinel | Colin Kemball |
 | Roman Sentinel; Roman Soldier | Colin Kemball |
 | Roman Soldier | David Orr |
 | Roman Soldier | John Dunbar |
@@ -692,9 +583,6 @@ No pre-Broadway engagement recorded.
 | Roman Soldier | Paul Homer |
 | Rufio | Niall MacGinnis |
 | Theodotus | Timothy Bateson |
-| Woman of the Palace | Elizabeth Kentish |
-| Woman of the Palace | Jill Welchman |
-| Woman of the Palace | Renee Goddard |
 | Wounded Soldier | Jack Melford |
 
 Roles are alphabetical; the source does not preserve billing order.

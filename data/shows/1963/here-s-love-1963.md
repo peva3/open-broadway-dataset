@@ -44,13 +44,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Clerk"
-      performer: "Bill Stanton"
-      person_id: "11288"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Policeman"
       performer: "Bob McClure"
       person_id: "12090"
@@ -72,23 +65,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Performer"
-      performer: "Cliff Hall"
-      person_id: "19036"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Fred Gaily"
       performer: "Craig Stevens"
       person_id: "19999"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Governor"
-      performer: "Darrell Sandeen"
-      person_id: "21318"
       billing: null
       start: null
       end: null
@@ -114,37 +93,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Bailiff"
-      performer: "Del Horstmann"
-      person_id: "22820"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Clerk"
-      performer: "Diane Ball"
-      person_id: "23339"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Dancer"
       performer: "Duane Bodin"
       person_id: "25856"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dancer"
-      performer: "Elaine Cancilla"
-      person_id: "28854"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Fred Gwynne"
-      person_id: "36426"
       billing: null
       start: null
       end: null
@@ -156,30 +107,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Mailman"
-      performer: "Hal Norman"
-      person_id: "42921"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Doris Walker"
       performer: "Janis Paige"
       person_id: "53032"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Marine"
-      performer: "John Sharpe"
-      person_id: "58541"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Hendrika"
-      performer: "Kathy Cody"
-      person_id: "62711"
       billing: null
       start: null
       end: null
@@ -198,44 +128,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Nurse"
-      performer: "Leesa Troy"
-      person_id: "65780"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Singer"
-      performer: "Mara Landi"
-      person_id: "71956"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Clerk"
-      performer: "Michael Bennett"
-      person_id: "78460"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Clerk, Dancer"
       performer: "Patrick Cummings"
       person_id: "87165"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dancer"
-      performer: "Patti Pappathatos"
-      person_id: "87360"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Paul Reed"
-      person_id: "87933"
       billing: null
       start: null
       end: null
@@ -247,58 +142,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Miss Crookshank"
-      performer: "Reby Howells"
-      person_id: "91921"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Thomas Mara, Jr."
-      performer: "Ronnie Kroll"
-      person_id: "95864"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Child"
-      performer: "Sal Lombardo"
-      person_id: "97831"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dancer"
-      performer: "Sandra Roveta"
-      person_id: "98509"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dancer"
-      performer: "Suzanne France"
-      person_id: "102334"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Child"
       performer: "Terrin Miles"
       person_id: "103513"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Valerie Lee"
-      person_id: "106607"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "William Griffis"
-      person_id: "110713"
       billing: null
       start: null
       end: null
@@ -341,13 +187,6 @@ people:
     - character: "Child; Hendrika"
       performer: "Kathy Cody"
       person_id: "62711"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Clerk; Dancer"
-      performer: "Patrick Cummings"
-      person_id: "87165"
       billing: null
       start: null
       end: null
@@ -914,38 +753,28 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| Bailiff | Del Horstmann |
 | Bailiff; Singer | Del Horstmann |
 | Child | Terrin Miles |
 | Child | Debbie Breen |
-| Child | Sal Lombardo |
 | Child; Harry Finfer | Sal Lombardo |
 | Child; Hendrika | Kathy Cody |
 | Child; Thomas Mara, Jr. | Ronnie Kroll |
 | Clara; Singer | Mary Louise |
-| Clerk | Bill Stanton |
-| Clerk | Diane Ball |
 | Clerk | Gene Kelton |
-| Clerk | Michael Bennett |
 | Clerk, Dancer | Patrick Cummings |
 | Clerk; Dancer | Bill Stanton |
 | Clerk; Dancer | Diane Ball |
 | Clerk; Dancer | Elaine Cancilla |
 | Clerk; Dancer | Michael Bennett |
-| Clerk; Dancer | Patrick Cummings |
 | Clerk; Dancer | Patti Pappathatos |
 | Clerk; Dancer | Sandra Roveta |
 | Clerk; Dancer | Eugene Kelton |
-| Dancer | Suzanne France |
 | Dancer | William Louther |
 | Dancer | Carolsue Shaer |
 | Dancer | David Lober |
 | Dancer | "ii" David Lober |
 | Dancer | Duane Bodin |
-| Dancer | Elaine Cancilla |
 | Dancer | Baayork Lee |
-| Dancer | Patti Pappathatos |
-| Dancer | Sandra Roveta |
 | Dancer; Hendrika's New Mother | Suzanne France |
 | Dancer; Marine | John Sharpe |
 | Dancer; Miss Crookshank | Reby Howells |
@@ -953,33 +782,20 @@ No pre-Broadway engagement recorded.
 | Doris Walker | Janis Paige |
 | Fred Gaily | Craig Stevens |
 | Girl Scout Leader; Mrs. Finfer; Singer | Mara Landi |
-| Governor | Darrell Sandeen |
 | Governor; Marine; Singer | Darrell Sandeen |
-| Hendrika | Kathy Cody |
 | Judge Martin Group | Cliff Hall |
-| Mailman | Hal Norman |
 | Mailman; Mayor; Singer | Hal Norman |
-| Marine | John Sharpe |
 | Marvin Shellhammer | Fred Gwynne |
-| Miss Crookshank | Reby Howells |
 | Mr. Gimbel; Murphy | William Griffis |
 | Mr. Kris Kringle | Laurence Naismith |
 | Mr. Psawyer | David Doyle |
-| Nurse | Leesa Troy |
 | Nurse; Singer | Leesa Troy |
-| Performer | Valerie Lee |
-| Performer | William Griffis |
-| Performer | Cliff Hall |
-| Performer | Fred Gwynne |
-| Performer | Paul Reed |
 | Policeman | Bob McClure |
 | R. H. Macy | Paul Reed |
 | Singer | Ceil Delli |
-| Singer | Mara Landi |
 | Singer | Penny Gaston |
 | Susan Walker | Valerie Lee |
 | Tammany O'Halloran | Arthur Rubin |
-| Thomas Mara, Jr. | Ronnie Kroll |
 
 Roles are alphabetical; the source does not preserve billing order.
 

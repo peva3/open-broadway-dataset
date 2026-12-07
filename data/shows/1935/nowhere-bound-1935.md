@@ -240,13 +240,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ilona; Ilona"
-      performer: "Clara Mahr"
-      person_id: "18513"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Federal Official"
       performer: "Walter W Shuttleworth"
       person_id: "109349"
@@ -403,7 +396,6 @@ No pre-Broadway engagement recorded.
 | Grasso | Joseph Monneret De Villard |
 | Guzik | Alexander Danaroff |
 | Ilona | Clara Mahr |
-| Ilona; Ilona | Clara Mahr |
 | Ipolita Romanescu | Miriam Goldina |
 | Jack Thurson | Matt Briggs |
 | Lajos | Nicholas Bela |

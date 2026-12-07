@@ -31,20 +31,6 @@ venues:
 people:
   cast:
     - character: "Performer"
-      performer: "Barbara Lang"
-      person_id: "8283"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Chuck Beard"
-      person_id: "18201"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
       performer: "Claudia Asbury"
       person_id: "18824"
       billing: null
@@ -61,27 +47,6 @@ people:
     - character: "Ensemble"
       performer: "Denis Mauthe"
       person_id: "22945"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Girl"
-      performer: "Freda Soiffer"
-      person_id: "36738"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Barrymore"
-      performer: "Gene Varrone"
-      person_id: "38047"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "George S Irving"
-      person_id: "39347"
       billing: null
       start: null
       end: null
@@ -107,13 +72,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Stage Manager"
-      performer: "Joe Howard"
-      person_id: "56347"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Marvin"
       performer: "Lawrence John Moss"
       person_id: "65325"
@@ -128,23 +86,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Performer"
-      performer: "Loni Ackerman"
-      person_id: "68476"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble"
       performer: "Meribeth Kisner"
       person_id: "78250"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Michael Blue Aiken"
-      person_id: "78475"
       billing: null
       start: null
       end: null
@@ -156,37 +100,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Eleanor Roosevelt"
-      performer: "Nancy Killmer"
-      person_id: "83515"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Peabody"
-      performer: "Richard Marr"
-      person_id: "92958"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble"
       performer: "Rita Rudner"
       person_id: "93539"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Pope"
-      performer: "Robert Barry"
-      person_id: "93745"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Robert Morse"
-      person_id: "94569"
       billing: null
       start: null
       end: null
@@ -548,25 +464,20 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Angela | Barbara Lang |
-| Barrymore | Gene Varrone |
 | Barrymore; Pike; Waiter; Ziegfeld | Gene Varrone |
 | Butler; Judge; Marlowe | George S Irving |
 | Chorus; Stage Manager | Joe Howard |
 | David | Robert Morse |
 | Don Baxter; Ensemble | Chuck Beard |
 | Don Darwin; Ensemble | Michael Blue Aiken |
-| Eleanor Roosevelt | Nancy Killmer |
 | Eleanor Roosevelt; Ensemble | Nancy Killmer |
 | Ensemble | William Swiggard |
-| Ensemble | Chuck Beard |
 | Ensemble | Denis Mauthe |
 | Ensemble | Jill Cook |
 | Ensemble | Meribeth Kisner |
-| Ensemble | Michael Blue Aiken |
 | Ensemble | Rita Rudner |
 | Ensemble | Denise Mauthe |
 | Ensemble; Girl | Freda Soiffer |
-| Girl | Freda Soiffer |
 | Harry Hamburger; Pope | Robert Barry |
 | King; Peabody | Richard Marr |
 | Marvin | Larry Moss |
@@ -574,17 +485,10 @@ No pre-Broadway engagement recorded.
 | Miss B | Sydney Blake |
 | Mr. Foreman | Mitchell Jason |
 | Papa | Lee Goodman |
-| Peabody | Richard Marr |
 | Performer | Claudia Asbury |
-| Performer | George S Irving |
 | Performer | Jack Magradey |
 | Performer | James Brennan |
-| Performer | Loni Ackerman |
-| Performer | Barbara Lang |
-| Performer | Robert Morse |
-| Pope | Robert Barry |
 | Roosevelt | David Berk |
-| Stage Manager | Joe Howard |
 | Wanda | Loni Ackerman |
 
 Roles are alphabetical; the source does not preserve billing order.

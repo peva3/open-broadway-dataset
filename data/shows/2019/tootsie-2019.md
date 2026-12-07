@@ -59,20 +59,6 @@ people:
       end: null
       note: null
     - character: "Ensemble"
-      performer: "Britney Coleman"
-      person_id: "13015"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Diana Vaden"
-      person_id: "23327"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
       performer: "Drew King"
       person_id: "25823"
       billing: null
@@ -82,13 +68,6 @@ people:
     - character: "Ensemble"
       performer: "Harris Milgrim"
       person_id: "43655"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "James Moye"
-      person_id: "51948"
       billing: null
       start: null
       end: null
@@ -129,13 +108,6 @@ people:
       end: null
       note: null
     - character: "Ensemble"
-      performer: "Katerina Papacostas"
-      person_id: "62146"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
       performer: "Leslie Donna Flesner"
       person_id: "66677"
       billing: null
@@ -170,23 +142,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Michael Dorsey"
-      performer: "Santino Fontana"
-      person_id: "98588"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Sandy Lester"
       performer: "Sarah Stiles"
       person_id: "98812"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Shina Ann Morris"
-      person_id: "99866"
       billing: null
       start: null
       end: null
@@ -1820,24 +1778,18 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Carl; Ensemble | James Moye |
-| Ensemble | Britney Coleman |
-| Ensemble | Diana Vaden |
 | Ensemble | Drew King |
 | Ensemble | Harris Milgrim |
-| Ensemble | James Moye |
 | Ensemble | John Arthur Greene |
-| Ensemble | Katerina Papacostas |
 | Ensemble | Anthony Wayne |
 | Ensemble | Leslie Donna Flesner |
 | Ensemble | Paula Leggett Chase |
-| Ensemble | Shina Ann Morris |
 | Gone Female Trio; Ensemble | Diana Vaden |
 | Gone Female Trio; Ensemble | Katerina Papacostas |
 | Gone Female Trio; Ensemble | Shina Ann Morris |
 | Jeff Slater | Andy Grotelueschen |
 | Julie Nichols | Lilli Cooper |
 | Max Van Horn | John Behlmann |
-| Michael Dorsey | Santino Fontana |
 | Michael Dorsey/Dorothy Michaels | Santino Fontana |
 | Performer | Sissy Bell |
 | Performer | Jeff Kready |

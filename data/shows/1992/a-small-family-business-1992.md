@@ -86,13 +86,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Umberto Rivetti"
-      performer: "Jake Weber"
-      person_id: "51110"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Poppy"
       performer: "Jane Carr"
       person_id: "52504"
@@ -637,7 +630,6 @@ No pre-Broadway engagement recorded.
 | Samantha | Amelia Campbell |
 | Samantha | Kari McGee |
 | Tina | Barbara Garrick |
-| Umberto Rivetti | Jake Weber |
 | Vincenzo Rivetti | Jeb E Waker |
 | Yvonne Doggett | Patricia Kilgarriff |
 | Yvonne Doggett | Robin Moseley |

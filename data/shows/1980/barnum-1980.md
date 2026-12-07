@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "White-Faced Clown"
-      performer: "Andy Teirstein"
-      person_id: "4910"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Lady Juggler"
       performer: "Barbara Nadel"
       person_id: "8336"
@@ -47,20 +40,6 @@ people:
     - character: "Pre-Show Entertainer"
       performer: "Bradley Steven Fields"
       person_id: "12621"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Pre-Show Entertainer"
-      performer: "Bruce Robertson"
-      person_id: "13238"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Lady Plate Balancer"
-      performer: "Catherine Carr"
-      person_id: "15334"
       billing: null
       start: null
       end: null
@@ -110,13 +89,6 @@ people:
     - character: "Susan B. Anthony"
       performer: "Karen Trott"
       person_id: "61847"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Amos Scudder"
-      performer: "Kelly Walters"
-      person_id: "63112"
       billing: null
       start: null
       end: null
@@ -187,13 +159,6 @@ people:
     - character: "Joice Heth"
       performer: "Terri White"
       person_id: "103508"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "James A. Bailey"
-      performer: "William C Witter"
-      person_id: "110342"
       billing: null
       start: null
       end: null
@@ -1623,7 +1588,6 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| Amos Scudder | Kelly Walters |
 | Amos Scudder; Edgar Templeton | Kelly Walters |
 | Baton Twirler; Mrs. Sherwood Stratton | Sophie Hayden |
 | Chairy Barnum | SuEllen Estey |
@@ -1631,14 +1595,12 @@ No pre-Broadway engagement recorded.
 | Chester Lyman | Terrence V Mann |
 | Chester Lyman; Humbert Morrissey | Terrence Mann |
 | Chief Bricklayer | Edward T Jacobs |
-| James A. Bailey | William C Witter |
 | James A. Bailey; Julius Goldschmidt; Ringmaster | William C Witter |
 | Jenny Lind | Marianne Tatum |
 | Joice Heth | Terri White |
 | Joice Heth | Mary Testa |
 | Lady Aerialist | Robbi Morgan |
 | Lady Juggler | Barbara Nadel |
-| Lady Plate Balancer | Catherine Carr |
 | Lady Plate Balancer; Pre-Show Entertainer | Catherine Carr |
 | Mrs. Sherwood Stratton | Sophie Schwab |
 | One Man Band | Steven Michael Harris |
@@ -1647,7 +1609,6 @@ No pre-Broadway engagement recorded.
 | Pianist | Karen Gustafson |
 | Pianist | Peter Phillips |
 | Pre-Show Entertainer | Bradley Steven Fields |
-| Pre-Show Entertainer | Bruce Robertson |
 | Pre-Show Entertainer; White-Faced Clown | Andy Teirstein |
 | Pre-Show Entertainer; Wilton | Bruce Robertson |
 | Sherwood Stratton | Dirk Lumbard |
@@ -1659,7 +1620,6 @@ No pre-Broadway engagement recorded.
 | Unnamed role | Mike Burstyn |
 | Unnamed role | Deborah Reagan |
 | Unnamed role | Tony Orlando |
-| White-Faced Clown | Andy Teirstein |
 
 Roles are alphabetical; the source does not preserve billing order.
 

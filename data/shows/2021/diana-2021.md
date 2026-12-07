@@ -100,13 +100,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Diana, Princess of Wales"
-      performer: "Jeanna de+Waal"
-      person_id: "53924"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Queen Elizabeth II"
       performer: "Judy Kaye"
       person_id: "60795"
@@ -970,7 +963,6 @@ No pre-Broadway engagement recorded.
 | Cast | Shaye Hopkins |
 | Colin; Ensemble | Andre Jordan |
 | Diana | Jeanna de+Waal |
-| Diana, Princess of Wales | Jeanna de+Waal |
 | Ensemble | Bethany Ann Tesarck |
 | Ensemble | Ashley Andrews |
 | Graham; Ensemble | Chris Medlin |

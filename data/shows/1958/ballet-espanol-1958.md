@@ -93,13 +93,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Singer"
-      performer: "Maria Fabregas"
-      person_id: "73084"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Cantaor"
       performer: "Pepe Segundo"
       person_id: "88798"
@@ -138,13 +131,6 @@ people:
     - character: "Dancer; Singer"
       performer: "Maria Fabregas"
       person_id: "73084"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Cantaor; Cantaor"
-      performer: "Pepe Segundo"
-      person_id: "88798"
       billing: null
       start: null
       end: null
@@ -377,7 +363,6 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Cantaor | Pepe Segundo |
-| Cantaor; Cantaor | Pepe Segundo |
 | Dancer | Carlos Camara |
 | Dancer | Carlos Vega |
 | Dancer | Esperanza Galán |
@@ -392,7 +377,6 @@ No pre-Broadway engagement recorded.
 | Dancer | Rosario Escudero |
 | Dancer | Rosario Galán |
 | Dancer; Singer | Maria Fabregas |
-| Singer | Maria Fabregas |
 
 Roles are alphabetical; the source does not preserve billing order.
 

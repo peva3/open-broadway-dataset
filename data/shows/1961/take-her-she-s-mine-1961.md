@@ -135,13 +135,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "2nd Freshman"
-      performer: "Ron Welsh"
-      person_id: "95707"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Emmett Whitmyer"
       performer: "Stephen Paley"
       person_id: "101362"
@@ -523,7 +516,6 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | 1st Freshman | Martin Huston |
 | 1st Freshman | Marty Huston |
-| 2nd Freshman | Ron Welsh |
 | 2nd Freshman; Airline Clerk | Ron Welsh |
 | Adele McDougall | Jean McClintock |
 | Adele McDougall | Karen Black |

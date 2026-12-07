@@ -31,41 +31,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Mother"
-      performer: "Alice Ghostley"
-      person_id: "3278"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Polyniesan Man"
-      performer: "Allen Conroy"
-      person_id: "3752"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Featured Performer"
-      performer: "Bill Mullikin"
-      person_id: "11219"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Gussie"
-      performer: "Carol Lawrence"
-      person_id: "14759"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "A Mademoiselle"
-      performer: "Carol Nelson"
-      person_id: "14789"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Performer"
       performer: "Clark Ranger"
       person_id: "18726"
@@ -88,13 +53,6 @@ people:
       end: null
       note: null
     - character: "Performer"
-      performer: "Eartha Kitt"
-      person_id: "26495"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
       performer: "Jimmie Komack"
       person_id: "55616"
       billing: null
@@ -102,85 +60,8 @@ people:
       end: null
       note: null
     - character: "Performer"
-      performer: "Jimmy Russell"
-      person_id: "55697"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Man"
-      performer: "Joe Lautner"
-      person_id: "56379"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Featured Dancer"
-      performer: "June Carroll"
-      person_id: "61393"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
       performer: "Lance Avant"
       person_id: "64549"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Guest"
-      performer: "Michael Dominico"
-      person_id: "78607"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Lizzie"
-      performer: "Patricia Hammerlee"
-      person_id: "87001"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Harry"
-      performer: "Paul Lynde"
-      person_id: "87795"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Robert Clary"
-      person_id: "93886"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Featured Singer"
-      performer: "Ronny Graham"
-      person_id: "95883"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Miss Logan"
-      performer: "Rosemary O'Reilly"
-      person_id: "96297"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Virginia Bosler"
-      person_id: "107803"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Townsperson"
-      performer: "Virginia de Luce"
-      person_id: "108085"
       billing: null
       start: null
       end: null
@@ -627,7 +508,6 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | A Blonde; Featured Dancer; Girl; Guest; Switchboard Operator; Townsperson | Virginia de Luce |
-| A Mademoiselle | Carol Nelson |
 | A Mademoiselle; Featured Dancer; Marcella, the Girl; Rich Kid; Townsperson | Carol Nelson |
 | A Policeman; Featured Dancer; Husband; John; Poor Kid; The Man; Townsperson | Jimmy Russell |
 | Boy; Croupier; Featured Singer; Pierre | Robert Clary |
@@ -638,33 +518,17 @@ No pre-Broadway engagement recorded.
 | Dorothy; Featured Dancer; Featured Singer; Lavinia; Miss Leigh; Stenographer; Woman | June Carroll |
 | Effie; Featured Performer; Featured Singer; Girl; Maid; Miss Logan; The Mother; Townsperson; Wife | Rosemary O'Reilly |
 | Elsie; Featured Singer; John Jerome's Wife; Lady Sylvia Malpractice; Madame Flora; Mae; Marcella; Mother | Alice Ghostley |
-| Featured Dancer | June Carroll |
 | Featured Dancer; Featured Performer; Girl; Huntress; Lizzie; Simple | Patricia Hammerlee |
 | Featured Dancer; Featured Performer; Guest; Highlander; Policeman; Polyniesan Man; Townsperson | Allen Conroy |
 | Featured Dancer; Featured Singer; Polynesian Girl | Eartha Kitt |
 | Featured Dancer; Guest; Rich Kid; Townsperson | Michael Dominico |
 | Featured Dancer; Gussie; Moroccan Girl; Townsperson | Carol Lawrence |
 | Featured Dancer; Lavinia, the Girl; Nanty; Poor Kid; Townsperson | Virginia Bosler |
-| Featured Performer | Bill Mullikin |
-| Featured Singer | Ronny Graham |
-| Guest | Michael Dominico |
-| Gussie | Carol Lawrence |
-| Harry | Paul Lynde |
-| Lizzie | Patricia Hammerlee |
-| Man | Joe Lautner |
-| Miss Logan | Rosemary O'Reilly |
-| Mother | Alice Ghostley |
-| Performer | Virginia Bosler |
 | Performer | Clark Ranger |
 | Performer | Dinnie Smith |
 | Performer | Dorothy Love |
-| Performer | Eartha Kitt |
 | Performer | Jimmie Komack |
-| Performer | Jimmy Russell |
 | Performer | Lance Avant |
-| Performer | Robert Clary |
-| Polyniesan Man | Allen Conroy |
-| Townsperson | Virginia de Luce |
 
 Roles are alphabetical; the source does not preserve billing order.
 

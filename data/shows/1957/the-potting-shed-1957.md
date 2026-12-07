@@ -100,13 +100,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Unnamed role"
-      performer: "Richard Longman"
-      person_id: "92928"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "John Callifer"
       performer: "Stanley Lemin"
       person_id: "pbp-stanleylemin"
@@ -382,7 +375,6 @@ No pre-Broadway engagement recorded.
 | Mrs. Callifer | Dame Sybil Thorndike |
 | Mrs. Potter | Eda Heinemann |
 | Sara Callifer | Leueen MacGrath |
-| Unnamed role | Richard Longman |
 
 Roles are alphabetical; the source does not preserve billing order.
 

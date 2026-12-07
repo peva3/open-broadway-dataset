@@ -44,13 +44,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Grocer"
-      performer: "Dolph Sweet"
-      person_id: "23848"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Berrenger"
       performer: "Eli Wallach"
       person_id: "29303"
@@ -171,29 +164,8 @@ people:
       end: null
       note: null
     - character: "Unnamed role"
-      performer: "Dolph Sweet"
-      person_id: "23848"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "William Myers"
-      person_id: "111219"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
       performer: "Salem Ludwig"
       person_id: "97843"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Flora Elkins"
-      person_id: "33865"
       billing: null
       start: null
       end: null
@@ -589,7 +561,6 @@ No pre-Broadway engagement recorded.
 | Daisy | Anne Jackson |
 | Dribble | Mike Kellin |
 | Fireman; Grocer | Dolph Sweet |
-| Grocer | Dolph Sweet |
 | Grocer's Wife | Lucille Patton |
 | Housewife | Jane Hoffman |
 | John | Zero Mostel |
@@ -602,9 +573,6 @@ No pre-Broadway engagement recorded.
 | Townsperson | William Myers |
 | Townsperson | Robert Jacquin |
 | Townsperson | Roland Wood |
-| Unnamed role | William Myers |
-| Unnamed role | Dolph Sweet |
-| Unnamed role | Flora Elkins |
 | Unnamed role | Alfred Ryder |
 | Unnamed role | Ralph Meeker |
 | Unnamed role | Salem Ludwig |

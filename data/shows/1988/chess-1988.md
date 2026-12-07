@@ -86,13 +86,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Harold"
-      performer: "Eric Johnson"
-      person_id: "31176"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble"
       performer: "Francis Ruivivar"
       person_id: "35077"
@@ -163,13 +156,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble"
-      performer: "Kurt Johns"
-      person_id: "64219"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Svetlana"
       performer: "Marcia Mitzman+Gaven"
       person_id: "72178"
@@ -208,13 +194,6 @@ people:
     - character: "Ensemble"
       performer: "R F Daley"
       person_id: "90656"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Joe"
-      performer: "Richard Muenz"
-      person_id: "92996"
       billing: null
       start: null
       end: null
@@ -1141,7 +1120,6 @@ No pre-Broadway engagement recorded.
 | Ensemble | Judy McLane |
 | Ensemble | Katherine Lynne Condit |
 | Ensemble | Kip Niven |
-| Ensemble | Kurt Johns |
 | Ensemble | Paul Laureano |
 | Ensemble | R F Daley |
 | Ensemble | Rosemary Loar |
@@ -1149,9 +1127,7 @@ No pre-Broadway engagement recorded.
 | Freddie | Philip Casnoff |
 | Gregor Vassey | Neal Ben Ari |
 | Gregor Vassey; Ensemble | Neal Benari |
-| Harold | Eric Johnson |
 | Harold; Ensemble | Eric Johnson |
-| Joe | Richard Muenz |
 | Joe; Ensemble | Richard Muenz |
 | Molokov | Harry Goz |
 | Nickolai; Ensemble | Kurt Johns |

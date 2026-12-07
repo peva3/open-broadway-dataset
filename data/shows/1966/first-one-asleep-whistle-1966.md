@@ -30,27 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Performer"
-      performer: "Frank Converse"
-      person_id: "35322"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Louise Shaffer"
-      person_id: "69620"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Salome Jens"
-      person_id: "98009"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "David"
       performer: "Frank Converse"
       person_id: "35322"
@@ -303,9 +282,6 @@ No pre-Broadway engagement recorded.
 | David | Frank Converse |
 | Elaine | Salome Jens |
 | Esther | Louise Shaffer |
-| Performer | Frank Converse |
-| Performer | Louise Shaffer |
-| Performer | Salome Jens |
 | Susan | Marya Zimmet |
 | Susan [Alternate, Matinees] | Elissa Leeds |
 

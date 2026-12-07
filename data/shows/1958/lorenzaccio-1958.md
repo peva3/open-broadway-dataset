@@ -65,13 +65,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Scoronconcolo"
-      performer: "Georges Wilson"
-      person_id: "39672"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Lorenzo de Medicis"
       performer: "Gerard Philipe"
       person_id: "40046"
@@ -89,13 +82,6 @@ people:
     - character: "Philippe Strozzi"
       performer: "Jean Deschamps"
       person_id: "53520"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Cardinal Valori"
-      performer: "Jean Topart"
-      person_id: "53778"
       billing: null
       start: null
       end: null
@@ -159,13 +145,6 @@ people:
     - character: "Cardinal Cibo"
       performer: "Pierre Reynal"
       person_id: "90183"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Come de Medicis"
-      performer: "Roger Coggio"
-      person_id: "95367"
       billing: null
       start: null
       end: null
@@ -446,10 +425,8 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Bindo | Lucien Arnaud |
 | Cardinal Cibo | Pierre Reynal |
-| Cardinal Valori | Jean Topart |
 | Cardinal Valori; German Captain # 2 | Jean Topart |
 | Catherine Ginori | Simone Bouchateau |
-| Come de Medicis | Roger Coggio |
 | Come de Medicis; Thomas Strozzi | Roger Coggio |
 | Duke Alexandre | Philippe Noiret |
 | German Captain; Scoronconcolo | Georges Wilson |
@@ -466,7 +443,6 @@ No pre-Broadway engagement recorded.
 | Pierre Strozzi | Roger Mollien |
 | Prior Strozzi | Jean Pierre Darras |
 | Proveditor; Servant | Coussonneau |
-| Scoronconcolo | Georges Wilson |
 | Servant | Andre Schlesser |
 | Silk Merchant | Georges Riquier |
 | Sir Maurice | Pierre Garin |

@@ -38,13 +38,6 @@ people:
       end: null
       note: null
     - character: "Dancer"
-      performer: "Beryl Towbin"
-      person_id: "10129"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dancer"
       performer: "Beverly Simms"
       person_id: "10962"
       billing: null
@@ -79,13 +72,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Singer"
-      performer: "David Aiken"
-      person_id: "21483"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Clyde Hallam"
       performer: "David Atkinson"
       person_id: "21508"
@@ -114,13 +100,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Gypsy Violinist"
-      performer: "Douglas Rideout"
-      person_id: "25738"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Dancer"
       performer: "Edward Stinnett"
       person_id: "28315"
@@ -131,13 +110,6 @@ people:
     - character: "Dancer"
       performer: "Ellen Matthews"
       person_id: "29972"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Mimi"
-      performer: "Eva Rubinstein"
-      person_id: "32667"
       billing: null
       start: null
       end: null
@@ -191,13 +163,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Jenny"
-      performer: "Jenny Workman"
-      person_id: "54680"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Dancer"
       performer: "Joan Bowman"
       person_id: "55839"
@@ -208,20 +173,6 @@ people:
     - character: "Singer"
       performer: "Joanne Spiller"
       person_id: "56141"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Singer"
-      performer: "John Stamford"
-      person_id: "58591"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Singer"
-      performer: "John Taliaferro"
-      person_id: "58663"
       billing: null
       start: null
       end: null
@@ -240,44 +191,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Singer"
-      performer: "Kalem Kermoyan"
-      person_id: "61713"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Simone"
-      performer: "Katia Geleznova"
-      person_id: "62743"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dancer"
-      performer: "Lila Popper"
-      person_id: "67207"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Dancer"
       performer: "Louis Kosman"
       person_id: "69155"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Nellie"
-      performer: "Lydia Fredericks"
-      person_id: "70294"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Lucette"
-      performer: "Lynne Marcus"
-      person_id: "70506"
       billing: null
       start: null
       end: null
@@ -317,20 +233,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Paulette"
-      performer: "Mickey Gunnersen"
-      person_id: "79484"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dancer"
-      performer: "Nancy King"
-      person_id: "83516"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Dancer"
       performer: "Paul Olson"
       person_id: "87885"
@@ -348,13 +250,6 @@ people:
     - character: "Boris"
       performer: "Perry Bruskin"
       person_id: "88929"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Hollister"
-      performer: "Ray Mason"
-      person_id: "91576"
       billing: null
       start: null
       end: null
@@ -383,13 +278,6 @@ people:
     - character: "Singer"
       performer: "Stas Pajenski"
       person_id: "101006"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Singer"
-      performer: "Ted Thurston"
-      person_id: "103295"
       billing: null
       start: null
       end: null
@@ -927,7 +815,6 @@ No pre-Broadway engagement recorded.
 | Bruce | Herb Banke |
 | Bruce; Policeman; Singer | John Stamford |
 | Clyde Hallam | David Atkinson |
-| Dancer | Beryl Towbin |
 | Dancer | Beverly Simms |
 | Dancer | William Weslow |
 | Dancer | Diana Turner |
@@ -937,11 +824,9 @@ No pre-Broadway engagement recorded.
 | Dancer | Harry Asmus |
 | Dancer | Joan Bowman |
 | Dancer | Julie Marlowe |
-| Dancer | Lila Popper |
 | Dancer | Louis Kosman |
 | Dancer | Mary Haywood |
 | Dancer | Meredith Baylis |
-| Dancer | Nancy King |
 | Dancer | Paul Olson |
 | Dancer | Rhoda Kerns |
 | Dancer; Gisele | Lila Popper |
@@ -953,38 +838,25 @@ No pre-Broadway engagement recorded.
 | Dancer; Simone | Katia Geleznova |
 | Eddington; Singer | David Aiken |
 | Emile; Fire Chief; Singer | Ted Thurston |
-| Gypsy Violinist | Douglas Rideout |
 | Gypsy Violinist; Singer | Douglas Rideout |
 | Hattie Hopkins | Dania Krupska |
-| Hollister | Ray Mason |
 | Hollister; Singer | Ray Mason |
-| Jenny | Jenny Workman |
 | Lisette Gervais | Jeanmaire |
 | Lisette Gervais | Zizi Jeanmaire |
 | Lotta Leslie | Brenda Lewis |
-| Lucette | Lynne Marcus |
 | Maestro Gallo | Charles Goldner |
 | Mike; Singer | Kalem Kermoyan |
-| Mimi | Eva Rubinstein |
-| Nellie | Lydia Fredericks |
 | Nellie; Singer | Lydia Fredericks |
 | Newspaper Boy | Maurice Hines |
-| Paulette | Mickey Gunnersen |
 | Shoe Shine Boy | Gregory Hines |
-| Simone | Katia Geleznova |
 | Singer | Stas Pajenski |
-| Singer | Ted Thurston |
 | Singer | Tom Rieder |
 | Singer | Beverly Weston |
-| Singer | David Aiken |
 | Singer | Deedy Irwin |
 | Singer | Herbert Banke |
 | Singer | James Schlader |
 | Singer | Jane House |
 | Singer | Joanne Spiller |
-| Singer | John Stamford |
-| Singer | John Taliaferro |
-| Singer | Kalem Kermoyan |
 | Singer | Marni Nixon |
 | Singer | Michelle Reiner |
 | Singer | Peggy Kinard |

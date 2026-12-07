@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Sheldrake"
-      performer: "Andy Taylor"
-      person_id: "4909"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble"
       performer: "Anissa Felix"
       person_id: "5073"
@@ -101,13 +94,6 @@ people:
       end: null
       note: null
     - character: "Ensemble"
-      performer: "Jim Walton"
-      person_id: "55585"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
       performer: "Julian Decker"
       person_id: "61064"
       billing: null
@@ -159,20 +145,6 @@ people:
     - character: "Ensemble"
       performer: "Nancy Anderson"
       person_id: "83412"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Paul Schoeffler"
-      person_id: "87975"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Artie Green"
-      performer: "Preston Truman Boyd"
-      person_id: "90393"
       billing: null
       start: null
       end: null
@@ -1246,7 +1218,6 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| Artie Green | Preston Truman Boyd |
 | Artie Green; Ensemble | Preston Truman Boyd |
 | Betty Schaeffer | Siobhan Dillon |
 | Cecil B. DeMille; Ensemble | Paul Schoeffler |
@@ -1259,7 +1230,6 @@ No pre-Broadway engagement recorded.
 | Ensemble | Drew Foster |
 | Ensemble | Graham Rowat |
 | Ensemble | Anissa Felix |
-| Ensemble | Jim Walton |
 | Ensemble | Julian Decker |
 | Ensemble | Katie Ladner |
 | Ensemble | Lance Roberts |
@@ -1268,7 +1238,6 @@ No pre-Broadway engagement recorded.
 | Ensemble | Matt Wall |
 | Ensemble | Nancy Anderson |
 | Ensemble | Barry Busby |
-| Ensemble | Paul Schoeffler |
 | Ensemble | Sean Thompson |
 | Ensemble | Drew Wildman Foster |
 | Ensemble | Julian R. Decker |
@@ -1277,7 +1246,6 @@ No pre-Broadway engagement recorded.
 | Manfred; Ensemble | Jim Walton |
 | Max von Mayerling | Fred Johanson |
 | Norma Desmond | Glenn Close |
-| Sheldrake | Andy Taylor |
 | Sheldrake; Ensemble | Andy Taylor |
 
 Roles are alphabetical; the source does not preserve billing order.

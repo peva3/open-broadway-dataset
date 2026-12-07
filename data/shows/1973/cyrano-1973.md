@@ -44,23 +44,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Candle Lighter"
-      performer: "Anthony Inneo"
-      person_id: "6185"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ragueneau"
       performer: "Arnold Soboloff"
       person_id: "6744"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Sister Marguerite"
-      performer: "Betty Leighton"
-      person_id: "10694"
       billing: null
       start: null
       end: null
@@ -87,22 +73,8 @@ people:
       end: null
       note: null
     - character: "Gascon Cadets and Soliders"
-      performer: "Donovan Sylvest"
-      person_id: "24508"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Gascon Cadets and Soliders"
       performer: "Gale McNeeley"
       person_id: "37548"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Pickpocket"
-      performer: "Geoff Garland"
-      person_id: "38168"
       billing: null
       start: null
       end: null
@@ -124,13 +96,6 @@ people:
     - character: "Le Bret"
       performer: "James Blendick"
       person_id: "51227"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Bakery Staff Member"
-      performer: "James Richardson"
-      person_id: "52089"
       billing: null
       start: null
       end: null
@@ -177,20 +142,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Nuns"
-      performer: "Mary Straten"
-      person_id: "76277"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Jodelet"
-      performer: "Michael Goodwin"
-      person_id: "78711"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Gascon Cadet/Solider"
       performer: "Michael Nolan"
       person_id: "79015"
@@ -219,13 +170,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Cyranno's Page"
-      performer: "Paul Berget"
-      person_id: "87456"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Gascon Cadet/Solider"
       performer: "Richard Schneider"
       person_id: "93126"
@@ -233,23 +177,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Cyranno's Page"
-      performer: "Tom Nissen"
-      person_id: "105537"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Nun"
       performer: "Tovah Feldshuh"
       person_id: "106033"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Actress"
-      performer: "Vicki Frederick"
-      person_id: "107097"
       billing: null
       start: null
       end: null
@@ -741,13 +671,11 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Actor; Candle Lighter; Gascon Cadets and Soliders | Anthony Inneo |
 | Actor; Gascon Cadets and Soliders | Richard Schneider |
-| Actress | Vicki Frederick |
 | Actress; Nuns | Vicki Frederick |
 | Actress; Nuns | Jill P Rose |
 | Bakery Staff | J Kenneth Campbell |
 | Bakery Staff | Janet McCall |
 | Bakery Staff | Patricia Roos |
-| Bakery Staff Member | James Richardson |
 | Bakery Staff Member; Barthenoide; Sister Claire | Patricia Roos |
 | Bakery Staff Member; Capuchine Monk; Pickpocket | Geoff Garland |
 | Bakery Staff Member; Citizen; Gascon Cadets and Soliders | James Richardson |
@@ -757,13 +685,10 @@ No pre-Broadway engagement recorded.
 | Bakery Staff Member; Nuns; Urimedonte | Mary Straten |
 | Boy; Candle Lighter; Cyranno's Page | Paul Berget |
 | Boy; Citizen's Brother; Cyranno's Page | Tom Nissen |
-| Candle Lighter | Anthony Inneo |
 | Cavalryman; Gascon Cadets and Soliders | Donovan Sylvest |
 | Christian de Neuvillette | Mark Lamos |
 | Count de Guiche | William Metzo |
 | Count de Guiche | Louis Turenne |
-| Cyranno's Page | Tom Nissen |
-| Cyranno's Page | Paul Berget |
 | Cyrano de Bergerac | Christopher Plummer |
 | Doorman; Gascon Cadets and Soliders | Bob Heath |
 | Felixerie | Mimi Wallace |
@@ -774,23 +699,18 @@ No pre-Broadway engagement recorded.
 | Gascon Cadet/Solider | Joel Craig |
 | Gascon Cadet/Solider | Michael Nolan |
 | Gascon Cadet/Solider | Richard Schneider |
-| Gascon Cadets and Soliders | Donovan Sylvest |
 | Gascon Cadets and Soliders | Gale McNeeley |
 | Gascon Cadets and Soliders; Jodelet | Michael Goodwin |
 | Gascon Cadets and Soliders; Marquis in Beige | Joel Craig |
 | Gascon Cadets and Soliders; Marquis in Yellow | Danny Villa |
-| Jodelet | Michael Goodwin |
 | Le Bret | James Blendick |
 | Marquis in Red | Alexander Orfaly |
 | Mme. Aubry; Sister Marguerite | Betty Leighton |
 | Montfleury | Patrick Hines |
 | Nun | Tovah Feldshuh |
 | Nun | Jill P Rose |
-| Nuns | Mary Straten |
-| Pickpocket | Geoff Garland |
 | Ragueneau | Arnold Soboloff |
 | Roxana | Leigh Beery |
-| Sister Marguerite | Betty Leighton |
 | Sister Marthe | Anita Dangler |
 | Theophraste Renaudot | George Spelvin |
 | Théophraste Renaudot | George Spelvin |

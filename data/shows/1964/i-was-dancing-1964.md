@@ -31,43 +31,8 @@ venues:
 people:
   cast:
     - character: "Performer"
-      performer: "Barnard Hughes"
-      person_id: "8451"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
       performer: "Meredith"
       person_id: "13490"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "David Doyle"
-      person_id: "21680"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Eli Mintz"
-      person_id: "29299"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Orson Bean"
-      person_id: "86175"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Pert Kelton"
-      person_id: "88957"
       billing: null
       start: null
       end: null
@@ -314,11 +279,6 @@ No pre-Broadway engagement recorded.
 | Delia Bresnahan | Pert Kelton |
 | Father Frank Feeley | Barnard Hughes |
 | Performer | Meredith |
-| Performer | David Doyle |
-| Performer | Eli Mintz |
-| Performer | Barnard Hughes |
-| Performer | Orson Bean |
-| Performer | Pert Kelton |
 | Tom Considine | Orson Bean |
 
 Roles are alphabetical; the source does not preserve billing order.

@@ -37,20 +37,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Blues Woman/Aretha Franklin"
-      performer: "Allison Blackwell"
-      person_id: "3859"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "A Joplinaire"
-      performer: "De'Adre Aziza"
-      person_id: "22522"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Performer"
       performer: "Emmy Raver Lampman"
       person_id: "30982"
@@ -68,27 +54,6 @@ people:
     - character: "Janis Joplin"
       performer: "Mary Bridget Davies"
       person_id: "75626"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "A Joplinaire"
-      performer: "Nikki Kimbrough"
-      person_id: "84845"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "A Joplinaire"
-      performer: "Taprena Michelle Augustine"
-      person_id: "103074"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Janis Joplin [Alternate]"
-      performer: "Kacee Clanton"
-      person_id: "61679"
       billing: null
       start: null
       end: null
@@ -902,13 +867,8 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| A Joplinaire | Taprena Michelle Augustine |
-| A Joplinaire | De'Adre Aziza |
-| A Joplinaire | Nikki Kimbrough |
-| Blues Woman/Aretha Franklin | Allison Blackwell |
 | Janis Joplin | Kacee Clanton |
 | Janis Joplin | Mary Bridget Davies |
-| Janis Joplin [Alternate] | Kacee Clanton |
 | Joplinaire, Blues Woman, Aretha Franklin | Allison Blackwell |
 | Joplinaire, Chantel, Bessie Smith, Blues Singer | Taprena Michelle Augustine |
 | Joplinaire, Chantel, Nina Simone, Odetta | De'Adre Aziza |

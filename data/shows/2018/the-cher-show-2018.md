@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Ensemble"
-      performer: "Alena Watters"
-      person_id: "2434"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Performer"
       performer: "Amy Quanbeck"
       person_id: "4418"
@@ -45,43 +38,8 @@ people:
       end: null
       note: null
     - character: "Ensemble"
-      performer: "Angel Reda"
-      person_id: "4929"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "The Dark Lady"
-      performer: "Ashley Blair Fitzgerald"
-      person_id: "7468"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
       performer: "Blaine Alden Krauss"
       person_id: "11685"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Carleigh Bettiol"
-      person_id: "14448"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Charlie Williams"
-      person_id: "17246"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Christopher Vo"
-      person_id: "18168"
       billing: null
       start: null
       end: null
@@ -107,58 +65,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble"
-      performer: "Jennifer Rias"
-      person_id: "54590"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Marija Abney"
-      person_id: "73801"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Gregg Allman"
-      performer: "Matthew Hydzik"
-      person_id: "76711"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "\"Babe\" Cher"
       performer: "Micaela Diamond"
       person_id: "78392"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Robert Altman"
-      performer: "Michael Berresse"
-      person_id: "78466"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Rob Camilletti"
-      performer: "Michael Campayno"
-      person_id: "78517"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Michael Fatica"
-      person_id: "78651"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Michael Graceffa"
-      person_id: "78722"
       billing: null
       start: null
       end: null
@@ -177,13 +86,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble"
-      performer: "Sam Lips"
-      person_id: "98144"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "\"Star\" Cher"
       performer: "Stephanie J Block"
       person_id: "101142"
@@ -191,23 +93,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble"
-      performer: "Taurean Everett"
-      person_id: "103128"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "\"Lady\" Cher"
       performer: "Teal Wicks"
       person_id: "103153"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Tiana Okoye"
-      person_id: "104877"
       billing: null
       start: null
       end: null
@@ -1578,21 +1466,8 @@ No pre-Broadway engagement recorded.
 | Dave Clark Five; Ensemble | Michael Graceffa |
 | Dave Clark Five; Male ET Reporter; Ensemble | Sam Lips |
 | Dave Clark Five; Steve the Scribe; Ensemble | Blaine Krauss |
-| Ensemble | Taurean Everett |
-| Ensemble | Tiana Okoye |
 | Ensemble | Blaine Alden Krauss |
-| Ensemble | Carleigh Bettiol |
-| Ensemble | Charlie Williams |
-| Ensemble | Christopher Vo |
-| Ensemble | Alena Watters |
-| Ensemble | Angel Reda |
-| Ensemble | Jennifer Rias |
-| Ensemble | Marija Abney |
-| Ensemble | Michael Fatica |
-| Ensemble | Michael Graceffa |
-| Ensemble | Sam Lips |
 | Georgia Holt | Emily Skinner |
-| Gregg Allman | Matthew Hydzik |
 | Gregg Allman; John Southall | Matthew Hydzik |
 | Lady | Teal Wicks |
 | Performer | Tory Trowbridge |
@@ -1600,14 +1475,11 @@ No pre-Broadway engagement recorded.
 | Performer | Michael Tacconi |
 | Performer | Ryan Worsing |
 | Phil Spector; Top of the Pops Host; Sid the Censor; Infomercial Director; Ensemble | Michael Fatica |
-| Rob Camilletti | Michael Campayno |
 | Rob Camilletti; Lee | Michael Campayno |
-| Robert Altman | Michael Berresse |
 | Sonny Bono | Jarrod Spector |
 | Star | Stephanie J Block |
 | Studio Singer; Cherelle; Ensemble | Tiana Okoye |
 | Studio Singer; Cherelle; Ensemble | Alena Watters |
-| The Dark Lady | Ashley Blair Fitzgerald |
 | The Dark Lady; Ensemble | Ashley Blair Fitzgerald |
 
 Roles are alphabetical; the source does not preserve billing order.

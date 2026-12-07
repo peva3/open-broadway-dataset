@@ -135,13 +135,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "John; Judas"
-      performer: "Wallace Smith"
-      person_id: "108853"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Company"
       performer: "Uzo Aduba"
       person_id: "106481"
@@ -1012,7 +1005,6 @@ No pre-Broadway engagement recorded.
 | Company | Nick Blaemire |
 | Jesus | Hunter Parrish |
 | John/Judas | Wallace Smith |
-| John; Judas | Wallace Smith |
 | Performer | Telly Leung |
 | Performer | Uzo Aduba |
 | Performer | Celisse Henderson |

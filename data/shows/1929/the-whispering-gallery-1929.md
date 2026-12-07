@@ -86,13 +86,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Robert Condell"
-      performer: "Hugh Miller"
-      person_id: "47711"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Jim Stowell"
       performer: "Olga Katzin"
       person_id: "85755"
@@ -227,7 +220,6 @@ No pre-Broadway engagement recorded.
 | Lady Elliot | Bertha Belmore |
 | Martin Condell; Robert Condell | Hugh Miller |
 | Morgan | Charles Warburton |
-| Robert Condell | Hugh Miller |
 | Sir Hugh Elliot | Charles Esdale |
 | Tom Arnott | Edmund George |
 

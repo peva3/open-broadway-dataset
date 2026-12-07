@@ -45,13 +45,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Bill Allsbrook"
-      person_id: "11023"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Bonnie"
       performer: "Bonnie Franklin"
       person_id: "12413"
@@ -62,20 +55,6 @@ people:
     - character: "Buzz Richards"
       performer: "Brandon Maggart"
       person_id: "12662"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Autograph Seeker"
-      performer: "Carol Petri"
-      person_id: "14800"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dancer"
-      performer: "David Anderson"
-      person_id: "21493"
       billing: null
       start: null
       end: null
@@ -123,22 +102,8 @@ people:
       end: null
       note: null
     - character: "Singer"
-      performer: "Howard Kahl"
-      person_id: "47450"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Singer"
       performer: "Jeannette Seibert"
       person_id: "54098"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Singer"
-      performer: "Jerry Wyatt"
-      person_id: "55054"
       billing: null
       start: null
       end: null
@@ -146,13 +111,6 @@ people:
     - character: "Dancer"
       performer: "Joan Bell"
       person_id: "55824"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "John Anania"
-      person_id: "56773"
       billing: null
       start: null
       end: null
@@ -227,23 +185,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Nat Horne"
-      person_id: "83725"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Dancer"
       performer: "Nicholas Dante"
       person_id: "84553"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Orrin Reiley"
-      person_id: "86172"
       billing: null
       start: null
       end: null
@@ -1300,7 +1244,6 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| Autograph Seeker | Carol Petri |
 | Autograph Seeker; Carol; Dancer | Carol Petri |
 | Bartender; Singer | Jerry Wyatt |
 | Bert | Tom Urich |
@@ -1308,7 +1251,6 @@ No pre-Broadway engagement recorded.
 | Bob; Singer | Howard Kahl |
 | Bonnie | Bonnie Franklin |
 | Buzz Richards | Brandon Maggart |
-| Dancer | David Anderson |
 | Dancer | Debi Carpenter |
 | Dancer | Ed Nolfi |
 | Dancer | Gene Foote |
@@ -1327,13 +1269,9 @@ No pre-Broadway engagement recorded.
 | Dancer; Musician | Eugene Kelton |
 | Danny; Dancer | Bill Allsbrook |
 | Duane Fox | Lee Roy Reams |
-| Ensemble/Other Roles | Bill Allsbrook |
 | Ensemble/Other Roles | Ed Nolfi |
-| Ensemble/Other Roles | John Anania |
 | Ensemble/Other Roles | Marybeth Kurdock |
 | Ensemble/Other Roles | Mike Misita |
-| Ensemble/Other Roles | Nat Horne |
-| Ensemble/Other Roles | Orrin Reiley |
 | Ensemble/Other Roles | Renee Baughman |
 | Ensemble/Other Roles | Sammy Williams |
 | Ensemble/Other Roles | Sheilah Rae |
@@ -1347,9 +1285,7 @@ No pre-Broadway engagement recorded.
 | Piano Player; Singer; TV Director | Orrin Reiley |
 | Singer | Ernestine Jackson |
 | Singer | Henrietta Valor |
-| Singer | Howard Kahl |
 | Singer | Jeannette Seibert |
-| Singer | Jerry Wyatt |
 | Singer | Laurie Franks |
 | Singer | Sheilah Rae |
 | Stan Harding | Ray Becker |

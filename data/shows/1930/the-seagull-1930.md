@@ -93,13 +93,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Madame Arkadina"
-      performer: "Mary Morris"
-      person_id: "76129"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "The Cook"
       performer: "Robert Parsons"
       person_id: "94639"
@@ -242,7 +235,6 @@ No pre-Broadway engagement recorded.
 | A Housemaid | Evelyn Hill |
 | Dr. Dorn | Carroll Ashburn |
 | Konstantin Treplev | Lewis Leverett |
-| Madame Arkadina | Mary Morris |
 | Madame Arkadina; Nina | Mary Morris |
 | Masha | Dorothy Yokel |
 | Medvedenko | Ian Wolfe |

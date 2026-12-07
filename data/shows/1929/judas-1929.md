@@ -44,23 +44,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Matthew"
-      performer: "Charles Halton"
-      person_id: "16434"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Flavius"
       performer: "Charles Henderson"
       person_id: "16465"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Peter"
-      performer: "Doan Borup"
-      person_id: "23682"
       billing: null
       start: null
       end: null
@@ -131,13 +117,6 @@ people:
     - character: "John"
       performer: "William Challee"
       person_id: "110375"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Caiphas"
-      performer: "William Courtleigh"
-      person_id: "110434"
       billing: null
       start: null
       end: null
@@ -309,7 +288,6 @@ No pre-Broadway engagement recorded.
 | A Priest of the Guard | Joseph Redalieu |
 | Akiba; Matthew | Charles Halton |
 | Andrew | Harold Moffet |
-| Caiphas | William Courtleigh |
 | Caiphas; Simon Ish Kerioth | William Courtleigh |
 | First Priest | John O'Meara |
 | Flavius | Charles Henderson |
@@ -319,9 +297,7 @@ No pre-Broadway engagement recorded.
 | Joseph of Arimathea | Robert Barrat |
 | Judas | Basil Rathbone |
 | Marcus; Peter | Doan Borup |
-| Matthew | Charles Halton |
 | Naomi | Dorothy Cumming |
-| Peter | Doan Borup |
 | Rebekah | Jennie Eustace |
 | Second Priest | Tom Hayes |
 | Third Priest | A Lymmborn |

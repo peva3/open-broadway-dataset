@@ -51,34 +51,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Unnamed role"
-      performer: "Dorothy Gish"
-      person_id: "25103"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Eduardo Ciannelli"
-      person_id: "27619"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Edward Rigby"
-      person_id: "28248"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Eugene Powers"
-      person_id: "32418"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "The Sergeant's Wife"
       performer: "Flavia Arcaro"
       person_id: "33798"
@@ -86,23 +58,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Unnamed role"
-      performer: "Frank Conlan"
-      person_id: "35316"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Merchant"
       performer: "Harold Johnsrud"
       person_id: "43331"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "J Edward Bromberg"
-      person_id: "49387"
       billing: null
       start: null
       end: null
@@ -117,34 +75,6 @@ people:
     - character: "A Constable"
       performer: "Joseph Sauers"
       person_id: "59993"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Lina Abarbanell"
-      person_id: "67695"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Owen Meech"
-      person_id: "86424"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Romney Brent"
-      person_id: "95589"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Theodore Hart"
-      person_id: "104143"
       billing: null
       start: null
       end: null
@@ -384,16 +314,6 @@ No pre-Broadway engagement recorded.
 | Pytor Ivánovich Dóbchinsky | Owen Meech |
 | The Mayor | Claude Cooper |
 | The Sergeant's Wife | Flavia Arcaro |
-| Unnamed role | Theodore Hart |
-| Unnamed role | Dorothy Gish |
-| Unnamed role | Eduardo Ciannelli |
-| Unnamed role | Edward Rigby |
-| Unnamed role | Eugene Powers |
-| Unnamed role | Frank Conlan |
-| Unnamed role | J Edward Bromberg |
-| Unnamed role | Lina Abarbanell |
-| Unnamed role | Owen Meech |
-| Unnamed role | Romney Brent |
 | Waiter | William Challee |
 | Ã“ssip | J Edward Bromberg |
 

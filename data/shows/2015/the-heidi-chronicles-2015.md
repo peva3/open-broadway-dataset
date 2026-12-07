@@ -45,13 +45,6 @@ people:
       end: null
       note: null
     - character: "Waiter"
-      performer: "Andy Truschinski"
-      person_id: "4912"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Waiter"
       performer: "Ben Graney"
       person_id: "9193"
       billing: null
@@ -72,13 +65,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Clara"
-      performer: "Elise Kibler"
-      person_id: "29430"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Scoop Rosenbaum"
       performer: "Jason Biggs"
       person_id: "53108"
@@ -86,23 +72,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Debbie"
-      performer: "Leighton Bryan"
-      person_id: "65819"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Heidi"
       performer: "Therese Plaehn"
       person_id: "104285"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Betsy"
-      performer: "Tracee Chimo"
-      person_id: "106042"
       billing: null
       start: null
       end: null
@@ -735,11 +707,8 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Becky; Clara; Denise | Elise Kibler |
-| Betsy | Tracee Chimo |
 | Chris Boxer; Mark; Waiter; Ray | Andy Truschinski |
-| Clara | Elise Kibler |
 | Clara | Amelia McClain |
-| Debbie | Leighton Bryan |
 | Fran; Molly; Betsy; April | Tracee Chimo |
 | Heidi | Therese Plaehn |
 | Heidi Holland | Elisabeth Moss |
@@ -747,7 +716,6 @@ No pre-Broadway engagement recorded.
 | Peter Patrone | Bryce Pinkham |
 | Scoop Rosenbaum | Jason Biggs |
 | Susan Johnston | Ali Ahn |
-| Waiter | Andy Truschinski |
 | Waiter | Ben Graney |
 
 Roles are alphabetical; the source does not preserve billing order.

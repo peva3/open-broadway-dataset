@@ -149,20 +149,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Innkeeper"
-      performer: "Philip Loeb"
-      person_id: "89777"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "A Eunuch"
-      performer: "Ralph Glover"
-      person_id: "91069"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble"
       performer: "Richardson Brown"
       person_id: "93290"
@@ -208,13 +194,6 @@ people:
     - character: "Dancing Idol"
       performer: "Violetta Aoki"
       person_id: "107740"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Radiance and Felicity"
-      performer: "William Griffith"
-      person_id: "110714"
       billing: null
       start: null
       end: null
@@ -602,7 +581,6 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| A Eunuch | Ralph Glover |
 | A Eunuch; Holy Emperor | Ralph Glover |
 | A Very Narrow-Minded Owl; Radiance and Felicity | William Griffith |
 | Another Eunuch | Alan Lowe |
@@ -645,7 +623,6 @@ No pre-Broadway engagement recorded.
 | Ensemble | Marie Felday |
 | Ensemble | Pauline Hartman |
 | Ensemble | Urlida Smith |
-| Innkeeper | Philip Loeb |
 | Innkeeper; Produndity and Meditation | Philip Loeb |
 | Leader of Khonghouses | Marshall Bradford |
 | Li-Li Wee | Betty Starbuck |
@@ -654,7 +631,6 @@ No pre-Broadway engagement recorded.
 | Miss Smile of a Rose at the Dawning of Spring | Dorothy Roy |
 | Miss Smile of a Rose at the Dawning of Spring | Dorothy Roye |
 | Prince Tao-Tee | Starke Patterson |
-| Radiance and Felicity | William Griffith |
 | San Toy | George Ali |
 | The Tartar Chief | George Houston |
 

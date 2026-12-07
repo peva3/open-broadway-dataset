@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Buffy"
-      performer: "Julie Harris"
-      person_id: "61183"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Abby Wood; Austin Dickinson; Buffy; Charles Wadsworth; Edward Dickinson; Emily Elizabeth Dickinson; Emily Norcross Dickinson; James Francis Billings; Jennie Hitchcock; Lavinia Dickinson; Maggie Maher; Mary Lyon; Susan Gilbert Dickinson; Thomas Wentworth Higginson; Uriah Crowell"
       performer: "Julie Harris"
       person_id: "61183"
@@ -308,7 +301,6 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Abby Wood; Austin Dickinson; Buffy; Charles Wadsworth; Edward Dickinson; Emily Elizabeth Dickinson; Emily Norcross Dickinson; James Francis Billings; Jennie Hitchcock; Lavinia Dickinson; Maggie Maher; Mary Lyon; Susan Gilbert Dickinson; Thomas Wentworth Higginson; Uriah Crowell | Julie Harris |
-| Buffy | Julie Harris |
 
 Roles are alphabetical; the source does not preserve billing order.
 

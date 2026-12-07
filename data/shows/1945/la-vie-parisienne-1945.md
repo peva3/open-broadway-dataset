@@ -58,13 +58,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Delivery Person"
-      performer: "Bonnie Murray"
-      person_id: "12438"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Comte Raoul de Gardefu"
       performer: "Brian Lawrence"
       person_id: "12893"
@@ -135,23 +128,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Delivery Person"
-      performer: "George Bakos"
-      person_id: "38331"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ballet"
       performer: "Gloria Morgan"
       person_id: "41113"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Newsboy"
-      performer: "Irene E Sherrock"
-      person_id: "48434"
       billing: null
       start: null
       end: null
@@ -199,13 +178,6 @@ people:
       end: null
       note: null
     - character: "Chorus"
-      performer: "Jeannette Weise"
-      person_id: "54101"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Chorus"
       performer: "John J Girt"
       person_id: "57801"
       billing: null
@@ -233,23 +205,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Alphonse"
-      performer: "Lee Edwards"
-      person_id: "65606"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Evelyn"
       performer: "Lillian Andersen"
       person_id: "67268"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Chorus"
-      performer: "Loretta Schere"
-      person_id: "68618"
       billing: null
       start: null
       end: null
@@ -283,22 +241,8 @@ people:
       end: null
       note: null
     - character: "Chorus"
-      performer: "Nicholas J Insardi"
-      person_id: "84580"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Chorus"
       performer: "Patricia Glennon"
       person_id: "86991"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Chorus"
-      performer: "Phillip George"
-      person_id: "89910"
       billing: null
       start: null
       end: null
@@ -318,13 +262,6 @@ people:
       end: null
       note: null
     - character: "Chorus"
-      performer: "Roy Ballard"
-      person_id: "96485"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Chorus"
       performer: "Salvatore Cosentino"
       person_id: "98016"
       billing: null
@@ -334,13 +271,6 @@ people:
     - character: "Ballet"
       performer: "Stephen Billings"
       person_id: "101204"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Custom Inspector"
-      performer: "Sylvan Evans"
-      person_id: "102593"
       billing: null
       start: null
       end: null
@@ -616,7 +546,6 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| Alphonse | Lee Edwards |
 | Alphonse; Gontran | Lee Edwards |
 | Ballet | Stephen Billings |
 | Ballet | Deanne Benmore |
@@ -636,19 +565,14 @@ No pre-Broadway engagement recorded.
 | Chorus | Flora Previn |
 | Chorus | Jean Mary Lawrence |
 | Chorus | Jean Reeves |
-| Chorus | Jeannette Weise |
 | Chorus | John J Girt |
 | Chorus | June Dunn |
-| Chorus | Loretta Schere |
 | Chorus | Louise Barnhart |
 | Chorus | Mary Lou Wallace |
 | Chorus | Millicent Lewis |
 | Chorus | Barkev Vartanyan |
-| Chorus | Nicholas J Insardi |
 | Chorus | Patricia Glennon |
-| Chorus | Phillip George |
 | Chorus | Rosalind Guest |
-| Chorus | Roy Ballard |
 | Chorus | Salvatore Cosentino |
 | Chorus; Custom Inspector | Sylvan Evans |
 | Chorus; Custom Inspector | Nicholas J Insardi |
@@ -659,17 +583,13 @@ No pre-Broadway engagement recorded.
 | Chorus; Policeman | Roy Ballard |
 | Chorus; Station Master | Phillip George |
 | Comte Raoul de Gardefu | Brian Lawrence |
-| Custom Inspector | Sylvan Evans |
-| Delivery Person | Bonnie Murray |
 | Delivery Person | Doris Sward |
-| Delivery Person | George Bakos |
 | Evelyn | Lillian Andersen |
 | Flower-Girl; Chorus | Loretta Schere |
 | Gabrielle | Frances Watkins |
 | Jackson | David Morris |
 | Metella | Marion Carter |
 | Mr. Hutchinson | Arthur Newman |
-| Newsboy | Irene E Sherrock |
 | Premiere Dansueuse | Elena Kramarr |
 | Premiere Dansueuse | James Lyons |
 | Premiere Dansueuse | Anna Istomina |

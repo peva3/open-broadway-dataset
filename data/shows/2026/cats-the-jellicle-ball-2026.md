@@ -121,13 +121,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Unnamed role"
-      performer: "Kya Azeen"
-      person_id: "pbp-kyaazeen"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Magical Mister Mistoffelees"
       performer: "Robert “Silk” Mason"
       person_id: "pbp-robertsilkmason"
@@ -1496,7 +1489,6 @@ No pre-Broadway engagement recorded.
 | Sillabub | Teddy Wilson, Jr. |
 | Tumblebrutus | Primo Thee Ballerino |
 | Unnamed role | Ernest Mingo |
-| Unnamed role | Kya Azeen |
 | Victoria | Baby Byrne |
 
 Roles are alphabetical; the source does not preserve billing order.

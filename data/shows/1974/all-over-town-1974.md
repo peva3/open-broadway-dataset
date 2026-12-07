@@ -149,13 +149,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Detective Kirby"
-      performer: "Richard Karron"
-      person_id: "92865"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Beebee Morris"
       performer: "Ruth Baker"
       person_id: "97049"
@@ -426,7 +419,6 @@ No pre-Broadway engagement recorded.
 | Charles Cogan | Jim Jansen |
 | Colonel Martin Hopkins | William LeMassena |
 | Demetrius; Detective Kirby | Richard Karron |
-| Detective Kirby | Richard Karron |
 | Detective Peterson | Barney Martin |
 | Dr. Lionel Morris | Barnard Hughes |
 | Francine | Hershey Miller |

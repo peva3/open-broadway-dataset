@@ -72,13 +72,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "The Waggle Kid"
-      performer: "Christine Nowell"
-      person_id: "17959"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Twicklehampton School Girl"
       performer: "Clare Meynell"
       person_id: "18579"
@@ -247,13 +240,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "The Waggle Kid"
-      performer: "June Day"
-      person_id: "61405"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble"
       performer: "Ken Twitchell Jr."
       person_id: "63241"
@@ -261,23 +247,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Twicklehampton School Girl"
-      performer: "Leone Exton"
-      person_id: "66480"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Jotham Valley's Ladies Aid"
       performer: "Mabel Curtis"
       person_id: "70962"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Mrs. Whipple"
-      performer: "Marion Clayton"
-      person_id: "73998"
       billing: null
       start: null
       end: null
@@ -313,13 +285,6 @@ people:
     - character: "Ensemble"
       performer: "Norman Schwab"
       person_id: "85491"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Miss Hubbard"
-      performer: "Phyllis Konstam"
-      person_id: "90063"
       billing: null
       start: null
       end: null
@@ -373,23 +338,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Murray Wilkins"
-      performer: "Scoville Wishard"
-      person_id: "99103"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "The Waggle Kid"
       performer: "Tom Kennedy"
       person_id: "105468"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "The Waggle Kid"
-      performer: "Valerie Exton"
-      person_id: "106592"
       billing: null
       start: null
       end: null
@@ -667,10 +618,7 @@ No pre-Broadway engagement recorded.
 | Jotham Valley's Ladies Aid; Mrs. Whipple | Marion Clayton |
 | Jotham Valley's Ladies Aid; Twicklehampton School Girl | Leone Exton |
 | Mart Billings | Bill Stubbs |
-| Miss Hubbard | Phyllis Konstam |
 | Moose | Dwight Boileau |
-| Mrs. Whipple | Marion Clayton |
-| Murray Wilkins | Scoville Wishard |
 | Murray Wilkins; Nielson | Scoville Wishard |
 | Sarah | Greta Stollery |
 | Seth Jotham | Dick Stollery |
@@ -681,15 +629,11 @@ No pre-Broadway engagement recorded.
 | The Judge | Eugene Bedford |
 | The Teacher; The Waggle Kid | June Day |
 | The Waggle Kid | Tom Kennedy |
-| The Waggle Kid | Valerie Exton |
-| The Waggle Kid | Christine Nowell |
 | The Waggle Kid | David Allen |
-| The Waggle Kid | June Day |
 | The Waggle Kid; Twicklehampton School Girl | Valerie Exton |
 | The Waggle Kid; Twicklehampton School Girl | Christine Nowell |
 | Twicklehampton School Girl | Clare Meynell |
 | Twicklehampton School Girl | Juliet Rodd |
-| Twicklehampton School Girl | Leone Exton |
 | Twicklehampton School Girl | Molly Corner |
 | Twicklehampton School Girl | Barbara Jardine |
 | Twicklehampton School Girl | Nancy Hore Ruthven |

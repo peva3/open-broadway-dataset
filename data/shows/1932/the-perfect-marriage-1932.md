@@ -58,13 +58,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Henri, the Father"
-      performer: "Harold Gould"
-      person_id: "43290"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Henri, the Son (Act II)"
       performer: "Jackie Kelk"
       person_id: "50813"
@@ -213,7 +206,6 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Bernard Catalan | George Gaul |
 | Georges Fleury | George Baxter |
-| Henri, the Father | Harold Gould |
 | Henri, the Father; Henri, the Son (Act I and III) | Harold Gould |
 | Henri, the Son (Act II) | Jackie Kelk |
 | Louise Morel | Fay Bainter |

@@ -58,13 +58,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Clarence"
-      performer: "Bolen High"
-      person_id: "12367"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Earl of Westmoreland"
       performer: "Carl Strano"
       person_id: "14394"
@@ -191,23 +184,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Fluellen"
-      performer: "Joseph Maher"
-      person_id: "59807"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Isabel"
       performer: "June Prud'Homme"
       person_id: "61491"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Davy"
-      performer: "Kristoffer Tabori"
-      person_id: "64189"
       billing: null
       start: null
       end: null
@@ -219,13 +198,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Duke of Orleans"
-      performer: "Martin Broomfield"
-      person_id: "75224"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Mistress Quickly"
       performer: "Mary Doyle"
       person_id: "75711"
@@ -233,23 +205,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "M. Le Fer"
-      performer: "Mervyn Haines Jr."
-      person_id: "78318"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble"
       performer: "Michael Diamond"
       person_id: "78604"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Bates"
-      performer: "Michael Parish"
-      person_id: "79045"
       billing: null
       start: null
       end: null
@@ -278,20 +236,6 @@ people:
     - character: "Chorus"
       performer: "Robert Foxworth"
       person_id: "94121"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Governor of Harfleur"
-      performer: "Robert Jackson"
-      person_id: "94297"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Cambridge"
-      performer: "Robert Scogin"
-      person_id: "94789"
       billing: null
       start: null
       end: null
@@ -334,13 +278,6 @@ people:
     - character: "Voice of Falstaff"
       performer: "Tony Van Bridge"
       person_id: "105984"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Charles VI"
-      performer: "Wyman Pendleton"
-      person_id: "112153"
       billing: null
       start: null
       end: null
@@ -636,27 +573,21 @@ No pre-Broadway engagement recorded.
 | Alice | Patricia Elliott |
 | Archbishop of Canterbury; Fluellen | Joseph Maher |
 | Bardolph | Roger Serbagi |
-| Bates | Michael Parish |
 | Bates; Translator; Chorus | Michael Parish |
 | Bishop of Ely; Charles VI | Wyman Pendleton |
 | Bourbon; Cambridge | Robert Scogin |
 | Boy; Davy | Kristoffer Tabori |
-| Cambridge | Robert Scogin |
-| Charles VI | Wyman Pendleton |
 | Chorus | Fredric Glenn |
 | Chorus | Riggs O'Hara |
 | Chorus | Robert Foxworth |
-| Clarence | Bolen High |
 | Clarence; Ensemble | Bolen High |
 | Constable of France | Jack Ryland |
 | Dauphin | Daniel Davis |
 | Dauphin | Danny Davis |
-| Davy | Kristoffer Tabori |
 | Duke of Bedford | Ellis Richardson |
 | Duke of Burgundy; Governor of Harfleur | Robert Jackson |
 | Duke of Exeter | G Wood |
 | Duke of Gloucester | John LaGioia |
-| Duke of Orleans | Martin Broomfield |
 | Duke of Orleans; Scroop | Martin Broomfield |
 | Earl of Westmoreland | Carl Strano |
 | Ensemble | Tim Riley |
@@ -673,14 +604,11 @@ No pre-Broadway engagement recorded.
 | Ensemble | Archibald Walker |
 | Ensemble | Michael Diamond |
 | Ensemble | Ben Simon |
-| Fluellen | Joseph Maher |
-| Governor of Harfleur | Robert Jackson |
 | Gower | Barry Corbin |
 | Grey; M. Le Fer | Mervyn Haines Jr. |
 | Isabel | June Prud'Homme |
 | Katherine | Roberta Maxwell |
 | King Henry V | Len Cariou |
-| M. Le Fer | Mervyn Haines Jr. |
 | Mistress Quickly | Mary Doyle |
 | Montjoy | Tom Klunis |
 | Nym | Herbert Foster |

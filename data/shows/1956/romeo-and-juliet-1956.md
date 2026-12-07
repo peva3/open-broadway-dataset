@@ -254,13 +254,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Musician"
-      performer: "Timothy Parkes"
-      person_id: "105090"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble"
       performer: "Tom Kneebone"
       person_id: "105472"
@@ -585,7 +578,6 @@ No pre-Broadway engagement recorded.
 | Lady Montague | Jennifer Wilson |
 | Mercutio | Paul Rogers |
 | Montague | Denis Holmes |
-| Musician | Timothy Parkes |
 | Nurse to Juliet | Wynne Clark |
 | Page to Paris | John Greenwood |
 | Paris | Jeremy Brett |

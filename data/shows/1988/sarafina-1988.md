@@ -30,44 +30,9 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Performer"
-      performer: "Baby Cele"
-      person_id: "8056"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Congo Hadebe"
-      person_id: "19426"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Timba"
       performer: "Cosmas Sithole"
       person_id: "19863"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Dumisani Dlamini"
-      person_id: "25922"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Harrison White"
-      person_id: "43692"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Khumbuzile Dlamini"
-      person_id: "63751"
       billing: null
       start: null
       end: null
@@ -79,30 +44,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Performer"
-      performer: "Leleti Khumalo"
-      person_id: "65899"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Linda Mchunu"
-      person_id: "67796"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Teaspoon"
       performer: "Lindiwe Dlamini"
       person_id: "67845"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Lindiwe Hlengwa"
-      person_id: "67846"
       billing: null
       start: null
       end: null
@@ -121,20 +65,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Performer"
-      performer: "Nandi Ndlovu"
-      person_id: "83631"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Nhlanhla Ngema"
-      person_id: "84513"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Dumadu"
       performer: "Nonhlanhla Mbambo"
       person_id: "85158"
@@ -145,13 +75,6 @@ people:
     - character: "Magundane"
       performer: "Ntomb'khona Dlamini"
       person_id: "85565"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Pat Mlaba"
-      person_id: "86836"
       billing: null
       start: null
       end: null
@@ -170,23 +93,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Performer"
-      performer: "Thandani Mavimbela"
-      person_id: "103650"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Thankdekile"
       performer: "Thandekile Nhlanhla"
       person_id: "103651"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Thandi Zulu"
-      person_id: "103652"
       billing: null
       start: null
       end: null
@@ -1174,20 +1083,7 @@ No pre-Broadway engagement recorded.
 | Magundane | Ntomb'khona Dlamini |
 | Mistress It's a Pity | Baby Cele |
 | Nandi | Nandi Ndlovu |
-| Performer | Thandani Mavimbela |
-| Performer | Thandi Zulu |
 | Performer | Vanessa Williams |
-| Performer | Congo Hadebe |
-| Performer | Dumisani Dlamini |
-| Performer | Harrison White |
-| Performer | Khumbuzile Dlamini |
-| Performer | Leleti Khumalo |
-| Performer | Linda Mchunu |
-| Performer | Lindiwe Hlengwa |
-| Performer | Baby Cele |
-| Performer | Nandi Ndlovu |
-| Performer | Nhlanhla Ngema |
-| Performer | Pat Mlaba |
 | Police Sergeant | Mubi Mofokeng |
 | Priest | Thandani Mavimbela |
 | S'Ginci | Mhlathi Khuzwayo |

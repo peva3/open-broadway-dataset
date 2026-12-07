@@ -100,13 +100,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Miss Brown"
-      performer: "Carolyn Nolte"
-      person_id: "15050"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Parker"
       performer: "Cecil Owen"
       person_id: "15609"
@@ -194,13 +187,6 @@ people:
     - character: "Ensemble"
       performer: "Elva Pomfret"
       person_id: "30474"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "A Policeman"
-      performer: "Emil Cote"
-      person_id: "30578"
       billing: null
       start: null
       end: null
@@ -457,13 +443,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ruby"
-      performer: "Ruby Keeler"
-      person_id: "96737"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Buckley"
       performer: "Sam Morton"
       person_id: "98164"
@@ -534,23 +513,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Willie"
-      performer: "Will Ahern"
-      person_id: "109917"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Mrs. Brewster"
       performer: "Winifred Harris"
       person_id: "111958"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Miss Smith"
-      performer: "Woodey Lee Wilson"
-      person_id: "112100"
       billing: null
       start: null
       end: null
@@ -586,13 +551,6 @@ people:
     - character: "Carrie; Miss Brown"
       performer: "Carolyn Nolte"
       person_id: "15050"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "The Governor; The Governor"
-      performer: "Harry Short"
-      person_id: "44397"
       billing: null
       start: null
       end: null
@@ -803,7 +761,6 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| A Policeman | Emil Cote |
 | A Policeman; Ensemble | Emil Cote |
 | Abe Cohen | Charles Dale |
 | August Brewster | Frank Kingdon |
@@ -866,8 +823,6 @@ No pre-Broadway engagement recorded.
 | Izzy | Alex Calm |
 | Mamie; Ruby | Ruby Keeler |
 | Mickey O'Brien | Dick Keene |
-| Miss Brown | Carolyn Nolte |
-| Miss Smith | Woodey Lee Wilson |
 | Moe Zimmermann | Joe Smith |
 | Monk | Lester Hope |
 | Mrs. Brewster | Winifred Harris |
@@ -879,12 +834,9 @@ No pre-Broadway engagement recorded.
 | Organ Grinder | Edward Maurelli |
 | Parker | Cecil Owen |
 | Perkins | T F Thomas |
-| Ruby | Ruby Keeler |
 | Sergeant Daley | Fiske O'Hara |
 | The Governor | Harry Short |
-| The Governor; The Governor | Harry Short |
 | Whitey | Charles Gale |
-| Willie | Will Ahern |
 
 Roles are alphabetical; the source does not preserve billing order.
 

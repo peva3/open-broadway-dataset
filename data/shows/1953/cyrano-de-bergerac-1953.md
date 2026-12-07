@@ -58,13 +58,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "A Porter"
-      performer: "Benedict MacQuarrie"
-      person_id: "9361"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Lise"
       performer: "Betty Bartley"
       person_id: "10476"
@@ -131,13 +124,6 @@ people:
     - character: "Cadet of Gascoyne"
       performer: "Garry Cowen"
       person_id: "37649"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Gordon Nelson"
-      person_id: "41329"
       billing: null
       start: null
       end: null
@@ -261,13 +247,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Cook"
-      performer: "Peter Buchan"
-      person_id: "89049"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Cadet of Gascoyne"
       performer: "Peter Harris"
       person_id: "89211"
@@ -313,20 +292,6 @@ people:
     - character: "Ensemble"
       performer: "Roberta MacDonald"
       person_id: "95069"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "A Capuchin"
-      performer: "Robinson Stone"
-      person_id: "95208"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Citizen's Son"
-      performer: "Sandy Campbell"
-      person_id: "98533"
       billing: null
       start: null
       end: null
@@ -618,7 +583,6 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| A Capuchin | Robinson Stone |
 | A Cavalier | Peter Brandon |
 | A Citizen | Wallace Widdecombe |
 | A Comedienne | Jill Kraft |
@@ -632,7 +596,6 @@ No pre-Broadway engagement recorded.
 | A Nun | Ann Chisholm |
 | A Nun | Marijane Maricle |
 | A Poet | Vincent Donahue |
-| A Porter | Benedict MacQuarrie |
 | A Porter; Another Poet | Benedict MacQuarrie |
 | A Soubrette | Tamar Cooper |
 | An Orange Girl | Lori March |
@@ -649,10 +612,8 @@ No pre-Broadway engagement recorded.
 | Carbon de Castel Jaloux | G Wood |
 | Christian De Neuvillette | Douglas Watson |
 | Christian De Neuvillette | Douglass Watson |
-| Citizen's Son | Sandy Campbell |
 | Citizen's Son; Cook | Sandy Campbell |
 | Comte de Guiche | Ralph Clanton |
-| Cook | Peter Buchan |
 | Cook | Philip Prindle |
 | Cyrano de Bergerac | José Ferrer |
 | Ensemble | Eva Rubinstein |
@@ -673,7 +634,6 @@ No pre-Broadway engagement recorded.
 | Roxane's Duenna | Paula Laurence |
 | Sister Claire | Linda Berlin |
 | Sister Marthe | Jarmila Daubek |
-| Unnamed role | Gordon Nelson |
 | Vicomte de Valvert | Dean Cetrulo |
 
 Roles are alphabetical; the source does not preserve billing order.

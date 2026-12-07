@@ -31,13 +31,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Ensemble/Other Roles"
-      performer: "Adele Jergens"
-      person_id: "1004"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Sozanoff"
       performer: "Alexander Asro"
       person_id: "2575"
@@ -59,20 +52,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Barbara Pond"
-      person_id: "8356"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Second Secretary"
-      performer: "Beverly Hosier"
-      person_id: "10936"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Mackenzie"
       performer: "Charles Campbell"
       person_id: "16044"
@@ -87,37 +66,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Chet Bree"
-      person_id: "17568"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Jerry Granger"
       performer: "Dean Carlton"
       person_id: "22559"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "One of The Buccaneers"
-      performer: "Don Cortez"
-      person_id: "23928"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Dorothea Jackson"
-      person_id: "24807"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Dorothy Benson"
-      person_id: "24870"
       billing: null
       start: null
       end: null
@@ -143,30 +94,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Eugene Sigaloff"
-      person_id: "32449"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Guest"
       performer: "Evelyn Bonefine"
       person_id: "32813"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Evelyn Kelly"
-      person_id: "32917"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Evelyn Moser"
-      person_id: "32960"
       billing: null
       start: null
       end: null
@@ -181,13 +111,6 @@ people:
     - character: "Secretary to Mr. Goodhue"
       performer: "Gene Kelly"
       person_id: "37970"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Photographer"
-      performer: "George E Mack"
-      person_id: "38650"
       billing: null
       start: null
       end: null
@@ -220,13 +143,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Jack Seymour"
-      person_id: "50646"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Secretary to Mr. Goodhue"
       performer: "Jack Stanton"
       person_id: "50678"
@@ -255,20 +171,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble/Other Roles"
-      performer: "John Eliot"
-      person_id: "57380"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Naval Attache"
-      performer: "John Panter"
-      person_id: "58298"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Kostya"
       performer: "Joseph Kallini"
       person_id: "59710"
@@ -279,20 +181,6 @@ people:
     - character: "One of Les Girls"
       performer: "June Le Roy"
       person_id: "61452"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "June Leroy"
-      person_id: "61453"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Kay Picture"
-      person_id: "62875"
       billing: null
       start: null
       end: null
@@ -346,20 +234,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "One of The Buccaneers"
-      performer: "Michael J Forbes"
-      person_id: "78790"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Mildred Chenaval"
-      person_id: "79723"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Dolly Winslow"
       performer: "Mildred Fenton"
       person_id: "79751"
@@ -375,43 +249,8 @@ people:
       end: null
       note: null
     - character: "Ensemble/Other Roles"
-      performer: "Nancy Lee"
-      person_id: "83526"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
       performer: "Paul Bartels"
       person_id: "87447"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Pearl Harris"
-      person_id: "88377"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Peter Lopoukin"
-      person_id: "89303"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Secretary to Mr. Goodhue"
-      performer: "Roy Ross"
-      person_id: "96621"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "One of Les Girls"
-      performer: "Ruth Bond"
-      person_id: "97063"
       billing: null
       start: null
       end: null
@@ -437,27 +276,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Stanton Bier"
-      person_id: "100989"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "One of The Buccaneers"
-      performer: "Thomas Jafollo"
-      person_id: "104569"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Veva Selwood"
-      person_id: "107065"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "One of Les Girls"
       performer: "Vicki Belling"
       person_id: "107088"
@@ -472,23 +290,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Stalin"
-      performer: "Walter Armin"
-      person_id: "108917"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Secretary to Mr. Goodhue"
       performer: "Walter Long"
       person_id: "109179"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Walter Monroe"
-      person_id: "109209"
       billing: null
       start: null
       end: null
@@ -503,13 +307,6 @@ people:
     - character: "Buckley Joyce Thomas"
       performer: "William Gaxton"
       person_id: "110668"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "William Lilling"
-      person_id: "111077"
       billing: null
       start: null
       end: null
@@ -997,31 +794,11 @@ No pre-Broadway engagement recorded.
 | Decorator; One of The Buccaneers | Michael J Forbes |
 | Dolly Winslow | Mary Martin |
 | Dolly Winslow | Mildred Fenton |
-| Ensemble/Other Roles | Adele Jergens |
-| Ensemble/Other Roles | Stanton Bier |
-| Ensemble/Other Roles | Veva Selwood |
-| Ensemble/Other Roles | Walter Monroe |
-| Ensemble/Other Roles | William Lilling |
 | Ensemble/Other Roles | "i" Charles Campbell |
-| Ensemble/Other Roles | Chet Bree |
-| Ensemble/Other Roles | Dorothea Jackson |
-| Ensemble/Other Roles | Dorothy Benson |
 | Ensemble/Other Roles | Dorothy Compton |
-| Ensemble/Other Roles | Eugene Sigaloff |
-| Ensemble/Other Roles | Evelyn Kelly |
-| Ensemble/Other Roles | Evelyn Moser |
 | Ensemble/Other Roles | Grace Gillen |
-| Ensemble/Other Roles | Jack Seymour |
 | Ensemble/Other Roles | Joel Friend |
-| Ensemble/Other Roles | John Eliot |
-| Ensemble/Other Roles | June Leroy |
-| Ensemble/Other Roles | Kay Picture |
-| Ensemble/Other Roles | Mildred Chenaval |
-| Ensemble/Other Roles | Nancy Lee |
-| Ensemble/Other Roles | Barbara Pond |
 | Ensemble/Other Roles | Paul Bartels |
-| Ensemble/Other Roles | Pearl Harris |
-| Ensemble/Other Roles | Peter Lopoukin |
 | First Reporter; One of The Buccaneers | William Lilling |
 | First Secretary; One of Les Girls | Ruth Bond |
 | Folkin | Ivan Izmailov |
@@ -1049,7 +826,6 @@ No pre-Broadway engagement recorded.
 | Mrs. Goodhue's Daughter | Mildred Chenaval |
 | Mrs. Goodhue's Daughter | Ruth Daye |
 | Mrs. Goodhue's Daughter | April |
-| Naval Attache | John Panter |
 | Naval Attache; One of The Buccaneers | John Panter |
 | One of Les Girls | Vicki Belling |
 | One of Les Girls | Zynaid Spencer |
@@ -1066,29 +842,21 @@ No pre-Broadway engagement recorded.
 | One of Les Girls | Nancy Lee |
 | One of Les Girls | Barbara Pond |
 | One of Les Girls | Pearl Harris |
-| One of Les Girls | Ruth Bond |
 | One of Les Girls; Second Secretary | Beverly Hosier |
-| One of The Buccaneers | Thomas Jafollo |
 | One of The Buccaneers | Walter Munroe |
-| One of The Buccaneers | Don Cortez |
 | One of The Buccaneers | Eddie Heisler |
-| One of The Buccaneers | Michael J Forbes |
 | One of The Buccaneers; Waiter | Don Cortez |
-| Photographer | George E Mack |
 | Prince Alexander Thomofsky | Eugene Sigaloff |
 | Reporter | Chet Bree |
 | Second Reporter | Walter Monroe |
-| Second Secretary | Beverly Hosier |
 | Secretary | Stanton Bier |
 | Secretary to Mr. Goodhue | Walter Long |
 | Secretary to Mr. Goodhue | Gene Kelly |
 | Secretary to Mr. Goodhue | Jack Stanton |
 | Secretary to Mr. Goodhue | Maurice Kelly |
-| Secretary to Mr. Goodhue | Roy Ross |
 | Secretary; Secretary to Mr. Goodhue | Jack Seymour |
 | Secretary; Secretary to Mr. Goodhue | Roy Ross |
 | Sozanoff | Alexander Asro |
-| Stalin | Walter Armin |
 | Unnamed role | Mildred Fenton |
 
 Roles are alphabetical; the source does not preserve billing order.

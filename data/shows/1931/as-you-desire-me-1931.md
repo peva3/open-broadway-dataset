@@ -44,13 +44,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "A Maid"
-      performer: "Charlotte Orr"
-      person_id: "17360"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "A Young Man"
       performer: "Cledge Roberts"
       person_id: "18949"
@@ -330,7 +323,6 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | A Doctor | John O'Meara |
-| A Maid | Charlotte Orr |
 | A Maid; A Nurse | Charlotte Orr |
 | A Young Man | Cledge Roberts |
 | Another Woman | Amy Jonap |

@@ -86,13 +86,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Marinetta"
-      performer: "Evelyn Goodrich"
-      person_id: "32886"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Andrea"
       performer: "Francis Dears"
       person_id: "34989"
@@ -525,7 +518,6 @@ No pre-Broadway engagement recorded.
 | Margherita | Mabel Moore |
 | Margherita | Marie Adels |
 | Marinetta | Eudora Hunner |
-| Marinetta | Evelyn Goodrich |
 | Marinetta; Duchess | Evelyn Goodrich |
 | Melchior | Stephen Irving |
 | Melchior | Marcel Dill |

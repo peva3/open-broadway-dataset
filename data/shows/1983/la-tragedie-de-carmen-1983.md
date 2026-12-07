@@ -30,37 +30,9 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Unnamed role"
-      performer: "Agnès Host"
-      person_id: "1400"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Lillas Pastia"
       performer: "Alain Maratrat"
       person_id: "1732"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Lillas Pastia"
-      performer: "Andreas Katsulas"
-      person_id: "4613"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Anne Christine Biel"
-      person_id: "5952"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Beverly Morgan"
-      person_id: "10951"
       billing: null
       start: null
       end: null
@@ -93,20 +65,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Unnamed role"
-      performer: "Evan Bortnick"
-      person_id: "32696"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Howard Hensel"
-      person_id: "47429"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Carmen"
       performer: "Hélène Delavault"
       person_id: "47854"
@@ -117,13 +75,6 @@ people:
     - character: "Escamillo"
       performer: "Jake Gardner"
       person_id: "51091"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "James Hoback"
-      person_id: "51654"
       billing: null
       start: null
       end: null
@@ -142,23 +93,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Unnamed role"
-      performer: "Laurence Dale"
-      person_id: "65112"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Carmen"
       performer: "Patricia Schuman"
       person_id: "87111"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Peter Puzzo"
-      person_id: "89387"
       billing: null
       start: null
       end: null
@@ -177,13 +114,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Unnamed role"
-      performer: "Véronique Dietschy"
-      person_id: "108308"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "MicaÃ™la [Alternate]"
       performer: "Anne Christine Biel"
       person_id: "5952"
@@ -198,13 +128,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Carmen [Alternate]"
-      performer: "Cynthia Clarey"
-      person_id: "20190"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Don José [Alternate]"
       performer: "Laurence Dale"
       person_id: "65112"
@@ -212,44 +135,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Carmen [Alternate]"
-      performer: "Hélène Delavault"
-      person_id: "47854"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Lt. Zuniga [Alternate]"
-      performer: "Jean Paul Denizon"
-      person_id: "53837"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "MicaÃ™la [Alternate]"
       performer: "Véronique Dietschy"
       person_id: "108308"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Escamillo [Alternate]"
-      performer: "Carl Johan Falkman"
-      person_id: "14311"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Escamillo [Alternate]"
-      performer: "Jake Gardner"
-      person_id: "51091"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Carmen [Alternate]"
-      performer: "Emily Golden"
-      person_id: "30703"
       billing: null
       start: null
       end: null
@@ -282,13 +170,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Escamillo [Alternate]"
-      performer: "Ronald Madden"
-      person_id: "95782"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "MicaÃ™la [Alternate]"
       performer: "Beverly Morgan"
       person_id: "10951"
@@ -299,34 +180,6 @@ people:
     - character: "Don José [Alternate]"
       performer: "Peter Puzzo"
       person_id: "89387"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Escamillo [Alternate]"
-      performer: "John Rath"
-      person_id: "58407"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Carmen [Alternate]"
-      performer: "Eva Saurova"
-      person_id: "32669"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Carmen [Alternate]"
-      performer: "Patricia Schuman"
-      person_id: "87111"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Garcia [Alternate]"
-      performer: "Tapa Sudana"
-      person_id: "103072"
       billing: null
       start: null
       end: null
@@ -742,11 +595,6 @@ No pre-Broadway engagement recorded.
 | Carmen | Eva Saurova |
 | Carmen | Hélène Delavault |
 | Carmen | Patricia Schuman |
-| Carmen [Alternate] | Cynthia Clarey |
-| Carmen [Alternate] | Emily Golden |
-| Carmen [Alternate] | Eva Saurova |
-| Carmen [Alternate] | Hélène Delavault |
-| Carmen [Alternate] | Patricia Schuman |
 | Don José [Alternate] | Evan Bortnick |
 | Don José [Alternate] | Howard Hensel |
 | Don José [Alternate] | James Hoback |
@@ -756,30 +604,14 @@ No pre-Broadway engagement recorded.
 | Escamillo | Jake Gardner |
 | Escamillo | John Rath |
 | Escamillo | Ronald Madden |
-| Escamillo [Alternate] | Carl Johan Falkman |
-| Escamillo [Alternate] | Jake Gardner |
-| Escamillo [Alternate] | John Rath |
-| Escamillo [Alternate] | Ronald Madden |
 | Garcia | Tapa Sudana |
-| Garcia [Alternate] | Tapa Sudana |
 | Garcia [Alternate]; Lillas Pastia [Alternate]; Lt. Zuniga [Alternate]; Old Woman [Alternate] | Andreas Katsulas |
 | Lillas Pastia | Alain Maratrat |
-| Lillas Pastia | Andreas Katsulas |
 | Lt. Zuniga | Jean Paul Denizon |
-| Lt. Zuniga [Alternate] | Jean Paul Denizon |
 | MicaÃ™la [Alternate] | Véronique Dietschy |
 | MicaÃ™la [Alternate] | Beverly Morgan |
 | MicaÃ™la [Alternate] | Agnès Host |
 | MicaÃ™la [Alternate] | Anne Christine Biel |
-| Unnamed role | Véronique Dietschy |
-| Unnamed role | Beverly Morgan |
-| Unnamed role | Agnès Host |
-| Unnamed role | Evan Bortnick |
-| Unnamed role | Howard Hensel |
-| Unnamed role | James Hoback |
-| Unnamed role | Anne Christine Biel |
-| Unnamed role | Laurence Dale |
-| Unnamed role | Peter Puzzo |
 
 Roles are alphabetical; the source does not preserve billing order.
 

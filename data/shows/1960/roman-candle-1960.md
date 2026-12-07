@@ -100,13 +100,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Sgt. Smitty"
-      performer: "Stan Watt"
-      person_id: "100816"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Admiral Trenton"
       performer: "Stephen Elliott"
       person_id: "101254"
@@ -363,7 +356,6 @@ No pre-Broadway engagement recorded.
 | Senator John Winston | Lauren Gilbert |
 | Sgt. Eddie Remick | Eddie Firestone |
 | Sgt. Seidel | Tony Kraber |
-| Sgt. Smitty | Stan Watt |
 
 Roles are alphabetical; the source does not preserve billing order.
 

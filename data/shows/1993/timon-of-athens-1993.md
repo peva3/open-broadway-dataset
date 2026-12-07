@@ -37,13 +37,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "A Jeweller"
-      performer: "Alec Phoenix"
-      person_id: "2396"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Phrynia"
       performer: "Andi Davis"
       person_id: "4509"
@@ -75,13 +68,6 @@ people:
     - character: "Philotus"
       performer: "Brian Evaret Chandler"
       person_id: "12848"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Representative of Varro's"
-      performer: "Derek Smith"
-      person_id: "23130"
       billing: null
       start: null
       end: null
@@ -128,13 +114,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Alcibiades' Officer"
-      performer: "Jesse L Martin"
-      person_id: "55114"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Citizen"
       performer: "John Burton Willson"
       person_id: "57002"
@@ -170,13 +149,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Caphis"
-      performer: "Mark Niebuhr"
-      person_id: "74750"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "First Masseur"
       performer: "Martin Kildare"
       person_id: "75289"
@@ -205,13 +177,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "First Masseur"
-      performer: "Michael Stuhlbarg"
-      person_id: "79217"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Servilius"
       performer: "Michael Wiggins"
       person_id: "79291"
@@ -236,13 +201,6 @@ people:
     - character: "Hortensius"
       performer: "Richard Holmes"
       person_id: "92826"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "A Photographer"
-      performer: "Rod McLachlan"
-      person_id: "95265"
       billing: null
       start: null
       end: null
@@ -855,21 +813,17 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| A Jeweller | Alec Phoenix |
 | A Jeweller; Bandit | Alec Phoenix |
 | A Merchant | Jerry Lanning |
 | A Painter | Jefrey Alan Chandler |
 | A Painter; Representative of Isidore's | Jeffrey Alan Chandler |
-| A Photographer | Rod McLachlan |
 | A Photographer; Cupid | Rod McLachlan |
 | A Poet; Representative of Varro's | Derek Smith |
 | Alcibiades | Michael Cumpsty |
-| Alcibiades' Officer | Jesse L Martin |
 | Alcibiades' Officer; Second Masseur | Jesse L Martin |
 | An Old Athenian; Bandit; First Masseur | Michael Stuhlbarg |
 | Apemantus | John Franklyn Robbins |
 | Bandit; Caphis | Mark Niebuhr |
-| Caphis | Mark Niebuhr |
 | Citizen | Ted Hoffstatter |
 | Citizen | John Burton Willson |
 | Citizen | John Dybdahl |
@@ -877,7 +831,6 @@ No pre-Broadway engagement recorded.
 | Dancer | Evelyn W Ebo |
 | Dancer | Rebecca Sherman |
 | First Masseur | Martin Kildare |
-| First Masseur | Michael Stuhlbarg |
 | First Senator | Herb Foster |
 | Flaminius | Alec Mapa |
 | Flavius | Jack Ryland |
@@ -888,7 +841,6 @@ No pre-Broadway engagement recorded.
 | Lucullus | Tom Lacy |
 | Philotus | Brian Evaret Chandler |
 | Phrynia | Andi Davis |
-| Representative of Varro's | Derek Smith |
 | Second Senator | Michael Rudko |
 | Sempronius | Nicholas Kepros |
 | Servilius | Michael Wiggins |

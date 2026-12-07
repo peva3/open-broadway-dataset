@@ -30,48 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Performer"
-      performer: "Billy Magnussen"
-      person_id: "11569"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "David Hyde Pierce"
-      person_id: "21872"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Genevieve Angelson"
-      person_id: "38082"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Kristine Nielsen"
-      person_id: "64183"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Shalita Grant"
-      person_id: "99464"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Sigourney Weaver"
-      person_id: "100233"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Masha"
       performer: "Sigourney Weaver"
       person_id: "100233"
@@ -902,12 +860,6 @@ No pre-Broadway engagement recorded.
 | Cassandra | Shalita Grant |
 | Masha | Sigourney Weaver |
 | Nina | Genevieve Angelson |
-| Performer | Sigourney Weaver |
-| Performer | Billy Magnussen |
-| Performer | David Hyde Pierce |
-| Performer | Genevieve Angelson |
-| Performer | Kristine Nielsen |
-| Performer | Shalita Grant |
 | Sonia | Kristine Nielsen |
 | Spike | Billy Magnussen |
 | Unnamed role | Julie White |

@@ -51,13 +51,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Capt. Piedmont"
-      performer: "Charles Rule"
-      person_id: "16922"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Chrysanthemum"
       performer: "Cheri Welles"
       person_id: "17471"
@@ -128,13 +121,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Molly"
-      performer: "Hazel Weber Steck"
-      person_id: "44827"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Iris"
       performer: "Irene Cara"
       person_id: "48404"
@@ -152,13 +138,6 @@ people:
     - character: "2nd Soldier"
       performer: "James Senn"
       person_id: "52142"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Mrs. Opdyke"
-      performer: "Jeannette Seibert"
-      person_id: "54098"
       billing: null
       start: null
       end: null
@@ -194,13 +173,6 @@ people:
     - character: "Young Girl"
       performer: "Kathleen Robey"
       person_id: "62548"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Sprague Sergeant"
-      performer: "Larry Pool"
-      person_id: "64773"
       billing: null
       start: null
       end: null
@@ -254,13 +226,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Bellini"
-      performer: "Robert Mandan"
-      person_id: "94486"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Atlas"
       performer: "Robert Roman"
       person_id: "94751"
@@ -278,13 +243,6 @@ people:
     - character: "Goliath"
       performer: "Roy Barry"
       person_id: "96488"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Mrs. Savage"
-      performer: "Sandie Fields"
-      person_id: "98455"
       billing: null
       start: null
       end: null
@@ -341,13 +299,6 @@ people:
     - character: "Stiltsy"
       performer: "Roy Barry"
       person_id: "96488"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Don Bonnell"
-      person_id: "23915"
       billing: null
       start: null
       end: null
@@ -791,11 +742,9 @@ No pre-Broadway engagement recorded.
 | Acrobat | George Bunt |
 | Andrew | Giancarlo Esposito |
 | Atlas | Robert Roman |
-| Bellini | Robert Mandan |
 | Bellini; Gen. Parkinton | Robert Mandan |
 | Bob Jefferson | Bill Barrian |
 | Bob Jefferson | Bill Berrian |
-| Capt. Piedmont | Charles Rule |
 | Capt. Piedmont; Carter; Fireman | Charles Rule |
 | Chrysanthemum | Cheri Welles |
 | Chrysanthemum | Cheri Wells |
@@ -817,10 +766,7 @@ No pre-Broadway engagement recorded.
 | Maggie Flynn | Shirley Jones |
 | Mary O'Cleary | Jennifer Darling |
 | Mick | John Stanzel |
-| Molly | Hazel Weber Steck |
 | Molly; Mrs. Van Stock; Tessie | Hazel Weber Steck |
-| Mrs. Opdyke | Jeannette Seibert |
-| Mrs. Savage | Sandie Fields |
 | Mrs. Vanderhoff | Sibyl Bowan |
 | Mulligan Sergeant | David Vosburgh |
 | O'Brian | Stanley Simmonds |
@@ -829,11 +775,9 @@ No pre-Broadway engagement recorded.
 | Pansy | Stephanie Mills |
 | Phineas | Jack Cassidy |
 | Soldier Ed Walters | Dallas Johann |
-| Sprague Sergeant | Larry Pool |
 | Stiltsy | Roy Barry |
 | The Clown | Jack Cassidy |
 | Timmy | William James |
-| Unnamed role | Don Bonnell |
 | Violet | Sharon Brown |
 | Violet | Sharon Catherine Brown |
 | Walter | Douglas Grant |

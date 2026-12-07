@@ -149,34 +149,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "The Nurse"
-      performer: "Siobhan McCarthy"
-      person_id: "100340"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Child [Alternate]"
-      performer: "Dylan Denton"
-      person_id: "26001"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Child [Alternate]"
-      performer: "Alexander Scheitinger"
-      person_id: "2694"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Child [Alternate]"
-      performer: "Michael Tommer"
-      person_id: "79236"
-      billing: null
-      start: null
-      end: null
-      note: null
   understudies:
     - character: "Aegeus; Creon; Messenger; Tutor"
       performer: "Chris McKinney"
@@ -660,9 +632,6 @@ No pre-Broadway engagement recorded.
 | Child | Dylan Denton |
 | Child | Alexander Scheitinger |
 | Child | Michael Tommer |
-| Child [Alternate] | Dylan Denton |
-| Child [Alternate] | Alexander Scheitinger |
-| Child [Alternate] | Michael Tommer |
 | Chorus | Susan Salmon |
 | Chorus | Joyce Henderson |
 | Chorus | Kirsten Campbell |
@@ -675,7 +644,6 @@ No pre-Broadway engagement recorded.
 | Messenger | Derek Hutchinson |
 | Nurse | Siobhan McCarthy |
 | Nurse | Aidan Sullivan |
-| The Nurse | Siobhan McCarthy |
 | Tutor | Robin Laing |
 
 Roles are alphabetical; the source does not preserve billing order.

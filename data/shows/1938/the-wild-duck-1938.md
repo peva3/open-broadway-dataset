@@ -72,13 +72,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Unnamed role"
-      performer: "Myrtle Miller"
-      person_id: "83212"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Relling"
       performer: "Traver Hutchins"
       person_id: "106097"
@@ -255,7 +248,6 @@ No pre-Broadway engagement recorded.
 | Molvik | J Allen Hamilton |
 | Mrs. Sörby | Myrtle Miller |
 | Relling | Traver Hutchins |
-| Unnamed role | Myrtle Miller |
 | Werle | Eric Franson |
 
 Roles are alphabetical; the source does not preserve billing order.

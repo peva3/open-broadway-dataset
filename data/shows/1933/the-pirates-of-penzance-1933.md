@@ -95,20 +95,6 @@ people:
       end: null
       note: null
     - character: "Ensemble"
-      performer: "Frances Baviello"
-      person_id: "34543"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Edith"
-      performer: "Frances Moore"
-      person_id: "34760"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
       performer: "Frank Clarke"
       person_id: "35304"
       billing: null
@@ -202,13 +188,6 @@ people:
     - character: "Ensemble"
       performer: "Kenneth Brown"
       person_id: "63297"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Mabel Thompson"
-      person_id: "71117"
       billing: null
       start: null
       end: null
@@ -314,13 +293,6 @@ people:
     - character: "Edith; Ensemble"
       performer: "Frances Moore"
       person_id: "34760"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Major General Stanley"
-      performer: "Frank Moulan"
-      person_id: "35793"
       billing: null
       start: null
       end: null
@@ -482,7 +454,6 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| Edith | Frances Moore |
 | Edith; Ensemble | Frances Moore |
 | Edward | William Danforth |
 | Ensemble | Thomas Green |
@@ -493,7 +464,6 @@ No pre-Broadway engagement recorded.
 | Ensemble | Charlotte LaRose |
 | Ensemble | Donald Walters |
 | Ensemble | Eleanor Manning |
-| Ensemble | Frances Baviello |
 | Ensemble | Frank Clarke |
 | Ensemble | Frederick Grieve |
 | Ensemble | Geraldine Olive |
@@ -507,7 +477,6 @@ No pre-Broadway engagement recorded.
 | Ensemble | John Willard |
 | Ensemble | Kaye Janice |
 | Ensemble | Kenneth Brown |
-| Ensemble | Mabel Thompson |
 | Ensemble | Madeline de Souter |
 | Ensemble | Margaret Walker |
 | Ensemble | Mary Hennessy |
@@ -520,7 +489,6 @@ No pre-Broadway engagement recorded.
 | Ensemble; Kate | Mabel Thompson |
 | Frederic | Roy Cropper |
 | Mabel | Ruth Altman |
-| Major General Stanley | Frank Moulan |
 | Major-General Stanley | Frank Moulan |
 | Richard | Herbert Waterous |
 | Ruth | Vera Ross |

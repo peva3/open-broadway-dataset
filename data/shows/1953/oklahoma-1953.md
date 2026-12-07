@@ -45,13 +45,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Kate"
-      performer: "Barbara Reisman"
-      person_id: "8360"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Dancing Ensemble"
       performer: "Bette Burton"
       person_id: "10411"
@@ -66,37 +59,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Singer"
-      performer: "Bob Lord"
-      person_id: "12072"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Aggie"
-      performer: "Cathy Conklin"
-      person_id: "15516"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Cord Elam"
       performer: "Charles Hart"
       person_id: "16450"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Singing Ensemble"
-      performer: "Charles Rule"
-      person_id: "16922"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Singer"
-      performer: "Charles Scott"
-      person_id: "16963"
       billing: null
       start: null
       end: null
@@ -255,13 +220,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Dancer"
-      performer: "Lynne Broadbent"
-      person_id: "70488"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ellen"
       performer: "Maggi Nelson"
       person_id: "71612"
@@ -307,13 +265,6 @@ people:
     - character: "Andrew Carnes"
       performer: "Owen Martin"
       person_id: "86422"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dancer"
-      performer: "Patti Parsons"
-      person_id: "87361"
       billing: null
       start: null
       end: null
@@ -650,7 +601,6 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Ado Annie Carnes | Barbara Cook |
-| Aggie | Cathy Conklin |
 | Aggie; Dancing Ensemble | Cathy Conklin |
 | Ali Hakim | David Le Grant |
 | Andrew Carnes | Owen Martin |
@@ -666,10 +616,8 @@ No pre-Broadway engagement recorded.
 | Dancer | Georganne Shaw |
 | Dancer | Joe Ribeau |
 | Dancer | John Pero Jr. |
-| Dancer | Lynne Broadbent |
 | Dancer | Marguerite Stewart |
 | Dancer | Nick Dana |
-| Dancer | Patti Parsons |
 | Dancer | Ronnie Landry |
 | Dancing Ensemble | Bette Burton |
 | Dancing Ensemble | Tom Pickler |
@@ -691,17 +639,13 @@ No pre-Broadway engagement recorded.
 | Fred; Singing Ensemble | Charles Scott |
 | Gertie Cummings | Judy Rawlings |
 | Jud Fry | Alfred Cibelli Jr. |
-| Kate | Barbara Reisman |
 | Kate; Singing Ensemble | Barbara Reisman |
 | Laurey | Florence Henderson |
 | Mike; Singing Ensemble | Bob Lord |
-| Singer | Bob Lord |
-| Singer | Charles Scott |
 | Singer | Heidi Palmer |
 | Singer | Lenore Arnold |
 | Singer | Marylin Hardy |
 | Singing Ensemble | William Ambler |
-| Singing Ensemble | Charles Rule |
 | Singing Ensemble | Christopher Golden |
 | Singing Ensemble | Dino Dante |
 | Singing Ensemble | Frances Irby |

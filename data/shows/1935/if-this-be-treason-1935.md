@@ -72,13 +72,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "British Ambassador"
-      performer: "Edgar Kent"
-      person_id: "26918"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Fulton"
       performer: "Frank Dae"
       person_id: "35350"
@@ -384,7 +377,6 @@ No pre-Broadway engagement recorded.
 | Baron Ishiwara | George Hirose |
 | Brainard | Thomas Chalmers |
 | Bright | Donald MacKenzie |
-| British Ambassador | Edgar Kent |
 | British Ambassador; General Nogatu | Edgar Kent |
 | Dickinson | Boyd Davis |
 | Dr. Fujimoto | Takashi Ohta |

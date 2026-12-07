@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Doris (Approximately Now)"
-      performer: "Anne Jackson"
-      person_id: "5840"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Willie (1920)"
       performer: "Ben Kapen"
       person_id: "9228"
@@ -44,30 +37,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ollie H (1920)"
-      performer: "Eli Wallach"
-      person_id: "29303"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Willie (Approximately Now)"
-      performer: "Hume Cronyn"
-      person_id: "47793"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Young Men"
       performer: "James Staley"
       person_id: "52172"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Wesley (1920)"
-      performer: "Richard Backus"
-      person_id: "92486"
       billing: null
       start: null
       end: null
@@ -327,15 +299,11 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Doris (1945); Doris (Approximately Now); Grandmother H (1920); Joan (Approximately Now); Mother H (1895) | Anne Jackson |
-| Doris (Approximately Now) | Anne Jackson |
 | Grandfather Huntziger (1895); Willie (1920); Willie (1945); Willie (Approximately Now) | Hume Cronyn |
 | Joan (Approximately Now) | Virginia Kiser |
 | Ollie H (1895); Ollie H (1920); Wesley (1945); Wesley (Approximately Now) | Eli Wallach |
-| Ollie H (1920) | Eli Wallach |
 | Walter (1945); Wendall (Approximately Now); Wesley (1920); Willie (1895) | Richard Backus |
-| Wesley (1920) | Richard Backus |
 | Willie (1920) | Ben Kapen |
-| Willie (Approximately Now) | Hume Cronyn |
 | Young Men | James Staley |
 
 Roles are alphabetical; the source does not preserve billing order.

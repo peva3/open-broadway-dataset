@@ -65,13 +65,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Performer"
-      performer: "Dianne Walker"
-      person_id: "23431"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Dancer"
       performer: "Eugene Fleming"
       person_id: "32350"
@@ -89,13 +82,6 @@ people:
     - character: "Dancer"
       performer: "Germaine Goodson"
       person_id: "40070"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Jimmy Slyde"
-      person_id: "55705"
       billing: null
       start: null
       end: null
@@ -1636,8 +1622,6 @@ No pre-Broadway engagement recorded.
 | Hoofer | Lon Chaney |
 | Hoofer | Ralph Brown |
 | Performer | Carrie Smith |
-| Performer | Dianne Walker |
-| Performer | Jimmy Slyde |
 | Performer | Linda Hopkins |
 | Performer | Ruth Brown |
 | Singer | Carrie Smith |

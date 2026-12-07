@@ -45,13 +45,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Pocker Rocker"
-      performer: "Bruce Paine"
-      person_id: "13228"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Roadie"
       performer: "Chet D'Elia"
       person_id: "17570"
@@ -146,13 +139,6 @@ people:
     - character: "Singer"
       performer: "Judy De Angelis"
       person_id: "60772"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Playeress"
-      performer: "Judy Gibson"
-      person_id: "60783"
       billing: null
       start: null
       end: null
@@ -286,13 +272,6 @@ people:
     - character: "Ensemble"
       performer: "Tommy Aguilar"
       person_id: "105708"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Grave Digger"
-      performer: "William Parry"
-      person_id: "111294"
       billing: null
       start: null
       end: null
@@ -736,7 +715,6 @@ No pre-Broadway engagement recorded.
 | Ensemble | Prudence Darby |
 | Ensemble | Sandi Orcutt |
 | Gertrude | Leata Galloway |
-| Grave Digger | William Parry |
 | Grave Digger; Singer | William Parry |
 | Guildenstern | Winston DeWitt Hemsley |
 | Hamlet | Larry Marshall |
@@ -746,8 +724,6 @@ No pre-Broadway engagement recorded.
 | Laertes | Philip Casnoff |
 | Ophelia | Beverly D'Angelo |
 | Player | Irving Lee |
-| Playeress | Judy Gibson |
-| Pocker Rocker | Bruce Paine |
 | Pocker Rocker; Singer | Bruce Paine |
 | Polonius | Randal Wilson |
 | Priest | Meat Loaf |

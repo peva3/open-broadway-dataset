@@ -65,13 +65,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Annabella Schmidt"
-      performer: "Jennifer Ferrin"
-      person_id: "54521"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Richard Hannay"
       performer: "Mark Shanahan"
       person_id: "74799"
@@ -115,22 +108,8 @@ people:
       end: null
       note: null
     - character: "Unnamed role"
-      performer: "Jennifer Ferrin"
-      person_id: "54521"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
       performer: "Jill Paice"
       person_id: "55402"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Cliff Saunders"
-      person_id: "19046"
       billing: null
       start: null
       end: null
@@ -1377,7 +1356,6 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Annabella Schmidt | Claire Brownell |
-| Annabella Schmidt | Jennifer Ferrin |
 | Annabella Schmidt/Pamela/Margaret | Jennifer Ferrin |
 | Man #1 | Cliff Saunders |
 | Man #2 | Cameron Folmar |
@@ -1385,10 +1363,8 @@ No pre-Broadway engagement recorded.
 | Richard Hannay | "i" Charles Edwards |
 | Richard Hannay | Mark Shanahan |
 | Richard Hannay | Charles Edwards |
-| Unnamed role | Cliff Saunders |
 | Unnamed role | Francesca Faridany |
 | Unnamed role | Jeffrey Kuhn |
-| Unnamed role | Jennifer Ferrin |
 | Unnamed role | Jill Paice |
 | Unnamed role | Sam Robards |
 | Unnamed role | Sean Mahon |

@@ -93,13 +93,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Television News Commentator"
-      performer: "Tony Cummings"
-      person_id: "105870"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Connie"
       performer: "Tracy Brooks Swope"
       person_id: "106063"
@@ -110,13 +103,6 @@ people:
     - character: "Marco; Television News Commentator [Recorded Voice]"
       performer: "Tony Cummings"
       person_id: "105870"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Aerobic Dance Instructor [Recorded Voice]"
-      performer: "B J Ward"
-      person_id: "7938"
       billing: null
       start: null
       end: null
@@ -387,7 +373,6 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Aerobic Dance Instructor | B J Ward |
-| Aerobic Dance Instructor [Recorded Voice] | B J Ward |
 | Ben | John McMartin |
 | Connie | Tracy Brooks Swope |
 | Joe | Donald E Fischer |
@@ -397,7 +382,6 @@ No pre-Broadway engagement recorded.
 | Sal | Theodore Sorel |
 | Scott | Anthony Shaw |
 | Sophia | Hallie Foote |
-| Television News Commentator | Tony Cummings |
 | Vinnie | Gordon Rigsby |
 
 Roles are alphabetical; the source does not preserve billing order.

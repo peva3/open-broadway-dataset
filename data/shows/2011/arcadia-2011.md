@@ -86,13 +86,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Captain Brice, RN"
-      performer: "Glenn Fleshler"
-      person_id: "40965"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Chloë Coverly"
       performer: "Grace Gummer"
       person_id: "41537"
@@ -117,13 +110,6 @@ people:
     - character: "Lady Croom"
       performer: "Margaret Colin"
       person_id: "72346"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Gus Coverly"
-      performer: "Noah Robbins"
-      person_id: "85063"
       billing: null
       start: null
       end: null
@@ -745,12 +731,10 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Bernard Nightingale | Billy Crudup |
 | Captain Brice | Glenn Fleshler |
-| Captain Brice, RN | Glenn Fleshler |
 | Chloë Coverly | Grace Gummer |
 | Chloë Coverly | Alyssa May Gold |
 | Ezra Chater | David Turner |
 | Gus Coverly | Jack Cutmore Scott |
-| Gus Coverly | Noah Robbins |
 | Gus Coverly/Augustus Coverly | Noah Robbins |
 | Hannah Jarvis | Lia Williams |
 | Jellaby | Edward James Hyland |

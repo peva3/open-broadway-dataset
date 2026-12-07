@@ -37,13 +37,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Yvette Pottier"
-      performer: "Barbara Harris"
-      person_id: "8245"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ordinance Officer"
       performer: "Benjamin Hammer"
       person_id: "9402"
@@ -51,23 +44,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Catholic Sergeant"
-      performer: "Bruce Glover"
-      person_id: "13171"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Eilif"
       performer: "Conrad Bromberg"
       person_id: "19493"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Soldier"
-      performer: "Donald Hotton"
-      person_id: "24275"
       billing: null
       start: null
       end: null
@@ -86,23 +65,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Soldier"
-      performer: "Eugene Roche"
-      person_id: "32428"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Chaplain"
       performer: "Gene Wilder"
       person_id: "38055"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Regimental Clerk"
-      performer: "Harry Eno"
-      person_id: "43939"
       billing: null
       start: null
       end: null
@@ -114,37 +79,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Old Woman"
-      performer: "Jane Hoffman"
-      person_id: "52617"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Yvette Pottier"
       performer: "Jenny Egan"
       person_id: "54648"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Lieutenant"
-      performer: "John Harkins"
-      person_id: "57659"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Peasant"
-      performer: "John Randolph"
-      person_id: "58402"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Peasant"
-      performer: "Louis Guss"
-      person_id: "69103"
       billing: null
       start: null
       end: null
@@ -514,36 +451,27 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| Catholic Sergeant | Bruce Glover |
 | Catholic Sergeant; Soldier | Bruce Glover |
 | Chaplain | Gene Wilder |
 | Cook | Mike Kellin |
 | Eilif | Conrad Bromberg |
 | Girl Singer; Yvette Pottier | Barbara Harris |
 | Kattrin | Zohra Lampert |
-| Lieutenant | John Harkins |
 | Lieutenant; One Eye | John Harkins |
 | Mother Courage | Estelle Parsons |
 | Mother Courage | Anne Bancroft |
 | Old Colonel; Soldier | Donald Hotton |
 | Old Soldier; Ordinance Officer | Ben Hammer |
-| Old Woman | Jane Hoffman |
 | Old Woman; Peasant | Jane Hoffman |
 | Ordinance Officer | Benjamin Hammer |
-| Peasant | John Randolph |
-| Peasant | Louis Guss |
 | Peasant; Protestant Sergeant | Louis Guss |
 | Peasant; Recruiting Officer; Soldier | John Randolph |
 | Peasant; Regimental Clerk | Harry Eno |
-| Regimental Clerk | Harry Eno |
-| Soldier | Donald Hotton |
-| Soldier | Eugene Roche |
 | Soldier; Swedish Commander | Eugene Roche |
 | Swiss Cheese | James Catusi |
 | Young Man | Richard Morse |
 | Young Soldier | Emil Mack |
 | Yvette Pottier | Jenny Egan |
-| Yvette Pottier | Barbara Harris |
 
 Roles are alphabetical; the source does not preserve billing order.
 

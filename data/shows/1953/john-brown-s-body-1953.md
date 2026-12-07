@@ -31,29 +31,8 @@ venues:
 people:
   cast:
     - character: "Choral Group"
-      performer: "Alexander Serbaroli"
-      person_id: "2700"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Choral Group"
       performer: "Barbara Ford"
       person_id: "8221"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Soloist"
-      performer: "Betty Benson"
-      person_id: "10482"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Choral Group"
-      performer: "Donna McDaniel"
-      person_id: "24464"
       billing: null
       start: null
       end: null
@@ -100,13 +79,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Performer"
-      performer: "Judith Anderson"
-      person_id: "60668"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Choral Group"
       performer: "Keith Carver"
       person_id: "62968"
@@ -135,13 +107,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Performer"
-      performer: "Raymond Massey"
-      person_id: "91759"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Choral Group"
       performer: "Robert Vaughn"
       person_id: "94927"
@@ -166,13 +131,6 @@ people:
     - character: "Choral Group"
       performer: "Smith Russell Jr."
       person_id: "100430"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Choral Group"
-      performer: "Stephen Considine"
-      person_id: "101228"
       billing: null
       start: null
       end: null
@@ -443,10 +401,7 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Choral Group | Smith Russell Jr. |
-| Choral Group | Stephen Considine |
 | Choral Group | William Longmire |
-| Choral Group | Donna McDaniel |
-| Choral Group | Alexander Serbaroli |
 | Choral Group | Gillian Grey |
 | Choral Group | Gordon B Wood |
 | Choral Group | Homer W Hall |
@@ -466,12 +421,9 @@ No pre-Broadway engagement recorded.
 | Choral Group; Soloist | Stephen Considine |
 | Choral Group; Soloist | Betty Benson |
 | Performer | Tyrone Power Jr. |
-| Performer | Judith Anderson |
-| Performer | Raymond Massey |
 | Principal | Judith Anderson |
 | Principal | Raymond Massey |
 | Principal | Tyrone Power |
-| Soloist | Betty Benson |
 
 Roles are alphabetical; the source does not preserve billing order.
 

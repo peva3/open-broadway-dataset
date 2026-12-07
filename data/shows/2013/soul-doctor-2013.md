@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Holy Beggar"
-      performer: "Abdur Rahim Jackson"
-      person_id: "550"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Swing / Dance Captain"
       performer: "Afra Hines"
       person_id: "1255"
@@ -86,20 +79,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Young Shlomo / Joel, Young Eli Chaim / Ira"
-      performer: "Ethan Khusidman"
-      person_id: "31916"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Holy Beggar, u/s Mother"
-      performer: "Heather Parcells"
-      person_id: "44884"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Holy Beggar, u/s Eli Chaim"
       performer: "Ian Paget"
       person_id: "47950"
@@ -121,23 +100,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Father/Rebbe /Cop / Ram Das, u/s Shlomo"
-      performer: "Jamie Jackson"
-      person_id: "52348"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Holy Beggar / Violinist"
       performer: "Maria Conti"
       person_id: "73069"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Moisheleh / Milt / Timothy Leary, u/s Father / Rebbe / Cop, u/s Reb Pinchas / Recording Engineer / Cop/ Ram Da"
-      performer: "Michael Paternostro"
-      person_id: "79051"
       billing: null
       start: null
       end: null
@@ -159,20 +124,6 @@ people:
     - character: "Eli Chaim / The Holy Hippie"
       performer: "Ryan Strand"
       person_id: "97566"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Holy Beggar / Cellist"
-      performer: "Tara Chambers"
-      person_id: "103077"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Young Shlomo / Joel, Young Eli Chaim / Ira"
-      performer: "Teddy Walsh"
-      person_id: "103362"
       billing: null
       start: null
       end: null
@@ -292,13 +243,6 @@ people:
     - character: "Holy Beggar; Synagogue President"
       performer: "Eric J Stockton"
       person_id: "31170"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Eli Chaim/The Holy Hippie"
-      performer: "Ryan Strand"
-      person_id: "97566"
       billing: null
       start: null
       end: null
@@ -991,20 +935,15 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Eli Chaim / The Holy Hippie | Ryan Strand |
-| Eli Chaim/The Holy Hippie | Ryan Strand |
 | Father/Rebbe | Jamie Jackson |
-| Father/Rebbe /Cop / Ram Das, u/s Shlomo | Jamie Jackson |
 | Holy Beggar | Tara Chambers |
 | Holy Beggar | Heather Parcells |
-| Holy Beggar | Abdur Rahim Jackson |
 | Holy Beggar | Maria Kistner Conti |
-| Holy Beggar / Cellist | Tara Chambers |
 | Holy Beggar / Guitarist | Dillon Kondor |
 | Holy Beggar / Guitarist | Eric J Stockton |
 | Holy Beggar / Violinist | Maria Conti |
 | Holy Beggar, u/s Eli Chaim | Ian Paget |
 | Holy Beggar, u/s Moisheleh / Milt / Timothy Leary | JC Schuster |
-| Holy Beggar, u/s Mother | Heather Parcells |
 | Holy Beggar, u/s Nina | Vasthy Mompoint |
 | Holy Beggar, u/s Ruth | Dianna Barger |
 | Holy Beggar, u/s Young Eli Chaim / Ira | Alexandra Frohlinger |
@@ -1016,7 +955,6 @@ No pre-Broadway engagement recorded.
 | Holy Beggar; Production Assistant | Alexandra Frohlinger |
 | Holy Beggar; Sinner | Abdur Rahim Jackson |
 | Holy Beggar; Synagogue President | Eric J Stockton |
-| Moisheleh / Milt / Timothy Leary, u/s Father / Rebbe / Cop, u/s Reb Pinchas / Recording Engineer / Cop/ Ram Da | Michael Paternostro |
 | Moisheleh/Milt | Michael Paternostro |
 | Mother | Jacqueline Antaramian |
 | Nina | Amber Iman |
@@ -1026,8 +964,6 @@ No pre-Broadway engagement recorded.
 | Shlomo | Eric Anderson |
 | Swing / Dance Captain | Afra Hines |
 | Swing, u/s Shlomo | Richard Cerato |
-| Young Shlomo / Joel, Young Eli Chaim / Ira | Teddy Walsh |
-| Young Shlomo / Joel, Young Eli Chaim / Ira | Ethan Khusidman |
 | Young Shlomo/Chassid/Joel; Young Eli Chaim/Chassid/Ira | Teddy Walsh |
 | Young Shlomo/Chassid/Joel; Young Eli Chaim/Chassid/Ira | Ethan Khusidman |
 

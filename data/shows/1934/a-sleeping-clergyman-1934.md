@@ -100,13 +100,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Charles Cameron, the second"
-      performer: "Glenn Anders"
-      person_id: "40949"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Wilkinson"
       performer: "Harry Joyner"
       person_id: "44101"
@@ -166,13 +159,6 @@ people:
     - character: "A Medical Student"
       performer: "Robert Haig"
       person_id: "94198"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Harriet Marshall"
-      performer: "Ruth Gordon"
-      person_id: "97178"
       billing: null
       start: null
       end: null
@@ -361,7 +347,6 @@ No pre-Broadway engagement recorded.
 | A Sleeping Clergyman | Frank Kingdon |
 | Aunt Walker | Alice John |
 | Charles Cameron, the first; Charles Cameron, the second | Glenn Anders |
-| Charles Cameron, the second | Glenn Anders |
 | Cousin Minnie | Gertrude Flynn |
 | Donovan | J Malcolm Dunn |
 | Dr. Cooper | J Colville Dunn |
@@ -372,7 +357,6 @@ No pre-Broadway engagement recorded.
 | Ensemble | Frank Henderson |
 | Ensemble | John Taylor |
 | Ensemble | Phoebe Gilbert |
-| Harriet Marshall | Ruth Gordon |
 | Harriet Marshall; Hope Cameron; Wilhelmina Cameron | Ruth Gordon |
 | John Hannah | Theodore Newton |
 | Lady Katherine Helliwell | Florence Britton |

@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Pat Nixon"
-      performer: "Angela Pierce"
-      person_id: "4981"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ladybird Johnson"
       performer: "Barbara Garrick"
       person_id: "8225"
@@ -65,20 +58,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "James Bevel"
-      performer: "Christopher Livingston"
-      person_id: "18108"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Richard Nixon"
-      performer: "David Garrison"
-      person_id: "21761"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Senator Everett Dirksen"
       performer: "Frank Wood"
       person_id: "36102"
@@ -100,34 +79,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Richard J. Daley"
-      performer: "Marc Kudisch"
-      person_id: "72019"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Stokely Carmichael"
-      performer: "Marchánt Davis"
-      person_id: "72139"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Robert McNamara"
-      performer: "Matthew Rauch"
-      person_id: "76759"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Coretta Scott King"
-      performer: "Nikkole Salter"
-      person_id: "84855"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Hubert Humphrey"
       performer: "Richard Thomas"
       person_id: "93194"
@@ -145,13 +96,6 @@ people:
     - character: "Ensemble"
       performer: "Ted Deasy"
       person_id: "103195"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Bob Moses"
-      performer: "Tramell Tillman"
-      person_id: "106095"
       billing: null
       start: null
       end: null
@@ -773,9 +717,7 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Adam Walinsky | Brian Dykstra |
 | Adam Walkinsky; Gen. William Westmoreland; Seymore Trammel; Stanley Levison; Gardner Ackley | Brian Dykstra |
-| Bob Moses | Tramell Tillman |
 | Bob Moses; Rev. Dobynes; Hosea Williams; Marquette Frye | Tramell Tillman |
-| Coretta Scott King | Nikkole Salter |
 | Coretta Scott King; Sally Childress | Nikkole Salter |
 | Dr. James Z. Appel; Richard J. Daley; General Earle Wheeler | Marc Kudisch |
 | Ensemble | Ted Deasy |
@@ -783,26 +725,20 @@ No pre-Broadway engagement recorded.
 | Gov. George Wallace; Sheriff Jim Clark; Norman Morrison; Richard Nixon | David Garrison |
 | Hubert Humphrey | Richard Thomas |
 | J. Edgar Hoover | Gordon Clapp |
-| James Bevel | Christopher Livingston |
 | James Bevel; Jimmie Lee Jackson | Christopher Livingston |
 | Ladybird Johnson | Barbara Garrick |
 | LBJ | Brian Cox |
 | Martin Luther King Jr. | Grantham Coleman |
-| Pat Nixon | Angela Pierce |
 | Pat Nixon; Sheriff's Auxiliary | Angela Pierce |
 | President Lyndon Baines Johnson | Brian Cox |
 | Rev. Martin Luther King Jr. | Grantham Coleman |
 | Rev. Ralph Abernathy; Rep. Adam Clayton Powell | Ty Jones |
 | Reverend Ralph Abernathy | Ty Jones |
-| Richard J. Daley | Marc Kudisch |
-| Richard Nixon | David Garrison |
 | Robert F. Kennedy | Bryce Pinkham |
-| Robert McNamara | Matthew Rauch |
 | Robert McNamara; Rep. Wilbur Mills | Matthew Rauch |
 | Sen. Everett Dirksen; "Deke" Deloach; Colonel Al Lingo; Clark Clifford | Frank Wood |
 | Senator Everett Dirksen | Frank Wood |
 | Senator Robert F. Kennedy | Bryce Pinkham |
-| Stokely Carmichael | Marchánt Davis |
 | Stokely Carmichael; John Lewis | Marchánt Davis |
 
 Roles are alphabetical; the source does not preserve billing order.

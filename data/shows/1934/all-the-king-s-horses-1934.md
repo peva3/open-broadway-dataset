@@ -100,13 +100,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Loli"
-      performer: "Frances Thress"
-      person_id: "34846"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Peasant"
       performer: "Frank Augustyn"
       person_id: "35186"
@@ -496,7 +489,6 @@ No pre-Broadway engagement recorded.
 | Lady in Waiting | Mora Vordkin |
 | Lady in Waiting | Naida Pahl |
 | Lady in Waiting; Loli | Frances Thress |
-| Loli | Frances Thress |
 | Peasant | Einar Holt |
 | Peasant | Frank Augustyn |
 | Peasant | Harold Freeman |

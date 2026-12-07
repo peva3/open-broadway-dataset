@@ -51,13 +51,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Dolores"
-      performer: "Heather MacRae"
-      person_id: "44875"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Myra"
       performer: "Jennifer Allen"
       person_id: "54496"
@@ -65,30 +58,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Army Sergeant"
-      performer: "Katie Klaus"
-      person_id: "62764"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Wedding Dress Saleswoman"
-      performer: "Kristine Zbornik"
-      person_id: "64184"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Jane Hurley"
       performer: "Leslie Kritzer"
       person_id: "66715"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Pasha"
-      performer: "Lori Wilner"
-      person_id: "68659"
       billing: null
       start: null
       end: null
@@ -110,13 +82,6 @@ people:
     - character: "Ralph Halloran"
       performer: "Matthew Scott"
       person_id: "76768"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Sam"
-      performer: "Philip Hoffman"
-      person_id: "89746"
       billing: null
       start: null
       end: null
@@ -1230,9 +1195,7 @@ No pre-Broadway engagement recorded.
 | Aggie | Faith Prince |
 | Aggie Hurley | Faith Prince |
 | Alice; Army Sergeant | Katie Klaus |
-| Army Sergeant | Katie Klaus |
 | Caterer; Dolores | Heather MacRae |
-| Dolores | Heather MacRae |
 | Jane Hurley | Britta Ollman |
 | Jane Hurley | Leslie Kritzer |
 | Janey | Leslie Rodriguez Kritzer |
@@ -1240,16 +1203,13 @@ No pre-Broadway engagement recorded.
 | Mrs. Halloran; Pasha | Lori Wilner |
 | Myra | Jennifer Allen |
 | Myra; Wedding Dress Saleswoman | Kristine Zbornik |
-| Pasha | Lori Wilner |
 | Ralph | Matt Cavenaugh |
 | Ralph Halloran | Matt Cavenaugh |
 | Ralph Halloran | Matthew Scott |
-| Sam | Philip Hoffman |
 | Tom | Tom Wopat |
 | Tom Hurley | Tom Wopat |
 | Tom Hurley | Mark Zimmerman |
 | Uncle Winston | Harvey Fierstein |
-| Wedding Dress Saleswoman | Kristine Zbornik |
 | Winston | Harvey Fierstein |
 
 Roles are alphabetical; the source does not preserve billing order.

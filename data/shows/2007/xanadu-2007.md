@@ -30,20 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Hermes"
-      performer: "Andre Ward"
-      person_id: "4559"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Thetis"
-      performer: "Anika Larsen"
-      person_id: "5066"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Melpomene"
       performer: "Annie Golden"
       person_id: "6040"
@@ -58,27 +44,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "'80s Singer"
-      performer: "Curtis Holbrook"
-      person_id: "20133"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Calliope"
-      performer: "Jackie Hoffman"
-      person_id: "50805"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "'40s Singer"
-      performer: "Kenita R Miller"
-      person_id: "63268"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Clio/Kira"
       performer: "Kerry Butler"
       person_id: "63562"
@@ -89,13 +54,6 @@ people:
     - character: "Featured Skater"
       performer: "Marty Thomas"
       person_id: "75433"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Melpomene"
-      performer: "Mary Testa"
-      person_id: "76296"
       billing: null
       start: null
       end: null
@@ -117,20 +75,6 @@ people:
     - character: "Danny"
       performer: "Stuart Marland"
       person_id: "101852"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Danny Maguire"
-      performer: "Tony Roberts"
-      person_id: "105955"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Curtis Holbrook"
-      person_id: "20133"
       billing: null
       start: null
       end: null
@@ -159,13 +103,6 @@ people:
     - character: "Unnamed role"
       performer: "Whoopi Goldberg"
       person_id: "109812"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Jackie Hoffman"
-      person_id: "50805"
       billing: null
       start: null
       end: null
@@ -1474,30 +1411,21 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| '40s Singer | Kenita R Miller |
-| '80s Singer | Curtis Holbrook |
-| Calliope | Jackie Hoffman |
 | Calliope, Aphrodite | Jackie Hoffman |
 | Clio/Kira | Kerry Butler |
 | Danny | Stuart Marland |
-| Danny Maguire | Tony Roberts |
 | Danny Maguire, Zeus | Tony Roberts |
 | Erato, Siren, '40s Singer, Eros, Hera | Kenita R Miller |
 | Euterpe, Siren, '40s Singer, Thetis | Anika Larsen |
 | Featured Skater | Marty Thomas |
 | Featured Skater #2 | David Tankersley |
-| Hermes | Andre Ward |
 | Melpomene | Annie Golden |
-| Melpomene | Mary Testa |
 | Melpomene, Medusa | Mary Testa |
 | Performer | Patti Murin |
 | Sonny | Cheyenne Jackson |
 | Terpsicore, Siren, '80s Singer, Hermes, Centaur | Andre Ward |
 | Thalia, Siren, Young Danny, '80s Singer, Cyclops | Curtis Holbrook |
-| Thetis | Anika Larsen |
 | Unnamed role | Whoopi Goldberg |
-| Unnamed role | Curtis Holbrook |
-| Unnamed role | Jackie Hoffman |
 | Unnamed role | Jacob ben Widmar |
 | Unnamed role | James Carpinello |
 | Unnamed role | Kyle Dean Massey |

@@ -65,27 +65,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Brighella"
-      performer: "Johnny Eliasen"
-      person_id: "58928"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Pierrot"
-      performer: "Rudolf Nureyev"
-      person_id: "96779"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "The Pianist"
-      performer: "Vivi Flindt"
-      person_id: "108113"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Baritone"
       performer: "William Metcalf"
       person_id: "111176"
@@ -402,16 +381,13 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Baritone | William Metcalf |
-| Brighella | Johnny Eliasen |
 | Brighella; Dancer | Johnny Eliasen |
 | Columbine; The Pianist | Vivi Flindt |
 | Dancer | Charthel Arthur |
 | Dancer | Diana Cartier Taylor |
 | Dancer | Gary Chryst |
 | Dancer; Pierrot; The Teacher | Rudolf Nureyev |
-| Pierrot | Rudolf Nureyev |
 | Soprano | Bethany Beardslee |
-| The Pianist | Vivi Flindt |
 | The Pupil | Anne Marie Vessel |
 
 Roles are alphabetical; the source does not preserve billing order.

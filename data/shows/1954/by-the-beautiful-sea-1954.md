@@ -93,13 +93,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Sidney"
-      performer: "Eddie Roll"
-      person_id: "26810"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Mrs. Koch"
       performer: "Edith True Case"
       person_id: "27219"
@@ -138,27 +131,6 @@ people:
     - character: "Singing Ensemble"
       performer: "Jean Sincere"
       person_id: "53752"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Quartet"
-      performer: "John Dennis"
-      person_id: "57261"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dancing Ensemble"
-      performer: "Larry Howard"
-      person_id: "64724"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Singing Ensemble"
-      performer: "Larry Laurence"
-      person_id: "64739"
       billing: null
       start: null
       end: null
@@ -233,34 +205,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Singing Ensemble"
-      performer: "Ray Hyson"
-      person_id: "91544"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Acrobat"
-      performer: "Ray Kirchner"
-      person_id: "91555"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Quartet"
-      performer: "Reid Shelton"
-      person_id: "92080"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Acrobat"
-      performer: "Rex Cooper"
-      person_id: "92311"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Mickey Powers"
       performer: "Richard France"
       person_id: "92728"
@@ -285,13 +229,6 @@ people:
     - character: "Singing Ensemble"
       performer: "Suzanne Easter"
       person_id: "102330"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Diabolo"
-      performer: "Thomas Gleason"
-      person_id: "104485"
       billing: null
       start: null
       end: null
@@ -885,8 +822,6 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| Acrobat | Ray Kirchner |
-| Acrobat | Rex Cooper |
 | Acrobat; Dancing Ensemble | Ray Kirchner |
 | Acrobat; Dancing Ensemble | Rex Cooper |
 | Baby Betsy Busch | Carol Leigh |
@@ -898,7 +833,6 @@ No pre-Broadway engagement recorded.
 | Dancing Ensemble | Cathryn Damon |
 | Dancing Ensemble | Dorothy D'Honau |
 | Dancing Ensemble | Dorothy Donau |
-| Dancing Ensemble | Larry Howard |
 | Dancing Ensemble | Lillian D'Honau |
 | Dancing Ensemble | Lillian Donau |
 | Dancing Ensemble | Arthur Partington |
@@ -908,7 +842,6 @@ No pre-Broadway engagement recorded.
 | Dancing Ensemble; Lenny | Larry Howard |
 | Dancing Ensemble; Sidney | Eddie Roll |
 | Dennis Emery | Wilbur Evans |
-| Diabolo | Thomas Gleason |
 | Diabolo; Singing Ensemble | Thomas Gleason |
 | Flora Busch | Anne Francine |
 | Half-Note | Vincent McLeod |
@@ -919,26 +852,21 @@ No pre-Broadway engagement recorded.
 | Molly Belmont | Cindy Robbins |
 | Mr. Curtis | Paul Reed |
 | Mrs. Koch | Edith True Case |
-| Quartet | John Dennis |
-| Quartet | Reid Shelton |
 | Quartet; Singing Ensemble | John Dennis |
 | Quartet; Singing Ensemble | Ray Hyson |
 | Quartet; Singing Ensemble | Reid Shelton |
 | Ruby Monk | Mae Barnes |
 | Ruby Monk | Miriam Burton |
-| Sidney | Eddie Roll |
 | Singing Ensemble | Suzanne Easter |
 | Singing Ensemble | Warde Donovan |
 | Singing Ensemble | Colleen O'Connor |
 | Singing Ensemble | Franklin Kennedy |
 | Singing Ensemble | George Lenz |
 | Singing Ensemble | Jean Sincere |
-| Singing Ensemble | Larry Laurence |
 | Singing Ensemble | Libi Staiger |
 | Singing Ensemble | Lola Fisher |
 | Singing Ensemble | Pat Roe |
 | Singing Ensemble | Patricia Roe |
-| Singing Ensemble | Ray Hyson |
 | Singing Ensemble; Willie Slater | Ray Dooley |
 | Viola | Gaby Monet |
 

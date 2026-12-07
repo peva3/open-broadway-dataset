@@ -51,13 +51,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "The General"
-      performer: "Dennis Hoey"
-      person_id: "23039"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Edith Bridgenorth"
       performer: "Dora Sayers"
       person_id: "24550"
@@ -75,20 +68,6 @@ people:
     - character: "Maid"
       performer: "Frances Greet"
       person_id: "34650"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Oliver Cromwell Soames"
-      performer: "Frederic Warriner"
-      person_id: "36842"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Alfred Bridgenorth"
-      performer: "Guy Spaull"
-      person_id: "42378"
       billing: null
       start: null
       end: null
@@ -313,7 +292,6 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| Alfred Bridgenorth | Guy Spaull |
 | Alfred Bridgenorth (Bishop of Chelsea) | Guy Spaull |
 | Cecil Sykes | John Merivale |
 | Edith Bridgenorth | Dora Sayers |
@@ -323,12 +301,10 @@ No pre-Broadway engagement recorded.
 | Maid | Michaele Myers |
 | Mrs. Bridgenorth | Margaret Bannerman |
 | Mrs. George Collins | Peggy Wood |
-| Oliver Cromwell Soames | Frederic Warriner |
 | Oliver Cromwell Soames (Anthony) | Frederic Warriner |
 | Reginald Bridgenorth | Arthur Treacher |
 | St. John Hotchkiss | John Buckmaster |
 | The Beadle | Ronald Telfer |
-| The General | Dennis Hoey |
 | The General (Boxer) | Dennis Hoey |
 | William Collins | Bramwell Fletcher |
 

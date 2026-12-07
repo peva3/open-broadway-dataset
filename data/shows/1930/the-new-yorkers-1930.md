@@ -331,13 +331,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Assistant Nurse"
-      performer: "Hilda Knight"
-      person_id: "47002"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Alice Wentworth"
       performer: "Hope Williams"
       person_id: "47259"
@@ -716,13 +709,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Dr. Cortlandt Jenks; An Interne"
-      performer: "Paul Huber"
-      person_id: "87705"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Unnamed role"
       performer: "Owen Coll"
       person_id: "86396"
@@ -1025,7 +1011,6 @@ No pre-Broadway engagement recorded.
 | Al Spanish | Charles King |
 | Alfredo Gomez | Maurice Lapue |
 | Alice Wentworth | Hope Williams |
-| Assistant Nurse | Hilda Knight |
 | Assistant Nurse; Show Girl | Hilda Knight |
 | Attendant at Sing Sing | Donald McGinnis |
 | Boy | Vincent Curran |
@@ -1074,7 +1059,6 @@ No pre-Broadway engagement recorded.
 | Dopey | William Culloo |
 | Dopey | Billy Culloo |
 | Dr. Cortlandt Jenks/An Interne | Paul Huber |
-| Dr. Cortlandt Jenks; An Interne | Paul Huber |
 | Dr. Windham Wentworth | Charles Angelo |
 | Feet McGeehan | Tammany Young |
 | Felix | Chester Bree |

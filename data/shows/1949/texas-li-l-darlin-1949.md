@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Engineer"
-      performer: "Alden Aldrich"
-      person_id: "2355"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Sarah Boone"
       performer: "Arlene Ethane"
       person_id: "6568"
@@ -72,34 +65,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Sherm"
-      performer: "Cameron Andrews"
-      person_id: "14035"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "One of Three Prospectors"
-      performer: "Carl Conway"
-      person_id: "14246"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Rebecca Bass"
-      performer: "Carol Lee"
-      person_id: "14761"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Texas Ranger"
-      performer: "Charles Bang"
-      person_id: "15944"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Easy Jones"
       performer: "Danny Scholl"
       person_id: "21203"
@@ -107,23 +72,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Amos Hall"
-      performer: "Dante Di Paolo"
-      person_id: "21221"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Sue Crocket"
       performer: "Doris Schmitt"
       person_id: "24748"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "One of Three Little Maids"
-      performer: "Dorothy Love"
-      person_id: "25243"
       billing: null
       start: null
       end: null
@@ -142,30 +93,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Football Player"
-      performer: "Edmund Hall"
-      person_id: "27311"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Voice of \"Trend\""
-      performer: "Edward Platt"
-      person_id: "28211"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "One of Three Prospectors"
       performer: "Elliott Martin"
       person_id: "30078"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Jo Ann Woods"
-      performer: "Elyse Weber"
-      person_id: "30520"
       billing: null
       start: null
       end: null
@@ -187,13 +117,6 @@ people:
     - character: "Oil Worker"
       performer: "Jack Purcell"
       person_id: "50575"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "\"Trend\" Secretary"
-      performer: "Jaqueline James"
-      person_id: "53053"
       billing: null
       start: null
       end: null
@@ -233,13 +156,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Performer"
-      performer: "Kenny Delmar"
-      person_id: "63496"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Neighbor"
       performer: "Lloyd Knight"
       person_id: "68242"
@@ -257,20 +173,6 @@ people:
     - character: "\"Trend\" Secretary"
       performer: "Marion Lauer"
       person_id: "74116"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Mary Hatcher"
-      person_id: "75847"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Red"
-      performer: "Merrill Hilton"
-      person_id: "78285"
       billing: null
       start: null
       end: null
@@ -296,27 +198,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Herb"
-      performer: "Ralph Patterson"
-      person_id: "91149"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Branch Pedley"
-      performer: "Ray Long"
-      person_id: "91571"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "\"Trend\" Secretary"
-      performer: "Ronnie Hartmann"
-      person_id: "95861"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Sally Tucket"
       performer: "Ruth Ostrander"
       person_id: "97349"
@@ -334,13 +215,6 @@ people:
     - character: "Oil Worker"
       performer: "Tommy Maier"
       person_id: "105748"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Duane Fawcett"
-      performer: "William Ambler"
-      person_id: "110178"
       billing: null
       start: null
       end: null
@@ -925,17 +799,13 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | "Trend" Secretary | Dorothy Mary Richards |
-| "Trend" Secretary | Jaqueline James |
 | "Trend" Secretary | Marion Lauer |
 | "Trend" Secretary | BJ Keating |
-| "Trend" Secretary | Ronnie Hartmann |
 | "Trend" Secretary; Cheer Leader; Jo Ann Woods; One of Three Little Maids | Elyse Weber |
 | "Trend" Secretary; Delia Pratt | Ronnie Hartmann |
 | "Trend" Secretary; Drum Majorette | Jaqueline James |
-| Amos Hall | Dante Di Paolo |
 | Amos Hall; Cowboy | Dante Di Paolo |
 | Belle Cooper | Yvonne Tibor |
-| Branch Pedley | Ray Long |
 | Branch Pedley; Cowboy; Guard | Ray Long |
 | Brewster Ames II | Fredd Wayne |
 | Bunkhouse | Eddy Smith |
@@ -945,23 +815,18 @@ No pre-Broadway engagement recorded.
 | Dogie Smith | Susan Harris |
 | Dogie Smith | Betty Lou Keim |
 | Drum Majorette | Jacqueline James |
-| Duane Fawcett | William Ambler |
 | Duane Fawcett; Texas Ranger | William Ambler |
 | Easy Jones | Danny Scholl |
-| Engineer | Alden Aldrich |
 | Engineer; Parker Stuart Eliot | Alden Aldrich |
-| Football Player | Edmund Hall |
 | Football Player; One of Three Prospectors; Stan | Edmund Hall |
 | Fred | Joel McConkey |
 | Frothingham Fry | Ned Wertimer |
 | Harry Stern | Joey Thomas |
 | Harvey Small | Loring Smith |
-| Herb | Ralph Patterson |
 | Herb; Texas Ranger | Ralph Patterson |
 | Hominy Smith | Kenny Delmar |
 | Jack Prow | Bob Bernard |
 | Jack Prow | Bob D Bernard |
-| Jo Ann Woods | Elyse Weber |
 | Joe Raker; Sherm | Cameron Andrews |
 | John Baxter Trumbull; Radio Announcer; Texas Ranger | Charles Bang |
 | Melissa Tatum | Kate Murtah |
@@ -975,23 +840,14 @@ No pre-Broadway engagement recorded.
 | Oil Worker | Tommy Maier |
 | Oil Worker | Jack Purcell |
 | Oil Worker; One of Three Little Maids; Rebecca Bass | Carol Lee |
-| One of Three Little Maids | Dorothy Love |
-| One of Three Prospectors | Carl Conway |
 | One of Three Prospectors | Elliott Martin |
 | Performer | Fred Wayne |
-| Performer | Kenny Delmar |
-| Performer | Mary Hatcher |
-| Rebecca Bass | Carol Lee |
-| Red | Merrill Hilton |
 | Sally Tucket | Ruth Ostrander |
 | Sam | Jared Reed |
 | Sarah Boone | Arlene Ethane |
-| Sherm | Cameron Andrews |
 | Sue Crocket | Doris Schmitt |
-| Texas Ranger | Charles Bang |
 | Texas Ranger; Voice of "Trend"; William Dean Benson, Jr. | Edward Platt |
 | The Three Coyotes | The Texas Rhythm Boys |
-| Voice of "Trend" | Edward Platt |
 
 Roles are alphabetical; the source does not preserve billing order.
 

@@ -51,13 +51,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Officer"
-      performer: "David Berman"
-      person_id: "21543"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Anne Whitefield"
       performer: "Deena Dunagan"
       person_id: "22788"
@@ -497,7 +490,6 @@ No pre-Broadway engagement recorded.
 | Mendoza | Philip Bosco |
 | Mrs. Whitefield | Kate Wilkinson |
 | Octavius Robinson | Mark Lamos |
-| Officer | David Berman |
 | Parlour Maid | Barbara Lester |
 | Roebuck Ramsden | Richard Woods |
 | Rowdy Social Democrat | James Storm |

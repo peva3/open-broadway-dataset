@@ -37,13 +37,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Sister Bright"
-      performer: "Alice Ramsey"
-      person_id: "3437"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Maggie's Protector"
       performer: "Arthur McLean"
       person_id: "7179"
@@ -177,13 +170,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Disciple"
-      performer: "James McPheeters"
-      person_id: "51909"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Soldier"
       performer: "Kolly Mitchell"
       person_id: "64095"
@@ -194,13 +180,6 @@ people:
     - character: "Moses"
       performer: "Laurence Chenault"
       person_id: "65110"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Murderer"
-      performer: "Lionel Monagas"
-      person_id: "67925"
       billing: null
       start: null
       end: null
@@ -439,7 +418,6 @@ No pre-Broadway engagement recorded.
 | David | Walter Richardson |
 | Disciple | Taylor Gordon |
 | Disciple | David Bethe |
-| Disciple | James McPheeters |
 | Disciple | Luther Henderson |
 | Disciple; John | James McPheeters |
 | Farmer | Fred Miller |
@@ -456,7 +434,6 @@ No pre-Broadway engagement recorded.
 | Merrie | Cleo Harris |
 | Moses | Laurence Chenault |
 | Mother | Helen Nelson |
-| Murderer | Lionel Monagas |
 | Murderer; Peter | Lionel Monagas |
 | Noah | Hayes L Pryor |
 | Noah's Temptress | Clyde Faison |
@@ -468,7 +445,6 @@ No pre-Broadway engagement recorded.
 | Satan | AB Comatheire |
 | Saul | Dan Michaels |
 | Second David Temptress | Bee Freeman |
-| Sister Bright | Alice Ramsey |
 | Sister Crabtree | Tressie Legge |
 | Sister Johnson | Ismay Andrews |
 | Soldier | Kolly Mitchell |

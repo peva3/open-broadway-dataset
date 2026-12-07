@@ -44,13 +44,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Messenger"
-      performer: "David MacEnulty"
-      person_id: "22022"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Fourth Woman"
       performer: "Diane Burak"
       person_id: "23347"
@@ -395,7 +388,6 @@ No pre-Broadway engagement recorded.
 | Jason | Richmond F Johnson |
 | Medea | Maria Oho |
 | Medea | Maria Aho |
-| Messenger | David MacEnulty |
 | Messenger; Soldier | David MacEnulty |
 | Nurse | Lilia Skala |
 | Second Woman | Millette Alexander |

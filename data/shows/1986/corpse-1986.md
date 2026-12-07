@@ -37,13 +37,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Evelyn Farrant"
-      performer: "Keith Baxter"
-      person_id: "62962"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Major Walter Powell"
       performer: "Milo O'Shea"
       person_id: "80035"
@@ -415,7 +408,6 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| Evelyn Farrant | Keith Baxter |
 | Evelyn Farrant; Rupert Farrant | Keith Baxter |
 | Hawkins | Scott Lafeber |
 | Major Walter Powell | Milo O'Shea |

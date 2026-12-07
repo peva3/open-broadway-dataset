@@ -65,20 +65,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Bakovchen"
-      performer: "George Tobias"
-      person_id: "39484"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Tex"
-      performer: "Harold Johnsrud"
-      person_id: "43331"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Pauline"
       performer: "Helen Waren"
       person_id: "45682"
@@ -124,20 +110,6 @@ people:
     - character: "Justice of the Peace"
       performer: "C. Stout"
       person_id: "96657"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "A Miner"
-      performer: "Sidney Packer"
-      person_id: "100141"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Terry Jarkowski"
-      performer: "Tony Ross"
-      person_id: "105957"
       billing: null
       start: null
       end: null
@@ -326,10 +298,8 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| A Miner | Sidney Packer |
 | A Miner; Old Freddie | Sidney Packer |
 | Anna | Nonnie Edwards |
-| Bakovchen | George Tobias |
 | Bakovchen; Lyster | George Tobias |
 | Barolla | Vincent Sherman |
 | Blind Jimmie; Tex | Harold Johnsrud |
@@ -344,8 +314,6 @@ No pre-Broadway engagement recorded.
 | Mrs. Floyd | Frances Bavier |
 | Pauline | Helen Waren |
 | Prescott | Clyde Franklin |
-| Terry Jarkowski | Tony Ross |
-| Tex | Harold Johnsrud |
 | Tony Lakavitch | Martin Wolfson |
 | Vincent | Elliot Fisher |
 | Vincent | Elliott Fisher |

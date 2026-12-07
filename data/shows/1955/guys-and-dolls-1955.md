@@ -205,20 +205,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Rusty Charlie"
-      performer: "Murray Vines"
-      person_id: "83070"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Mimi"
-      performer: "Norma Kaiser"
-      person_id: "85306"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Nicely-Nicely Johnson"
       performer: "Oggie Small"
       person_id: "85687"
@@ -229,13 +215,6 @@ people:
     - character: "Mission Band"
       performer: "Paul Migan"
       person_id: "87846"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Singer"
-      performer: "Ralph Vucci"
-      person_id: "91213"
       billing: null
       start: null
       end: null
@@ -254,23 +233,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Drunk"
-      performer: "Robert Karl"
-      person_id: "94329"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Sightseer"
       performer: "Rosemary Shein"
       person_id: "96308"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Waiter"
-      performer: "Seth Riggs"
-      person_id: "99345"
       billing: null
       start: null
       end: null
@@ -651,13 +616,11 @@ No pre-Broadway engagement recorded.
 | Dancer | Regis Powers |
 | Dancer; Drunk | Robert Karl |
 | Dancer; Mimi | Norma Kaiser |
-| Drunk | Robert Karl |
 | General Matilda B. Cartwright | Kate Tomlinson |
 | Harry the Horse | Tom Pedi |
 | Joey Biltmore | Joe Bernard |
 | Lieut. Brannigan | Tom Ahearne |
 | Lt. Brannigan | Tom Ahearne |
-| Mimi | Norma Kaiser |
 | Miss Adelaide | Helen Gallagher |
 | Mission Band | Elaine Spaulding |
 | Mission Band | Michelle Reiner |
@@ -665,7 +628,6 @@ No pre-Broadway engagement recorded.
 | Nathan Detroit | Walter Matthau |
 | Nicely-Nicely Johnson | Oggie Small |
 | Rusty Charlie | Murray Vinces |
-| Rusty Charlie | Murray Vines |
 | Rusty Charlie; Singer | Murray Vines |
 | Sarah Brown | Leila Martin |
 | Sightseer | Jane Wagner |
@@ -676,11 +638,9 @@ No pre-Broadway engagement recorded.
 | Singer | Clifford Fearl |
 | Singer | Evans Thornton |
 | Singer | Ken Emery |
-| Singer | Ralph Vucci |
 | Singer; Waiter | Seth Riggs |
 | Sky Masterson | Ray Shaw |
 | Unnamed role | Judy Johnson |
-| Waiter | Seth Riggs |
 
 Roles are alphabetical; the source does not preserve billing order.
 

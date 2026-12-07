@@ -31,22 +31,8 @@ venues:
 people:
   cast:
     - character: "Ensemble"
-      performer: "Alison Mann"
-      person_id: "3600"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
       performer: "Amy Spencer"
       person_id: "4441"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "A Warner Brother"
-      performer: "Austin Colyer"
-      person_id: "7779"
       billing: null
       start: null
       end: null
@@ -54,13 +40,6 @@ people:
     - character: "Ensemble"
       performer: "Barbara Hoon"
       person_id: "8254"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Barbara Moroz"
-      person_id: "8332"
       billing: null
       start: null
       end: null
@@ -75,13 +54,6 @@ people:
     - character: "Performer"
       performer: "Cheri Butcher"
       person_id: "17467"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Craig Frawley"
-      person_id: "19964"
       billing: null
       start: null
       end: null
@@ -107,13 +79,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble"
-      performer: "Diane Duncan"
-      person_id: "23370"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Philippe"
       performer: "Don Correia"
       person_id: "23927"
@@ -128,13 +93,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Lina Lamont"
-      performer: "Faye Grant"
-      person_id: "33554"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Enemy of the King"
       performer: "Gene Sager"
       person_id: "38030"
@@ -145,13 +103,6 @@ people:
     - character: "R. F. Simpson"
       performer: "Hansford Rowe"
       person_id: "43138"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Phoebe Dinsmore"
-      performer: "Jacque Dean"
-      person_id: "50914"
       billing: null
       start: null
       end: null
@@ -191,20 +142,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble"
-      performer: "Martin Van Treuren"
-      person_id: "75383"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Mary Ann Kellogg"
-      person_id: "75539"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Kathy Selden"
       performer: "Mary D'Arcy"
       person_id: "75690"
@@ -212,23 +149,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble"
-      performer: "Melinda Gilb"
-      person_id: "78076"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Cosmo Brown"
       performer: "Peter Slutsker"
       person_id: "89433"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Ray Benson"
-      person_id: "91470"
       billing: null
       start: null
       end: null
@@ -250,13 +173,6 @@ people:
     - character: "Roscoe Dexter"
       performer: "Richard Fancy"
       person_id: "92707"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Robert Radford"
-      person_id: "94698"
       billing: null
       start: null
       end: null
@@ -348,13 +264,6 @@ people:
     - character: "Zelda Zanders; Ensemble"
       performer: "Mary Ann Kellogg"
       person_id: "75539"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Diane Duncan"
-      person_id: "23370"
       billing: null
       start: null
       end: null
@@ -1291,7 +1200,6 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| A Warner Brother | Austin Colyer |
 | A Warner Brother; Diction Coach; Ensemble | Austin Colyer |
 | Cosmo Brown | Peter Marx |
 | Cosmo Brown | Peter Slutsker |
@@ -1305,24 +1213,15 @@ No pre-Broadway engagement recorded.
 | Enemy of the King "The Royal Rascal"; Sid Phillips; Ticket Taker; Villain "The Dueling Cavalier" and "The Dancing Cavalier"; Ensemble | Martin Van Treuren |
 | Ensemble | Tom Rawe |
 | Ensemble | Yvonne Dutton |
-| Ensemble | Craig Frawley |
 | Ensemble | David Michael Johnson |
-| Ensemble | Diane Duncan |
-| Ensemble | Alison Mann |
 | Ensemble | Amy Spencer |
 | Ensemble | John Carrafa |
 | Ensemble | Katie Glasner |
 | Ensemble | Kevin O'Day |
 | Ensemble | Laurie Williamson |
-| Ensemble | Martin Van Treuren |
-| Ensemble | Mary Ann Kellogg |
-| Ensemble | Melinda Gilb |
 | Ensemble | Barbara Hoon |
-| Ensemble | Barbara Moroz |
-| Ensemble | Ray Benson |
 | Ensemble | Raymond Kurshals |
 | Ensemble | Richard Colton |
-| Ensemble | Robert Radford |
 | Ensemble | Shelley Washington |
 | Jeanette "The Royal Rascal" -- played by Lina Lamont; Lina Lamont; Yvonne "The Dueling Cavalier" and "The Dancing Cavalier" -- played by Lina Lamont | Faye Grant |
 | Kathy Selden | Mary D'Arcy |
@@ -1331,19 +1230,16 @@ No pre-Broadway engagement recorded.
 | Lady of the Court "The Dueling Cavalier" and "The Dancing Cavalier"; Ensemble | Barbara Moroz |
 | Lady-in-Waiting | Cynthia Thole |
 | Lady-in-Waiting "The Dueling Cavalier" and "The Dancing Cavalier"; Ensemble | Cynthia Thole |
-| Lina Lamont | Faye Grant |
 | Man on Screen | John Spalla |
 | Man on Screen "Talking Picture Demonstration"; Sound Engineer; Ensemble | John Spalla |
 | Performer | Brad Morantz |
 | Performer | Cheri Butcher |
 | Performer | David Askler |
 | Philippe | Don Correia |
-| Phoebe Dinsmore | Jacque Dean |
 | Phoebe Dinsmore; Ensemble | Jacque Dean |
 | R. F. Simpson | Hansford Rowe |
 | Rod; Ensemble | Robert Radford |
 | Roscoe Dexter | Richard Fancy |
-| Unnamed role | Diane Duncan |
 | Zelda Zanders; Ensemble | Mary Ann Kellogg |
 
 Roles are alphabetical; the source does not preserve billing order.

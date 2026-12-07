@@ -31,13 +31,6 @@ venues:
 people:
   cast:
     - character: "Performer"
-      performer: "Bil Baird"
-      person_id: "11019"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
       performer: "Bil Baird's Marionettes"
       person_id: "11020"
       billing: null
@@ -52,20 +45,6 @@ people:
       end: null
       note: null
     - character: "Performer"
-      performer: "Carl Harms"
-      person_id: "14291"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Cora Baird"
-      person_id: "19673"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
       performer: "Eric Carlson"
       person_id: "31126"
       billing: null
@@ -75,13 +54,6 @@ people:
     - character: "Performer"
       performer: "Frank Sullivan"
       person_id: "35994"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Franz Fazakas"
-      person_id: "36247"
       billing: null
       start: null
       end: null
@@ -300,14 +272,10 @@ No pre-Broadway engagement recorded.
 | Flicker Martin; Mondo | Bil Baird |
 | Fluffy; Jerry | Franz Fazakas |
 | Moonbird, Hi-Behind, Gollywhopper | Carl Harms |
-| Performer | Bil Baird |
 | Performer | Bil Baird's Marionettes |
 | Performer | Bob Brown |
-| Performer | Carl Harms |
-| Performer | Cora Baird |
 | Performer | Eric Carlson |
 | Performer | Frank Sullivan |
-| Performer | Franz Fazakas |
 | Performer | George Baird |
 | Performer | Gerald Friedman |
 | Performer | Mike King |

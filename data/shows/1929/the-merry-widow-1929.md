@@ -31,13 +31,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Performer"
-      performer: "Amy Alexander"
-      person_id: "4330"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Sonia"
       performer: "Beppe De+Vries"
       person_id: "9522"
@@ -87,20 +80,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Performer"
-      performer: "Frances Bariello"
-      person_id: "34542"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Francesco Yannelli"
-      person_id: "34928"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Clo-Clo"
       performer: "Helen Etheridge"
       person_id: "45170"
@@ -136,13 +115,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Performer"
-      performer: "Paul Catlin"
-      person_id: "87506"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Popoff"
       performer: "Richard Powell"
       person_id: "93052"
@@ -167,20 +139,6 @@ people:
     - character: "Nish"
       performer: "WJ McCarthy"
       person_id: "108715"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Wee Griffin"
-      person_id: "109639"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "William Phite"
-      person_id: "111314"
       billing: null
       start: null
       end: null
@@ -418,14 +376,8 @@ No pre-Broadway engagement recorded.
 | Nish | William J McCarthy |
 | Olga | Mary Patterson |
 | Performer | W J McCarthy |
-| Performer | Wee Griffin |
-| Performer | William Phite |
 | Performer | Ethel Lynn |
-| Performer | Frances Bariello |
-| Performer | Francesco Yannelli |
-| Performer | Amy Alexander |
 | Performer | Lizette Braddock |
-| Performer | Paul Catlin |
 | Popoff | Richard Powell |
 | Prince Danilo | Evan Thomas |
 | Raoul de St. Brioche | Paul Catlin |

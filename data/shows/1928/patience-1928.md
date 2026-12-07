@@ -122,13 +122,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Soloist"
-      performer: "Emma Baum"
-      person_id: "30821"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "An Ecstatic Dancing Maiden"
       performer: "Estelle Dennis"
       person_id: "31755"
@@ -835,7 +828,6 @@ No pre-Broadway engagement recorded.
 | Rapturous Maiden | Beatrice Wilson |
 | Reginald Bunthorne | Donald Kirkley |
 | Reginald Bunthorne | James Watts |
-| Soloist | Emma Baum |
 | Soloist; Dragoon | John Head |
 | Soloist; Rapturous Maiden | Emma Baum |
 

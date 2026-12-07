@@ -31,13 +31,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Rita"
-      performer: "Amy Ryder"
-      person_id: "4428"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Lola"
       performer: "Bebe Neuwirth"
       person_id: "8957"
@@ -1634,7 +1627,6 @@ No pre-Broadway engagement recorded.
 | Performer | Mark Santoro |
 | Performer | Robyn Peterman |
 | Photographer; Rita | Amy Ryder |
-| Rita | Amy Ryder |
 | Rocky | Scott Wise |
 | Sister | Susan Mansur |
 | Smokey | Jeff Blumenkrantz |

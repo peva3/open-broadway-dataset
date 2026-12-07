@@ -30,100 +30,9 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Old Lady"
-      performer: "Barbara Bryne"
-      person_id: "8158"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dot"
-      performer: "Bernadette Peters"
-      person_id: "9560"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dennis"
-      performer: "Brent Spiner"
-      person_id: "12766"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Jules"
-      performer: "Charles Kimbrough"
-      person_id: "16566"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Man lying on the bank"
-      performer: "Cris Groenendaal"
-      person_id: "20037"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Yvonne"
-      performer: "Dana Ivey"
-      person_id: "20792"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Louise"
-      performer: "Danielle Ferland"
-      person_id: "21117"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Celeste #1"
       performer: "Joanna Glushak"
       person_id: "56083"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Man with bicycle"
-      performer: "John Jellison"
-      person_id: "57838"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Mrs."
-      performer: "Judith Moore"
-      person_id: "60721"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Mr."
-      performer: "Kurt Knudson"
-      person_id: "64226"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "George (Act I)"
-      performer: "Mandy Patinkin"
-      person_id: "71856"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Celeste #2"
-      performer: "Mary D'Arcy"
-      person_id: "75690"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Celeste #1"
-      performer: "Melanie Vaughan"
-      person_id: "78051"
       billing: null
       start: null
       end: null
@@ -135,23 +44,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Frieda"
-      performer: "Nancy Opel"
-      person_id: "83558"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Dennis"
       performer: "Ray Gill"
       person_id: "91518"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Soldier"
-      performer: "Robert Westenberg"
-      person_id: "94987"
       billing: null
       start: null
       end: null
@@ -163,42 +58,7 @@ people:
       start: null
       end: null
       note: null
-    - character: "Woman with baby carriage"
-      performer: "Sue Anne Gershenson"
-      person_id: "101904"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Charles Redmond"
-      performer: "William Parry"
-      person_id: "111294"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "George, an artist (Act I); George, an artist (Act II)"
-      performer: "Mandy Patinkin"
-      person_id: "71856"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Robert Westenberg"
-      person_id: "94987"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Cris Groenendaal"
-      person_id: "20037"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
       performer: "Mandy Patinkin"
       person_id: "71856"
       billing: null
@@ -236,13 +96,6 @@ people:
     - character: "Unnamed role"
       performer: "Betsy Joslyn"
       person_id: "10395"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Bernadette Peters"
-      person_id: "9560"
       billing: null
       start: null
       end: null
@@ -1787,42 +1640,21 @@ No pre-Broadway engagement recorded.
 | An Old Lady; Blair Daniels, an art critic | Barbara Bryne |
 | Bob Greenberg, the museum director; Jules, another artist | Charles Kimbrough |
 | Celeste #1 | Joanna Glushak |
-| Celeste #1 | Melanie Vaughan |
-| Celeste #2 | Mary D'Arcy |
 | Celeste #2; Elaine | Mary D'Arcy |
-| Charles Redmond | William Parry |
-| Dennis | Brent Spiner |
 | Dennis | Ray Gill |
 | Dennis, a technician; Franz, a coachman | Brent Spiner |
-| Dot | Bernadette Peters |
 | Dot, his mistress (Act I); Marie, his grandmother (Act II) | Bernadette Peters |
-| Frieda | Nancy Opel |
-| George (Act I) | Mandy Patinkin |
 | George, an artist (Act I); George, an artist (Act II) | Mandy Patinkin |
 | Harriet Pawling | Sara Woods |
-| Jules | Charles Kimbrough |
 | Lee Randolph, the museum's publicist; Mr. | Kurt Knudson |
 | Little Girl | Michele Rigan |
-| Louise | Danielle Ferland |
-| Man lying on the bank | Cris Groenendaal |
-| Man with bicycle | John Jellison |
 | Man with bicycle; Museum Assistant | John Jellison |
-| Mr. | Kurt Knudson |
-| Mrs. | Judith Moore |
 | Naomi Eisen, a composer; Yvonne, his wife | Dana Ivey |
-| Old Lady | Barbara Bryne |
 | Photographer; Woman with baby carriage | Sue Anne Gershenson |
-| Soldier | Robert Westenberg |
 | Unnamed role | Betsy Joslyn |
-| Unnamed role | Cris Groenendaal |
 | Unnamed role | Harry Groener |
 | Unnamed role | Joanna Glushak |
-| Unnamed role | Mandy Patinkin |
 | Unnamed role | Maryann Plunkett |
-| Unnamed role | Robert Westenberg |
-| Unnamed role | Bernadette Peters |
-| Woman with baby carriage | Sue Anne Gershenson |
-| Yvonne | Dana Ivey |
 
 Roles are alphabetical; the source does not preserve billing order.
 

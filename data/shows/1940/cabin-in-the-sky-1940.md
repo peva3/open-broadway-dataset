@@ -30,41 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Ensemble/Other Roles"
-      performer: "Al Moore"
-      person_id: "1642"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Devil's Messenger"
-      performer: "Al Stokes"
-      person_id: "1687"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Katherine Dunham Dancer"
-      performer: "Alexander McDonald"
-      person_id: "2666"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Archie Savage"
-      person_id: "6482"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Arthur McLean"
-      person_id: "7179"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Katherine Dunham Dancer"
       performer: "Candido Vicenti"
       person_id: "14137"
@@ -72,23 +37,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Carmencita Romero"
-      person_id: "14648"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "J. Rosamond Johnson Singer"
       performer: "Clarence Jacobs"
       person_id: "18623"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Claude Brown"
-      person_id: "18758"
       billing: null
       start: null
       end: null
@@ -107,23 +58,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Earl Edwards"
-      person_id: "26373"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "First Henchman"
       performer: "Earl Sydnor"
       person_id: "26444"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Edith Ross"
-      person_id: "27180"
       billing: null
       start: null
       end: null
@@ -198,20 +135,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Imp"
-      performer: "Jiene Moxzer Harris"
-      person_id: "55358"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Jieno Moxzer"
-      person_id: "55359"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Georgia Brown"
       performer: "Katherine Dunham"
       person_id: "62242"
@@ -219,44 +142,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Laura Vaughns"
-      person_id: "65028"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Katherine Dunham Dancer"
       performer: "Lavinia Williams"
       person_id: "65236"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Lawaune Kennard"
-      person_id: "65240"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Louis Sharp"
-      person_id: "69263"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Lucille Ellis"
-      person_id: "69878"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Maurice Ellis"
-      person_id: "77138"
       billing: null
       start: null
       end: null
@@ -275,44 +163,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Katherine Dunham Dancer"
-      performer: "Rajah Ohardieno"
-      person_id: "90983"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Rebecca Champion"
-      person_id: "91856"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Lucifer, Jr."
       performer: "Rex Ingram"
       person_id: "92325"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Rita Christiana"
-      person_id: "93458"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Roberta McLaurin"
-      person_id: "95071"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Talley Beattey"
-      person_id: "102962"
       billing: null
       start: null
       end: null
@@ -327,13 +180,6 @@ people:
     - character: "The Lawd's General"
       performer: "Todd Duncan"
       person_id: "105221"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "J. Rosamond Johnson Singer"
-      performer: "Wilson Bradley"
-      person_id: "111875"
       billing: null
       start: null
       end: null
@@ -735,41 +581,21 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | "Little Joe" Jackson | Dooley Wilson |
 | Brother Green | J Rosamond Johnson |
-| Devil's Messenger | Al Stokes |
 | Devil's Messenger; J. Rosamond Johnson Singer | Al Stokes |
 | Domino Johnson | Dick Campbell |
 | Dr. Jones; J. Rosamond Johnson Singer | Louis Sharp |
 | Dude | Al Moore |
-| Ensemble/Other Roles | Talley Beattey |
-| Ensemble/Other Roles | Carmencita Romero |
-| Ensemble/Other Roles | Al Moore |
-| Ensemble/Other Roles | Claude Brown |
-| Ensemble/Other Roles | Earl Edwards |
-| Ensemble/Other Roles | Edith Ross |
 | Ensemble/Other Roles | Fradye Marshall |
-| Ensemble/Other Roles | Jieno Moxzer |
-| Ensemble/Other Roles | Archie Savage |
-| Ensemble/Other Roles | Laura Vaughns |
-| Ensemble/Other Roles | Lawaune Kennard |
-| Ensemble/Other Roles | Louis Sharp |
-| Ensemble/Other Roles | Lucille Ellis |
-| Ensemble/Other Roles | Arthur McLean |
-| Ensemble/Other Roles | Maurice Ellis |
 | Ensemble/Other Roles | Rajah Chardieno |
-| Ensemble/Other Roles | Rebecca Champion |
-| Ensemble/Other Roles | Rita Christiana |
-| Ensemble/Other Roles | Roberta McLaurin |
 | First Henchman | Earl Sydnor |
 | Fleetfoot | Milton Williams |
 | Georgia Brown | Katherine Dunham |
-| Imp | Jiene Moxzer Harris |
 | Imp | Jieno Moxzer |
 | Imp | Jieno Moxzer Harris |
 | Imp; Katherine Dunham Dancer | Alexander McDonald |
 | Imp; Katherine Dunham Dancer | Jiene Moxzer Harris |
 | Imp; Katherine Dunham Dancer | Archie Savage |
 | Imp; Katherine Dunham Dancer | Rajah Ohardieno |
-| J. Rosamond Johnson Singer | Wilson Bradley |
 | J. Rosamond Johnson Singer | Clarence Jacobs |
 | J. Rosamond Johnson Singer | Ella MacLashley |
 | J. Rosamond Johnson Singer | Eulabel Riley |
@@ -785,14 +611,12 @@ No pre-Broadway engagement recorded.
 | Katherine Dunham Dancer | Candido Vicenti |
 | Katherine Dunham Dancer | Carmencita Romero |
 | Katherine Dunham Dancer | Claude Brown |
-| Katherine Dunham Dancer | Alexander McDonald |
 | Katherine Dunham Dancer | Edith Ross |
 | Katherine Dunham Dancer | Evelyn Pilcher |
 | Katherine Dunham Dancer | J Emanuel Vanderhans |
 | Katherine Dunham Dancer | Lavinia Williams |
 | Katherine Dunham Dancer | Lawaune Kennard |
 | Katherine Dunham Dancer | Lucille Ellis |
-| Katherine Dunham Dancer | Rajah Ohardieno |
 | Katherine Dunham Dancer | Rita Christiana |
 | Katherine Dunham Dancer | Roberta McLaurin |
 | Lily | Georgia Burke |

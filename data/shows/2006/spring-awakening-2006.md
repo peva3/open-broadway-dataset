@@ -269,13 +269,6 @@ people:
       end: null
       note: null
     - character: "Unnamed role"
-      performer: "Stephen Spinella"
-      person_id: "101406"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
       performer: "Glenn Fleshler"
       person_id: "40965"
       billing: null
@@ -290,22 +283,8 @@ people:
       end: null
       note: null
     - character: "Unnamed role"
-      performer: "Phoebe Strole"
-      person_id: "89981"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
       performer: "Emily Kinney"
       person_id: "pbp-emilykinney"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Jonathan B Wright"
-      person_id: "59094"
       billing: null
       start: null
       end: null
@@ -2280,7 +2259,6 @@ No pre-Broadway engagement recorded.
 | The Adult Woman | Christine Estabrook |
 | The Adult Women | Christine Estabrook |
 | Thea | Remy Zaken |
-| Unnamed role | Stephen Spinella |
 | Unnamed role | Caitlin Kinnunen |
 | Unnamed role | Christine Estabrook |
 | Unnamed role | Alexandra Socha |
@@ -2288,10 +2266,8 @@ No pre-Broadway engagement recorded.
 | Unnamed role | Glenn Fleshler |
 | Unnamed role | Andrew Durand |
 | Unnamed role | Hunter Parrish |
-| Unnamed role | Jonathan B Wright |
 | Unnamed role | Kate Burton |
 | Unnamed role | Matt Doyle |
-| Unnamed role | Phoebe Strole |
 | Unnamed role | Amanda Castaños |
 | Unnamed role | Blake Bashoff |
 | Unnamed role | Blake Daniel |

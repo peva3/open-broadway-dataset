@@ -37,13 +37,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "A Shepherd"
-      performer: "Ben Fry"
-      person_id: "9182"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Annas"
       performer: "Bruce McFarlane"
       person_id: "13216"
@@ -54,34 +47,6 @@ people:
     - character: "Judas Iscariot"
       performer: "Charles Dillon"
       person_id: "16178"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "First Tradesman"
-      performer: "Elliot Bergfeld"
-      person_id: "30049"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "First Handmaiden"
-      performer: "Eloise Frazier"
-      person_id: "30195"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "An Egyptian"
-      performer: "George Wendling"
-      person_id: "39596"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Hillel"
-      performer: "Gordon Sommers"
-      person_id: "41352"
       billing: null
       start: null
       end: null
@@ -117,13 +82,6 @@ people:
     - character: "A Vendor"
       performer: "Maudean Jones Crane"
       person_id: "77040"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "A Greek"
-      performer: "Percy Ramsey"
-      person_id: "88883"
       billing: null
       start: null
       end: null
@@ -336,24 +294,18 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| A Greek | Percy Ramsey |
 | A Greek Woman; First Handmaiden | Eloise Frazier |
 | A Greek; Servant to Caiaphas | Percy Ramsey |
-| A Shepherd | Ben Fry |
 | A Shepherd; Amos | Ben Fry |
 | A Vendor | Maudean Jones Crane |
 | A Young Maidservant | Kathryn Cravens |
-| An Egyptian | George Wendling |
 | An Egyptian; Ezra | George Wendling |
 | An Old Woman | Adelaide Kalkman |
 | Annas | Bruce McFarlane |
 | Another Old Woman | Irene Deicke |
 | Caiaphas | Samuel Goddard |
-| First Handmaiden | Eloise Frazier |
 | First Priest; Hillel; Second Tradesman | Gordon Sommers |
-| First Tradesman | Elliot Bergfeld |
 | First Tradesman; Prologue; Second Priest | Elliot Bergfeld |
-| Hillel | Gordon Sommers |
 | Judas Iscariot | Charles Dillon |
 | Rachel | Marion Epstein |
 | Samuel | Ralph Friedman |

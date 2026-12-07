@@ -44,13 +44,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Clubgoer [Part III]"
-      performer: "Dana Stackpole"
-      person_id: "20816"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Headwaiter [Part II]"
       performer: "David MacGillivray"
       person_id: "22023"
@@ -86,13 +79,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Voice Messages"
-      performer: "Jason Antoon"
-      person_id: "53104"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Performer"
       performer: "Joanne Manning"
       person_id: "56135"
@@ -121,62 +107,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Clubgoer [Part III]"
-      performer: "Nina Goldman"
-      person_id: "84932"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Photographer [Part II]"
-      performer: "Pascale Faye"
-      person_id: "86753"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Clubgoer"
-      performer: "Peter Gregus"
-      person_id: "89190"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Joe [Part III]"
-      performer: "Robert Wersinger"
-      person_id: "94984"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Busboy [Part II]"
-      performer: "Rocker Verastique"
-      person_id: "95244"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Waiter"
-      performer: "Scott Taylor"
-      person_id: "99071"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Uncle Vinnie [Part II]"
-      performer: "Sean Martin Hingston"
-      person_id: "99149"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Clubgoer [Part III]"
-      performer: "Shannon Hammons"
-      person_id: "99492"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Performer"
       performer: "Stacey Todd Holt"
       person_id: "100750"
@@ -184,23 +114,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Girl on a Swing"
-      performer: "Stephanie Michels"
-      person_id: "101156"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Performer"
       performer: "Steve Geary"
       person_id: "101515"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Restaurant Patron"
-      performer: "Tomé Cousin"
-      person_id: "105780"
       billing: null
       start: null
       end: null
@@ -296,13 +212,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Headwaiter"
-      performer: "David MacGillivray"
-      person_id: "22023"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Clubgoer; Girl on a Swing"
       performer: "Stephanie Michels"
       person_id: "101156"
@@ -345,23 +254,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Girl in a Yellow Dress"
-      performer: "Deborah Yates"
-      person_id: "22720"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Unnamed role"
       performer: "Colleen Dunn"
       person_id: "19354"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Wife"
-      performer: "Karen Ziemba"
-      person_id: "61855"
       billing: null
       start: null
       end: null
@@ -1951,14 +1846,9 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Bartender; Husband; Voice Messages | Jason Antoon |
-| Busboy [Part II] | Rocker Verastique |
 | Busboy; Clubgoer | Rocker Verastique |
 | Cigarette Girl; Clubgoer | Shannon Hammons |
 | Clubgoer | Mayumi Miguel |
-| Clubgoer | Peter Gregus |
-| Clubgoer [Part III] | Dana Stackpole |
-| Clubgoer [Part III] | Nina Goldman |
-| Clubgoer [Part III] | Shannon Hammons |
 | Clubgoer; Frenchman; Waiter | Scott Taylor |
 | Clubgoer; Girl on a Swing | Stephanie Michels |
 | Clubgoer; Photographer | Pascale Faye |
@@ -1967,15 +1857,11 @@ No pre-Broadway engagement recorded.
 | Clubgoer; Restaurant Patron | Nina Goldman |
 | Clubgoer; Restaurant Patron | Peter Gregus |
 | Frenchman; Johnny; Uncle Vinnie | Sean Martin Hingston |
-| Girl in a Yellow Dress | Deborah Yates |
 | Girl in a Yellow Dress | Holly Cruikshank |
 | Girl in a Yellow Dress [Part III] | Deborah Yates |
-| Girl on a Swing | Stephanie Michels |
-| Headwaiter | David MacGillivray |
 | Headwaiter [Part II] | David MacGillivray |
 | Jack | Jack Hayes |
 | Jack [Part III] | "i" Jack Hayes |
-| Joe [Part III] | Robert Wersinger |
 | Joe; Waiter | Robert Wersinger |
 | Michael Wiley | Boyd Gaines |
 | Michael Wiley | John Bolton |
@@ -1983,9 +1869,6 @@ No pre-Broadway engagement recorded.
 | Performer | Steve Geary |
 | Performer | Angelique Ilo |
 | Performer | Joanne Manning |
-| Photographer [Part II] | Pascale Faye |
-| Restaurant Patron | Tomé Cousin |
-| Uncle Vinnie [Part II] | Sean Martin Hingston |
 | Unnamed role | Violetta Klimczewska |
 | Unnamed role | Charlotte d'Amboise |
 | Unnamed role | Alan Campbell |
@@ -1995,9 +1878,6 @@ No pre-Broadway engagement recorded.
 | Unnamed role | Joanne Manning |
 | Unnamed role | John Bolton |
 | Unnamed role | Gigi Chavoshi |
-| Voice Messages | Jason Antoon |
-| Waiter | Scott Taylor |
-| Wife | Karen Ziemba |
 | Wife [Part II] | Karen Ziemba |
 
 Roles are alphabetical; the source does not preserve billing order.

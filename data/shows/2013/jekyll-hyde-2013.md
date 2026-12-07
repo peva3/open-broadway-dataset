@@ -32,29 +32,8 @@ venues:
 people:
   cast:
     - character: "Performer"
-      performer: "Aaron Ramey"
-      person_id: "496"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
       performer: "Ashley Loren"
       person_id: "7483"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Blair Ross"
-      person_id: "11698"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Brian Gallagher"
-      person_id: "12855"
       billing: null
       start: null
       end: null
@@ -69,20 +48,6 @@ people:
     - character: "Performer"
       performer: "Courtney Markowitz"
       person_id: "19910"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Dana Costello"
-      person_id: "20780"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Spider"
-      performer: "David Benoit"
-      person_id: "21539"
       billing: null
       start: null
       end: null
@@ -111,27 +76,6 @@ people:
     - character: "Performer"
       performer: "Haley Swindal"
       person_id: "42968"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "James Judy"
-      person_id: "51725"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Jason Wooten"
-      person_id: "53211"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Jerry Christakos"
-      person_id: "54902"
       billing: null
       start: null
       end: null
@@ -819,17 +763,10 @@ No pre-Broadway engagement recorded.
 | Nellie; Ensemble | Dana Costello |
 | Performer | Stephen Brown |
 | Performer | Wendy Fox |
-| Performer | Blair Ross |
-| Performer | Brian Gallagher |
 | Performer | Courtney Markowitz |
-| Performer | Dana Costello |
 | Performer | Doug Storm |
 | Performer | Emmy Raver Lampman |
 | Performer | Haley Swindal |
-| Performer | Aaron Ramey |
-| Performer | James Judy |
-| Performer | Jason Wooten |
-| Performer | Jerry Christakos |
 | Performer | Ashley Loren |
 | Performer | Mel Johnson Jr. |
 | Performer | Rob Richardson |
@@ -837,7 +774,6 @@ No pre-Broadway engagement recorded.
 | Simon Stride; Ensemble | Jason Wooten |
 | Sir Archibald Proops, Q.C.; Ensemble | Mel Johnson Jr. |
 | Sir Danvers Carew | Richard White |
-| Spider | David Benoit |
 | The Bishop of Basingstoke/Spider | David Benoit |
 
 Roles are alphabetical; the source does not preserve billing order.

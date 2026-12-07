@@ -73,13 +73,6 @@ people:
       end: null
       note: null
     - character: "Chorus at the Magnolia Club"
-      performer: "Estelle Bernier"
-      person_id: "31745"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Chorus at the Magnolia Club"
       performer: "Ethel Duke"
       person_id: "32010"
       billing: null
@@ -565,7 +558,6 @@ No pre-Broadway engagement recorded.
 | Chorus at the Magnolia Club | Delores Watson |
 | Chorus at the Magnolia Club | Dora White |
 | Chorus at the Magnolia Club | Elida Webb |
-| Chorus at the Magnolia Club | Estelle Bernier |
 | Chorus at the Magnolia Club | Ethel Duke |
 | Chorus at the Magnolia Club | Ethel Moses |
 | Chorus at the Magnolia Club | Amy Bates |

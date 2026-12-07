@@ -31,20 +31,6 @@ venues:
 people:
   cast:
     - character: "Performer"
-      performer: "Amelia Prentice"
-      person_id: "4272"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Ann Crumb"
-      person_id: "5231"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
       performer: "Audrey Lavine"
       person_id: "7627"
       billing: null
@@ -72,37 +58,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Levin's foreman"
-      performer: "David Pursley"
-      person_id: "22166"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Seryozha Karenin"
       performer: "Erik Houston Saari"
       person_id: "31342"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Peasant"
-      performer: "Gabriel Barre"
-      person_id: "37425"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Gregg Edelman"
-      person_id: "41933"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Jeremy Black"
-      person_id: "54711"
       billing: null
       start: null
       end: null
@@ -135,37 +93,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Performer"
-      performer: "Larry Hansen"
-      person_id: "64716"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Princess Kitty Scherbatsky"
       performer: "Melissa Errico"
       person_id: "78097"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Woman at Party"
-      performer: "Naz Edwards"
-      person_id: "83997"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Finance Minister"
-      performer: "Ray Wills"
-      person_id: "91650"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Scott Wentworth"
-      person_id: "99085"
       billing: null
       start: null
       end: null
@@ -744,31 +674,21 @@ No pre-Broadway engagement recorded.
 | Dunyasha; Woman at Party | Naz Edwards |
 | Extra | Billy Hipkins |
 | Extra | Jeremy Black |
-| Finance Minister | Ray Wills |
 | Finance Minister; Man at the Ball; Prince Yashvin | Ray Wills |
 | Gina; Masha | Amelia Prentice |
 | Guard at the Station; Man at the Ball; Vasily | Larry Hansen |
 | Korunsky; Man at Party; Peasant | Gabriel Barre |
-| Levin's foreman | David Pursley |
 | Nicolai Karenin | John Cunningham |
-| Peasant | Gabriel Barre |
 | Performer | Walter Charles |
 | Performer | Bill Buell |
-| Performer | Gregg Edelman |
-| Performer | Amelia Prentice |
-| Performer | Ann Crumb |
-| Performer | Jeremy Black |
 | Performer | Jonathan Stuart Cerullo |
-| Performer | Larry Hansen |
 | Performer | Audrey Lavine |
-| Performer | Scott Wentworth |
 | Prince Stephen Oblonsky | Jerry Lanning |
 | Prince Stephen Oblonsky "Stiva" | Jerry Lanning |
 | Princess Elizabeth Tversky | Jo Ann Cunningham |
 | Princess Elizabeth Tversky "Betsey" | Jo Ann Cunningham |
 | Princess Kitty Scherbatsky | Melissa Errico |
 | Seryozha Karenin | Erik Houston Saari |
-| Woman at Party | Naz Edwards |
 
 Roles are alphabetical; the source does not preserve billing order.
 

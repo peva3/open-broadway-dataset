@@ -30,20 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Stop & Shop Answering Service"
-      performer: "Alice Nunn"
-      person_id: "3407"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Selma Siegal"
-      performer: "Barbara Ann Walters"
-      person_id: "8114"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Babs Sanditz"
       performer: "Beryl Towbin"
       person_id: "10129"
@@ -79,23 +65,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Dancer"
-      performer: "Carolsue Shaer"
-      person_id: "14975"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Jenny Stone"
       performer: "Cathryn Damon"
       person_id: "15506"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Brash Girl"
-      performer: "Charlene Carter"
-      person_id: "15837"
       billing: null
       start: null
       end: null
@@ -149,13 +121,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Big Sadie Lederer"
-      performer: "Jean Bruno"
-      person_id: "53453"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Dancer"
       performer: "Jeremy Ives"
       person_id: "54733"
@@ -177,13 +142,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Irma"
-      performer: "Kelli Scott"
-      person_id: "63062"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Christopher Sanditz"
       performer: "Kenneth Kealey"
       person_id: "63372"
@@ -198,13 +156,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Quiet Girl"
-      performer: "Linda Lavin"
-      person_id: "67778"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Mother Lederer"
       performer: "Lulu Bates"
       person_id: "70188"
@@ -215,13 +166,6 @@ people:
     - character: "Bernice Lederer"
       performer: "Lynne Charnay"
       person_id: "70490"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Singer"
-      performer: "Maggie Task"
-      person_id: "71653"
       billing: null
       start: null
       end: null
@@ -268,13 +212,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Wolfgang Demott"
-      performer: "Sam Greene"
-      person_id: "98093"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Alfie Nathan"
       performer: "Shelley Berman"
       person_id: "99708"
@@ -292,13 +229,6 @@ people:
     - character: "Dancer"
       performer: "Tom Abbott"
       person_id: "105270"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Singer"
-      performer: "Yettanda Enelow"
-      person_id: "112270"
       billing: null
       start: null
       end: null
@@ -821,9 +751,7 @@ No pre-Broadway engagement recorded.
 | Babs Sanditz | Beryl Towbin |
 | Bernice Lederer | Lynne Charnay |
 | Betty Jane; Dancer | Carolsue Shaer |
-| Big Sadie Lederer | Jean Bruno |
 | Big Sadie Lederer; Singer | Jean Bruno |
-| Brash Girl | Charlene Carter |
 | Brash Girl; Dancer | Charlene Carter |
 | Christopher Sanditz | Kenneth Kealey |
 | Christopher Sanditz | Randy Garfield |
@@ -831,7 +759,6 @@ No pre-Broadway engagement recorded.
 | Crying Daughter; Fifi of Paris; Quiet Girl; Singer; Wilma | Linda Lavin |
 | Dancer | Tom Abbott |
 | Dancer | Bob LaCrosse |
-| Dancer | Carolsue Shaer |
 | Dancer | Jeremy Ives |
 | Dancer | Robert Bishop |
 | Dancer; Marie Rose | Judy West |
@@ -839,7 +766,6 @@ No pre-Broadway engagement recorded.
 | Gerry Siegal | Larry Kert |
 | Harry Latz | Gino Conforti |
 | Helene Lederer; Singer | Yettanda Enelow |
-| Irma | Kelli Scott |
 | Irma; Singer | Kelli Scott |
 | Jenny Stone | Cathryn Damon |
 | Kenwood Sanditz | Bill McDonald |
@@ -855,22 +781,16 @@ No pre-Broadway engagement recorded.
 | Mr. Weaver | Jack De Lon |
 | Mr. Weaver | Jack DeLon |
 | Mrs. Forsythe | Paula Trueman |
-| Quiet Girl | Linda Lavin |
 | Sally Nathan | Rita Gardner |
-| Selma Siegal | Barbara Ann Walters |
 | Selma Siegal; Singer | Barbara Ann Walters |
 | Simon Lederer | Don Crabtree |
 | Singer | Theodora Brandon |
-| Singer | Yettanda Enelow |
 | Singer | Eddie Becker |
 | Singer | Gary Leatherman |
-| Singer | Maggie Task |
 | Singer | Ripple Lewis |
 | Singer; Sports Announcer; Wolfgang Demott | Sam Greene |
-| Stop & Shop Answering Service | Alice Nunn |
 | Tilly Siegal | Eileen Heckart |
 | Unnamed role | Carol Bruce |
-| Wolfgang Demott | Sam Greene |
 
 Roles are alphabetical; the source does not preserve billing order.
 

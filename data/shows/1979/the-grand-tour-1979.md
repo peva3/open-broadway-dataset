@@ -38,13 +38,6 @@ people:
       end: null
       note: null
     - character: "Ensemble"
-      performer: "Bob Morrisey"
-      person_id: "12099"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
       performer: "Bonnie Young"
       person_id: "12456"
       billing: null
@@ -68,13 +61,6 @@ people:
     - character: "S. L. Jacobowsky"
       performer: "Charles Abbott"
       person_id: "15879"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Mme. Manzoni"
-      performer: "Chevi Colton"
-      person_id: "17579"
       billing: null
       start: null
       end: null
@@ -107,27 +93,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Mme. Bouffier"
-      performer: "Grace Keagy"
-      person_id: "41581"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Cziesno"
-      performer: "Jack Karcher"
-      person_id: "50367"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Jay Pierce"
-      person_id: "53335"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Man with Flower in His Lapel"
       performer: "Jay Stuart"
       person_id: "53355"
@@ -149,13 +114,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble"
-      performer: "Jo Speros"
-      person_id: "55779"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "S. L. Jacobowsky"
       performer: "Joel Grey"
       person_id: "56581"
@@ -163,30 +121,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Bargeman"
-      performer: "Kenneth Kantor"
-      person_id: "63371"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble"
       performer: "Linda Poser"
       person_id: "67807"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Groom"
-      performer: "Mark Waldrop"
-      person_id: "74833"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Bride"
-      performer: "Michelle Marshall"
-      person_id: "79432"
       billing: null
       start: null
       end: null
@@ -201,13 +138,6 @@ people:
     - character: "Colonel Tadeusz Boleslav Stjerbinsky"
       performer: "Ron Holgate"
       person_id: "95631"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Peddler"
-      performer: "Stan Page"
-      person_id: "100800"
       billing: null
       start: null
       end: null
@@ -229,13 +159,6 @@ people:
     - character: "Ensemble"
       performer: "Tina Paul"
       person_id: "105142"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Mme. Marville"
-      performer: "Travis Hudson"
-      person_id: "106102"
       billing: null
       start: null
       end: null
@@ -814,9 +737,7 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | A Peasant Woman; Bride's Mother; Mme. Bouffier; Sister Roland | Grace Keagy |
-| Bargeman | Kenneth Kantor |
 | Bargeman; Ensemble; Hugo The Hungarian Hercules | Kenneth Kantor |
-| Bride | Michelle Marshall |
 | Bride's Aunt; Mme. Manzoni; Mme. Vauclain | Chevi Colton |
 | Bride's Father | Gene Varrone |
 | Bride; Ensemble | Michelle Marshall |
@@ -826,30 +747,21 @@ No pre-Broadway engagement recorded.
 | Colonel Tadeusz Boleslav Stjerbinsky | Ron Holgate |
 | Commissaire of Police; Ensemble | Bob Morrisey |
 | Conductor | Gene Varrone |
-| Cziesno | Jack Karcher |
 | Cziesno; Ensemble | Jack Karcher |
 | Ensemble | Theresa Rakov |
 | Ensemble | Tina Paul |
 | Ensemble | Bjarne Buchtrup |
-| Ensemble | Bob Morrisey |
 | Ensemble | Bonnie Young |
 | Ensemble | Carol Dorian |
 | Ensemble | Debra Lyman |
-| Ensemble | Jay Pierce |
 | Ensemble | Jeff Veazey |
-| Ensemble | Jo Speros |
 | Ensemble | Linda Poser |
 | Ensemble | Paul Solen |
 | Ensemble; Groom; Jeannot | Mark Waldrop |
 | Ensemble; Papa Clairon; Stiltwalker | Jay Pierce |
-| Groom | Mark Waldrop |
 | Man with Flower in His Lapel | Jay Stuart |
 | Marianne | Florence Lacey |
-| Mme. Bouffier | Grace Keagy |
-| Mme. Manzoni | Chevi Colton |
-| Mme. Marville | Travis Hudson |
 | Mme. Marville; Mother Madeleine | Travis Hudson |
-| Peddler | Stan Page |
 | S. L. Jacobowsky | Charles Abbott |
 | S. L. Jacobowsky | Joel Grey |
 | Swing Dancer | Bronna Lipton |

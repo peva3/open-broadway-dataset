@@ -44,44 +44,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Performer"
-      performer: "Ann Drake"
-      person_id: "5248"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ziegfeld Girl"
       performer: "Barbara Hall"
       person_id: "8240"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "The Lady"
-      performer: "Beatrice Lillie"
-      person_id: "8829"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Passenger"
-      performer: "Bette Graham"
-      person_id: "10416"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Billie Bensing"
-      person_id: "11341"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Singer"
-      performer: "Billy DeWolfe"
-      person_id: "11499"
       billing: null
       start: null
       end: null
@@ -93,58 +58,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Agent"
-      performer: "Bob Leslie"
-      person_id: "12069"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Bruce Laffey"
-      person_id: "13201"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Nautch Dancer"
-      performer: "Carol Lawrence"
-      person_id: "14759"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ziegfeld Girl"
-      performer: "Charlotte Foley"
-      person_id: "17305"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Chuck Green"
-      person_id: "18216"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Denise Collette"
-      person_id: "22953"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Dancer"
       performer: "Dorothy D'Honau"
       person_id: "24976"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Ed Powell"
-      person_id: "26615"
       billing: null
       start: null
       end: null
@@ -159,13 +75,6 @@ people:
     - character: "Ziegfeldian"
       performer: "Frances Koll"
       person_id: "34705"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Gene Varrone"
-      person_id: "38047"
       billing: null
       start: null
       end: null
@@ -192,43 +101,8 @@ people:
       end: null
       note: null
     - character: "Performer"
-      performer: "Harold Lang"
-      person_id: "43345"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "The Girl"
-      performer: "Helen Wood"
-      person_id: "45709"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Hugh Lambert"
-      person_id: "47694"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
       performer: "Jack Leigh"
       person_id: "50413"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "James Brooks"
-      person_id: "51257"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Singer"
-      performer: "Jane Morgan"
-      person_id: "52694"
       billing: null
       start: null
       end: null
@@ -240,51 +114,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Singer"
-      performer: "Jim Stevenson"
-      person_id: "55568"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "The Rajah"
-      performer: "John Philip"
-      person_id: "58337"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dancer"
-      performer: "Julie Marlowe"
-      person_id: "61216"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Larry Leslie"
-      person_id: "64744"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Lou Richards"
-      person_id: "68928"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Performer"
       performer: "Marcia Hewitt"
       person_id: "72156"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dancer"
-      performer: "Mary Jane Doerr"
-      person_id: "75902"
       billing: null
       start: null
       end: null
@@ -303,51 +135,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Dancer"
-      performer: "Nancy Hachenberg"
-      person_id: "83490"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ziegfeld Girl"
       performer: "Nancy Westbrook"
       person_id: "83618"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Pat Gaston"
-      person_id: "86796"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Paula Wayne"
-      person_id: "88195"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Robert Feyti"
-      person_id: "94094"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Roberta Brown"
-      person_id: "95042"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dancer"
-      performer: "Rod Strong"
-      person_id: "95271"
       billing: null
       start: null
       end: null
@@ -373,13 +163,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ziegfeldian"
-      performer: "Susan Shaute"
-      person_id: "102188"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Dancer"
       performer: "Sylvia Shay"
       person_id: "102720"
@@ -390,27 +173,6 @@ people:
     - character: "Dancer"
       performer: "Ted Monson"
       person_id: "103251"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Tony Franco"
-      person_id: "105888"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Vicki Barrett"
-      person_id: "107086"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dancer"
-      performer: "Wisa D'Orso"
-      person_id: "112056"
       billing: null
       start: null
       end: null
@@ -1277,25 +1039,19 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| Agent | Bob Leslie |
 | Agent; Passenger | Bob Leslie |
 | Announcer; Singer; Tenè Street Sheik; Ziegfeldian | Ed Powell |
 | Betty; Dancer | Mary Jane Doerr |
 | Dancer | Sylvia Shay |
 | Dancer | Ted Monson |
-| Dancer | Wisa D'Orso |
 | Dancer | Bob Bernard |
 | Dancer | Dorothy D'Honau |
 | Dancer | Allan Conroy |
 | Dancer | Allan Craine |
 | Dancer | Gini Turner |
 | Dancer | Jack Leigh |
-| Dancer | Julie Marlowe |
 | Dancer | Marcia Hewitt |
-| Dancer | Mary Jane Doerr |
 | Dancer | Merritt Thompson |
-| Dancer | Nancy Hachenberg |
-| Dancer | Rod Strong |
 | Dancer | Ruth Chamberlain |
 | Dancer | Shirley Vincent |
 | Dancer; Page Girl; Tenè Street Sheik | Nancy Hachenberg |
@@ -1314,51 +1070,24 @@ No pre-Broadway engagement recorded.
 | Hostess; Kabuki Lil; Lucille; Singer; The Lady; The Original Cast; The Rajah's Favorite | Beatrice Lillie |
 | Lola La Moundsville; Singer | Jane Morgan |
 | Maitre D'; Passenger; The Original Cast; The Rajah | John Philip |
-| Nautch Dancer | Carol Lawrence |
 | Nautch Dancer; Singer | Carol Lawrence |
-| Passenger | Bette Graham |
 | Passenger | Larry Leslie |
 | Passenger; Ziegfeldian | Bette Graham |
 | Passenger; Ziegfeldian | Robert Feyti |
-| Performer | Tony Franco |
-| Performer | Vicki Barrett |
-| Performer | Billie Bensing |
-| Performer | Bruce Laffey |
-| Performer | Chuck Green |
-| Performer | Denise Collette |
-| Performer | Gene Varrone |
-| Performer | Harold Lang |
 | Performer | Jack Leigh |
-| Performer | James Brooks |
-| Performer | Ann Drake |
 | Performer | Jay Marshall |
-| Performer | Larry Leslie |
-| Performer | Lou Richards |
 | Performer | Marcia Hewitt |
 | Performer | Merritt Thompson |
 | Performer | Micki Marlo |
-| Performer | Pat Gaston |
-| Performer | Paula Wayne |
-| Performer | Robert Feyti |
-| Performer | Roberta Brown |
 | Performer | Ron Cecill |
 | Performer | Ruth Chamberlain |
 | Performer | Shirley Vincent |
 | Second Girl; Ziegfeldian | Susan Shaute |
-| Singer | Billy DeWolfe |
-| Singer | Jane Morgan |
-| Singer | Jim Stevenson |
 | Singer | Micki Marlo |
 | Singer; Tenè Street Sheik; Ziegfeldian | Chuck Green |
 | Singer; Tenè Street Sheik; Ziegfeldian | Gene Varrone |
 | Singer; Tenè Street Sheik; Ziegfeldian | Jim Stevenson |
-| The Girl | Helen Wood |
-| The Lady | Beatrice Lillie |
-| The Rajah | John Philip |
-| Unnamed role | Ed Powell |
-| Unnamed role | Hugh Lambert |
 | Waiter | Bruce Laffey |
-| Ziegfeld Girl | Charlotte Foley |
 | Ziegfeld Girl | Denise Collette |
 | Ziegfeld Girl | Gloria Kristy |
 | Ziegfeld Girl | Ann Drake |
@@ -1366,7 +1095,6 @@ No pre-Broadway engagement recorded.
 | Ziegfeld Girl | Nancy Westbrook |
 | Ziegfeld Girl | Pat Gaston |
 | Ziegfeld Girl | Roberta Brown |
-| Ziegfeldian | Susan Shaute |
 | Ziegfeldian | Tony Franco |
 | Ziegfeldian | Billie Bensing |
 | Ziegfeldian | Faith Hilton |

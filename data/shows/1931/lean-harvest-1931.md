@@ -107,13 +107,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Gladys"
-      performer: "Lillian Bronson"
-      person_id: "67297"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Mrs. Trent"
       performer: "Molly Pearson"
       person_id: "81555"
@@ -328,7 +321,6 @@ No pre-Broadway engagement recorded.
 | Dr. Plumtree | John Hoysradt |
 | Dr. Plumtree; Mr. McGowan | John Hoyt |
 | Duckitt | Charles Edsale |
-| Gladys | Lillian Bronson |
 | Gladys; Miss Moggs | Lillian Bronson |
 | Jack Crabb | Alfred Flanders |
 | Leila Perrett | Peggy Hovenden |

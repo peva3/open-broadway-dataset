@@ -44,13 +44,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Royal Footman"
-      performer: "Alan Bandler"
-      person_id: "1755"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Mr. Richards"
       performer: "Albert Froome"
       person_id: "2082"
@@ -261,13 +254,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble"
-      performer: "Shirley Poirier"
-      person_id: "99944"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "General Grey"
       performer: "Tom Woods"
       person_id: "105681"
@@ -341,13 +327,6 @@ people:
     - character: "Unnamed role"
       performer: "Izetta Jewel"
       person_id: "49204"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Tom Woods"
-      person_id: "105681"
       billing: null
       start: null
       end: null
@@ -725,7 +704,6 @@ No pre-Broadway engagement recorded.
 | Ensemble | Buddy Buehler |
 | Ensemble | Guy Moneypenny |
 | Ensemble | Jean Stephenson |
-| Ensemble | Shirley Poirier |
 | Ensemble; Royal Footman | Alan Bandler |
 | First Princess | Mary Forbes |
 | First Queen's Gentleman | Arthur Gould Porter |
@@ -750,7 +728,6 @@ No pre-Broadway engagement recorded.
 | Queen's Attendant | Hitous Gray |
 | Queen's Granddaughter | Shirley Poirier |
 | Queen's Grandson | Eugene Schiel |
-| Royal Footman | Alan Bandler |
 | Second Princess | Edith Carew |
 | Second Princess | Eva Leonard Boyne |
 | Second Princess | Shirley Gale |
@@ -761,7 +738,6 @@ No pre-Broadway engagement recorded.
 | Third Princess | Elise Grant |
 | Third Princess | Elizabeth Munn |
 | Third Queen's Gentleman | Edward Jones |
-| Unnamed role | Tom Woods |
 | Unnamed role | Wallace Widdecombe |
 | Unnamed role | Werner Bateman |
 | Unnamed role | Carolyn Ferriday |

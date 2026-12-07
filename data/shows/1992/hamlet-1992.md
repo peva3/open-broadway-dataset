@@ -37,23 +37,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Lucianus"
-      performer: "Bruce Faulk"
-      person_id: "13167"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Osric"
       performer: "Charles E Gerber"
       person_id: "16220"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Fortinbras"
-      performer: "David Comstock"
-      person_id: "21631"
       billing: null
       start: null
       end: null
@@ -65,23 +51,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Bernardo"
-      performer: "James Colby"
-      person_id: "51345"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Polonius"
       performer: "James Cromwell"
       person_id: "51373"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Soldier"
-      performer: "Joe Latimore"
-      person_id: "56377"
       billing: null
       start: null
       end: null
@@ -135,20 +107,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Member of the Court"
-      performer: "Robert Driscoll"
-      person_id: "94003"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ghost"
-      performer: "Robert Hogan"
-      person_id: "94253"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Hamlet"
       performer: "Stephen Lang"
       person_id: "101319"
@@ -166,13 +124,6 @@ people:
     - character: "Member of the Court"
       performer: "Tim McGee"
       person_id: "104969"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Reynaldo"
-      performer: "Torben Brooks"
-      person_id: "106011"
       billing: null
       start: null
       end: null
@@ -559,14 +510,11 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| Bernardo | James Colby |
 | Bernardo; Captain | James Colby |
 | Claudius | Michael Cristofer |
-| Fortinbras | David Comstock |
 | Fortinbras; Player Queen | David Comstock |
 | Francisco; Lucianus; Sailor; Soldier | Bruce Faulk |
 | Gertrude | Kathleen Widdoes |
-| Ghost | Robert Hogan |
 | Ghost; Player King | Robert Hogan |
 | Gravedigger | John Newton |
 | Guildenstern | MichaelJohn McGann |
@@ -574,19 +522,15 @@ No pre-Broadway engagement recorded.
 | Horatio | Michael Genet |
 | Lady in Waiting | Kathleen Christal |
 | Laertes | Bill Campbell |
-| Lucianus | Bruce Faulk |
 | Marcellus | Thomas Schall |
 | Member of the Court | Tim McGee |
-| Member of the Court | Robert Driscoll |
 | Member of the Court; Soldier | Joe Latimore |
 | Member of the Court; Soldier | Robert Driscoll |
 | Ophelia | Elizabeth McGovern |
 | Osric | Charles E Gerber |
 | Polonius | James Cromwell |
 | Priest; Reynaldo | Torben Brooks |
-| Reynaldo | Torben Brooks |
 | Rosencrantz | Michael Galardi |
-| Soldier | Joe Latimore |
 
 Roles are alphabetical; the source does not preserve billing order.
 

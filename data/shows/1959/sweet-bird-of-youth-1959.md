@@ -191,13 +191,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Unnamed role"
-      performer: "Rip Torn"
-      person_id: "93428"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Man in Bar"
       performer: "Duke Farley"
       person_id: "pbp-dukefarley"
@@ -574,7 +567,6 @@ No pre-Broadway engagement recorded.
 | Scotty | Charles McDaniel |
 | Stuff | Bruce Dern |
 | Tom Junior | Rip Torn |
-| Unnamed role | Rip Torn |
 | Violet | Monica May |
 
 Roles are alphabetical; the source does not preserve billing order.

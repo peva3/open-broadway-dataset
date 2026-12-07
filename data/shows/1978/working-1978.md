@@ -30,48 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Anthony Palazzo"
-      performer: "Arny Freeman"
-      person_id: "6764"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Bob Gunton"
-      person_id: "12012"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Rose Hoffman"
-      performer: "Bobo Lewis"
-      person_id: "12357"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Mike LeFevre"
-      performer: "Brad Sullivan"
-      person_id: "12587"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Will Robinson"
-      performer: "David Langston Smyrl"
-      person_id: "21957"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Brett Meyer"
-      performer: "David Patrick Kelly"
-      person_id: "22122"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "The Company"
       performer: "Hank Brunjes"
       person_id: "43044"
@@ -86,27 +44,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Emilio Hernandez"
-      performer: "Joe Mantegna"
-      person_id: "56399"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Lenora Nemetz"
-      person_id: "65993"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Maggie Holmes"
-      performer: "Lynne Thigpen"
-      person_id: "70520"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "The Company"
       performer: "Marilyn Cooper"
       person_id: "73822"
@@ -114,58 +51,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ralph Werner"
-      performer: "Matt Landers"
-      person_id: "76595"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "John Rushton"
       performer: "Matthew McGrath"
       person_id: "76735"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Nora Watson"
-      performer: "Patti LuPone"
-      person_id: "87355"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Herb Rosen"
-      performer: "Rex Everhart"
-      person_id: "92318"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Sharon Atkins"
-      performer: "Robin Lamont"
-      person_id: "95150"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "John Fortune"
-      performer: "Steven Boockvor"
-      person_id: "101628"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Susan Bigelow"
-      person_id: "102033"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Carla Devlin"
-      performer: "Terri Treas"
-      person_id: "103507"
       billing: null
       start: null
       end: null
@@ -856,42 +744,26 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Al Calinda, parking lot attendant; Will Robinson, bus driver | David Langston Smyrl |
-| Anthony Palazzo | Arny Freeman |
 | Anthony Palazzo, stonemason; Joe Zutty, retired shipping clerk | Arny Freeman |
 | Babe Secoli, supermarket checker; Delores Dante, waitress; Terry Mason, stewardess | Lenora Nemetz |
 | Barbara Herrick, agency vice president; Cathleen Moran, hospital aide; Sharon Atkins, receptionist | Robin Lamont |
 | Benny Blue, bar pianist; Brett Meyer, boxboy; Charlie Blossom, copy boy | David Patrick Kelly |
 | Booker Page, seaman; Herb Rosen, corporate executive | Rex Everhart |
-| Brett Meyer | David Patrick Kelly |
 | Bud Jonas, football coach; Frank Decker, interstate trucker | Bob Gunton |
-| Carla Devlin | Terri Treas |
 | Carla Devlin, salesman's wife; Jill Torrance, model | Terri Treas |
 | Conrad Swibel, gas meter reader; Ralph Werner, tie salesman; Tim Devlin, salesman; Tom Patrick, fireman | Matt Landers |
 | Dave McCormick, interstate trucker; Emilio Hernandez, migrant worker | Joe Mantegna |
 | Diane Wilson, secretary; Heather Lamb, telephone operator; JoAnne Robinson, bus driver's wife; Maggie Holmes, cleaning woman | Lynne Thigpen |
-| Emilio Hernandez | Joe Mantegna |
 | Fran Swenson, hotel switchboard operator; Grace Clements, millworker; Lucille Page, seaman's wife; Rose Hoffman, teacher | Bobo Lewis |
-| Herb Rosen | Rex Everhart |
-| John Fortune | Steven Boockvor |
 | John Fortune, advertising copy chief; Marco Camerone, hockey player | Steven Boockvor |
 | John Rushton | Matthew McGrath |
 | John Rushton, newsboy | Matt McGrath |
 | Kate Rushton, agency vice-president | Susan Bigelow |
-| Maggie Holmes | Lynne Thigpen |
-| Mike LeFevre | Brad Sullivan |
 | Mike LeFevre, steelworker | Brad Sullivan |
-| Nora Watson | Patti LuPone |
 | Nora Watson, editor; Roberta Victor, call girl | Patti LuPone |
-| Performer | Susan Bigelow |
-| Performer | Bob Gunton |
-| Performer | Lenora Nemetz |
-| Ralph Werner | Matt Landers |
-| Rose Hoffman | Bobo Lewis |
-| Sharon Atkins | Robin Lamont |
 | The Company | Hank Brunjes |
 | The Company | James Congdon |
 | The Company | Marilyn Cooper |
-| Will Robinson | David Langston Smyrl |
 
 Roles are alphabetical; the source does not preserve billing order.
 

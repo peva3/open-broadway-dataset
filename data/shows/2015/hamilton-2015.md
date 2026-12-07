@@ -79,13 +79,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Thomas Jefferson"
-      performer: "Daveed Diggs"
-      person_id: "21461"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble"
       performer: "Emmy Raver Lampman"
       person_id: "30982"
@@ -93,30 +86,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble"
-      performer: "Ephraim Sykes"
-      person_id: "31084"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Maria Reynolds"
-      performer: "Jasmine Cephas Jones"
-      person_id: "53100"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Alexander Hamilton"
       performer: "Javier Muñoz"
       person_id: "53223"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Jon Rua"
-      person_id: "59062"
       billing: null
       start: null
       end: null
@@ -152,13 +124,6 @@ people:
     - character: "Performer"
       performer: "Neil Haskell"
       person_id: "84130"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Hercules Mulligan"
-      performer: "Okieriete Onaodowan"
-      person_id: "85691"
       billing: null
       start: null
       end: null
@@ -201,20 +166,6 @@ people:
     - character: "Performer"
       performer: "Stephanie Klemons"
       person_id: "101147"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Sydney James Harcourt"
-      person_id: "102546"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Thayne Jasperson"
-      person_id: "103657"
       billing: null
       start: null
       end: null
@@ -334,13 +285,6 @@ people:
     - character: "Unnamed role"
       performer: "Andrew Call"
       person_id: "4667"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Thayne Jasperson"
-      person_id: "103657"
       billing: null
       start: null
       end: null
@@ -549,20 +493,6 @@ people:
       end: null
       note: null
     - character: "Unnamed role"
-      performer: "Javier Muñoz"
-      person_id: "53223"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Alexander Hamilton [at certain performances]"
-      performer: "Javier Muñoz"
-      person_id: "53223"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
       performer: "Donald Webber Jr."
       person_id: "24399"
       billing: null
@@ -614,13 +544,6 @@ people:
     - character: "Unnamed role"
       performer: "Austin Smith"
       person_id: "pbp-austinsmith"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Sydney James Harcourt"
-      person_id: "102546"
       billing: null
       start: null
       end: null
@@ -6045,31 +5968,24 @@ No pre-Broadway engagement recorded.
 | Aaron Burr | Leslie Odom Jr. |
 | Alexander Hamilton | Javier Muñoz |
 | Alexander Hamilton | Lin Manuel Miranda |
-| Alexander Hamilton [at certain performances] | Javier Muñoz |
 | Angelica Schuyler | Renee Elise Goldsberry |
 | Charles Lee; Ensemble | Jon Rua |
 | Eliza Hamilton | Phillipa Soo |
-| Ensemble | Sydney James Harcourt |
-| Ensemble | Thayne Jasperson |
 | Ensemble | Betsy Struxness |
 | Ensemble | Carleigh Bettiol |
 | Ensemble | Emmy Raver Lampman |
-| Ensemble | Ephraim Sykes |
-| Ensemble | Jon Rua |
 | Ensemble | Ariana DeBose |
 | Ensemble | Sasha Hutchings |
 | Ensemble | Seth Stewart |
 | Ensemble | Austin Smith |
 | George Eacker; Ensemble | Ephraim Sykes |
 | George Washington | Christopher Jackson |
-| Hercules Mulligan | Okieriete Onaodowan |
 | Hercules Mulligan; James Madison | Okieriete Onaodowan |
 | John Laurens; Philip Hamilton | Anthony Ramos |
 | King George | Jonathan Groff |
 | King George - ? | Jarrod Spector |
 | King George III | Jonathan Groff |
 | Maria Reynolds | Alysha Deslorieux |
-| Maria Reynolds | Jasmine Cephas Jones |
 | Marquis de Lafayette | Ryan Vasquez |
 | Marquis de Lafayette; Thomas Jefferson | Daveed Diggs |
 | Peggy Schuyler; Maria Reynolds | Jasmine Cephas Jones |
@@ -6081,11 +5997,8 @@ No pre-Broadway engagement recorded.
 | Philip Schuyler; James Reynolds; Doctor; Ensemble | Sydney James Harcourt |
 | Phillip Hamilton | Anthony Ramos |
 | Samuel Seabury; Ensemble | Thayne Jasperson |
-| Thomas Jefferson | Daveed Diggs |
 | Unnamed role | Stephanie Jae Park |
 | Unnamed role | Stephanie Umoh |
-| Unnamed role | Sydney James Harcourt |
-| Unnamed role | Thayne Jasperson |
 | Unnamed role | Wallace Smith |
 | Unnamed role | Yana Perrault |
 | Unnamed role | Brandon Victor Dixon |
@@ -6104,7 +6017,6 @@ No pre-Broadway engagement recorded.
 | Unnamed role | J Quinton Johnson |
 | Unnamed role | Jacob Guzman |
 | Unnamed role | James Monroe Iglehart |
-| Unnamed role | Javier Muñoz |
 | Unnamed role | Jin Ha |
 | Unnamed role | Jordan Fisher |
 | Unnamed role | Krystal Joy Brown |

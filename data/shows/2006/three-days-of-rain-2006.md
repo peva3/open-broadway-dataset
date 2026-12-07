@@ -30,20 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Theo"
-      performer: "Bradley Cooper"
-      person_id: "12610"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Lina"
-      performer: "Julia Roberts"
-      person_id: "61019"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Pip"
       performer: "Michael Dempsey"
       person_id: "78602"
@@ -54,13 +40,6 @@ people:
     - character: "Nan"
       performer: "Michelle Federer"
       person_id: "79421"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Walker"
-      performer: "Paul Rudd"
-      person_id: "87956"
       billing: null
       start: null
       end: null
@@ -524,13 +503,10 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| Lina | Julia Roberts |
 | Nan | Michelle Federer |
 | Nan; Lina | Julia Roberts |
 | Pip | Michael Dempsey |
 | Pip; Theo | Bradley Cooper |
-| Theo | Bradley Cooper |
-| Walker | Paul Rudd |
 | Walker; Ned | Paul Rudd |
 
 Roles are alphabetical; the source does not preserve billing order.

@@ -37,13 +37,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Mag"
-      performer: "Barbara Benedict"
-      person_id: "8135"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Driscoll"
       performer: "Byron Russell"
       person_id: "13654"
@@ -54,13 +47,6 @@ people:
     - character: "Big Frank"
       performer: "Charles A Wagner"
       person_id: "15876"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Kate"
-      performer: "Christine Cooper"
-      person_id: "17905"
       billing: null
       start: null
       end: null
@@ -107,20 +93,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Paddy"
-      performer: "H L Remsten"
-      person_id: "42643"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Davis"
-      performer: "Harold McGee"
-      person_id: "43366"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Yank"
       performer: "Lionel Jay Stander"
       person_id: "67914"
@@ -156,13 +128,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "The First Mate"
-      performer: "Max Essin"
-      person_id: "77322"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Nick"
       performer: "Montague Ash"
       person_id: "81726"
@@ -173,13 +138,6 @@ people:
     - character: "Paul"
       performer: "Richard Gaines"
       person_id: "92746"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Joe"
-      performer: "Robert Lucius Cook"
-      person_id: "94457"
       billing: null
       start: null
       end: null
@@ -349,21 +307,16 @@ No pre-Broadway engagement recorded.
 | Bella | Mary Johns |
 | Big Frank | Charles A Wagner |
 | Cocky | George Tawde |
-| Davis | Harold McGee |
 | Davis; Old Tom | Harold McGee |
 | Driscoll | Byron Russell |
 | First Rough; Paddy | H L Remsten |
 | Freda | Dorothee Nolan |
 | Ivan | George Tobias |
-| Joe | Robert Lucius Cook |
 | Joe; The Captain | Robert Lucius Cook |
-| Kate | Christine Cooper |
 | Kate; Pearl | Christine Cooper |
-| Mag | Barbara Benedict |
 | Mag; Violet | Barbara Benedict |
 | Nick | Montague Ash |
 | Olson | Walter Abel |
-| Paddy | H L Remsten |
 | Paul | Richard Gaines |
 | Scotty | Archie Sinclair |
 | Second Rough; The First Mate | Max Essin |
@@ -373,7 +326,6 @@ No pre-Broadway engagement recorded.
 | Singer | Madeline Ray |
 | Smitty | E J Ballantine |
 | Susie | Louise Bradley |
-| The First Mate | Max Essin |
 | Yank | Lionel Jay Stander |
 
 Roles are alphabetical; the source does not preserve billing order.

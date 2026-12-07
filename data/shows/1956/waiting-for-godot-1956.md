@@ -37,13 +37,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Estragon (Gogo)"
-      performer: "Bert Lahr"
-      person_id: "9880"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Vladimir (Didi)"
       performer: "E G Marshall"
       person_id: "26089"
@@ -265,7 +258,6 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Boy | Luchino Solito de Solis |
 | Estragon | Bert Lahr |
-| Estragon (Gogo) | Bert Lahr |
 | Lucky | Alvin Epstein |
 | Pozzo | Kurt Kasznar |
 | Vladimir | EG Marshall |

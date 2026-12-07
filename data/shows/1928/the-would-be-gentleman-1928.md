@@ -114,23 +114,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Dancer"
-      performer: "J Blake Scott"
-      person_id: "49286"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Covielle"
       performer: "J Edward Bromberg"
       person_id: "49387"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dancing Dervish"
-      performer: "Jocelyn Gordon"
-      person_id: "56167"
       billing: null
       start: null
       end: null
@@ -142,23 +128,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "His Assistant"
-      performer: "Landon Herrick"
-      person_id: "64569"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Guest"
       performer: "Leslie Cooley"
       person_id: "66668"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dancing Dervish"
-      performer: "Lewis Leverett"
-      person_id: "67038"
       billing: null
       start: null
       end: null
@@ -201,13 +173,6 @@ people:
     - character: "Lucille Jourdain"
       performer: "Ria Mooney"
       person_id: "92401"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Second Lackey"
-      performer: "Robert Ross"
-      person_id: "94755"
       billing: null
       start: null
       end: null
@@ -498,12 +463,9 @@ No pre-Broadway engagement recorded.
 | Cleonte Dubois | Harold Moulton |
 | Cook's Assistant | Vernon Jones |
 | Covielle | J Edward Bromberg |
-| Dancer | J Blake Scott |
 | Dancer; Dancing Dervish | Jocelyn Gordon |
 | Dancer; Dancing Master | J Blake Scott |
 | Dancing Dervish | Glesca Marshall |
-| Dancing Dervish | Jocelyn Gordon |
-| Dancing Dervish | Lewis Leverett |
 | Dancing Dervish | Margaret Love |
 | Dancing Dervish; His Assistant | Landon Herrick |
 | Dancing Dervish; Second Lackey | Robert Ross |
@@ -513,7 +475,6 @@ No pre-Broadway engagement recorded.
 | Fencing Master | Paul Leyssac |
 | Guest | Agnes McCarthy |
 | Guest | Leslie Cooley |
-| His Assistant | Landon Herrick |
 | Lucille Jourdain | Ria Mooney |
 | M. Jourdain | Egon Brecher |
 | Madame Jourdain | Alma Kruger |
@@ -528,7 +489,6 @@ No pre-Broadway engagement recorded.
 | Nicole | Beatrice De Neergaard |
 | Page | Harold Francis |
 | Professor of Philosophy | Sayre Crawley |
-| Second Lackey | Robert Ross |
 | Slave | Ted Fetter |
 | Slave | Herbert Shapiro |
 | Unnamed role | Leona Roberts |

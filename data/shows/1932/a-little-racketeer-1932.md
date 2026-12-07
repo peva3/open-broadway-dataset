@@ -128,13 +128,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Frank Leave"
-      performer: "George Marshall"
-      person_id: "39094"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Dancer"
       performer: "Gertrude Medwin"
       person_id: "40314"
@@ -194,13 +187,6 @@ people:
     - character: "Dick Barrison"
       performer: "John Garrick"
       person_id: "57529"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Mr. Knoblock"
-      performer: "John Perkins"
-      person_id: "58328"
       billing: null
       start: null
       end: null
@@ -596,7 +582,6 @@ No pre-Broadway engagement recorded.
 | Donovan | Daniel J Sullivan |
 | Ethel Pierson | Grace Hayes |
 | Flossie | Kay Simmons |
-| Frank Leave | George Marshall |
 | Frank Leave; Gentleman | George Marshall |
 | Gentleman | Stanley Ledman |
 | Gentleman | Steve Mikol |
@@ -612,7 +597,6 @@ No pre-Broadway engagement recorded.
 | Henry | Hamtree Harrington |
 | Jay Slump | William Kent |
 | May | Evelyn Reide |
-| Mr. Knoblock | John Perkins |
 | Mr. Knoblock; Gentleman | John Perkins |
 | Mrs. Amanda Snook | Lorraine Weimar |
 | Show Girl | Bobby Hamilton |

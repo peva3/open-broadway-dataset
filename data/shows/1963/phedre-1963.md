@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Unnamed role"
-      performer: "Alain Cuny"
-      person_id: "1730"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Panope"
       performer: "Alain Lionel"
       person_id: "1731"
@@ -58,23 +51,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Unnamed role"
-      performer: "Florence Ennery"
-      person_id: "34022"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Oenone"
       performer: "Henriette Barreau"
       person_id: "45969"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Marie Bell"
-      person_id: "73340"
       billing: null
       start: null
       end: null
@@ -279,9 +258,6 @@ No pre-Broadway engagement recorded.
 | Phèdre | Marie Bell |
 | Theramene | Tristani |
 | Thésée | Alain Cuny |
-| Unnamed role | Alain Cuny |
-| Unnamed role | Florence Ennery |
-| Unnamed role | Marie Bell |
 
 Roles are alphabetical; the source does not preserve billing order.
 

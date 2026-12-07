@@ -107,13 +107,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Kevin Kearney"
-      performer: "John Ferris"
-      person_id: "57447"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "3rd Stretcher-Bearer"
       performer: "John Wynne"
       person_id: "58869"
@@ -166,13 +159,6 @@ people:
     - character: "1st Stretcher-Bearer"
       performer: "Pendleton Harrison"
       person_id: "88744"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "4th Soldier"
-      performer: "Ralph Cullinan"
-      person_id: "91036"
       billing: null
       start: null
       end: null
@@ -343,13 +329,11 @@ No pre-Broadway engagement recorded.
 | 2nd Stretcher-Bearer | Harry Wallace |
 | 3rd Soldier | Ned Lane |
 | 3rd Stretcher-Bearer | John Wynne |
-| 4th Soldier | Ralph Cullinan |
 | 4th Soldier; Teddy Foran | Ralph Cullinan |
 | 4th Stretcher-Bearer | Dajalna Montana |
 | Barney Bagnal | David Keating |
 | Harry Heegan, DCM | Sherling Oliver |
 | Jessie Taite | Allyn Gillyn |
-| Kevin Kearney | John Ferris |
 | Mrs. Foran | Kitty Collins |
 | Mrs. Heegan | Emma Conrow |
 | Simon Norton | Edward O'Connor |

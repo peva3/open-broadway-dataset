@@ -37,13 +37,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "The Other Girl"
-      performer: "Ann Barry"
-      person_id: "5195"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble"
       performer: "Arthur Shaffer"
       person_id: "7293"
@@ -54,20 +47,6 @@ people:
     - character: "Ensemble"
       performer: "Bill Starr"
       person_id: "11289"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Del Green"
-      person_id: "22818"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Dom Angelo"
-      person_id: "23850"
       billing: null
       start: null
       end: null
@@ -100,37 +79,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble"
-      performer: "Gerrit de Beer"
-      person_id: "40093"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Gloria Lambert"
-      person_id: "41091"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Hal Linden"
-      person_id: "42911"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Waiter"
       performer: "Harold Gary"
       person_id: "43284"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Bodyguard"
-      performer: "Harry Kalkanis"
-      person_id: "44107"
       billing: null
       start: null
       end: null
@@ -142,23 +93,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Performer"
-      performer: "Joe E Marks"
-      person_id: "56309"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble"
       performer: "Johnny La Motta"
       person_id: "58944"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Joseph Corby"
-      person_id: "59503"
       billing: null
       start: null
       end: null
@@ -173,13 +110,6 @@ people:
     - character: "Ensemble"
       performer: "Lonnie Davis"
       person_id: "68487"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Lou Rodgers"
-      person_id: "68930"
       billing: null
       start: null
       end: null
@@ -219,13 +149,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Performer"
-      performer: "Melina Mercouri"
-      person_id: "78073"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble"
       performer: "Mitch Thomas"
       person_id: "81175"
@@ -236,20 +159,6 @@ people:
     - character: "Ensemble"
       performer: "Nat Horne"
       person_id: "83725"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Nick Athas"
-      person_id: "84639"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Nikos Kourkoulos"
-      person_id: "84880"
       billing: null
       start: null
       end: null
@@ -268,23 +177,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Timid Sailor"
-      performer: "Robert La Tourneaux"
-      person_id: "94375"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Captain"
       performer: "Rudy Bond"
       person_id: "96815"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Kiki"
-      performer: "Sandy Ellen"
-      person_id: "98540"
       billing: null
       start: null
       end: null
@@ -306,20 +201,6 @@ people:
     - character: "Ensemble"
       performer: "Terry Violino"
       person_id: "103590"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Costa"
-      performer: "Thomas Raskin"
-      person_id: "104723"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Titos Vandis"
-      person_id: "105172"
       billing: null
       start: null
       end: null
@@ -1015,12 +896,10 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| Bodyguard | Harry Kalkanis |
 | Bodyguard; Ensemble | Harry Kalkanis |
 | Bodyguard; Ensemble; Little Man | Gerrit de Beer |
 | Captain | Rudy Bond |
 | Cassandra; Ensemble | Gloria Lambert |
-| Costa | Thomas Raskin |
 | Costa; Ensemble | Thomas Raskin |
 | Despo | Despo |
 | Drama Critic | Fred Burrell |
@@ -1029,18 +908,12 @@ No pre-Broadway engagement recorded.
 | Ensemble | Terry Violino |
 | Ensemble | Urylee Leonardos |
 | Ensemble | Bill Starr |
-| Ensemble | Del Green |
-| Ensemble | Dom Angelo |
 | Ensemble | Edward Becker |
 | Ensemble | Eileen Joy Haber |
-| Ensemble | Gerrit de Beer |
 | Ensemble | Alvin Cohen |
-| Ensemble | Gloria Lambert |
 | Ensemble | Johnny La Motta |
-| Ensemble | Joseph Corby |
 | Ensemble | Juleste Salve |
 | Ensemble | Lonnie Davis |
-| Ensemble | Lou Rodgers |
 | Ensemble | Louis Genevrino |
 | Ensemble | Loukas Skipitaris |
 | Ensemble | Marcelo Gamboa |
@@ -1049,7 +922,6 @@ No pre-Broadway engagement recorded.
 | Ensemble | Martin Allen |
 | Ensemble | Mitch Thomas |
 | Ensemble | Nat Horne |
-| Ensemble | Nick Athas |
 | Ensemble | Robert Karl |
 | Ensemble; Forward Sailor | Joseph Corby |
 | Ensemble; Kiki | Sandy Ellen |
@@ -1062,17 +934,9 @@ No pre-Broadway engagement recorded.
 | Homer Thrace | Orson Bean |
 | Illya | Fleury D'Antonakis |
 | Illya | Melina Mercouri |
-| Kiki | Sandy Ellen |
 | Musician | Joe Alfasa |
 | Musician | Joseph Alfasa |
 | No Face | Hal Linden |
-| Performer | Titos Vandis |
-| Performer | Hal Linden |
-| Performer | Joe E Marks |
-| Performer | Melina Mercouri |
-| Performer | Nikos Kourkoulos |
-| The Other Girl | Ann Barry |
-| Timid Sailor | Robert La Tourneaux |
 | Tonio | Nikos Kourkoulos |
 | Unnamed role | Michael Baseleon |
 | Vassily | Joe E Marks |

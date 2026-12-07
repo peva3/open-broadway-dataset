@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Drums"
-      performer: "Bill Smith"
-      person_id: "11280"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Lenny Bruce"
       performer: "Cliff Gorman"
       person_id: "19035"
@@ -44,114 +37,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Phone Operator"
-      performer: "Erica Yohn"
-      person_id: "31315"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "\"Life\" Reporter"
-      performer: "Ernie Furtado"
-      person_id: "31642"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Chinese Waiter"
-      performer: "James Wigfall"
-      person_id: "52301"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Rusty"
       performer: "Jane House"
       person_id: "52622"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Matron"
-      performer: "Jeannette Ertelt"
-      person_id: "54078"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Primitive Daughter"
-      performer: "Jody Oliver"
-      person_id: "56208"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Photographer"
-      performer: "Joe Silver"
-      person_id: "56509"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Trombone"
-      performer: "John Gordon"
-      person_id: "57574"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Southern Gentleman"
-      performer: "Johnny Armen"
-      person_id: "58904"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Snoopy"
-      performer: "Marker Bloomst"
-      person_id: "74856"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Stripper"
-      performer: "Melody Santangelo"
-      person_id: "78134"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Kiki"
-      performer: "Paul Lieber"
-      person_id: "87783"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Photographer"
-      performer: "Robert Weil"
-      person_id: "94978"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Sailor"
-      performer: "Ron Odrich"
-      person_id: "95666"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Trumpet"
-      performer: "Vaughn De Forest"
-      person_id: "106757"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "D.A."
-      performer: "Warren Meyers"
-      person_id: "109532"
       billing: null
       start: null
       end: null
@@ -805,40 +693,24 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| "Life" Reporter | Ernie Furtado |
 | "Life" Reporter; Bass; Cop | Ernie Furtado |
 | Arty; Hitler; Igor; Photographer; Southern Gentleman | Johnny Armen |
 | Bishop; Chinese Waiter; Cop; Sophie Tucker; Witch Doctor | James Wigfall |
 | Blah, blah Judge; Clubowner; D.A.; Ike; Lenny's Father; Photographer; Primitive Father | Robert Weil |
-| Chinese Waiter | James Wigfall |
 | Cop; Drums | Bill Smith |
 | Cop; Juan; Primitive Drummer; Snoopy | Marker Bloomst |
-| D.A. | Warren Meyers |
 | D.A.; Eichman; Lenny's Lawyer; Old Leper; Piano | Warren Meyers |
-| Drums | Bill Smith |
 | Ernie; Interviewer; Kiki; Student | Paul Lieber |
 | General; Judges; Mr. Wollenstein; Photographer; Plainclothesman; Sherman Hart; Vampire Priest | Joe Silver |
 | Girl in Wheel Chair; Little Girl at Pool; Primitive Daughter | Jody Oliver |
 | Girl Without I.D. Card; Mrs. Hart; Secretary; Singer; Stripper | Melody Santangelo |
 | Gypsy Woman; Phone Operator; Primitive Daughter; Sally | Erica Yohn |
-| Kiki | Paul Lieber |
 | Lenny Bruce | Cliff Gorman |
 | Lucille; Matron; Mema; R.C. Lady; Sister Theophane; Southern Lady; Stripper | Jeannette Ertelt |
-| Matron | Jeannette Ertelt |
 | Nod Out; Reeds; Sailor | Ron Odrich |
 | Nod Out; Sailor; Trumpet | Vaughn De Forest |
 | Nod Out; Trombone | John Gordon |
-| Phone Operator | Erica Yohn |
-| Photographer | Joe Silver |
-| Photographer | Robert Weil |
-| Primitive Daughter | Jody Oliver |
 | Rusty | Jane House |
-| Sailor | Ron Odrich |
-| Snoopy | Marker Bloomst |
-| Southern Gentleman | Johnny Armen |
-| Stripper | Melody Santangelo |
-| Trombone | John Gordon |
-| Trumpet | Vaughn De Forest |
 | Unnamed role | Sandy Baron |
 
 Roles are alphabetical; the source does not preserve billing order.

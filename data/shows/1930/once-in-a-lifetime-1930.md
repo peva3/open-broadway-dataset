@@ -65,13 +65,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Leading Man"
-      performer: "Edward Loud"
-      person_id: "28089"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Page"
       performer: "Edwin Mills"
       person_id: "28549"
@@ -296,13 +289,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Unnamed role"
-      performer: "Jane Buchanan"
-      person_id: "52494"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Leading Man; Miss Leigh's Chauffer"
       performer: "Edward Loud"
       person_id: "28089"
@@ -505,7 +491,6 @@ No pre-Broadway engagement recorded.
 | Herman Glogauer | Charles Halton |
 | Jerry Hyland | Grant Mills |
 | Lawrence Vail | George S Kaufman |
-| Leading Man | Edward Loud |
 | Leading Man; Miss Leigh's Chauffer | Edward Loud |
 | May Daniels | Jean Dixon |
 | Meterstein | William McFadden |
@@ -527,7 +512,6 @@ No pre-Broadway engagement recorded.
 | Script Girl | Georgia MacKinnon |
 | Susan Walker | Sally Phipps |
 | Unnamed role | Granville Bates |
-| Unnamed role | Jane Buchanan |
 | Unnamed role | Moss Hart |
 | Weisskopf | Louis Cruger |
 

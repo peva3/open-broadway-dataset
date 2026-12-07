@@ -86,13 +86,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Packy the Counterman"
-      performer: "John C McGinley"
-      person_id: "57036"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Charlie"
       performer: "John C Moskoff"
       person_id: "57040"
@@ -117,13 +110,6 @@ people:
     - character: "Golda"
       performer: "Joyce Ebert"
       person_id: "60504"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "The Kid"
-      performer: "Kevin Carrigan"
-      person_id: "63609"
       billing: null
       start: null
       end: null
@@ -636,12 +622,10 @@ No pre-Broadway engagement recorded.
 | Maish Resnick | George Segal |
 | Max Greeny | Dominic Chianese |
 | Morrell | Mike Starr |
-| Packy the Counterman | John C McGinley |
 | Packy the Counterman; Photographer | John C McGinley |
 | Perelli | Cosmo F Allegretti |
 | Photographer | Steven J Parris |
 | Policeman; The Kid | Kevin Carrigan |
-| The Kid | Kevin Carrigan |
 
 Roles are alphabetical; the source does not preserve billing order.
 

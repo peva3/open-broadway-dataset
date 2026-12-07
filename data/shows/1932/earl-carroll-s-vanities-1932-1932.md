@@ -44,13 +44,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Andre"
-      performer: "André Randall"
-      person_id: "4848"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Performer"
       performer: "Andy Costello"
       person_id: "4860"
@@ -75,13 +68,6 @@ people:
     - character: "The Tall One"
       performer: "Barbara Rand"
       person_id: "8359"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Second Girl"
-      performer: "Beryl Wallace"
-      person_id: "10131"
       billing: null
       start: null
       end: null
@@ -128,13 +114,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Claire"
-      performer: "Claire Carter"
-      person_id: "18333"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "The Small One"
       performer: "Cora Joyce Melnick"
       person_id: "19684"
@@ -156,20 +135,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Clerk of the Court"
-      performer: "Eddie Jones"
-      person_id: "26761"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "John Madison, Sr."
-      performer: "Edwin Styles"
-      person_id: "28588"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "The Small One"
       performer: "Elinor Keenan"
       person_id: "29347"
@@ -187,20 +152,6 @@ people:
     - character: "Blind Justice"
       performer: "Euna Sinnott"
       person_id: "32532"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "The Tall One"
-      performer: "Evelyn Crowell"
-      person_id: "32844"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "The Tall One"
-      performer: "Evelyn Joslyn"
-      person_id: "32915"
       billing: null
       start: null
       end: null
@@ -233,20 +184,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "The Tall One"
-      performer: "Gay Orlova"
-      person_id: "37834"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "\"The Soul of the Danube\" Performer"
-      performer: "Harriet Hoctor"
-      person_id: "43549"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "The Small One"
       performer: "Hazel Brandt"
       person_id: "44714"
@@ -257,13 +194,6 @@ people:
     - character: "The Tall One"
       performer: "Hazel Nevin"
       person_id: "44790"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Miss Scrib"
-      performer: "Helen Broderick"
-      person_id: "45032"
       billing: null
       start: null
       end: null
@@ -303,20 +233,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Bill"
-      performer: "John Hale"
-      person_id: "57637"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "\"Take Me Away\" Performer"
-      performer: "Josephine Huston"
-      person_id: "60204"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "The Small One"
       performer: "Kathaleen Gaughran"
       person_id: "62148"
@@ -345,13 +261,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ray Kavanaugh's Vanities Band"
-      performer: "Lillian Shade"
-      person_id: "67535"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "The Tall One"
       performer: "Lorna Rodionoff"
       person_id: "68698"
@@ -373,13 +282,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Lady"
-      performer: "Marcelle Edwards"
-      person_id: "72127"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "The Tall One"
       performer: "Marion Volk"
       person_id: "74228"
@@ -394,13 +296,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Barman"
-      performer: "Martin Roses"
-      person_id: "75346"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Performer"
       performer: "Max Wall"
       person_id: "77431"
@@ -411,20 +306,6 @@ people:
     - character: "The Small One"
       performer: "Mazie Gibson"
       person_id: "77881"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Defendant"
-      performer: "Milton Berle"
-      person_id: "80054"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Nelda"
-      performer: "Nelda Kincaid"
-      person_id: "84189"
       billing: null
       start: null
       end: null
@@ -499,30 +380,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Foreman of the Jury"
-      performer: "Teddy Wilson"
-      person_id: "103368"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Frenchman"
       performer: "Ubaldo Russo"
       person_id: "106382"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "The Tall One"
-      performer: "Vivian Keefer"
-      person_id: "108167"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "John in \"The Centenarian\""
-      performer: "Will Fyffe"
-      person_id: "109955"
       billing: null
       start: null
       end: null
@@ -913,39 +773,25 @@ No pre-Broadway engagement recorded.
 | "I've Got A Right To Sing The Blues" Performer; "Rockin' in Rhythm" Performer; Mrs. Joe Miller, Jr.; Ray Kavanaugh's Vanities Band; Sara; Singer | Lillian Shade |
 | "Love In Five Languages" Performer; Albert; Andre; Englishman; Frenchman; German; Russian; Spaniard; The Aviator; The Doctor | André Randall |
 | "Love is My Inspiration" Performer; "My Darling" Performer; Bill; Chuck; Johann Strauss; Spaniard | John Hale |
-| "Take Me Away" Performer | Josephine Huston |
 | "The Inebriate" Performer; John in "The Centenarian"; McPherson; Sidney; The Engineer; The Judge | Will Fyffe |
 | "The Midshipmen" Performer; "The Oriental Express" Performer | The Celebrated Helen Jackson Girls |
 | "The Raven" Performer; "The Soul of the Danube" Performer | Harriet Hoctor |
-| "The Soul of the Danube" Performer | Harriet Hoctor |
-| Andre | André Randall |
 | Announcer; Defendant; Frank; Joe Miller, Jr.; Milton; Mortimer; Paul | Milton Berle |
 | Attorney for Defense; Dr. X. Lummox; Englishman; John Madison, Sr.; Minister; Teddy; The Captain | Edwin Styles |
-| Barman | Martin Roses |
 | Barman; German | Martin Roses |
 | Beryl; Girl; Publisher's Daughter; Ray Kavanaugh's Vanities Band; Second Girl; Spanish Girl | Beryl Wallace |
-| Bill | John Hale |
 | Blind Justice | Euna Sinnott |
-| Claire | Claire Carter |
 | Claire; The Tall One | Claire Carter |
-| Clerk of the Court | Eddie Jones |
 | Clerk of the Court; Santa Claus | Eddie Jones |
-| Defendant | Milton Berle |
 | Emma; Fourth Girl; Helen; Lil; Miss Scrib; Mrs. Bragg; The Aviatrix | Helen Broderick |
 | Ernest; George; John in "The Cabinet of Doctor X"; Pedestrian; Prosecutor | Lester J Crawford |
 | Evelyn; The Tall One | Evelyn Joslyn |
 | First Girl; German Girl; Lady; Marcelle; Ray Kavanaugh's Vanities Band | Marcelle Edwards |
-| Foreman of the Jury | Teddy Wilson |
 | Foreman of the Jury; The Viennese Publisher | Teddy Wilson |
 | French Girl; The Tall One | Helene Calahan |
 | Frenchman | Ubaldo Russo |
 | Gentleman | Bill Spears |
-| John in "The Centenarian" | Will Fyffe |
-| John Madison, Sr. | Edwin Styles |
-| Lady | Marcelle Edwards |
-| Miss Scrib | Helen Broderick |
 | Musician | Arthur Cremashi |
-| Nelda | Nelda Kincaid |
 | Nelda; The Tall One | Nelda Kincaid |
 | Pennant Man | Earl Christie |
 | Performer | Andre Renaud |
@@ -953,10 +799,8 @@ No pre-Broadway engagement recorded.
 | Performer | Keith Clark |
 | Performer | Max Wall |
 | Prosecutor | Lester Crawford |
-| Ray Kavanaugh's Vanities Band | Lillian Shade |
 | Russian | Bruno Sarti |
 | Russian Girl; The Tall One | Gay Orlova |
-| Second Girl | Beryl Wallace |
 | The Nurse; The Tall One | Evelyn Crowell |
 | The Small One | Sybil Elaine Krinney |
 | The Small One | Sylvia P Brown |
@@ -976,18 +820,14 @@ No pre-Broadway engagement recorded.
 | The Small One | Renee Goldberg |
 | The Small One | Ruth Snyder |
 | The Tall One | Betty Dell |
-| The Tall One | Vivian Keefer |
 | The Tall One | Betty Sundmark |
 | The Tall One | Billy Joyce |
 | The Tall One | Agatha Hoff |
 | The Tall One | Dolores Grant |
-| The Tall One | Evelyn Crowell |
-| The Tall One | Evelyn Joslyn |
 | The Tall One | Evelyn Kelly |
 | The Tall One | Fay Lytell |
 | The Tall One | Flo Johnson |
 | The Tall One | Flo Ward |
-| The Tall One | Gay Orlova |
 | The Tall One | Hazel Nevin |
 | The Tall One | Helene Callahan |
 | The Tall One | Helene Marano |

@@ -31,13 +31,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Master of Ceremonies"
-      performer: "Albert Shoengold"
-      person_id: "2242"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Solo Dancer"
       performer: "Alberto Feliciano"
       person_id: "2339"
@@ -76,13 +69,6 @@ people:
     - character: "Dance Ensemble"
       performer: "Carol Percy"
       person_id: "14797"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Fifi"
-      performer: "Dorothy Karrol"
-      person_id: "25187"
       billing: null
       start: null
       end: null
@@ -129,13 +115,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "High Priest"
-      performer: "Fred Briess"
-      person_id: "36321"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Hsi Fueng"
       performer: "Fred Keating"
       person_id: "36492"
@@ -153,13 +132,6 @@ people:
     - character: "Dance Ensemble"
       performer: "Gloria Stevens"
       person_id: "41139"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Singing Ensemble"
-      performer: "Harold Lazaron"
-      person_id: "43347"
       billing: null
       start: null
       end: null
@@ -185,13 +157,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Singing Ensemble"
-      performer: "Helene Whitney"
-      person_id: "45840"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Solo Dancer"
       performer: "Henry Shwarze"
       person_id: "46383"
@@ -202,20 +167,6 @@ people:
     - character: "Singing Ensemble"
       performer: "Isabella Wilson"
       person_id: "48963"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Singing Ensemble"
-      performer: "Jane Mackle"
-      person_id: "52671"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Marie"
-      performer: "Jean Heisey"
-      person_id: "53590"
       billing: null
       start: null
       end: null
@@ -258,13 +209,6 @@ people:
     - character: "Guy"
       performer: "Monroe Manning"
       person_id: "81694"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Yvonne"
-      performer: "Natalye Greene"
-      person_id: "83869"
       billing: null
       start: null
       end: null
@@ -648,30 +592,23 @@ No pre-Broadway engagement recorded.
 | Dance Ensemble | Athena Kellar |
 | Dance Ensemble | Mary Kane |
 | Fernand D'Orville | Alexander D'Arcy |
-| Fifi | Dorothy Karrol |
 | Fifi; Singing Ensemble | Dorothy Karrol |
 | Guy | Monroe Manning |
-| High Priest | Fred Briess |
 | High Priest; Singing Ensemble | Fred Briess |
 | Hsi Fueng | Fred Keating |
 | Huang Wei | Edward Groag |
 | Li Tsi | Beatrice Eden |
 | Lou; Singing Ensemble | Jane Mackle |
 | Lucille; Singing Ensemble | Helene Whitney |
-| Marie | Jean Heisey |
 | Marie; Singing Ensemble | Jean Heisey |
-| Master of Ceremonies | Albert Shoengold |
 | Master of Ceremonies; Singing Ensemble | Albert Shoengold |
 | Pierre; Singing Ensemble | Harold Lazaron |
 | Prince Sou Chong | Richard Tauber |
 | Prince Tschang | Arnold Spector |
 | Princess Mi | Lillian Held |
 | Singing Ensemble | Edwin Budana |
-| Singing Ensemble | Harold Lazaron |
 | Singing Ensemble | Harry Kiery |
-| Singing Ensemble | Helene Whitney |
 | Singing Ensemble | Isabella Wilson |
-| Singing Ensemble | Jane Mackle |
 | Singing Ensemble | Julie Jefferson |
 | Singing Ensemble | Phyllis Lockard |
 | Singing Ensemble | Scotty Miller |
@@ -680,7 +617,6 @@ No pre-Broadway engagement recorded.
 | Solo Dancer | Wayne Lamb |
 | Solo Dancer | Alberto Feliciano |
 | Solo Dancer | Henry Shwarze |
-| Yvonne | Natalye Greene |
 
 Roles are alphabetical; the source does not preserve billing order.
 

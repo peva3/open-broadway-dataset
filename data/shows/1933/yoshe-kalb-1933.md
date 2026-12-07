@@ -142,13 +142,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Yankel"
-      performer: "John Burke"
-      person_id: "56995"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Israel Avigdor"
       performer: "John Moore"
       person_id: "58190"
@@ -208,20 +201,6 @@ people:
     - character: "Zisha"
       performer: "M Farman"
       person_id: "70641"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "The Rabbi of Dinsburg"
-      performer: "Manart Kippen"
-      person_id: "71844"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Reb Mayerl"
-      performer: "Mark Schweid"
-      person_id: "74796"
       billing: null
       start: null
       end: null
@@ -460,17 +439,14 @@ No pre-Broadway engagement recorded.
 | Pinchas | "i" Ken Krugman |
 | Psachya | "ii" Robert Harris |
 | Rachmanvke Rabbi; The Rabbi of Dinsburg | Manart Kippen |
-| Reb Mayerl | Mark Schweid |
 | Reb Melech | Fritz Leiber |
 | Reb Schachne | Boyd Irwin |
 | Red-headed Beggar | Curtis Karpe |
 | Second Young Man | Libbey Charney |
 | Serele | Mildred Van Dorn |
 | The Rabbi of Cracow | Henry Herbert |
-| The Rabbi of Dinsburg | Manart Kippen |
 | The Rabbi of Lizhan | Lou Polan |
 | Third Young Man | Jack Arnold |
-| Yankel | John Burke |
 | Zisha | M Farman |
 | Zivyah | Joanne Myers |
 

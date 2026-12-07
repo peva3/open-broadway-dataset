@@ -39,20 +39,6 @@ people:
       end: null
       note: null
     - character: "Performer"
-      performer: "Andy Karl"
-      person_id: "4877"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Ann Harada"
-      person_id: "5286"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
       performer: "Autumn Guzzardi"
       person_id: "7815"
       billing: null
@@ -73,13 +59,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Performer"
-      performer: "Charlie Pollock"
-      person_id: "17229"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Dick"
       performer: "Dan Cooney"
       person_id: "20620"
@@ -95,22 +74,8 @@ people:
       end: null
       note: null
     - character: "Performer"
-      performer: "Ioana Alfonso"
-      person_id: "48317"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
       performer: "Jennifer Balagna"
       person_id: "54501"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Jeremy Davis"
-      person_id: "54724"
       billing: null
       start: null
       end: null
@@ -130,36 +95,8 @@ people:
       end: null
       note: null
     - character: "Performer"
-      performer: "Karen Murphy"
-      person_id: "61819"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Kathy Fitzgerald"
-      person_id: "62717"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
       performer: "Kevin Kern"
       person_id: "63653"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Lisa Howard"
-      person_id: "67996"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Maia Nkenge Wilson"
-      person_id: "71680"
       billing: null
       start: null
       end: null
@@ -193,13 +130,6 @@ people:
       end: null
       note: null
     - character: "Performer"
-      performer: "Michael X Martin"
-      person_id: "79304"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
       performer: "Paul Castree"
       person_id: "87505"
       billing: null
@@ -216,20 +146,6 @@ people:
     - character: "Performer"
       performer: "Timothy George Anderson"
       person_id: "105056"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Tory Ross"
-      person_id: "106020"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Van Hughes"
-      person_id: "106674"
       billing: null
       start: null
       end: null
@@ -1463,29 +1379,17 @@ No pre-Broadway engagement recorded.
 | Joe | Andy Karl |
 | Judy Bernly | Stephanie J Block |
 | Performer | Timothy George Anderson |
-| Performer | Tory Ross |
-| Performer | Van Hughes |
 | Performer | Wayne Schroder |
 | Performer | Brandi Wooten |
 | Performer | Brendan King |
-| Performer | Charlie Pollock |
 | Performer | Gaelen Gilliland |
-| Performer | Ioana Alfonso |
-| Performer | Andy Karl |
-| Performer | Ann Harada |
 | Performer | Jennifer Balagna |
-| Performer | Jeremy Davis |
 | Performer | Jessica Lea Patty |
 | Performer | Justin Bohon |
-| Performer | Karen Murphy |
-| Performer | Kathy Fitzgerald |
 | Performer | Kevin Kern |
-| Performer | Lisa Howard |
-| Performer | Maia Nkenge Wilson |
 | Performer | Mark Myars |
 | Performer | Autumn Guzzardi |
 | Performer | Michael Mindlin |
-| Performer | Michael X Martin |
 | Performer | Paul Castree |
 | Roz | Kathy Fitzgerald |
 | Violet Newstead | Allison Janney |

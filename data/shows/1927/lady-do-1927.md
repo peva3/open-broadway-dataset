@@ -38,22 +38,8 @@ people:
       end: null
       note: null
     - character: "Lady of the Ensemble"
-      performer: "Ada Winston"
-      person_id: "741"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Lady of the Ensemble"
       performer: "Betty McMillan"
       person_id: "10732"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Gentleman of the Ensemble"
-      performer: "Billy Skinner"
-      person_id: "11616"
       billing: null
       start: null
       end: null
@@ -121,13 +107,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Henri"
-      performer: "Glenn McComas"
-      person_id: "40982"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Valda De Corsona"
       performer: "Harriett Lorraine"
       person_id: "43617"
@@ -149,23 +128,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "The Four Buddies"
-      performer: "Henry Shope"
-      person_id: "46381"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Lady of the Ensemble"
       performer: "Hester Bailey"
       person_id: "46914"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "The Four Buddies"
-      performer: "James A Waites"
-      person_id: "51143"
       billing: null
       start: null
       end: null
@@ -187,13 +152,6 @@ people:
     - character: "Lady of the Ensemble"
       performer: "Jean Swanson"
       person_id: "53769"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Lady of the Ensemble"
-      performer: "Jean Watson"
-      person_id: "53798"
       billing: null
       start: null
       end: null
@@ -226,13 +184,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "The Nurse"
-      performer: "Juanita Zerbe"
-      person_id: "60633"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "A Flunkey"
       performer: "Julio Alvarez"
       person_id: "61313"
@@ -243,20 +194,6 @@ people:
     - character: "Lady of the Ensemble"
       performer: "June Ferguson"
       person_id: "61421"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Rose Walthal"
-      performer: "Karyl Norman"
-      person_id: "61961"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Georges"
-      performer: "Leonard Saxon"
-      person_id: "66447"
       billing: null
       start: null
       end: null
@@ -289,13 +226,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Mimi"
-      performer: "Marguerite Dunne"
-      person_id: "72944"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Lady of the Ensemble"
       performer: "Marion Herson"
       person_id: "74091"
@@ -306,13 +236,6 @@ people:
     - character: "Mrs. Walthal"
       performer: "Maude Odell"
       person_id: "77001"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dorothy Walthal"
-      performer: "Nancy Welford"
-      person_id: "83616"
       billing: null
       start: null
       end: null
@@ -345,13 +268,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "The Four Buddies"
-      performer: "Philip Duey"
-      person_id: "89707"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Lady of the Ensemble"
       performer: "Polly Ray"
       person_id: "90309"
@@ -362,13 +278,6 @@ people:
     - character: "Powers"
       performer: "Ralph Whitehead"
       person_id: "91224"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Lady of the Ensemble"
-      performer: "Rita Dunne"
-      person_id: "93468"
       billing: null
       start: null
       end: null
@@ -446,13 +355,6 @@ people:
     - character: "Fleurette; Lady of the Ensemble"
       performer: "Rita Dunne"
       person_id: "93468"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Valda de Corsona"
-      performer: "Harriett Lorraine"
-      person_id: "43617"
       billing: null
       start: null
       end: null
@@ -755,12 +657,10 @@ No pre-Broadway engagement recorded.
 | A Flunkey | Julio Alvarez |
 | Another Flunkey; Second Gendarme; The Four Buddies | Philip Duey |
 | Buddy; Buddy Rose; Rose Walthal; The Paris Rose | Karyl Norman |
-| Dorothy Walthal | Nancy Welford |
 | Dorothy; Dorothy Walthal | Nancy Welford |
 | Duke De Corsona | Joseph Lertora |
 | Fifi | Ninon Natalie |
 | Fleurette; Lady of the Ensemble | Rita Dunne |
-| Gentleman of the Ensemble | Billy Skinner |
 | Gentleman of the Ensemble | Buddy Niles |
 | Gentleman of the Ensemble | Edward Mackey |
 | Gentleman of the Ensemble | George Ganz |
@@ -768,11 +668,9 @@ No pre-Broadway engagement recorded.
 | Gentleman of the Ensemble | John McCoughlin |
 | Gentleman of the Ensemble | Lew Walker |
 | Gentleman of the Ensemble | Oliver Wendel Twist |
-| Georges | Leonard Saxon |
 | Georges; The Four Buddies | Leonard Saxon |
 | Georgette; Lady of the Ensemble | Ada Winston |
 | Helen | Helen Fables |
-| Henri | Glenn McComas |
 | Henri; Gentleman of the Ensemble | Glenn McComas |
 | Henriette | Jane Swanson |
 | Jack | Sylvan Lee |
@@ -790,35 +688,25 @@ No pre-Broadway engagement recorded.
 | Lady of the Ensemble | Helen Landis |
 | Lady of the Ensemble | Hester Bailey |
 | Lady of the Ensemble | Jean Swanson |
-| Lady of the Ensemble | Jean Watson |
 | Lady of the Ensemble | Johanna Unger |
 | Lady of the Ensemble | June Ferguson |
 | Lady of the Ensemble | Margaret Seidel |
 | Lady of the Ensemble | Marion Herson |
-| Lady of the Ensemble | Ada Winston |
 | Lady of the Ensemble | Peggy Pidgin |
 | Lady of the Ensemble | Polly Ray |
-| Lady of the Ensemble | Rita Dunne |
 | Lady of the Ensemble | Rosalie Trego |
 | Lady of the Ensemble | Ruth Sato |
 | Louis | Paul Darnelle |
 | Marcel; The Four Buddies | Henry Shope |
 | Marie; Lady of the Ensemble | Jean Watson |
 | Marion Hobart | Frances Upton |
-| Mimi | Marguerite Dunne |
 | Mimi; Lady of the Ensemble | Marguerite Dunne |
 | Mrs. Walthal | Maude Odell |
 | Pat Perkins | Lew Hearn |
 | Powers | Ralph Whitehead |
 | Rita | Rita Howard |
-| Rose Walthal | Karyl Norman |
-| The Four Buddies | Henry Shope |
-| The Four Buddies | James A Waites |
-| The Four Buddies | Philip Duey |
-| The Nurse | Juanita Zerbe |
 | The Nurse; Lady of the Ensemble | Juanita Zerbe |
 | Valda De Corsona | Harriett Lorraine |
-| Valda de Corsona | Harriett Lorraine |
 | William Walthal | AS Byron |
 
 Roles are alphabetical; the source does not preserve billing order.

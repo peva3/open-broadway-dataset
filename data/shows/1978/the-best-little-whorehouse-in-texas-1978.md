@@ -37,37 +37,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Townsperson"
-      performer: "Bradley Clayton King"
-      person_id: "12608"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Mona Stangley"
       performer: "Carlin Glynn"
       person_id: "14465"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Angelette"
-      performer: "Carol Chambers"
-      person_id: "14684"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Melvin P. Thorpe"
-      performer: "Clinton Allmon"
-      person_id: "19151"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Girl"
-      performer: "Debra Zalkind"
-      person_id: "22752"
       billing: null
       start: null
       end: null
@@ -86,20 +58,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Donna King"
-      person_id: "24454"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Edna Milton"
-      person_id: "27509"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Choir"
       performer: "Edwina Lewis"
       person_id: "28616"
@@ -110,13 +68,6 @@ people:
     - character: "Alternate Dancer"
       performer: "Gena Ramsel"
       person_id: "37887"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "A Dogette"
-      performer: "Gerry Burkhardt"
-      person_id: "40102"
       billing: null
       start: null
       end: null
@@ -135,41 +86,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Mayor Rufus Poindexter"
-      performer: "J Frank Lucas"
-      person_id: "49430"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Townsperson"
-      performer: "James Rich"
-      person_id: "52088"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Jan Merchant"
-      person_id: "52413"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Cowboy"
-      performer: "Jay Bursky"
-      person_id: "53254"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Governor"
-      performer: "Jay Garner"
-      person_id: "53274"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Alternate Dancer"
       performer: "Jerry Yoder"
       person_id: "55055"
@@ -184,13 +100,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Slick Dude"
-      performer: "K C Kelly"
-      person_id: "61644"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "T.V. Announcer"
       performer: "Larry L King"
       person_id: "64735"
@@ -198,30 +107,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Angelette Imogene Charlene"
-      performer: "Lisa Brown"
-      person_id: "67964"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ginger"
       performer: "Louise Quick Bowen"
       person_id: "69586"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Melvin Thorpe Singer"
-      performer: "Marta Sanders"
-      person_id: "75032"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Reporter #3"
-      performer: "Michael Scott"
-      person_id: "79152"
       billing: null
       start: null
       end: null
@@ -240,37 +128,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Reporter #2"
-      performer: "Paul Ukena Jr."
-      person_id: "88056"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Doatsey Mae"
-      performer: "Susan Mansur"
-      person_id: "102140"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Aggie #12"
-      performer: "Tom Cashin"
-      person_id: "105325"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Unnamed role"
       performer: "Gil Rogers"
       person_id: "40448"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Larry L King"
-      person_id: "64735"
       billing: null
       start: null
       end: null
@@ -303,13 +163,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Unnamed role"
-      performer: "Edwina Lewis"
-      person_id: "28616"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Farmer; Melvin P. Thorpe"
       performer: "Clinton Allmon"
       person_id: "19151"
@@ -327,13 +180,6 @@ people:
     - character: "Angelette Imogene Charlene; Dawn; Girl"
       performer: "Lisa Brown"
       person_id: "67964"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Monica Tiller"
-      person_id: "81669"
       billing: null
       start: null
       end: null
@@ -537,13 +383,6 @@ people:
     - character: "Angelette; Durla; Girl"
       performer: "Debra Zalkind"
       person_id: "22752"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Jerry Yoder"
-      person_id: "55055"
       billing: null
       start: null
       end: null
@@ -1852,12 +1691,10 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| A Dogette | Gerry Burkhardt |
 | A Dogette; Aggie #11; Choir; Cowboy; Governor's Aide; Photographer | Jay Bursky |
 | A Dogette; Aggie #21; Cowboy; Photographer; Reporter #2 | Paul Ukena Jr. |
 | A Dogette; Aggie #71; Cowboy; Photographer; Reporter #3 | Michael Scott |
 | A Dogette; Aggie #7; Shy Kid | Gerry Burkhardt |
-| Aggie #12 | Tom Cashin |
 | Aggie #12; Aggie Specialty Dancer; Cameraman; Stage Manager | Tom Cashin |
 | Aggie #17; Choir; Melvin Thorpe Singer; Photographer; Townsperson | James Rich |
 | Aggie #77; Cowboy; Leroy Sliney; Melvin Thorpe Singer; Townsperson | Bradley Clayton King |
@@ -1866,8 +1703,6 @@ No pre-Broadway engagement recorded.
 | Alternate Dancer | Jerry Yoder |
 | Alternate Dancer | Monica Tiller |
 | Amber | Pamela Blair |
-| Angelette | Carol Chambers |
-| Angelette Imogene Charlene | Lisa Brown |
 | Angelette Imogene Charlene; Dawn; Girl | Lisa Brown |
 | Angelette; Beatrice; Choir; Melvin Thorpe Singer | Jan Merchant |
 | Angelette; Choir; Melvin Thorpe Singer; Ruby Rae | Becky Ann Baker |
@@ -1877,49 +1712,30 @@ No pre-Broadway engagement recorded.
 | C. J. Scruggs; Chip Brewster; Governor; Traveling Salesman | Jay Garner |
 | Choir | Edwina Lewis |
 | Choir; Eloise; Melvin Thorpe Singer; Townsperson | Marta Sanders |
-| Cowboy | Jay Bursky |
-| Doatsey Mae | Susan Mansur |
 | Doatsey Mae; Girl; Melvin Thorpe Singer; Reporter #1 | Susan Mansur |
 | Edsel Mackey | Don Crabtree |
-| Ensemble/Other Roles | Donna King |
-| Ensemble/Other Roles | Edna Milton |
-| Ensemble/Other Roles | Jan Merchant |
 | Farmer; Melvin P. Thorpe | Clinton Allmon |
 | Ginger | Gina Ramsel |
 | Ginger | Louise Quick Bowen |
 | Ginger; Girl | Louise Quick |
-| Girl | Debra Zalkind |
-| Governor | Jay Garner |
 | Jewel | Delores Hall |
-| Mayor Rufus Poindexter | J Frank Lucas |
 | Mayor Rufus Poindexter; Senator Wingwoah | J Frank Lucas |
-| Melvin P. Thorpe | Clinton Allmon |
-| Melvin Thorpe Singer | Marta Sanders |
 | Miss Wulla Jean; Townsperson | Edna Milton |
 | Mona Stangley | Carlin Glynn |
-| Reporter #2 | Paul Ukena Jr. |
-| Reporter #3 | Michael Scott |
 | Ruby Rae | Becky Gelke |
 | Sheriff Ed Earl Dodd | Henderson Forsythe |
 | Shy | Joan Ellis |
-| Slick Dude | K C Kelly |
 | Slick Dude; Soundman; Ukranian Placekicker - Aggie #1 | K C Kelly |
 | T.V. Announcer | Larry L King |
-| Townsperson | Bradley Clayton King |
-| Townsperson | James Rich |
 | Unnamed role | Tina Johnson |
 | Unnamed role | Tom Avera |
 | Unnamed role | Bobbi Jo Lathan |
 | Unnamed role | Candace Tovar |
 | Unnamed role | Carol Hall |
 | Unnamed role | Cheryl Ebarb |
-| Unnamed role | Edwina Lewis |
 | Unnamed role | Gil Rogers |
 | Unnamed role | Anita Morris |
-| Unnamed role | Jerry Yoder |
 | Unnamed role | John Newton |
-| Unnamed role | Larry L King |
-| Unnamed role | Monica Tiller |
 | Unnamed role | Barbara Marineau |
 | Unnamed role | Nancy Lynch |
 | Unnamed role | Patrick Hamilton |

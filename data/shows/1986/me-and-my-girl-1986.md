@@ -51,20 +51,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Stockbroker"
-      performer: "Barry McNabb"
-      person_id: "8571"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Telegraph Boy"
-      performer: "Bill Brassea"
-      person_id: "11054"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble"
       performer: "Bob Freschi"
       person_id: "11993"
@@ -114,23 +100,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Lady Diss"
-      performer: "Elizabeth Larner"
-      person_id: "29648"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Lord Battersby"
       performer: "Eric Hutson"
       person_id: "31167"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Eric Johnson"
-      person_id: "31176"
       billing: null
       start: null
       end: null
@@ -145,13 +117,6 @@ people:
     - character: "Sir John Tremayne"
       performer: "George S Irving"
       person_id: "39347"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Gloria Hodes"
-      person_id: "41078"
       billing: null
       start: null
       end: null
@@ -184,13 +149,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Pub Pianist"
-      performer: "John Spalla"
-      person_id: "58582"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble"
       performer: "Jonathan Brody"
       person_id: "59103"
@@ -208,20 +166,6 @@ people:
     - character: "Ensemble"
       performer: "K Craig Innes"
       person_id: "61647"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Bob Barking"
-      performer: "Kenneth H Waller"
-      person_id: "63349"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Footman"
-      performer: "Larry Hansen"
-      person_id: "64716"
       billing: null
       start: null
       end: null
@@ -268,13 +212,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Stockbroker"
-      performer: "Randy Hills"
-      person_id: "91371"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Bill Snibson"
       performer: "Robert Lindsay"
       person_id: "94427"
@@ -285,13 +222,6 @@ people:
     - character: "Ensemble"
       performer: "Sheri Cowart"
       person_id: "99763"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Susan Cella"
-      person_id: "102054"
       billing: null
       start: null
       end: null
@@ -471,13 +401,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "The Hon. Gerald Bolingbroke"
-      performer: "Nick Ullett"
-      person_id: "84722"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Unnamed role"
       performer: "David Cromwell"
       person_id: "21646"
@@ -516,13 +439,6 @@ people:
     - character: "Lady Brighton; Ensemble"
       performer: "Susan Cella"
       person_id: "102054"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Ann Heinricher"
-      person_id: "5292"
       billing: null
       start: null
       end: null
@@ -2838,13 +2754,11 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Bill Snibson | Robert Lindsay |
-| Bob Barking | Kenneth H Waller |
 | Bob Barking; Ensemble | Kenneth H Waller |
 | Charles Heathersett | Thomas Toner |
 | Charles Hethersett | Thomas Toner |
 | Constable; Ensemble | Eric Johnson |
 | Duchess of Dene | Jane Connell |
-| Ensemble | Susan Cella |
 | Ensemble | William Ryall |
 | Ensemble | Bob Freschi |
 | Ensemble | Bobby Longbottom |
@@ -2852,9 +2766,7 @@ No pre-Broadway engagement recorded.
 | Ensemble | Cleve Asbury |
 | Ensemble | Cynthia Thole |
 | Ensemble | Donna Monroe |
-| Ensemble | Eric Johnson |
 | Ensemble | Frankie Cassady |
-| Ensemble | Gloria Hodes |
 | Ensemble | Ida Gilliams |
 | Ensemble | Ida Henry |
 | Ensemble | Ann Marie Gerard |
@@ -2866,14 +2778,12 @@ No pre-Broadway engagement recorded.
 | Ensemble | Mike Turner |
 | Ensemble | Barbara Moroz |
 | Ensemble | Sheri Cowart |
-| Footman | Larry Hansen |
 | Footman; Ensemble | Larry Hansen |
 | Herbert Parchester | Timothy Jerome |
 | Herbert Parchester | Tim Jerome |
 | Hon. Gerald Bolingbroke | Nick Ullett |
 | Lady Battersby | Justine Johnston |
 | Lady Brighton; Ensemble | Susan Cella |
-| Lady Diss | Elizabeth Larner |
 | Lady Diss; Mrs. Brown | Elizabeth Larner |
 | Lady Jaqueline Carstone | Jane Summerhays |
 | Lambeth Girl | Ann Heinricher |
@@ -2882,20 +2792,15 @@ No pre-Broadway engagement recorded.
 | Mrs. Worthington-Worthington; Ensemble | Gloria Hodes |
 | Performer | Tony Parise |
 | Performer | Corinne MelanÃ§on |
-| Pub Pianist | John Spalla |
 | Pub Pianist; Ensemble | John Spalla |
 | Sally Smith | Maryann Plunkett |
 | Sir Jasper Tring | Leo Leyden |
 | Sir John Tremayne | George S Irving |
-| Stockbroker | Barry McNabb |
-| Stockbroker | Randy Hills |
 | Stockbroker; Ensemble | Barry McNabb |
 | Stockbroker; Ensemble | Randy Hills |
 | Stockbroker; Ensemble | Robert Longbottom |
-| Telegraph Boy | Bill Brassea |
 | Telegraph Boy; Ensemble | Bill Brassea |
 | The Hon. Gerald Bolingbroke | James Brennan |
-| The Hon. Gerald Bolingbroke | Nick Ullett |
 | Unnamed role | Sylvia O'Brien |
 | Unnamed role | Walter Charles |
 | Unnamed role | David Cromwell |
@@ -2909,7 +2814,6 @@ No pre-Broadway engagement recorded.
 | Unnamed role | James Brennan |
 | Unnamed role | Jamie Torcellini |
 | Unnamed role | Janet Aldrich |
-| Unnamed role | Ann Heinricher |
 | Unnamed role | Jay Garner |
 | Unnamed role | Jim Dale |
 | Unnamed role | John Jellison |

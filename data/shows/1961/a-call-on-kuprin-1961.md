@@ -30,37 +30,9 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Tourist Couple"
-      performer: "Andre Pascal"
-      person_id: "4545"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Holloway"
       performer: "Claude Horton"
       person_id: "18788"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Second K.G.B. Guard"
-      performer: "Dabney Coleman"
-      person_id: "20409"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Tourist Couple"
-      performer: "Doreen Kay"
-      person_id: "24578"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Tourist Guide"
-      performer: "Edmund Shaff"
-      person_id: "27349"
       billing: null
       start: null
       end: null
@@ -72,13 +44,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Singing Girl"
-      performer: "Gedda Petry"
-      person_id: "37866"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Professor V.V. Kuprin"
       performer: "George Voskovec"
       person_id: "39529"
@@ -86,23 +51,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Friend of Jazz Enthusiast"
-      performer: "Halyna Harcourt"
-      person_id: "43000"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Jonathan Smith"
       performer: "Jeffrey Lynne"
       person_id: "54325"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Tourist"
-      performer: "Joe Ponazecki"
-      person_id: "56470"
       billing: null
       start: null
       end: null
@@ -149,13 +100,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Woman Sweeping"
-      performer: "Ludmilla Toretzka"
-      person_id: "70082"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Vera Kuprina"
       performer: "Lydia Bruce"
       person_id: "70287"
@@ -170,37 +114,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Guard at Yalta"
-      performer: "Nicholas Saunders"
-      person_id: "84612"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Book Peddler"
-      performer: "Rita Karin"
-      person_id: "93492"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Jazz Enthusiast"
-      performer: "Tania Velia"
-      person_id: "103049"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Tourist"
       performer: "Ted Vadim"
       person_id: "103300"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Intourist Aide"
-      performer: "Victor Merinow"
-      person_id: "107207"
       billing: null
       start: null
       end: null
@@ -504,21 +420,16 @@ No pre-Broadway engagement recorded.
 | American Couple; Jazz Enthusiast; Singing Girl | Tania Velia |
 | Arthur Harrington | John Allen |
 | Assistant Clerk | Ludmilla Tchor |
-| Book Peddler | Rita Karin |
 | Book Peddler; Head Intourist Clerk | Rita Karin |
 | Chess Boy | Lauri Ikonen |
 | Col. I.L. Makarov | John Garson |
 | Drunk; Tourist | Joe Ponazecki |
 | Flower Peddler; Singing Girl; Woman Porter | Gedda Petry |
-| Friend of Jazz Enthusiast | Halyna Harcourt |
 | Friend of Jazz Enthusiast; Nina; Singing Girl | Halyna Harcourt |
 | Friend of Jazz Enthusiast; Tourist Guide | Edmund Shaff |
-| Guard at Yalta | Nicholas Saunders |
 | Guard at Yalta; Mr. Kendall | Nicholas Saunders |
 | Holloway | Claude Horton |
-| Intourist Aide | Victor Merinow |
 | Intourist Aide; Soviet Policeman | Victor Merinow |
-| Jazz Enthusiast | Tania Velia |
 | Jonathan Smith | Jeffrey Lynn |
 | Jonathan Smith | Jeffrey Lynne |
 | K.G.B. Guard; Russian Sailor; Tourist Couple | Andre Pascal |
@@ -529,15 +440,8 @@ No pre-Broadway engagement recorded.
 | Professor Trifonov | Leon Janney |
 | Professor V.V. Kuprin | George Voskovec |
 | Russian Sailor | John Hirst |
-| Second K.G.B. Guard | Dabney Coleman |
-| Singing Girl | Gedda Petry |
 | Tourist | Ted Vadim |
-| Tourist | Joe Ponazecki |
-| Tourist Couple | Doreen Kay |
-| Tourist Couple | Andre Pascal |
-| Tourist Guide | Edmund Shaff |
 | Vera Kuprina | Lydia Bruce |
-| Woman Sweeping | Ludmilla Toretzka |
 
 Roles are alphabetical; the source does not preserve billing order.
 

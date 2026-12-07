@@ -44,13 +44,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Mr. Baker"
-      performer: "Carl Johnson"
-      person_id: "14312"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Lorraine Sheldon"
       performer: "Carol Goodner"
       person_id: "14726"
@@ -212,13 +205,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Luncheon Guest"
-      performer: "Phil Sheridan"
-      person_id: "89627"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Choir Boy"
       performer: "Robert Rea"
       person_id: "94710"
@@ -250,13 +236,6 @@ people:
     - character: "Mrs. Ernest W. Stanley"
       performer: "Virginia Hammond"
       person_id: "107892"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Luncheon Guest"
-      performer: "William Postance"
-      person_id: "111330"
       billing: null
       start: null
       end: null
@@ -327,13 +306,6 @@ people:
     - character: "Sarah"
       performer: "Mrs. Priestly Morrison"
       person_id: "pbp-mrspriestlymorrison"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Edmonia Nolley"
-      person_id: "27269"
       billing: null
       start: null
       end: null
@@ -610,13 +582,10 @@ No pre-Broadway engagement recorded.
 | John | George Probert |
 | June Stanley | Barbara Wooddell |
 | Lorraine Sheldon | Carol Goodner |
-| Luncheon Guest | William Postance |
 | Luncheon Guest | Charles Washington |
-| Luncheon Guest | Phil Sheridan |
 | Luncheon Guest; Plainclothesman | William Postance |
 | Maggie Cutler | Edith Atwater |
 | Miss Preen | Mary Wickes |
-| Mr. Baker | Carl Johnson |
 | Mr. Baker; Radio Technician | Carl Johnson |
 | Mr. Stanley | George Lessey |
 | Mrs. Dexter | Barbara Adams |
@@ -632,7 +601,6 @@ No pre-Broadway engagement recorded.
 | Sheridan Whiteside | Monty Woolley |
 | Unnamed role | Stephen Sandes |
 | Unnamed role | Claudia Morgan |
-| Unnamed role | Edmonia Nolley |
 | Unnamed role | Jack Leslie |
 | Unnamed role | James Rawls |
 | Unnamed role | Lawrence Tibbett |

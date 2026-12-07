@@ -93,27 +93,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Canio; Canio"
-      performer: "Norbert Ardelli"
-      person_id: "85239"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Tonio; Tonio"
-      performer: "John DeSurra"
-      person_id: "57252"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Nedda; Nedda"
-      performer: "Irma Gonzalez"
-      person_id: "48667"
-      billing: null
-      start: null
-      end: null
-      note: null
   understudies: []
   swings: []
   standbys: []
@@ -233,14 +212,11 @@ No pre-Broadway engagement recorded.
 | Beppo | Romolo Di Spirito |
 | Canio | Eric Rowton |
 | Canio | Norbert Ardelli |
-| Canio; Canio | Norbert Ardelli |
 | Nedda | Irma Gonzalez |
 | Nedda | Natalie Bodanya |
-| Nedda; Nedda | Irma Gonzalez |
 | Silvio | Eduardo Rael |
 | Tonio | Jess Walters |
 | Tonio | John DeSurra |
-| Tonio; Tonio | John DeSurra |
 
 Roles are alphabetical; the source does not preserve billing order.
 

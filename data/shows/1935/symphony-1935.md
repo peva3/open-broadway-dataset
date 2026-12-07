@@ -121,13 +121,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Constance"
-      performer: "Patricia Randolph"
-      person_id: "87095"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Dick"
       performer: "Richard S Stark"
       person_id: "93112"
@@ -138,13 +131,6 @@ people:
     - character: "Marylou"
       performer: "Ruth Matteson"
       person_id: "97306"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Tramp"
-      performer: "Seth Arnold"
-      person_id: "99330"
       billing: null
       start: null
       end: null
@@ -356,7 +342,6 @@ No pre-Broadway engagement recorded.
 | Bartender; Priest; Tramp | Seth Arnold |
 | Bob Bennett | Sherling Oliver |
 | Charles Crane | Oliver Barbour |
-| Constance | Patricia Randolph |
 | Constance; Girl | Patricia Randolph |
 | Diane | Ann Thomas |
 | Dick | Richard S Stark |
@@ -371,7 +356,6 @@ No pre-Broadway engagement recorded.
 | Mrs. Ralston | Marie Hunt |
 | Priscilla | Hene Damur |
 | Prudence Chandler | Edith Barrett |
-| Tramp | Seth Arnold |
 | Walter Winchell | Ted De Corsia |
 | Whitly | Tom Stevenson |
 

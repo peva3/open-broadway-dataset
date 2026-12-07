@@ -178,13 +178,6 @@ people:
       end: null
       note: null
     - character: "Ensemble"
-      performer: "Frederick Seward"
-      person_id: "37048"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
       performer: "George Boyce"
       person_id: "38408"
       billing: null
@@ -590,7 +583,6 @@ No pre-Broadway engagement recorded.
 | Ensemble | Frances Bush |
 | Ensemble | Frances Moir |
 | Ensemble | Frances Pandau |
-| Ensemble | Frederick Seward |
 | Ensemble | George Boyce |
 | Ensemble | Amy Howell |
 | Ensemble | Helen Carroll |

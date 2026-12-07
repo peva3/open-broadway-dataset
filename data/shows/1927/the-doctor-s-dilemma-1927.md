@@ -44,13 +44,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Redpenny"
-      performer: "Charles Romano"
-      person_id: "16910"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Sir Patrick Cullen"
       performer: "Dudley Digges"
       person_id: "25879"
@@ -314,7 +307,6 @@ No pre-Broadway engagement recorded.
 | Jennifer Dubedat - Jan 1928 | Lynn Fontanne |
 | Louis Dubedat | Alfred Lunt |
 | Minnie Tinwell | Phyllis Connard |
-| Redpenny | Charles Romano |
 | Sir Colenson Ridgeon | Baliol Holloway |
 | Sir Patrick Cullen | Dudley Digges |
 | Sir Ralph Bloomfield Bonington | Ernest Cossart |

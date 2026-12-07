@@ -114,13 +114,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Performer"
-      performer: "Detmar Poppen"
-      person_id: "23193"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble"
       performer: "Dolly Pierce"
       person_id: "23772"
@@ -131,13 +124,6 @@ people:
     - character: "Ensemble"
       performer: "Dorothy Wadleigh"
       person_id: "25462"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Edith Artley"
-      person_id: "26996"
       billing: null
       start: null
       end: null
@@ -219,13 +205,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Performer"
-      performer: "Frances Baviello"
-      person_id: "34543"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble"
       performer: "Francesco Yannelli"
       person_id: "34928"
@@ -236,13 +215,6 @@ people:
     - character: "Ensemble"
       performer: "Frank Alexander"
       person_id: "35168"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Fritzi Scheff"
-      person_id: "37225"
       billing: null
       start: null
       end: null
@@ -334,13 +306,6 @@ people:
     - character: "Ensemble"
       performer: "Jane Walters"
       person_id: "52794"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Lee Daly"
-      person_id: "65593"
       billing: null
       start: null
       end: null
@@ -443,13 +408,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Performer"
-      performer: "Richard Powell"
-      person_id: "93052"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Capt. Etienne de Bouvray"
       performer: "Robert Rhodes"
       person_id: "94728"
@@ -509,13 +467,6 @@ people:
     - character: "Ensemble"
       performer: "William Ellis"
       person_id: "110567"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "William J McCarthy"
-      person_id: "110924"
       billing: null
       start: null
       end: null
@@ -822,13 +773,6 @@ No pre-Broadway engagement recorded.
 | Mrs. Hiram Bent | Bernice Mershon |
 | Nanette | Florence Caselle |
 | Nannette | Florence Cazelle |
-| Performer | William J McCarthy |
-| Performer | Detmar Poppen |
-| Performer | Edith Artley |
-| Performer | Frances Baviello |
-| Performer | Fritzi Scheff |
-| Performer | Lee Daly |
-| Performer | Richard Powell |
 | Premier Danseuse | Marie Grimaldi |
 
 Roles are alphabetical; the source does not preserve billing order.

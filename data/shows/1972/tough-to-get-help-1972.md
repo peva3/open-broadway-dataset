@@ -51,13 +51,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Carlotta"
-      performer: "Chip Fields"
-      person_id: "17631"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Clifford Grant"
       performer: "Dick O'Neill"
       person_id: "23508"
@@ -75,13 +68,6 @@ people:
     - character: "Luther Jackson"
       performer: "John Amos"
       person_id: "56772"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Leroy Jackson"
-      performer: "John Danelle"
-      person_id: "57226"
       billing: null
       start: null
       end: null
@@ -357,11 +343,9 @@ No pre-Broadway engagement recorded.
 | Abe Lincoln | Abe Vigoda |
 | Beulah Jackson | Lillian Hayman |
 | Boy Ghost | Ralph Carter |
-| Carlotta | Chip Fields |
 | Carlotta; Young Beulah | Chip Fields |
 | Clifford Grant | Dick O'Neill |
 | Elaine Grant | Billie Lou Watt |
-| Leroy Jackson | John Danelle |
 | Leroy Jackson; Young Luther | John Danelle |
 | Luther Jackson | John Amos |
 | Mr. Charlie | Anthony Palmer |

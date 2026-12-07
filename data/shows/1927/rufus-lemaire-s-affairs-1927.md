@@ -37,13 +37,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Miss Detroit"
-      performer: "Ann Janeway"
-      person_id: "5308"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "The Sun"
       performer: "Beth Beri"
       person_id: "10281"
@@ -79,20 +72,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Card Player"
-      performer: "Bill Miller"
-      person_id: "11213"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Singer"
-      performer: "Bobbe Arnst"
-      person_id: "12191"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Rufus LeMaire Lovely Lady"
       performer: "Bodil Lund"
       person_id: "12362"
@@ -107,23 +86,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "The Dove"
-      performer: "Charlotte Greenwood"
-      person_id: "17310"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Rufus LeMaire Dancing Girl"
       performer: "Claire Carroll"
       person_id: "18332"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Rufus LeMaire Lovely Lady"
-      performer: "Claire Hooper"
-      person_id: "18360"
       billing: null
       start: null
       end: null
@@ -152,20 +117,6 @@ people:
     - character: "Albertina Rasch Girl"
       performer: "Dorothy Ryan"
       person_id: "25369"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Miss Mattewan"
-      performer: "Eileen Cullen"
-      person_id: "28737"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Heavenly Twin"
-      performer: "Elizabeth Janeway"
-      person_id: "29625"
       billing: null
       start: null
       end: null
@@ -226,23 +177,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Eclipse"
-      performer: "Helen Herms"
-      person_id: "45283"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Rufus LeMaire Dancing Girl"
       performer: "Helen Madigan"
       person_id: "45400"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Rufus LeMaire Lovely Lady"
-      performer: "Helen Titus"
-      person_id: "45646"
       billing: null
       start: null
       end: null
@@ -275,27 +212,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Northern Star"
-      performer: "Jeanne Toner"
-      person_id: "54043"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Johnny Powell"
-      performer: "John Hamilton"
-      person_id: "57646"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "John Price Jones"
-      person_id: "58363"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Albertina Rasch Girl"
       performer: "Josephine Wolfe"
       person_id: "60279"
@@ -310,44 +226,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Leading Man"
-      performer: "Lester Allen"
-      person_id: "66804"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "The Manager"
-      performer: "Lester Dorr"
-      person_id: "66822"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "The Cameo Girl"
-      performer: "Lina Basquette"
-      person_id: "67696"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Assistant Director"
-      performer: "Lon Hascall"
-      person_id: "68463"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Albertina Rasch Girl"
       performer: "Lucille O'Connor"
       person_id: "69930"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Veils"
-      performer: "Marcelle Miller"
-      person_id: "72132"
       billing: null
       start: null
       end: null
@@ -376,13 +257,6 @@ people:
     - character: "Albertina Rasch Girl"
       performer: "Marion Wellman"
       person_id: "74238"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Miss Atlanta"
-      performer: "Martha Wallace"
-      person_id: "75179"
       billing: null
       start: null
       end: null
@@ -443,20 +317,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Card Player"
-      performer: "Nat Peterson"
-      person_id: "83744"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Nurse"
-      performer: "Nellie Ferns"
-      person_id: "84283"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Albertina Rasch Girl"
       performer: "Nona Otero"
       person_id: "85152"
@@ -471,13 +331,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Stenographer"
-      performer: "Olive Brady"
-      person_id: "85828"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Rufus LeMaire Lovely Lady"
       performer: "Pauline Sherman"
       person_id: "88307"
@@ -485,30 +338,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Singer"
-      performer: "Peggy Fears"
-      person_id: "88547"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Rufus LeMaire Lovely Lady"
-      performer: "Rella Harrison"
-      person_id: "92097"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Albertina Rasch Girl"
       performer: "Rita Glynde"
       person_id: "93477"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Mars"
-      performer: "Rita Whitney"
-      person_id: "93554"
       billing: null
       start: null
       end: null
@@ -527,13 +359,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Antique Dealer"
-      performer: "Roy Cropper"
-      person_id: "96504"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Albertina Rasch Girl"
       performer: "Ruth Flatow"
       person_id: "97152"
@@ -544,27 +369,6 @@ people:
     - character: "Rufus LeMaire Dancing Girl"
       performer: "Ruth Grady"
       person_id: "97184"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Sally Starr"
-      person_id: "97990"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Daughter"
-      performer: "Sunny Dale"
-      person_id: "101994"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Ted Lewis"
-      person_id: "103239"
       billing: null
       start: null
       end: null
@@ -593,13 +397,6 @@ people:
     - character: "Itchie"
       performer: "Walter Huston Parker"
       person_id: "109125"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "William Halligan"
-      person_id: "110792"
       billing: null
       start: null
       end: null
@@ -677,13 +474,6 @@ people:
     - character: "Bell-hop; Captain; Card Player; Millionaire; Mr. Gray; The Manager; Yes Man"
       performer: "Lester Dorr"
       person_id: "66822"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Nat Peterson"
-      person_id: "83744"
       billing: null
       start: null
       end: null
@@ -1140,50 +930,31 @@ No pre-Broadway engagement recorded.
 | Albertina Rasch Girl | Rita Glynde |
 | Albertina Rasch Girl | Rose Gale |
 | Albertina Rasch Girl | Ruth Flatow |
-| Antique Dealer | Roy Cropper |
 | Antique Dealer; Singer | Roy Cropper |
 | Antoinette; Daughter | Sunny Dale |
-| Assistant Director | Lon Hascall |
 | Attorney; Customer; Performer; Singer | John Price Jones |
 | Aurora Borealis; Miss Davenport; Rufus LeMaire Lovely Lady | Helen Titus |
 | Bell-hop; Captain; Card Player; Millionaire; Mr. Gray; The Manager; Yes Man | Lester Dorr |
 | Bicycle Girl; Mother; Nurse | Nellie Ferns |
 | Camera Man; Card Player; Soldier | Bill Miller |
-| Card Player | Bill Miller |
-| Card Player | Nat Peterson |
 | Card Player; Soldier | Nat Peterson |
 | Chapeau; Mars; Miss Cornie Beef; Rufus LeMaire Lovely Lady | Rita Whitney |
 | Comet; Furs; Miss Nicaragua; Rufus LeMaire Lovely Lady | Claire Hooper |
-| Daughter | Sunny Dale |
 | Dorothy; Excited Mother; Performer; Singer; Specialty Dance | Bobbe Arnst |
 | Eastern Star; Feathers; Miss Mattewan; Rufus LeMaire Lovely Lady | Eileen Cullen |
-| Eclipse | Helen Herms |
 | Eclipse; Miss Chicago; Trimmings; Rufus LeMaire Lovely Lady | Helen Herms |
 | Fringe; Miss Muskegon; Morning Star; Rufus LeMaire Lovely Lady | Mixi |
 | Gate Girl; School Teacher; Performer; Specialty Dance | Sally Starr |
 | Hat; Heavenly Twin; Miss Detroit; Rufus LeMaire Lovely Lady | Ann Janeway |
-| Heavenly Twin | Elizabeth Janeway |
 | Heavenly Twin; La Valliere; Rufus LeMaire Lovely Lady | Elizabeth Janeway |
 | Itchie | Walter Huston Parker |
-| Johnny Powell | John Hamilton |
 | Lace; Miss Atlanta; The Moon | Martha Wallace |
 | Large Bow; Miss Information; Rufus LeMaire Lovely Lady | Rella Harrison |
 | Leading Lady; Lorelei; Nervous Patient; Performer; The Dove | Charlotte Greenwood |
-| Leading Man | Lester Allen |
 | Leading Man; Mr. Brown; Señor Tostado; Traveling Man; Performer | Lester Allen |
-| Mars | Rita Whitney |
 | Mickey Phelan; Mr. Smith; Traveling Man; Performer | William Halligan |
-| Miss Atlanta | Martha Wallace |
-| Miss Detroit | Ann Janeway |
-| Miss Mattewan | Eileen Cullen |
-| Northern Star | Jeanne Toner |
 | Northern Star; Rufus LeMaire Lovely Lady | Jeanne Toner |
-| Nurse | Nellie Ferns |
-| Performer | Ted Lewis |
-| Performer | William Halligan |
-| Performer | John Price Jones |
 | Performer | Martin Broones |
-| Performer | Sally Starr |
 | Performer; Singer | Ted Lewis |
 | Rufus LeMaire Dancing Girl | Betty Cale |
 | Rufus LeMaire Dancing Girl | Betty Chapin |
@@ -1211,30 +982,19 @@ No pre-Broadway engagement recorded.
 | Rufus LeMaire Dancing Girl | Ruth Grady |
 | Rufus LeMaire Lovely Lady | Betty Ewing |
 | Rufus LeMaire Lovely Lady | Bodil Lund |
-| Rufus LeMaire Lovely Lady | Claire Hooper |
 | Rufus LeMaire Lovely Lady | Gloria Bujee |
 | Rufus LeMaire Lovely Lady | Helen Gant |
-| Rufus LeMaire Lovely Lady | Helen Titus |
 | Rufus LeMaire Lovely Lady | Katherine Janeway |
 | Rufus LeMaire Lovely Lady | Pauline Sherman |
-| Rufus LeMaire Lovely Lady | Rella Harrison |
 | School Girl; Stenographer; Dance Acrobatique | Olive Brady |
-| Singer | Bobbe Arnst |
 | Singer | Mary Lewis |
-| Singer | Peggy Fears |
 | Specialty Dance | Cardell Twins |
 | Specialty Dance | Miller and Peterson |
 | Specialty Dance | Mitty and Tillio |
-| Stenographer | Olive Brady |
 | Te Author | William Peterson |
-| The Cameo Girl | Lina Basquette |
 | The Cameo Girl; The Dancer | Lina Basquette |
-| The Dove | Charlotte Greenwood |
 | The Lady; Singer | Peggy Fears |
-| The Manager | Lester Dorr |
 | The Sun | Beth Beri |
-| Unnamed role | Nat Peterson |
-| Veils | Marcelle Miller |
 | Veils; Rufus LeMaire Lovely Lady | Marcelle Miller |
 
 Roles are alphabetical; the source does not preserve billing order.

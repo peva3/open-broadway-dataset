@@ -51,13 +51,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "A Maid"
-      performer: "Cavada Humphrey"
-      person_id: "15536"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble"
       performer: "Don Allen"
       person_id: "23898"
@@ -75,13 +68,6 @@ people:
     - character: "Ensemble"
       performer: "Ed Woodhead"
       person_id: "26648"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Efrem Zimbalist Jr."
-      person_id: "28702"
       billing: null
       start: null
       end: null
@@ -412,7 +398,6 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | A Butler; Ensemble | Efrem Zimbalist Jr. |
-| A Maid | Cavada Humphrey |
 | A Maid; Ensemble | Cavada Humphrey |
 | Alick Wylie | Ernest Truex |
 | Charles Venables | Walter Hampden |
@@ -424,7 +409,6 @@ No pre-Broadway engagement recorded.
 | Ensemble | Don Allen |
 | Ensemble | Donald Keyes |
 | Ensemble | Ed Woodhead |
-| Ensemble | Efrem Zimbalist Jr. |
 | Ensemble | Eli Wallach |
 | Ensemble | Eugene Stuckmann |
 | Ensemble | Angus Cairns |

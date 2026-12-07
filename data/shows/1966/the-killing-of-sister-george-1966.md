@@ -37,13 +37,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "June Buckridge"
-      performer: "Beryl Reid"
-      person_id: "10127"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Alice \"Childie\" McNaught"
       performer: "Eileen Atkins"
       person_id: "28717"
@@ -294,7 +287,6 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Alice "Childie" McNaught | Eileen Atkins |
 | Alice "Childie" McNaught | Anne Murray |
-| June Buckridge | Beryl Reid |
 | June Buckridge (Sister George) | Beryl Reid |
 | Madame Xenia | Polly Rowles |
 | Mrs. Mercy Croft | Lally Bowers |

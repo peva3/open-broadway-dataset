@@ -65,13 +65,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Lord Tristram"
-      performer: "Emile Renan"
-      person_id: "30617"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Lady Harriet Durham"
       performer: "Ethel Barrymore Colt"
       person_id: "31939"
@@ -299,7 +292,6 @@ No pre-Broadway engagement recorded.
 | Lady Harriet Durham | Adelaide Abbot |
 | Lionel | Edward Kane |
 | Lord Tristram | Stanley Carlson |
-| Lord Tristram | Emile Renan |
 | Lord Tristram | Hamilton Benz |
 | Lord Tristram; Plunkett | Emile Renan |
 | Nancy | Suzanne Sten |

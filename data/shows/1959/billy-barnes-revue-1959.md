@@ -30,51 +30,9 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Lolly"
-      performer: "Ann Guilbert"
-      person_id: "5283"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dick"
-      performer: "Bert Convy"
-      person_id: "9834"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Beatnik"
-      performer: "Bob Rodgers"
-      person_id: "12134"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Beatnik"
-      performer: "Jackie Joseph"
-      person_id: "50812"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "\"Do a Revue\" performer"
       performer: "Joyce Jameson"
       person_id: "60522"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Papa"
-      performer: "Len Weinrib"
-      person_id: "65936"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Peddler"
-      performer: "Patti Regan"
-      person_id: "87364"
       billing: null
       start: null
       end: null
@@ -335,18 +293,12 @@ No pre-Broadway engagement recorded.
 | "Do a Revue" performer | Joyce Jameson |
 | Arthur in "Safari a la Marilyn"; Beatnik; Brick; Harry; Herman; Husband; Mr. Lernstein; Narrator; Nelson; Principal | Bob Rodgers |
 | Arthur in "The Pembrooke Story"; Champ; Fred; Jack; Native; Oed; One of Tanya's Fellas; One of the Ads; Sam; Teacher's Pet | Ken Berry |
-| Beatnik | Bob Rodgers |
-| Beatnik | Jackie Joseph |
 | Beatnik; Dolly; Gold Digger; Miss O'Brien; Native; One of the Ads; Sweet Little Girl; Wife | Jackie Joseph |
 | Beatnik; Fire Prevention Queen; Jo; Maggie; Peddler; Staff; Step-Mommy; Teacher; Tramp | Patti Regan |
 | Bert Convy; Daddy; Dean; Dick; John; Moderator; Native; One of Tanya's Fellas; One of the Ads | Bert Convy |
 | Big Daddy; Bully; Camp; Forgotten Man; Host; J.N.; Native; Papa; Peter; Poor Soul; Surgeon; The Prophet; Warden | Len Weinrib |
 | Big Mama; Edythe; Forgotten Woman; Girl with Hat; Lolly; Mary Lou; Matron; Ruby; Sour Little Girl; Staff; Turista; Vamp | Ann Guilbert |
-| Dick | Bert Convy |
 | Ginger; Jeanette; Lily; Marilyn; Native; P.T.A. Principal; Rosabelle Haley; Sarah; Shirley; Tanya | Joyce Jameson |
-| Lolly | Ann Guilbert |
-| Papa | Len Weinrib |
-| Peddler | Patti Regan |
 
 Roles are alphabetical; the source does not preserve billing order.
 

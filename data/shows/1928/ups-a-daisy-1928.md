@@ -44,13 +44,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble"
-      performer: "Alan Crane"
-      person_id: "1791"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Scrams"
       performer: "\"iii\" Alan Fox"
       person_id: "1818"
@@ -79,23 +72,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Walter"
-      performer: "Billy Neely"
-      person_id: "11588"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble"
       performer: "Blanche Reeves"
       person_id: "11844"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Bob Hope"
-      person_id: "12031"
       billing: null
       start: null
       end: null
@@ -149,13 +128,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Freddie"
-      performer: "Fred Maye"
-      person_id: "36541"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ambrose Wattle"
       performer: "George Pauncefort"
       person_id: "39232"
@@ -166,13 +138,6 @@ people:
     - character: "Ensemble"
       performer: "George Smith"
       person_id: "39414"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Georgia Moore"
-      person_id: "39745"
       billing: null
       start: null
       end: null
@@ -208,13 +173,6 @@ people:
     - character: "Madge Mallory"
       performer: "Joan Carter Waddell"
       person_id: "55853"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Mary"
-      performer: "Jocelyn Lyle"
-      person_id: "56169"
       billing: null
       start: null
       end: null
@@ -376,13 +334,6 @@ people:
     - character: "Ensemble"
       performer: "Petra Olsen"
       person_id: "89504"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Gertrude"
-      performer: "Rita Crane"
-      person_id: "93460"
       billing: null
       start: null
       end: null
@@ -771,17 +722,14 @@ No pre-Broadway engagement recorded.
 | Ensemble | Walter Lowery |
 | Ensemble | Wanda Wood |
 | Ensemble | Blanche Reeves |
-| Ensemble | Bob Hope |
 | Ensemble | Carolyn Gerken |
 | Ensemble | Al Berl |
 | Ensemble | Charlotte Otis |
-| Ensemble | Alan Crane |
 | Ensemble | Dolly Martinez |
 | Ensemble | Dorothy Wyatt |
 | Ensemble | Florence Healy |
 | Ensemble | Francis X Sinnott |
 | Ensemble | George Smith |
-| Ensemble | Georgia Moore |
 | Ensemble | Amalie Ideal |
 | Ensemble | Harry Blake |
 | Ensemble | Herbert Lund |
@@ -811,16 +759,13 @@ No pre-Broadway engagement recorded.
 | Ensemble | Grace Wright |
 | Ethel Billings | Luella Gear |
 | Fletcher | John West |
-| Freddie | Fred Maye |
 | Freddie; Ensemble | Fred Maye |
-| Gertrude | Rita Crane |
 | Gertrude; Ensemble | Rita Crane |
 | Irene | Mildred Tolle |
 | Jimmy Ridgeway | Russ Brown |
 | Lurline | Nell Kelly |
 | Madge Mallory | Joan Carter Waddell |
 | Marigold; Ensemble | Georgia Moore |
-| Mary | Jocelyn Lyle |
 | Mary; Ensemble | Jocelyn Lyle |
 | Montmorency Billings | William Kent |
 | Oskar | Joseph Caits |
@@ -830,7 +775,6 @@ No pre-Broadway engagement recorded.
 | Scrams; Ensemble | Alan Fox |
 | Screeves; Ensemble | Bob Hope |
 | Sepp | Louis Caits |
-| Walter | Billy Neely |
 | Walter; Ensemble | Billy Neely |
 
 Roles are alphabetical; the source does not preserve billing order.

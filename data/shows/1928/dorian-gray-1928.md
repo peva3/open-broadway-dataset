@@ -37,13 +37,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Alan Campbell"
-      performer: "Burton Mallory"
-      person_id: "13581"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Duchess of Harley"
       performer: "Helen Holmes"
       person_id: "45290"
@@ -65,13 +58,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Basil Hallward"
-      performer: "Lionel Adams"
-      person_id: "67893"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Parker"
       performer: "Raoul De Leon"
       person_id: "91404"
@@ -89,13 +75,6 @@ people:
     - character: "Mazie Kent"
       performer: "Ruth Chorpenning"
       person_id: "97099"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Lord Henry Wotton"
-      performer: "Wallis Clark"
-      person_id: "108865"
       billing: null
       start: null
       end: null
@@ -245,15 +224,12 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| Alan Campbell | Burton Mallory |
 | Alan Campbell; Seraph | Burton Mallory |
 | Andre | K Andre Fernando |
-| Basil Hallward | Lionel Adams |
 | Dorian Gray | Howard Cull |
 | Duchess of Harley | Helen Holmes |
 | James Vane | Will Marsh |
 | Lord George Fermor | Ray L Royce |
-| Lord Henry Wotton | Wallis Clark |
 | Lord Henry Wotton; Satan | Wallis Clark |
 | Mazie Kent | Ruth Chorpenning |
 | Parker | Raoul De Leon |

@@ -31,13 +31,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Ensemble"
-      performer: "Bessye Ruth Scott"
-      person_id: "10273"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Horace Vandergelder"
       performer: "Billy Daniels"
       person_id: "11495"
@@ -48,13 +41,6 @@ people:
     - character: "Horace Vandergelder"
       performer: "\"ii\" Billy Daniels"
       person_id: "11496"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Mrs. Rose"
-      performer: "Birdie M Hale"
-      person_id: "11655"
       billing: null
       start: null
       end: null
@@ -130,13 +116,6 @@ people:
       end: null
       note: null
     - character: "Ensemble"
-      performer: "Howard Porter"
-      person_id: "47511"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
       performer: "James Kennon Wilson"
       person_id: "51747"
       billing: null
@@ -146,20 +125,6 @@ people:
     - character: "Ensemble"
       performer: "Jimmy Rivers"
       person_id: "55695"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Jonathan Wynne"
-      person_id: "59223"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Horse"
-      performer: "Karen Hubbard"
-      person_id: "61790"
       billing: null
       start: null
       end: null
@@ -206,13 +171,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Court Clerk"
-      performer: "Ray Gilbert"
-      person_id: "91516"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble/Other Roles"
       performer: "Richard Dodd"
       person_id: "92666"
@@ -244,13 +202,6 @@ people:
     - character: "Ensemble"
       performer: "Sally Benoit"
       person_id: "97889"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Judge"
-      performer: "Ted Goodridge"
-      person_id: "103210"
       billing: null
       start: null
       end: null
@@ -747,11 +698,9 @@ No pre-Broadway engagement recorded.
 | Ambrose Kemper; Ensemble | Howard Porter |
 | Barnaby Tucker | Grenoldo Frazier |
 | Cornelius Hackl | Terrence Emanuel |
-| Court Clerk | Ray Gilbert |
 | Court Clerk; Ensemble | Ray Gilbert |
 | Dance Alternate | Lisa Brown |
 | Dance Alternate | Ron Crofoot |
-| Ensemble | Bessye Ruth Scott |
 | Ensemble | Teddy Williams |
 | Ensemble | Terry Gene |
 | Ensemble | Charles Goeddertz |
@@ -762,10 +711,8 @@ No pre-Broadway engagement recorded.
 | Ensemble | Francie Mendenhall |
 | Ensemble | Guy Allen |
 | Ensemble | Gwen Humble |
-| Ensemble | Howard Porter |
 | Ensemble | James Kennon Wilson |
 | Ensemble | Jimmy Rivers |
-| Ensemble | Jonathan Wynne |
 | Ensemble | Ken Rogers |
 | Ensemble | Pat Gideon |
 | Ensemble | Richard Dodd |
@@ -794,12 +741,9 @@ No pre-Broadway engagement recorded.
 | Ensemble; Rudolph | Jonathan Wynne |
 | Horace Vandergelder | Billy Daniels |
 | Horace Vandergelder | "ii" Billy Daniels |
-| Horse | Karen Hubbard |
 | Irene Molloy | Mary Louise |
-| Judge | Ted Goodridge |
 | Minnie Fay | Chip Fields |
 | Mrs. Dolly Gallagher Levi | Pearl Bailey |
-| Mrs. Rose | Birdie M Hale |
 
 Roles are alphabetical; the source does not preserve billing order.
 

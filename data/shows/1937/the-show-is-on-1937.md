@@ -135,30 +135,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Irate Gentleman"
-      performer: "Gifford Nash"
-      person_id: "40428"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Caesar's Ghost"
       performer: "Harry Rogue"
       person_id: "44348"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Page Girl"
-      performer: "Hazel Boffinger"
-      person_id: "44712"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Casanova's Secretary"
-      performer: "Hugh Ellsworth"
-      person_id: "47658"
       billing: null
       start: null
       end: null
@@ -205,13 +184,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Second Girl"
-      performer: "Jerrie Koban"
-      person_id: "54872"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Brutus"
       performer: "\"ii\" John Edwards"
       person_id: "57371"
@@ -222,13 +194,6 @@ people:
     - character: "\"Long as You've Got Your Health\" Dancer"
       performer: "John Englert"
       person_id: "57393"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "A Visitor"
-      performer: "John McCauley"
-      person_id: "58096"
       billing: null
       start: null
       end: null
@@ -275,13 +240,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Cleopatra"
-      performer: "Marion Murray"
-      person_id: "74158"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Fan Dancer"
       performer: "Mary Ann Carr"
       person_id: "75531"
@@ -303,30 +261,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Marc Antony"
-      performer: "Mischa Pompianov"
-      person_id: "80464"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "The Three Witches"
       performer: "Muriel Baker"
       person_id: "82892"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Sir Walter Raleigh"
-      performer: "Paul Owen"
-      person_id: "87890"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "The Three Witches"
-      performer: "Pearl Harris"
-      person_id: "88377"
       billing: null
       start: null
       end: null
@@ -362,13 +299,6 @@ people:
     - character: "Mlle. Leonore"
       performer: "Rose King"
       person_id: "96141"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "The Angels of the Show"
-      performer: "Roy Campbell's Continentals"
-      person_id: "96496"
       billing: null
       start: null
       end: null
@@ -936,7 +866,6 @@ No pre-Broadway engagement recorded.
 | "Now" Performer | Roy Cropper |
 | "Parade Night" Performers; The Angels of the Show | Roy Campbell's Continentals |
 | "What Has He Got?" Performer | Jack Good |
-| A Visitor | John McCauley |
 | Alphonse; Chloe; Rosencranz; Stage Manager; The Doge of Venice; "Josephine Waters" Performer | Williem Van Loon |
 | Armand | Andre Charise |
 | Aunt Ophelia; Desdemona; Mrs. Smith; Niesa; Supporting Cast; Sybil Hutchins; Tatiana | Vera Allen |
@@ -947,9 +876,7 @@ No pre-Broadway engagement recorded.
 | Casanova's Maid | Mildred Webb |
 | Casanova's Major Domo | Kenneth Bostock |
 | Casanova's Mistress; Second Girl | Jerrie Koban |
-| Casanova's Secretary | Hugh Ellsworth |
 | Casanova's Secretary; Lawyer Marks | Hugh Ellsworth |
-| Cleopatra | Marion Murray |
 | Cleopatra; The Spirit of '76 | Marion Murray |
 | Crunch; Gielgud's Valet; Major Domo; Mr. Brentwood; Mr. Jackson; Shylock; Skeggs; The Producer | Ralph Riggs |
 | Fan Bearer | Williams |
@@ -969,27 +896,21 @@ No pre-Broadway engagement recorded.
 | First Girl | Jane Lane |
 | Gielgud's Manager | Chic York |
 | Gildenstern; The Cardinal; Warren Bruce | Mortimer O'Brien |
-| Irate Gentleman | Gifford Nash |
 | Juliet | Polly Rose |
 | Little Eva | Evelyn Mills |
 | Madame Pompadour | Della Muir |
 | Madame Pompadour | Irene Kelly |
 | Maid | Polly Rose |
-| Marc Antony | Mischa Pompianov |
 | Mlle. Leonore | Rose King |
 | Niesa | Marcella Swanson |
 | Othello | Richard Satterfield |
-| Page Girl | Hazel Boffinger |
 | Performer | Charles Bowers |
 | Pierre; Simon Legree; The Grand Duke | Andre Charise |
 | Professor Pierre Ginsburg | Willie Howard |
 | Queen Elizabeth | Gertrude Medwin |
 | Romeo; Sir Walter Raleigh | Paul Owen |
-| Second Girl | Jerrie Koban |
 | Shylock | Jack Barrett |
-| Sir Walter Raleigh | Paul Owen |
 | Stage Manager | Robert Herring |
-| The Angels of the Show | Roy Campbell's Continentals |
 | The Cardinal | Gene Ashley |
 | The Grand Duchess | Mary Ann Carr |
 | The Producer | Dave Mallen |
@@ -1002,7 +923,6 @@ No pre-Broadway engagement recorded.
 | The Three Witches | June McNulty |
 | The Three Witches | Barbara Hunter |
 | The Three Witches | Muriel Baker |
-| The Three Witches | Pearl Harris |
 | The Three Witches; Topsy | Pearl Harris |
 | Third Girl | Helen Ecklund |
 | Topsy | Clare Scott |

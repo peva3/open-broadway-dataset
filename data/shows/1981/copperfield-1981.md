@@ -51,20 +51,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Mealy Potatoes"
-      performer: "Brian Quinn"
-      person_id: "12932"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Butcher"
-      performer: "Bruce Sherman"
-      person_id: "13246"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Aunt Betsey Trotwood"
       performer: "Carmen Mathews"
       person_id: "14632"
@@ -93,30 +79,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Vanessa"
-      performer: "Dana Moore"
-      person_id: "20806"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Swing Dancer"
       performer: "Daniel Dee"
       person_id: "20900"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Darleigh Miller"
-      person_id: "21287"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Bootmaker"
-      performer: "David Horwitz"
-      person_id: "21859"
       billing: null
       start: null
       end: null
@@ -135,13 +100,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble"
-      performer: "Gary Munch"
-      person_id: "37749"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Mr. Micawber"
       performer: "George S Irving"
       person_id: "39347"
@@ -152,20 +110,6 @@ people:
     - character: "Swing Dancer"
       performer: "Heather Lea Gerdes"
       person_id: "44870"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Nurse"
-      performer: "Katharine Buffaloe"
-      person_id: "62154"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Mr. Wickfield"
-      performer: "Keith Perry"
-      person_id: "63011"
       billing: null
       start: null
       end: null
@@ -185,22 +129,8 @@ people:
       end: null
       note: null
     - character: "Ensemble"
-      performer: "Linda Poser"
-      person_id: "67807"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
       performer: "Lynne Savage"
       person_id: "70516"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Jane Murdstone"
-      performer: "Maris Clement"
-      person_id: "74258"
       billing: null
       start: null
       end: null
@@ -227,50 +157,8 @@ people:
       end: null
       note: null
     - character: "Ensemble"
-      performer: "Michael Danek"
-      person_id: "78580"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ticket Taker"
-      performer: "Michael Gorman"
-      person_id: "78714"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
       performer: "Missy Whitchurch"
       person_id: "81157"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Clara Copperfield"
-      performer: "Pamela McLernon"
-      person_id: "86660"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Ralph Braun"
-      person_id: "91013"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Baker"
-      performer: "Richard Warren Pugh"
-      person_id: "93244"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Victoria"
-      performer: "Spence Ford"
-      person_id: "100667"
       billing: null
       start: null
       end: null
@@ -906,14 +794,10 @@ No pre-Broadway engagement recorded.
 | Adult David | Brian Matthews |
 | Agnes Wickfield | Leslie Denniston |
 | Aunt Betsey Trotwood | Carmen Mathews |
-| Baker | Richard Warren Pugh |
 | Baker; Dr. Chilip; Ensemble | Richard Warren Pugh |
 | Billy Mowcher | Christian Slater |
-| Bootmaker | David Horwitz |
 | Bootmaker; Ensemble | David Horwitz |
-| Butcher | Bruce Sherman |
 | Butcher; Ensemble | Bruce Sherman |
-| Clara Copperfield | Pamela McLernon |
 | Clara Copperfield; Ensemble | Pamela McLernon |
 | Constable; Ensemble | Michael Danek |
 | David Copperfield | Brian Matthews |
@@ -921,14 +805,9 @@ No pre-Broadway engagement recorded.
 | Dora Spenlow | Mary Mastrantonio |
 | Ensemble | Claude Tessier |
 | Ensemble | Cleve Asbury |
-| Ensemble | Darleigh Miller |
 | Ensemble | David Ray Bartee |
-| Ensemble | Gary Munch |
-| Ensemble | Linda Poser |
 | Ensemble | Lynne Savage |
-| Ensemble | Michael Danek |
 | Ensemble | Missy Whitchurch |
-| Ensemble | Ralph Braun |
 | Ensemble; Jane Murdstone | Maris Clement |
 | Ensemble; Janet | Darleigh Miller |
 | Ensemble; Julia Mills; Nurse | Katharine Buffaloe |
@@ -940,21 +819,14 @@ No pre-Broadway engagement recorded.
 | Ensemble; Ticket Taker | Michael Gorman |
 | Ensemble; Vanessa | Dana Moore |
 | Ensemble; Victoria | Spence Ford |
-| Jane Murdstone | Maris Clement |
-| Mealy Potatoes | Brian Quinn |
 | Mr. Dick | Lenny Wolpe |
 | Mr. Micawber | George S Irving |
 | Mr. Murdstone | Michael Connolly |
-| Mr. Wickfield | Keith Perry |
 | Mrs. Heep | Beulah Garrick |
-| Nurse | Katharine Buffaloe |
 | Peggotty | Mary Stout |
 | Swing Dancer | Daniel Dee |
 | Swing Dancer | Heather Lea Gerdes |
-| Ticket Taker | Michael Gorman |
 | Uriah Heep | Barrie Ingham |
-| Vanessa | Dana Moore |
-| Victoria | Spence Ford |
 | Young David | Evan Richards |
 
 Roles are alphabetical; the source does not preserve billing order.

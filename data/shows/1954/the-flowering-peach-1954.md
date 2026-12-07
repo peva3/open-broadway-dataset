@@ -114,13 +114,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "A Strange Man"
-      performer: "Sidney Armus"
-      person_id: "100058"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Second Old Man"
       performer: "Sidney Kay"
       person_id: "100115"
@@ -315,7 +308,6 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| A Strange Man | Sidney Armus |
 | A Strange Man; Lion | Sidney Armus |
 | Esther | Berta Gersten |
 | Fawn | Marjorie Barrett |

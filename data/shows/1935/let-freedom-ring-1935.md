@@ -394,13 +394,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Unnamed role"
-      performer: "Herta Ware"
-      person_id: "46904"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Victor Burnett"
       performer: "Alven Dexter"
       person_id: "4078"
@@ -416,27 +409,6 @@ people:
       end: null
       note: null
     - character: "Unnamed role"
-      performer: "Will Sterling"
-      person_id: "110049"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Roger Blankenship"
-      person_id: "95355"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "John O'Shaughnessy"
-      person_id: "58264"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
       performer: "Eddie Ryan"
       person_id: "26812"
       billing: null
@@ -444,43 +416,8 @@ people:
       end: null
       note: null
     - character: "Unnamed role"
-      performer: "Robert Reed"
-      person_id: "94717"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Booth Whitfield"
-      person_id: "12466"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Robert Thomsen"
-      person_id: "94895"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Eric Walz"
-      person_id: "31280"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
       performer: "James Shelburne"
       person_id: "52146"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Dean Jenks"
-      person_id: "22575"
       billing: null
       start: null
       end: null
@@ -749,17 +686,8 @@ No pre-Broadway engagement recorded.
 | Small Hardy; Young Frank Martin at 21 | Thomas Ewell |
 | Timothy O'Doul | Garland F Smith |
 | Tom Stevens | Fred Knight |
-| Unnamed role | Will Sterling |
-| Unnamed role | Booth Whitfield |
-| Unnamed role | Dean Jenks |
 | Unnamed role | Eddie Ryan |
-| Unnamed role | Eric Walz |
-| Unnamed role | Herta Ware |
 | Unnamed role | James Shelburne |
-| Unnamed role | John O'Shaughnessy |
-| Unnamed role | Robert Reed |
-| Unnamed role | Robert Thomsen |
-| Unnamed role | Roger Blankenship |
 | Victor Burnett | Alven Dexter |
 | Victor Burnett | Alvin Dexter |
 | Young Frank Martin at 13 | Norman Williams |

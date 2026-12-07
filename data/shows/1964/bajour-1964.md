@@ -66,13 +66,6 @@ people:
       end: null
       note: null
     - character: "Dancer"
-      performer: "Carmen Morales"
-      person_id: "14636"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dancer"
       performer: "Carolyn Morris"
       person_id: "15049"
       billing: null
@@ -152,20 +145,6 @@ people:
     - character: "Steve"
       performer: "Gus Trikonis"
       person_id: "42223"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Singer"
-      performer: "Harry Danner"
-      person_id: "43888"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Singer"
-      performer: "Harry Goz"
-      person_id: "44000"
       billing: null
       start: null
       end: null
@@ -282,23 +261,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Second Patrolman"
-      performer: "Paul Sorvino"
-      person_id: "88004"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Singer"
       performer: "Peter Falzone"
       person_id: "89136"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "J. Arnold Foster"
-      performer: "Ralph Farnworth"
-      person_id: "91056"
       billing: null
       start: null
       end: null
@@ -331,23 +296,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Frankie"
-      performer: "Terry Violino"
-      person_id: "103590"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Singer"
       performer: "Urylee Leonardos"
       person_id: "106476"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Mitya"
-      performer: "Vito Durante"
-      person_id: "108100"
       billing: null
       start: null
       end: null
@@ -837,7 +788,6 @@ No pre-Broadway engagement recorded.
 | Dancer | Betsy Dickerson |
 | Dancer | Bick Goss |
 | Dancer | Billi Vitali |
-| Dancer | Carmen Morales |
 | Dancer | Carolyn Morris |
 | Dancer | Connie Burnett |
 | Dancer | Dan Rehg |
@@ -856,24 +806,18 @@ No pre-Broadway engagement recorded.
 | Dancer; Rosa | Asya |
 | Emily Kirsten | Nancy Dussault |
 | First Patrolman; Singer; Waiter | Harry Danner |
-| Frankie | Terry Violino |
-| J. Arnold Foster | Ralph Farnworth |
 | J. Arnold Foster; Singer | Ralph Farnworth |
 | Loopa | Antonia Rey |
 | Lou MacNiall | Robert Burr |
 | Marfa | Jeanne Tanzy |
-| Mitya | Vito Durante |
 | Mrs. Helene Kirsten | Mae Questel |
 | Plainclothesman; Singer | Harry Goz |
 | Renting Agent; Singer | Richard Ensslen |
-| Second Patrolman | Paul Sorvino |
 | Second Patrolman; Singer | Paul Sorvino |
 | Singer | Urylee Leonardos |
 | Singer | Dick Ensslen |
 | Singer | Eugene Morgan |
 | Singer | Evy Love |
-| Singer | Harry Danner |
-| Singer | Harry Goz |
 | Singer | Anita Alpert |
 | Singer | Jeanne Repp |
 | Singer | Jessica Quinn |

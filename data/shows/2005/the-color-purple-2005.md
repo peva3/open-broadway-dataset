@@ -65,20 +65,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Church Soloist"
-      performer: "Carol Dennis"
-      person_id: "14706"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Chief's Daughter"
-      performer: "Chantylla Johnson"
-      person_id: "15815"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble"
       performer: "Charles Gray"
       person_id: "16370"
@@ -89,13 +75,6 @@ people:
     - character: "Performer"
       performer: "Corinne McFarlane"
       person_id: "19776"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Doug Eskew"
-      person_id: "25578"
       billing: null
       start: null
       end: null
@@ -128,13 +107,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble"
-      performer: "Grasan Kingsberry"
-      person_id: "41843"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Pa"
       performer: "J C Montgomery"
       person_id: "49305"
@@ -142,23 +114,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Pa"
-      performer: "JC Montgomery"
-      person_id: "49877"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble"
       performer: "Jamal Story"
       person_id: "51118"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "James Brown III"
-      person_id: "51260"
       billing: null
       start: null
       end: null
@@ -180,13 +138,6 @@ people:
     - character: "Ensemble"
       performer: "Kenita R Miller"
       person_id: "63268"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Kimberly Ann Harris"
-      person_id: "63839"
       billing: null
       start: null
       end: null
@@ -226,27 +177,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble"
-      performer: "Lou Myers"
-      person_id: "68917"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Church Lady/Jarene"
-      performer: "Maia Nkenge Wilson"
-      person_id: "71680"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Chief"
-      performer: "Nathaniel Stampley"
-      person_id: "83977"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Nettie"
       performer: "Renee Elise Goldsberry"
       person_id: "92189"
@@ -257,20 +187,6 @@ people:
     - character: "Performer"
       performer: "Stephanie Guiland Brown"
       person_id: "101139"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Church Lady/Darlene"
-      performer: "Virginia Ann Woodruff"
-      person_id: "107782"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Henrietta"
-      performer: "Zipporah G Gatling"
-      person_id: "112601"
       billing: null
       start: null
       end: null
@@ -425,13 +341,6 @@ people:
     - character: "Ol' Mister; Ensemble"
       performer: "Lou Myers"
       person_id: "68917"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Doug Eskew"
-      person_id: "25578"
       billing: null
       start: null
       end: null
@@ -2581,32 +2490,21 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Bobby; Ensemble | James Brown III |
 | Celie | LaChanze |
-| Chief | Nathaniel Stampley |
-| Chief's Daughter | Chantylla Johnson |
 | Chief; Buster; Ensemble | Nathaniel Stampley |
-| Church Lady/Darlene | Virginia Ann Woodruff |
 | Church Lady/Darlene; Ensemble | Virginia Ann Woodruff |
 | Church Lady/Doris; Ensemble | Kimberly Ann Harris |
-| Church Lady/Jarene | Maia Nkenge Wilson |
 | Church Lady/Jarene; Daisy; Ensemble | Maia Nkenge Wilson |
-| Church Soloist | Carol Dennis |
 | Church Soloist; Ensemble | Carol Dennis |
 | Ensemble | Charles Gray |
-| Ensemble | Doug Eskew |
 | Ensemble | Francesca Harper |
-| Ensemble | Grasan Kingsberry |
 | Ensemble | Angela Robinson |
 | Ensemble | Anika Ellis |
 | Ensemble | Jamal Story |
-| Ensemble | James Brown III |
 | Ensemble | James Harkness |
 | Ensemble | Kenita R Miller |
-| Ensemble | Kimberly Ann Harris |
 | Ensemble | LaTrisa A Coleman |
-| Ensemble | Lou Myers |
 | Ensemble | Bahiyah Sayyed Gaines |
 | Harpo | Brandon Victor Dixon |
-| Henrietta | Zipporah G Gatling |
 | Mister | Kingsley Leggs |
 | Mister Daughter; Chief's Daughter; Young Nettie; Ensemble | Chantylla Johnson |
 | Mister Daughter; Young Olivia; Henrietta; Young Celie; Ensemble | Zipporah G Gatling |
@@ -2615,7 +2513,6 @@ No pre-Broadway engagement recorded.
 | Older Adam; Ensemble | Grasan Kingsberry |
 | Older Olivia; Ensemble | Bahiyah Hibah |
 | Pa | J C Montgomery |
-| Pa | JC Montgomery |
 | Pa; Grady; Ensemble | JC Montgomery |
 | Performer | Stephanie Guiland Brown |
 | Performer | Bobby Daye |
@@ -2629,7 +2526,6 @@ No pre-Broadway engagement recorded.
 | Squeak | Krisha Marcano |
 | Unnamed role | Charlotte Crossley |
 | Unnamed role | Darlesia Cearcy |
-| Unnamed role | Doug Eskew |
 | Unnamed role | Fantasia Barrino |
 | Unnamed role | Alton Fitzgerald White |
 | Unnamed role | Angela Robinson |

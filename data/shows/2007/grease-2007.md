@@ -170,13 +170,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble"
-      performer: "Natalie Hill"
-      person_id: "83819"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Marty"
       performer: "Robyn Hurder"
       person_id: "95215"
@@ -243,13 +236,6 @@ people:
     - character: "Unnamed role"
       performer: "Taylor Hicks"
       person_id: "pbp-taylorhicks"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Stephen R Buntrock"
-      person_id: "101377"
       billing: null
       start: null
       end: null
@@ -1600,7 +1586,6 @@ No pre-Broadway engagement recorded.
 | Ensemble | Josh Franklin |
 | Ensemble | Keven Quillon |
 | Ensemble | Kevin Quilon |
-| Ensemble | Natalie Hill |
 | Eugene Florczyk | Jamison Scott |
 | Frenchy | Kirsten Wyatt |
 | Jan | Lindsay Mendez |
@@ -1614,7 +1599,6 @@ No pre-Broadway engagement recorded.
 | Sonny Latierri | Jose Restrepo |
 | Teen Angel | Stephen R Buntrock |
 | Teen Angel | Matthew Hydzik |
-| Unnamed role | Stephen R Buntrock |
 | Unnamed role | Todd Buonopane |
 | Unnamed role | Will Blum |
 | Unnamed role | Helene Yorke |

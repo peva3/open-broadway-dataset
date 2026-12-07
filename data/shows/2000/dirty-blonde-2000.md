@@ -72,13 +72,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Jo, Mae"
-      performer: "Claudia Shear"
-      person_id: "18861"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Unnamed role"
       performer: "Kathy Najimy"
       person_id: "pbp-kathynajimy"
@@ -890,7 +883,6 @@ No pre-Broadway engagement recorded.
 | Charlie and others | Kevin Chamberlin |
 | Frank Wallace | Paul Amodeo |
 | Frank Wallace, Ed Hearn, and others | Bob Stillman |
-| Jo, Mae | Claudia Shear |
 | Jo/Mae | Claudia Shear |
 | Mae | Nora Mae Lyng |
 | Unnamed role | Tom Riis Farrell |

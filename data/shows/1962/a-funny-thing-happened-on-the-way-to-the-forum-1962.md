@@ -178,13 +178,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Pseudolus"
-      performer: "Zero Mostel"
-      person_id: "112582"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Prologus; Pseudolus"
       performer: "Zero Mostel"
       person_id: "112582"
@@ -207,22 +200,8 @@ people:
       end: null
       note: null
     - character: "Unnamed role"
-      performer: "Zero Mostel"
-      person_id: "112582"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
       performer: "Frank McHugh"
       person_id: "35758"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "John Carradine"
-      person_id: "57087"
       billing: null
       start: null
       end: null
@@ -902,15 +881,12 @@ No pre-Broadway engagement recorded.
 | Protean | Eddie Phillips |
 | Protean | George Martin |
 | Protean | George Reeder |
-| Pseudolus | Zero Mostel |
 | Senex | David Burns |
 | Tintinabula | Roberta Keith |
-| Unnamed role | Zero Mostel |
 | Unnamed role | Danny Dayton |
 | Unnamed role | Erik Rhodes |
 | Unnamed role | Frank McHugh |
 | Unnamed role | Jerry Lester |
-| Unnamed role | John Carradine |
 | Unnamed role | Richy Shawn |
 | Vibrata | Myrna White |
 

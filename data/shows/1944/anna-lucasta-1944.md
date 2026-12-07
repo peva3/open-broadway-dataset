@@ -142,13 +142,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Unnamed role"
-      performer: "John Tate"
-      person_id: "58668"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Officer"
       performer: "Emory S Richardson"
       person_id: "30992"
@@ -398,7 +391,6 @@ No pre-Broadway engagement recorded.
 | Theresa | Georgia Burke |
 | Unnamed role | Inge Hardison |
 | Unnamed role | Isabelle Cooley |
-| Unnamed role | John Tate |
 | Unnamed role | Milton Wood |
 | Unnamed role | Ruby Dee |
 | Unnamed role | Duke Williams |

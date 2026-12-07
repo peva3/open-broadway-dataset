@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Lady of the Ensemble"
-      performer: "Alma Saunders"
-      person_id: "3971"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Gentleman of the Ensemble"
       performer: "Arthur Craig"
       person_id: "6934"
@@ -66,22 +59,8 @@ people:
       end: null
       note: null
     - character: "Gentleman of the Ensemble"
-      performer: "Carl Rose"
-      person_id: "14371"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Gentleman of the Ensemble"
       performer: "Carl Weber"
       person_id: "14411"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Louis LeBeau"
-      performer: "Carlos Roca"
-      person_id: "14531"
       billing: null
       start: null
       end: null
@@ -96,13 +75,6 @@ people:
     - character: "Bob"
       performer: "Charles Fowler"
       person_id: "16299"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Lady of the Ensemble"
-      performer: "Consuelo Flowerton"
-      person_id: "19641"
       billing: null
       start: null
       end: null
@@ -145,13 +117,6 @@ people:
     - character: "Lady of the Ensemble"
       performer: "Edwinna Steele"
       person_id: "28625"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Paula DeLaurier"
-      performer: "Evelyn Herbert"
-      person_id: "32903"
       billing: null
       start: null
       end: null
@@ -213,57 +178,8 @@ people:
       end: null
       note: null
     - character: "Lady of the Ensemble"
-      performer: "Georgia Ellis"
-      person_id: "39710"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Gentleman of the Ensemble"
-      performer: "Glenn Graham"
-      person_id: "40969"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Lady of the Ensemble"
       performer: "Gloria Mossman"
       person_id: "41114"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Hal Skelly"
-      person_id: "42938"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Jean Blanchon"
-      performer: "Harrison Brockbank"
-      person_id: "43670"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dress Model No. 1"
-      performer: "Hazel Boffinger"
-      person_id: "44712"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Lady of the Ensemble"
-      performer: "Hilda Knight"
-      person_id: "47002"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Lady of the Ensemble"
-      performer: "Hope Dare"
-      person_id: "47232"
       billing: null
       start: null
       end: null
@@ -310,23 +226,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Bridesmaid"
-      performer: "Johanna Allen"
-      person_id: "56688"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Gentleman of the Ensemble"
       performer: "John Fredericks"
       person_id: "57486"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Lady of the Ensemble"
-      performer: "Lois Eckhart"
-      person_id: "68316"
       billing: null
       start: null
       end: null
@@ -359,13 +261,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Vivienne Grandet"
-      performer: "Marjorie Dille"
-      person_id: "74361"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Lady of the Ensemble"
       performer: "May Muth"
       person_id: "77741"
@@ -387,13 +282,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Sabine Pataille"
-      performer: "Mildred Parisette"
-      person_id: "79847"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Toby"
       performer: "Milton Douglas"
       person_id: "80068"
@@ -404,13 +292,6 @@ people:
     - character: "Max DeLaurier"
       performer: "Milton LeRoy"
       person_id: "80101"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Sergeant Perecin"
-      performer: "Neil Moore"
-      person_id: "84153"
       billing: null
       start: null
       end: null
@@ -432,13 +313,6 @@ people:
     - character: "Lady of the Ensemble"
       performer: "Paula Sands"
       person_id: "88176"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Bridesmaid"
-      performer: "Peggy Moseley"
-      person_id: "88639"
       billing: null
       start: null
       end: null
@@ -481,13 +355,6 @@ people:
     - character: "Lady of the Ensemble"
       performer: "Sylvia Roberts"
       person_id: "102712"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Bridesmaid"
-      performer: "Toni Chase"
-      person_id: "105788"
       billing: null
       start: null
       end: null
@@ -579,13 +446,6 @@ people:
     - character: "Sergeant Perecin; A Clerk"
       performer: "Neil Moore"
       person_id: "84153"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Frederick B Manatt"
-      person_id: "36859"
       billing: null
       start: null
       end: null
@@ -921,9 +781,6 @@ No pre-Broadway engagement recorded.
 | Antoine | Jerome Daley |
 | Bob | Charles Fowler |
 | Boris | Michael Dalmatoff |
-| Bridesmaid | Toni Chase |
-| Bridesmaid | Johanna Allen |
-| Bridesmaid | Peggy Moseley |
 | Bridesmaid; Dress Model No. 1; Lady of the Ensemble | Hazel Boffinger |
 | Bridesmaid; Dress Model No. 2; Lady of the Ensemble | Georgia Ellis |
 | Bridesmaid; Dress Model No. 3; Lady of the Ensemble | Lois Eckhart |
@@ -937,11 +794,9 @@ No pre-Broadway engagement recorded.
 | Claire Lolive | Rose Louise |
 | Compte Gustave De Nemours | Victor Morley |
 | Designer | David Morton |
-| Dress Model No. 1 | Hazel Boffinger |
 | Eugenie Revelle | Jeanne Aubert |
 | François Trapadoux | Hal Skelly |
 | Gentleman of the Ensemble | Walter Tarone |
-| Gentleman of the Ensemble | Carl Rose |
 | Gentleman of the Ensemble | Carl Weber |
 | Gentleman of the Ensemble | Carroll Godwin |
 | Gentleman of the Ensemble | David Leigh |
@@ -949,7 +804,6 @@ No pre-Broadway engagement recorded.
 | Gentleman of the Ensemble | David Norton |
 | Gentleman of the Ensemble | Edward Martin |
 | Gentleman of the Ensemble | George Collins |
-| Gentleman of the Ensemble | Glenn Graham |
 | Gentleman of the Ensemble | John Fredericks |
 | Gentleman of the Ensemble | Arthur Craig |
 | Gentleman of the Ensemble | Barry Hyams |
@@ -959,12 +813,10 @@ No pre-Broadway engagement recorded.
 | George Richards | Walter Woolf |
 | Henri Fanchery; Gentleman of the Ensemble | Carl Rose |
 | Jacqueline Grimaud | Vivian Fay |
-| Jean Blanchon | Harrison Brockbank |
 | Lady of the Ensemble | Sylvia Roberts |
 | Lady of the Ensemble | Betty Collette |
 | Lady of the Ensemble | Winnie Torney |
 | Lady of the Ensemble | Billy Cortez |
-| Lady of the Ensemble | Consuelo Flowerton |
 | Lady of the Ensemble | Drucila Strain |
 | Lady of the Ensemble | Drucilla Strain |
 | Lady of the Ensemble | Edwinna Steele |
@@ -972,14 +824,9 @@ No pre-Broadway engagement recorded.
 | Lady of the Ensemble | Evelyn Neilson |
 | Lady of the Ensemble | Evelyn Nichols |
 | Lady of the Ensemble | Gay Delys |
-| Lady of the Ensemble | Alma Saunders |
-| Lady of the Ensemble | Georgia Ellis |
 | Lady of the Ensemble | Gloria Mossman |
-| Lady of the Ensemble | Hilda Knight |
-| Lady of the Ensemble | Hope Dare |
 | Lady of the Ensemble | Jane Moxon |
 | Lady of the Ensemble | Jeanne Kriston |
-| Lady of the Ensemble | Lois Eckhart |
 | Lady of the Ensemble | Madge Symile |
 | Lady of the Ensemble | Maria Steele |
 | Lady of the Ensemble | May Muth |
@@ -995,24 +842,17 @@ No pre-Broadway engagement recorded.
 | Leon Tabar; Toby | Milton Douglas |
 | Lise | Valerie Bergere |
 | Lizette; Vivienne Grandet; Lady of the Ensemble | Marjorie Dille |
-| Louis LeBeau | Carlos Roca |
 | Louis LeBeau; Gentleman of the Ensemble | Carlos Roca |
 | Marie; Lady of the Ensemble | Consuelo Flowerton |
 | Mariette; Sabine Pataille | Mildred Parisette |
 | Max DeLaurier | Milton LeRoy |
 | Ninon Revelle | Louise Kirtland |
-| Paula DeLaurier | Evelyn Herbert |
 | Phoebe Jones | Ina Ray |
 | Pierre, Vicompte DeLaurier | George Houston |
-| Sabine Pataille | Mildred Parisette |
-| Sergeant Perecin | Neil Moore |
 | Sergeant Perecin; A Clerk | Neil Moore |
 | Shabby Man | Lyle Evans |
 | Toby | Milton Douglas |
 | Tristan Robillard | Everett Marshall |
-| Unnamed role | Frederick B Manatt |
-| Unnamed role | Hal Skelly |
-| Vivienne Grandet | Marjorie Dille |
 | Waiter | Jack Saltzman |
 
 Roles are alphabetical; the source does not preserve billing order.

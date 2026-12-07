@@ -30,20 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Madame Egorova"
-      performer: "Audree Rae"
-      person_id: "7584"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Edouard"
-      performer: "David Canary"
-      person_id: "21598"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ghost"
       performer: "Garrison Phillips"
       person_id: "37646"
@@ -58,30 +44,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Mrs. Patrick Campbell"
-      performer: "Josephine Nichols"
-      person_id: "60239"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "F. Scott Fitzgerald"
       performer: "Kenneth Haigh"
       person_id: "63350"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dancer"
-      performer: "Madeleine le Roux"
-      person_id: "71282"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ghost"
-      performer: "Marilyn Rockafellow"
-      person_id: "73873"
       billing: null
       start: null
       end: null
@@ -100,13 +65,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Doctor Baum"
-      performer: "Michael Granger"
-      person_id: "78725"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Journalist"
       performer: "Robert Bays"
       person_id: "93749"
@@ -117,27 +75,6 @@ people:
     - character: "Hemingway"
       performer: "Robert Black"
       person_id: "93775"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Photographer"
-      performer: "Scott Palmer"
-      person_id: "99034"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Hadley Hemingway"
-      performer: "Tanny McDonald"
-      person_id: "103053"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Singer"
-      performer: "Weyman Thompson"
-      person_id: "109780"
       billing: null
       start: null
       end: null
@@ -515,29 +452,20 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Becky | Mary Doyle |
-| Dancer | Madeleine le Roux |
 | Dancer; German Sister #1; Nurse #1 | Madeleine le Roux |
-| Doctor Baum | Michael Granger |
 | Doctor Baum; Doctor Zeller | Michael Granger |
-| Edouard | David Canary |
 | Edouard; Intern | David Canary |
 | F. Scott Fitzgerald | Kenneth Haigh |
 | Gerald Murphy | Michael Connolly |
 | German Sister #2; Mrs. Patrick Campbell | Josephine Nichols |
 | Ghost | Garrison Phillips |
-| Ghost | Marilyn Rockafellow |
 | Ghost; Hadley Hemingway; Nurse #2 | Tanny McDonald |
 | Ghost; Madame Egorova | Audree Rae |
 | Ghost; Sara Murphy | Marilyn Rockafellow |
 | Ghost; Singer | Weyman Thompson |
-| Hadley Hemingway | Tanny McDonald |
 | Hemingway | Robert Black |
 | Journalist | Robert Bays |
-| Madame Egorova | Audree Rae |
-| Mrs. Patrick Campbell | Josephine Nichols |
-| Photographer | Scott Palmer |
 | Photographer; Ghost | Scott Palmer |
-| Singer | Weyman Thompson |
 | Zelda Fitzgerald | Geraldine Page |
 
 Roles are alphabetical; the source does not preserve billing order.

@@ -30,44 +30,9 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Vayzatha"
-      performer: "Ariel Furman"
-      person_id: "6535"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "1st Girl"
-      performer: "Evelyn Kingsley"
-      person_id: "32925"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Various Mothers"
-      performer: "Lillian Lux"
-      person_id: "67458"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Interlocutor"
       performer: "Michael Burstein"
       person_id: "78506"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ahasueras"
-      performer: "Pesach Burstein"
-      person_id: "88958"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Haman"
-      performer: "Zisha Gold"
-      person_id: "112602"
       billing: null
       start: null
       end: null
@@ -275,17 +240,12 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| 1st Girl | Evelyn Kingsley |
-| Ahasueras | Pesach Burstein |
 | Ahasueras; Mordechai | Pesach Burstein |
 | Esther; 1st Girl; 2nd Girl; Tailor's Apprentice | Evelyn Kingsley |
 | Fanfosso; Fastrigosso; Interlocuter | Mike Burstyn |
-| Haman | Zisha Gold |
 | Haman; Fanfosso's Daughter; Tailor | Zisha Gold |
 | Interlocutor | Michael Burstein |
-| Various Mothers | Lillian Lux |
 | Vashti; Zeresh; Innkeeper; Various Mothers | Lillian Lux |
-| Vayzatha | Ariel Furman |
 | Vayzatha; Second Interlocutor | Ariel Furman |
 
 Roles are alphabetical; the source does not preserve billing order.

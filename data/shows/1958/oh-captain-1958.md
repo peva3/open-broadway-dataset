@@ -37,79 +37,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble"
-      performer: "Adriane Rogers"
-      person_id: "1189"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Lisa"
       performer: "Alexandra Danilova"
       person_id: "2743"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Alice Nunn"
-      person_id: "3407"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Allen Conroy"
-      person_id: "3752"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Alvin Beam"
-      person_id: "4085"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Asia Mercoolova"
-      person_id: "7503"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Neighbor"
-      performer: "Betty McGuire"
-      person_id: "10728"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Bill Atkinson"
-      person_id: "11028"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Birgitta Kiviniemi"
-      person_id: "11660"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Bruce MacKay"
-      person_id: "13213"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Charles Rule"
-      person_id: "16922"
       billing: null
       start: null
       end: null
@@ -135,23 +65,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Neighbor"
-      performer: "Dee Harless"
-      person_id: "22767"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "English Townsperson, Dockworker, Tourist, Parisian"
       performer: "Doug Spingler"
       person_id: "25611"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Eddie Verso"
-      person_id: "26827"
       billing: null
       start: null
       end: null
@@ -170,44 +86,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble"
-      performer: "Gordon Marsh"
-      person_id: "41313"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Helene Whitney"
-      person_id: "45840"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "A Clerk"
-      performer: "Jack Eddleman"
-      person_id: "50218"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Mrs. Maud St. James"
       performer: "Jacquelyn McKeever"
       person_id: "50999"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "James Stevenson"
-      person_id: "52179"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Neighbor"
-      performer: "Jean Sincere"
-      person_id: "53752"
       billing: null
       start: null
       end: null
@@ -226,41 +107,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble"
-      performer: "Kevin Carlisle"
-      person_id: "63606"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Kiki Minor"
-      person_id: "63766"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "English Townsperson, Dockworker, Tourist, Parisian"
-      performer: "Louis Polacek"
-      person_id: "69226"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Mona Pivar"
-      person_id: "81620"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Mona Tritsch"
-      person_id: "81629"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Crew of the S.S. Paradise"
       performer: "Nolan Van+Way"
       person_id: "85138"
@@ -271,27 +117,6 @@ people:
     - character: "Spaniard"
       performer: "Paul Valentine"
       person_id: "88058"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Sally Gura"
-      person_id: "97927"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Sheila Matthews"
-      person_id: "99646"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Shirley de Burgh"
-      person_id: "99974"
       billing: null
       start: null
       end: null
@@ -310,23 +135,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble"
-      performer: "Sybil Scotford"
-      person_id: "102479"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Captain Henry St. James"
       performer: "Tony Randall"
       person_id: "105952"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Tony Rossi"
-      person_id: "105958"
       billing: null
       start: null
       end: null
@@ -341,13 +152,6 @@ people:
     - character: "Unnamed role"
       performer: "Dorothy Lamour"
       person_id: "pbp-dorothylamour"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Bruce MacKay"
-      person_id: "13213"
       billing: null
       start: null
       end: null
@@ -376,13 +180,6 @@ people:
     - character: "English Townsperson, Dockworker, Tourist, Parisian"
       performer: "Kevin Carlisle"
       person_id: "63606"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "The Guide"
-      performer: "Stanley Carlson"
-      person_id: "100851"
       billing: null
       start: null
       end: null
@@ -1152,7 +949,6 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| A Clerk | Jack Eddleman |
 | A Clerk; English Townsperson, Dockworker, Tourist, Parisian | Jack Eddleman |
 | A Spaniard | Valia Valentinoff |
 | Bobo | Abbe Lane |
@@ -1183,7 +979,6 @@ No pre-Broadway engagement recorded.
 | English Townsperson, Dockworker, Tourist, Parisian | Joyce Carroll |
 | English Townsperson, Dockworker, Tourist, Parisian | Kevin Carlisle |
 | English Townsperson, Dockworker, Tourist, Parisian | Kiki Minor |
-| English Townsperson, Dockworker, Tourist, Parisian | Louis Polacek |
 | English Townsperson, Dockworker, Tourist, Parisian | Asia Mercoolova |
 | English Townsperson, Dockworker, Tourist, Parisian | Mona Pivar |
 | English Townsperson, Dockworker, Tourist, Parisian | Mona Tritsch |
@@ -1194,40 +989,13 @@ No pre-Broadway engagement recorded.
 | English Townsperson, Dockworker, Tourist, Parisian; Neighbor | Dee Harless |
 | English Townsperson, Dockworker, Tourist, Parisian; Neighbor | Jean Sincere |
 | Enrico Manzoni | Edward Platt |
-| Ensemble | Sybil Scotford |
-| Ensemble | Tony Rossi |
-| Ensemble | Bill Atkinson |
-| Ensemble | Birgitta Kiviniemi |
-| Ensemble | Adriane Rogers |
-| Ensemble | Bruce MacKay |
-| Ensemble | Charles Rule |
 | Ensemble | Cheri Burgess |
-| Ensemble | Eddie Verso |
-| Ensemble | Alice Nunn |
-| Ensemble | Allen Conroy |
-| Ensemble | Alvin Beam |
-| Ensemble | Gordon Marsh |
-| Ensemble | Helene Whitney |
-| Ensemble | James Stevenson |
 | Ensemble | Ken Urmston |
-| Ensemble | Kevin Carlisle |
-| Ensemble | Kiki Minor |
-| Ensemble | Asia Mercoolova |
-| Ensemble | Mona Pivar |
-| Ensemble | Mona Tritsch |
-| Ensemble | Sally Gura |
-| Ensemble | Sheila Matthews |
-| Ensemble | Shirley de Burgh |
 | Guide | Stanley Carlson |
 | Lisa | Alexandra Danilova |
 | Mae | Susan Johnson |
 | Mrs. Maud St. James | Jacquelyn McKeever |
-| Neighbor | Betty McGuire |
-| Neighbor | Dee Harless |
-| Neighbor | Jean Sincere |
 | Spaniard | Paul Valentine |
-| The Guide | Stanley Carlson |
-| Unnamed role | Bruce MacKay |
 | Unnamed role | Denise Darcel |
 | Unnamed role | Dorothy Lamour |
 

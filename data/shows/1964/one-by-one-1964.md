@@ -30,55 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Performer"
-      performer: "Donald Madden"
-      person_id: "24315"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Donald Woods"
-      person_id: "24410"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Jack Heller"
-      person_id: "50326"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Margot Stevenson"
-      person_id: "72895"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Michaele Myers"
-      person_id: "79321"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Richard McMurray"
-      person_id: "92977"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Sharon Laughlin"
-      person_id: "99531"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Paul Keyes"
       performer: "Jack Heller"
       person_id: "50326"
@@ -335,13 +286,6 @@ No pre-Broadway engagement recorded.
 | Justy Lacey | Michaele Myers |
 | Kathy Lacey | Sharon Laughlin |
 | Paul Keyes | Jack Heller |
-| Performer | Donald Madden |
-| Performer | Donald Woods |
-| Performer | Jack Heller |
-| Performer | Margot Stevenson |
-| Performer | Michaele Myers |
-| Performer | Richard McMurray |
-| Performer | Sharon Laughlin |
 
 Roles are alphabetical; the source does not preserve billing order.
 

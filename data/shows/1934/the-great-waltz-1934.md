@@ -86,23 +86,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble"
-      performer: "Beulah Blake"
-      person_id: "10889"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Corps de Ballet"
       performer: "Billie Partridge"
       person_id: "11398"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Bruce Barclay"
-      person_id: "13121"
       billing: null
       start: null
       end: null
@@ -191,30 +177,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble"
-      performer: "Diana Walker"
-      person_id: "23328"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Boy in the Ensemble"
       performer: "Donald Lee"
       person_id: "24300"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Doris Swanstrom"
-      person_id: "24758"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Betti"
-      performer: "Dorothy Forsyth"
-      person_id: "25082"
       billing: null
       start: null
       end: null
@@ -229,34 +194,6 @@ people:
     - character: "Lieutenant Ferdinand Holmann"
       performer: "Edgar Allan"
       person_id: "26869"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Eleanora Standish"
-      person_id: "29214"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Emily Marsh"
-      person_id: "30741"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Eugene DePrussing"
-      person_id: "32338"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Fay Hope"
-      person_id: "33514"
       billing: null
       start: null
       end: null
@@ -282,13 +219,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble"
-      performer: "Frances Hayes"
-      person_id: "34659"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Corps de Ballet"
       performer: "Frances Wise"
       person_id: "34881"
@@ -310,20 +240,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble"
-      performer: "Frank Moffa"
-      person_id: "35781"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Fred Nay"
-      person_id: "36568"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Boy in the Ensemble"
       performer: "Freeman Bloodgood"
       person_id: "37133"
@@ -341,13 +257,6 @@ people:
     - character: "Corps de Ballet"
       performer: "Geraldine Spencer"
       person_id: "40011"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Gilbert White"
-      person_id: "40515"
       billing: null
       start: null
       end: null
@@ -415,13 +324,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble"
-      performer: "Jack Donaldson"
-      person_id: "50200"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Corps de Ballet"
       performer: "Jane Overton"
       person_id: "52713"
@@ -485,13 +387,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Corps de Ballet"
-      performer: "Josephine McKendrick"
-      person_id: "60227"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Girl in the Ensemble"
       performer: "June Hauger"
       person_id: "61433"
@@ -516,13 +411,6 @@ people:
     - character: "Hans Heindrich"
       performer: "Lew Christensen"
       person_id: "66926"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Madgieo Smylle"
-      person_id: "71469"
       billing: null
       start: null
       end: null
@@ -555,13 +443,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble"
-      performer: "Marion Winchester"
-      person_id: "74248"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Corps de Ballet"
       performer: "Marjorie Shaw"
       person_id: "74491"
@@ -572,13 +453,6 @@ people:
     - character: "Corps de Ballet"
       performer: "Martha Coy"
       person_id: "75056"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Martin Dennis"
-      person_id: "75244"
       billing: null
       start: null
       end: null
@@ -597,13 +471,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble"
-      performer: "Mary Rodes"
-      person_id: "76221"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Corps de Ballet"
       performer: "Mary Wilkinson"
       person_id: "76339"
@@ -618,37 +485,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble"
-      performer: "Meg Mundy"
-      person_id: "77944"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Boy in the Ensemble"
       performer: "Michael J Forbes"
       person_id: "78790"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Morrie Siegel"
-      person_id: "81838"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Neil Collins"
-      person_id: "84112"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Nina Dean"
-      person_id: "84912"
       billing: null
       start: null
       end: null
@@ -758,41 +597,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble"
-      performer: "Roger P Williams"
-      person_id: "95441"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Rosalie Norman"
-      person_id: "95957"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Rosalynd Hutner"
-      person_id: "96004"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Corps de Ballet"
-      performer: "Ruby Asquith"
-      person_id: "96709"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Nini"
-      performer: "Ruth Clayton"
-      person_id: "97101"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Girl in the Ensemble"
       performer: "Ruth Mather"
       person_id: "97304"
@@ -800,30 +604,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble"
-      performer: "Sally Hadley"
-      person_id: "97928"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Girl in the Ensemble"
-      performer: "Sandra Walters"
-      person_id: "98519"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Corps de Ballet"
       performer: "Sharon Lewis"
       person_id: "99534"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Shirley Dorman"
-      person_id: "99905"
       billing: null
       start: null
       end: null
@@ -838,13 +621,6 @@ people:
     - character: "Girl in the Ensemble"
       performer: "Sue Mason"
       person_id: "101936"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Tanya Sanina"
-      person_id: "103066"
       billing: null
       start: null
       end: null
@@ -873,13 +649,6 @@ people:
     - character: "Girl in the Ensemble"
       performer: "Theo Van Tassell"
       person_id: "104090"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Tom Curley"
-      person_id: "105342"
       billing: null
       start: null
       end: null
@@ -940,13 +709,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble"
-      performer: "William Douglas"
-      person_id: "110513"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Corps de Ballet"
       performer: "Wiora Stoney"
       person_id: "112055"
@@ -961,37 +723,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Unnamed role"
-      performer: "Albert Amato"
-      person_id: "1999"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Augustina; Corps de Ballet"
       performer: "Ruby Asquith"
       person_id: "96709"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Virginia Watkins"
-      person_id: "108065"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Donald Lee"
-      person_id: "24300"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Bruce Barclay"
-      person_id: "13121"
       billing: null
       start: null
       end: null
@@ -1055,13 +789,6 @@ people:
     - character: "Corps de Ballet; Lottie"
       performer: "Josephine McKendrick"
       person_id: "60227"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Patti Heaton"
-      person_id: "87349"
       billing: null
       start: null
       end: null
@@ -1660,7 +1387,6 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Augustina; Corps de Ballet | Ruby Asquith |
-| Betti | Dorothy Forsyth |
 | Betti; Girl in the Ensemble | Dorothy Forsyth |
 | Boy in the Ensemble | Tom Curley |
 | Boy in the Ensemble | Ward Tallman |
@@ -1726,7 +1452,6 @@ No pre-Broadway engagement recorded.
 | Corps de Ballet | Geraldine Spencer |
 | Corps de Ballet | Jane Overton |
 | Corps de Ballet | Jeane Kroll |
-| Corps de Ballet | Josephine McKendrick |
 | Corps de Ballet | Kathryn Mullowney |
 | Corps de Ballet | Marie Rio |
 | Corps de Ballet | Marion Bancroft |
@@ -1737,7 +1462,6 @@ No pre-Broadway engagement recorded.
 | Corps de Ballet | Nona Otero |
 | Corps de Ballet | Nora Puntin |
 | Corps de Ballet | Patti Heaton |
-| Corps de Ballet | Ruby Asquith |
 | Corps de Ballet | Sharon Lewis |
 | Corps de Ballet | Rabana |
 | Corps de Ballet; Lottie | Josephine McKendrick |
@@ -1746,38 +1470,9 @@ No pre-Broadway engagement recorded.
 | Dreschsler | Robert C Fischer |
 | Dreschsler | Robert Fischer |
 | Ebeseder | Dudley Clements |
-| Ensemble | Tanya Sanina |
-| Ensemble | Tom Curley |
-| Ensemble | Beulah Blake |
-| Ensemble | William Douglas |
-| Ensemble | Bruce Barclay |
 | Ensemble | David King |
-| Ensemble | Diana Walker |
-| Ensemble | Doris Swanstrom |
-| Ensemble | Eleanora Standish |
-| Ensemble | Emily Marsh |
-| Ensemble | Eugene DePrussing |
-| Ensemble | Fay Hope |
-| Ensemble | Frances Hayes |
-| Ensemble | Frank Moffa |
-| Ensemble | Fred Nay |
-| Ensemble | Gilbert White |
-| Ensemble | Jack Donaldson |
 | Ensemble | Jerry R Moore |
-| Ensemble | Madgieo Smylle |
-| Ensemble | Marion Winchester |
-| Ensemble | Martin Dennis |
-| Ensemble | Mary Rodes |
-| Ensemble | Meg Mundy |
-| Ensemble | Morrie Siegel |
-| Ensemble | Neil Collins |
-| Ensemble | Nina Dean |
 | Ensemble | Robert Lewis |
-| Ensemble | Roger P Williams |
-| Ensemble | Rosalie Norman |
-| Ensemble | Rosalynd Hutner |
-| Ensemble | Sally Hadley |
-| Ensemble | Shirley Dorman |
 | Franz Ludwig | Charles Romano |
 | Franzi; Girl in the Ensemble | Tanya Sanina |
 | Girl in the Ensemble | Sue Mason |
@@ -1810,7 +1505,6 @@ No pre-Broadway engagement recorded.
 | Girl in the Ensemble | Rosalynd Hutner |
 | Girl in the Ensemble | Ruth Mather |
 | Girl in the Ensemble | Sally Hadley |
-| Girl in the Ensemble | Sandra Walters |
 | Girl in the Ensemble | Shirley Dorman |
 | Greta | Jessie Busley |
 | Gretchen Ludwig | Aphie James |
@@ -1826,19 +1520,13 @@ No pre-Broadway engagement recorded.
 | Lili; Girl in the Ensemble | Frances Hayes |
 | Mali; Girl in the Ensemble | Sandra Walters |
 | Mitzi; Girl in the Ensemble | Nina Dean |
-| Nini | Ruth Clayton |
 | Nini; Girl in the Ensemble | Ruth Clayton |
 | Paul Heindrich | Harold Christensen |
 | Therese | Marion Claire |
 | Tini; Girl in the Ensemble | Diana Walker |
 | Unnamed role | Stanley Harrison |
-| Unnamed role | Virginia Watkins |
 | Unnamed role | Wilma Kaye |
-| Unnamed role | Bruce Barclay |
-| Unnamed role | Albert Amato |
-| Unnamed role | Donald Lee |
 | Unnamed role | Lee Whitney |
-| Unnamed role | Patti Heaton |
 | Unnamed role | Ruth Vollmer |
 | Wilhelm | Richard Lambart |
 

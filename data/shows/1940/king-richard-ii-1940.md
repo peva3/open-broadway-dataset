@@ -37,20 +37,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Green"
-      performer: "Alexander Scourby"
-      person_id: "2696"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Earl of Surrey"
-      performer: "Alfred Paschall"
-      person_id: "3027"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Lord Willoughby"
       performer: "Anthony Ross"
       person_id: "6256"
@@ -68,13 +54,6 @@ people:
     - character: "Earl of Northumberland"
       performer: "Charles Dalton"
       person_id: "16147"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Groom of the King's Stable"
-      performer: "Donald Cameron"
-      person_id: "24197"
       billing: null
       start: null
       end: null
@@ -129,20 +108,6 @@ people:
       end: null
       note: null
     - character: "Ensemble"
-      performer: "Howard Wierum"
-      person_id: "47569"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Lady attending on the Queen"
-      performer: "Jackson Perkins"
-      person_id: "50855"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
       performer: "Jessie Dimond"
       person_id: "55246"
       billing: null
@@ -152,13 +117,6 @@ people:
     - character: "John of Gaunt"
       performer: "John Barclay"
       person_id: "56837"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "John McQuade"
-      person_id: "58133"
       billing: null
       start: null
       end: null
@@ -194,27 +152,6 @@ people:
     - character: "Ensemble"
       performer: "Melvin Parks"
       person_id: "78177"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Lord Marshal"
-      performer: "Rhys Williams"
-      person_id: "92400"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Thomas Mowbray"
-      performer: "Sydney Smith"
-      person_id: "102578"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Walter Williams"
-      person_id: "109368"
       billing: null
       start: null
       end: null
@@ -505,34 +442,25 @@ No pre-Broadway engagement recorded.
 | Duke of York | Franz Bendtsen |
 | Earl of Northumberland | Charles Dalton |
 | Earl of Salisbury; Ensemble | Howard Wierum |
-| Earl of Surrey | Alfred Paschall |
 | Earl of Surrey; Ensemble; Herald to Bolingbroke | Alfred Paschall |
-| Ensemble | Walter Williams |
 | Ensemble | Alex Nicol |
 | Ensemble | Evelyn Hope |
 | Ensemble | Frederic Carney |
-| Ensemble | Howard Wierum |
 | Ensemble | Jessie Dimond |
-| Ensemble | John McQuade |
 | Ensemble | Melvin Parks |
 | Ensemble; Second Gardener; Servant to Exton | John McQuade |
-| Green | Alexander Scourby |
 | Green; Sir Pierce of Exton | Alexander Scourby |
-| Groom of the King's Stable | Donald Cameron |
 | Henry Bolingbroke | Donald Randolph |
 | Henry Percy | Emmett Rogers |
 | Herald to Mowbray; Ensemble | Walter Williams |
 | John of Gaunt | John Barclay |
 | Keeper of the Prison; Lord Willoughby | Anthony Ross |
 | King Richard the Second | Maurice Evans |
-| Lady attending on the Queen | Jackson Perkins |
 | Lady attending on the Queen | June Brown |
-| Lord Marshal | Rhys Williams |
 | Lord Ross | George Keane |
 | Lord Willoughby | Anthony Ross |
 | Queen to King Richard | Carmen Mathews |
 | Sir Stephen Scroop; Thomas Mowbray | Sydney Smith |
-| Thomas Mowbray | Sydney Smith |
 
 Roles are alphabetical; the source does not preserve billing order.
 

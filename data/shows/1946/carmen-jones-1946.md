@@ -114,20 +114,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Card Player"
-      performer: "Fredye Marshall"
-      person_id: "37131"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Bullett Head"
-      performer: "George Willis"
-      person_id: "39615"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Husky Miller"
       performer: "Glenn Bryant"
       person_id: "40952"
@@ -138,13 +124,6 @@ people:
     - character: "Photographer"
       performer: "Harold Taylor"
       person_id: "43447"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Mr. Higgins"
-      performer: "Jack Carr"
-      person_id: "50127"
       billing: null
       start: null
       end: null
@@ -212,13 +191,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Soldier"
-      performer: "Robert Clarke"
-      person_id: "93885"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Myrt"
       performer: "Ruth Crumpton"
       person_id: "97111"
@@ -240,23 +212,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Frankie"
-      performer: "Theresa Merritt"
-      person_id: "104254"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Carmen"
       performer: "Urylee Leonardos"
       person_id: "106476"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Sally; Sally"
-      performer: "Sibol Cain"
-      person_id: "100014"
       billing: null
       start: null
       end: null
@@ -577,11 +535,9 @@ No pre-Broadway engagement recorded.
 | Bartender | Andrew Taylor |
 | Bartender | Maithe Marshall |
 | Boy | Bill O'Neil |
-| Bullett Head | George Willis |
 | Bullett Head | Lee Allen |
 | Bullett Head; Foreman; Soldier | George Willis |
 | Card Player | Doris Brown |
-| Card Player | Fredye Marshall |
 | Card Player; Miss Higgins | Fredye Marshall |
 | Carmen | Urylee Leonardos |
 | Carmen | Inez Matthews |
@@ -597,12 +553,10 @@ No pre-Broadway engagement recorded.
 | Dink | Ford Lee "Buck" Washington |
 | Drummer | Cosy Cole |
 | Drummer | Oliver Coleman |
-| Frankie | Theresa Merritt |
 | Girl | Erona Harris |
 | Husky Miller | Glenn Bryant |
 | Joe | LeVern Hutcherson |
 | Joe | Napoleon Reed |
-| Mr. Higgins | Jack Carr |
 | Mr. Higgins; Sergeant Brown | Jack Carr |
 | Myrt | June Hawkins |
 | Myrt | Ruth Crumpton |
@@ -612,10 +566,8 @@ No pre-Broadway engagement recorded.
 | Rum | John W Bubbles |
 | Rum | John William "Bubbles" Sublett |
 | Sally | Sibol Cain |
-| Sally; Sally | Sibol Cain |
 | Soldier | Elijah Hodges |
 | Soldier | Randall Steplight |
-| Soldier | Robert Clarke |
 | T-Bone | Edward Roche |
 | Tough Kid | Carlos Van Putten |
 | Tough Kid | James May |

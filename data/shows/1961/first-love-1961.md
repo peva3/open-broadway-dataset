@@ -30,62 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Performer"
-      performer: "Bert Conway"
-      person_id: "9835"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Hugh O'Brien"
-      person_id: "47719"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Lili Darvas"
-      person_id: "67220"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Rex Thompson"
-      person_id: "92336"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Reynolds Evans"
-      person_id: "92347"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Sandor Szabo"
-      person_id: "98459"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Sasha Von Scherler"
-      person_id: "98856"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Zohra Lampert"
-      person_id: "112624"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Nina Kacew"
       performer: "Lili Darvas"
       person_id: "67220"
@@ -467,14 +411,6 @@ No pre-Broadway engagement recorded.
 | Ivan Malekhine | Sandor Szabo |
 | Mariette | Sasha Von Scherler |
 | Nina Kacew | Lili Darvas |
-| Performer | Zohra Lampert |
-| Performer | Hugh O'Brien |
-| Performer | Lili Darvas |
-| Performer | Rex Thompson |
-| Performer | Reynolds Evans |
-| Performer | Bert Conway |
-| Performer | Sandor Szabo |
-| Performer | Sasha Von Scherler |
 | Rene Bouchard | Tim O'Connor |
 | Rinaldi | Jack Bittner |
 | Romain | Hugh O'Brien |

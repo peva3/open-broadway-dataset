@@ -31,43 +31,8 @@ venues:
 people:
   cast:
     - character: "Performer"
-      performer: "Cynthia Harris"
-      person_id: "20204"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Edward Woodward"
-      person_id: "28398"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Kenneth Mars"
-      person_id: "63401"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
       performer: "Lawrence Keith"
       person_id: "65329"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Marian Hailey"
-      person_id: "73206"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Polly Rowles"
-      person_id: "90311"
       billing: null
       start: null
       end: null
@@ -314,12 +279,7 @@ No pre-Broadway engagement recorded.
 | Evelyn Hopper | Polly Rowles |
 | Jason Beckman | Edward Woodward |
 | Lorna | Cynthia Harris |
-| Performer | Cynthia Harris |
-| Performer | Edward Woodward |
-| Performer | Kenneth Mars |
 | Performer | Lawrence Keith |
-| Performer | Marian Hailey |
-| Performer | Polly Rowles |
 
 Roles are alphabetical; the source does not preserve billing order.
 

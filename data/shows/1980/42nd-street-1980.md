@@ -135,13 +135,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Lorraine"
-      performer: "Ginny King"
-      person_id: "40634"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Pat Denning"
       performer: "James Congdon"
       person_id: "51349"
@@ -152,13 +145,6 @@ people:
     - character: "Ensemble"
       performer: "Jean Preece"
       person_id: "53711"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Jeri Kansas"
-      person_id: "54768"
       billing: null
       start: null
       end: null
@@ -310,13 +296,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Thug"
-      performer: "Ron Schwinn"
-      person_id: "95685"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble"
       performer: "Ronny DeVito"
       person_id: "95882"
@@ -341,13 +320,6 @@ people:
     - character: "Ensemble"
       performer: "Sharon Ferrol"
       person_id: "99526"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Thug"
-      performer: "Stan Page"
-      person_id: "100800"
       billing: null
       start: null
       end: null
@@ -474,13 +446,6 @@ people:
     - character: "Unnamed role"
       performer: "Cathy Wydner"
       person_id: "pbp-cathywydner"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Karen Prunczik"
-      person_id: "61828"
       billing: null
       start: null
       end: null
@@ -3588,7 +3553,6 @@ No pre-Broadway engagement recorded.
 | Ensemble | Don Percassi |
 | Ensemble | Alison Sherve |
 | Ensemble | Jean Preece |
-| Ensemble | Jeri Kansas |
 | Ensemble | Joel Blum |
 | Ensemble | Jon Engstrom |
 | Ensemble | Karen Tamburrelli |
@@ -3611,7 +3575,6 @@ No pre-Broadway engagement recorded.
 | Ensemble; Phyllis | Jeri Kansas |
 | Ensemble; Thug | Ron Schwinn |
 | Julian Marsh | Jerry Orbach |
-| Lorraine | Ginny King |
 | Maggie Jones | Carole Cook |
 | Maggie Jones | Leila Martin |
 | Oscar | Donald Johnston |
@@ -3619,8 +3582,6 @@ No pre-Broadway engagement recorded.
 | Pat Denning | James Congdon |
 | Peggy Sawyer | Wanda Richert |
 | Peggy Sawyer | Nancy Sinclair |
-| Thug | Stan Page |
-| Thug | Ron Schwinn |
 | Unnamed role | Steve Elmore |
 | Unnamed role | Bobo Lewis |
 | Unnamed role | Dolores Gray |
@@ -3630,7 +3591,6 @@ No pre-Broadway engagement recorded.
 | Unnamed role | James Brennan |
 | Unnamed role | Jamie Ross |
 | Unnamed role | Jim Walton |
-| Unnamed role | Karen Prunczik |
 | Unnamed role | Karen Ziemba |
 | Unnamed role | Lisa Brown |
 | Unnamed role | Louise Troy |

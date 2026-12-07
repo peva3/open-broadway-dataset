@@ -51,27 +51,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Policeman"
-      performer: "Clayton Corbin"
-      person_id: "18928"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Curtis James"
-      person_id: "20136"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "David Berahzer"
-      person_id: "21540"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Mister Johnson"
       performer: "Earle Hyman"
       person_id: "26475"
@@ -100,13 +79,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble"
-      performer: "Harold Nurse"
-      person_id: "43389"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Aliu"
       performer: "James E Wall"
       person_id: "51458"
@@ -131,13 +103,6 @@ people:
     - character: "Bamu"
       performer: "Josephine Premice"
       person_id: "60247"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Second Brother"
-      performer: "La Verne French"
-      person_id: "64457"
       billing: null
       start: null
       end: null
@@ -180,27 +145,6 @@ people:
     - character: "Ensemble"
       performer: "Pearl Reynolds"
       person_id: "88403"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Chief"
-      performer: "Percival Borde"
-      person_id: "88818"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Salch"
-      performer: "Philip Hepburn"
-      person_id: "89743"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Audu"
-      performer: "Rai Saunders"
-      person_id: "90967"
       billing: null
       start: null
       end: null
@@ -585,19 +529,14 @@ No pre-Broadway engagement recorded.
 | Adamu | Charles McRae |
 | Ajali | Brock Peters |
 | Aliu | James E Wall |
-| Audu | Rai Saunders |
 | Audu; Ensemble | Rai Saunders |
 | Bamu | Josephine Premice |
 | Benjamin | John Akar |
 | Brimah | Milton Williams |
 | Bulteel | Lawrence Fletcher |
 | Celia | Gaby Rodgers |
-| Chief | Percival Borde |
 | Chief; Ensemble | Percival Borde |
-| Ensemble | Curtis James |
-| Ensemble | David Berahzer |
 | Ensemble | Esther Liburd |
-| Ensemble | Harold Nurse |
 | Ensemble | Louise Gilkes |
 | Ensemble | Mary Waithe |
 | Ensemble | Pearl Reynolds |
@@ -617,10 +556,7 @@ No pre-Broadway engagement recorded.
 | Moma | Earl Jones |
 | Mother | Ruth Attaway |
 | Performer | Earle C. Jones |
-| Policeman | Clayton Corbin |
 | Rudbeck | William Sylvester |
-| Salch | Philip Hepburn |
-| Second Brother | La Verne French |
 | Waziri | Jay Riley |
 
 Roles are alphabetical; the source does not preserve billing order.

@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Franklin Roosevelt"
-      performer: "Alex Kramarevsky"
-      person_id: "2508"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Kermit Roosevelt"
       performer: "Andrew Harrison Leeds"
       person_id: "4716"
@@ -54,13 +47,6 @@ people:
     - character: "Officer O'Malley"
       performer: "Christopher Wells"
       person_id: "18173"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Admiral Murphy"
-      performer: "David Green"
-      person_id: "21792"
       billing: null
       start: null
       end: null
@@ -114,13 +100,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Samuel Gompers"
-      performer: "John Witham"
-      person_id: "58852"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Belle Hagner"
       performer: "Karen Ziemba"
       person_id: "61855"
@@ -152,13 +131,6 @@ people:
     - character: "Ensemble"
       performer: "Keith Savage"
       person_id: "63020"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Ken Hilliard"
-      person_id: "63164"
       billing: null
       start: null
       end: null
@@ -201,13 +173,6 @@ people:
     - character: "Eleanor Roosevelt"
       performer: "Nancy Opel"
       person_id: "83558"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Pamela McLernon"
-      person_id: "86660"
       billing: null
       start: null
       end: null
@@ -721,7 +686,6 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| Admiral Murphy | David Green |
 | Admiral Murphy; J. P. Morgan | David Green |
 | Alice Roosevelt | Nancy Hume |
 | Archie Roosevelt | Richard H Blake |
@@ -736,15 +700,12 @@ No pre-Broadway engagement recorded.
 | Ensemble | Kathleen Gray |
 | Ensemble | Keith Locke |
 | Ensemble | Keith Savage |
-| Ensemble | Ken Hilliard |
 | Ensemble | Mark Lazore |
-| Ensemble | Pamela McLernon |
 | Ensemble | Ruth Bormann |
 | Ensemble; Franklin Roosevelt | Alex Kramarevsky |
 | Ensemble; Ghost | Pamela McLernon |
 | Ethel Roosevelt | Diana Stadlen |
 | Ethel Roosevelt | Sarah Reynolds |
-| Franklin Roosevelt | Alex Kramarevsky |
 | Harriman; Samuel Gompers | John Witham |
 | Henry Cabot Lodge | Raymond Thorne |
 | Ida Tarbell | Mary Jay |
@@ -757,7 +718,6 @@ No pre-Broadway engagement recorded.
 | Performer | Travis Layne Wright |
 | Performer | Kaylyn Dillehay |
 | Quentin Roosevelt | John Daman |
-| Samuel Gompers | John Witham |
 | Ted Roosevelt, Jr. | Robert D Cavanaugh |
 | Ted Roosevelt, Jr. | Robert David Cavanaugh |
 | Theodore "Teddy" Roosevelt | Len Cariou |

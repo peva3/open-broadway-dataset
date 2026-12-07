@@ -100,34 +100,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Teaneck Tanzi [Alternate]"
-      performer: "Caitlin Clarke"
-      person_id: "13972"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Teaneck Tanzi [Alternate]"
-      performer: "Deborah Harry"
-      person_id: "22685"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dean Rebel [Alternate]"
-      performer: "Scott Renderer"
-      person_id: "99042"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dean Rebel [Alternate]"
-      performer: "Thomas G Waites"
-      person_id: "104478"
-      billing: null
-      start: null
-      end: null
-      note: null
   understudies:
     - character: "Platinum Sue; Tanzi's Mom; Teaneck Tanzi"
       performer: "Cedering Fox"
@@ -448,8 +420,6 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Dean Rebel | Thomas G Waites |
 | Dean Rebel | Scott Renderer |
-| Dean Rebel [Alternate] | Thomas G Waites |
-| Dean Rebel [Alternate] | Scott Renderer |
 | Platinum Sue | Dana Vance |
 | Tanzi's Dad | Christopher Loomis |
 | Tanzi's Dad | Clarence Felder |
@@ -457,8 +427,6 @@ No pre-Broadway engagement recorded.
 | Tanzi's Mom | Cedering Fox |
 | Teaneck Tanzi | Caitlin Clarke |
 | Teaneck Tanzi | Deborah Harry |
-| Teaneck Tanzi [Alternate] | Caitlin Clarke |
-| Teaneck Tanzi [Alternate] | Deborah Harry |
 | The Ref | Andy Kaufman |
 
 Roles are alphabetical; the source does not preserve billing order.

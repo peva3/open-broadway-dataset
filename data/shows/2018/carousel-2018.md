@@ -37,13 +37,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble"
-      performer: "Ahmad Simmons"
-      person_id: "1408"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Enoch Snow"
       performer: "Alexander Gemignani"
       person_id: "2622"
@@ -65,23 +58,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Fairground Boy"
-      performer: "Andrei Chagas"
-      person_id: "4624"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble"
       performer: "Anna Noble"
       person_id: "5656"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "1st Policeman"
-      performer: "Antoine L Smith"
-      person_id: "6292"
       billing: null
       start: null
       end: null
@@ -142,23 +121,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Enoch Snow, Jr."
-      performer: "Garett Hawe"
-      person_id: "37601"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Performer"
       performer: "Halli Toland"
       person_id: "42990"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Jacob Keith Watson"
-      person_id: "50882"
       billing: null
       start: null
       end: null
@@ -226,13 +191,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Heavenly Friend"
-      performer: "Nicholas Belton"
-      person_id: "84535"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble"
       performer: "Rebecca Pitcher"
       person_id: "91887"
@@ -250,13 +208,6 @@ people:
     - character: "Ensemble"
       performer: "Ricky Ubeda"
       person_id: "93388"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Rosena M Hill+Jackson"
-      person_id: "96317"
       billing: null
       start: null
       end: null
@@ -289,13 +240,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Mr. Bascombe"
-      performer: "William Youmans"
-      person_id: "111739"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble"
       performer: "Yesenia Ayala"
       person_id: "112262"
@@ -306,20 +250,6 @@ people:
     - character: "Carrie Pipperidge"
       performer: "Lindsay Mendez"
       person_id: "67859"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Jacob Keith Watson"
-      person_id: "50882"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "The Starkeeper"
-      performer: "John Douglas Thompson"
-      person_id: "57299"
       billing: null
       start: null
       end: null
@@ -1823,43 +1753,35 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| 1st Policeman | Antoine L Smith |
 | 1st Policeman; Ensemble | Antoine L Smith |
 | Billy Bigelow | Joshua Henry |
 | Captain; Ensemble | Jacob Keith Watson |
 | Carrie | Lindsay Mendez |
 | Carrie Pipperidge | Lindsay Mendez |
 | Enoch Snow | Alexander Gemignani |
-| Enoch Snow, Jr. | Garett Hawe |
 | Enoch Snow, Jr.; Ensemble | Garett Hawe |
 | Ensemble | Skye Mattox |
 | Ensemble | Yesenia Ayala |
 | Ensemble | Adriana Pierce |
-| Ensemble | Ahmad Simmons |
 | Ensemble | Colin Bradbury |
 | Ensemble | Craig Salstein |
 | Ensemble | David Michael Garry |
 | Ensemble | David Prottas |
 | Ensemble | Erica Spyres |
 | Ensemble | Amy Justman |
-| Ensemble | Jacob Keith Watson |
 | Ensemble | Jess LeProtto |
 | Ensemble | Anna Noble |
 | Ensemble | Laura Feig |
 | Ensemble | Leigh Ann Esty |
 | Ensemble | Rebecca Pitcher |
 | Ensemble | Ricky Ubeda |
-| Ensemble | Rosena M Hill+Jackson |
 | Ensemble | Ryan Steele |
 | Ensemble | Scarlett Walker |
-| Fairground Boy | Andrei Chagas |
 | Fairground Boy; Ensemble | Andrei Chagas |
-| Heavenly Friend | Nicholas Belton |
 | Jigger | Amar Ramasar |
 | Jigger Craigin | Amar Ramasar |
 | Julie Jordan | Jessie Mueller |
 | Louise | Brittany Pollack |
-| Mr. Bascombe | William Youmans |
 | Mr. Bascombe; Ensemble | William Youmans |
 | Mrs. Mullin | Margaret Colin |
 | Nettie Fowler | Renee Fleming |
@@ -1872,8 +1794,6 @@ No pre-Broadway engagement recorded.
 | Policeman; Heavenly Friend; Ensemble | Nicholas Belton |
 | School Principal; Ensemble | Rosena M Hill+Jackson |
 | Starkeeper | John Douglas Thompson |
-| The Starkeeper | John Douglas Thompson |
-| Unnamed role | Jacob Keith Watson |
 
 Roles are alphabetical; the source does not preserve billing order.
 

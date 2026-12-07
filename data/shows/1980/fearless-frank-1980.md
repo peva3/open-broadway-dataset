@@ -37,20 +37,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Bootblack"
-      performer: "Ann Hodapp"
-      person_id: "5298"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Mrs. Mayhew"
-      performer: "Evalyn Baron"
-      person_id: "32691"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Nellie, Kate, Laura"
       performer: "Kristen Meadows"
       person_id: "64141"
@@ -58,23 +44,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Kate"
-      performer: "Kristin Meadows"
-      person_id: "64163"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Frank Harris"
       performer: "Niall Toibin"
       person_id: "84520"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Cowboy"
-      performer: "Oliver Pierre"
-      person_id: "85986"
       billing: null
       start: null
       end: null
@@ -93,13 +65,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Chapman"
-      performer: "Steve Burney"
-      person_id: "101491"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Mrs. Mayhew"
       performer: "Susan Elizabeth Scott"
       person_id: "102081"
@@ -110,13 +75,6 @@ people:
     - character: "Topsy"
       performer: "Valerie Beaman"
       person_id: "106577"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Secretary"
-      performer: "Valerie Mahaffey"
-      person_id: "106613"
       billing: null
       start: null
       end: null
@@ -437,24 +395,18 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Actress; Bootblack; Enid; Newsboy; Nursemaid; Topsy | Ann Hodapp |
-| Bootblack | Ann Hodapp |
 | Carlyle; Cowboy; Mr. Clapton; de Maupassant | Oliver Pierre |
-| Chapman | Steve Burney |
 | Chapman; Smith; Tobin; Whitehouse | Steve Burney |
-| Cowboy | Oliver Pierre |
 | Cowboy, Carlyle, Mr. Clapton, de Maupassant, Dowson | Olivier Pierre |
 | Frank Harris | Niall Toibin |
 | French Waiter, Headmaster, Kendrick, Lord Folkenstone, Whistler | Alex Wipf |
 | French Waiter; Headmaster; Kendrick; Lord Folkestone | Alex Wipf |
 | Jessie; Lilly; School Girl; Secretary | Valerie Mahaffey |
-| Kate | Kristin Meadows |
 | Kate; Laura; Nellie | Kristin Meadows |
 | Lord Folkestone | Ralph Bruneau |
 | Mrs. Clapton; Mrs. Clayton; Mrs. Mayhew | Evalyn Baron |
 | Mrs. Mayhew | Susan Elizabeth Scott |
-| Mrs. Mayhew | Evalyn Baron |
 | Nellie, Kate, Laura | Kristen Meadows |
-| Secretary | Valerie Mahaffey |
 | Topsy | Valerie Beaman |
 
 Roles are alphabetical; the source does not preserve billing order.

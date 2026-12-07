@@ -66,13 +66,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Alan Fairmont"
-      performer: "Jonathan Freeman"
-      person_id: "59132"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Crystal Mason"
       performer: "Lisa Mordente"
       person_id: "68034"
@@ -555,7 +548,6 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| Alan Fairmont | Jonathan Freeman |
 | Alan Fairmont; Minky | Jonathan Freeman |
 | Avery | Avery Sommers |
 | Boris | John Hammil |

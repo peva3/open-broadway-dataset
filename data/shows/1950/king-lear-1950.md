@@ -72,13 +72,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Loyal Knight"
-      performer: "Guy Arbury"
-      person_id: "42305"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble"
       performer: "Henry Leonard"
       person_id: "46237"
@@ -466,7 +459,6 @@ No pre-Broadway engagement recorded.
 | King Lear of Britain | Louis Calhern |
 | King of France | Martin Waldron |
 | Knight; Loyal Knight | Guy Arbury |
-| Loyal Knight | Guy Arbury |
 | Oswald | Kurt Richards |
 | Regan | Jo Van Fleet |
 | Servant to Cornwall | Jack Bittner |

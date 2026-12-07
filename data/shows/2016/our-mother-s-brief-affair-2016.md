@@ -37,13 +37,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Lover"
-      performer: "John Procaccino"
-      person_id: "58365"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Anna"
       performer: "Kate Arrington"
       person_id: "61983"
@@ -472,7 +465,6 @@ No pre-Broadway engagement recorded.
 | Abby | Linda Lavin |
 | Anna | Kate Arrington |
 | Anna | Linda Lavin |
-| Lover | John Procaccino |
 | Lover; Abe | John Procaccino |
 | Seth | Greg Keller |
 

@@ -129,13 +129,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Young Vanessa"
-      performer: "Graciela Daniele"
-      person_id: "41747"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Young Buddy"
       performer: "Harvey Evans"
       person_id: "44563"
@@ -248,13 +241,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Young Hattie"
-      performer: "Mary Jane Houdina"
-      person_id: "75904"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Stella Deems"
       performer: "Mary McCarty"
       person_id: "76080"
@@ -269,23 +255,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Singer and Dancer"
-      performer: "Michael Misita"
-      person_id: "78995"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Chet Richards"
       performer: "Peter Walker"
       person_id: "89464"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Kevin"
-      performer: "Ralph Nelson"
-      person_id: "91139"
       billing: null
       start: null
       end: null
@@ -1432,7 +1404,6 @@ No pre-Broadway engagement recorded.
 | Emily Whitman | Marcie Stringer |
 | Hattie Walker | Ethel Shutta |
 | Heidi Schiller | Justine Johnston |
-| Kevin | Ralph Nelson |
 | Kevin; Singer and Dancer | Ralph Nelson |
 | Major-Domo | Dick Latessa |
 | Max Deems | John J Martin |
@@ -1457,7 +1428,6 @@ No pre-Broadway engagement recorded.
 | Singer and Dancer | Joseph Nelson |
 | Singer and Dancer | Julie Pars |
 | Singer and Dancer | Kenneth Urmston |
-| Singer and Dancer | Michael Misita |
 | Singer and Dancer | Rita O'Connor |
 | Singer and Dancer | Roy Barry |
 | Singer and Dancer; Young Hattie | Mary Jane Houdina |
@@ -1479,11 +1449,9 @@ No pre-Broadway engagement recorded.
 | Willy Wheeler | Fredric N Kelly |
 | Young Ben | Kurt Peterson |
 | Young Buddy | Harvey Evans |
-| Young Hattie | Mary Jane Houdina |
 | Young Heidi | Victoria Mallory |
 | Young Phyllis | Virginia Sandifur |
 | Young Sally | Marti Rolph |
-| Young Vanessa | Graciela Daniele |
 
 Roles are alphabetical; the source does not preserve billing order.
 

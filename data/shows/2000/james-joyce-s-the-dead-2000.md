@@ -87,13 +87,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Rita"
-      performer: "Daisy Eagan"
-      person_id: "20457"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Cellist"
       performer: "Daniel Barrett"
       person_id: "20862"
@@ -1049,7 +1042,6 @@ No pre-Broadway engagement recorded.
 | Miss Molly Ivors | Alice Ripley |
 | Mr. Browne | Brian Davies |
 | Mrs. Malins | Paddy Croft |
-| Rita | Daisy Eagan |
 | Rita | Angela Christian |
 | Rita; Young Julia Morkan | Daisy Eagan |
 | Unnamed role | Stephen Bogardus |

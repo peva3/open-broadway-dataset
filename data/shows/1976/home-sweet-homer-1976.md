@@ -31,20 +31,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Ktesippos (suitor of Penelope)"
-      performer: "Bill Mackey"
-      person_id: "11197"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Melios (suitor of Penelope)"
-      performer: "Bill Nabel"
-      person_id: "11220"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Leokritos"
       performer: "Brian Destazio"
       person_id: "12838"
@@ -52,23 +38,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Melantho (handmaiden of Nausikaa)"
-      performer: "Cecile Santos"
-      person_id: "15654"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Hippodameia"
       performer: "Christine Uchida"
       person_id: "17982"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Eurymachus (suitor of Penelope)"
-      performer: "Daniel Brown"
-      person_id: "20872"
       billing: null
       start: null
       end: null
@@ -153,13 +125,6 @@ people:
     - character: "King Alkinoos"
       performer: "Shev Rodgers"
       person_id: "99853"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Therapina (handmaiden of Nausikaa)"
-      performer: "Suzanne Sponsler"
-      person_id: "102388"
       billing: null
       start: null
       end: null
@@ -535,17 +500,13 @@ No pre-Broadway engagement recorded.
 | Antinous | Martin Vidnovic |
 | Dektai Evdomi | PJ Mann |
 | Eurymachus | Daniel Brown |
-| Eurymachus (suitor of Penelope) | Daniel Brown |
 | Hippodameia | Christine Uchida |
 | Kerux | Darel Glaser |
 | King Alkinoos | Shev Rodgers |
 | Ktesippos | Bill Mackey |
-| Ktesippos (suitor of Penelope) | Bill Mackey |
 | Leokritos | Brian Destazio |
 | Melantho | Cecile Santos |
-| Melantho (handmaiden of Nausikaa) | Cecile Santos |
 | Melios | Bill Nabel |
-| Melios (suitor of Penelope) | Bill Nabel |
 | Nausikaa | Diana Davila |
 | Odysseus | Yul Brynner |
 | Penelope | Joan Diener |
@@ -556,7 +517,6 @@ No pre-Broadway engagement recorded.
 | Polybos | Les Freed |
 | Telemachus | Russ Thacker |
 | Therapina | Suzanne Sponsler |
-| Therapina (handmaiden of Nausikaa) | Suzanne Sponsler |
 
 Roles are alphabetical; the source does not preserve billing order.
 

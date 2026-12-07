@@ -30,44 +30,9 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Ensemble"
-      performer: "Amber Efé"
-      person_id: "4220"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Grandmaster Chad"
-      performer: "Andy Karl"
-      person_id: "4877"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Margot"
       performer: "Annaleigh Ashford"
       person_id: "5763"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Kristine"
-      performer: "April Berry"
-      person_id: "6415"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Becky Gulsvig"
-      person_id: "8982"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Beth Curry"
-      person_id: "10287"
       billing: null
       start: null
       end: null
@@ -82,13 +47,6 @@ people:
     - character: "Pilar"
       performer: "DeQuina Moore"
       person_id: "22536"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Gaelen Gilliland"
-      person_id: "37490"
       billing: null
       start: null
       end: null
@@ -114,20 +72,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble"
-      performer: "Kate Wetherhead"
-      person_id: "62139"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Kevin Pariseau"
-      person_id: "63699"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Elle Woods"
       performer: "Laura Bell Bundy"
       person_id: "64855"
@@ -149,20 +93,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Nikos"
-      performer: "Manuel Herrera"
-      person_id: "71916"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Carlos"
-      performer: "Matthew Risch\\"
-      person_id: "76761"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Professor Callahan"
       performer: "Michael Rupert"
       person_id: "79135"
@@ -177,13 +107,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Veronica"
-      performer: "Natalie Joy Johnson"
-      person_id: "83822"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble"
       performer: "Nick Kenkel"
       person_id: "84677"
@@ -194,13 +117,6 @@ people:
     - character: "Brooke Wyndam"
       performer: "Nikki Snelson"
       person_id: "84852"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Noah Weisberg"
-      person_id: "85064"
       billing: null
       start: null
       end: null
@@ -257,13 +173,6 @@ people:
     - character: "Shandi/Brooke Wyndham"
       performer: "Nikki Snelson"
       person_id: "84852"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Beth Curry"
-      person_id: "10287"
       billing: null
       start: null
       end: null
@@ -2293,7 +2202,6 @@ No pre-Broadway engagement recorded.
 | Aaron; Ensemble; Guard | Noah Weisberg |
 | Brooke Wyndam | Nikki Snelson |
 | Bruiser | Chico |
-| Carlos | Matthew Risch\ |
 | Carlos; Ensemble | Matthew Risch\ |
 | Cece; Ensemble | Michelle Kittrell |
 | Chutney; Ensemble; Kate | Kate Wetherhead |
@@ -2303,17 +2211,10 @@ No pre-Broadway engagement recorded.
 | Elle Woods | Laura Bell Bundy |
 | Emmett Forrest | Christian Borle |
 | Enid; Ensemble; Veronica | Natalie Joy Johnson |
-| Ensemble | Beth Curry |
-| Ensemble | Gaelen Gilliland |
-| Ensemble | Amber Efé |
 | Ensemble | Jason Gillman |
 | Ensemble | Jason Patrick Sands |
-| Ensemble | Kate Wetherhead |
-| Ensemble | Kevin Pariseau |
 | Ensemble | Nick Kenkel |
-| Ensemble | Noah Weisberg |
 | Ensemble | Paul Canaan |
-| Ensemble | Becky Gulsvig |
 | Ensemble | Rod Harrelson |
 | Ensemble; Gabby/Stenographer | Beth Curry |
 | Ensemble; Judge | Amber Efé |
@@ -2321,10 +2222,7 @@ No pre-Broadway engagement recorded.
 | Ensemble; Leilani | Becky Gulsvig |
 | Ensemble; Mom/Whitney | Gaelen Gilliland |
 | Ensemble; Nikos; Padamadan | Manuel Herrera |
-| Grandmaster Chad | Andy Karl |
-| Kristine | April Berry |
 | Margot | Annaleigh Ashford |
-| Nikos | Manuel Herrera |
 | Paulette | Orfeh + |
 | Performer | Tracy Jai Edwards |
 | Performer | Lindsay Nicole Chambers |
@@ -2335,12 +2233,10 @@ No pre-Broadway engagement recorded.
 | Serena | Leslie Kritzer |
 | Serena | Leslie Rodriguez Kritzer |
 | Shandi/Brooke Wyndham | Nikki Snelson |
-| Unnamed role | Beth Curry |
 | Unnamed role | Haven Burton |
 | Unnamed role | Michelle Kittrell |
 | Unnamed role | Nicolette Hart |
 | Unnamed role | Bailey Hanks |
-| Veronica | Natalie Joy Johnson |
 | Vivienne Kensington | Kate Shindle |
 | Warner Huntington III | Richard H Blake |
 

@@ -744,13 +744,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "The Arbiter"
-      performer: "Raul Esparza"
-      person_id: "91447"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "The CHESS Choir"
       performer: "Yassmin Alers"
       person_id: "112245"
@@ -758,51 +751,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "The CHESS Choir"
-      performer: "Kim Alvarez"
-      person_id: "63777"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Walter"
       performer: "Jonathan Dokuchitz"
       person_id: "59120"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "The CHESS Choir"
-      performer: "Carrie Ellen Austin"
-      person_id: "15101"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "The CHESS Choir"
-      performer: "David Barrus"
-      person_id: "21523"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "The CHESS Choir"
-      performer: "Raissa Katona+Bennett"
-      person_id: "90979"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "The CHESS Choir"
-      performer: "Kevin Bott"
-      person_id: "63597"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "The CHESS Choir"
-      performer: "Stacey Lynn Brass"
-      person_id: "100743"
       billing: null
       start: null
       end: null
@@ -822,27 +773,6 @@ people:
       end: null
       note: null
     - character: "The CHESS Choir"
-      performer: "Lanene Charters"
-      person_id: "64577"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "The CHESS Choir"
-      performer: "Tim Cross"
-      person_id: "104934"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "The CHESS Choir"
-      performer: "Stephanie D'Abruzzo"
-      person_id: "101129"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "The CHESS Choir"
       performer: "Justin Daniel"
       person_id: "61565"
       billing: null
@@ -850,22 +780,8 @@ people:
       end: null
       note: null
     - character: "The CHESS Choir"
-      performer: "Ryan Dietz"
-      person_id: "97525"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "The CHESS Choir"
       performer: "Markeisha Ensley"
       person_id: "74855"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "The CHESS Choir"
-      performer: "Mary Faber"
-      person_id: "75754"
       billing: null
       start: null
       end: null
@@ -885,43 +801,8 @@ people:
       end: null
       note: null
     - character: "The CHESS Choir"
-      performer: "Robert Fowler"
-      person_id: "94118"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "The CHESS Choir"
-      performer: "Julie Garnyé"
-      person_id: "61173"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "The CHESS Choir"
       performer: "Tanesha Gary"
       person_id: "pbp-taneshagary"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "The CHESS Choir"
-      performer: "Brian M Golub"
-      person_id: "12899"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "The CHESS Choir"
-      performer: "Susan Goodman"
-      person_id: "102096"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "The CHESS Choir"
-      performer: "Nina Hennessey"
-      person_id: "84938"
       billing: null
       start: null
       end: null
@@ -934,57 +815,8 @@ people:
       end: null
       note: null
     - character: "The CHESS Choir"
-      performer: "Cristin J Hubbard"
-      person_id: "20050"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "The CHESS Choir"
       performer: "Jessica Jackson"
       person_id: "55171"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "The CHESS Choir"
-      performer: "Gerti James"
-      person_id: "40137"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "The CHESS Choir"
-      performer: "Natalie Joy Johnson"
-      person_id: "83822"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "The CHESS Choir"
-      performer: "Damian Keenan"
-      person_id: "20574"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "The CHESS Choir"
-      performer: "Trent Armand Kendall"
-      person_id: "106116"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "The CHESS Choir"
-      performer: "Michael Klimzak"
-      person_id: "78857"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "The CHESS Choir"
-      performer: "Lynette Knapp"
-      person_id: "70398"
       billing: null
       start: null
       end: null
@@ -997,13 +829,6 @@ people:
       end: null
       note: null
     - character: "The CHESS Choir"
-      performer: "Kristoffer Lowe"
-      person_id: "64188"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "The CHESS Choir"
       performer: "David McKeown"
       person_id: "22053"
       billing: null
@@ -1011,57 +836,8 @@ people:
       end: null
       note: null
     - character: "The CHESS Choir"
-      performer: "Naomi Naughton"
-      person_id: "83678"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "The CHESS Choir"
-      performer: "Darius Nichols"
-      person_id: "21279"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "The CHESS Choir"
-      performer: "Terri O'Neill"
-      person_id: "103505"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "The CHESS Choir"
-      performer: "Amanda Ryan Paige"
-      person_id: "4199"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "The CHESS Choir"
       performer: "Max Perlman"
       person_id: "77381"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "The CHESS Choir"
-      performer: "David Petrolle"
-      person_id: "22138"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "The CHESS Choir"
-      performer: "Larry Raben"
-      person_id: "64777"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "The CHESS Choir"
-      performer: "William Ryall"
-      person_id: "111426"
       billing: null
       start: null
       end: null
@@ -1080,20 +856,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "The CHESS Choir"
-      performer: "Lawrence Street"
-      person_id: "65392"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "The CHESS Choir"
-      performer: "Shelley Thomas"
-      person_id: "99720"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble"
       performer: "Richard E. Waits"
       person_id: "pbp-richardewaits"
@@ -1104,13 +866,6 @@ people:
     - character: "The CHESS Choir"
       performer: "Nyjah Moore Westbrooks"
       person_id: "85587"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "The CHESS Choir"
-      performer: "Schele Williams"
-      person_id: "98907"
       billing: null
       start: null
       end: null
@@ -1735,58 +1490,23 @@ No pre-Broadway engagement recorded.
 | Molokov | Norm Lewis |
 | Svetlana | Sutton Foster |
 | Svetlana Sergievsky, Anatoly's wife | Sutton Foster |
-| The Arbiter | Raul Esparza |
-| The CHESS Choir | Stacey Lynn Brass |
-| The CHESS Choir | Stephanie D'Abruzzo |
 | The CHESS Choir | Stephen Alexander Horst |
-| The CHESS Choir | Susan Goodman |
-| The CHESS Choir | Terri O'Neill |
-| The CHESS Choir | Tim Cross |
-| The CHESS Choir | Trent Armand Kendall |
-| The CHESS Choir | William Ryall |
 | The CHESS Choir | Wysandria Woolsey |
 | The CHESS Choir | Yassmin Alers |
-| The CHESS Choir | Brian M Golub |
-| The CHESS Choir | Carrie Ellen Austin |
 | The CHESS Choir | Charlie Schwartz |
 | The CHESS Choir | Christopher Zelno |
-| The CHESS Choir | Cristin J Hubbard |
-| The CHESS Choir | Damian Keenan |
-| The CHESS Choir | Darius Nichols |
-| The CHESS Choir | David Barrus |
 | The CHESS Choir | David Ladd |
 | The CHESS Choir | David McKeown |
-| The CHESS Choir | David Petrolle |
 | The CHESS Choir | Ed Carlo |
-| The CHESS Choir | Gerti James |
-| The CHESS Choir | Amanda Ryan Paige |
 | The CHESS Choir | Jessica Jackson |
-| The CHESS Choir | Julie Garnyé |
 | The CHESS Choir | Justin Daniel |
-| The CHESS Choir | Kevin Bott |
-| The CHESS Choir | Kim Alvarez |
 | The CHESS Choir | Kristine Zbornik |
-| The CHESS Choir | Kristoffer Lowe |
-| The CHESS Choir | Lanene Charters |
-| The CHESS Choir | Larry Raben |
-| The CHESS Choir | Lawrence Street |
-| The CHESS Choir | Lynette Knapp |
 | The CHESS Choir | Markeisha Ensley |
-| The CHESS Choir | Mary Faber |
 | The CHESS Choir | Matt Zarley |
 | The CHESS Choir | Max Perlman |
-| The CHESS Choir | Michael Klimzak |
-| The CHESS Choir | Naomi Naughton |
-| The CHESS Choir | Natalie Joy Johnson |
 | The CHESS Choir | Barrett Foa |
-| The CHESS Choir | Nina Hennessey |
 | The CHESS Choir | Nyjah Moore Westbrooks |
 | The CHESS Choir | Phil Fabry |
-| The CHESS Choir | Raissa Katona+Bennett |
-| The CHESS Choir | Robert Fowler |
-| The CHESS Choir | Ryan Dietz |
-| The CHESS Choir | Schele Williams |
-| The CHESS Choir | Shelley Thomas |
 | The CHESS Choir | Tanesha Gary |
 | Waiter | Jonathan Dokuchitz |
 | Walter | Jonathan Dokuchitz |

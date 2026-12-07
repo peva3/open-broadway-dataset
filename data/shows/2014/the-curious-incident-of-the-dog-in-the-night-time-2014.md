@@ -37,20 +37,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble"
-      performer: "Ben Horner"
-      person_id: "9217"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "David Manis"
-      person_id: "22029"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Judy"
       performer: "Enid Graham"
       person_id: "31029"
@@ -65,13 +51,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Mrs. Alexander"
-      performer: "Helen Carey"
-      person_id: "45052"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ed"
       performer: "Ian Barford"
       person_id: "47897"
@@ -80,29 +59,8 @@ people:
       end: null
       note: null
     - character: "Ensemble"
-      performer: "Jocelyn Bioh"
-      person_id: "56161"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
       performer: "Keren Dukes"
       person_id: "63544"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Mercedes Herrero"
-      person_id: "78209"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Richard Hollis"
-      person_id: "92825"
       billing: null
       start: null
       end: null
@@ -138,13 +96,6 @@ people:
     - character: "Unnamed role"
       performer: "Tyler Lea"
       person_id: "pbp-tylerlea"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Christopher [at certain performances]"
-      performer: "Taylor Trensch"
-      person_id: "103145"
       billing: null
       start: null
       end: null
@@ -1715,22 +1666,15 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Christopher | Taylor Trensch |
 | Christopher | Alex Sharp |
-| Christopher [at certain performances] | Taylor Trensch |
 | Ed | Ian Barford |
 | Ensemble | Stephanie Roth Haberle |
 | Ensemble | Tim Wright |
 | Ensemble | Timothy Wright |
 | Ensemble | Tom Patrick Stephens |
-| Ensemble | David Manis |
-| Ensemble | Jocelyn Bioh |
 | Ensemble | Keren Dukes |
-| Ensemble | Mercedes Herrero |
-| Ensemble | Ben Horner |
-| Ensemble | Richard Hollis |
 | Ensemble | Tom Stephens |
 | Judy | Enid Graham |
 | Mr. Thompson/Policeman 1/Drunk Two/Man with Socks/London Policeman/Voice Three | Ben Horner |
-| Mrs. Alexander | Helen Carey |
 | Mrs. Alexander/Posh Woman/Voice Six | Helen Carey |
 | Mrs. Shears/Mrs. Gascoyne/Woman on Train/Shopkeeper/Voice One | Mercedes Herrero |
 | No. 37/Lady in Street/Information/Punk Girl/Voice Five | Jocelyn Bioh |

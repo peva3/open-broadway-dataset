@@ -30,20 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Barmaid"
-      performer: "Adele Rich"
-      person_id: "1034"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Herbert von Hohenbrunn"
-      performer: "Alfred Kappeler"
-      person_id: "2986"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Scandal Girls/The Ladies"
       performer: "Alice McWhorter"
       person_id: "3390"
@@ -93,13 +79,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "The Ballet Boys"
-      performer: "David Preston"
-      person_id: "22156"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Scandal Girls/The Ladies"
       performer: "Diana Rutherford"
       person_id: "23315"
@@ -117,13 +96,6 @@ people:
     - character: "The Ballet Girls/The Can-Can Girls"
       performer: "Dorothy Hardy"
       person_id: "25130"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Reporter"
-      performer: "Earl McDonald"
-      person_id: "26415"
       billing: null
       start: null
       end: null
@@ -159,20 +131,6 @@ people:
     - character: "Eight Men of Manhattan"
       performer: "Gene Greenlaw"
       person_id: "37954"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Field Marshall Count Maximilian von Hohenbrunn"
-      performer: "George Baxter"
-      person_id: "38355"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Charlotte Hiller"
-      performer: "Gladys Baxter"
-      person_id: "40719"
       billing: null
       start: null
       end: null
@@ -254,20 +212,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Franzi Corot Hiller"
-      performer: "Kitty Carlisle"
-      person_id: "63986"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Counterman"
-      performer: "Len Mence"
-      person_id: "65928"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Scandal Girls/The Ladies"
       performer: "Lila Royce"
       person_id: "67209"
@@ -310,13 +254,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Count Rudolph von Hohenbrunn"
-      performer: "Michael Bartlett"
-      person_id: "78451"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "The Ballet Boys"
       performer: "Michael Mann"
       person_id: "78934"
@@ -348,13 +285,6 @@ people:
     - character: "The Ballet Girls/The Can-Can Girls"
       performer: "Phyllis Avery"
       person_id: "90001"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Author"
-      performer: "Ralph Bunker"
-      person_id: "91022"
       billing: null
       start: null
       end: null
@@ -408,13 +338,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Leo"
-      performer: "Truman Gaige"
-      person_id: "106273"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Baron Delaunay"
       performer: "Victor Morley"
       person_id: "107212"
@@ -432,20 +355,6 @@ people:
     - character: "The Ballet Girls/The Can-Can Girls"
       performer: "Wanda Cochran"
       person_id: "109391"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Herr Difflinger"
-      performer: "Wheeler Dryden"
-      person_id: "109782"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Orderly"
-      performer: "William Newgord"
-      person_id: "111234"
       billing: null
       start: null
       end: null
@@ -736,20 +645,15 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Andre Corot | Ralph Magelssen |
-| Author | Ralph Bunker |
 | Author; Herr Beltramini | Ralph Bunker |
-| Barmaid | Adele Rich |
 | Barmaid; Miss Waring | Adele Rich |
 | Baron Delaunay | Victor Morley |
 | Baroness Delaunay | Ann Andrews |
 | Cameraman; Herbert von Hohenbrunn; Manager | Alfred Kappeler |
-| Charlotte Hiller | Gladys Baxter |
 | Charlotte Hiller; Franzi Corot Hiller; Marie Hiller | Gladys Baxter |
 | Charlotte Hiller; Franzi Corot Hiller; Marie Hiller | Kitty Carlisle |
 | Conductor; Leo | Truman Gaige |
 | Count Max von Hohenbrunn; Count Otto von Hohenbrunn; Count Rudolph von Hohenbrunn | Michael Bartlett |
-| Count Rudolph von Hohenbrunn | Michael Bartlett |
-| Counterman | Len Mence |
 | Counterman; Sebastian | Len Mence |
 | Countess von Hohenbrunn | Marguerita Sylva |
 | Dr. Cavaneau; Field Marshall Count Maximilian von Hohenbrunn; Sackville | George Baxter |
@@ -764,22 +668,15 @@ No pre-Broadway engagement recorded.
 | Eight Men of Manhattan | Lipman Dukat |
 | Eight Men of Manhattan | Roger Gerry |
 | Felix von Hohenbrunn; Reporter; Trevor | Earl McDonald |
-| Field Marshall Count Maximilian von Hohenbrunn | George Baxter |
-| Franzi Corot Hiller | Kitty Carlisle |
 | Freddie | Fred Sherman |
 | Gendarme; The Ballet Boys | David Preston |
-| Herbert von Hohenbrunn | Alfred Kappeler |
-| Herr Difflinger | Wheeler Dryden |
 | Herr Difflinger; Louis; Musical Director | Wheeler Dryden |
 | Kalliwoda | Ivy Scott |
 | Karl Brenner | Glenn Anders |
-| Leo | Truman Gaige |
 | Leopold von Hohenbrunn | Charles Arnt |
 | Lilli Castelli | Ruth MacDonald |
 | Marchesa del Campo | Marion Pierce |
-| Orderly | William Newgord |
 | Orderly; Page Boy | William Newgord |
-| Reporter | Earl McDonald |
 | Scandal Girls/The Ladies | Sylvia Liggett |
 | Scandal Girls/The Ladies | Dana Doran |
 | Scandal Girls/The Ladies | Diana Rutherford |
@@ -792,7 +689,6 @@ No pre-Broadway engagement recorded.
 | Scandal Girls/The Ladies | Lila Royce |
 | Steffi Castelli | Rosie Moran |
 | The Ballet Boys | Boris Butleroff |
-| The Ballet Boys | David Preston |
 | The Ballet Boys | Harold Taub |
 | The Ballet Boys | Michael Mann |
 | The Ballet Boys | Milton Barnett |

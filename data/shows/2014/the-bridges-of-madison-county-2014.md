@@ -100,13 +100,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble"
-      performer: "Katie Klaus"
-      person_id: "62764"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Francesca Johnson"
       performer: "Kelli O'Hara"
       person_id: "63060"
@@ -117,13 +110,6 @@ people:
     - character: "Robert"
       performer: "Kevin Kern"
       person_id: "63653"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Luke Marinkovich"
-      person_id: "70169"
       billing: null
       start: null
       end: null
@@ -145,13 +131,6 @@ people:
     - character: "Performer"
       performer: "Tim Wright"
       person_id: "105013"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Marian"
-      performer: "Whitney Bashor"
-      person_id: "109800"
       billing: null
       start: null
       end: null
@@ -1166,15 +1145,12 @@ No pre-Broadway engagement recorded.
 | Ensemble | Ephie Aardema |
 | Ensemble | Aaron Ramey |
 | Ensemble | Jennifer Allen |
-| Ensemble | Katie Klaus |
-| Ensemble | Luke Marinkovich |
 | Ensemble | Ephie Aardema Sarnak |
 | Ensemble; Paolo | Luke Marinkovich |
 | Ensemble; State Fair Singer | Katie Klaus |
 | Francesca | Kelli O'Hara |
 | Francesca Johnson | Kelli O'Hara |
 | Marge | Cass Morgan |
-| Marian | Whitney Bashor |
 | Marian/Chiara | Whitney Bashor |
 | Michael | Derek Klena |
 | Michael Johnson | Derek Klena |

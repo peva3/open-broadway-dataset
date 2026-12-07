@@ -59,20 +59,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Bottle Dancer"
-      performer: "Chris Ghelfi"
-      person_id: "17709"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Boris"
-      performer: "Craig Ramsay"
-      person_id: "19987"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Fyedka"
       performer: "David Ayers"
       person_id: "21511"
@@ -94,20 +80,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Yussel"
-      performer: "Enrique Brown"
-      person_id: "31061"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Shloime"
-      performer: "Francis Toumbakaris"
-      person_id: "35091"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Performer"
       performer: "Gina Lamparella"
       person_id: "40590"
@@ -122,44 +94,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Grandma Tzeitel"
-      performer: "Haviland Stillwell"
-      person_id: "44664"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Bottle Dancer"
-      performer: "Jeff Lewis"
-      person_id: "54196"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Motel"
       performer: "John Cariani"
       person_id: "57077"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Sasha"
-      performer: "Jonathan Sharp"
-      person_id: "59196"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Rivka"
-      performer: "Joy Hermalyn"
-      person_id: "60449"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Vladimir"
-      performer: "Keith Kühl"
-      person_id: "62993"
       billing: null
       start: null
       end: null
@@ -237,13 +174,6 @@ people:
     - character: "Mordcha"
       performer: "\"ii\" Philip Hoffman"
       person_id: "89747"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Bottle Dancer"
-      performer: "Randy Bobish"
-      person_id: "91352"
       billing: null
       start: null
       end: null
@@ -2455,12 +2385,8 @@ No pre-Broadway engagement recorded.
 | Anya | Melissa Bohon |
 | Avram | Mark Lotito |
 | Bielke | Molly Ephraim |
-| Boris | Craig Ramsay |
 | Boris | Shane Braddock |
 | Boris; Russian Dancer | Craig Ramsay |
-| Bottle Dancer | Chris Ghelfi |
-| Bottle Dancer | Jeff Lewis |
-| Bottle Dancer | Randy Bobish |
 | Bottle Dancer; Label | Jeff Lewis |
 | Bottle Dancer; Mendel | Chris Ghelfi |
 | Bottle Dancer; Shloime | Francis Toumbakaris |
@@ -2475,7 +2401,6 @@ No pre-Broadway engagement recorded.
 | Fruma Sarah; Rivka | Joy Hermalyn |
 | Fyedka | David Ayers |
 | Golde | Randy Graff |
-| Grandma Tzeitel | Haviland Stillwell |
 | Grandma Tzeitel; Surcha | Haviland Stillwell |
 | Hodel | Laura Michelle Kelly |
 | Lazar Wolf | David Wohl |
@@ -2489,13 +2414,10 @@ No pre-Broadway engagement recorded.
 | Performer | Gustavo Wons |
 | Performer | Roger Rosen |
 | Rabbi | Yusef Bulos |
-| Rivka | Joy Hermalyn |
 | Russian Dancer; Sasha | Jonathan Sharp |
 | Russian Dancer; Vladek | Ward Billeisen |
 | Russian Dancer; Vladimir | Keith Kühl |
-| Sasha | Jonathan Sharp |
 | Shandel | Barbara Tirrell |
-| Shloime | Francis Toumbakaris |
 | Shprintze | Lea Michele |
 | Tevye | Alfred Molina |
 | The Fiddler | Antoine Silverman |
@@ -2519,10 +2441,8 @@ No pre-Broadway engagement recorded.
 | Unnamed role | Hannah DelMonte |
 | Unnamed role | Michael Therriault |
 | Vladek | Stephen Ward Billeisen |
-| Vladimir | Keith Kühl |
 | Yakov | David Rossmer |
 | Yente | Nancy Opel |
-| Yussel | Enrique Brown |
 
 Roles are alphabetical; the source does not preserve billing order.
 

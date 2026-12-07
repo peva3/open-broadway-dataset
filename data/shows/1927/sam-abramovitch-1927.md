@@ -51,13 +51,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Secretary"
-      performer: "Charles Adams"
-      person_id: "15880"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Eli Frankel"
       performer: "Charles MacLean Savage"
       person_id: "16676"
@@ -79,20 +72,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Sloog"
-      performer: "Edward Chodorov"
-      person_id: "27765"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "First Broker"
-      performer: "Ernest Howard"
-      person_id: "31517"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Commissioner"
       performer: "Fred J Fairbanks"
       person_id: "36468"
@@ -107,20 +86,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Inspector"
-      performer: "Gerald Cornell"
-      person_id: "39859"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Second Jewish Immigrant"
-      performer: "Harry Barker"
-      person_id: "43746"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "First Excluded Man"
       performer: "John Davis"
       person_id: "57236"
@@ -131,13 +96,6 @@ people:
     - character: "Esther"
       performer: "Julia Cohn"
       person_id: "60929"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Housekeeper"
-      performer: "Kate Morgan"
-      person_id: "62092"
       billing: null
       start: null
       end: null
@@ -177,23 +135,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Fradil"
-      performer: "Mark Adams"
-      person_id: "74554"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Sara Abramovitch"
       performer: "Mary Fowler"
       person_id: "75776"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Rebecca"
-      performer: "Maud Brooks"
-      person_id: "76851"
       billing: null
       start: null
       end: null
@@ -205,23 +149,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Beryl Aaron"
-      performer: "Richard Abbott"
-      person_id: "92457"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "A Friend of Sam's"
       performer: "Richard Freeman"
       person_id: "92734"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Zmira"
-      performer: "Ruth Chorpenning"
-      person_id: "97099"
       billing: null
       start: null
       end: null
@@ -236,13 +166,6 @@ people:
     - character: "Landlord"
       performer: "Will Marsh"
       person_id: "110007"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dixon"
-      performer: "William Frederic"
-      person_id: "110638"
       billing: null
       start: null
       end: null
@@ -456,39 +379,28 @@ No pre-Broadway engagement recorded.
 | An Orphan Boy | Charles Walters |
 | Aunt Miriam; Zmira | Ruth Chorpenning |
 | Ber Zussman; Sloog; An Italian Immigrant | Edward Chodorov |
-| Beryl Aaron | Richard Abbott |
 | Beryl Aaron; Lazarus | Richard Abbott |
 | Commissioner | Fred J Fairbanks |
 | Deported Man; Secretary | Charles Adams |
-| Dixon | William Frederic |
 | Dixon; First Policeman | William Frederic |
 | Eli Frankel | Charles MacLean Savage |
 | Esther | Julia Cohn |
-| First Broker | Ernest Howard |
 | First Broker; Second Excluded Man | Ernest Howard |
 | First Clerk; Inspector | Gerald Cornell |
 | First Excluded Man | John Davis |
 | First Excluded Man; Second Broker | John Davis |
-| Fradil | Mark Adams |
 | Fradil; A Jewish Immigrant | Mark Adams |
-| Housekeeper | Kate Morgan |
-| Inspector | Gerald Cornell |
 | Landlord | Will Marsh |
 | Matron | Marie Offerman |
 | Moses Rosenfeld | Arthur Hohl |
 | Professor Ranke | Ainsworth Arnold |
-| Rebecca | Maud Brooks |
 | Rebecca; Maid | Maud Brooks |
 | Ruth | Adele Ronson |
 | Sam Abramovitch | Pedro De Cordoba |
 | Sara Abramovitch | Mary Fowler |
 | Second Clerk | Kirk Ames |
-| Second Jewish Immigrant | Harry Barker |
-| Secretary | Charles Adams |
-| Sloog | Edward Chodorov |
 | Well Dressed Woman | Edna Washburn |
 | Wolf Joseph | Lee Kohlmar |
-| Zmira | Ruth Chorpenning |
 
 Roles are alphabetical; the source does not preserve billing order.
 

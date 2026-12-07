@@ -44,13 +44,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Russian Commissar"
-      performer: "Ellen Parker"
-      person_id: "29989"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Dorothy Thompson"
       performer: "Jacqueline Coslow"
       person_id: "50939"
@@ -58,23 +51,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Josef"
-      performer: "Jean Pierre Stewart"
-      person_id: "53846"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Dorothy Thompson"
       performer: "Lois Nettleton"
       person_id: "68366"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Hotel Manager"
-      performer: "William Newman"
-      person_id: "111236"
       billing: null
       start: null
       end: null
@@ -374,9 +353,6 @@ No pre-Broadway engagement recorded.
 | Dancer; German Guest; German Pilot; Josef; Russian Commissar; S.S. Man | Jean Pierre Stewart |
 | Dorothy Thompson | Jacqueline Coslow |
 | Dorothy Thompson | Lois Nettleton |
-| Hotel Manager | William Newman |
-| Josef | Jean Pierre Stewart |
-| Russian Commissar | Ellen Parker |
 | Sinclair 'Hal' Lewis | Bruce Dern |
 
 Roles are alphabetical; the source does not preserve billing order.

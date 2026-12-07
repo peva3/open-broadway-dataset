@@ -142,20 +142,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Another Boy"
-      performer: "Bob White"
-      person_id: "12178"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "A Boy"
-      performer: "Bobby Barron"
-      person_id: "12243"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Judge Hewitt"
       performer: "Bradford Hunt"
       person_id: "12600"
@@ -173,20 +159,6 @@ people:
     - character: "Ensemble"
       performer: "Bud Davis"
       person_id: "13374"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Young Alex Hewitt"
-      performer: "Buddy Buehler"
-      person_id: "13407"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Young Karl Gunther"
-      performer: "Buddy Irving"
-      person_id: "13426"
       billing: null
       start: null
       end: null
@@ -264,13 +236,6 @@ people:
     - character: "Ensemble"
       performer: "Claire Greenwood"
       person_id: "18350"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Mary Hewitt, Age 10"
-      performer: "Claire Howard"
-      person_id: "18361"
       billing: null
       start: null
       end: null
@@ -450,13 +415,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Julia Hewitt, Age 11"
-      performer: "Elinor Pittis"
-      person_id: "29354"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble"
       performer: "Elliott Stranger"
       person_id: "30090"
@@ -586,13 +544,6 @@ people:
     - character: "Tennis Girl"
       performer: "Gerry Carr"
       person_id: "40103"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Gilbert Fates"
-      person_id: "40472"
       billing: null
       start: null
       end: null
@@ -751,13 +702,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Child"
-      performer: "Janet Regan"
-      person_id: "52934"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble"
       performer: "Janice Winter"
       person_id: "53009"
@@ -801,13 +745,6 @@ people:
       end: null
       note: null
     - character: "Ensemble"
-      performer: "Jerome Thor"
-      person_id: "54856"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
       performer: "Jerry Sylvon"
       person_id: "55036"
       billing: null
@@ -831,13 +768,6 @@ people:
     - character: "Ensemble"
       performer: "John Kerr"
       person_id: "57881"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Antonio Coletti"
-      performer: "John Long"
-      person_id: "57999"
       billing: null
       start: null
       end: null
@@ -1171,13 +1101,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Young Lisa Gunther"
-      performer: "Norma Clerc"
-      person_id: "85276"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble"
       performer: "Norma Green"
       person_id: "85296"
@@ -1244,13 +1167,6 @@ people:
     - character: "A Political Speaker"
       performer: "Richard Lloyd"
       person_id: "92926"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Young Alex Hewitt"
-      performer: "Robert Cushman"
-      person_id: "93947"
       billing: null
       start: null
       end: null
@@ -1374,13 +1290,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Young Karl Gunther"
-      performer: "Teddy Casey"
-      person_id: "103332"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble"
       performer: "Thomas Speidel"
       person_id: "104761"
@@ -1391,13 +1300,6 @@ people:
     - character: "Ensemble"
       performer: "Tom Curley"
       person_id: "105342"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Child"
-      performer: "Tommy Lewis"
-      person_id: "105745"
       billing: null
       start: null
       end: null
@@ -1416,13 +1318,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Young Lisa Gunther"
-      performer: "Virginia Lodge"
-      person_id: "107939"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Child"
       performer: "Vivian Baule"
       person_id: "108121"
@@ -1433,13 +1328,6 @@ people:
     - character: "A Minister"
       performer: "Walter Beck"
       person_id: "108930"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Tommy"
-      performer: "Walter Kelly"
-      person_id: "109147"
       billing: null
       start: null
       end: null
@@ -1479,156 +1367,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Martin Gunther; Martin Gunther"
-      performer: "Fredric March"
-      person_id: "37122"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Irma Gunther; Irma Gunther"
-      performer: "Florence Eldridge"
-      person_id: "34019"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ed Lorenz; Ed Lorenz"
-      performer: "Jack Arnold"
-      person_id: "50052"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Karl, Age 21; Karl, Age 21"
-      performer: "Whitner Bissell"
-      person_id: "109799"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Mrs. Squires; Mrs. Squires"
-      performer: "Mary Brandon"
-      person_id: "75621"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Mrs. Brockton; Mrs. Brockton"
-      performer: "Eileen Burns"
-      person_id: "28727"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Mayor McEvoy; Mayor McEvoy"
-      performer: "Hugh Cameron"
-      person_id: "47644"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Tommy Nelson; Tommy Nelson"
-      performer: "Alex Courtney"
-      person_id: "2471"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Mary, Age 20; Mary, Age 20"
-      performer: "Gretchen Davidson"
-      person_id: "42065"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ruth; Ruth"
-      performer: "Marian Edwards"
-      person_id: "73198"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Clara Heinrich; Clara Heinrich"
-      performer: "Elsa Ersi"
-      person_id: "30231"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Anna; Anna"
-      performer: "Janet Fox"
-      person_id: "52859"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dr. Squires; Dr. Squires"
-      performer: "Sydney Grant"
-      person_id: "102539"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "John Williams; John Williams"
-      performer: "George Herndon"
-      person_id: "38889"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Alex Hewitt; Alex Hewitt"
-      performer: "Alan Hewitt"
-      person_id: "1839"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Judge Hewitt; Judge Hewitt"
-      performer: "Bradford Hunt"
-      person_id: "12600"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Jeff; Jeff"
-      performer: "Allen Kearns"
-      person_id: "3778"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Lisa Gunther; Lisa Gunther"
-      performer: "Adrienne Marden"
-      person_id: "1235"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Samuel Brockton; Samuel Brockton"
-      performer: "McKay Morris"
-      person_id: "77917"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Dr. MacFarlane; Dr. MacFarlane"
       performer: "LeRoi Operti"
       person_id: "65446"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Helen; Helen"
-      performer: "Dora Sayers"
-      person_id: "24550"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Mrs. Hewitt; Mrs. Hewitt"
-      performer: "Jeanne Shelby"
-      person_id: "54031"
       billing: null
       start: null
       end: null
@@ -1640,41 +1381,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Mrs. White; Mrs. White"
-      performer: "Grace Valentine"
-      person_id: "41712"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Mrs. Kennedy; Mrs. Kennedy"
-      performer: "Jeanne Wardley"
-      person_id: "54052"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Karl Gunther; Karl Gunther"
-      performer: "David Wayne"
-      person_id: "22407"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Otto Heinrich; Otto Heinrich"
-      performer: "Maurice Wells"
-      person_id: "77249"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Winifred Baxter; Winifred Baxter"
-      performer: "Ruth Weston"
-      person_id: "97481"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "A Boy; A Boy; Child"
       performer: "Bobby Barron"
       person_id: "12243"
@@ -1682,23 +1388,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "A Minister; A Minister"
-      performer: "Walter Beck"
-      person_id: "108930"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Young Alex Hewitt; Child; Young Alex Hewitt"
       performer: "Buddy Buehler"
       person_id: "13407"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Tennis Girl; Tennis Girl"
-      performer: "Gerry Carr"
-      person_id: "40103"
       billing: null
       start: null
       end: null
@@ -1731,30 +1423,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Tennis Girl; Tennis Girl"
-      performer: "Katherine Duncan"
-      person_id: "62241"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Another Young Man; Another Young Man"
-      performer: "Edward Elliott"
-      person_id: "27843"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Performer; Ensemble"
       performer: "Gilbert Fates"
       person_id: "40472"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Factory Worker; Factory Worker"
-      performer: "Brant Gorman"
-      person_id: "12690"
       billing: null
       start: null
       end: null
@@ -1794,13 +1465,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "A Political Speaker; A Political Speaker"
-      performer: "Richard Lloyd"
-      person_id: "92926"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Child; Young Lisa Gunther; Young Lisa Gunther"
       performer: "Virginia Lodge"
       person_id: "107939"
@@ -1815,13 +1479,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "The Chairman; The Chairman"
-      performer: "John Lorenz"
-      person_id: "58001"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Immigration Official; Immigration Official"
       performer: "James Macdonald"
       person_id: "51852"
@@ -1832,27 +1489,6 @@ people:
     - character: "Ensemble"
       performer: "Remi Martell"
       person_id: "92103"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Another Political Speaker; Another Political Speaker"
-      performer: "James Moore"
-      person_id: "51931"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Tennis Girl; Tennis Girl"
-      performer: "Mona Moray"
-      person_id: "81615"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "A School Teacher; A School Teacher"
-      performer: "Mary Murray"
-      person_id: "76137"
       billing: null
       start: null
       end: null
@@ -1874,27 +1510,6 @@ people:
     - character: "Child; Young Lisa Gunther; Young Lisa Gunther"
       performer: "Janet Regan"
       person_id: "52934"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "A Political Speaker; A Political Speaker"
-      performer: "Robert Rhodes"
-      person_id: "94728"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Factory Worker; Factory Worker"
-      performer: "James Russo"
-      person_id: "52109"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Mandolin Player; Mandolin Player"
-      performer: "Stephen Sandes"
-      person_id: "101394"
       billing: null
       start: null
       end: null
@@ -1923,13 +1538,6 @@ people:
     - character: "Another Boy; Another Boy; Child"
       performer: "Bob White"
       person_id: "12178"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Julia, Age 21; Julia, Age 21"
-      performer: "Barbara Wooddell"
-      person_id: "8427"
       billing: null
       start: null
       end: null
@@ -2205,30 +1813,18 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| A Boy | Bobby Barron |
 | A Boy; A Boy; Child | Bobby Barron |
 | A Minister | Walter Beck |
-| A Minister; A Minister | Walter Beck |
 | A Political Speaker | Richard Lloyd |
 | A Political Speaker | Robert Rhodes |
-| A Political Speaker; A Political Speaker | Richard Lloyd |
-| A Political Speaker; A Political Speaker | Robert Rhodes |
 | A School Teacher | Mary Murray |
-| A School Teacher; A School Teacher | Mary Murray |
 | Alex Hewitt | Alan Hewitt |
-| Alex Hewitt; Alex Hewitt | Alan Hewitt |
 | Anna | Janet Fox |
-| Anna; Anna | Janet Fox |
-| Another Boy | Bob White |
 | Another Boy; Another Boy; Child | Bob White |
 | Another Political Speaker | James Moore |
-| Another Political Speaker; Another Political Speaker | James Moore |
 | Another Young Man | Edward Elliott |
-| Another Young Man; Another Young Man | Edward Elliott |
-| Antonio Coletti | John Long |
 | Antonio Coletti; Antonio Coletti; Child | John Long |
 | Bobby; Bobby; Child | Tommy Lewis |
-| Child | Tommy Lewis |
 | Child | Vivian Baule |
 | Child | William Welch |
 | Child | Bob Gewald |
@@ -2243,7 +1839,6 @@ No pre-Broadway engagement recorded.
 | Child | George Ward |
 | Child | Gloria Carey |
 | Child | James Roland |
-| Child | Janet Regan |
 | Child | Ken Leroy |
 | Child | Kenneth Casey |
 | Child | Kenneth Le Roy |
@@ -2263,13 +1858,10 @@ No pre-Broadway engagement recorded.
 | Child; Young Lisa Gunther; Young Lisa Gunther | Janet Regan |
 | Child; Young Lisa Gunther; Young Lisa Gunther | Norma Clerc |
 | Clara Heinrich | Elsa Ersi |
-| Clara Heinrich; Clara Heinrich | Elsa Ersi |
 | Dr. MacFarlane | Le Roi Operti |
 | Dr. MacFarlane; Dr. MacFarlane | LeRoi Operti |
 | Dr. Squires | Sydney Grant |
-| Dr. Squires; Dr. Squires | Sydney Grant |
 | Ed Lorenz | Jack Arnold |
-| Ed Lorenz; Ed Lorenz | Jack Arnold |
 | Ensemble | Suzanne Ashbrook |
 | Ensemble | Sylvia Roseman |
 | Ensemble | Thomas Speidel |
@@ -2322,7 +1914,6 @@ No pre-Broadway engagement recorded.
 | Ensemble | Gene Yell |
 | Ensemble | George Cotton |
 | Ensemble | George Repp |
-| Ensemble | Gilbert Fates |
 | Ensemble | Gilbert Haggerty |
 | Ensemble | Gloria Pierre |
 | Ensemble | Gordon Merrick |
@@ -2340,7 +1931,6 @@ No pre-Broadway engagement recorded.
 | Ensemble | Jean Martel |
 | Ensemble | Jean Porter |
 | Ensemble | Jeannie Belle Perry |
-| Ensemble | Jerome Thor |
 | Ensemble | Jerry Sylvon |
 | Ensemble | Joan Vitez |
 | Ensemble | Joe Bush |
@@ -2405,79 +1995,41 @@ No pre-Broadway engagement recorded.
 | Factory Worker | Brant Gorman |
 | Factory Worker | Edward Fisher |
 | Factory Worker | James Russo |
-| Factory Worker; Factory Worker | Brant Gorman |
-| Factory Worker; Factory Worker | James Russo |
 | Helen | Dora Sayers |
-| Helen; Helen | Dora Sayers |
 | Henry Courtney | Ward Tallman |
 | Henry Courtney | Ward Tallmon |
 | Immigration Official | "ii" James Macdonald |
 | Immigration Official; Immigration Official | James Macdonald |
 | Irma Gunther | Florence Eldridge |
-| Irma Gunther; Irma Gunther | Florence Eldridge |
 | Jeff | Allen Kearns |
-| Jeff; Jeff | Allen Kearns |
 | John Williams | George Herndon |
-| John Williams; John Williams | George Herndon |
 | Judge Hewitt | Bradford Hunt |
-| Judge Hewitt; Judge Hewitt | Bradford Hunt |
-| Julia Hewitt, Age 11 | Elinor Pittis |
 | Julia, Age 21 | Barbara Wooddell |
-| Julia, Age 21; Julia, Age 21 | Barbara Wooddell |
 | Karl Gunther | David Wayne |
 | Karl Gunther, Age 9 | Dick Van Patten |
-| Karl Gunther; Karl Gunther | David Wayne |
 | Karl, Age 21 | Whitner Bissell |
-| Karl, Age 21; Karl, Age 21 | Whitner Bissell |
 | Lisa Gunther | Adrienne Marden |
-| Lisa Gunther; Lisa Gunther | Adrienne Marden |
 | Mandolin Player | Stephen Sandes |
-| Mandolin Player; Mandolin Player | Stephen Sandes |
 | Martin Gunther | Fredric March |
-| Martin Gunther; Martin Gunther | Fredric March |
-| Mary Hewitt, Age 10 | Claire Howard |
 | Mary, Age 20 | Gretchen Davidson |
-| Mary, Age 20; Mary, Age 20 | Gretchen Davidson |
 | Mayor McEvoy | Hugh Cameron |
-| Mayor McEvoy; Mayor McEvoy | Hugh Cameron |
 | Mrs. Brockton | Eileen Burns |
-| Mrs. Brockton; Mrs. Brockton | Eileen Burns |
 | Mrs. Hewitt | Jeanne Shelby |
-| Mrs. Hewitt; Mrs. Hewitt | Jeanne Shelby |
 | Mrs. Kennedy | Jeanne Wardley |
-| Mrs. Kennedy; Mrs. Kennedy | Jeanne Wardley |
 | Mrs. Squires | Mary Brandon |
-| Mrs. Squires; Mrs. Squires | Mary Brandon |
 | Mrs. White | Grace Valentine |
-| Mrs. White; Mrs. White | Grace Valentine |
 | Otto Heinrich | Maurice Wells |
-| Otto Heinrich; Otto Heinrich | Maurice Wells |
 | Performer; Ensemble | Gilbert Fates |
 | Ruth | Marian Edwards |
-| Ruth; Ruth | Marian Edwards |
 | Samuel Brockton | McKay Morris |
-| Samuel Brockton; Samuel Brockton | McKay Morris |
 | Tennis Girl | Gerry Carr |
 | Tennis Girl | Katherine Duncan |
 | Tennis Girl | Mona Moray |
 | Tennis Girl | Ruth Strome |
-| Tennis Girl; Tennis Girl | Gerry Carr |
-| Tennis Girl; Tennis Girl | Katherine Duncan |
-| Tennis Girl; Tennis Girl | Mona Moray |
 | The Chairman | John Lorenz |
-| The Chairman; The Chairman | John Lorenz |
-| Tommy | Walter Kelly |
 | Tommy Nelson | Alex Courtney |
-| Tommy Nelson; Tommy Nelson | Alex Courtney |
 | Winifred Baxter | Ruth Weston |
-| Winifred Baxter; Winifred Baxter | Ruth Weston |
-| Young Alex Hewitt | Buddy Buehler |
-| Young Alex Hewitt | Robert Cushman |
 | Young Alex Hewitt; Child; Young Alex Hewitt | Buddy Buehler |
-| Young Karl Gunther | Teddy Casey |
-| Young Karl Gunther | Buddy Irving |
-| Young Lisa Gunther | Virginia Lodge |
-| Young Lisa Gunther | Norma Clerc |
 
 Roles are alphabetical; the source does not preserve billing order.
 

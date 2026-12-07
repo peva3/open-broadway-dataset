@@ -157,13 +157,6 @@ people:
       end: null
       note: null
     - character: "Unnamed role"
-      performer: "Walter Craig"
-      person_id: "108995"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
       performer: "Guthrie McClintic"
       person_id: "42299"
       billing: null
@@ -358,7 +351,6 @@ No pre-Broadway engagement recorded.
 | Rode | Tom McDermott |
 | Soldier | Walter Craig |
 | Solyony | McKay Morris |
-| Unnamed role | Walter Craig |
 | Unnamed role | Guthrie McClintic |
 | Vershinin | Dennis King |
 

@@ -109,13 +109,6 @@ people:
       end: null
       note: null
     - character: "Ensemble/Other Roles"
-      performer: "Christine Pedi"
-      person_id: "17963"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
       performer: "Damian Keenan"
       person_id: "20574"
       billing: null
@@ -132,13 +125,6 @@ people:
     - character: "Ensemble"
       performer: "Debra Denys Smith"
       person_id: "22727"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Keeney Girl"
-      performer: "Deidre Goodwin"
-      person_id: "22795"
       billing: null
       start: null
       end: null
@@ -200,13 +186,6 @@ people:
       end: null
       note: null
     - character: "Ensemble/Other Roles"
-      performer: "Jenny Sandler"
-      person_id: "54672"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
       performer: "Jermaine R Rembert"
       person_id: "54771"
       billing: null
@@ -216,13 +195,6 @@ people:
     - character: "Ensemble/Other Roles"
       performer: "Jessica Perizzo"
       person_id: "55194"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "John"
-      performer: "John Bolton"
-      person_id: "56925"
       billing: null
       start: null
       end: null
@@ -286,13 +258,6 @@ people:
     - character: "Fanny Brice"
       performer: "LaChanze"
       person_id: "64465"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Keeney Girl"
-      performer: "Laurie Gamache"
-      person_id: "65186"
       billing: null
       start: null
       end: null
@@ -374,13 +339,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Paul Castree"
-      person_id: "87505"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Nick Arnstein"
       performer: "Peter Gallagher"
       person_id: "89164"
@@ -402,13 +360,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Richard Kind"
-      person_id: "92878"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Fanny Brice"
       performer: "Ricki Lake"
       person_id: "93373"
@@ -419,20 +370,6 @@ people:
     - character: "Ensemble"
       performer: "Robert Fowler"
       person_id: "94118"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Robin Byrd"
-      person_id: "95122"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Rusty Reynolds"
-      person_id: "97020"
       billing: null
       start: null
       end: null
@@ -1230,23 +1167,17 @@ No pre-Broadway engagement recorded.
 | Ensemble/Other Roles | Bill Burns |
 | Ensemble/Other Roles | Adrienne Lennox |
 | Ensemble/Other Roles | Brad Musgrove |
-| Ensemble/Other Roles | Christine Pedi |
 | Ensemble/Other Roles | Alan Souza |
 | Ensemble/Other Roles | Damian Keenan |
 | Ensemble/Other Roles | Farah Alvin |
 | Ensemble/Other Roles | Gay Willis |
 | Ensemble/Other Roles | Jamie Harris |
-| Ensemble/Other Roles | Jenny Sandler |
 | Ensemble/Other Roles | Jermaine R Rembert |
 | Ensemble/Other Roles | Jessica Perizzo |
 | Ensemble/Other Roles | Kate Chapman |
 | Ensemble/Other Roles | Mary Ann Hu |
-| Ensemble/Other Roles | Paul Castree |
 | Ensemble/Other Roles | Peter Gregus |
 | Ensemble/Other Roles | Ric Ryder |
-| Ensemble/Other Roles | Richard Kind |
-| Ensemble/Other Roles | Robin Byrd |
-| Ensemble/Other Roles | Rusty Reynolds |
 | Fanny Brice | Spencer Kayden |
 | Fanny Brice | Sutton Foster |
 | Fanny Brice | Whoopi Goldberg |
@@ -1266,9 +1197,6 @@ No pre-Broadway engagement recorded.
 | Florenz Ziegfeld | Len Cariou |
 | Florenz Ziegfeld Jr. | Len Cariou |
 | Introduction | Liz Smith |
-| John | John Bolton |
-| Keeney Girl | Deidre Goodwin |
-| Keeney Girl | Laurie Gamache |
 | Keeney Girl | Michelle Potterf |
 | Keeney Girl | Sara Lepere |
 | Keeney Girl; Maude | Deidre Goodwin |

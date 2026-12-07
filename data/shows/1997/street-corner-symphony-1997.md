@@ -44,13 +44,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "The Narrator"
-      performer: "Carol Dennis"
-      person_id: "14706"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Sukki"
       performer: "Catherine Morin"
       person_id: "15427"
@@ -607,7 +600,6 @@ No pre-Broadway engagement recorded.
 | Sukki | CJay Hardy |
 | Sukki | Catherine Morin |
 | Susan | Stacy Francis |
-| The Narrator | Carol Dennis |
 
 Roles are alphabetical; the source does not preserve billing order.
 

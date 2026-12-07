@@ -58,13 +58,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Laura Remsen"
-      performer: "Francesca Bruning"
-      person_id: "34895"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Charles Langdon"
       performer: "Houston Richards"
       person_id: "47340"
@@ -297,7 +290,6 @@ No pre-Broadway engagement recorded.
 | Dr. Mansfield | Edgar Stehli |
 | Harriett Langdon | Ellen Lowe |
 | John Crooks | Karl Swenson |
-| Laura Remsen | Francesca Bruning |
 | Laura Remsen; Vivienne Remsen | Francesca Bruning |
 | Leslie Stokes | Albert Dekker |
 | Leslie Stokes | Albert Van Dekker |

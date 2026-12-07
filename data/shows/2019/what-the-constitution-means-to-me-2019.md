@@ -38,13 +38,6 @@ people:
       end: null
       note: null
     - character: "Performer"
-      performer: "Heidi Schreck"
-      person_id: "44935"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
       performer: "Mike Iveson"
       person_id: "79603"
       billing: null
@@ -680,7 +673,6 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Heidi | Heidi Schreck |
 | Performer | Thursday Williams |
-| Performer | Heidi Schreck |
 | Performer | Mike Iveson |
 | Performer | Ben Beckley |
 | Performer | Rosdely Ciprian |

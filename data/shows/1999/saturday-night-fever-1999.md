@@ -121,13 +121,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Becker"
-      performer: "David Coburn"
-      person_id: "21624"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Performer"
       performer: "David Eggers"
       person_id: "21695"
@@ -359,20 +352,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Flo Manero"
-      performer: "Suzanne Costallos"
-      person_id: "102327"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Sean Palmer"
-      person_id: "99164"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Unnamed role"
       performer: "Andy Karl"
       person_id: "4877"
@@ -502,13 +481,6 @@ people:
     - character: "Becker; Jay Langhart"
       performer: "David Coburn"
       person_id: "21624"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Linda Manero; Patti"
-      performer: "Aliane Baquerot"
-      person_id: "3115"
       billing: null
       start: null
       end: null
@@ -1879,7 +1851,6 @@ No pre-Broadway engagement recorded.
 | Ann Marie | Marcia Urani |
 | Annette | Orfeh + |
 | Antonio | Drisco Fernandez |
-| Becker | David Coburn |
 | Becker; Jay Langhart | David Coburn |
 | Bobby C | Paul Castree |
 | Broadway debut Vocals | Solomon |
@@ -1891,7 +1862,6 @@ No pre-Broadway engagement recorded.
 | Donna | Shannon Beach |
 | Doreen | Angela Pupello |
 | Double J | Andy Blankenbuehler |
-| Flo Manero | Suzanne Costallos |
 | Flo Manero; Lucille | Suzanne Costallos |
 | Frank Junior | Jerry Tellier |
 | Frank Manero | Casey Nicholaw |
@@ -1902,7 +1872,6 @@ No pre-Broadway engagement recorded.
 | Joey | Sean Palmer |
 | Kenny | Kristoffer Cusick |
 | Linda Manero / Patti | Aliane Baquerot |
-| Linda Manero; Patti | Aliane Baquerot |
 | Lola | Jennifer Newman |
 | Lola | Jennifer Harrison Newman |
 | Lorelle | Stacey Martin |
@@ -1933,7 +1902,6 @@ No pre-Broadway engagement recorded.
 | Unnamed role | Matt Wall |
 | Unnamed role | Michael Paternostro |
 | Unnamed role | Richie Mastascusa |
-| Unnamed role | Sean Palmer |
 | Unnamed role | Dove Dellos |
 | Unnamed role | Rebecca Kupka |
 | Unnamed role | Ryan Ashley |

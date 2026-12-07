@@ -107,13 +107,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Another Cop"
-      performer: "John Farrell"
-      person_id: "57434"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Kitty Duval"
       performer: "Julie Haydon"
       person_id: "61185"
@@ -145,13 +138,6 @@ people:
     - character: "Lorene"
       performer: "Nene Vibber"
       person_id: "84414"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "A Cop"
-      performer: "Randolph Wade"
-      person_id: "91342"
       billing: null
       start: null
       end: null
@@ -257,13 +243,6 @@ people:
     - character: "Unnamed role"
       performer: "Fredric N Kelly"
       person_id: "37124"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Ross Bagdasarian"
-      person_id: "96382"
       billing: null
       start: null
       end: null
@@ -463,9 +442,7 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| A Cop | Randolph Wade |
 | A Cop; Sailor | Randolph Wade |
-| Another Cop | John Farrell |
 | Another Cop; Drunkard | John Farrell |
 | Arab | Houseley Stevens |
 | Blick | Grover Burgess |
@@ -495,7 +472,6 @@ No pre-Broadway engagement recorded.
 | Unnamed role | Ann Brody |
 | Unnamed role | Leo Chalzel |
 | Unnamed role | Arthur Hunnicutt |
-| Unnamed role | Ross Bagdasarian |
 | Unnamed role | Marylin Monk |
 | Wesley | Reginald Beane |
 | Willie | Will Lee |

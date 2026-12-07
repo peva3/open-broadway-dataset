@@ -30,20 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Ensemble"
-      performer: "Alan Penn"
-      person_id: "1906"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Servant to the Duke of York"
-      performer: "Aubrey Morris"
-      person_id: "7572"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Lord Ross"
       performer: "Bryan Pringle"
       person_id: "13310"
@@ -79,20 +65,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Green"
-      performer: "Derek New"
-      person_id: "23127"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Donald Homer"
-      person_id: "24274"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Lord Willoughby"
       performer: "Edward Harvey"
       person_id: "27957"
@@ -114,23 +86,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Keeper of the Prison"
-      performer: "Graeme Campbell"
-      person_id: "41757"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Thomas Mowbray"
       performer: "Jack Gwillim"
       person_id: "50292"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "James Villiers"
-      person_id: "52247"
       billing: null
       start: null
       end: null
@@ -149,13 +107,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Gardener"
-      performer: "Job Stewart"
-      person_id: "56156"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Henry Percy"
       performer: "John Greenwood"
       person_id: "57586"
@@ -170,23 +121,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble"
-      performer: "John Woodvine"
-      person_id: "58860"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Lady attending on the Queen"
       performer: "Juliet Cooke"
       person_id: "61272"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Keith Taylor"
-      person_id: "63028"
       billing: null
       start: null
       end: null
@@ -226,13 +163,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble"
-      performer: "Peter Needham"
-      person_id: "89351"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Duke of York"
       performer: "Richard Wordsworth"
       person_id: "93272"
@@ -250,13 +180,6 @@ people:
     - character: "Lady attending on the Queen"
       performer: "Sally Home"
       person_id: "97934"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Timothy Parkes"
-      person_id: "105090"
       billing: null
       start: null
       end: null
@@ -600,17 +523,10 @@ No pre-Broadway engagement recorded.
 | Duke of York | Richard Wordsworth |
 | Earl of Northumberland | Ernest Hare |
 | Earl of Salisbury; Ensemble | Timothy Parkes |
-| Ensemble | Timothy Parkes |
 | Ensemble | Tom Kneebone |
 | Ensemble | "ii" Charles West |
-| Ensemble | Alan Penn |
-| Ensemble | Donald Homer |
 | Ensemble | Fraser Kerr |
-| Ensemble | James Villiers |
-| Ensemble | John Woodvine |
-| Ensemble | Keith Taylor |
 | Ensemble | Peter Bowles |
-| Ensemble | Peter Needham |
 | Ensemble | Charles West |
 | Ensemble; Gardener; Servant to Exton | Keith Taylor |
 | Ensemble; Green; Servant to Exton | Derek New |
@@ -619,15 +535,12 @@ No pre-Broadway engagement recorded.
 | Ensemble; Keeper of the Prison | Graeme Campbell |
 | Ensemble; Lord Scroop of Berkeley | John Woodvine |
 | Ensemble; Sir Pierce of Exton | Donald Homer |
-| Gardener | Job Stewart |
 | Gardener; Page to Richard | Job Stewart |
-| Green | Derek New |
 | Henry Bolingbroke | Charles Gray |
 | Henry Bolingbroke | Oliver Gray |
 | Henry Percy | John Greenwood |
 | Herald to Bolingbroke | Daniel Moynihan |
 | John of Gaunt | Paul Rogers |
-| Keeper of the Prison | Graeme Campbell |
 | King Richard the Second | John Neville |
 | Lady attending on the Queen | Jennifer Wilson |
 | Lady attending on the Queen | Juliet Cooke |
@@ -638,7 +551,6 @@ No pre-Broadway engagement recorded.
 | Lord Ross | Bryan Pringle |
 | Lord Willoughby | Edward Harvey |
 | Queen to King Richard | Claire Bloom |
-| Servant to the Duke of York | Aubrey Morris |
 | Thomas Mowbray | Jack Gwillim |
 
 Roles are alphabetical; the source does not preserve billing order.

@@ -51,13 +51,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Jack"
-      performer: "Eric Thal"
-      person_id: "31267"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Lulu"
       performer: "Felicity LaFortune"
       person_id: "33592"
@@ -475,7 +468,6 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Bridget McCrea | Cynthia Darlow |
 | Bridget McCrea | Dana Ivey |
-| Jack | Eric Thal |
 | Jack; Policeman; Special Witness | Eric Thal |
 | Justin | Jay Goede |
 | Lulu | Sigourney Weaver |

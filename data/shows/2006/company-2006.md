@@ -30,27 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Susan"
-      performer: "Amy Justman"
-      person_id: "4384"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Marta"
-      performer: "Angel Desai"
-      person_id: "4927"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Joanne"
-      performer: "Barbara Walsh"
-      person_id: "8411"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Paul"
       performer: "Brandon J Ellis"
       person_id: "12655"
@@ -58,37 +37,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Larry"
-      performer: "Bruce Sabath"
-      person_id: "13242"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Harry"
       performer: "David Michael Garry"
       person_id: "22063"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "April"
-      performer: "Elizabeth Stanley"
-      person_id: "29758"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "David"
-      performer: "Fred Rose"
-      person_id: "36619"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Amy"
-      performer: "Heather Laws"
-      person_id: "44869"
       billing: null
       start: null
       end: null
@@ -114,58 +65,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Harry"
-      performer: "Keith Buterbaugh"
-      person_id: "62964"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Kathy"
-      performer: "Kelly Jeanne Grant"
-      person_id: "63089"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Sarah"
-      performer: "Kristin Huffman"
-      person_id: "64155"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Jenny"
-      performer: "Leenya Rideout"
-      person_id: "65778"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Peter"
-      performer: "Matt Castle"
-      person_id: "76559"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Robert"
-      performer: "Raul Esparza"
-      person_id: "91447"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Joanne"
       performer: "Renee Bang Allen"
       person_id: "92174"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Paul"
-      performer: "Robert Cunningham"
-      person_id: "93941"
       billing: null
       start: null
       end: null
@@ -1152,40 +1054,26 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| Amy | Heather Laws |
 | Amy | Jessica Wright |
 | Amy; French Horn, Trumpet, Flute | Heather Laws |
-| April | Elizabeth Stanley |
 | April | Katrina Yaukey |
 | April; Oboe, Tuba, Alto Sax | Elizabeth Stanley |
 | Cello, Alto Sax, Tenor Sax; David | Fred Rose |
 | Clarinet, Drums; Larry | Bruce Sabath |
-| David | Fred Rose |
 | Flute, Alto Sax, Piccolo; Sarah | Kristin Huffman |
 | Flute, Alto Sax; Kathy | Kelly Jeanne Grant |
 | Harry | David Michael Garry |
-| Harry | Keith Buterbaugh |
 | Harry; Trumpet, Trombone | Keith Buterbaugh |
-| Jenny | Leenya Rideout |
 | Jenny; Violin, Guitar, Double Bass | Leenya Rideout |
-| Joanne | Barbara Walsh |
 | Joanne | Renee Bang Allen |
 | Joanne; Orchestra Bells, Percussion | Barbara Walsh |
-| Kathy | Kelly Jeanne Grant |
 | Keyboard, Violin, Alto Sax; Marta | Angel Desai |
-| Larry | Bruce Sabath |
-| Marta | Angel Desai |
 | Paul | Brandon J Ellis |
-| Paul | Robert Cunningham |
 | Paul; Trumpet, Drums | Robert Cunningham |
 | Percussion; Robert | Raul Esparza |
 | Peter | Jason Ostrowski |
-| Peter | Matt Castle |
 | Peter; Piano/Keyboards, Double Bass | Matt Castle |
 | Piano/Keyboards, Orchestra Bells; Susan | Amy Justman |
-| Robert | Raul Esparza |
-| Sarah | Kristin Huffman |
-| Susan | Amy Justman |
 | Unnamed role | Jane Pfitsch |
 
 Roles are alphabetical; the source does not preserve billing order.

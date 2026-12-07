@@ -121,13 +121,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Sankee"
-      performer: "Charles Sager"
-      person_id: "16941"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Charline"
       performer: "Charline Aber"
       person_id: "17249"
@@ -254,13 +247,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "First Sailor"
-      performer: "Gil White"
-      person_id: "40453"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble"
       performer: "Gordon Clark"
       person_id: "41256"
@@ -313,13 +299,6 @@ people:
     - character: "Ensemble"
       performer: "Jackie Hurlbut"
       person_id: "50807"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Lillian"
-      performer: "Jean Ackerman"
-      person_id: "53403"
       billing: null
       start: null
       end: null
@@ -397,13 +376,6 @@ people:
     - character: "Madelon"
       performer: "Lorraine Jaillet"
       person_id: "68739"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Louis Delgado"
-      person_id: "69043"
       billing: null
       start: null
       end: null
@@ -537,13 +509,6 @@ people:
     - character: "Ensemble"
       performer: "Pamela Bryant"
       person_id: "86618"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Izzy Cohen"
-      performer: "Pat Mann"
-      person_id: "86822"
       billing: null
       start: null
       end: null
@@ -958,7 +923,6 @@ No pre-Broadway engagement recorded.
 | Ensemble | Juliette Jordan |
 | Ensemble | Ken Huntington |
 | Ensemble | Lee Timmins |
-| Ensemble | Louis Delgado |
 | Ensemble | Louise Estes |
 | Ensemble | Mabel Baade |
 | Ensemble | Madeline Dunbar |
@@ -984,14 +948,11 @@ No pre-Broadway engagement recorded.
 | Ensemble | Rose Mariella |
 | Ensemble | Roy Mace |
 | Ensemble | Ruth Tara |
-| First Sailor | Gil White |
 | Gilbert Stone | Eddie Foy Jr. |
 | Holy Joe | Tom Howard |
-| Izzy Cohen | Pat Mann |
 | Izzy Cohen; Ensemble | Pat Mann |
 | Kiki | Hilda Moreno |
 | Larry | Larry Adler |
-| Lillian | Jean Ackerman |
 | Lillian; Mrs. Brown | Jean Ackerman |
 | Mackin | Joe Lyons |
 | Madelon | Lorraine Jaillet |
@@ -1005,7 +966,6 @@ No pre-Broadway engagement recorded.
 | Performer | Harriette Lake |
 | Performer | Ann Sothern |
 | Pierre | Edward Raquello |
-| Sankee | Charles Sager |
 | Slim | Frank Coletti |
 | Smiles | Marilyn Miller |
 | Tony | Adrian Rosely |

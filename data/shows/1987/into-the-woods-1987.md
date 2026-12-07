@@ -142,13 +142,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Grandmother"
-      performer: "Merle Louise"
-      person_id: "78268"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Rapunzel's Prince"
       performer: "Michael Piontek"
       person_id: "79068"
@@ -170,13 +163,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Cinderella's Prince"
-      performer: "Robert Westenberg"
-      person_id: "94987"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Witch"
       performer: "Suzzanne Douglas"
       person_id: "102418"
@@ -184,23 +170,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Narrator"
-      performer: "Tom Aldredge"
-      person_id: "105275"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Mysterious Man; Narrator"
       performer: "Tom Aldredge"
       person_id: "105275"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Edmund Lyndeck"
-      person_id: "27326"
       billing: null
       start: null
       end: null
@@ -222,20 +194,6 @@ people:
     - character: "Unnamed role"
       performer: "Mary Gordon Murray"
       person_id: "75813"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Kay McClelland"
-      person_id: "62860"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Lauren Mitchell"
-      person_id: "65083"
       billing: null
       start: null
       end: null
@@ -2073,19 +2031,16 @@ No pre-Broadway engagement recorded.
 | Cinderella | Kim Crosby |
 | Cinderella's Father | Edmund Lyndeck |
 | Cinderella's Mother; Giant; Grandmother | Merle Louise |
-| Cinderella's Prince | Robert Westenberg |
 | Cinderella's Prince; Wolf | Robert Westenberg |
 | Cinderella's Stepmother | Carolyn Marlow |
 | Cinderella's Stepmother | Joy Franz |
 | Florinda | Kay McClelland |
-| Grandmother | Merle Louise |
 | Jack | Jeff Blumenkrantz |
 | Jack | Ben Wright |
 | Jack's Mother | Barbara Bryne |
 | Little Red Riding Hood | Danielle Ferland |
 | Lucinda | Lauren Mitchell |
 | Mysterious Man; Narrator | Tom Aldredge |
-| Narrator | Tom Aldredge |
 | Rapunzel | Pamela Winslow Kashani |
 | Rapunzel | Pamela Winslow |
 | Rapunzel's Prince | Chuck Wagner |
@@ -2098,11 +2053,8 @@ No pre-Broadway engagement recorded.
 | Unnamed role | Cindy Robinson |
 | Unnamed role | Dick Cavett |
 | Unnamed role | Don Goodspeed |
-| Unnamed role | Edmund Lyndeck |
 | Unnamed role | Ellen Foley |
 | Unnamed role | Jeff Blumenkrantz |
-| Unnamed role | Kay McClelland |
-| Unnamed role | Lauren Mitchell |
 | Unnamed role | Marin Mazzie |
 | Unnamed role | Mary Gordon Murray |
 | Unnamed role | Adam Grupper |

@@ -178,13 +178,6 @@ people:
       end: null
       note: null
     - character: "Ensemble"
-      performer: "Ernest R Whitman"
-      person_id: "31565"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
       performer: "F Barclay Trigg"
       person_id: "33137"
       billing: null
@@ -341,13 +334,6 @@ people:
     - character: "Ensemble"
       performer: "Mary Jane Watkins"
       person_id: "75911"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Nat Cash"
-      person_id: "83711"
       billing: null
       start: null
       end: null
@@ -598,7 +584,6 @@ No pre-Broadway engagement recorded.
 | Ensemble | Emma Maitland |
 | Ensemble | Emory Bonner |
 | Ensemble | Ernest De Sharpe |
-| Ensemble | Ernest R Whitman |
 | Ensemble | F Barclay Trigg |
 | Ensemble | Aline Lewis |
 | Ensemble | George Grissom |
@@ -618,7 +603,6 @@ No pre-Broadway engagement recorded.
 | Ensemble | Malvina Dabney |
 | Ensemble | Mary Daniels |
 | Ensemble | Mary Jane Watkins |
-| Ensemble | Nat Cash |
 | Ensemble | Phoebe Roe |
 | Ensemble | Ray Coleman |
 | Ensemble | Rex Goreleigh |

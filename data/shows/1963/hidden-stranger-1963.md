@@ -30,48 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Performer"
-      performer: "Alfred Toigo"
-      person_id: "3067"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Angela Wood"
-      person_id: "4996"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Guy Spaull"
-      person_id: "42378"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Joan Miller"
-      person_id: "55986"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "R Derek Swire"
-      person_id: "90648"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Torin Thatcher"
-      person_id: "106014"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Eleanor"
       performer: "Marion Brash"
       person_id: "pbp-marionbrash"
@@ -334,12 +292,6 @@ No pre-Broadway engagement recorded.
 | Lorenzo Bandini | Michael Lewis |
 | Lucretia Davenport | Angela Wood |
 | Nurse | Ruth Brian |
-| Performer | Torin Thatcher |
-| Performer | Alfred Toigo |
-| Performer | Guy Spaull |
-| Performer | Angela Wood |
-| Performer | Joan Miller |
-| Performer | R Derek Swire |
 | The Man | John Fostini |
 
 Roles are alphabetical; the source does not preserve billing order.

@@ -37,13 +37,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "First Property Man"
-      performer: "Albert Vecchio"
-      person_id: "2270"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble"
       performer: "Arlene Garver"
       person_id: "6571"
@@ -65,27 +58,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Hand Maiden"
-      performer: "Blanche Zohar"
-      person_id: "11887"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "A Rich Man"
-      performer: "Bob Turner"
-      person_id: "12170"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "The Honorable Tchang"
-      performer: "Clarence Derwent"
-      person_id: "18605"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "A Marriage Broker"
       performer: "Diane de Brett"
       person_id: "23419"
@@ -100,30 +72,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "A Bonze"
-      performer: "Gene Galvin"
-      person_id: "37943"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Gordon Showalter"
-      person_id: "41349"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Princess Nieou-Chi"
       performer: "Helen Craig"
       person_id: "45099"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Messenger"
-      performer: "Jack Amoroso"
-      person_id: "50045"
       billing: null
       start: null
       end: null
@@ -135,51 +86,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "A Merchant"
-      performer: "John High"
-      person_id: "57721"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Imperial Guard"
-      performer: "John Robert Lloyd"
-      person_id: "58444"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "A Lesser Bonze"
-      performer: "Joseph Camiolo"
-      person_id: "59464"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble"
       performer: "Lang Page"
       person_id: "64581"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Leslie Rheinfeld"
-      person_id: "66760"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "The White Tiger"
-      performer: "Lisa Maslova"
-      person_id: "68026"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Phoenix Bird"
-      performer: "Lisan Kay"
-      person_id: "68070"
       billing: null
       start: null
       end: null
@@ -205,23 +114,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Li-Wang"
-      performer: "Max Leavitt"
-      person_id: "77360"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Prince Nieou"
       performer: "McKay Morris"
       person_id: "77917"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "A Secretary"
-      performer: "Michael Blair"
-      person_id: "78470"
       billing: null
       start: null
       end: null
@@ -247,37 +142,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Waiting Woman"
-      performer: "Pamela Wilde"
-      person_id: "86694"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "The Genie"
-      performer: "Ralph Clanton"
-      person_id: "91031"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Youen-Kong"
       performer: "Rex O'Malley"
       person_id: "92329"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Ronald Fletcher"
-      person_id: "95754"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Sydelle Sylovna"
-      person_id: "102504"
       billing: null
       start: null
       end: null
@@ -289,23 +156,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Priest of Amida Buddha"
-      performer: "Tom Emlyn Williams"
-      person_id: "105377"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble"
       performer: "Victor Burset"
       person_id: "107140"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "The Lion"
-      performer: "Walter Stane"
-      person_id: "109318"
       billing: null
       start: null
       end: null
@@ -711,32 +564,23 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| A Bonze | Gene Galvin |
 | A Bonze; The Food Commissioner | Gene Galvin |
-| A Lesser Bonze | Joseph Camiolo |
 | A Lesser Bonze; Ensemble | Joseph Camiolo |
 | A Lesser Bonze; Ensemble; Second Property Man | Leslie Rheinfeld |
 | A Little Boy | Donald Rose |
 | A Marriage Broker | Diane de Brett |
-| A Merchant | John High |
 | A Merchant; Ensemble; Imperial Guard | John High |
-| A Rich Man | Bob Turner |
 | A Rich Man; Second Clerk | Bob Turner |
-| A Secretary | Michael Blair |
 | A Secretary; Second Applicant | Michael Blair |
 | Child | Teddy Rose |
 | Child; Hand Maiden | Blanche Zohar |
 | Child; Hand Maiden | Mary Ann Reeve |
-| Ensemble | Sydelle Sylovna |
 | Ensemble | Victor Burset |
 | Ensemble | Alan Banks |
-| Ensemble | Gordon Showalter |
 | Ensemble | Jack Cooper |
 | Ensemble | Lang Page |
 | Ensemble | Arlene Garver |
-| Ensemble | Leslie Rheinfeld |
 | Ensemble | Mary Burr |
-| Ensemble | Ronald Fletcher |
 | Ensemble | Bernard Pisarski |
 | Ensemble; First Property Man; The Lion | Albert Vecchio |
 | Ensemble; Imperial Attendant | Gordon Showalter |
@@ -748,31 +592,19 @@ No pre-Broadway engagement recorded.
 | Ensemble; Waiting Woman | Pamela Wilde |
 | First Applicant; Priest of Amida Buddha | Tom Emlyn Williams |
 | First Clerk; Li-Wang | Max Leavitt |
-| First Property Man | Albert Vecchio |
-| Hand Maiden | Blanche Zohar |
 | Hand Maidens | Mary Ann Reeve |
-| Imperial Guard | John Robert Lloyd |
-| Li-Wang | Max Leavitt |
 | Madame Tsai | Mildred Dunnock |
-| Messenger | Jack Amoroso |
-| Phoenix Bird | Lisan Kay |
 | Phoenix Bird; The Black Ape | Lisan Kay |
 | Phoenix Bird; The White Tiger | Lisa Maslova |
-| Priest of Amida Buddha | Tom Emlyn Williams |
 | Prince Nieou | McKay Morris |
 | Princess Nieou-Chi | Helen Craig |
 | Si-Tchun | Nancy Davis |
 | Si-Tchun | "ii" Nancy Davis |
 | Tchao-Ou-Niang | Mary Martin |
-| The Genie | Ralph Clanton |
 | The Genie; The Imperial Chamberlain | Ralph Clanton |
-| The Honorable Tchang | Clarence Derwent |
 | The Honorable Tchang; The Manager | Clarence Derwent |
-| The Lion | Walter Stane |
-| The White Tiger | Lisa Maslova |
 | Tsai | Augustin Duncan |
 | Tsai-Yong | Yul Brynner |
-| Waiting Woman | Pamela Wilde |
 | Youen-Kong | Rex O'Malley |
 
 Roles are alphabetical; the source does not preserve billing order.

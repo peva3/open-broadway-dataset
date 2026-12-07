@@ -86,13 +86,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Su, The Dragon General"
-      performer: "Henry Morrell"
-      person_id: "46289"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Property Man"
       performer: "Jesse Wynne"
       person_id: "55144"
@@ -157,29 +150,8 @@ people:
       end: null
       note: null
     - character: "Suitor"
-      performer: "Preston Tuttle"
-      person_id: "90394"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Precious' Maid"
-      performer: "Sally Fitzpatrick"
-      person_id: "97919"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Suitor"
       performer: "Slater Barkentin"
       person_id: "100410"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "The Minister of Foreign Affairs"
-      performer: "Will Claire"
-      person_id: "109935"
       billing: null
       start: null
       end: null
@@ -361,15 +333,11 @@ No pre-Broadway engagement recorded.
 | Maid to the Princess | Lilian Dushell |
 | Maid to the Princess; Precious' Maid | Sally Fitzpatrick |
 | Precious Stream | Helen Chandler |
-| Precious' Maid | Sally Fitzpatrick |
 | Property Man | Jesse Wynne |
 | Property Man | Norman Stuart |
 | Silver Stream | Marcella Abels |
-| Su, The Dragon General | Henry Morrell |
 | Suitor | Slater Barkentin |
 | Suitor | Harry Selby |
-| Suitor | Preston Tuttle |
-| The Minister of Foreign Affairs | Will Claire |
 | The Minister of Foreign Affairs; Suitor | Will Claire |
 | The Princess of the Western Regions | Natalie Schafer |
 | Wei, The Tiger General | Detmar Poppen |

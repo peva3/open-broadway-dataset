@@ -226,13 +226,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Unnamed role"
-      performer: "Ronald Bishop"
-      person_id: "95728"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "The Executioner"
       performer: "Ronald Weyand"
       person_id: "95822"
@@ -243,13 +236,6 @@ people:
     - character: "Page to Warwick"
       performer: "Ryan Listman"
       person_id: "97542"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Shirley Jac Wagner"
-      person_id: "99920"
       billing: null
       start: null
       end: null
@@ -585,8 +571,6 @@ No pre-Broadway engagement recorded.
 | The Inquisitor | "i" John Heffernan |
 | The Inquisitor | John Heffernan |
 | Thomas de Courcelles | Ray Fry |
-| Unnamed role | Ronald Bishop |
-| Unnamed role | Shirley Jac Wagner |
 
 Roles are alphabetical; the source does not preserve billing order.
 

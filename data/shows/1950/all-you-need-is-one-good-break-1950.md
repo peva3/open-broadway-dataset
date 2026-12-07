@@ -44,13 +44,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "First Discusser"
-      performer: "Anthony Mannino"
-      person_id: "6209"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Cop"
       performer: "Charles Cooper"
       person_id: "16115"
@@ -68,13 +61,6 @@ people:
     - character: "Fanny Rothman"
       performer: "Ellie Pine"
       person_id: "30040"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Second Discusser"
-      performer: "Gene Saks"
-      person_id: "38031"
       billing: null
       start: null
       end: null
@@ -100,23 +86,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Willie the Hack"
-      performer: "John Sylvester"
-      person_id: "58632"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Diane"
       performer: "Lee Grant"
       person_id: "65619"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "The Boy"
-      performer: "Lee Krieger"
-      person_id: "65646"
       billing: null
       start: null
       end: null
@@ -131,13 +103,6 @@ people:
     - character: "Stella"
       performer: "Lucille Patton"
       person_id: "69937"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "The Girl"
-      performer: "Marianne Loris"
-      person_id: "73283"
       billing: null
       start: null
       end: null
@@ -460,7 +425,6 @@ No pre-Broadway engagement recorded.
 | Diane | Lee Grant |
 | Esther | Ronnie Paris |
 | Fanny Rothman | Ellie Pine |
-| First Discusser | Anthony Mannino |
 | First Discusser; Headwaiter | Anthony Mannino |
 | Gordon | J Edward Bromberg |
 | Harry | Salem Ludwig |
@@ -475,13 +439,9 @@ No pre-Broadway engagement recorded.
 | Nurse | Gertrude Corey |
 | Ruth | Louise Craig |
 | Sam | Phillip Pine |
-| Second Discusser | Gene Saks |
 | Sleepy Duke; The Boy | Lee Krieger |
 | Stella | Lucille Patton |
-| The Boy | Lee Krieger |
-| The Girl | Marianne Loris |
 | The Waiter | Andy Ball |
-| Willie the Hack | John Sylvester |
 
 Roles are alphabetical; the source does not preserve billing order.
 

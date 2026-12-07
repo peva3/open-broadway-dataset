@@ -58,13 +58,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "See Quoe Fah (Four Season Flower)"
-      performer: "Dorothy Guthern"
-      person_id: "25120"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Suey Sin Fah (Lily Flower)"
       performer: "Ethel Morrison"
       person_id: "32141"
@@ -79,13 +72,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Git Hok Gar"
-      performer: "Frank Peters"
-      person_id: "35852"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "See Noi"
       performer: "Helen Tilden"
       person_id: "45644"
@@ -96,20 +82,6 @@ people:
     - character: "Assistant Property Man"
       performer: "Henry Senber"
       person_id: "46372"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Tai Fah Min (Great Painted Face)"
-      performer: "Henry Stillman"
-      person_id: "46399"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Mow Dan Fah (Peony)"
-      performer: "Marie J Simpson"
-      person_id: "73529"
       billing: null
       start: null
       end: null
@@ -166,13 +138,6 @@ people:
     - character: "Assistant Property Man"
       performer: "Wakeman Hartley"
       person_id: "108767"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Kom Loi"
-      performer: "Walter Edwin"
-      person_id: "109034"
       billing: null
       start: null
       end: null
@@ -383,22 +348,17 @@ No pre-Broadway engagement recorded.
 | Chorus | Charles Coburn |
 | Chow Wan (Autumn Cloud) | Marjorie Dille |
 | Due Jung Fah (Fuchsia Flower) | Virginia Gordon |
-| Git Hok Gar | Frank Peters |
 | Git Hok Gar; Tai Fah Min (Great Painted Face) | Frank Peters |
-| Kom Loi | Walter Edwin |
 | Kom Loi; Wu Sin Yin (Great Sound Language); Yin Suey Gong (Purveyor of Hearts) | Walter Edwin |
 | Lee Sin; Loy Gong | N. St. Clair Hales |
 | Ling Wong (Spirit); Tai Fah Min (Great Painted Face) | Henry Stillman |
 | Loy Gong | Norman St. Clair Hales |
 | Maid; Mow Dan Fah (Peony) | Marie J Simpson |
-| Mow Dan Fah (Peony) | Marie J Simpson |
 | Moy Fah Loy (Plum Blossom) | Mary Hutchinson |
 | Property Man | Arthur Shaw |
 | See Noi | Helen Tilden |
-| See Quoe Fah (Four Season Flower) | Dorothy Guthern |
 | See Quoe Fah (Four Season Flower); Tso (Fancy Beauty) | Dorothy Guthern |
 | Suey Sin Fah (Lily Flower) | Ethel Morrison |
-| Tai Fah Min (Great Painted Face) | Henry Stillman |
 | The Widow Ching | Eugenie Webb |
 | Wu Fah Din (Daffodil) | Schuyler Ladd |
 | Wu Hoo Git (Young Hero of the Wu Family) | Alexander Kirkland |

@@ -45,23 +45,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Mrs. Rose"
-      performer: "Amelia Haas"
-      person_id: "4257"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble"
       performer: "Barbara Sharma"
       person_id: "8385"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Bonnie Mathis"
-      person_id: "12433"
       billing: null
       start: null
       end: null
@@ -164,13 +150,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Horse"
-      performer: "Jan LaPrade"
-      person_id: "52405"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Barnaby Tucker"
       performer: "Jerry Dodge"
       person_id: "54917"
@@ -223,13 +202,6 @@ people:
     - character: "Ensemble"
       performer: "John Mineo"
       person_id: "58173"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Ken Ayers"
-      person_id: "63134"
       billing: null
       start: null
       end: null
@@ -2244,7 +2216,6 @@ No pre-Broadway engagement recorded.
 | Ensemble | Joe McWherter |
 | Ensemble | Joel Craig |
 | Ensemble | John Mineo |
-| Ensemble | Ken Ayers |
 | Ensemble | Lowell Purvis |
 | Ensemble | Marilyne Mason |
 | Ensemble | Mary Ann Snow |
@@ -2260,7 +2231,6 @@ No pre-Broadway engagement recorded.
 | Ensemble | Richard Hermany |
 | Ensemble | Ronnie Young |
 | Ensemble | Michael Quinn |
-| Ensemble/Other Roles | Bonnie Mathis |
 | Ensemble/Other Roles | Alvin Beam |
 | Ensemble; Horse | Bonnie Mathis |
 | Ensemble; Horse | Jan LaPrade |
@@ -2268,13 +2238,11 @@ No pre-Broadway engagement recorded.
 | Ermengarde | Alice Playten |
 | Ernestina | Mary Jo Catlett |
 | Horace Vandergelder | David Burns |
-| Horse | Jan LaPrade |
 | Irene Molloy | Eileen Brennan |
 | Judge | Gordon Connell |
 | Minnie Fay | Sondra Lee |
 | Mrs. Dolly Gallagher Levi | Carol Channing |
 | Mrs. Dolly Gallagher Levi | Jo Anne Worley |
-| Mrs. Rose | Amelia Haas |
 | Rudolph | David Hartman |
 | Unnamed role | Thelma Carpenter |
 | Unnamed role | Thomas Anderson |

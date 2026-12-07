@@ -79,13 +79,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Second Officer"
-      performer: "Neil Cornell"
-      person_id: "84113"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Majordomo"
       performer: "Paul Leyssac"
       person_id: "87781"
@@ -103,13 +96,6 @@ people:
     - character: "Samuel Mill"
       performer: "Walter Beck"
       person_id: "108930"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "First Officer"
-      performer: "Walter Tupper Jones"
-      person_id: "109341"
       billing: null
       start: null
       end: null
@@ -250,7 +236,6 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Adam Zappe, Improvisator | Egon Brecher |
 | Elkin, Secretary to Samuel Mill | J Edward Bromberg |
-| First Officer | Walter Tupper Jones |
 | First Officer; Second Servant | Walter Tupper Jones |
 | First Servant | Harold Moulton |
 | Ian Mill | John Eldridge |
@@ -259,7 +244,6 @@ No pre-Broadway engagement recorded.
 | Princess Orloff | Eva Le Gallienne |
 | Princess Orloff | Eva LeGallienne |
 | Samuel Mill | Walter Beck |
-| Second Officer | Neil Cornell |
 | Second Officer; Third Servant | Neil Cornell |
 | Tompkinov | Donald Cameron |
 | Varley, Physician to Samuel Mill | Sayre Crawley |

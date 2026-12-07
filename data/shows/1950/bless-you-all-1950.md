@@ -30,240 +30,9 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Dancer, \"I Can Hear It Now\""
-      performer: "Bertram Ross"
-      person_id: "10090"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Betsy Holland"
-      person_id: "10393"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Houris ensemble"
-      performer: "Billie Kirpich"
-      person_id: "11386"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Morning Dress"
-      performer: "Blanche Grady"
-      person_id: "11787"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Singer, \"A Rose is a Rose\""
-      performer: "Byron Palmer"
-      person_id: "13652"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Evening Dress"
-      performer: "Carlene Carroll"
-      person_id: "14450"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Charlene Harris"
-      person_id: "15841"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Singing Ensemble"
-      performer: "Clive Dill"
-      person_id: "19184"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Miss Strong Constitution"
-      performer: "Dell Parker"
-      person_id: "22849"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Dick Reed"
-      person_id: "23515"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Donald McKayle"
-      person_id: "24327"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "The Texan"
-      performer: "Donald Saddler"
-      person_id: "24365"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dancing Ensemble"
-      performer: "Dorothy Etheridge"
-      person_id: "25067"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Pirate"
-      performer: "Dorothy Richards"
-      person_id: "25356"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "A Pretty Young Girl"
-      performer: "Eileen Turner"
-      person_id: "28816"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Houris ensemble"
-      performer: "Eleanor Boleyn"
-      person_id: "28985"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dancing Ensemble"
-      performer: "Elmira Jones Bey"
-      person_id: "30174"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dancer, \"I Can Hear It Now\""
-      performer: "Emy St Just"
-      person_id: "31000"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Fred Bryan"
-      person_id: "36327"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Jaroslav"
-      performer: "Garry Davis"
-      person_id: "37651"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Gene Barry"
-      person_id: "37898"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Geraldine Hamburg"
-      person_id: "39984"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Show Girl"
-      performer: "Gloria Olson"
-      person_id: "41121"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "An Old Fisherman"
-      performer: "Gordon Edwards"
-      person_id: "41273"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Singing Ensemble"
-      performer: "Grace Varik"
-      person_id: "41717"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "A Bather"
-      performer: "Gwenna Lee Smith"
-      person_id: "42458"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Helen Wenzel"
-      person_id: "45691"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Performer"
       performer: "Illona Murai"
       person_id: "48144"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dancer, \"I Can Hear It Now\""
-      performer: "Ilona Murai"
-      person_id: "48149"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "A Child"
-      performer: "Irene Riley"
-      person_id: "48539"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Jane Carlyle"
-      person_id: "52503"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Jane Harvey"
-      performer: "Jane Harvey"
-      person_id: "52606"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Morning Dress"
-      performer: "Jeane Williams"
-      person_id: "53855"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "A Bather"
-      performer: "Jill Melford"
-      person_id: "55394"
       billing: null
       start: null
       end: null
@@ -275,97 +44,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Performer"
-      performer: "Joe Nash"
-      person_id: "56442"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dancer, \"I Can Hear It Now\""
-      performer: "John Sandal"
-      person_id: "58499"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Joseph Comadore"
-      person_id: "59498"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "One of The Musicos"
-      performer: "Joseph Gifford"
-      person_id: "59616"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "An Art Enthusiast"
-      performer: "Jules Munshin"
-      person_id: "60879"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Singing Ensemble"
-      performer: "Kenny Smith"
-      person_id: "63511"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Miss International Peace"
-      performer: "Kris Nodland"
-      person_id: "64117"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Jane & Joseph's son"
-      performer: "Lee Barnett"
-      person_id: "65556"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Madelyn Remini"
-      person_id: "71392"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Aunty"
-      performer: "Margaret Wright"
-      person_id: "72727"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Mary McCarty"
-      person_id: "76080"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "George Washington"
-      performer: "Noel Gordon"
-      person_id: "85095"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Singing Ensemble"
-      performer: "Norval Tormsen"
-      person_id: "85551"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Native Drummer"
       performer: "Osborne Smith"
       person_id: "86197"
@@ -373,86 +51,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Performer"
-      performer: "Parker Wilson"
-      person_id: "86745"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Pearl Bailey"
-      performer: "Pearl Bailey"
-      person_id: "88349"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Philip Nasta"
-      person_id: "89804"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Singing Ensemble"
-      performer: "Ray Morrissey"
-      person_id: "91589"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Richard D'Arcy"
-      person_id: "92638"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Dancing Ensemble"
       performer: "Richard Reed"
       person_id: "93077"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "A Clergyman"
-      performer: "Robert Chisholm"
-      person_id: "93877"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dancer, \"I Can Hear It Now\""
-      performer: "Sage Fuller"
-      person_id: "97809"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Torturer"
-      performer: "Swen Swenson"
-      person_id: "102440"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Desert Flame"
-      performer: "Valerie Bettis"
-      person_id: "106579"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Houris ensemble"
-      performer: "Vera Lee"
-      person_id: "106882"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "William Sutherland"
-      person_id: "111560"
       billing: null
       start: null
       end: null
@@ -1178,8 +779,6 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| A Bather | Gwenna Lee Smith |
-| A Bather | Jill Melford |
 | A Bather; A Lady; Cocktail Dress; Show Girl | Jill Melford |
 | A Bather; A Lady; Evening Dress; Miss Strong Constitution; Show Girl | Dell Parker |
 | A Bather; A Lady; Miss Federal Water Power; Show Girl; The Mannequin | Gwenna Lee Smith |
@@ -1189,35 +788,24 @@ No pre-Broadway engagement recorded.
 | A Bather; Evening Dress; Show Girl | Madelyn Remini |
 | A Bather; Morning Dress; Show Girl | Blanche Grady |
 | A Boy; Dancing Ensemble; Gendarme; The Sleeping Boy | Joe Nash |
-| A Child | Irene Riley |
 | A Child; A Lifeguard; Singing Ensemble | Ray Morrissey |
 | A Child; A Schoolgirl; Singing Ensemble | Irene Riley |
 | A Child; Cocktail Dress; Dancing Ensemble; Houris ensemble | Billie Kirpich |
 | A Child; Jane & Joseph's son; Wendy | Lee Barnett |
 | A Child; Pirate; Singing Ensemble | Betsy Holland |
 | A Child; Pirate; Singing Ensemble | Clive Dill |
-| A Clergyman | Robert Chisholm |
 | A Clergyman; Benson; Captain Hook; Teddy Roosevelt | Robert Chisholm |
 | A Dowager; Singing Ensemble | Geraldine Hamburg |
 | A Girl; A Piece of Sculpture; Dancing Ensemble | Elmira Jones Bey |
 | A Good Humor Man; Announcer; Laszlo; The Publisher | Gene Barry |
 | A Nursemaid; Singing Ensemble; Singing Houris ensemble | Grace Varik |
-| A Pretty Young Girl | Eileen Turner |
 | A Pretty Young Girl; Singing Ensemble; Singing Houris ensemble | Eileen Turner |
 | Abe Lincoln; Colonel Jasper Oglethorpe; Jaroslav; Mr. Fothergill; The Druggist | Garry Davis |
-| An Art Enthusiast | Jules Munshin |
 | An Art Enthusiast; Bill Slade; Enrico Bonzo; Joseph Gabriel Blow; Singer, "Bless You All"; Singer, "Do You Know a Better Way to Make a Living?"; Singer, "The Roaring 20's Strike Back" | Jules Munshin |
-| An Old Fisherman | Gordon Edwards |
 | An Old Fisherman; Marmaduke, Col. Oglethorpes's son; Singing Ensemble | Gordon Edwards |
-| Aunty | Margaret Wright |
 | Aunty; Singing Ensemble; Singing Houris ensemble | Margaret Wright |
 | Cocktail Dress; Dancer, "I Can Hear It Now"; Dancing Ensemble; Houris ensemble | Vera Lee |
 | Cocktail Dress; Dancing Ensemble; Houris ensemble; The Rich Girl | Eleanor Boleyn |
-| Dancer, "I Can Hear It Now" | Bertram Ross |
-| Dancer, "I Can Hear It Now" | Emy St Just |
-| Dancer, "I Can Hear It Now" | Ilona Murai |
-| Dancer, "I Can Hear It Now" | John Sandal |
-| Dancer, "I Can Hear It Now" | Sage Fuller |
 | Dancer, "I Can Hear It Now"; Dancing Ensemble; Evening Dress | Carlene Carroll |
 | Dancer, "I Can Hear It Now"; Dancing Ensemble; Evening Dress; Houris ensemble; Reveler | Helen Wenzel |
 | Dancer, "I Can Hear It Now"; Dancing Ensemble; Evening Dress; Houris ensemble; Reveler | Ilona Murai |
@@ -1229,73 +817,29 @@ No pre-Broadway engagement recorded.
 | Dancer, "I Can Hear It Now"; Dancing Ensemble; Morning Dress | Sage Fuller |
 | Dancer, "I Can Hear It Now"; Dancing Ensemble; Stock Boy; Torturer | Swen Swenson |
 | Dancer, "I Can Hear It Now"; Dancing Ensemble; Torturer | John Sandal |
-| Dancing Ensemble | Dorothy Etheridge |
-| Dancing Ensemble | Elmira Jones Bey |
 | Dancing Ensemble | Richard Reed |
 | Dancing Ensemble; Gendarme | Donald McKayle |
 | Dancing Ensemble; Houris ensemble; The Poor Girl | Dorothy Etheridge |
 | Dancing Ensemble; Pepe Le Koko | Richard D'Arcy |
-| Desert Flame | Valerie Bettis |
 | Desert Flame; Singer, "Bless You All"; Singer, "Voting Blues"; The Rose | Valerie Bettis |
 | Doctor Smith; George Washington; Singing Ensemble | Noel Gordon |
 | Emmaline, Col. Oglethorpes's wife; Grandma; Miss Kane | Charlene Harris |
-| Evening Dress | Carlene Carroll |
 | Gendarme | Joe Gifford |
 | Gendarme; One of The Musicos; The Poor Boy | Dick Reed |
-| George Washington | Noel Gordon |
-| Houris ensemble | Vera Lee |
-| Houris ensemble | Billie Kirpich |
-| Houris ensemble | Eleanor Boleyn |
-| Jane & Joseph's son | Lee Barnett |
 | Jane Blow; Mary McCarty; Marybelle, Col. Oglethorpes's daughter; Mrs. Weatherby (Peter); Singer, "Bless You All"; Singer, "The Roaring 20's Strike Back" | Mary McCarty |
-| Jane Harvey | Jane Harvey |
 | Jane Harvey; Singer, "A Rose is a Rose" | Jane Harvey |
-| Jaroslav | Garry Davis |
-| Miss International Peace | Kris Nodland |
-| Miss Strong Constitution | Dell Parker |
-| Morning Dress | Blanche Grady |
-| Morning Dress | Jeane Williams |
 | Native Drummer | Joseph Comadore |
 | Native Drummer | Osborne Smith |
-| One of The Musicos | Joseph Gifford |
-| Pearl Bailey | Pearl Bailey |
 | Pearl Bailey; Singer, "Bless You All" | Pearl Bailey |
-| Performer | Betsy Holland |
-| Performer | William Sutherland |
-| Performer | Charlene Harris |
-| Performer | Dick Reed |
-| Performer | Donald McKayle |
-| Performer | Fred Bryan |
-| Performer | Gene Barry |
-| Performer | Geraldine Hamburg |
-| Performer | Helen Wenzel |
 | Performer | Illona Murai |
-| Performer | Jane Carlyle |
-| Performer | Joe Nash |
-| Performer | Joseph Comadore |
-| Performer | Madelyn Remini |
-| Performer | Mary McCarty |
-| Performer | Parker Wilson |
-| Performer | Philip Nasta |
-| Performer | Richard D'Arcy |
-| Pirate | Dorothy Richards |
 | Pirate; Singing Ensemble | William Sutherland |
 | Pirate; Singing Ensemble | Dorothy Richards |
 | Pirate; Singing Ensemble | Fred Bryan |
 | Pirate; Singing Ensemble | Jane Carlyle |
 | Pirate; Singing Ensemble | Kenny Smith |
 | Pirate; Singing Ensemble | Norval Tormsen |
-| Show Girl | Gloria Olson |
-| Singer, "A Rose is a Rose" | Byron Palmer |
 | Singer, "A Rose is a Rose"; Singer, "Love Letter To Manhattan"; Singer, "Summer Dresses" | Byron Palmer |
-| Singing Ensemble | Clive Dill |
-| Singing Ensemble | Grace Varik |
-| Singing Ensemble | Kenny Smith |
-| Singing Ensemble | Norval Tormsen |
-| Singing Ensemble | Ray Morrissey |
 | The Mobile; The Rich Boy; The Texan | Donald Saddler |
-| The Texan | Donald Saddler |
-| Torturer | Swen Swenson |
 
 Roles are alphabetical; the source does not preserve billing order.
 

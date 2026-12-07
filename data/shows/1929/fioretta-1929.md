@@ -37,13 +37,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "A Herald"
-      performer: "Alphonso Mullarkey"
-      person_id: "4037"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble"
       performer: "Angeline Hassel"
       person_id: "5014"
@@ -86,23 +79,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Lady from Rome"
-      performer: "Blanche Satchell"
-      person_id: "11853"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble"
       performer: "Bob Lee"
       person_id: "12068"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Carol Kingsbury"
-      person_id: "14754"
       billing: null
       start: null
       end: null
@@ -135,23 +114,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Jester"
-      performer: "Clement Taylor"
-      person_id: "18973"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble"
       performer: "Costanza Venturella"
       person_id: "19869"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "David Gerry"
-      person_id: "21765"
       billing: null
       start: null
       end: null
@@ -206,20 +171,6 @@ people:
       end: null
       note: null
     - character: "Ensemble"
-      performer: "Elsie Connor"
-      person_id: "30317"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Lady from Pisa"
-      performer: "Elsie Pedrick"
-      person_id: "30410"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
       performer: "Ernest Tello"
       person_id: "31590"
       billing: null
@@ -229,13 +180,6 @@ people:
     - character: "Duchess of Venice"
       performer: "Ethel Jane Walker"
       person_id: "32081"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dancer from Paris"
-      performer: "Evelyn Crowell"
-      person_id: "32844"
       billing: null
       start: null
       end: null
@@ -261,13 +205,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Giacomo"
-      performer: "Frank Cullen"
-      person_id: "35341"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Enrico"
       performer: "Frank Fiore"
       person_id: "35453"
@@ -278,13 +215,6 @@ people:
     - character: "Captain of the Guard"
       performer: "G Davison Clark"
       person_id: "37290"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Gean Greenwald"
-      person_id: "37862"
       billing: null
       start: null
       end: null
@@ -303,13 +233,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Tito"
-      performer: "Harry Goldberg"
-      person_id: "43994"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble"
       performer: "Hugh Saunders"
       person_id: "47730"
@@ -320,13 +243,6 @@ people:
     - character: "Ensemble"
       performer: "Ida Michaels"
       person_id: "48051"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Irma Philbin"
-      person_id: "48684"
       billing: null
       start: null
       end: null
@@ -348,13 +264,6 @@ people:
     - character: "Ensemble"
       performer: "Jack Leps"
       person_id: "50417"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Jackson Fairchild"
-      person_id: "50849"
       billing: null
       start: null
       end: null
@@ -429,13 +338,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble"
-      performer: "Lilian Bond"
-      person_id: "67232"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Count Matteo Di Brozzo"
       performer: "Lionel Atwill"
       person_id: "67895"
@@ -450,23 +352,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Lucetta"
-      performer: "Louise Brooks"
-      person_id: "69367"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble"
       performer: "Margaret Joyce"
       person_id: "72485"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Margaret Manners"
-      person_id: "72547"
       billing: null
       start: null
       end: null
@@ -481,13 +369,6 @@ people:
     - character: "Ensemble"
       performer: "Martin Le Roy"
       person_id: "75298"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Sergeant"
-      performer: "Martin Sheppard"
-      person_id: "75361"
       billing: null
       start: null
       end: null
@@ -542,13 +423,6 @@ people:
       end: null
       note: null
     - character: "Ensemble"
-      performer: "Rita Crane"
-      person_id: "93460"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
       performer: "Rita Stone"
       person_id: "93544"
       billing: null
@@ -579,13 +453,6 @@ people:
     - character: "Ensemble"
       performer: "Ruth Patterson"
       person_id: "97353"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Marco"
-      performer: "Sidney Schlesser"
-      person_id: "100164"
       billing: null
       start: null
       end: null
@@ -635,20 +502,6 @@ people:
     - character: "Ensemble"
       performer: "Virginia Hawkins"
       person_id: "107897"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Silvia"
-      performer: "Vivian Wilson"
-      person_id: "108221"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Wallace Magill"
-      person_id: "108838"
       billing: null
       start: null
       end: null
@@ -1048,7 +901,6 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| A Herald | Alphonso Mullarkey |
 | A Herald; Ensemble | Alphonso Mullarkey |
 | Another Bishop; Ensemble | Wallace Magill |
 | Another Harlequin | Charles Columbus |
@@ -1059,7 +911,6 @@ No pre-Broadway engagement recorded.
 | Captain of the Guard | G Davison Clark |
 | Corporal | Stuart N Farrington |
 | Count Matteo Di Brozzo | Lionel Atwill |
-| Dancer from Paris | Evelyn Crowell |
 | Dancer from Paris; Ensemble | Evelyn Crowell |
 | Duchess of Venice | Ethel Jane Walker |
 | Duke of Venice | Theo Karle |
@@ -1069,14 +920,11 @@ No pre-Broadway engagement recorded.
 | Ensemble | Betty Goodwin |
 | Ensemble | Violet Arnold |
 | Ensemble | Virginia Hawkins |
-| Ensemble | Wallace Magill |
 | Ensemble | William Billinghurst |
 | Ensemble | Bob Lee |
-| Ensemble | Carol Kingsbury |
 | Ensemble | Catherine Clark |
 | Ensemble | Charles Naylor |
 | Ensemble | Costanza Venturella |
-| Ensemble | David Gerry |
 | Ensemble | Albert Sanchez |
 | Ensemble | Dorice Covert |
 | Ensemble | Doris Maye |
@@ -1084,19 +932,15 @@ No pre-Broadway engagement recorded.
 | Ensemble | Dorothy Britton |
 | Ensemble | Dorothy Corrigan |
 | Ensemble | Dow Walling |
-| Ensemble | Elsie Connor |
 | Ensemble | Ernest Tello |
 | Ensemble | Faith Bacon |
 | Ensemble | Frances Delacy |
-| Ensemble | Gean Greenwald |
 | Ensemble | Hugh Saunders |
 | Ensemble | Ida Michaels |
-| Ensemble | Irma Philbin |
 | Ensemble | J Allen Ware |
 | Ensemble | Jack Boggs |
 | Ensemble | Angeline Hassel |
 | Ensemble | Jack Leps |
-| Ensemble | Jackson Fairchild |
 | Ensemble | John Marlowe |
 | Ensemble | John Roland |
 | Ensemble | John Zimmerman |
@@ -1104,10 +948,8 @@ No pre-Broadway engagement recorded.
 | Ensemble | Leon Dumbadse |
 | Ensemble | Leonard Ross |
 | Ensemble | Armin Muller |
-| Ensemble | Lilian Bond |
 | Ensemble | Louis Ruff |
 | Ensemble | Margaret Joyce |
-| Ensemble | Margaret Manners |
 | Ensemble | Marion Harcke |
 | Ensemble | Martin Le Roy |
 | Ensemble | Martin Leroy |
@@ -1117,7 +959,6 @@ No pre-Broadway engagement recorded.
 | Ensemble | Ordoni Muzzi |
 | Ensemble | Paul Banker |
 | Ensemble | Rae Powell |
-| Ensemble | Rita Crane |
 | Ensemble | Rita Stone |
 | Ensemble | Benjamin Tilberg |
 | Ensemble | Rose Shaw |
@@ -1126,25 +967,19 @@ No pre-Broadway engagement recorded.
 | Ensemble | Ruth Patterson |
 | Fioretta Pepoli | Dorothy Knapp |
 | Geranium | Geranium |
-| Giacomo | Frank Cullen |
 | Giacomo; Ensemble | Frank Cullen |
 | Guiseppa; Ensemble | Rita Crane |
 | Harlequin | Nelson Snow |
-| Jester | Clement Taylor |
 | Jester; Ensemble | Clement Taylor |
 | Julio Pepoli | Leon Errol |
 | Lady from Milan; Ensemble | Margaret Manners |
 | Lady from Naples; Ensemble | Irma Philbin |
-| Lady from Pisa | Elsie Pedrick |
 | Lady from Pisa; Ensemble | Elsie Pedrick |
-| Lady from Rome | Blanche Satchell |
 | Lady from Rome; Ensemble | Blanche Satchell |
-| Lucetta | Louise Brooks |
 | Lucetta; Ensemble | Louise Brooks |
 | Luigi | Giovanni Guerreri |
 | Marchesa Vera Di Livio | Fanny Brice |
 | Marchesa Vera Di Livio | Fannie Brice |
-| Marco | Sidney Schlesser |
 | Marco; Ensemble | Sidney Schlesser |
 | Marquis Filippo Di Livio | Charles Howard |
 | Orsino (Count di Rovani) | George Houston |
@@ -1153,13 +988,10 @@ No pre-Broadway engagement recorded.
 | Roberto | August Lindauer |
 | Rosa | Peggy Taylor |
 | Rosamanda; Ensemble | Lilian Bond |
-| Sergeant | Martin Sheppard |
 | Sergeant; Ensemble | Martin Sheppard |
-| Silvia | Vivian Wilson |
 | Silvia; Ensemble | Vivian Wilson |
 | Soldier | Vic Banks |
 | Spanish Ambassador's Daughter; Ensemble | Carol Kingsbury |
-| Tito | Harry Goldberg |
 | Tito; Ensemble | Harry Goldberg |
 | Turnkey; Ensemble | Jackson Fairchild |
 | Ugo | Leo Pardello |

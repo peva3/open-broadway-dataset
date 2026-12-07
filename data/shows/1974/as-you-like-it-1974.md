@@ -31,13 +31,6 @@ venues:
 people:
   cast:
     - character: "Ensemble"
-      performer: "Adam Kurakin"
-      person_id: "801"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
       performer: "Andrew Johns"
       person_id: "4728"
       billing: null
@@ -58,23 +51,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble"
-      performer: "Christopher Robb"
-      person_id: "18143"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Oliver"
       performer: "David Howey"
       person_id: "21863"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "David Mace"
-      person_id: "22024"
       billing: null
       start: null
       end: null
@@ -121,23 +100,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Hymen"
-      performer: "Ian Hanson"
-      person_id: "47919"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble"
       performer: "Jeff Murray"
       person_id: "54207"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "John Dallimore"
-      person_id: "57222"
       billing: null
       start: null
       end: null
@@ -187,13 +152,6 @@ people:
     - character: "Ensemble"
       performer: "Raymund Dring"
       person_id: "91829"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Rod Willmott"
-      person_id: "95274"
       billing: null
       start: null
       end: null
@@ -419,20 +377,14 @@ No pre-Broadway engagement recorded.
 | Corin | John Gay |
 | Dennis; Ensemble | Rod Willmott |
 | Duke | Michael Beint |
-| Ensemble | Christopher Robb |
-| Ensemble | David Mace |
 | Ensemble | Andrew Johns |
 | Ensemble | Jeff Murray |
-| Ensemble | John Dallimore |
-| Ensemble | Adam Kurakin |
 | Ensemble | Raymund Dring |
-| Ensemble | Rod Willmott |
 | Ensemble; First Forest Lord | David Mace |
 | Ensemble; Jaques de Boys | Adam Kurakin |
 | Ensemble; Sir Oliver Martext | Christopher Robb |
 | Ensemble; William | John Dallimore |
 | Frederick | Gilbert Wynne |
-| Hymen | Ian Hanson |
 | Jacques | John Nettleton |
 | Le Beau | Dennis Edwards |
 | Oliver | David Howey |

@@ -52,30 +52,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble"
-      performer: "Casper Roos"
-      person_id: "15258"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Reverend Byrd"
-      performer: "Charles Welch"
-      person_id: "17136"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Gabriel"
       performer: "Chip Ford"
       person_id: "17632"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Craig Lucas"
-      person_id: "19977"
       billing: null
       start: null
       end: null
@@ -108,30 +87,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble"
-      performer: "Ed Preble"
-      person_id: "26616"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Sergeant Johnson"
       performer: "Edward Penn"
       person_id: "28202"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Gary Harger"
-      person_id: "37711"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Marauder"
-      performer: "Gene Masoner"
-      person_id: "37989"
       billing: null
       start: null
       end: null
@@ -195,13 +153,6 @@ people:
     - character: "Anne"
       performer: "Kay Coleman"
       person_id: "62821"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Lieutenant"
-      performer: "Marshall Thomas"
-      person_id: "75004"
       billing: null
       start: null
       end: null
@@ -1161,12 +1112,8 @@ No pre-Broadway engagement recorded.
 | Ensemble | Stephen Dubov |
 | Ensemble | Tedd Carrere |
 | Ensemble | Brian James |
-| Ensemble | Casper Roos |
-| Ensemble | Craig Lucas |
 | Ensemble | Dan Ormond |
 | Ensemble | E Allen Stevens |
-| Ensemble | Ed Preble |
-| Ensemble | Gary Harger |
 | Ensemble | J Kevin Scannell |
 | Ensemble | Jack Starkey |
 | Ensemble | Joe Howard |
@@ -1184,11 +1131,8 @@ No pre-Broadway engagement recorded.
 | Jenny | Betsy Beard |
 | Jenny | Penelope Milford |
 | John | David Russell |
-| Lieutenant | Marshall Thomas |
-| Marauder | Gene Masoner |
 | Nathan | Jordan Suffin |
 | Performer | Matt Gavin |
-| Reverend Byrd | Charles Welch |
 | Reverend Byrd; Tinkham | Charles Welch |
 | Robert | Jeffrey Rea |
 | Robert | Joseph Shapiro |

@@ -38,27 +38,6 @@ people:
       end: null
       note: null
     - character: "Ensemble"
-      performer: "Alec Phoenix"
-      person_id: "2396"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "The Sergeant's Widow"
-      performer: "Andi Davis"
-      person_id: "4509"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Korobkin's Wife"
-      performer: "Annette Helde"
-      person_id: "5975"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
       performer: "Blake Robison"
       person_id: "11717"
       billing: null
@@ -128,13 +107,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "A Gendarme"
-      performer: "Jerry Lanning"
-      person_id: "54962"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Abdulin"
       performer: "Jesse L Martin"
       person_id: "55114"
@@ -166,20 +138,6 @@ people:
     - character: "Anna"
       performer: "Lainie Kazan"
       person_id: "64515"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Khristian Gibner"
-      performer: "Leo Leyden"
-      person_id: "66104"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Mark Niebuhr"
-      person_id: "74750"
       billing: null
       start: null
       end: null
@@ -234,13 +192,6 @@ people:
       end: null
       note: null
     - character: "Ensemble"
-      performer: "Rod McLachlan"
-      person_id: "95265"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
       performer: "Ted Hoffstatter"
       person_id: "103221"
       billing: null
@@ -250,13 +201,6 @@ people:
     - character: "Panteleyeva"
       performer: "Tim MacDonald"
       person_id: "104966"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Chernyayev"
-      performer: "Tom Lacy"
-      person_id: "105475"
       billing: null
       start: null
       end: null
@@ -719,7 +663,6 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| A Gendarme | Jerry Lanning |
 | A Gendarme; Dherzimorda | Jerry Lanning |
 | A Waiter; Chernyayev | Tom Lacy |
 | Abdulin | Jesse L Martin |
@@ -730,28 +673,22 @@ No pre-Broadway engagement recorded.
 | Avdotya | Elizabeth Heflin |
 | Bobchinsky | Jeffrey Alan Chandler |
 | Bobchinsky | Jefrey Alan Chandler |
-| Chernyayev | Tom Lacy |
 | Dobchinsky | Derek Smith |
 | Ensemble | Ted Hoffstatter |
 | Ensemble | Blake Robison |
 | Ensemble | Adrienne Alitowski |
 | Ensemble | Bruce Villineau |
 | Ensemble | Demetria McCain |
-| Ensemble | Alec Phoenix |
 | Ensemble | Francis Henry |
 | Ensemble | John Burton Willson |
 | Ensemble | John Dybdahl |
-| Ensemble | Mark Niebuhr |
 | Ensemble | Martin Kildare |
-| Ensemble | Rod McLachlan |
 | Ensemble; Khristian Gibner; Rastakovsky | Leo Leyden |
 | Ensemble; Pugovitizin | Alec Phoenix |
 | Ensemble; Svistunov | Mark Niebuhr |
 | Ensemble; The Police Inspector | Rod McLachlan |
 | Ivan Khlestakov | Tony Randall |
 | Ivan Shpekin | Michael Stuhlbarg |
-| Khristian Gibner | Leo Leyden |
-| Korobkin's Wife | Annette Helde |
 | Korobkin's Wife; The Locksmith's Wife | Annette Helde |
 | Luka Khlopov | Nicholas Kepros |
 | Lyulyukov | Richard Holmes |
@@ -762,7 +699,6 @@ No pre-Broadway engagement recorded.
 | Osip | David Patrick Kelly |
 | Panteleyeva | Tim MacDonald |
 | Stepan Korobkin | Herb Foster |
-| The Sergeant's Widow | Andi Davis |
 
 Roles are alphabetical; the source does not preserve billing order.
 

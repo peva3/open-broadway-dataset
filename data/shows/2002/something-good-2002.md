@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "\"A Wonderful Guy\" Performer"
-      performer: "Barbara Cook"
-      person_id: "8186"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "\"Mountain Greenery\" Performer"
       performer: "Billy Stritch"
       person_id: "11622"
@@ -47,13 +40,6 @@ people:
     - character: "\"Oh, Diogenes\" Performer"
       performer: "Erin Dilly"
       person_id: "31373"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Howard McGillin"
-      person_id: "47485"
       billing: null
       start: null
       end: null
@@ -72,13 +58,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "\"This Nearly Was Mine\" Performer"
-      performer: "John Cullum"
-      person_id: "57195"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "\"Manhattan\" Performer"
       performer: "Justin Bohon"
       person_id: "61558"
@@ -89,13 +68,6 @@ people:
     - character: "Remarks"
       performer: "Kate Levin"
       person_id: "62071"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "\"Something Good\" Performer"
-      performer: "Laura Benanti"
-      person_id: "64856"
       billing: null
       start: null
       end: null
@@ -194,13 +166,6 @@ people:
     - character: "\"Younger Than Springtime\" Performer"
       performer: "Howard McGillin"
       person_id: "47485"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "\"You'll Never Walk Alone/Climb Ev'ry Mountain\" Performer"
-      performer: "The OKLAHOMA! Chorale"
-      person_id: "103858"
       billing: null
       start: null
       end: null
@@ -397,7 +362,6 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| "A Wonderful Guy" Performer | Barbara Cook |
 | "A Wonderful Guy" Performer; "It Might as Well Be Spring" Performer | Barbara Cook |
 | "Bewitched, Bothered and Bewildered" Performer | Marin Mazzie |
 | "In My Own Little Corner" Performer; "Something Good" Performer | Laura Benanti |
@@ -412,16 +376,12 @@ No pre-Broadway engagement recorded.
 | "Oh, Diogenes" Performer | Erin Dilly |
 | "Oh, Diogenes" Performer | Lauren Mitchell |
 | "Oh, What a Beautiful Mornin'" Performer | Patrick Wilson |
-| "Something Good" Performer | Laura Benanti |
 | "Strangers" Performer; "This Nearly Was Mine" Performer | John Cullum |
 | "The Gentleman Is a Dope" Performer | Mary Testa |
-| "This Nearly Was Mine" Performer | John Cullum |
 | "You'll Never Walk Alone / Climb Ev'ry Mountain" Performer | The OKLAHOMA! Chorale |
-| "You'll Never Walk Alone/Climb Ev'ry Mountain" Performer | The OKLAHOMA! Chorale |
 | "Younger Than Springtime" Performer | Howard McGillin |
 | Host | Theodore S Chapin |
 | Host | Ted Chapin |
-| Performer | Howard McGillin |
 | Remarks | Kate Levin |
 
 Roles are alphabetical; the source does not preserve billing order.

@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Unnamed role"
-      performer: "Anne Jackson"
-      person_id: "5840"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Gaston"
       performer: "Ben Masters"
       person_id: "9254"
@@ -54,13 +47,6 @@ people:
     - character: "Father Ambrose"
       performer: "Earl Montgomery"
       person_id: "26418"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Eli Wallach"
-      person_id: "29303"
       billing: null
       start: null
       end: null
@@ -309,8 +295,6 @@ No pre-Broadway engagement recorded.
 | Mme. St. Pé | Anne Jackson |
 | Pamela | Charon Lee Cohen |
 | Sidonia | Laura Esterman |
-| Unnamed role | Eli Wallach |
-| Unnamed role | Anne Jackson |
 
 Roles are alphabetical; the source does not preserve billing order.
 

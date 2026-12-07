@@ -65,13 +65,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Arthur"
-      performer: "John Horton"
-      person_id: "57750"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Performer"
       performer: "Katie Fabel"
       person_id: "62753"
@@ -96,13 +89,6 @@ people:
     - character: "Performer"
       performer: "Pete Bradbury"
       person_id: "88965"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Bill"
-      performer: "Richard Hollis"
-      person_id: "92825"
       billing: null
       start: null
       end: null
@@ -673,9 +659,7 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Albert | John Hodgkinson |
 | Alice | Tracie Bennett |
-| Arthur | John Horton |
 | Arthur; Governor | John Horton |
-| Bill | Richard Hollis |
 | Bill; Guard | Richard Hollis |
 | Broadway debut Mooney | Alfie Allen |
 | Broadway debut Syd | Andy Nyman |

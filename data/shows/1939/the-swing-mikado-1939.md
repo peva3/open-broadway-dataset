@@ -52,41 +52,6 @@ people:
       end: null
       note: null
     - character: "Chorus"
-      performer: "Alice Biddix"
-      person_id: "3157"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Chorus"
-      performer: "Alice Brooks"
-      person_id: "3174"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dancer"
-      performer: "Asa Barnes"
-      person_id: "7446"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Body-Guard"
-      performer: "Ashton Gorham"
-      person_id: "7499"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dancer"
-      performer: "Beatrice Yancy"
-      person_id: "8921"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Chorus"
       performer: "Charles Johnson"
       person_id: "16534"
       billing: null
@@ -96,20 +61,6 @@ people:
     - character: "Chorus"
       performer: "Clara Brown"
       person_id: "18462"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dancer"
-      performer: "Clara Strickland"
-      person_id: "18537"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Chorus"
-      performer: "Deloise Alexander"
-      person_id: "22884"
       billing: null
       start: null
       end: null
@@ -163,23 +114,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Body-Guard"
-      performer: "George Bateman"
-      person_id: "38351"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Chorus"
       performer: "Georgia Carpenter"
       person_id: "39697"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dancer"
-      performer: "Geraldine Clark"
-      person_id: "39969"
       billing: null
       start: null
       end: null
@@ -247,27 +184,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Chorus"
-      performer: "Jack Wright"
-      person_id: "50768"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Oarsman"
-      performer: "James Arnold"
-      person_id: "51164"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Chorus"
-      performer: "James Harris"
-      person_id: "51623"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Dancer"
       performer: "James Smith"
       person_id: "52159"
@@ -282,20 +198,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Oarsman"
-      performer: "John Hughes"
-      person_id: "57765"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Oarsman"
-      performer: "Joseph Clark"
-      person_id: "59490"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Pish-Tush"
       performer: "Lewis White"
       person_id: "67070"
@@ -306,13 +208,6 @@ people:
     - character: "Chorus"
       performer: "Lloyd Cabbell"
       person_id: "68220"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Chorus"
-      performer: "Lulubelle Mosby"
-      person_id: "70223"
       billing: null
       start: null
       end: null
@@ -339,20 +234,6 @@ people:
       end: null
       note: null
     - character: "Chorus"
-      performer: "Marion Brooks"
-      person_id: "73975"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dancer"
-      performer: "Martin Logan"
-      person_id: "75306"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Chorus"
       performer: "Martin Lucas"
       person_id: "75308"
       billing: null
@@ -367,29 +248,8 @@ people:
       end: null
       note: null
     - character: "Chorus"
-      performer: "Paul Bradney"
-      person_id: "87474"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Chorus"
       performer: "Paul Williams"
       person_id: "88092"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Chorus"
-      performer: "Percy Grace"
-      person_id: "88856"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Oarsman"
-      performer: "Raymond Lowe"
-      person_id: "91754"
       billing: null
       start: null
       end: null
@@ -411,20 +271,6 @@ people:
     - character: "Chorus"
       performer: "Rose Long"
       person_id: "96164"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Chorus"
-      performer: "Samuel Clark"
-      person_id: "98322"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Chorus"
-      performer: "Scott Manning"
-      person_id: "99018"
       billing: null
       start: null
       end: null
@@ -471,37 +317,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Chorus"
-      performer: "William Burns"
-      person_id: "110316"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Fan-Bearer"
-      performer: "William Carr"
-      person_id: "110365"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Pooh-Bah"
       performer: "William Franklin"
       person_id: "110632"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Chorus"
-      performer: "Wilma Bowen"
-      person_id: "111837"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Chorus"
-      performer: "Woody Wilson"
-      person_id: "112119"
       billing: null
       start: null
       end: null
@@ -935,8 +753,6 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| Body-Guard | George Bateman |
-| Body-Guard | Ashton Gorham |
 | Body-Guard; Chorus; Quintet | George Bateman |
 | Body-Guard; Chorus; Quintet | Ashton Gorham |
 | Chorus | Theodore Ward |
@@ -944,19 +760,13 @@ No pre-Broadway engagement recorded.
 | Chorus | Vivian Morrison |
 | Chorus | Vivian Parker |
 | Chorus | Willard Gregg |
-| Chorus | William Burns |
-| Chorus | Wilma Bowen |
-| Chorus | Woody Wilson |
 | Chorus | Charles Johnson |
 | Chorus | Clara Brown |
 | Chorus | Albert Stanley |
-| Chorus | Deloise Alexander |
 | Chorus | Elvira Johnson |
 | Chorus | Emmett Richardson |
-| Chorus | Alice Biddix |
 | Chorus | Ernest Roberts |
 | Chorus | Ernest Woodson |
-| Chorus | Alice Brooks |
 | Chorus | Georgia Carpenter |
 | Chorus | Harry Jones |
 | Chorus | Harry Mitchell |
@@ -965,23 +775,15 @@ No pre-Broadway engagement recorded.
 | Chorus | Irwin Richardson |
 | Chorus | Isabel Futrell |
 | Chorus | Jack Arnold |
-| Chorus | Jack Wright |
-| Chorus | James Harris |
 | Chorus | Abie Crawford |
 | Chorus | Lloyd Cabbell |
-| Chorus | Lulubelle Mosby |
 | Chorus | Margaret Cross |
-| Chorus | Marion Brooks |
 | Chorus | Martin Lucas |
 | Chorus | Mercedes Taliaferro |
-| Chorus | Paul Bradney |
 | Chorus | Paul Williams |
-| Chorus | Percy Grace |
 | Chorus | Rebecca Jones |
 | Chorus | Ronald Montgomery |
 | Chorus | Rose Long |
-| Chorus | Samuel Clark |
-| Chorus | Scott Manning |
 | Chorus | Shelby Nichols |
 | Chorus; Dancer | Wilma Bowen |
 | Chorus; Dancer | Woody Wilson |
@@ -1006,23 +808,13 @@ No pre-Broadway engagement recorded.
 | Chorus; Oarsman | Raymond Lowe |
 | Chorus; Oarsman | Samuel Clark |
 | Chorus; Oarsman | Scott Manning |
-| Dancer | Clara Strickland |
 | Dancer | Eddie Mae Nance |
 | Dancer | Alfred Bean |
-| Dancer | Geraldine Clark |
 | Dancer | James Smith |
 | Dancer | John Bean |
-| Dancer | Asa Barnes |
-| Dancer | Martin Logan |
-| Dancer | Beatrice Yancy |
-| Fan-Bearer | William Carr |
 | Katisha | Mabel Walker |
 | Ko-Ko | Herman Greene |
 | Nanki-Poo | Maurice Cooper |
-| Oarsman | James Arnold |
-| Oarsman | John Hughes |
-| Oarsman | Joseph Clark |
-| Oarsman | Raymond Lowe |
 | Oarsman; Quintet | James Arnold |
 | Peep-Bo | Mabel Carter |
 | Pish-Tush | Lewis White |

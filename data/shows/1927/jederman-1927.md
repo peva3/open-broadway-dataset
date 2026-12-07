@@ -65,27 +65,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Retainer"
-      performer: "Erich Schilling"
-      person_id: "31324"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Cook"
-      performer: "Ernst Matray"
-      person_id: "31666"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Lean Cousin"
-      performer: "Hans Moser"
-      person_id: "43116"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Chorister"
       performer: "Hans Thimig"
       person_id: "43129"
@@ -107,13 +86,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Fellowship (Gutergesell)"
-      performer: "Hermann Thimig"
-      person_id: "46868"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Debtor's Wife"
       performer: "Johanna Terwin Moissi"
       person_id: "56700"
@@ -131,13 +103,6 @@ people:
     - character: "Good-Deeds"
       performer: "Maria Solveg"
       person_id: "73150"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Male Guest"
-      performer: "Othmar Biegler"
-      person_id: "86309"
       billing: null
       start: null
       end: null
@@ -166,13 +131,6 @@ people:
     - character: "Lady"
       performer: "Tilly Losch"
       person_id: "104919"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Death"
-      performer: "Vladimir Sokoloff"
-      person_id: "108275"
       billing: null
       start: null
       end: null
@@ -350,9 +308,7 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Chorister | Hans Thimig |
-| Cook | Ernst Matray |
 | Cook; The Devil | Ernst Matray |
-| Death | Vladimir Sokoloff |
 | Death; The Devil | Vladimir Sokoloff |
 | Debtor | Eduard Von Winterstein |
 | Debtor's Wife | Johanna Terwin Moissi |
@@ -360,21 +316,17 @@ No pre-Broadway engagement recorded.
 | Everyman's Mother | Hedwig Pauly |
 | Faith | Lili Darvas |
 | Fat Cousin | Otto Wallburg |
-| Fellowship (Gutergesell) | Hermann Thimig |
 | Fellowship (Gutergesell); Messenger | Hermann Thimig |
 | Good-Deeds | Maria Solveg |
 | Lady | Tillie Losch |
 | Lady | Tilly Losch |
 | Lady | Elizabeth Alexandrowa |
 | Lady | Rosamond Pinchot |
-| Lean Cousin | Hans Moser |
 | Lean Cousin; Poor Neighbor | Hans Moser |
 | Lechery | Dagny Servaes |
-| Male Guest | Othmar Biegler |
 | Male Guest; Retainer | Erich Schilling |
 | Male Guest; Retainer of Everyman's Mother | Othmar Biegler |
 | Mammon | Arnold Korff |
-| Retainer | Erich Schilling |
 | Steward (Vogt) | Harald Kreutzberg |
 | The Voice of the Lord | Paul Hartmann |
 

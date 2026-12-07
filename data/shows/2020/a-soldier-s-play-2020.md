@@ -149,13 +149,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Private C. J. Memphis"
-      performer: "J Alphonse Nicholson"
-      person_id: "49247"
-      billing: null
-      start: null
-      end: null
-      note: null
   understudies:
     - character: "Private James Wilkie; Private C. J. Memphis"
       performer: "Michael Andreaus"
@@ -815,7 +808,6 @@ No pre-Broadway engagement recorded.
 | Corporal Ellis | Warner Miller |
 | Lieutenant Byrd | Matthew Goodrich |
 | Lieutenant Byrd | Nate Mann |
-| Private C. J. Memphis | J Alphonse Nicholson |
 | Private C.J. Memphis | J Alphonse Nicholson |
 | Private First Class Melvin Peterson | Nnamdi Asomugha |
 | Private James Wilkie | Billy Eugene Jones |

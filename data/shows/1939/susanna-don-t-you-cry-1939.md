@@ -233,13 +233,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Grandmother"
-      performer: "Helen Mestelle"
-      person_id: "45454"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Chorus"
       performer: "Helen Oliver"
       person_id: "45503"
@@ -467,20 +460,6 @@ people:
     - character: "Hall Johnson Choir"
       performer: "Oscar Brooks"
       person_id: "86211"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Randy"
-      performer: "Paul Roberts"
-      person_id: "87946"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Minstrel"
-      performer: "Peter Chambers"
-      person_id: "89064"
       billing: null
       start: null
       end: null
@@ -857,7 +836,6 @@ No pre-Broadway engagement recorded.
 | Eulalie Bland | Hope Manning |
 | First Houseman | Jonathan Brice |
 | Grandfather | John Kirk |
-| Grandmother | Helen Mestelle |
 | Grandmother; Mary Lou | Helen Mestelle |
 | Hall Johnson Choir | Trevor Bannister |
 | Hall Johnson Choir | Viola Drake |
@@ -900,13 +878,11 @@ No pre-Broadway engagement recorded.
 | Minstrel | Edward Marshall |
 | Minstrel | Jay Amiss |
 | Minstrel | Lee Couch |
-| Minstrel | Peter Chambers |
 | Minstrel | Philip Whitfield |
 | Minstrel; Randy | Paul Roberts |
 | Minstrel; Stage Doorman | Peter Chambers |
 | Mrs. Bland | Merle Maddern |
 | Mrs. Stoddard | Mary Perry |
-| Randy | Paul Roberts |
 | Second Houseman | James Armstrong |
 | Susan Eliot | Bettina Hall |
 

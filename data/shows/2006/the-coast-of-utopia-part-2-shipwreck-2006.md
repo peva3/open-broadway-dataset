@@ -44,13 +44,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble"
-      performer: "Amanda Leigh Cobb"
-      person_id: "4187"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Maria Ogarev"
       performer: "Amy Irving"
       person_id: "4378"
@@ -61,20 +54,6 @@ people:
     - character: "Timothy Granovsky"
       performer: "Andrew McGinn"
       person_id: "4763"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Annie Purcell"
-      person_id: "6079"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Anthony Cochrane"
-      person_id: "6148"
       billing: null
       start: null
       end: null
@@ -121,20 +100,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble"
-      performer: "Brian Sgambati"
-      person_id: "12950"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "David Christopher Wells"
-      person_id: "21617"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Jean-Marie"
       performer: "David Cromwell"
       person_id: "21646"
@@ -156,44 +121,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Rocca"
-      performer: "David Pittu"
-      person_id: "22143"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Denis Butkus"
-      person_id: "22934"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Eric Sheffer Stevens"
-      person_id: "31251"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Erika Rolfsrud"
-      person_id: "31361"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Michael Bakunin"
       performer: "Ethan Hawke"
       person_id: "31914"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Rosa"
-      performer: "Felicity LaFortune"
-      person_id: "33592"
       billing: null
       start: null
       end: null
@@ -226,13 +156,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble"
-      performer: "Kellie Overbey"
-      person_id: "63065"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Beggar"
       performer: "Larry Bull"
       person_id: "64659"
@@ -247,30 +170,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble"
-      performer: "Matt Dickson"
-      person_id: "76569"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Nurse"
       performer: "Mia Barron"
       person_id: "78372"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Michael Carlsen"
-      person_id: "78520"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Michael D'addario"
-      person_id: "78572"
       billing: null
       start: null
       end: null
@@ -296,13 +198,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Konstantin Aksakov"
-      performer: "Scott Parkinson"
-      person_id: "99035"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Shop boy"
       performer: "Tolan Aman"
       person_id: "105267"
@@ -320,20 +215,6 @@ people:
     - character: "Benoit; Rocca"
       performer: "David Pittu"
       person_id: "22143"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Anthony Cochrane"
-      person_id: "6148"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Shop Boy"
-      performer: "Tolan Aman"
-      person_id: "105267"
       billing: null
       start: null
       end: null
@@ -973,26 +854,13 @@ No pre-Broadway engagement recorded.
 | Beggar; Konstantin Aksakov | Scott Parkinson |
 | Benoit; Rocca | David Pittu |
 | Emma Herwegh | Bianca Amato |
-| Ensemble | Brian Sgambati |
-| Ensemble | David Christopher Wells |
-| Ensemble | Denis Butkus |
-| Ensemble | Eric Sheffer Stevens |
-| Ensemble | Erika Rolfsrud |
-| Ensemble | Amanda Leigh Cobb |
 | Ensemble | Jenn Lyon |
-| Ensemble | Annie Purcell |
-| Ensemble | Anthony Cochrane |
-| Ensemble | Kellie Overbey |
-| Ensemble | Matt Dickson |
-| Ensemble | Michael Carlsen |
-| Ensemble | Michael D'addario |
 | Franz Otto | Robert Stanton |
 | George Herwegh | David Harbour |
 | Ivan Turgenev | Jason Butler Harner |
 | Jean-Marie | David Cromwell |
 | Karl Marx | Adam Dannheisser |
 | Kolya Herzen | August Gladstone |
-| Konstantin Aksakov | Scott Parkinson |
 | Koylya Herzen | August Gladstone |
 | Leonty Ibayev | Richard Easton |
 | Madame Haag | Patricia Conolly |
@@ -1006,8 +874,6 @@ No pre-Broadway engagement recorded.
 | Nicholas Sazonov | Aaron Krohn |
 | Nurse | Mia Barron |
 | Policeman | David Manis |
-| Rocca | David Pittu |
-| Rosa | Felicity LaFortune |
 | Sasha Herzen | Beckett Melville |
 | Serfs, French Servants, Revolutionaries, Italian Servants | Brian Sgambati |
 | Serfs, French Servants, Revolutionaries, Italian Servants | David Christopher Wells |
@@ -1023,9 +889,7 @@ No pre-Broadway engagement recorded.
 | Serfs, French Servants, Revolutionaries, Italian Servants | Michael D'addario |
 | Serfs, French Servants, Revolutionaries, Italian Servants | Jennifer Lyon |
 | Shop boy | Tolan Aman |
-| Shop Boy | Tolan Aman |
 | Timothy Granovsky | Andrew McGinn |
-| Unnamed role | Anthony Cochrane |
 | Vissarion Belinsky | Billy Crudup |
 
 Roles are alphabetical; the source does not preserve billing order.

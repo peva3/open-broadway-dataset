@@ -65,13 +65,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Sergeant Major"
-      performer: "John Curless"
-      person_id: "57198"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "2nd Lieut. Hibbert"
       performer: "Justin Blanchard"
       person_id: "61557"
@@ -814,7 +807,6 @@ No pre-Broadway engagement recorded.
 | Lieutenant Osborne | Boyd Gaines |
 | Private Albert Brown | John Behlmann |
 | Private Mason | Jefferson Mays |
-| Sergeant Major | John Curless |
 
 Roles are alphabetical; the source does not preserve billing order.
 

@@ -51,41 +51,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Joe Pitt"
-      performer: "David Marshall Grant"
-      person_id: "22041"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Angel"
-      performer: "Ellen McLaughlin"
-      person_id: "29976"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Mr. Lies"
-      performer: "Jeffrey Wright"
-      person_id: "54370"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Council of Principalities"
-      performer: "Joe Mantello"
-      person_id: "56401"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Council of Principalities"
-      performer: "Kathleen Chalfant"
-      person_id: "62449"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Roy Cohn"
       performer: "Larry Pine"
       person_id: "64772"
@@ -93,23 +58,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Council of Principalities"
-      performer: "Marcia Gay Harden"
-      person_id: "72148"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Louis Ironson"
       performer: "Matthew Sussman"
       person_id: "76782"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Roy Cohn"
-      performer: "Ron Leibman"
-      person_id: "95642"
       billing: null
       start: null
       end: null
@@ -900,13 +851,9 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Angel | Susan Bruce |
-| Angel | Ellen McLaughlin |
 | Angel; Emily; Mormon Mother | Ellen McLaughlin |
 | Belize | Darnell Williams |
 | Belize; Council of Principalities; Mr. Lies | Jeffrey Wright |
-| Council of Principalities | Joe Mantello |
-| Council of Principalities | Kathleen Chalfant |
-| Council of Principalities | Marcia Gay Harden |
 | Council of Principalities; Ethel Rosenberg; Hannah Pitt; Henry; Prelapsarianov; Rabbi Chemelwitz | Kathleen Chalfant |
 | Council of Principalities; Harper Pitt | Marcia Gay Harden |
 | Council of Principalities; Joe Pitt | David Marshall Grant |
@@ -914,12 +861,9 @@ No pre-Broadway engagement recorded.
 | Council of Principalities; Roy Cohn | Ron Leibman |
 | Hannah Pitt | Beth McDonald |
 | Joe Pitt | Daniel Zelman |
-| Joe Pitt | David Marshall Grant |
 | Louis Ironson | Matthew Sussman |
-| Mr. Lies | Jeffrey Wright |
 | Prior Walter | Stephen Spinella |
 | Roy Cohn | Larry Pine |
-| Roy Cohn | Ron Leibman |
 | Unnamed role | Susan Bruce |
 | Unnamed role | Tracy Sallows |
 | Unnamed role | Cherry Jones |

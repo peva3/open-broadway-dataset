@@ -114,13 +114,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Unnamed role"
-      performer: "Maria Ouspenskaya"
-      person_id: "73132"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Jenny"
       performer: "Marjorie Dalton"
       person_id: "74353"
@@ -306,7 +299,6 @@ No pre-Broadway engagement recorded.
 | Orloff | Jose Alessandro |
 | Page French | Hope Williams |
 | Ridgley French | Cyril Scott |
-| Unnamed role | Maria Ouspenskaya |
 
 Roles are alphabetical; the source does not preserve billing order.
 

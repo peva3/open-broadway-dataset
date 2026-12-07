@@ -79,13 +79,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "2nd Corporal"
-      performer: "Harald Dyrenforth"
-      person_id: "43152"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Lisette Dickensen"
       performer: "Helen Renee"
       person_id: "45546"
@@ -103,13 +96,6 @@ people:
     - character: "Colonel Archibald Gage"
       performer: "James Seeley"
       person_id: "52140"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "1st Corporal"
-      performer: "John Triggs"
-      person_id: "58698"
       billing: null
       start: null
       end: null
@@ -299,9 +285,7 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| 1st Corporal | John Triggs |
 | 1st Corporal; 1st Portuguese Mechanic | John Triggs |
-| 2nd Corporal | Harald Dyrenforth |
 | 2nd Corporal; 2nd Portuguese Mechanic | Harald Dyrenforth |
 | August Himmelreich | Rudolph Weiss |
 | Captain Arthur Hawkes | Grandon Rhodes |

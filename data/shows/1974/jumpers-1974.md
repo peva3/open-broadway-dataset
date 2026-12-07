@@ -149,13 +149,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Duncan McFee"
-      performer: "Robert Rhys"
-      person_id: "94729"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Bones"
       performer: "Ronald Drake"
       person_id: "95746"
@@ -187,13 +180,6 @@ people:
     - character: "Crouch"
       performer: "Walter Flanagan"
       person_id: "109057"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "William Rhys"
-      person_id: "111386"
       billing: null
       start: null
       end: null
@@ -492,10 +478,8 @@ No pre-Broadway engagement recorded.
 | Clegthorpe; Ensemble | William Rhys |
 | Crouch | Walter Flanagan |
 | Dotty | Jill Clayburgh |
-| Duncan McFee | Robert Rhys |
 | Duncan McFee; Ensemble | Robert Rhys |
 | Ensemble | Stan Picus |
-| Ensemble | William Rhys |
 | Ensemble | Bobby Lee |
 | Ensemble | Dale Muchmore |
 | Ensemble | Eddie Mekka |

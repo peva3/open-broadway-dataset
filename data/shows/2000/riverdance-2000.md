@@ -178,13 +178,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Featured Performer"
-      performer: "Eileen Martin"
-      person_id: "28772"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Amanzi Singer"
       performer: "Fana Kekana"
       person_id: "33395"
@@ -412,13 +405,6 @@ people:
     - character: "Moscow Folk Ballet Company"
       performer: "Olena Krutsenko"
       person_id: "85713"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Pat Roddy"
-      person_id: "86857"
       billing: null
       start: null
       end: null
@@ -1700,7 +1686,6 @@ No pre-Broadway engagement recorded.
 | Amanzi Singers | Ntombifuthi PamellaMhIongo |
 | Amanzi Singers | Ntombikhona Diamini |
 | Featured Performer | Tsidii Le Loka |
-| Featured Performer | Eileen Martin |
 | Flamenco Dancer | Rosa Manzano Jimenez |
 | Moscow Folk Ballet Company | Svetlana Malinina |
 | Moscow Folk Ballet Company | Vitaly Verterich |
@@ -1715,7 +1700,6 @@ No pre-Broadway engagement recorded.
 | Moscow Folk Ballet Company | Roman Brovkine |
 | Performer | Brian Kennedy |
 | Performer | Maria Pagés |
-| Performer | Pat Roddy |
 | Principal Dancer | Eileen Martin |
 | Principal Dancer | Pat Roddy |
 | Riverdance Drummers | Darren Andrews |

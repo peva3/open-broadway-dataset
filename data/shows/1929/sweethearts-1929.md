@@ -93,20 +93,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble"
-      performer: "Cecelia Stockdale"
-      person_id: "15561"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Charles Massinger"
-      person_id: "16703"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Baron Petrus Von Tromp"
       performer: "Detmar Poppen"
       person_id: "23193"
@@ -191,13 +177,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Performer"
-      performer: "Flavia Arcaro"
-      person_id: "33798"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Toinette"
       performer: "Florence Cazelle"
       person_id: "33971"
@@ -247,13 +226,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Performer"
-      performer: "Genevieve Naegele"
-      person_id: "38117"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble"
       performer: "George Koenig"
       person_id: "38975"
@@ -264,13 +236,6 @@ people:
     - character: "Ensemble"
       performer: "Gertrude Noble"
       person_id: "40331"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Gladys Baxter"
-      person_id: "40719"
       billing: null
       start: null
       end: null
@@ -380,13 +345,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Coquette"
-      performer: "Lucyle Keeling"
-      person_id: "70070"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble"
       performer: "Marion Blau"
       person_id: "73970"
@@ -443,13 +401,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Performer"
-      performer: "Paul Davin"
-      person_id: "87541"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble"
       performer: "Pearl Saunders"
       person_id: "88407"
@@ -460,20 +411,6 @@ people:
     - character: "Ensemble"
       performer: "Peggy Guilbert"
       person_id: "88573"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Richard Powell"
-      person_id: "93052"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Roland Tudor"
-      person_id: "95521"
       billing: null
       start: null
       end: null
@@ -761,7 +698,6 @@ No pre-Broadway engagement recorded.
 | Baron Petrus Von Tromp | Detmar Poppen |
 | Captain Lorent | Roland Tudor |
 | Clairette | Mary Thurman |
-| Coquette | Lucyle Keeling |
 | Coquette; Herald | Lucyle Keeling |
 | Disdainful Girl | Frances Baviello |
 | Ensemble | Theresa Masters |
@@ -771,7 +707,6 @@ No pre-Broadway engagement recorded.
 | Ensemble | William Ellis |
 | Ensemble | Blanche Shock |
 | Ensemble | Agnes Holt |
-| Ensemble | Cecelia Stockdale |
 | Ensemble | Dolly Pierce |
 | Ensemble | Dorothy Wadleigh |
 | Ensemble | Alexander Stock |
@@ -825,13 +760,6 @@ No pre-Broadway engagement recorded.
 | Mikel Mikeloviz | Richard Powell |
 | Military Girl | Frances Moore |
 | Pauline | Flavia Arcaro |
-| Performer | Charles Massinger |
-| Performer | Flavia Arcaro |
-| Performer | Genevieve Naegele |
-| Performer | Gladys Baxter |
-| Performer | Paul Davin |
-| Performer | Richard Powell |
-| Performer | Roland Tudor |
 | Prince Franz | Charles Massinger |
 | Second Footman | Bronek Wrobleski |
 | Sylvia | Gladys Baxter |

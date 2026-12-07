@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Passerby"
-      performer: "Alan Fudge"
-      person_id: "1820"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Varya"
       performer: "Betty Miller"
       person_id: "10739"
@@ -89,13 +82,6 @@ people:
     - character: "Epikhodov, Semen Panteleevich"
       performer: "Keene Curtis"
       person_id: "62943"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Servant"
-      performer: "Kermit Brown"
-      person_id: "63552"
       billing: null
       start: null
       end: null
@@ -386,12 +372,10 @@ No pre-Broadway engagement recorded.
 | Gayev, Leonid Andreyevich | Richard Woods |
 | Lopakhin, Ermolai Alekseevich | Donald Moffat |
 | Maid | Jennifer Harmon |
-| Passerby | Alan Fudge |
 | Passerby | Etain O'Malley |
 | Passerby | James Whittle |
 | Passerby | Nikos Kafkalis |
 | Ranevskaya, Lyubov Andreevna | Uta Hagen |
-| Servant | Kermit Brown |
 | Servant; Stationmaster | Kermit Brown |
 | Sharlotta Ivanovna | Nancy Walker |
 | Simeonov-Pishchik, Boris Borisovich | Sydney Walker |

@@ -86,13 +86,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble"
-      performer: "James Mellor"
-      person_id: "51913"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Olivia"
       performer: "Jane Downs"
       person_id: "52541"
@@ -110,13 +103,6 @@ people:
     - character: "Orsino"
       performer: "John Humphry"
       person_id: "57769"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Sir Andrew Aguecheek"
-      performer: "John Neville"
-      person_id: "58233"
       billing: null
       start: null
       end: null
@@ -431,7 +417,6 @@ No pre-Broadway engagement recorded.
 | Ensemble | Ursula Jenkins |
 | Ensemble | Crispian Woodgate |
 | Ensemble | Dyson Lovell |
-| Ensemble | James Mellor |
 | Ensemble | Michael Culver |
 | Ensemble | Peggy Butt |
 | Ensemble | Peter Hodgson |
@@ -448,7 +433,6 @@ No pre-Broadway engagement recorded.
 | Priest | John Gay |
 | Sea Captain | David Gardner |
 | Sebastian | Gerald Harper |
-| Sir Andrew Aguecheek | John Neville |
 | Sir Toby Belch | Joss Ackland |
 | Valentine | Peter Cellier |
 | Viola | Barbara Jefford |

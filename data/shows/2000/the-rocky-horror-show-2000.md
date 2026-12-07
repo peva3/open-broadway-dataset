@@ -45,23 +45,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Magenta"
-      performer: "Daphne Rubin Vega"
-      person_id: "21244"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Phantom"
       performer: "Deidre Goodwin"
       person_id: "22795"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Dick Cavett"
-      person_id: "23448"
       billing: null
       start: null
       end: null
@@ -76,13 +62,6 @@ people:
     - character: "Brad Majors"
       performer: "Jarrod Emick"
       person_id: "53089"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Joan Jett"
-      person_id: "55939"
       billing: null
       start: null
       end: null
@@ -115,13 +94,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Eddie"
-      performer: "Lea DeLaria"
-      person_id: "65468"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Phantom"
       performer: "Mark Price"
       person_id: "74766"
@@ -139,13 +111,6 @@ people:
     - character: "Rocky"
       performer: "Sebastian LaCause"
       person_id: "99191"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Tom Hewitt"
-      person_id: "105440"
       billing: null
       start: null
       end: null
@@ -202,13 +167,6 @@ people:
     - character: "Unnamed role"
       performer: "Robin Leach"
       person_id: "pbp-robinleach"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Dick Cavett"
-      person_id: "23448"
       billing: null
       start: null
       end: null
@@ -300,13 +258,6 @@ people:
     - character: "Unnamed role"
       performer: "Sebastian Bach"
       person_id: "pbp-sebastianbach"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Jonathan Sharp"
-      person_id: "59196"
       billing: null
       start: null
       end: null
@@ -1446,15 +1397,10 @@ No pre-Broadway engagement recorded.
 | Brad Majors | Jarrod Emick |
 | Columbia; Usherette | Joan Jett |
 | Dr. Scott; Eddie | Lea DeLaria |
-| Eddie | Lea DeLaria |
 | Frank 'N' Furter | Tom Hewitt |
 | Janet Weiss | Alice Ripley |
-| Magenta | Daphne Rubin Vega |
 | Magenta; Usherette | Daphne Rubin Vega |
 | Narrator | Dick Cavett |
-| Performer | Tom Hewitt |
-| Performer | Dick Cavett |
-| Performer | Joan Jett |
 | Performer | John Jeffrey Martin |
 | Performer | Kristen Lee Kelly |
 | Phantom | Aiko Nakasone |
@@ -1466,11 +1412,9 @@ No pre-Broadway engagement recorded.
 | Riff Raff | Raul Esparza |
 | Rocky | Sebastian LaCause |
 | Unnamed role | Terrence Mann |
-| Unnamed role | Dick Cavett |
 | Unnamed role | Ana Gasteyer |
 | Unnamed role | Jason Wooten |
 | Unnamed role | John Jeffrey Martin |
-| Unnamed role | Jonathan Sharp |
 | Unnamed role | Kristen Lee Kelly |
 | Unnamed role | Liz Larsen |
 | Unnamed role | Cindy Adams |

@@ -79,20 +79,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "King Pellinore"
-      performer: "James Valentine"
-      person_id: "52240"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Lady Anne"
-      performer: "Jean Mahlmann"
-      person_id: "53642"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble/Other Roles"
       performer: "Karen Longwell"
       person_id: "61807"
@@ -121,13 +107,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble"
-      performer: "Newton R Gilchrist"
-      person_id: "84502"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Guenevere"
       performer: "Patricia Kies"
       person_id: "87026"
@@ -138,13 +117,6 @@ people:
     - character: "Ensemble/Other Roles"
       performer: "Raymond Sage"
       person_id: "91792"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Sir Dinadan"
-      performer: "Richard Smith"
-      person_id: "93159"
       billing: null
       start: null
       end: null
@@ -198,23 +170,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Vanessa Shaw"
-      person_id: "106715"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble"
       performer: "Verda Lee Tudor"
       person_id: "106946"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Virl Andrick"
-      person_id: "108089"
       billing: null
       start: null
       end: null
@@ -988,12 +946,9 @@ No pre-Broadway engagement recorded.
 | Ensemble | Kimberly Wells |
 | Ensemble | Lisa Guignard |
 | Ensemble | Barbara Scanlon |
-| Ensemble | Newton R Gilchrist |
 | Ensemble | Raymond Sage |
 | Ensemble | Ben Starr Coates |
 | Ensemble/Other Roles | Steve Asciolla |
-| Ensemble/Other Roles | Vanessa Shaw |
-| Ensemble/Other Roles | Virl Andrick |
 | Ensemble/Other Roles | William Thomas Evans |
 | Ensemble/Other Roles | Donald Ives |
 | Ensemble/Other Roles | Karen Longwell |
@@ -1006,15 +961,12 @@ No pre-Broadway engagement recorded.
 | Ensemble; Sir Lionel | Virl Andrick |
 | Ensemble; Sir Sagramore | Cedric D. Cannon |
 | Guenevere | Patricia Kies |
-| King Pellinore | James Valentine |
-| Lady Anne | Jean Mahlmann |
 | Lancelot Du Lac | Steve Blanchard |
 | Lancelot Du Lac | Steven Blanchard |
 | Merlyn; King Pellinore | James Valentine |
 | Mordred | Tucker McCrady |
 | Performer | Tina Belis |
 | Performer | Michael J Novin |
-| Sir Dinadan | Richard Smith |
 | Sir Sagramore | Cedric Cannon |
 | Tom of Warwick | Chris Van Strander |
 

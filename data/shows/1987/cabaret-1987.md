@@ -58,13 +58,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble"
-      performer: "Caitlin Larsen"
-      person_id: "13977"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Performer"
       performer: "Candy Cook"
       person_id: "14143"
@@ -75,13 +68,6 @@ people:
     - character: "Ernst Ludwig"
       performer: "David Staller"
       person_id: "22308"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Maitre D'"
-      performer: "David Vosburgh"
-      person_id: "22386"
       billing: null
       start: null
       end: null
@@ -107,20 +93,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "German Sailor"
-      performer: "Gregory Schanuel"
-      person_id: "42008"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Jim Wolfe"
-      person_id: "55594"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "The Emcee (Master of Ceremonies)"
       performer: "Joel Grey"
       person_id: "56581"
@@ -128,30 +100,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Max"
-      performer: "Jon Vandertholen"
-      person_id: "59070"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble"
       performer: "Karen Fraction"
       person_id: "61780"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Victor"
-      performer: "Lars Rosager"
-      person_id: "64834"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Laurie Crochet"
-      person_id: "65178"
       billing: null
       start: null
       end: null
@@ -170,13 +121,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Kissing Couple (man)"
-      performer: "Mark Dovey"
-      person_id: "74618"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble"
       performer: "Mary Munger"
       person_id: "76134"
@@ -184,30 +128,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble"
-      performer: "Mary Rotella"
-      person_id: "76231"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Michelan Sisti"
-      person_id: "79371"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Fraulein Kost"
       performer: "Nora Mae Lyng"
       person_id: "85203"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Kit Kat Girl"
-      performer: "Noreen Evans"
-      person_id: "85256"
       billing: null
       start: null
       end: null
@@ -226,30 +149,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble"
-      performer: "Ruth Gottschall"
-      person_id: "97182"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Kissing Couple"
-      performer: "Sharon Lawrence"
-      person_id: "99532"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Tenor Sax (Girl Orchestra)"
       performer: "Sheila Cooper"
       person_id: "99621"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Stan Chandler"
-      person_id: "100782"
       billing: null
       start: null
       end: null
@@ -1316,21 +1218,14 @@ No pre-Broadway engagement recorded.
 | Clifford Bradshaw | Gregg Edelman |
 | Custom Official; Ensemble; Maitre D' | David Vosburgh |
 | Drums (Girl Orchestra) | Barbara Merjan |
-| Ensemble | Stan Chandler |
 | Ensemble | Steve Potfora |
 | Ensemble | Bill Derifield |
-| Ensemble | Caitlin Larsen |
 | Ensemble | Eve Potfora |
-| Ensemble | Jim Wolfe |
 | Ensemble | Karen E Fraction |
 | Ensemble | Karen Fraction |
-| Ensemble | Laurie Crochet |
 | Ensemble | Laurie Franks |
 | Ensemble | Mary Munger |
-| Ensemble | Mary Rotella |
-| Ensemble | Michelan Sisti |
 | Ensemble | Panchali Null |
-| Ensemble | Ruth Gottschall |
 | Ensemble; First Waiter | Stan Chandler |
 | Ensemble; German Sailor | Gregory Schanuel |
 | Ensemble; German Sailor | Jim Wolfe |
@@ -1348,14 +1243,8 @@ No pre-Broadway engagement recorded.
 | Fraulein Kost | Nora Mae Lyng |
 | Fraulein Schneider | Regina Resnik |
 | German Sailor | Greg Schanuel |
-| German Sailor | Gregory Schanuel |
 | Herr Schultz | Werner Klemperer |
-| Kissing Couple | Sharon Lawrence |
-| Kissing Couple (man) | Mark Dovey |
-| Kit Kat Girl | Noreen Evans |
-| Maitre D' | David Vosburgh |
 | Master of Ceremonies | Joel Grey |
-| Max | Jon Vandertholen |
 | Performer | Candy Cook |
 | Performer | Aurelio Padron |
 | Sally Bowles | Alyson Reed |
@@ -1363,7 +1252,6 @@ No pre-Broadway engagement recorded.
 | The Emcee (Master of Ceremonies) | Joel Grey |
 | Unnamed role | Mary Munger |
 | Unnamed role | Peg Murray |
-| Victor | Lars Rosager |
 
 Roles are alphabetical; the source does not preserve billing order.
 

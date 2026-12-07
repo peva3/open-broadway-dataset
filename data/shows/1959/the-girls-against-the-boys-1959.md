@@ -30,27 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Other Patron"
-      performer: "Al Fiorella"
-      person_id: "1574"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Beatrice Salten"
-      person_id: "8881"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Monroe Fuller"
-      performer: "Bert Lahr"
-      person_id: "9880"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Father"
       performer: "Bob Roman"
       person_id: "12136"
@@ -72,20 +51,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Other Patron"
-      performer: "Cy Young"
-      person_id: "20168"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Counselor"
-      performer: "Dick Van+Dyke"
-      person_id: "23534"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Performer"
       performer: "Dorothy Greener"
       person_id: "25113"
@@ -100,27 +65,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Performer"
-      performer: "Imelda De Martin"
-      person_id: "48175"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Jimmy Sisco"
-      person_id: "55703"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Other Patron"
-      performer: "Jo Ann Tenney"
-      person_id: "55745"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Mother"
       performer: "Joy Nichols"
       person_id: "60463"
@@ -128,30 +72,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Tawny"
-      performer: "June L Walker"
-      person_id: "61451"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "\"The Girls Against the Boys\" Performer"
       performer: "Mace Barrett"
       person_id: "71176"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Mal Throne"
-      person_id: "71734"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Bridesmaid"
-      performer: "Margaret Gathright"
-      person_id: "72428"
       billing: null
       start: null
       end: null
@@ -170,37 +93,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Performer"
-      performer: "Mitchell Nutick"
-      person_id: "81207"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Duck"
-      performer: "Mona Pivar"
-      person_id: "81620"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "She"
-      performer: "Nancy Walker"
-      person_id: "83611"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "One of Four People"
       performer: "Nina Popova"
       person_id: "84964"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Goat"
-      performer: "Noel Schwartz"
-      person_id: "85106"
       billing: null
       start: null
       end: null
@@ -212,37 +107,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Performer"
-      performer: "Ray Pointer"
-      person_id: "91596"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "\"I Gotta Have You\" Performer"
       performer: "Richard France"
       person_id: "92728"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Skunk"
-      performer: "Roger Le Page"
-      person_id: "95410"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Bridesmaid"
-      performer: "Sandra Devlin"
-      person_id: "98476"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Shelley Berman"
-      person_id: "99708"
       billing: null
       start: null
       end: null
@@ -747,24 +614,19 @@ No pre-Broadway engagement recorded.
 | "Where Did We Go? Out" Performer | Maureen Bailey |
 | Best Man | Richard France |
 | Bride | Imelda De Martin |
-| Bridesmaid | Margaret Gathright |
-| Bridesmaid | Sandra Devlin |
 | Bridesmaid; Butler; Mother in "Nightflight"; Show Girl | Buzz Halliday |
 | Bridesmaid; Duck; Other Patron; Show Girl | Mona Pivar |
 | Bridesmaid; Girl in "Light Travelin' Man"; Show Girl | Margaret Gathright |
 | Bridesmaid; Girl in "Light Travelin' Man"; Snake; Treasurer | Sandra Devlin |
 | Butler; Observer; One of Four People | Mace Barrett |
-| Counselor | Dick Van+Dyke |
 | Counselor; Groom; He; Jock | Dick Van+Dyke |
 | Counterman; Duck | Ray Pointer |
 | Cynthia; Girl in "Nightflight"; Mother in "Girls and Boys" | Joy Nichols |
 | Doorman; Man; Other Patron | Mal Throne |
-| Duck | Mona Pivar |
 | Essie; She; Wife | Nancy Walker |
 | Father | Bob Roman |
 | Father; Man At Center Table; One of Four People | Robert Roman |
 | Girl in "Light Travelin' Man"; Show Girl; Skunk | Carol Jane Abney |
-| Goat | Noel Schwartz |
 | Goat; Max | Noel Schwartz |
 | Harry; Husband; Monroe Fuller; Passenger | Bert Lahr |
 | Hostess; Stella; Tawny | June L Walker |
@@ -774,29 +636,15 @@ No pre-Broadway engagement recorded.
 | Lamb; Other Patron; Show Girl | Jo Ann Tenney |
 | Maid of Honor | Maureen Bailey |
 | Male Dancer; Other Patron; Skunk | Roger Le Page |
-| Monroe Fuller | Bert Lahr |
 | Mother | Joy Nichols |
 | One of Four People | Nina Popova |
 | One of Four People; Other Patron | Cy Young |
-| Other Patron | Al Fiorella |
-| Other Patron | Cy Young |
-| Other Patron | Jo Ann Tenney |
 | Other Patron; Wolf | Al Fiorella |
 | Performer | Dorothy Greener |
-| Performer | Imelda De Martin |
-| Performer | Jimmy Sisco |
-| Performer | Mal Throne |
-| Performer | Mitchell Nutick |
-| Performer | Beatrice Salten |
 | Performer | Phil Leeds |
-| Performer | Ray Pointer |
-| Performer | Shelley Berman |
 | Rabbit | Mitchell Nutick |
 | Rabbit; Usher | Beatrice Salten |
-| She | Nancy Walker |
 | Show Girl | Ellen Graff |
-| Skunk | Roger Le Page |
-| Tawny | June L Walker |
 | Waiter | Martin Charnin |
 
 Roles are alphabetical; the source does not preserve billing order.

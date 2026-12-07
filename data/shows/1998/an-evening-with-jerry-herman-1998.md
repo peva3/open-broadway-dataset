@@ -38,22 +38,8 @@ people:
       end: null
       note: null
     - character: "Performer"
-      performer: "Florence Lacey"
-      person_id: "34118"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
       performer: "Jerry Herman"
       person_id: "54944"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Lee Roy Reams"
-      person_id: "65718"
       billing: null
       start: null
       end: null
@@ -371,10 +357,8 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| Performer | Florence Lacey |
 | Performer | Alix Korey |
 | Performer | Jerry Herman |
-| Performer | Lee Roy Reams |
 | Vocalist | Florence Lacey |
 | Vocalist | Lee Roy Reams |
 

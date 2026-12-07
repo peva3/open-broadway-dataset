@@ -37,13 +37,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Prisoner"
-      performer: "André Steve Thompson"
-      person_id: "4852"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Choir Boy"
       performer: "Brandon Perry"
       person_id: "12668"
@@ -72,23 +65,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Radio Technician"
-      performer: "Hans Hoffman"
-      person_id: "43106"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Maggie Cutler"
       performer: "Harriet Harris"
       person_id: "43544"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Expressman (Act II)"
-      performer: "Ian Blackman"
-      person_id: "47899"
       billing: null
       start: null
       end: null
@@ -180,13 +159,6 @@ people:
     - character: "Choir Boy"
       performer: "Matthew Salvatore"
       person_id: "76765"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Deputy"
-      performer: "Michael Bakkensen"
-      person_id: "78435"
       billing: null
       start: null
       end: null
@@ -844,12 +816,10 @@ No pre-Broadway engagement recorded.
 | Choir Boy | Jozef Fahey |
 | Choir Boy | Matthew Salvatore |
 | Choir Boy | Ryan Torino |
-| Deputy | Michael Bakkensen |
 | Deputy; Expressman (Act II); Prisoner | Michael Bakkensen |
 | Deputy; Prison Guard; Radio Technician | Hans Hoffman |
 | Dr. Bradley | William Duell |
 | Dr. Bradley | Michael McKenzie |
-| Expressman (Act II) | Ian Blackman |
 | Expressman (Act II); Expressman (Act III); Mr. Westcott; Police Officer; Prisoner | Ian Blackman |
 | Expressman (Act III); Prisoner; Radio Technician | André Steve Thompson |
 | Harriet Stanley | Ruby Holbrook |
@@ -865,9 +835,7 @@ No pre-Broadway engagement recorded.
 | Mrs. Ernest W. Stanley | Linda Stephens |
 | Mrs. McCutcheon | Julie Halston |
 | Prison Guard | Brian Schreier |
-| Prisoner | André Steve Thompson |
 | Professor Metz | Stephen DeRosa |
-| Radio Technician | Hans Hoffman |
 | Richard Stanley | Zach Shaffer |
 | Sandy | Ryan Shively |
 | Sarah | Julie Boyd |

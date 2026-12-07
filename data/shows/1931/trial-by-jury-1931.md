@@ -31,64 +31,8 @@ venues:
 people:
   cast:
     - character: "Chorus"
-      performer: "Adele Story"
-      person_id: "1048"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Chorus"
-      performer: "Allan Ware"
-      person_id: "3726"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Chorus"
       performer: "Bernard Lane"
       person_id: "9634"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Chorus"
-      performer: "Bert Melrose"
-      person_id: "9895"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Chorus"
-      performer: "Felix Noonan"
-      person_id: "33630"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Chorus"
-      performer: "Frances Baviello"
-      person_id: "34543"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Chorus"
-      performer: "Frances Moore"
-      person_id: "34760"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Chorus"
-      performer: "Francis Clark"
-      person_id: "34977"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Chorus"
-      performer: "Frank Dowling"
-      person_id: "35398"
       billing: null
       start: null
       end: null
@@ -100,13 +44,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Chorus"
-      performer: "Frank Murray"
-      person_id: "35797"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Foreman of the Jury"
       performer: "Frederick Persson"
       person_id: "37015"
@@ -114,51 +51,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Chorus"
-      performer: "Gertrude Waldon"
-      person_id: "40387"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Chorus"
-      performer: "Harriet Gottlieb"
-      person_id: "43535"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Chorus"
-      performer: "Harrison Fuller"
-      person_id: "43679"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Chorus"
-      performer: "Hobson Young"
-      person_id: "47107"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "The Defendant"
       performer: "Howard Marsh"
       person_id: "47480"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Chorus"
-      performer: "Isabel Norwood"
-      person_id: "48928"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Chorus"
-      performer: "John Cardini"
-      person_id: "57075"
       billing: null
       start: null
       end: null
@@ -171,85 +66,8 @@ people:
       end: null
       note: null
     - character: "Chorus"
-      performer: "Katherine Calle"
-      person_id: "62219"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Chorus"
-      performer: "Lillian Koniver"
-      person_id: "67435"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Chorus"
-      performer: "Mabel Thompson"
-      person_id: "71117"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Chorus"
-      performer: "Marie Kelley"
-      person_id: "73540"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Chorus"
-      performer: "Martin Lilienfield"
-      person_id: "75304"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Chorus"
-      performer: "Mary Harper"
-      person_id: "75839"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Chorus"
       performer: "Mary Joe Matthews"
       person_id: "75928"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Chorus"
-      performer: "Marynia Apel"
-      person_id: "76408"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Chorus"
-      performer: "Olga Schumacher"
-      person_id: "85797"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Chorus"
-      performer: "Patricia Clark"
-      person_id: "86947"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Chorus"
-      performer: "Patrick Quinton"
-      person_id: "87249"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Chorus"
-      performer: "Rosa Rubenstein"
-      person_id: "95926"
       billing: null
       start: null
       end: null
@@ -672,37 +490,11 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| Chorus | Adele Story |
 | Chorus | Carroll Godwin |
-| Chorus | Felix Noonan |
-| Chorus | Frances Baviello |
-| Chorus | Frances Moore |
-| Chorus | Francis Clark |
-| Chorus | Frank Dowling |
-| Chorus | Frank Murray |
-| Chorus | Allan Ware |
-| Chorus | Gertrude Waldon |
 | Chorus | Harold Raymond |
-| Chorus | Harriet Gottlieb |
-| Chorus | Harrison Fuller |
-| Chorus | Hobson Young |
-| Chorus | Isabel Norwood |
-| Chorus | John Cardini |
-| Chorus | Katherine Calle |
-| Chorus | Lillian Koniver |
-| Chorus | Mabel Thompson |
-| Chorus | Marie Kelley |
-| Chorus | Martin Lilienfield |
-| Chorus | Mary Harper |
 | Chorus | Mary Joe Matthews |
-| Chorus | Marynia Apel |
-| Chorus | Olga Schumacher |
-| Chorus | Patricia Clark |
-| Chorus | Patrick Quinton |
-| Chorus | Rosa Rubenstein |
 | Chorus | Rosalyn Shaw |
 | Chorus | Bernard Lane |
-| Chorus | Bert Melrose |
 | Chorus of Jurymen, Bridesmaid and Public | Adele Story |
 | Chorus of Jurymen, Bridesmaid and Public | Felix Noonan |
 | Chorus of Jurymen, Bridesmaid and Public | Frances Baviello |

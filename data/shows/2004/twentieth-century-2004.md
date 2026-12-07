@@ -86,13 +86,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "First Detective"
-      performer: "Patrick Boll"
-      person_id: "87149"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Porter"
       performer: "Robert Jiménez"
       person_id: "94311"
@@ -103,13 +96,6 @@ people:
     - character: "George Smith"
       performer: "Ryan Shively"
       person_id: "97560"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "First Beard"
-      performer: "Stephen DeRosa"
-      person_id: "101242"
       billing: null
       start: null
       end: null
@@ -733,9 +719,7 @@ No pre-Broadway engagement recorded.
 | Ensemble | Bill English |
 | Ensemble | Darian Dauchan |
 | Ensemble; First Detective | Patrick Boll |
-| First Beard | Stephen DeRosa |
 | First Beard; Max Jacobs | Stephen DeRosa |
-| First Detective | Patrick Boll |
 | George Smith | Ryan Shively |
 | Grover Lockwood | Jonathan Walker |
 | Ida Webb | Julie Halston |

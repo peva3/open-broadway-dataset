@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Ensemble/Other Roles"
-      performer: "Barbara Nichols"
-      person_id: "8342"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Delivery Boy"
       performer: "Barry Ryan"
       person_id: "8590"
@@ -87,36 +80,8 @@ people:
       end: null
       note: null
     - character: "Ensemble/Other Roles"
-      performer: "Eleanor Boleyn"
-      person_id: "28985"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
       performer: "Eleanor Fairchild"
       person_id: "29034"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Fraser"
-      performer: "Ethel Martin"
-      person_id: "32122"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dancer"
-      performer: "Frances Krell"
-      person_id: "34708"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dancer"
-      performer: "George Martin"
-      person_id: "39096"
       billing: null
       start: null
       end: null
@@ -124,13 +89,6 @@ people:
     - character: "Dancer"
       performer: "George Vosburgh"
       person_id: "39528"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Francine"
-      performer: "Gloria O'Malley"
-      person_id: "41119"
       billing: null
       start: null
       end: null
@@ -185,27 +143,6 @@ people:
       end: null
       note: null
     - character: "Dancer"
-      performer: "Ina Learner"
-      person_id: "48211"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Jack Waldron"
-      person_id: "50723"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dancer"
-      performer: "Janyce Ann Wagner"
-      person_id: "53047"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dancer"
       performer: "Jean Goodall"
       person_id: "53570"
       billing: null
@@ -219,23 +156,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Lewis Bolyard"
-      person_id: "66997"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ludlow Lowell"
       performer: "Lionel Stander"
       person_id: "67936"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dancer"
-      performer: "Lynn Joelson"
-      person_id: "70442"
       billing: null
       start: null
       end: null
@@ -276,13 +199,6 @@ people:
       end: null
       note: null
     - character: "Ensemble/Other Roles"
-      performer: "Phyllis Dorne"
-      person_id: "90035"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
       performer: "Ray Kyle"
       person_id: "91558"
       billing: null
@@ -297,20 +213,6 @@ people:
       end: null
       note: null
     - character: "Dancer"
-      performer: "Rita Tanno"
-      person_id: "93545"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Robert Fortier"
-      person_id: "94115"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dancer"
       performer: "Stanley Simmons"
       person_id: "100956"
       billing: null
@@ -320,20 +222,6 @@ people:
     - character: "Ensemble/Other Roles"
       performer: "\"ii\" Stanley Simmons"
       person_id: "100958"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "T J Halligan"
-      person_id: "102798"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Amarilla"
-      performer: "Thelma Tadlock"
-      person_id: "104070"
       billing: null
       start: null
       end: null
@@ -1288,7 +1176,6 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Adele; Dancer | Rita Tanno |
 | Agnes; Dancer | Janyce Ann Wagner |
-| Amarilla | Thelma Tadlock |
 | Amarilla; Dancer | Thelma Tadlock |
 | Commissioner O'Brien | T J Halligan |
 | Commissioner O'Brien | Reed Allyn |
@@ -1297,22 +1184,16 @@ No pre-Broadway engagement recorded.
 | Dancer | Buzz Miller |
 | Dancer | David Neuman |
 | Dancer | Eleanor Fairchild |
-| Dancer | Frances Krell |
-| Dancer | George Martin |
 | Dancer | George Vosburgh |
 | Dancer | Hank Brunjes |
 | Dancer | Harry Asmus |
 | Dancer | Helene Keller |
-| Dancer | Ina Learner |
-| Dancer | Janyce Ann Wagner |
 | Dancer | Jean Goodall |
 | Dancer | June McCain |
-| Dancer | Lynn Joelson |
 | Dancer | Norma Thornton |
 | Dancer | Patty Ann Jackson |
 | Dancer | Peter Holmes |
 | Dancer | Ray Kyle |
-| Dancer | Rita Tanno |
 | Dancer; Diane | Frances Krell |
 | Dancer; Dottie | Lynn Joelson |
 | Dancer; Francine | Gloria O'Malley |
@@ -1323,25 +1204,16 @@ No pre-Broadway engagement recorded.
 | Dancer; Waiter | George Martin |
 | Delivery Boy | Barry Ryan |
 | Ensemble/Other Roles | "ii" Stanley Simmons |
-| Ensemble/Other Roles | T J Halligan |
 | Ensemble/Other Roles | Bonnie Brae |
 | Ensemble/Other Roles | Buzz Miller |
 | Ensemble/Other Roles | David Neuman |
-| Ensemble/Other Roles | Eleanor Boleyn |
 | Ensemble/Other Roles | Eleanor Fairchild |
 | Ensemble/Other Roles | Hank Brunjes |
 | Ensemble/Other Roles | Harry Asmus |
 | Ensemble/Other Roles | Helene Keller |
-| Ensemble/Other Roles | Jack Waldron |
 | Ensemble/Other Roles | June McCain |
-| Ensemble/Other Roles | Lewis Bolyard |
-| Ensemble/Other Roles | Barbara Nichols |
-| Ensemble/Other Roles | Phyllis Dorne |
 | Ensemble/Other Roles | Ray Kyle |
-| Ensemble/Other Roles | Robert Fortier |
 | Ernest | Gordon Peters |
-| Francine | Gloria O'Malley |
-| Fraser | Ethel Martin |
 | Gladys Bumps | Helen Gallagher |
 | Joey Evans | Bob Fosse |
 | Joey Evans | Harold Lang |

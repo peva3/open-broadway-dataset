@@ -58,13 +58,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Villager"
-      performer: "Daniel Ades"
-      person_id: "20855"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Francesco"
       performer: "Dino Terranova"
       person_id: "23619"
@@ -75,13 +68,6 @@ people:
     - character: "Ascolini"
       performer: "Emlyn Williams"
       person_id: "30817"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Assistant to the Defense"
-      performer: "Frank Savino"
-      person_id: "35936"
       billing: null
       start: null
       end: null
@@ -152,13 +138,6 @@ people:
     - character: "Carlo"
       performer: "Rip Torn"
       person_id: "93428"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Villager"
-      performer: "Robert J Lance"
-      person_id: "94289"
       billing: null
       start: null
       end: null
@@ -540,7 +519,6 @@ No pre-Broadway engagement recorded.
 | Anna Albertini | Janet Margolin |
 | Antonio | Al Viola |
 | Ascolini | Emlyn Williams |
-| Assistant to the Defense | Frank Savino |
 | Assistant to the Defense; Villager | Frank Savino |
 | Assistant to the Prosecutor; Villager | Daniel Ades |
 | Carlo | Rip Torn |
@@ -561,9 +539,7 @@ No pre-Broadway engagement recorded.
 | Sergeant Manzoni | Vincent Gardenia |
 | The Prosecutor | Frederic Tozere |
 | Valeria | Joanne Linville |
-| Villager | Daniel Ades |
 | Villager | Lynn Morris |
-| Villager | Robert J Lance |
 | Villager | Sal Lombardo |
 | Villager | Salvatore Lombardo |
 

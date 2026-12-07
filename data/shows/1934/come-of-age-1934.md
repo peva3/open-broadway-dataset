@@ -45,13 +45,6 @@ people:
       end: null
       note: null
     - character: "Friend of the Woman"
-      performer: "Dorothy Johnson"
-      person_id: "25174"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Friend of the Woman"
       performer: "Edna James"
       person_id: "27462"
       billing: null
@@ -68,13 +61,6 @@ people:
     - character: "Friend of the Woman"
       performer: "Harold Webster"
       person_id: "43472"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "River Music"
-      performer: "Helen Wills"
-      person_id: "45700"
       billing: null
       start: null
       end: null
@@ -131,13 +117,6 @@ people:
     - character: "An Entertainer"
       performer: "Muriel Rahn"
       person_id: "82979"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Singer for the Boy"
-      performer: "Ralph Stuart"
-      person_id: "91199"
       billing: null
       start: null
       end: null
@@ -341,7 +320,6 @@ No pre-Broadway engagement recorded.
 | Friend of the Woman | Virginia Volland |
 | Friend of the Woman | Wheeler Dryden |
 | Friend of the Woman | Clara Palmer |
-| Friend of the Woman | Dorothy Johnson |
 | Friend of the Woman | Edna James |
 | Friend of the Woman | Alice Swanson |
 | Friend of the Woman | Harold Webster |
@@ -354,9 +332,7 @@ No pre-Broadway engagement recorded.
 | Friend of the Woman; Singer for the Boy | Ralph Stuart |
 | Friend of the Woman; Singer for the Woman | Dorothy Johnson |
 | Man | John W Austin |
-| River Music | Helen Wills |
 | Shadow of Death | Frederick G Lewis |
-| Singer for the Boy | Ralph Stuart |
 | Woman | Judith Anderson |
 
 Roles are alphabetical; the source does not preserve billing order.

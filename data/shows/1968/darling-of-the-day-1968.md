@@ -39,13 +39,6 @@ people:
       end: null
       note: null
     - character: "Dancer"
-      performer: "Beth Howland"
-      person_id: "10309"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dancer"
       performer: "Bonnie Ano"
       person_id: "12387"
       billing: null
@@ -62,13 +55,6 @@ people:
     - character: "Mrs. Leek"
       performer: "Camila Ashland"
       person_id: "14056"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Singer"
-      performer: "Carl Nicholas"
-      person_id: "14348"
       billing: null
       start: null
       end: null
@@ -102,13 +88,6 @@ people:
       end: null
       note: null
     - character: "Dancer"
-      performer: "Fred Siretta"
-      person_id: "36636"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dancer"
       performer: "George Lee"
       person_id: "39018"
       billing: null
@@ -129,13 +108,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Dancer"
-      performer: "Herb Wilson"
-      person_id: "46507"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Singer"
       performer: "Jeannette Seibert"
       person_id: "54098"
@@ -150,13 +122,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Constable"
-      performer: "John Aman"
-      person_id: "56769"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Daphne"
       performer: "Joy Nichols"
       person_id: "60463"
@@ -167,20 +132,6 @@ people:
     - character: "Singer"
       performer: "Kay Oslin"
       person_id: "62870"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Singer"
-      performer: "Larry Brucker"
-      person_id: "64656"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Doctor"
-      performer: "Leo Leyden"
-      person_id: "66104"
       billing: null
       start: null
       end: null
@@ -234,13 +185,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Frame Maker"
-      performer: "Paul Eichel"
-      person_id: "87581"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Oxford"
       performer: "Peter Woodthorpe"
       person_id: "89486"
@@ -258,20 +202,6 @@ people:
     - character: "Dancer"
       performer: "Reby Howells"
       person_id: "91921"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Singer"
-      performer: "Reid Klein"
-      person_id: "92079"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Cabby"
-      performer: "Ross Miles"
-      person_id: "96409"
       billing: null
       start: null
       end: null
@@ -765,30 +695,23 @@ No pre-Broadway engagement recorded.
 | Alice Challice | Patricia Routledge |
 | Attendant; Singer | Larry Brucker |
 | Bert | Marc Jordan |
-| Cabby | Ross Miles |
 | Cabby; Dancer | Ross Miles |
-| Constable | John Aman |
 | Constable; Equerry; Singer | John Aman |
 | Curate; Dancer | Fred Siretta |
 | Curate; Dancer | Herb Wilson |
-| Dancer | Beth Howland |
 | Dancer | Bonnie Ano |
 | Dancer | Christopher Chadman |
 | Dancer | Denise Winston |
-| Dancer | Fred Siretta |
 | Dancer | George Lee |
 | Dancer | "i" George Lee |
 | Dancer | Georgianne Thon |
-| Dancer | Herb Wilson |
 | Dancer | Jim May |
 | Dancer | Phyllis Wallach |
 | Dancer | Reby Howells |
 | Daphne | Joy Nichols |
 | Doctor | Zale Kessler |
-| Doctor | Leo Leyden |
 | Doctor; Judge | Leo Leyden |
 | Duncan | Mitchell Jason |
-| Frame Maker | Paul Eichel |
 | Frame Maker; Singer | Paul Eichel |
 | Henry Leek | Charles Welch |
 | Lady Vale | Brenda Forbes |
@@ -798,15 +721,12 @@ No pre-Broadway engagement recorded.
 | Pennington | Michael Lewis |
 | Priam Farll | Vincent Price |
 | Rosalind; Dancer | Beth Howland |
-| Singer | Carl Nicholas |
 | Singer | Albert Zimmerman |
 | Singer | Jeannette Seibert |
 | Singer | Kay Oslin |
-| Singer | Larry Brucker |
 | Singer | Maggie Task |
 | Singer | Maggie Worth |
 | Singer | Marian Haraldson |
-| Singer | Reid Klein |
 | Sydney; Singer | Reid Klein |
 | The King | Charles Gerald |
 

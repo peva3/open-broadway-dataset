@@ -45,51 +45,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Pirate"
-      performer: "Andy Ferrara"
-      person_id: "4864"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Liza"
-      performer: "Anne McVey"
-      person_id: "5874"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Pirate/Indian"
-      performer: "Barry Ramsey"
-      person_id: "8586"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Nana"
-      performer: "Bill Bateman"
-      person_id: "11036"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "John Darling"
       performer: "Britt West"
       person_id: "13018"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Indian"
-      performer: "Calvin Smith"
-      person_id: "14024"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Gentleman Starkey"
-      performer: "Carl Packard"
-      person_id: "14352"
       billing: null
       start: null
       end: null
@@ -122,23 +80,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Wendy Darling"
-      performer: "Cindy Robinson"
-      person_id: "18268"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "2d Twin"
       performer: "Courtney Wyn"
       person_id: "19916"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Pirate"
-      performer: "David Thomé"
-      person_id: "22343"
       billing: null
       start: null
       end: null
@@ -192,13 +136,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Wendy (Grown Up)"
-      performer: "Lauren Thompson"
-      person_id: "65100"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Captain Hook/Mr. Darling"
       performer: "Stephen Hanan"
       person_id: "101289"
@@ -209,13 +146,6 @@ people:
     - character: "Pirate/Indian"
       performer: "Timothy Talman"
       person_id: "105106"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Captain Hook; Mr. Darling"
-      performer: "Stephen Hanan"
-      person_id: "101289"
       billing: null
       start: null
       end: null
@@ -276,23 +206,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Indian; Pirate"
-      performer: "Joseph Savant"
-      person_id: "59995"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Cecco; Indian; Pirate"
       performer: "Calvin Smith"
       person_id: "14024"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Indian; Pirate"
-      performer: "Timothy Talman"
-      person_id: "105106"
       billing: null
       start: null
       end: null
@@ -307,13 +223,6 @@ people:
     - character: "Mrs. Darling; Wendy (Grown Up)"
       performer: "Lauren Thompson"
       person_id: "65100"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Indian; Pirate"
-      performer: "John Wilkerson"
-      person_id: "58833"
       billing: null
       start: null
       end: null
@@ -777,42 +686,29 @@ No pre-Broadway engagement recorded.
 | 2nd Twin | Courtney Wyn |
 | Bill Jukes; Indian; Pirate | Andy Ferrara |
 | Captain Hook/Mr. Darling | Stephen Hanan |
-| Captain Hook; Mr. Darling | Stephen Hanan |
 | Cecco; Indian; Pirate | Calvin Smith |
 | Crocodile; Indian; Noodler; Pirate | Barry Ramsey |
 | Curly | Alon Williams |
-| Gentleman Starkey | Carl Packard |
 | Gentleman Starkey; Indian; Pirate | Carl Packard |
-| Indian | Calvin Smith |
 | Indian; Liza; Pirate | Anne McVey |
 | Indian; Nana; Pirate | Bill Bateman |
 | Indian; Peter Pan | Christian Monte |
-| Indian; Pirate | Timothy Talman |
 | Indian; Pirate | David Thomé |
-| Indian; Pirate | John Wilkerson |
-| Indian; Pirate | Joseph Savant |
 | Jane; Wendy Darling | Cindy Robinson |
 | John Darling | Britt West |
-| Liza | Anne McVey |
 | Michael Darling | Chad Hutchison |
 | Mr. Smee | Don Potter |
 | Mrs. Darling; Wendy (Grown Up) | Lauren Thompson |
-| Nana | Bill Bateman |
 | Performer | Jim Alexander |
 | Peter Pan | Cathy Rigby |
-| Pirate | David Thomé |
-| Pirate | Andy Ferrara |
 | Pirate/Indian | Timothy Talman |
 | Pirate/Indian | Christian Monte |
 | Pirate/Indian | John Wilkerson |
 | Pirate/Indian | Joseph Savant |
-| Pirate/Indian | Barry Ramsey |
 | Slightly | Christopher Ayres |
 | The Never Bear | Adam Ehrenworth |
 | Tiger Lily | Holly Irwin |
 | Tootles | Julian Brightman |
-| Wendy (Grown Up) | Lauren Thompson |
-| Wendy Darling | Cindy Robinson |
 
 Roles are alphabetical; the source does not preserve billing order.
 

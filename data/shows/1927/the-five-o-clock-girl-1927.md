@@ -86,30 +86,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Maisie"
-      performer: "Biddy Wilkenson"
-      person_id: "11009"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Billy"
-      performer: "Billy Walsh"
-      person_id: "11631"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble"
       performer: "Bobby Morris"
       person_id: "12309"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Jane"
-      performer: "Brownie Walsh"
-      person_id: "13108"
       billing: null
       start: null
       end: null
@@ -131,13 +110,6 @@ people:
     - character: "Ensemble"
       performer: "Charles Conklin"
       person_id: "16110"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Footman"
-      performer: "Chester Bennett"
-      person_id: "17529"
       billing: null
       start: null
       end: null
@@ -205,13 +177,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Marie"
-      performer: "Frances Thress"
-      person_id: "34846"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Jasper Cobb"
       performer: "Frank McNellis"
       person_id: "35764"
@@ -222,13 +187,6 @@ people:
     - character: "Ensemble"
       performer: "Fred Maye"
       person_id: "36541"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ethel"
-      performer: "Gloria Gilbert"
-      person_id: "41066"
       billing: null
       start: null
       end: null
@@ -264,13 +222,6 @@ people:
     - character: "Ensemble"
       performer: "Helen Sanderson"
       person_id: "45575"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Jack Hughes"
-      person_id: "50346"
       billing: null
       start: null
       end: null
@@ -317,13 +268,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Dorothy"
-      performer: "Lola De Lille"
-      person_id: "68410"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Hudgins"
       performer: "Louis John Bartels"
       person_id: "69138"
@@ -348,13 +292,6 @@ people:
     - character: "Ensemble"
       performer: "Marion Booth"
       person_id: "73972"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Priscilla"
-      performer: "Marjorie Phillips"
-      person_id: "74471"
       billing: null
       start: null
       end: null
@@ -488,13 +425,6 @@ people:
     - character: "Madame Rosalie"
       performer: "Vahrah Verba"
       person_id: "106520"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Vera Trett"
-      person_id: "106935"
       billing: null
       start: null
       end: null
@@ -827,15 +757,12 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| Billy | Billy Walsh |
 | Billy; Ensemble | Billy Walsh |
 | Cora Wainwright | Allys Dwyer |
-| Dorothy | Lola De Lille |
 | Dorothy; Ensemble | Lola De Lille |
 | Elsie; Ensemble | Vera Trett |
 | Ensemble | Ted Schultz |
 | Ensemble | Ted White |
-| Ensemble | Vera Trett |
 | Ensemble | Verdi Milli |
 | Ensemble | Virginia Hassell |
 | Ensemble | Virginia Moore |
@@ -861,7 +788,6 @@ No pre-Broadway engagement recorded.
 | Ensemble | Helen Madigan |
 | Ensemble | Helen Mirtel |
 | Ensemble | Helen Sanderson |
-| Ensemble | Jack Hughes |
 | Ensemble | Jack Kay |
 | Ensemble | Jane Lauderdale |
 | Ensemble | Jessie Madison |
@@ -884,28 +810,22 @@ No pre-Broadway engagement recorded.
 | Ensemble | Ruby Poe |
 | Ensemble | Russell Ash |
 | Ensemble | Arthur May |
-| Ethel | Gloria Gilbert |
 | Ethel; Sam | Gloria Gilbert |
 | Eugene; Ensemble | Mary Philips |
-| Footman | Chester Bennett |
 | Footman; Ensemble | Chester Bennett |
 | Gerald Brooks | Oscar Shaw |
 | Hudgins | Louis John Bartels |
-| Jane | Brownie Walsh |
 | Jane; Ensemble | Brownie Walsh |
 | Jasper Cobb | Frank McNellis |
 | Jules | Michael Barroy |
 | Madame Rosalie | Vahrah Verba |
-| Maisie | Biddy Wilkenson |
 | Maisie; Ensemble | Biddy Wilkenson |
-| Marie | Frances Thress |
 | Marie; Ensemble | Frances Thress |
 | Molly | Marian Bonnell |
 | Oswald | Sam Lee |
 | Patricia Brown | Mary Eaton |
 | Photographer; Ensemble | Jack Hughes |
 | Policeman | Carl Judd |
-| Priscilla | Marjorie Phillips |
 | Priscilla; Ensemble | Marjorie Phillips |
 | Ronnie Webb | Danny Dare |
 | Roy | Al Shaw |

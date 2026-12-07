@@ -58,13 +58,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Frederick"
-      performer: "David Leonard"
-      person_id: "21982"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble"
       performer: "Doloris Hudson"
       person_id: "23845"
@@ -117,13 +110,6 @@ people:
     - character: "Ensemble"
       performer: "John Lund"
       person_id: "58008"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "William"
-      performer: "Kenneth Tobey"
-      person_id: "63461"
       billing: null
       start: null
       end: null
@@ -373,7 +359,6 @@ No pre-Broadway engagement recorded.
 | Ensemble | John Lund |
 | Ensemble | Randolph Echols |
 | Ensemble | Ruth Krakovska |
-| Frederick | David Leonard |
 | Jacques | Philip Bourneuf |
 | Le Beau | John Lorenz |
 | Oliver | Arthur L Sachs |
@@ -383,7 +368,6 @@ No pre-Broadway engagement recorded.
 | Silvius | John Call |
 | Sir Oliver Martext | James O'Neill |
 | Touchstone | Leonard Elliott |
-| William | Kenneth Tobey |
 
 Roles are alphabetical; the source does not preserve billing order.
 

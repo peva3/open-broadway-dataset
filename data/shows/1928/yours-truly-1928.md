@@ -72,20 +72,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "A Bowery Rose"
-      performer: "Eunice Hall"
-      person_id: "32542"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Miss Butterfield"
-      performer: "Eve Johnston"
-      person_id: "32767"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Mary Stillwell"
       performer: "Evelyn Hoey"
       person_id: "32905"
@@ -96,13 +82,6 @@ people:
     - character: "Chang"
       performer: "Forrest Yarnall"
       person_id: "34455"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Miss Glendening"
-      performer: "Gladys Lake"
-      person_id: "40818"
       billing: null
       start: null
       end: null
@@ -128,13 +107,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Bandit"
-      performer: "Jean Kirkland"
-      person_id: "53615"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Mac"
       performer: "John Kearney"
       person_id: "57866"
@@ -145,13 +117,6 @@ people:
     - character: "Truly"
       performer: "Leon Errol"
       person_id: "66201"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ruth"
-      performer: "Lotta Fanning"
-      person_id: "68795"
       billing: null
       start: null
       end: null
@@ -406,10 +371,8 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| A Bowery Rose | Eunice Hall |
 | A Bowery Rose; Miss Nembury | Eunice Hall |
 | Abe Levy | Earl Van Horn |
-| Bandit | Jean Kirkland |
 | Bandit; Phil; Victor | Jean Kirkland |
 | Bonzolino | Victor Casmore |
 | Chang | Forrest Yarnall |
@@ -426,9 +389,7 @@ No pre-Broadway engagement recorded.
 | Mary Stillwell | Evelyn Hoey |
 | Minnie Fletcher; Miss Butterfield | Eve Johnston |
 | Miss Buskminster | Queenie French |
-| Miss Butterfield | Eve Johnston |
 | Miss Fairweather | Valerie Raemere |
-| Miss Glendening | Gladys Lake |
 | Miss Hemingway | Virginia Hawkins |
 | Miss Longstreet | Diane Du Verne |
 | Miss Matteson | Lucille Rich |
@@ -437,7 +398,6 @@ No pre-Broadway engagement recorded.
 | Miss Stuyvesant | Edith Babson |
 | Miss Tillinghast; Ruth | Lotta Fanning |
 | Paquita | Marguerite Marano |
-| Ruth | Lotta Fanning |
 | Scats | Vera Meyers |
 | Scats | Vera Myers |
 | Shuffling Bill | Irving Fisher |

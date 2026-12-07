@@ -429,13 +429,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "The Chief Justice"
-      performer: "Ralph Riggs"
-      person_id: "91162"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble"
       performer: "Ray Clark"
       person_id: "91482"
@@ -899,7 +892,6 @@ No pre-Broadway engagement recorded.
 | Senator Carver Jones | Edward H Robbins |
 | Senator Carver Jones | Edward H Robins |
 | Senator Robert E. Lyons | George E Mack |
-| The Chief Justice | Ralph Riggs |
 | The Chief Justice; Guide | Ralph Riggs |
 | The French Ambassador | Florenz Ames |
 | The Jack Linton Band | Walter Hinger |

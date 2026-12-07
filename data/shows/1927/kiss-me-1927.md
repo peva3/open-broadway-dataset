@@ -86,13 +86,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "A Clerk"
-      performer: "Eddie Russell"
-      person_id: "26811"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble"
       performer: "Elvira Trego"
       person_id: "30494"
@@ -402,7 +395,6 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| A Clerk | Eddie Russell |
 | A Clerk; Gendarme | Eddie Russell |
 | Billings | William Sellery |
 | Denise | Julianne Boyd |

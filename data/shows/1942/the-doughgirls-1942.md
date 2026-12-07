@@ -121,13 +121,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "A Porter"
-      performer: "Hugh Williamson"
-      person_id: "47752"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Timothy Walsh"
       performer: "\"ii\" James Macdonald"
       person_id: "51848"
@@ -152,13 +145,6 @@ people:
     - character: "Orderly"
       performer: "Joseph Olney"
       person_id: "59894"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Kermit Kegley"
-      person_id: "63554"
       billing: null
       start: null
       end: null
@@ -518,7 +504,6 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | A Bellboy | George Calvert |
 | A Messenger; A Porter; Ensemble | Hugh Williamson |
-| A Porter | Hugh Williamson |
 | A Stranger | Harold Grau |
 | Admiral Owens | Thomas F Tracey |
 | Another Bellboy | Jerome Thor |
@@ -534,7 +519,6 @@ No pre-Broadway engagement recorded.
 | Ensemble | Harold Murphy |
 | Ensemble | Henry Howell |
 | Ensemble | Joseph Martin |
-| Ensemble | Kermit Kegley |
 | Ensemble | Bernard Winter |
 | Father Nicholai | Maxim Panteleieff |
 | Judge Honoria Blake | Ethel Wilson |

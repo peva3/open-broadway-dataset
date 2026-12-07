@@ -58,13 +58,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Booth"
-      performer: "Mos Def"
-      person_id: "81965"
-      billing: null
-      start: null
-      end: null
-      note: null
   understudies:
     - character: "Booth"
       performer: "Jeremiah Birkett"
@@ -631,7 +624,6 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | BooTh | Jeremiah W Birkett |
 | BooTh | Mos Def |
-| Booth | Mos Def |
 | Lincoln | Jeffrey Wright |
 | Lincoln | Kevin Jackson |
 

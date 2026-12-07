@@ -58,20 +58,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Inna"
-      performer: "Chuck Haren"
-      person_id: "18217"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "David O'Brien"
-      person_id: "22110"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble"
       performer: "Diane Higgins"
       person_id: "23381"
@@ -107,13 +93,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Doctor"
-      performer: "Glenn Stensel"
-      person_id: "41001"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble"
       performer: "Gubi Mann"
       person_id: "42133"
@@ -142,20 +121,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble"
-      performer: "James Coco"
-      person_id: "51342"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "James Frawley"
-      person_id: "51530"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Bowl"
       performer: "James Stark"
       person_id: "52175"
@@ -170,37 +135,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble"
-      performer: "John Karlen"
-      person_id: "57860"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Jim Crocket"
-      performer: "John Marriott"
-      person_id: "58068"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Fish"
-      performer: "Leonardo Cimino"
-      person_id: "66476"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Manuele Giri"
       performer: "Lionel Stander"
       person_id: "67936"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ragg"
-      performer: "Louis Guss"
-      person_id: "69103"
       billing: null
       start: null
       end: null
@@ -233,13 +170,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "The Barker"
-      performer: "Paul Michael"
-      person_id: "87844"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ignatius Dullfeet"
       performer: "Robert Weil"
       person_id: "94978"
@@ -254,30 +184,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Priest"
-      performer: "Sandy Baron"
-      person_id: "98528"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Arturo Ui's Bodyguard"
       performer: "Tom Pedi"
       person_id: "105556"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Judge"
-      performer: "Warren Wade"
-      person_id: "109557"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Sheet"
-      performer: "William Shust"
-      person_id: "111498"
       billing: null
       start: null
       end: null
@@ -813,18 +722,13 @@ No pre-Broadway engagement recorded.
 | Clark | Hugh Franklin |
 | Defense Counsel; Ensemble | David O'Brien |
 | Dockdaisy | Dossie Hollingsworth |
-| Doctor | Glenn Stensel |
 | Doctor; Ensemble | Glenn Stensel |
 | Dogsborough | Michael Constantine |
 | Ensemble | Bobby Dean Hooks |
-| Ensemble | David O'Brien |
 | Ensemble | Diane Higgins |
 | Ensemble | Frank Loren |
 | Ensemble | Gubi Mann |
-| Ensemble | James Coco |
-| Ensemble | James Frawley |
 | Ensemble | Jim Stark |
-| Ensemble | John Karlen |
 | Ensemble | Antony Ponzini |
 | Ensemble | Robert Hooks |
 | Ensemble; Fish | Leonardo Cimino |
@@ -836,21 +740,13 @@ No pre-Broadway engagement recorded.
 | Ensemble; Sheet | William Shust |
 | Ensemble; Shorty | John Karlen |
 | Ernesto Roma | Murvyn Vye |
-| Fish | Leonardo Cimino |
 | Gaffles; Judge | Warren Wade |
 | Giuseppe Givola | Elisha Cook |
 | Goodwill; The Barker | Paul Michael |
 | Ignatius Dullfeet | Robert Weil |
-| Inna | Chuck Haren |
-| Jim Crocket | John Marriott |
-| Judge | Warren Wade |
 | Manuele Giri | Lionel Stander |
 | Mulberry | George Cotton |
-| Priest | Sandy Baron |
-| Ragg | Louis Guss |
-| Sheet | William Shust |
 | The Actor | Roger De+Koven |
-| The Barker | Paul Michael |
 | The Woman | Beah Richards |
 | Young Dogsborough | Oliver Clark |
 

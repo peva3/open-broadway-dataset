@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Young Lad"
-      performer: "Brian Lonsdale"
-      person_id: "12897"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Helen Sutherland"
       performer: "Christa Scott Reed"
       person_id: "17799"
@@ -575,7 +568,6 @@ No pre-Broadway engagement recorded.
 | Oliver Kilbourn | Christopher Connel |
 | Robert Lyon | Ian Kelly |
 | Susan Parks | Lisa McGrillis |
-| Young Lad | Brian Lonsdale |
 
 Roles are alphabetical; the source does not preserve billing order.
 

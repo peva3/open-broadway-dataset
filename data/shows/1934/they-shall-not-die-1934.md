@@ -37,13 +37,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Clerk of Court"
-      performer: "Albert West"
-      person_id: "2283"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble"
       performer: "Alexander Jones"
       person_id: "2645"
@@ -68,13 +61,6 @@ people:
     - character: "Ensemble"
       performer: "Angus Duncan"
       person_id: "5051"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Mr. Harrison"
-      performer: "Anthony Douglas Gregory"
-      person_id: "6161"
       billing: null
       start: null
       end: null
@@ -124,13 +110,6 @@ people:
     - character: "Circuit Solicitor Slade"
       performer: "Carl Eckstrom"
       person_id: "14264"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Lowery"
-      performer: "Carroll Ashburn"
-      person_id: "15156"
       billing: null
       start: null
       end: null
@@ -191,13 +170,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Killian"
-      performer: "Eddie Hodge"
-      person_id: "26752"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble"
       performer: "Edward Mann"
       person_id: "28110"
@@ -222,13 +194,6 @@ people:
     - character: "Ensemble"
       performer: "Frank Phillips"
       person_id: "35855"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Moore"
-      performer: "Frank Wilson"
-      person_id: "36095"
       billing: null
       start: null
       end: null
@@ -264,13 +229,6 @@ people:
     - character: "Ensemble"
       performer: "George A Cameron"
       person_id: "38252"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Charley"
-      performer: "George C Mantell"
-      person_id: "38467"
       billing: null
       start: null
       end: null
@@ -334,13 +292,6 @@ people:
     - character: "Mrs. Wells"
       performer: "Helen Westley"
       person_id: "45693"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Smith"
-      performer: "Hugh Rennie"
-      person_id: "47727"
       billing: null
       start: null
       end: null
@@ -464,13 +415,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Jeff Vivian"
-      performer: "Ralph Sanford"
-      person_id: "91172"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Sheriff Wren"
       performer: "Ralph Theadore"
       person_id: "91204"
@@ -481,13 +425,6 @@ people:
     - character: "Ensemble"
       performer: "Robert D Phillips"
       person_id: "93953"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Doctor Watson"
-      performer: "Robert J Lawrence"
-      person_id: "94290"
       billing: null
       start: null
       end: null
@@ -803,14 +740,11 @@ No pre-Broadway engagement recorded.
 | Benson Allen | Lawrence M Hurdle |
 | Blackie | Frank Woodruff |
 | Captain Kennedy | Frederick Persson |
-| Charley | George C Mantell |
 | Charley; Ensemble | George C Mantell |
 | Circuit Solicitor Slade | Carl Eckstrom |
-| Clerk of Court | Albert West |
 | Clerk of Court; Constable | Albert West |
 | Cooley | William Lynn |
 | Doctor Thomas | George Christie |
-| Doctor Watson | Robert J Lawrence |
 | Doctor Watson; Mr. Purcell | Robert J Lawrence |
 | Ensemble | Vallejo Gantner |
 | Ensemble | Betty Oakwood |
@@ -841,20 +775,15 @@ No pre-Broadway engagement recorded.
 | Heywood Parsons | Al Stokes |
 | Hillary | Derek Trent |
 | Jackson | C Ellsworth Smith |
-| Jeff Vivian | Ralph Sanford |
 | Jeff Vivian; Jury Commissioner Crocker | Ralph Sanford |
 | Johnny; Smith | Hugh Rennie |
 | Judge | Thurston Hall |
-| Killian | Eddie Hodge |
 | Lewis Collins | Bob Ross |
-| Lowery | Carroll Ashburn |
 | Lowery; Mr. Lawrence | Carroll Ashburn |
 | Lucy Wells | Ruth Gordon |
 | Luther Blakely | Hale Norcross |
-| Moore | Frank Wilson |
 | Moore; Mr. Harrison | Frank Wilson |
 | Morris | Joseph Smalls |
-| Mr. Harrison | Anthony Douglas Gregory |
 | Mr. Parsons | K Browne Cooke |
 | Mrs. Parsons | Teddy Browne |
 | Mrs. Purcell | Cecil Scott |
@@ -876,7 +805,6 @@ No pre-Broadway engagement recorded.
 | Seth Robbins | Harry Hermsen |
 | Sheriff Nelson | Erskine Sanford |
 | Sheriff Wren | Ralph Theadore |
-| Smith | Hugh Rennie |
 | St. Louis Kid | Fred Herrick |
 | Tommy | Edward Ryan Jr. |
 | Virginia Ross | Linda Watkins |

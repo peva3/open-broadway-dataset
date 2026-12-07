@@ -93,13 +93,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Mr. Patchkoffer"
-      performer: "Howard Da Silva"
-      person_id: "47388"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Pietri"
       performer: "J Edward Bromberg"
       person_id: "49387"
@@ -326,7 +319,6 @@ No pre-Broadway engagement recorded.
 | Kratz | Meredith |
 | Kratz; Orderly | Burgess Meredith |
 | Meyer | Robert Ross |
-| Mr. Patchkoffer | Howard Da Silva |
 | Mr. Patchkoffer; Schumann | Howard Da Silva |
 | Mrs. Hopeful | Agnes McCarthy |
 | Mrs. Patchkoffer | Edith Lane |

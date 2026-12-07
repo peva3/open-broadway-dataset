@@ -219,23 +219,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Newsboy [Alternate]"
-      performer: "Philip Graves"
-      person_id: "89729"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Tom"
       performer: "William Biff McGuire"
       person_id: "110256"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Newsboy [Alternate]"
-      performer: "Marc L Vahanian"
-      person_id: "72020"
       billing: null
       start: null
       end: null
@@ -441,8 +427,6 @@ No pre-Broadway engagement recorded.
 | McCarthy | Ralph Bell |
 | Newsboy | Marc L Vahanian |
 | Newsboy | Philip Graves |
-| Newsboy [Alternate] | Marc L Vahanian |
-| Newsboy [Alternate] | Philip Graves |
 | Nick | Philip Bosco |
 | Sailor | Ronald Hale |
 | Sam | Bill Cunningham |

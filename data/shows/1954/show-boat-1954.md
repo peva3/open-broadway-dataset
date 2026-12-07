@@ -52,20 +52,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Backwoodsman"
-      performer: "Arthur Newman"
-      person_id: "7203"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Nun"
-      performer: "Barbara Ford"
-      person_id: "8221"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble"
       performer: "Barbara Sohmers"
       person_id: "8392"
@@ -108,23 +94,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Pete"
-      performer: "Boris Aplon"
-      person_id: "12474"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Cap'n Andy"
       performer: "Burl Ives"
       person_id: "13505"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Man with guitar"
-      performer: "Charles Kuestner"
-      person_id: "16587"
       billing: null
       start: null
       end: null
@@ -199,23 +171,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble"
-      performer: "Dorothy Mirr"
-      person_id: "25289"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Singing Ensemble"
       performer: "Doryce Brown"
       person_id: "25524"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Singing Ensemble"
-      performer: "Ellen Gleason"
-      person_id: "29931"
       billing: null
       start: null
       end: null
@@ -251,27 +209,6 @@ people:
     - character: "Child"
       performer: "Ginger Brooks"
       person_id: "40612"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Gloria Sacks"
-      person_id: "41131"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Singing Ensemble"
-      performer: "Gloria Wynder"
-      person_id: "41160"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Kim"
-      performer: "Greta Thormsen"
-      person_id: "42055"
       billing: null
       start: null
       end: null
@@ -388,13 +325,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Jeb"
-      performer: "Lawrence Haynes"
-      person_id: "65312"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Joe"
       performer: "Lawrence Winters"
       person_id: "65409"
@@ -433,13 +363,6 @@ people:
     - character: "Ellie"
       performer: "Marian Niles"
       person_id: "73232"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Lottie"
-      performer: "Marilyn Bladd"
-      person_id: "73811"
       billing: null
       start: null
       end: null
@@ -514,13 +437,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Singing Ensemble"
-      performer: "Roland Miles"
-      person_id: "95509"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble"
       performer: "Rose Virga"
       person_id: "96243"
@@ -549,13 +465,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Old Lady on the Levee"
-      performer: "Sarah Floyd"
-      person_id: "98721"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble"
       performer: "Sheila Mathews"
       person_id: "99645"
@@ -566,13 +475,6 @@ people:
     - character: "Captain Andy"
       performer: "Stanley Carlson"
       person_id: "100851"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Rubber Face"
-      performer: "Thomas R Powell"
-      person_id: "104718"
       billing: null
       start: null
       end: null
@@ -1050,7 +952,6 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| Backwoodsman | Arthur Newman |
 | Backwoodsman; Windy | Arthur Newman |
 | Barker; Drunk; Ensemble; Man with guitar | Charles Kuestner |
 | Barker; Rubber Face | Thomas R Powell |
@@ -1081,11 +982,9 @@ No pre-Broadway engagement recorded.
 | Ensemble | Dawin Emanuel |
 | Ensemble | DeAnn Mears |
 | Ensemble | DeLoyd Tibbs |
-| Ensemble | Dorothy Mirr |
 | Ensemble | Doryce Brown |
 | Ensemble | Eugene S Brice |
 | Ensemble | Frederick Thomas |
-| Ensemble | Gloria Sacks |
 | Ensemble | Ida Johnson |
 | Ensemble | James Martindale |
 | Ensemble | Joanne Budill |
@@ -1118,31 +1017,23 @@ No pre-Broadway engagement recorded.
 | Frank | Jack Blair |
 | Gaylord Ravenal | Robert Rounseville |
 | Jake | Milton Lyon |
-| Jeb | Lawrence Haynes |
 | Jeb; Vallon | Lawrence Haynes |
 | Jim; Pete | Boris Aplon |
 | Joe | William C Smith |
 | Joe | Lawrence Winters |
 | Julie | Helena Bliss |
-| Kim | Greta Thormsen |
 | Kim (as a child) | Adele Newton |
 | Kim (child) | Adele Newton |
 | Landlady; Old Lady on the Levee | Sarah Floyd |
-| Lottie | Marilyn Bladd |
 | Lottie; Ensemble | Marilyn Bladd |
 | Magnolia | Laurel Hurley |
-| Man with guitar | Charles Kuestner |
-| Nun | Barbara Ford |
 | Old Lady on Levee | Sara Floyd |
-| Old Lady on the Levee | Sarah Floyd |
 | Parthy Ann Hawks | Jean Handzlik |
 | Parthy Ann Hawks | Marjorie Gateson |
-| Pete | Boris Aplon |
 | Pete | Michael Pollock |
 | Piano Player | Milton Lyon |
 | Queenie | Betty Allen |
 | Queenie | Helen Phillips |
-| Rubber Face | Thomas R Powell |
 | Sheriff Vallon | Roy Urhausen |
 | Singing Ensemble | William McDaniel |
 | Singing Ensemble | William W Reynolds |
@@ -1151,16 +1042,13 @@ No pre-Broadway engagement recorded.
 | Singing Ensemble | Dawin Emanuel |
 | Singing Ensemble | DeLoyd Tibbs |
 | Singing Ensemble | Doryce Brown |
-| Singing Ensemble | Ellen Gleason |
 | Singing Ensemble | Frederick L Thomas |
-| Singing Ensemble | Gloria Wynder |
 | Singing Ensemble | Ida Frances Johnson |
 | Singing Ensemble | John Fleming |
 | Singing Ensemble | Joseph E Crawford |
 | Singing Ensemble | Joseph Tanner |
 | Singing Ensemble | Louise Hawthorne |
 | Singing Ensemble | Mareda Gaither |
-| Singing Ensemble | Roland Miles |
 | Singing Ensemble | Russell Goodwin |
 | Steve | Robert Gallagher |
 | Strong Woman | Meri Miller |

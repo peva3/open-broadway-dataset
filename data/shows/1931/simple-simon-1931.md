@@ -107,13 +107,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Rapunsel"
-      performer: "Frieda Mierse"
-      person_id: "37168"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Bert Blue"
       performer: "Gil Squires"
       person_id: "40450"
@@ -173,13 +166,6 @@ people:
     - character: "The Horse"
       performer: "Joseph Schrode"
       person_id: "60002"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Jazz"
-      performer: "Laine Blaire"
-      person_id: "64514"
       billing: null
       start: null
       end: null
@@ -501,7 +487,6 @@ No pre-Broadway engagement recorded.
 | Gretel | Muriel Harrison |
 | Hansel | Flora Taylor |
 | Jack Horner | David Breen |
-| Jazz | Laine Blaire |
 | Jonah | George Offerman |
 | Jonah | Master George Offerman |
 | Little Boy Blue | Ruth Simmons |
@@ -515,7 +500,6 @@ No pre-Broadway engagement recorded.
 | Popper | James McKay |
 | Premiere Danseuse | Harriet Hoctor |
 | Puss in Boots | Virginia McNaughton |
-| Rapunsel | Frieda Mierse |
 | Red Riding Hood | Mimi Sherman |
 | Sal | Wini Shaw |
 | Simon | Ed Wynn |

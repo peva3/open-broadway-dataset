@@ -58,23 +58,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Box Holder"
-      performer: "Beulah Blake"
-      person_id: "10889"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Musician"
       performer: "Charles Palloy"
       person_id: "16821"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Stroller"
-      performer: "Clifford Menz"
-      person_id: "19095"
       billing: null
       start: null
       end: null
@@ -86,23 +72,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Old Couple"
-      performer: "Guy Smith Jr."
-      person_id: "42376"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Uncle Pishka"
       performer: "Harry Mestayer"
       person_id: "44241"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Mother"
-      performer: "Inga Hill"
-      person_id: "48273"
       billing: null
       start: null
       end: null
@@ -142,13 +114,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Policeman"
-      performer: "Michael J Forbes"
-      person_id: "78790"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Marie-Baroness von Schlewitz"
       performer: "Nancy McCord"
       person_id: "83540"
@@ -159,13 +124,6 @@ people:
     - character: "Vera Huber"
       performer: "Patricia Calvert"
       person_id: "86941"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Son"
-      performer: "Radley E Collins"
-      person_id: "90902"
       billing: null
       start: null
       end: null
@@ -194,13 +152,6 @@ people:
     - character: "Inspector Schnorrheim"
       performer: "Roy Gordon"
       person_id: "96541"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Box Holder"
-      performer: "Tomes Chapman"
-      person_id: "105697"
       billing: null
       start: null
       end: null
@@ -505,8 +456,6 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Baron Kuno Adelhorst | Walter Woolf King |
-| Box Holder | Tomes Chapman |
-| Box Holder | Beulah Blake |
 | Box Holder; Father; Sergeant | Tomes Chapman |
 | Box Holder; Old Couple | Beulah Blake |
 | Dancer | Alice Dudley |
@@ -523,18 +472,13 @@ No pre-Broadway engagement recorded.
 | Lover | Betty Kerr |
 | Lover; Policeman | Michael J Forbes |
 | Marie-Baroness von Schlewitz | Nancy McCord |
-| Mother | Inga Hill |
 | Mr. Runtschli | Rollin Grimes Jr. |
 | Musician | Charles Palloy |
 | Musician | Bela Lublov |
-| Old Couple | Guy Smith Jr. |
 | Old Couple; Policeman; Stroller | Guy Smith Jr. |
 | Page Boy; Son | Radley E Collins |
-| Policeman | Michael J Forbes |
 | Policeman; Stroller | Clifford Menz |
 | Prof. Johann Volk | Walter Slezak |
-| Son | Radley E Collins |
-| Stroller | Clifford Menz |
 | Stroller | Lee Childs |
 | Uncle Pishka | Harry Mestayer |
 | Vera Huber | Patricia Calvert |

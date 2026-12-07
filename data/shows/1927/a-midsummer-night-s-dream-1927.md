@@ -37,13 +37,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Prologue"
-      performer: "Arnold Korff"
-      person_id: "6715"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Hippolyta"
       performer: "Dagny Servaes"
       person_id: "20424"
@@ -58,44 +51,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Lion"
-      performer: "Eduard Von Winterstein"
-      person_id: "27615"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Moonshine"
-      performer: "Erich Schilling"
-      person_id: "31324"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Wall"
-      performer: "Ernst Matray"
-      person_id: "31666"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Francis Flute"
-      performer: "Hans Moser"
-      person_id: "43116"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Lysander"
       performer: "Hans Thimig"
       person_id: "43129"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Sprite"
-      performer: "Harald Kreutzberg"
-      person_id: "43154"
       billing: null
       start: null
       end: null
@@ -124,13 +82,6 @@ people:
     - character: "Egeus"
       performer: "Othmar Biegler"
       person_id: "86309"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Nick Bottom"
-      performer: "Otto Wallburg"
-      person_id: "86382"
       billing: null
       start: null
       end: null
@@ -339,28 +290,21 @@ No pre-Broadway engagement recorded.
 | Demetrius | Hermann Thimig |
 | Egeus | Othmar Biegler |
 | First Fairy | Tillie Losch |
-| Francis Flute | Hans Moser |
 | Francis Flute; Thisbe | Hans Moser |
 | Helena | Rosamond Pinchot |
 | Hermia | Maria Solveg |
 | Hippolyta | Dagny Servaes |
-| Lion | Eduard Von Winterstein |
 | Lion; Snug | Eduard Von Winterstein |
 | Lysander | Hans Thimig |
-| Moonshine | Erich Schilling |
 | Moonshine; Starveling | Erich Schilling |
-| Nick Bottom | Otto Wallburg |
 | Nick Bottom; Pyramus | Otto Wallburg |
 | Oberon | Alexander Moissi |
 | Philostrate | Dietrich Jenke |
-| Prologue | Arnold Korff |
 | Prologue; Quince | Arnold Korff |
 | Puck | Wladimir Sokoloff |
-| Sprite | Harald Kreutzberg |
 | Theseus | Paul Hartmann |
 | Titania | Lili Darvas |
 | Tom Snout; Wall | Ernst Matray |
-| Wall | Ernst Matray |
 
 Roles are alphabetical; the source does not preserve billing order.
 

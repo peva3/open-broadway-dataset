@@ -44,30 +44,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble"
-      performer: "Barbara Miller"
-      person_id: "8325"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Bella Shalom"
-      person_id: "9051"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Gabby Forrester"
       performer: "Bob LaCrosse"
       person_id: "12059"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Bobbi Lange"
-      person_id: "12199"
       billing: null
       start: null
       end: null
@@ -177,20 +156,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble"
-      performer: "Lois Grandi"
-      person_id: "68328"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Loyce Baker"
-      person_id: "69705"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Townsperson"
       performer: "Lynette Bennett"
       person_id: "70394"
@@ -208,13 +173,6 @@ people:
     - character: "Townsperson"
       performer: "Mimi Wallace"
       person_id: "80199"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Myrna Strom"
-      person_id: "83151"
       billing: null
       start: null
       end: null
@@ -278,20 +236,6 @@ people:
     - character: "Millwheel Forrester"
       performer: "Tom Fleetwood"
       person_id: "105390"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Trudy Wallace"
-      person_id: "106259"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Vito Durante"
-      person_id: "108100"
       billing: null
       start: null
       end: null
@@ -727,14 +671,6 @@ No pre-Broadway engagement recorded.
 | Buck Forrester | Allan Louw |
 | Captain | David Sabin |
 | Doc Wilson | Gordon B Clarke |
-| Ensemble | Trudy Wallace |
-| Ensemble | Vito Durante |
-| Ensemble | Bobbi Lange |
-| Ensemble | Lois Grandi |
-| Ensemble | Loyce Baker |
-| Ensemble | Myrna Strom |
-| Ensemble | Barbara Miller |
-| Ensemble | Bella Shalom |
 | Eulalie | Janet Campano |
 | Ezra (Penny) Baxter | David Wayne |
 | Fodder-Wing | Peter Falzone |

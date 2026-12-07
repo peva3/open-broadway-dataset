@@ -142,13 +142,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble"
-      performer: "Edwin Fowler"
-      person_id: "28479"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ballet Dancer"
       performer: "Elise Reiman"
       person_id: "29438"
@@ -785,7 +778,6 @@ No pre-Broadway engagement recorded.
 | Ensemble | Diana Corday |
 | Ensemble | Dorothy Ramsey |
 | Ensemble | Edward Bigelow |
-| Ensemble | Edwin Fowler |
 | Ensemble | Alfred D Morgan |
 | Ensemble | Alfred Kunz |
 | Ensemble | Frances McCann |

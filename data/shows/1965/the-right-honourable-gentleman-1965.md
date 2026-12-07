@@ -100,13 +100,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Mrs. Emilia Pattison"
-      performer: "M'el Dowd"
-      person_id: "70546"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Mrs. Garland (Helen)"
       performer: "Marie Wallace"
       person_id: "73749"
@@ -412,7 +405,6 @@ No pre-Broadway engagement recorded.
 | Mrs. Ashton Dilke (Maye) | Frances Sternhagen |
 | Mrs. Donald Crawford (Nia) | Alan Badel |
 | Mrs. Donald Crawford (Nia) | Sarah Badel |
-| Mrs. Emilia Pattison | M'el Dowd |
 | Mrs. Emilia Pattison (later Lady Dilke) | M'el Dowd |
 | Mrs. Garland (Helen) | Marie Wallace |
 | Mrs. Pelham | Louise Larabee |

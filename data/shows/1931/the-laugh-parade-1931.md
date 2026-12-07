@@ -58,13 +58,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Bart"
-      performer: "Bartlett Simmons"
-      person_id: "8631"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Wynnsome Dancing Girl"
       performer: "Betty Wright"
       person_id: "10872"
@@ -86,13 +79,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Keep Kissable Girls"
-      performer: "Dianne Curzon"
-      person_id: "23426"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Wynnsome Dancing Girl"
       performer: "Dorothy Frank"
       person_id: "25089"
@@ -100,30 +86,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Himself in \"The Starting Place\""
-      performer: "Ed Wynn"
-      person_id: "26649"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "\"Got to Go to Town\" Singer"
-      performer: "Eddie Cheney"
-      person_id: "26705"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Wynnsome Dancing Girl"
       performer: "Elizabeth Turner"
       person_id: "29782"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "She Who Dances"
-      performer: "Eunice Healey"
-      person_id: "32544"
       billing: null
       start: null
       end: null
@@ -163,37 +128,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Another Acrobat"
-      performer: "Frank Seaman"
-      person_id: "35944"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "The Captain"
-      performer: "Frieda Mierse"
-      person_id: "37168"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "The Drunk"
       performer: "George Prentice"
       person_id: "39259"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "An Iceman"
-      performer: "Harry Seaman"
-      person_id: "44376"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Street Cleaner"
-      performer: "Jack Powell"
-      person_id: "50569"
       billing: null
       start: null
       end: null
@@ -219,27 +156,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "\"You're My Everything\" Singer"
-      performer: "Jeanne Aubert"
-      person_id: "53928"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Jerry in \"A Dandy Place\""
-      performer: "Jerry Rogers"
-      person_id: "55012"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Keep Kissable Girls"
-      performer: "Joyce Whitney"
-      person_id: "60568"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Wynnsome Dancing Girl"
       performer: "Juliette Jordan"
       person_id: "61304"
@@ -247,30 +163,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Kate"
-      performer: "Kathleen Bryan"
-      person_id: "62446"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "An Actress"
       performer: "Kathryn Bryan"
       person_id: "62590"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Lawrence in \"A Meeting Place\""
-      performer: "Lawrence Gray"
-      person_id: "65303"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Noria"
-      performer: "Levenoria Sabalis"
-      person_id: "66909"
       billing: null
       start: null
       end: null
@@ -292,13 +187,6 @@ people:
     - character: "Albertina Rasch Dancer"
       performer: "Mabel Barry"
       person_id: "70925"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Keep Kissable Girls"
-      performer: "Madeline Dunbar"
-      person_id: "71306"
       billing: null
       start: null
       end: null
@@ -366,13 +254,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Sara in \"A Corking Place\""
-      performer: "Sara Jane"
-      person_id: "98629"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Wynnsome Dancing Girl"
       performer: "Sunny Reddy"
       person_id: "101998"
@@ -387,13 +268,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Chorus Girl"
-      performer: "Virgil Dodd"
-      person_id: "107765"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Wynnsome Dancing Girl"
       performer: "Virginia Case"
       person_id: "107826"
@@ -404,13 +278,6 @@ people:
     - character: "Wynnsome Dancing Girl"
       performer: "Vivian Hall"
       person_id: "108156"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Delivery Boy"
-      performer: "Wilbur Hall"
-      person_id: "109839"
       billing: null
       start: null
       end: null
@@ -819,8 +686,6 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | "Excuse for Song and Dance" Singer; "Punch and Judy Man" Singer; Customer; She Who Dances | Eunice Healey |
-| "Got to Go to Town" Singer | Eddie Cheney |
-| "You're My Everything" Singer | Jeanne Aubert |
 | A Boy; An Acrobat; Bench Sitter; Himself in "A New Place"; Himself in "A Nice Place"; Himself in "The Starting Place"; Johnny; Picture Patron; Punch and Judy Man; The Actor; The Cameleer; The Producer | Ed Wynn |
 | A Housewife | Amelia De Gatano |
 | A Johnnie; An Iceman | Harry Seaman |
@@ -830,42 +695,25 @@ No pre-Broadway engagement recorded.
 | Albertina Rasch Dancer | Mary Wilkinson |
 | Alf.; "Excuse for Song and Dance" Singer; "Got to Go to Town" Singer | Eddie Cheney |
 | An Actress | Kathryn Bryan |
-| An Iceman | Harry Seaman |
-| Another Acrobat | Frank Seaman |
-| Bart | Bartlett Simmons |
 | Bart; Johnnie III; "The Laugh Parade" Singer; "The Torch Song" Singer; Customer; He Who Sings | Bartlett Simmons |
 | Cal. | William Crowley |
-| Chorus Girl | Virgil Dodd |
 | Dancers | De Gatanos |
-| Delivery Boy | Wilbur Hall |
 | Diana; Chorus Girl; Keep Kissable Girls | Dianne Curzon |
 | Eins.; Another Acrobat | Frank Seaman |
 | Frieda; A Beautiful Woman; A Tourist; An Actress; The Captain | Frieda Mierse |
-| Himself in "The Starting Place" | Ed Wynn |
 | Jeanne in "A Meeting Place"; Jeanne in "A Nice Place"; Jeanne in "The Foolish Place"; "Ooh! That Kiss" Singer; "You're My Everything" Singer; A Star | Jeanne Aubert |
 | Jerry in "A Corking Place"; Jerry in "A Dandy Place"; Keep Kissable Girls | Jerry Rogers |
-| Jerry in "A Dandy Place" | Jerry Rogers |
 | Johnnie | Al Barron |
 | Johnnie II; Street Cleaner | Jack Powell |
 | Joyce; Keep Kissable Girls | Joyce Whitney |
-| Kate | Kathleen Bryan |
 | Kate; Marline; Keep Kissable Girls | Kathleen Bryan |
-| Keep Kissable Girls | Dianne Curzon |
-| Keep Kissable Girls | Joyce Whitney |
 | Keep Kissable Girls | Levenoria Saballs |
-| Keep Kissable Girls | Madeline Dunbar |
 | Keep Kissable Girls | Madge Smylee |
-| Lawrence in "A Meeting Place" | Lawrence Gray |
 | Lawrence in "A Meeting Place"; Lawrence in "A Nice Place"; "Ooh! That Kiss" Singer; "You're My Everything" Singer | Lawrence Gray |
 | Maddy; Chorus Girl; Keep Kissable Girls | Madeline Dunbar |
 | Muss. | Adam De Gatano |
-| Noria | Levenoria Sabalis |
 | Noria; Chorus Girl | Levenoria Sabalis |
-| Sara in "A Corking Place" | Sara Jane |
 | Sara in "A Corking Place"; Sara in "A Nice Place"; A Modern Girl; Bicycler; Chorus Girl; Customer | Sara Jane |
-| She Who Dances | Eunice Healey |
-| Street Cleaner | Jack Powell |
-| The Captain | Frieda Mierse |
 | The Drunk | George Prentice |
 | Virge; Chorus Girl; Keep Kissable Girls | Virgil Dodd |
 | Wilbur in "A Corking Place"; Wilbur in "A New Place"; Delivery Boy; Musician | Wilbur Hall |

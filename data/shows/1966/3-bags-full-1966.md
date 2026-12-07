@@ -30,55 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Performer"
-      performer: "April Shawhan"
-      person_id: "6422"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Dick Sabol"
-      person_id: "23518"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Iris Whitney"
-      person_id: "48642"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Joe Ponazecki"
-      person_id: "56470"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Nancy Marchand"
-      person_id: "83537"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Paul Ford"
-      person_id: "87607"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Philip Cusack"
-      person_id: "89695"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Preston Cottingham"
       performer: "Philip Cusack"
       person_id: "89695"
@@ -365,13 +316,6 @@ No pre-Broadway engagement recorded.
 | Jenkins | Jon Richards |
 | Kathleen | Sharon Gans |
 | Mr. Cottingham | Rufus Smith |
-| Performer | Dick Sabol |
-| Performer | Iris Whitney |
-| Performer | Joe Ponazecki |
-| Performer | April Shawhan |
-| Performer | Nancy Marchand |
-| Performer | Paul Ford |
-| Performer | Philip Cusack |
 | Preston Cottingham | Philip Cusack |
 | Richard Foyle | Joe Ponazecki |
 

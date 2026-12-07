@@ -30,20 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Performer"
-      performer: "Adele Savoye"
-      person_id: "1043"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Bobby Shaftoe"
-      performer: "Barry Lupino"
-      person_id: "8559"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "The Brown Bear"
       performer: "Bernie Sager"
       person_id: "9795"
@@ -100,13 +86,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Performer"
-      performer: "Evelyn Brown"
-      person_id: "32818"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Simple Simon"
       performer: "Frances Baviello"
       person_id: "34543"
@@ -114,23 +93,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Performer"
-      performer: "Frances Moore"
-      person_id: "34760"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Alan"
       performer: "Frank Gallagher"
       person_id: "35474"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "1st Dandy"
-      performer: "Frank Yanelli"
-      person_id: "36114"
       billing: null
       start: null
       end: null
@@ -184,30 +149,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Performer"
-      performer: "Margaret Byers"
-      person_id: "72324"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Curly Locks"
       performer: "Martha Gale"
       person_id: "75083"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Mary Thurman"
-      person_id: "76300"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Mona Moray"
-      person_id: "81615"
       billing: null
       start: null
       end: null
@@ -222,20 +166,6 @@ people:
     - character: "Inspector Marmaduke"
       performer: "WJ McCarthy"
       person_id: "108715"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Wee Griffin"
-      person_id: "109639"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "William Balfour"
-      person_id: "110219"
       billing: null
       start: null
       end: null
@@ -462,7 +392,6 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| 1st Dandy | Frank Yanelli |
 | 1st Dandy; Max | Frank Yanelli |
 | 2nd Dandy | Donald Catlin |
 | A Fairy | Dene Dickens |
@@ -470,7 +399,6 @@ No pre-Broadway engagement recorded.
 | Adele | Adele Savoye |
 | Alan | Frank Gallagher |
 | Bo-Peep | Margaret Byers |
-| Bobby Shaftoe | Barry Lupino |
 | Bobby Shaftoe; Gonzorgo; The Baby Bear | Barry Lupino |
 | Contrary Mary | Leotabel Lane |
 | Curly Locks | Martha Gale |
@@ -483,14 +411,6 @@ No pre-Broadway engagement recorded.
 | Jill | Wee Griffin |
 | Little Red Riding Hood | Ethel Lynne |
 | Miss Muffett | Helen Etheridge |
-| Performer | Adele Savoye |
-| Performer | Wee Griffin |
-| Performer | William Balfour |
-| Performer | Evelyn Brown |
-| Performer | Frances Moore |
-| Performer | Margaret Byers |
-| Performer | Mary Thurman |
-| Performer | Mona Moray |
 | Peter | Helen Rae |
 | Roderigo | Rupert Darrell |
 | Sallie Waters | Eleanor Gilmore |

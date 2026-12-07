@@ -37,20 +37,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Terry"
-      performer: "Chad Goodridge"
-      person_id: "15765"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Mr. Venus"
-      performer: "Colman Domingo"
-      person_id: "19386"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Youth"
       performer: "Daniel Breaker"
       person_id: "20869"
@@ -61,13 +47,6 @@ people:
     - character: "Narrator"
       performer: "David Ryan Smith"
       person_id: "22231"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Edwina"
-      performer: "De'Adre Aziza"
-      person_id: "22522"
       billing: null
       start: null
       end: null
@@ -96,13 +75,6 @@ people:
     - character: "Hugo"
       performer: "Lawrence Stallings"
       person_id: "65389"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Renata"
-      performer: "Rebecca Naomi Jones"
-      person_id: "91884"
       billing: null
       start: null
       end: null
@@ -1215,19 +1187,15 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Christophe; Hugo; Terry | Chad Goodridge |
 | Desi; Renata; Sherry | Rebecca Naomi Jones |
-| Edwina | De'Adre Aziza |
 | Edwina; Marianna; Sudabey | De'Adre Aziza |
 | Hugo | Lawrence Stallings |
 | Joop | Billy Eugene Jones |
 | Joop; Mr. Franklin; Mr. Venus | Colman Domingo |
 | Mother | Eisa Davis |
 | Mother | Karen Pittman |
-| Mr. Venus | Colman Domingo |
 | Narrator | Stew |
 | Narrator | David Ryan Smith |
-| Renata | Rebecca Naomi Jones |
 | Sherry | Kelly McCreary |
-| Terry | Chad Goodridge |
 | Youth | Daniel Breaker |
 
 Roles are alphabetical; the source does not preserve billing order.

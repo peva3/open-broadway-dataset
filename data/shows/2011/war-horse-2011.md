@@ -30,37 +30,9 @@ venues:
   tours: []
 people:
   cast:
-    - character: "John Greig"
-      performer: "Alex Hoeffler"
-      person_id: "2496"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Rose Narracott"
       performer: "Alyssa Breshnahan"
       person_id: "4155"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Joey"
-      performer: "Ariel Heller"
-      person_id: "6537"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Chapman Carter"
-      performer: "Austin Durant"
-      person_id: "7781"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Thomas Bone"
-      performer: "Bhavesh Patel"
-      person_id: "10983"
       billing: null
       start: null
       end: null
@@ -86,27 +58,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Performer"
-      performer: "David Pegram"
-      person_id: "22130"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Soldat Klausen"
-      performer: "Elliot Villar"
-      person_id: "30066"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Coco"
-      performer: "Enrico D Wey"
-      person_id: "31055"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Annie Gilbert"
       performer: "Hannah Sloat"
       person_id: "43077"
@@ -121,58 +72,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Joey"
-      performer: "Jeslyn Kelly"
-      person_id: "55065"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "John Greig"
-      performer: "Joby Earle"
-      person_id: "56158"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Topthorn"
-      performer: "Joel Reuben Ganz"
-      person_id: "56604"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Topthorn"
-      performer: "Jonathan Christopher MacMillan"
-      person_id: "59112"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Joey"
-      performer: "Jonathan David Martin"
-      person_id: "59115"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Topthorn"
-      performer: "Jude Sandy"
-      person_id: "60651"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Song Woman"
       performer: "Kate Pfaffl"
       person_id: "62107"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Joey as a foal"
-      performer: "Leenya Rideout"
-      person_id: "65778"
       billing: null
       start: null
       end: null
@@ -226,13 +128,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Taff"
-      performer: "Sanjit De+Silva"
-      person_id: "98583"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Albert"
       performer: "Seth Numrich"
       person_id: "99344"
@@ -240,44 +135,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Performer"
-      performer: "Stephen James Anthony"
-      person_id: "101299"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unteroffizier Klebb"
-      performer: "Stephen Plunkett"
-      person_id: "101371"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Arthur Narracott"
       performer: "T Ryder Smith"
       person_id: "102837"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Topthorn"
-      performer: "Tom Lee"
-      person_id: "105480"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Zach Appelman"
-      person_id: "112458"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Joey"
-      performer: "Zach Villa"
-      person_id: "112464"
       billing: null
       start: null
       end: null
@@ -292,13 +152,6 @@ people:
     - character: "Unnamed role"
       performer: "Hunter Canning"
       person_id: "pbp-huntercanning"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Hannah Sloat"
-      person_id: "43077"
       billing: null
       start: null
       end: null
@@ -345,13 +198,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Unnamed role"
-      performer: "Stephen James Anthony"
-      person_id: "101299"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Chapman Carter; Manfred"
       performer: "Austin Durant"
       person_id: "7781"
@@ -388,50 +234,8 @@ people:
       end: null
       note: null
     - character: "Unnamed role"
-      performer: "Joel Reuben Ganz"
-      person_id: "56604"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Ariel Heller"
-      person_id: "6537"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
       performer: "Leah Hofmann"
       person_id: "pbp-leahhofmann"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Jeslyn Kelly"
-      person_id: "55065"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Tom Lee"
-      person_id: "105480"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Jonathan Christopher MacMillan"
-      person_id: "59112"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Jonathan David Martin"
-      person_id: "59115"
       billing: null
       start: null
       end: null
@@ -446,13 +250,6 @@ people:
     - character: "Unnamed role"
       performer: "Harlan Bengel"
       person_id: "pbp-harlanbengel"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Enrico D Wey"
-      person_id: "31055"
       billing: null
       start: null
       end: null
@@ -597,23 +394,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Unnamed role"
-      performer: "Kate Pfaffl"
-      person_id: "62107"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Lieutenant James Nicholls; Unteroffizier Klebb"
       performer: "Stephen Plunkett"
       person_id: "101371"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Sanjit De+Silva"
-      person_id: "98583"
       billing: null
       start: null
       end: null
@@ -661,13 +444,6 @@ people:
       end: null
       note: null
     - character: "Allan; Soldat Klausen"
-      performer: "Elliot Villar"
-      person_id: "30066"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
       performer: "Elliot Villar"
       person_id: "30066"
       billing: null
@@ -2386,9 +2162,7 @@ No pre-Broadway engagement recorded.
 | Arthur Narracott | T Ryder Smith |
 | Billy Narracott | Matt Doyle |
 | Captain Charles Stewart | Brian Lee Huynh |
-| Chapman Carter | Austin Durant |
 | Chapman Carter; Manfred | Austin Durant |
-| Coco | Enrico D Wey |
 | Coco; Goose; Joey; John Greig; Topthorn | Joby Earle |
 | Coco; Joey; John Greig; Topthorn | Alex Hoeffler |
 | Coco; Joey; Topthorn | Zach Villa |
@@ -2398,67 +2172,38 @@ No pre-Broadway engagement recorded.
 | Goose; Joey; Topthorn | Jude Sandy |
 | Hauptmann Friedrich Müller; Priest | Peter Hermann |
 | Heine; Oberst Strauss; Thomas Bone | Bhavesh Patel |
-| Joey | Zach Villa |
-| Joey | Jeslyn Kelly |
-| Joey | Jonathan David Martin |
-| Joey | Ariel Heller |
 | Joey | Prentice Onayemi |
 | Joey as a foal | Stephen James Anthony |
-| Joey as a foal | Leenya Rideout |
 | Joey as a foal; Matron Callaghan | Leenya Rideout |
 | Joey as a foal; Private David Taylor | David Pegram |
 | Joey; Coco | Jeslyn Kelly |
 | Joey; Coco; John Greig | Jonathan David Martin |
 | Joey; Topthorn | Ariel Heller |
 | Joey; Topthorn; Coco | Enrico D Wey |
-| John Greig | Alex Hoeffler |
-| John Greig | Joby Earle |
 | Kavallerie Hauptmann Friedrich Müller | Peter Hermann |
 | Lieutenant James Nicholls; Unteroffizier Klebb | Stephen Plunkett |
 | Paulette | Cat Walleck |
-| Performer | Stephen James Anthony |
-| Performer | Zach Appelman |
-| Performer | David Pegram |
 | Performer | Madeline Yen |
 | Rose Narracott | Alyssa Breshnahan |
 | Rose Narracott | Alyssa Bresnahan |
 | Sergeant Fine; Soldat Schnabel | Zach Appelman |
 | Sergeant Thunder | Richard Crawford |
-| Soldat Klausen | Elliot Villar |
 | Soldat Klausen | Ian Lassiter |
 | Song Man | Liam Robinson |
 | Song Woman | Kate Pfaffl |
-| Taff | Sanjit De+Silva |
 | Ted Narracott | Boris McGiver |
-| Thomas Bone | Bhavesh Patel |
-| Topthorn | Tom Lee |
-| Topthorn | Joel Reuben Ganz |
-| Topthorn | Jonathan Christopher MacMillan |
-| Topthorn | Jude Sandy |
 | Topthorn; Coco | Tom Lee |
 | Topthorn; Goose | Jonathan Christopher MacMillan |
-| Unnamed role | Stephen James Anthony |
-| Unnamed role | Tom Lee |
 | Unnamed role | David Lansbury |
 | Unnamed role | David Manis |
-| Unnamed role | Elliot Villar |
-| Unnamed role | Enrico D Wey |
-| Unnamed role | Hannah Sloat |
 | Unnamed role | Andrew Durand |
 | Unnamed role | Ian Lassiter |
-| Unnamed role | Jeslyn Kelly |
-| Unnamed role | Joel Reuben Ganz |
-| Unnamed role | Jonathan Christopher MacMillan |
-| Unnamed role | Jonathan David Martin |
 | Unnamed role | Anthony Cochrane |
-| Unnamed role | Kate Pfaffl |
 | Unnamed role | Katrina Yaukey |
-| Unnamed role | Ariel Heller |
 | Unnamed role | Matt Dickson |
 | Unnamed role | Michael Braun |
 | Unnamed role | Ben Graney |
 | Unnamed role | Ben Horner |
-| Unnamed role | Sanjit De+Silva |
 | Unnamed role | Andy Murray |
 | Unnamed role | Harlan Bengel |
 | Unnamed role | Hunter Canning |
@@ -2471,7 +2216,6 @@ No pre-Broadway engagement recorded.
 | Unnamed role | Tessa Klein |
 | Unnamed role | Toby Billowitz |
 | Unnamed role | Tommy Schrider |
-| Unteroffizier Klebb | Stephen Plunkett |
 | Veterinary Officer Martin | Ian Lassiter |
 
 Roles are alphabetical; the source does not preserve billing order.

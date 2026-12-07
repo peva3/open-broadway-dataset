@@ -79,20 +79,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Trainer"
-      performer: "Michael Lewin"
-      person_id: "78897"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "1st Escort"
-      performer: "Phil Stein"
-      person_id: "89631"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Max Levene"
       performer: "Philip Loeb"
       person_id: "89777"
@@ -101,22 +87,8 @@ people:
       end: null
       note: null
     - character: "Ames"
-      performer: "Richard Taber"
-      person_id: "93187"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ames"
       performer: "Richard Temple"
       person_id: "93190"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Radio Announcer"
-      performer: "Robert Caldwell"
-      person_id: "93843"
       billing: null
       start: null
       end: null
@@ -313,11 +285,9 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| 1st Escort | Phil Stein |
 | 1st Escort; Plain-Clothesman | Phil Stein |
 | 2nd Escort; Trainer | Michael Lewin |
 | A Workman | Carmen Costi |
-| Ames | Richard Taber |
 | Ames | Richard Temple |
 | Ames; Lefty | Richard Taber |
 | Bette Logan | Jean Gillespie |
@@ -328,10 +298,8 @@ No pre-Broadway engagement recorded.
 | Max Levene | Philip Loeb |
 | Messenger 7013 | Wallace Acton |
 | Mr. Jordan | Sidney Blackmer |
-| Radio Announcer | Robert Caldwell |
 | Susie | Ann Sullivan |
 | Tony Abbott | Hal Conklin |
-| Trainer | Michael Lewin |
 | Williams | Barry Kelley |
 
 Roles are alphabetical; the source does not preserve billing order.

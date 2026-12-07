@@ -51,13 +51,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Reggie"
-      performer: "Dennis Cooley"
-      person_id: "23017"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Student"
       performer: "Jack Neubeck"
       person_id: "50530"
@@ -703,7 +696,6 @@ No pre-Broadway engagement recorded.
 | Kitty Verdun | Carol Jo Lugenbeal |
 | Kitty Verdun | Carol Lugenbeal |
 | Mr. Spettigue | Tom Aldredge |
-| Reggie | Dennis Cooley |
 | Reggie; Student | Dennis Cooley |
 | Sir Francis Chesney | Peter Walker |
 | Student | Craig Sandquist |

@@ -65,13 +65,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Nina"
-      performer: "Betty Gravier"
-      person_id: "10619"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Dancing Ensemble"
       performer: "Carnie Ellis"
       person_id: "14656"
@@ -82,13 +75,6 @@ people:
     - character: "Nicholo Lorenzo"
       performer: "Charles Chase"
       person_id: "16074"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Steward"
-      performer: "Cliff Whitcombe"
-      person_id: "19051"
       billing: null
       start: null
       end: null
@@ -135,13 +121,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Singing Ensemble"
-      performer: "Dorothy Bradshaw"
-      person_id: "24895"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Henry Bradley"
       performer: "Dudley Clements"
       person_id: "25877"
@@ -159,13 +138,6 @@ people:
     - character: "Moe Ginsberg"
       performer: "Edward J Lambert"
       person_id: "28002"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Singing Ensemble"
-      performer: "Edwin Delbridge"
-      person_id: "28463"
       billing: null
       start: null
       end: null
@@ -208,13 +180,6 @@ people:
     - character: "Patron"
       performer: "Fritz Hubert"
       person_id: "37200"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Monk"
-      performer: "George Ortell"
-      person_id: "39208"
       billing: null
       start: null
       end: null
@@ -317,13 +282,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Singing Ensemble"
-      performer: "Otto Simanek"
-      person_id: "86378"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Dancing Ensemble"
       performer: "Page Manning"
       person_id: "86559"
@@ -397,13 +355,6 @@ people:
     - character: "Pete Fondana"
       performer: "William Edmunds"
       person_id: "110560"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Priest"
-      performer: "William Hargrave"
-      person_id: "110808"
       billing: null
       start: null
       end: null
@@ -678,16 +629,13 @@ No pre-Broadway engagement recorded.
 | Herself | Felicia Sorel |
 | Himself | Demetrios Vilan |
 | Moe Ginsberg | Edward J Lambert |
-| Monk | George Ortell |
 | Monk; Singing Ensemble | George Ortell |
 | Nicholo Lorenzo | Charles Chase |
-| Nina | Betty Gravier |
 | Nina; Singing Ensemble | Betty Gravier |
 | Patron | Fritz Hubert |
 | Patron | Jean Hubert |
 | Pete Fondana | William Edmunds |
 | Policeman; Singing Ensemble | Otto Simanek |
-| Priest | William Hargrave |
 | Sailors | The Maxcellas |
 | Secretary; Singing Ensemble | Dorothy Bradshaw |
 | Singing Ensemble | Virginia Vallance |
@@ -695,16 +643,12 @@ No pre-Broadway engagement recorded.
 | Singing Ensemble | Albert Wellington |
 | Singing Ensemble | Don English |
 | Singing Ensemble | Donald Catlin |
-| Singing Ensemble | Dorothy Bradshaw |
-| Singing Ensemble | Edwin Delbridge |
 | Singing Ensemble | Florence Manners |
 | Singing Ensemble | Anne Buhr |
 | Singing Ensemble | Marcelle Diecel |
 | Singing Ensemble | Nora Anderson |
-| Singing Ensemble | Otto Simanek |
 | Singing Ensemble | Peggy Love |
 | Stephano Milano | Daniel Makarenko |
-| Steward | Cliff Whitcombe |
 | The Dictator | Frank Marino |
 | The Dictator | "ii" Frank Marino |
 | Tony Carello | Milton Watson |

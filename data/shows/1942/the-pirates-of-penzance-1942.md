@@ -101,13 +101,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Major General Stanley"
-      performer: "Florenz Ames"
-      person_id: "34329"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Enemble"
       performer: "Boston Opera Company Ensemble"
       person_id: "ibdbp-bostonoperacompanyensemble"
@@ -269,7 +262,6 @@ No pre-Broadway engagement recorded.
 | Isabel | Marie Valdez |
 | Kate | Margaret Roy |
 | Mabel | Kathleen Roche |
-| Major General Stanley | Florenz Ames |
 | Major-General Stanley | Florenz Ames |
 | Ruth | Helen Lanvin |
 | Samuel | Frederick Persson |

@@ -44,13 +44,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Moose"
-      performer: "Brian M Nalepka"
-      person_id: "12900"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Bela Zangler"
       performer: "Bruce Adler"
       person_id: "13115"
@@ -58,37 +51,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Junior"
-      performer: "Casey Nicholaw"
-      person_id: "15244"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Performer"
       performer: "Chris Peterson"
       person_id: "17758"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Pete"
-      performer: "Fred Anderson"
-      person_id: "36287"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Perkins"
-      performer: "Gerry Burkhardt"
-      person_id: "40102"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Hal Shane"
-      person_id: "42936"
       billing: null
       start: null
       end: null
@@ -114,20 +79,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble"
-      performer: "Jean Marie"
-      person_id: "53646"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Wyatt"
-      performer: "Jeffrey Lee Broadhurst"
-      person_id: "54320"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Patricia"
       performer: "Jessica Molaskey"
       person_id: "55184"
@@ -142,23 +93,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble"
-      performer: "Joel Goodness"
-      person_id: "56580"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Lank Hawkins"
       performer: "John Hillner"
       person_id: "57727"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Judine Hawkins Richárd"
-      person_id: "60660"
       billing: null
       start: null
       end: null
@@ -170,23 +107,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble"
-      performer: "Louise Ruck"
-      person_id: "69606"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Performer"
       performer: "Maryellen Scilla"
       person_id: "76390"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Jimmy"
-      performer: "Michael Kubala"
-      person_id: "78866"
       billing: null
       start: null
       end: null
@@ -199,36 +122,8 @@ people:
       end: null
       note: null
     - character: "Ensemble"
-      performer: "Pamela Everett"
-      person_id: "86631"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
       performer: "\"i\" Paula Leggett"
       person_id: "88149"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Mitzi"
-      performer: "Paula Leggett Chase"
-      person_id: "88150"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Penny Ayn Maas"
-      person_id: "88768"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Billy"
-      performer: "Ray Roderick"
-      person_id: "91607"
       billing: null
       start: null
       end: null
@@ -240,30 +135,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble"
-      performer: "Salomé Mazard"
-      person_id: "98010"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Patsy"
-      performer: "Stacey Logan"
-      person_id: "100742"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Eugene"
       performer: "Stephen Temperley"
       person_id: "101414"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Tripp Hanson"
-      person_id: "106181"
       billing: null
       start: null
       end: null
@@ -2922,21 +2796,11 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Bela Zangler | Bruce Adler |
 | Betsy; Ensemble | Penny Ayn Maas |
-| Billy | Ray Roderick |
 | Billy; Ensemble | Ray Roderick |
 | Bobby Child | Harry Groener |
 | Custus; Ensemble; Perkins | Gerry Burkhardt |
 | Elaine; Ensemble | Pamela Everett |
-| Ensemble | Tripp Hanson |
-| Ensemble | Hal Shane |
-| Ensemble | Jean Marie |
-| Ensemble | Joel Goodness |
-| Ensemble | Judine Hawkins Richárd |
-| Ensemble | Louise Ruck |
-| Ensemble | Pamela Everett |
 | Ensemble | "i" Paula Leggett |
-| Ensemble | Penny Ayn Maas |
-| Ensemble | Salomé Mazard |
 | Ensemble; Harry | Joel Goodness |
 | Ensemble; Jimmy | Michael Kubala |
 | Ensemble; Junior | Casey Nicholaw |
@@ -2955,22 +2819,15 @@ No pre-Broadway engagement recorded.
 | Eugene | Stephen Temperley |
 | Everett Baker | Ronn Carroll |
 | Irene Roth | Michele Pawk |
-| Jimmy | Michael Kubala |
-| Junior | Casey Nicholaw |
 | Lank Hawkins | John Hillner |
-| Mitzi | Paula Leggett Chase |
 | Mitzi | Paula Leggett |
-| Moose | Brian M Nalepka |
 | Mother | Jane Connell |
 | Patricia | "ii" Amelia White |
 | Patricia | Jessica Molaskey |
 | Patricia | Amelia White |
-| Patsy | Stacey Logan |
 | Performer | Chris Peterson |
 | Performer | Ken Lundie |
 | Performer | Maryellen Scilla |
-| Perkins | Gerry Burkhardt |
-| Pete | Fred Anderson |
 | Polly Baker | Jodi Benson |
 | Susie | Ida Henry |
 | Tess | Beth Leavel |
@@ -2985,7 +2842,6 @@ No pre-Broadway engagement recorded.
 | Unnamed role | Roger Horchow |
 | Unnamed role | Ann B. Davis |
 | Unnamed role | Colleen Smith Wallnau |
-| Wyatt | Jeffrey Lee Broadhurst |
 
 Roles are alphabetical; the source does not preserve billing order.
 

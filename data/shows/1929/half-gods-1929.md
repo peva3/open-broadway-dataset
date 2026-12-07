@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "First Porter"
-      performer: "Arthur Shaw"
-      person_id: "7295"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Stephen Ferrier"
       performer: "Donn Cook"
       person_id: "24422"
@@ -61,13 +54,6 @@ people:
     - character: "Ada"
       performer: "Elizabeth Goodyear"
       person_id: "29583"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Second Porter"
-      performer: "Hal K Dawson"
-      person_id: "42906"
       billing: null
       start: null
       end: null
@@ -272,7 +258,6 @@ No pre-Broadway engagement recorded.
 | Dr. Wolheim | Siegfried Rumann |
 | First Detective; First Porter | Arthur Shaw |
 | First Policeman | Robert Bunce Williams |
-| First Porter | Arthur Shaw |
 | Helena Grey | Dorothy Sands |
 | Hope Ferrier | Mayo Methot |
 | Judge Sturgis | Walter Walker |
@@ -280,7 +265,6 @@ No pre-Broadway engagement recorded.
 | Rush Bigelow | Walter Regan |
 | Second Detective; Second Porter | Hal K Dawson |
 | Second Policeman | Philip Beveridge |
-| Second Porter | Hal K Dawson |
 | Stephen Ferrier | Donn Cook |
 | Third Porter | Thaddeus Clancy |
 

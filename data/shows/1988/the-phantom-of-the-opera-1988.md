@@ -38,13 +38,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Flunky"
-      performer: "Barry McNabb"
-      person_id: "8571"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Madame Firmin"
       performer: "Beth McVey"
       person_id: "10320"
@@ -115,13 +108,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Passarino"
-      performer: "George Lee Andrews"
-      person_id: "39020"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ballet Chorus of the Opéra Populaire"
       performer: "Irene Cho"
       person_id: "48413"
@@ -132,13 +118,6 @@ people:
     - character: "Innkeeper's Wife"
       performer: "Jan Horvath"
       person_id: "52395"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Marksman"
-      performer: "Jeff Keller"
-      person_id: "54188"
       billing: null
       start: null
       end: null
@@ -188,13 +167,6 @@ people:
     - character: "Slave Master"
       performer: "Luis Perez"
       person_id: "70137"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Confidante"
-      performer: "Mary Leigh Stahl"
-      person_id: "75989"
       billing: null
       start: null
       end: null
@@ -290,13 +262,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Fireman"
-      performer: "William Scott Brown"
-      person_id: "111473"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "The Phantom of the Opera"
       performer: "Michael Crawford"
       person_id: "78553"
@@ -354,13 +319,6 @@ people:
       end: null
       note: null
     - character: "Unnamed role"
-      performer: "Cris Groenendaal"
-      person_id: "20037"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
       performer: "Howard McGillin"
       person_id: "47485"
       billing: null
@@ -370,13 +328,6 @@ people:
     - character: "Unnamed role"
       performer: "Hugh Panaro"
       person_id: "47723"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Steve Barton"
-      person_id: "101477"
       billing: null
       start: null
       end: null
@@ -536,13 +487,6 @@ people:
       end: null
       note: null
     - character: "Unnamed role"
-      performer: "Rebecca Luker"
-      person_id: "91881"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
       performer: "Rebecca Pitcher"
       person_id: "91887"
       billing: null
@@ -552,13 +496,6 @@ people:
     - character: "Unnamed role"
       performer: "Sarah Pfisterer"
       person_id: "98785"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Patti Cohenour"
-      person_id: "87339"
       billing: null
       start: null
       end: null
@@ -601,13 +538,6 @@ people:
     - character: "Unnamed role"
       performer: "Lisa Vroman"
       person_id: "68064"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Christine Daaé [at certain performances]"
-      performer: "Patti Cohenour"
-      person_id: "87339"
       billing: null
       start: null
       end: null
@@ -977,13 +907,6 @@ people:
       end: null
       note: null
     - character: "Unnamed role"
-      performer: "George Lee Andrews"
-      person_id: "39020"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
       performer: "James Romick"
       person_id: "pbp-jamesromick"
       billing: null
@@ -993,13 +916,6 @@ people:
     - character: "Unnamed role"
       performer: "Ted Keegan"
       person_id: "103228"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Jeff Keller"
-      person_id: "54188"
       billing: null
       start: null
       end: null
@@ -1105,13 +1021,6 @@ people:
     - character: "Unnamed role"
       performer: "Nancy Hess"
       person_id: "83500"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Leila Martin"
-      person_id: "65848"
       billing: null
       start: null
       end: null
@@ -1322,13 +1231,6 @@ people:
     - character: "Unnamed role"
       performer: "Tener Brown"
       person_id: "pbp-tenerbrown"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Catherine Ulissey"
-      person_id: "15472"
       billing: null
       start: null
       end: null
@@ -13761,19 +13663,14 @@ No pre-Broadway engagement recorded.
 | Carlotta Guidicelli | Judy Kaye |
 | Christine Daaé | Patti Cohenour |
 | Christine Daaé | Sarah Brightman |
-| Christine Daaé [at certain performances] | Patti Cohenour |
-| Confidante | Mary Leigh Stahl |
 | Confidante; Wardrobe Mistress | Mary Leigh Stahl |
 | Don Attilio; Passarino | George Lee Andrews |
-| Fireman | William Scott Brown |
 | Fireman; Porter | William Scott Brown |
-| Flunky | Barry McNabb |
 | Flunky; Stagehand | Barry McNabb |
 | Innkeeper's Wife | Jan Horvath |
 | Joseph Buquet | Philip Steele |
 | Madame Firmin | Beth McVey |
 | Madame Giry | Leila Martin |
-| Marksman | Jeff Keller |
 | Marksman; Porter | Jeff Keller |
 | Meg Giry | Elisa Heinsohn |
 | Meg Giry | Kara Klein |
@@ -13785,7 +13682,6 @@ No pre-Broadway engagement recorded.
 | Monsieur Reyer | Peter Kevoian |
 | Page | Candace Rogers Adler |
 | Page | Olga Talyn |
-| Passarino | George Lee Andrews |
 | Performer | Alba Quezada |
 | Performer | Frank Mastrone |
 | Policeman | Charles Rule |
@@ -13797,16 +13693,13 @@ No pre-Broadway engagement recorded.
 | The Phantom of the Opera | Michael Crawford |
 | Ubaldo Piangi | David Romano |
 | Unnamed role | Sierra Boggess |
-| Unnamed role | Steve Barton |
 | Unnamed role | Ted Keegan |
 | Unnamed role | Timothy Nolen |
 | Unnamed role | Tracy Shayne |
 | Unnamed role | Brad Little |
 | Unnamed role | Bradley Dean |
 | Unnamed role | Bruce Winant |
-| Unnamed role | Catherine Ulissey |
 | Unnamed role | Craig Bennett |
-| Unnamed role | Cris Groenendaal |
 | Unnamed role | Cristin J Hubbard |
 | Unnamed role | Dale Kristien |
 | Unnamed role | David Cryer |
@@ -13820,7 +13713,6 @@ No pre-Broadway engagement recorded.
 | Unnamed role | Evan Harrington |
 | Unnamed role | Frank Mastrone |
 | Unnamed role | Geoff Packard |
-| Unnamed role | George Lee Andrews |
 | Unnamed role | Geralyn Del Corso |
 | Unnamed role | Greg Mills |
 | Unnamed role | Heather McFadden |
@@ -13831,7 +13723,6 @@ No pre-Broadway engagement recorded.
 | Unnamed role | Janinah Burnett |
 | Unnamed role | Jason Forbach |
 | Unnamed role | Jay Armstrong Johnson |
-| Unnamed role | Jeff Keller |
 | Unnamed role | Jim Weitzer |
 | Unnamed role | John Easterlin |
 | Unnamed role | John Riddle |
@@ -13847,7 +13738,6 @@ No pre-Broadway engagement recorded.
 | Unnamed role | Kimilee Bryant |
 | Unnamed role | Laird Mackintosh |
 | Unnamed role | Laurie Gayle Stephenson |
-| Unnamed role | Leila Martin |
 | Unnamed role | Linda Balgord |
 | Unnamed role | Lisa Vroman |
 | Unnamed role | Liz McCartney |
@@ -13859,13 +13749,11 @@ No pre-Broadway engagement recorded.
 | Unnamed role | Nehal Joshi |
 | Unnamed role | Norm Lewis |
 | Unnamed role | Patricia Phillips |
-| Unnamed role | Patti Cohenour |
 | Unnamed role | Paul Harman |
 | Unnamed role | Peter Joback |
 | Unnamed role | Ben Crawford |
 | Unnamed role | Rebecca Eichenberger |
 | Unnamed role | Rebecca Judd |
-| Unnamed role | Rebecca Luker |
 | Unnamed role | Rebecca Pitcher |
 | Unnamed role | Richard Poole |
 | Unnamed role | Ryan Silverman |

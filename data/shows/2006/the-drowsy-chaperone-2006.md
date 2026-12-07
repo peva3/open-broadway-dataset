@@ -115,13 +115,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble"
-      performer: "Joey Sorge"
-      person_id: "56672"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Trix"
       performer: "Kecia Lewis"
       person_id: "62932"
@@ -202,13 +195,6 @@ people:
     - character: "Unnamed role"
       performer: "Mara Davi"
       person_id: "71949"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Edward Hibbert"
-      person_id: "27970"
       billing: null
       start: null
       end: null
@@ -2246,7 +2232,6 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Aldolpho | Danny Burstein |
 | Ensemble | Angela Pupello |
-| Ensemble | Joey Sorge |
 | Ensemble | Linda Griffin |
 | Ensemble | Patrick Wetzel |
 | Feldzieg | Lenny Wolpe |
@@ -2267,7 +2252,6 @@ No pre-Broadway engagement recorded.
 | Trix | Kecia Lewis |
 | Trix | Kecia Lewis-Evans |
 | Underling | Edward Hibbert |
-| Unnamed role | Edward Hibbert |
 | Unnamed role | Gerry Vichi |
 | Unnamed role | Janine LaManna |
 | Unnamed role | Joanne Worley |

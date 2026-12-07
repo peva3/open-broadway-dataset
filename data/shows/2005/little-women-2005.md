@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Amy"
-      performer: "Amy McAlexander"
-      person_id: "4403"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "The Knight"
       performer: "Andrew Varela"
       person_id: "4814"
@@ -58,34 +51,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Laurie"
-      performer: "Danny Gurwin"
-      person_id: "21173"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Mrs. Kirk"
-      performer: "Janet Carroll"
-      person_id: "52843"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Clarissa"
-      performer: "Jenny Powers"
-      person_id: "54669"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Braxton"
-      performer: "Jim Weitzer"
-      person_id: "55590"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Professor Bhaer"
       performer: "John Hickok"
       person_id: "57719"
@@ -103,27 +68,6 @@ people:
     - character: "Meg"
       performer: "Larissa Shukis"
       person_id: "64623"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Marmee"
-      performer: "Maureen McGovern"
-      person_id: "77072"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Rodrigo Too"
-      performer: "Megan McGinnis"
-      person_id: "77965"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Mr. Laurence"
-      performer: "Robert Stattel"
-      person_id: "94840"
       billing: null
       start: null
       end: null
@@ -1076,27 +1020,19 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| Amy | Amy McAlexander |
 | Amy; The Troll | Amy McAlexander |
 | Aunt March; Mrs. Kirk | Janet Carroll |
 | Beth; Rodrigo Too | Megan McGinnis |
 | Braxton | Chris Gunn |
-| Braxton | Jim Weitzer |
-| Clarissa | Jenny Powers |
 | Clarissa | Julie Foldesi |
 | Jo | Sutton Foster |
-| Laurie | Danny Gurwin |
 | Laurie; Rodrigo | Danny Gurwin |
-| Marmee | Maureen McGovern |
 | Marmee; The Hag | Maureen McGovern |
 | Meg | Larissa Shukis |
 | Meg; Clarissa | Jenny Powers |
 | Mr. Brooke; Braxton | Jim Weitzer |
-| Mr. Laurence | Robert Stattel |
 | Mr. Laurence; The Knight | Robert Stattel |
-| Mrs. Kirk | Janet Carroll |
 | Professor Bhaer | John Hickok |
-| Rodrigo Too | Megan McGinnis |
 | The Hag | Anne Kanengeiser |
 | The Knight | Andrew Varela |
 

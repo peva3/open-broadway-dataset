@@ -31,71 +31,8 @@ venues:
 people:
   cast:
     - character: "Performer"
-      performer: "Carrie Nye"
-      person_id: "15131"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Diana Muldaur"
-      person_id: "23306"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
       performer: "Dick Van Patten"
       person_id: "23535"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Ernest Truex"
-      person_id: "31597"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Ethel Griffies"
-      person_id: "32048"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Jon Richards"
-      person_id: "59059"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Katharine Houghton"
-      person_id: "62165"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Larry Oliver"
-      person_id: "64766"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Ruth Gordon"
-      person_id: "97178"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Stefan Schnabel"
-      person_id: "101018"
       billing: null
       start: null
       end: null
@@ -423,16 +360,7 @@ No pre-Broadway engagement recorded.
 | Oliver Sears | Ernest Truex |
 | Patrick | Raymond Walburn |
 | Pearl | Katharine Houghton |
-| Performer | Stefan Schnabel |
-| Performer | Carrie Nye |
-| Performer | Diana Muldaur |
 | Performer | Dick Van Patten |
-| Performer | Ernest Truex |
-| Performer | Ethel Griffies |
-| Performer | Jon Richards |
-| Performer | Katharine Houghton |
-| Performer | Larry Oliver |
-| Performer | Ruth Gordon |
 | The Supervisor | Stefan Schnabel |
 | Ursula Bailey | Carrie Nye |
 

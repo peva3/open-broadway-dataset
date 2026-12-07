@@ -44,13 +44,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Unnamed role"
-      performer: "Edward Everett Hale"
-      person_id: "27853"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Laura"
       performer: "Florence Johns"
       person_id: "34099"
@@ -229,7 +222,6 @@ No pre-Broadway engagement recorded.
 | The Cavalry Captain | Robert Whittier |
 | The Doctor | Robert Le Seuer |
 | The Pastor | Albert Reed |
-| Unnamed role | Edward Everett Hale |
 
 Roles are alphabetical; the source does not preserve billing order.
 

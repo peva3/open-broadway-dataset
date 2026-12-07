@@ -72,13 +72,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Winston Urquhart"
-      performer: "John Winthrop"
-      person_id: "58850"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Oparre"
       performer: "Katharine Cornell"
       person_id: "62156"
@@ -313,7 +306,6 @@ No pre-Broadway engagement recorded.
 | Toala | Helen Zelinskaya |
 | Van Zandt | Victor Colton |
 | Venture | Lois Jameson |
-| Winston Urquhart | John Winthrop |
 
 Roles are alphabetical; the source does not preserve billing order.
 

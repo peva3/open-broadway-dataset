@@ -114,13 +114,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Foster"
-      performer: "Mildred Clinton"
-      person_id: "79728"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Gwendolyn"
       performer: "Nina Reader"
       person_id: "84966"
@@ -405,7 +398,6 @@ No pre-Broadway engagement recorded.
 | First French Man | Byron Mitchell |
 | First French Woman | Madeleine Clive |
 | Footman | Rhoderick Walker |
-| Foster | Mildred Clinton |
 | Foster; Second French Woman | Mildred Clinton |
 | Gwendolyn | Nina Reader |
 | Lady Harriet Ripley | Brenda Forbes |

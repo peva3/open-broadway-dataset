@@ -37,20 +37,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Performer"
-      performer: "Alfred Drake"
-      person_id: "2918"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Alma Kaye"
-      person_id: "3939"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Dancer"
       performer: "Ann S Halprin"
       person_id: "5407"
@@ -58,30 +44,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Maxie"
-      performer: "Bibi Osterwald"
-      person_id: "11000"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Dancer"
       performer: "Bill Weaver"
       person_id: "11315"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Fiddler"
-      performer: "Burl Ives"
-      person_id: "13505"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Vocal Ensemble"
-      performer: "Carol Hall"
-      person_id: "14731"
       billing: null
       start: null
       end: null
@@ -100,20 +65,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "2nd Man"
-      performer: "Charles Hart"
-      person_id: "16450"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dancer"
-      performer: "Christine Karner"
-      person_id: "17934"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Spiritual Ensemble"
       performer: "Claretta Freeman"
       person_id: "18670"
@@ -122,36 +73,8 @@ people:
       end: null
       note: null
     - character: "Vocal Ensemble"
-      performer: "Dorothy Baxter"
-      person_id: "24861"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Vocal Ensemble"
       performer: "Edwin Marsh"
       person_id: "28536"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Verse Chorus"
-      performer: "Ellen Love"
-      person_id: "29961"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dancer"
-      performer: "Ethel Mann"
-      person_id: "32117"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Verse Chorus"
-      performer: "Frances Rainer"
-      person_id: "34787"
       billing: null
       start: null
       end: null
@@ -177,13 +100,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Verse Chorus"
-      performer: "George Cassidy"
-      person_id: "38502"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Dancer"
       performer: "Harriet Roeder"
       person_id: "43587"
@@ -205,20 +121,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Specialty Dancer in \"Speakeasy Night Club\""
-      performer: "Irene Hawthorne"
-      person_id: "48462"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Vocal Ensemble"
-      performer: "Irene Jordan"
-      person_id: "48480"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Dancer"
       performer: "Jack Claus"
       person_id: "50142"
@@ -233,23 +135,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Big Bear of a Man"
-      performer: "James Westerfield"
-      person_id: "52288"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Dancer"
       performer: "Joe Landis"
       person_id: "56374"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dancer"
-      performer: "Joseph Gifford"
-      person_id: "59616"
       billing: null
       start: null
       end: null
@@ -261,30 +149,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Spiritual Ensemble"
-      performer: "Juanita Hall"
-      person_id: "60620"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Bluecoat"
-      performer: "Jules Racine"
-      person_id: "60884"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Dancer"
       performer: "Kendrick Coy"
       person_id: "63264"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Vocal Ensemble"
-      performer: "Lawrence Gilbert"
-      person_id: "65297"
       billing: null
       start: null
       end: null
@@ -317,34 +184,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Dancer"
-      performer: "Patricia Newman"
-      person_id: "87070"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Mrs. Jones' Daughters"
-      performer: "Peggy Campbell"
-      person_id: "88502"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Specialty Dancer in \"Speakeasy Night Club\""
-      performer: "Peter Hamilton"
-      person_id: "89205"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Mary Jane's Father"
-      performer: "Philip Coolidge"
-      person_id: "89693"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Vocal Ensemble"
       performer: "Phyllis Wilcox"
       person_id: "90121"
@@ -355,20 +194,6 @@ people:
     - character: "Spiritual Ensemble"
       performer: "Rhoda Boggs"
       person_id: "92372"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Verse Chorus"
-      performer: "Robert Mayo"
-      person_id: "94510"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Puritan"
-      performer: "Robert Penn"
-      person_id: "94656"
       billing: null
       start: null
       end: null
@@ -387,23 +212,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Verse Chorus"
-      performer: "Sam Green"
-      person_id: "98092"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Vocal Ensemble"
       performer: "Selma Rogoff"
       person_id: "99249"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Jack"
-      performer: "Ted Tiller"
-      person_id: "103296"
       billing: null
       start: null
       end: null
@@ -880,32 +691,25 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | 1st Man; Murph; Puritan; Sad Tramp; Trasker | Robert Penn |
 | 1st Soldier; Bonaforte; Fiddler; Jolly Tramp; Petty Officer | Burl Ives |
-| 2nd Man | Charles Hart |
 | 2nd Man; Bartender in "Speakeasy Night Club"; Captain; Fat Tramp | Charles Hart |
 | 3rd Man; Bear; Bluecoat; Drunk | Jules Racine |
 | Baby; Daisy; Frankie; Mohee; Patriot's Daughter; Priscilla | Alma Kaye |
 | Barnaby Goodchild | Alfred Drake |
 | Bartender in "Mississippi Boat"; Bill; Corporal; Tom; Jack | Ted Tiller |
-| Big Bear of a Man | James Westerfield |
 | Big Bear of a Man; Trigger; Yard Boss | James Westerfield |
-| Bluecoat | Jules Racine |
 | Bluejeans; Specialty Dancer in "Mississippi Boat"; Specialty Dancer in "Speakeasy Night Club" | Peter Hamilton |
 | Bluenose; Commander; Lieutenant; Mary Jane's Father; Parson Killjoy; Sheriff; Villian | Philip Coolidge |
 | Blues Singer | Ruth Tyler |
 | Charity Wouldlove; Frankie's Mother; Tough Woman; Verse Chorus | Ellen Love |
 | Dancer | Bill Weaver |
-| Dancer | Christine Karner |
-| Dancer | Ethel Mann |
 | Dancer | Harriet Roeder |
 | Dancer | Jack Claus |
 | Dancer | Ann S Halprin |
 | Dancer | Ann Williams |
 | Dancer | Joe Landis |
-| Dancer | Joseph Gifford |
 | Dancer | Joseph Precker |
 | Dancer | Kendrick Coy |
 | Dancer | Miriam Pandor |
-| Dancer | Patricia Newman |
 | Dancer | Roberta Cassell |
 | Dancer; Mrs. Jones' Daughters | Peggy Campbell |
 | Dancer; Nellie Bly; Verse Chorus | Christine Karner |
@@ -917,54 +721,34 @@ No pre-Broadway engagement recorded.
 | Dick; Vocal Ensemble | Lawrence Gilbert |
 | Farm Girl | Adrienne Gray |
 | Farm Woman; Maxie; Mrs. Casey Jones | Bibi Osterwald |
-| Fiddler | Burl Ives |
 | Gentleman Tramp; Johnny; The Patriot; Tycoon | John McCauley |
 | George; Verse Chorus; Vocal Ensemble | Sam Green |
 | Harry; Verse Chorus; Vocal Ensemble | George Cassidy |
-| Jack | Ted Tiller |
 | Johnny | Jack McCauley |
-| Mary Jane's Father | Philip Coolidge |
 | Mary Jane; Verse Chorus; Vocal Ensemble | Irene Jordan |
-| Maxie | Bibi Osterwald |
 | Mrs. Jones' Daughters | Pat Newman |
-| Mrs. Jones' Daughters | Peggy Campbell |
 | Mrs. Jones' Daughters; Verse Chorus; Vocal Ensemble | Dorothy Baxter |
 | Old Timer; Verse Chorus | Mortimer V Halpern |
-| Performer | Alfred Drake |
-| Performer | Alma Kaye |
 | Performer | Herk Armstrong |
 | Police Chief | William Sharon |
-| Puritan | Robert Penn |
 | Specialty Dancer in "Mississippi Boat"; Specialty Dancer in "Speakeasy Night Club" | Irene Hawthorne |
-| Specialty Dancer in "Speakeasy Night Club" | Irene Hawthorne |
-| Specialty Dancer in "Speakeasy Night Club" | Peter Hamilton |
 | Spiritual Ensemble | Virtes Reese |
 | Spiritual Ensemble | William Sol |
 | Spiritual Ensemble | Wilson Woodbeck |
 | Spiritual Ensemble | Claretta Freeman |
 | Spiritual Ensemble | G. I. Harry Bolden |
 | Spiritual Ensemble | Hercules Armstrong |
-| Spiritual Ensemble | Juanita Hall |
 | Spiritual Ensemble | Rhoda Boggs |
 | Spiritual Ensemble | Harry Bolden |
 | Spiritual Ensemble; Watermelon Woman | Juanita Hall |
-| Verse Chorus | Ellen Love |
-| Verse Chorus | Frances Rainer |
 | Verse Chorus | Fred Rivetti |
-| Verse Chorus | George Cassidy |
 | Verse Chorus | Morty Halpern |
-| Verse Chorus | Robert Mayo |
-| Verse Chorus | Sam Green |
 | Verse Chorus; Vocal Ensemble | Carol Hall |
 | Verse Chorus; Vocal Ensemble | Fred Rivett |
-| Vocal Ensemble | Carol Hall |
 | Vocal Ensemble | Cathleen Chambers |
 | Vocal Ensemble | Charles Ford |
-| Vocal Ensemble | Dorothy Baxter |
 | Vocal Ensemble | Edwin Marsh |
 | Vocal Ensemble | Fred Kohler |
-| Vocal Ensemble | Irene Jordan |
-| Vocal Ensemble | Lawrence Gilbert |
 | Vocal Ensemble | Marjorie Chandler |
 | Vocal Ensemble | Phyllis Wilcox |
 | Vocal Ensemble | Selma Rogoff |

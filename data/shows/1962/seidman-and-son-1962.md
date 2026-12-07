@@ -30,55 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Performer"
-      performer: "Diana Muldaur"
-      person_id: "23306"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Frances Chaney"
-      person_id: "34569"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Hy Anzell"
-      person_id: "47826"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Mitchell Jason"
-      person_id: "81198"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Nancy Wickwire"
-      person_id: "83620"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Sam Levene"
-      person_id: "98139"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Vincent Gardenia"
-      person_id: "107424"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Morris Seidman"
       performer: "Sam Levene"
       person_id: "98139"
@@ -442,13 +393,6 @@ No pre-Broadway engagement recorded.
 | Morris Seidman | Sam Levene |
 | Mr. Karp | Martin Garner |
 | Mr. Magnuson | Mitchell Jason |
-| Performer | Vincent Gardenia |
-| Performer | Diana Muldaur |
-| Performer | Frances Chaney |
-| Performer | Hy Anzell |
-| Performer | Mitchell Jason |
-| Performer | Nancy Wickwire |
-| Performer | Sam Levene |
 | Rosenzweig | Hy Anzell |
 | Sidney | John Crowther |
 | Sophie Seidman | Frances Chaney |

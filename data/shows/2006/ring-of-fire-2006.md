@@ -45,29 +45,8 @@ people:
       end: null
       note: null
     - character: "Performer"
-      performer: "Brent Moyer"
-      person_id: "12760"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
       performer: "Cass Morgan"
       person_id: "15264"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Dan Immel"
-      person_id: "20667"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "David M Lutken"
-      person_id: "22016"
       billing: null
       start: null
       end: null
@@ -108,13 +87,6 @@ people:
       end: null
       note: null
     - character: "Performer"
-      performer: "Jeff Lisenby"
-      person_id: "54197"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
       performer: "Jim Price"
       person_id: "55538"
       billing: null
@@ -124,13 +96,6 @@ people:
     - character: "Performer"
       performer: "Lari White"
       person_id: "64619"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Laurie Canaan"
-      person_id: "65176"
       billing: null
       start: null
       end: null
@@ -157,22 +122,8 @@ people:
       end: null
       note: null
     - character: "Performer"
-      performer: "Randy Redd"
-      person_id: "91389"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
       performer: "Rod Weber"
       person_id: "95273"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Ronald R Krasinski"
-      person_id: "95795"
       billing: null
       start: null
       end: null
@@ -902,26 +853,19 @@ No pre-Broadway engagement recorded.
 | Keyboards, Mandolin | Randy Redd |
 | Performer | Steve Bartosik |
 | Performer | Beth Malone |
-| Performer | Brent Moyer |
 | Performer | Cass Morgan |
-| Performer | Dan Immel |
-| Performer | David M Lutken |
 | Performer | DeAnn Whalen |
 | Performer | Gail Bliss |
 | Performer | Jarrod Emick |
 | Performer | Jason Edwards |
 | Performer | Jeb Brown |
-| Performer | Jeff Lisenby |
 | Performer | Jim Price |
 | Performer | Lari White |
-| Performer | Laurie Canaan |
 | Performer | Mark Luna |
 | Performer | August Eriksmoen |
 | Performer | Melanie Vaughan |
 | Performer | Miles Aubrey |
-| Performer | Randy Redd |
 | Performer | Rod Weber |
-| Performer | Ronald R Krasinski |
 | Performer | Scott Wakefield |
 | Performer | Sherrie Austin |
 

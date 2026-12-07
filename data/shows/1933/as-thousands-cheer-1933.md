@@ -30,93 +30,9 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Boy"
-      performer: "Arthur Craig"
-      person_id: "6934"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Usher"
-      performer: "Chester O'Brien"
-      person_id: "17559"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Clifton Webb"
-      person_id: "19138"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Debby Coleman"
-      person_id: "22648"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Girl"
-      performer: "Dorothy Dodd"
-      person_id: "25024"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Bridesmaid"
-      performer: "Elsa Walbridge"
-      person_id: "30277"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Elsie Duffy"
-      person_id: "30326"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "\"Heat Wave Hits New York\" Singer"
-      performer: "Ethel Waters"
-      person_id: "32224"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Fred Mayon"
-      person_id: "36543"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Performer"
       performer: "Hal Forde"
       person_id: "42885"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Charlie"
-      performer: "Hamtree Harrington"
-      person_id: "43030"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Children"
-      performer: "Harold Murray"
-      person_id: "43383"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "The Lackey"
-      performer: "Harold Voeth"
-      person_id: "43462"
       billing: null
       start: null
       end: null
@@ -128,93 +44,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Performer"
-      performer: "Harry Stockwell"
-      person_id: "44428"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Charles Weidman Dancer"
       performer: "Helen Bache"
       person_id: "44984"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Mrs. Fisher"
-      performer: "Helen Broderick"
-      person_id: "45032"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Girl"
-      performer: "Helen Ericson"
-      person_id: "45167"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Girl"
-      performer: "Irene McBride"
-      person_id: "48506"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Usher"
-      performer: "Jack Barnes"
-      person_id: "50063"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Jack Voeth"
-      person_id: "50721"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Prince Donatelli"
-      performer: "Jay Hunter"
-      person_id: "53290"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Bridesmaid"
-      performer: "Jeanette Bradley"
-      person_id: "53861"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Bridesmaid"
-      performer: "Jeanette Mundell"
-      person_id: "53895"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Children"
-      performer: "Jerome Cowan"
-      person_id: "54791"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Fourth Reporter"
-      performer: "John Perkins"
-      person_id: "58328"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "\"Lonely Heart\" Dancer"
-      performer: "Jose Limon"
-      person_id: "59310"
       billing: null
       start: null
       end: null
@@ -226,34 +58,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Performer"
-      performer: "Katherine Mulowney"
-      person_id: "62349"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "King George"
-      performer: "Leslie Adams"
-      person_id: "66637"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "\"Heat Wave Hits New York\" Dancer"
-      performer: "Letitia Ide"
-      person_id: "66892"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Bridesmaid"
-      performer: "Lucille Taylor"
-      person_id: "69959"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Girl"
       performer: "Margaret Sande"
       person_id: "72639"
@@ -261,79 +65,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "\"Our Wedding Day\" Singer"
-      performer: "Marilyn Miller"
-      person_id: "73863"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Mortimer O'Brien"
-      person_id: "81918"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Paul Pierce"
-      person_id: "87908"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Paula Yasgour"
-      person_id: "88197"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Peggy Cornell"
-      person_id: "88519"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Usher"
-      performer: "Robert Castaine"
-      person_id: "93863"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Charles Weidman Dancer"
       performer: "Robert Gorham"
       person_id: "94163"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Girl"
-      performer: "Teddy West"
-      person_id: "103366"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Thomas Hamilton"
-      person_id: "104515"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Bridesmaid"
-      performer: "Toni Sorel"
-      person_id: "105812"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Boy"
-      performer: "Ward Tallmon"
-      person_id: "109443"
       billing: null
       start: null
       end: null
@@ -867,22 +601,16 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| "Heat Wave Hits New York" Dancer | Letitia Ide |
 | "Heat Wave Hits New York" Dancer; "Lonely Heart" Dancer; "Revolt in Cuba" Dancer; Charles Weidman Dancer | Jose Limon |
 | "Heat Wave Hits New York" Dancer; "Lonely Heart" Dancer; "Revolt in Cuba" Dancer; Charles Weidman Dancer | Letitia Ide |
-| "Heat Wave Hits New York" Singer | Ethel Waters |
 | "Heat Wave Hits New York" Singer; "I've Got Harlem on My Mind" Singer; "Supper Time" Singer; "To Be Or Not To Be" Singer; Ella; Josephine Baker; Woman | Ethel Waters |
 | "Her Easter Bonnet" Singer; "How's Chances?" Singer; "Not For All the Rice in China" Singer; "Our Wedding Day" Singer; "The Funnies" Singer; Aggie; Joan Crawford; Williams' Daughter | Marilyn Miller |
 | "Her Easter Bonnet" Singer; "How's Chances?" Singer; "Not For All the Rice in China" Singer; "Our Wedding Day" Singer; Douglas Fairbanks, Jr.; Henry Perlmutter; John D. Rockefeller, Sr.; Mahatma Gandhi; Mons. Peppiton | Clifton Webb |
-| "Lonely Heart" Dancer | Jose Limon |
 | "Lonely Heart" Singer; "Majestic Sails at Midnight" Singer; Reporter | Harry Stockwell |
 | "Majestic Sails at Midnight" Singer; Aimee Semple MacPherson; Mrs. Andrews; Mrs. Fisher; Mrs. Hoover; Mrs. John D. Rockefeller, Jr.; Mrs. Williams; Queen Mary | Helen Broderick |
 | "Majestic Sails at Midnight" Singer; Baker's Secretary; Children; Editor; Radio Announcer; Second Reporter | Jerome Cowan |
 | "Majestic Sails at Midnight" Singer; Counterman; Langley; Rockefeller Reporter; The Prime Minister | Hal Ford |
 | "Majestic Sails at Midnight" Singer; John D. Rockefeller, Jr.; King George; Mr. Andrews; Mr. Hoover; Mr. Williams; Will Hays; Window Cleaner | Leslie Adams |
-| "Our Wedding Day" Singer | Marilyn Miller |
-| Boy | Ward Tallmon |
-| Boy | Arthur Craig |
 | Boy; Camera Man; First Bellboy; Native Messenger; Third Reporter; Usher | Ward Tallmon |
 | Boy; Camera Man; Prince Donatelli; Usher | Jay Hunter |
 | Boy; Fourth Reporter; Usher | John Perkins |
@@ -895,11 +623,6 @@ No pre-Broadway engagement recorded.
 | Boy; Usher | Arthur Craig |
 | Boy; Usher | Mortimer O'Brien |
 | Boy; Usher | Robert Castaine |
-| Bridesmaid | Toni Sorel |
-| Bridesmaid | Elsa Walbridge |
-| Bridesmaid | Jeanette Bradley |
-| Bridesmaid | Jeanette Mundell |
-| Bridesmaid | Lucille Taylor |
 | Bridesmaid; Girl | Teddy West |
 | Bridesmaid; Girl | Toni Sorel |
 | Bridesmaid; Girl | Dorothy Dodd |
@@ -917,40 +640,13 @@ No pre-Broadway engagement recorded.
 | Charles Weidman Dancer | Helen Bache |
 | Charles Weidman Dancer | Paula Yasgour |
 | Charles Weidman Dancer | Robert Gorham |
-| Charlie | Hamtree Harrington |
 | Charlie; Man | Hamtree Harrington |
-| Children | Harold Murray |
-| Children | Jerome Cowan |
 | Children | Peggy Cornell |
 | Children; The Prince of Wales | Thomas Hamilton |
-| Fourth Reporter | John Perkins |
-| Girl | Teddy West |
-| Girl | Dorothy Dodd |
-| Girl | Helen Ericson |
-| Girl | Irene McBride |
 | Girl | Katherine Litz |
 | Girl | Katherine Mulowney |
 | Girl | Margaret Sande |
-| King George | Leslie Adams |
-| Mrs. Fisher | Helen Broderick |
-| Performer | Thomas Hamilton |
-| Performer | Clifton Webb |
-| Performer | Debby Coleman |
-| Performer | Elsie Duffy |
-| Performer | Fred Mayon |
 | Performer | Hal Forde |
-| Performer | Harry Stockwell |
-| Performer | Jack Voeth |
-| Performer | Katherine Mulowney |
-| Performer | Mortimer O'Brien |
-| Performer | Paul Pierce |
-| Performer | Paula Yasgour |
-| Performer | Peggy Cornell |
-| Prince Donatelli | Jay Hunter |
-| The Lackey | Harold Voeth |
-| Usher | Chester O'Brien |
-| Usher | Jack Barnes |
-| Usher | Robert Castaine |
 
 Roles are alphabetical; the source does not preserve billing order.
 

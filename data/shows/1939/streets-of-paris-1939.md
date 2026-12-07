@@ -30,30 +30,9 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Avec Les Bettes Noires"
-      performer: "Aina Constant"
-      person_id: "1503"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Mademoiselle"
-      performer: "Alice Anthony"
-      person_id: "3131"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Monsieur"
       performer: "Arthur Grahl"
       person_id: "7026"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Une Beaute"
-      performer: "Barbara Beech"
-      person_id: "8131"
       billing: null
       start: null
       end: null
@@ -93,30 +72,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Warden"
-      performer: "Bobby Clark"
-      person_id: "12259"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Capi"
-      performer: "Bud Abbott"
-      person_id: "13365"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Photographer's Assistant"
       performer: "Buddy Roberts"
       person_id: "13437"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "\"South American Way\" Featured Performer"
-      performer: "Carmen Miranda"
-      person_id: "14633"
       billing: null
       start: null
       end: null
@@ -128,44 +86,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "\"South American Way\" Singer"
-      performer: "Della Lind"
-      person_id: "22864"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Mlle."
-      performer: "Edith Lambot"
-      person_id: "27114"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "\"Argent\""
-      performer: "Edward Wells"
-      person_id: "28382"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Mlle."
-      performer: "Enez Early"
-      person_id: "31015"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Mademoiselle"
       performer: "Flora Bowes"
       person_id: "33857"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Horticulturalist"
-      performer: "Frances O'Day"
-      person_id: "34778"
       billing: null
       start: null
       end: null
@@ -184,27 +107,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Cadet"
-      performer: "Gower Champion"
-      person_id: "41384"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Monsieur"
-      performer: "Henning Irgens"
-      person_id: "45885"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Monsieur"
-      performer: "Hugh Ellsworth"
-      person_id: "47658"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Monsieur"
       performer: "Hugh Martin"
       person_id: "47705"
@@ -212,51 +114,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "\"Reading, Writing and a Little Bit of Rhythm\" Singer"
-      performer: "Hylton Sisters"
-      person_id: "47841"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Mlle."
-      performer: "Jackie Gateley"
-      person_id: "50796"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Performer"
       performer: "Jean Sablon"
       person_id: "53736"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "\"Danger in the Dark\" Dancer"
-      performer: "Jeanne Readinger"
-      person_id: "54022"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "La Jeune Fille Americaine"
-      performer: "Jeanne Tyler"
-      person_id: "54048"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "\"Reading, Writing and a Little Bit of Rhythm\" Dancer"
-      performer: "Jo Readinger"
-      person_id: "55776"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Gendarme"
-      performer: "John McCauley"
-      person_id: "58096"
       billing: null
       start: null
       end: null
@@ -289,65 +149,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Marcel"
-      performer: "Lou Costello"
-      person_id: "68875"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Mlle."
-      performer: "Lucy Chandler"
-      person_id: "70004"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Second Girl"
-      performer: "Luella Gear"
-      person_id: "70101"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Une Beaute"
-      performer: "Lynda Grey"
-      person_id: "70374"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Apache"
       performer: "Magda Kari"
       person_id: "71608"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "\"Rendezvous in Paris\" Ensemble"
-      performer: "Margaret Hall"
-      person_id: "72445"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "First Girl"
-      performer: "Margaret Irving"
-      person_id: "72479"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Mlle."
-      performer: "Marguerite James"
-      person_id: "72962"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Mademoiselle"
-      performer: "Mary Ann"
-      person_id: "75529"
       billing: null
       start: null
       end: null
@@ -359,51 +163,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "\"Rouge\""
-      performer: "Maxine Martin"
-      person_id: "77496"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Apache"
       performer: "Michael Moore"
       person_id: "78999"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Avec les Hillbillies"
-      performer: "Mildred Hughes"
-      person_id: "79783"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "\"Thanks for The Francs\" Singer"
-      performer: "Milton Watson"
-      person_id: "80158"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Monsieur"
-      performer: "Mischa Pompianov"
-      person_id: "80464"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "\"Rendezvous in Paris\" Ensemble"
-      performer: "Nancy Lewis"
-      person_id: "83530"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Mlle."
-      performer: "Olive Nicholson"
-      person_id: "85893"
       billing: null
       start: null
       end: null
@@ -418,20 +180,6 @@ people:
     - character: "Performer"
       performer: "Ramon Vinay"
       person_id: "91255"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "L'Apache"
-      performer: "Richard D'Arcy"
-      person_id: "92638"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Mademoiselle"
-      performer: "Shannon Dean"
-      person_id: "99487"
       billing: null
       start: null
       end: null
@@ -453,20 +201,6 @@ people:
     - character: "Featured Act"
       performer: "Ward  Van"
       person_id: "109425"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Monsieur"
-      performer: "William Hawley"
-      person_id: "110828"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "\"History is Made at Night\" Singer"
-      performer: "Yvonne Bouvier"
-      person_id: "112395"
       billing: null
       start: null
       end: null
@@ -1064,7 +798,6 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | "A Noel Coward Custom" Announcer; "Rendezvous Time in Paris" Waiter; Doctor; Gendarme; Mr. Satterthwaite Chalmers | John McCauley |
-| "Argent" | Edward Wells |
 | "Argent"; "Danger in the Dark" Dancer; Gendarme; Monsieur; Palmist | Edward Wells |
 | "Argent"; Avec Les Bettes Noires; Une Beaute | Aina Constant |
 | "Blanc"; Apache; Monsieur; Un Depute | Michael Moore |
@@ -1075,35 +808,25 @@ No pre-Broadway engagement recorded.
 | "Brun"; L'Apache; Monsieur | Richard D'Arcy |
 | "Customs" Performer; "On the Boulevard" Performer; "The French Have a Word for It" Featured Performer; Capi; Manager | Bud Abbott |
 | "Customs" Performer; "On the Boulevard" Performer; "The French Have a Word for It" Featured Performer; Marcel; Searcher | Lou Costello |
-| "Danger in the Dark" Dancer | Jeanne Readinger |
 | "Danger in the Dark" Dancer; "Noir"; Le Père Americain; Monsieur; Stroller | Hugh Ellsworth |
 | "Danger in the Dark" Dancer; "Reading, Writing and a Little Bit of Rhythm" Dancer; "South American Way" Dancer; "Thanks for The Francs" Dancer | Jeanne Readinger |
 | "Danger in the Dark" Dancer; "Reading, Writing and a Little Bit of Rhythm" Dancer; "South American Way" Dancer; "Thanks for The Francs" Dancer | Jo Readinger |
 | "Danger in the Dark" Singer; "Is It Possible?" Singer; "South American Way" Singer | Della Lind |
 | "Danger in the Dark" Singer; "Rendezvous in Paris" Singer; "South American Way" Singer; "Thanks for The Francs" Singer; "The Convict's Return" Announcer; "We Live of Love" / "We Haven't Got A Pot to Cook In" Singer | Milton Watson |
-| "History is Made at Night" Singer | Yvonne Bouvier |
 | "History is Made at Night" Singer; "Rendezvous in Paris" Singer; "We Live of Love" / "We Haven't Got A Pot to Cook In" Dancer; Yvonne | Yvonne Bouvier |
 | "Is It Possible?" Singer; "Robert the Roue" Performer; "The French Have a Word for It" Featured Performer; Armand; Man; Marie's Father; Michael; Mr. Migglesworth; Mr. Prout; Photographer; Warden | Bobby Clark |
 | "Noir"; Avec les Hillbillies; Une Beaute | Mildred Hughes |
-| "Reading, Writing and a Little Bit of Rhythm" Dancer | Jo Readinger |
 | "Reading, Writing and a Little Bit of Rhythm" Dancer; "South American Way" Dancer; "We Live of Love" / "We Haven't Got A Pot to Cook In" Dancer; Cadet; Le Fils Americain | Gower Champion |
 | "Reading, Writing and a Little Bit of Rhythm" Dancer; "South American Way" Dancer; "We Live of Love" / "We Haven't Got A Pot to Cook In" Dancer; La Jeune Fille Americaine | Jeanne Tyler |
-| "Reading, Writing and a Little Bit of Rhythm" Singer | Hylton Sisters |
 | "Reading, Writing and a Little Bit of Rhythm" Singer; "South American Way" Singer; "Thanks for the Francs" Singer; "Three Little Maids - Later" Singer; "Three Little Maids" Singer | Hylton Sisters |
-| "Rendezvous in Paris" Ensemble | Margaret Hall |
-| "Rendezvous in Paris" Ensemble | Nancy Lewis |
 | "Rendezvous in Paris" Ensemble; Apache; Monsieur; Un Depute | Henning Irgens |
 | "Rendezvous in Paris" Ensemble; Avec le Chien; Une Beaute | Margaret Hall |
 | "Rendezvous in Paris" Ensemble; Avec les Vieux; Une Beaute | Nancy Lewis |
 | "Rendezvous in Paris" Featured performer | Monsieur "Think A Drink" Hoffman |
 | "Rendezvous Time in Paris" Waiter; Monsieur; Un Depute | Mischa Pompianov |
-| "Rouge" | Maxine Martin |
 | "Rouge"; Avec les Enfants; Stroller; Une Beaute | Maxine Martin |
 | "Rouge"; Monsieur | William Hawley |
-| "South American Way" Featured Performer | Carmen Miranda |
 | "South American Way" Featured Performer; "The French Have a Word for It" Featured Performer | Carmen Miranda |
-| "South American Way" Singer | Della Lind |
-| "Thanks for The Francs" Singer | Milton Watson |
 | "The French Have a Word for It" Featured Performer; First Woman; Marie; Mrs. Migglesworth; Mrs. Satterthwaite Chalmers; Odette De Brioche; Second Girl | Luella Gear |
 | "We Live of Love" / "We Haven't Got A Pot to Cook In" Dancer | Gloria Gilbert |
 | Apache | Billy Branch |
@@ -1111,31 +834,19 @@ No pre-Broadway engagement recorded.
 | Apache | Michael Moore |
 | Assistant | Lillian Lillemy |
 | Assistant | Bernice Smith |
-| Avec Les Bettes Noires | Aina Constant |
-| Avec les Hillbillies | Mildred Hughes |
 | Bellboy | Lincoln Wilmerton |
-| Cadet | Gower Champion |
-| Capi | Bud Abbott |
 | Featured Act | Ward  Van |
 | Featured Act | Ben Dova |
 | Featured Act | Ward &amp; Van |
-| First Girl | Margaret Irving |
 | First Girl; Nurse; Second Woman | Margaret Irving |
-| Gendarme | John McCauley |
-| Horticulturalist | Frances O'Day |
-| L'Apache | Richard D'Arcy |
-| La Jeune Fille Americaine | Jeanne Tyler |
 | La Mère Americaine; Mademoiselle | Mary Ann |
 | Mademoiselle | Betty Bartley |
 | Mademoiselle | Tony Stuart |
 | Mademoiselle | Trudy Burke |
-| Mademoiselle | Alice Anthony |
 | Mademoiselle | Flora Bowes |
 | Mademoiselle | Leona Olsen |
-| Mademoiselle | Mary Ann |
 | Mademoiselle | Mary Ann O'Brien |
 | Mademoiselle | Peggy Galimore |
-| Mademoiselle | Shannon Dean |
 | Mademoiselle; Mlle. | Edith Lambot |
 | Mademoiselle; Mlle. | Enez Early |
 | Mademoiselle; Mlle. | Alice Anthony |
@@ -1144,30 +855,15 @@ No pre-Broadway engagement recorded.
 | Mademoiselle; Mlle. | Marguerite James |
 | Mademoiselle; Mlle. | Olive Nicholson |
 | Mademoiselle; Mlle. | Shannon Dean |
-| Marcel | Lou Costello |
-| Mlle. | Edith Lambot |
-| Mlle. | Enez Early |
-| Mlle. | Jackie Gateley |
-| Mlle. | Lucy Chandler |
-| Mlle. | Marguerite James |
-| Mlle. | Olive Nicholson |
-| Monsieur | William Hawley |
-| Monsieur | Henning Irgens |
-| Monsieur | Hugh Ellsworth |
 | Monsieur | Hugh Martin |
 | Monsieur | Arthur Grahl |
-| Monsieur | Mischa Pompianov |
 | Performer | Billy Aubrey |
 | Performer | Charles La+Torre |
 | Performer | Jean Sablon |
 | Performer | Lincoln Wilderton |
 | Performer | Ramon Vinay |
 | Photographer's Assistant | Buddy Roberts |
-| Second Girl | Luella Gear |
 | Un Depute | Frederic Nay |
-| Une Beaute | Lynda Grey |
-| Une Beaute | Barbara Beech |
-| Warden | Bobby Clark |
 
 Roles are alphabetical; the source does not preserve billing order.
 

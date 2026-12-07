@@ -30,149 +30,9 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Unnamed role"
-      performer: "Arnold Soboloff"
-      person_id: "6744"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Bill McIntyre"
-      person_id: "11208"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Bill Nunnery"
-      person_id: "11229"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Bob Balaban"
-      person_id: "11922"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Merchant"
-      performer: "Bob Harper"
-      person_id: "12019"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Christine Estabrook"
-      person_id: "17919"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Helen Burns"
-      person_id: "45042"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Sergeant's widow"
-      performer: "Jean Barker"
-      person_id: "53426"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Jon DeVries"
-      person_id: "59024"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Priest"
-      performer: "Keith Perry"
-      person_id: "63011"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Kenneth Welsh"
-      person_id: "63475"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Lynne Charnay"
-      person_id: "70490"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Mary Lou Rosato"
-      person_id: "76007"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Max Wright"
-      person_id: "77444"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Peter Van Norden"
-      person_id: "89456"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Avdotya"
       performer: "Renee Lippin"
       person_id: "92207"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Theodore Bikel"
-      person_id: "104118"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Thomas Toner"
-      person_id: "104776"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Timothy Farmer"
-      person_id: "105053"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Merchant"
-      performer: "Warren Pincus"
-      person_id: "109544"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "William Duell"
-      person_id: "110523"
       billing: null
       start: null
       end: null
@@ -617,31 +477,11 @@ No pre-Broadway engagement recorded.
 | Koróbkin; Merchant; Míshka | Timothy Farmer |
 | Luká Lukítch Khlopov | Arnold Soboloff |
 | Marya Antónovna | Christine Estabrook |
-| Merchant | Warren Pincus |
-| Merchant | Bob Harper |
 | Merchant; Stepán Illyích Ukhovyórtov | Peter Van Norden |
-| Priest | Keith Perry |
 | Pytor Ivánovich Bóbchinsky | William Duell |
 | Pytor Ivánovich Dóbchinsky | Bill McIntyre |
 | Rastakóvsky's wife | Lynne Charnay |
-| Sergeant's widow | Jean Barker |
 | Svistunóv; Waiter | Jon DeVries |
-| Unnamed role | Theodore Bikel |
-| Unnamed role | Thomas Toner |
-| Unnamed role | Timothy Farmer |
-| Unnamed role | William Duell |
-| Unnamed role | Bill McIntyre |
-| Unnamed role | Bill Nunnery |
-| Unnamed role | Bob Balaban |
-| Unnamed role | Christine Estabrook |
-| Unnamed role | Helen Burns |
-| Unnamed role | Jon DeVries |
-| Unnamed role | Kenneth Welsh |
-| Unnamed role | Arnold Soboloff |
-| Unnamed role | Lynne Charnay |
-| Unnamed role | Mary Lou Rosato |
-| Unnamed role | Max Wright |
-| Unnamed role | Peter Van Norden |
 | Ã“ssip | Bob Balaban |
 
 Roles are alphabetical; the source does not preserve billing order.

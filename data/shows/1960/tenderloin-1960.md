@@ -38,22 +38,8 @@ people:
       end: null
       note: null
     - character: "Ensemble/Other Roles"
-      performer: "Carvel Carter"
-      person_id: "15204"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
       performer: "Charles Aschmann"
       person_id: "15908"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Christine Norden"
-      person_id: "17957"
       billing: null
       start: null
       end: null
@@ -66,22 +52,8 @@ people:
       end: null
       note: null
     - character: "Ensemble/Other Roles"
-      performer: "Dargan Montgomery"
-      person_id: "21263"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
       performer: "\"ii\" David Evans"
       person_id: "21714"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dorothy"
-      performer: "Dorothy Frank"
-      person_id: "25089"
       billing: null
       start: null
       end: null
@@ -100,30 +72,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Elaine Rogers"
-      person_id: "28921"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Prostitute"
-      performer: "Erin Martin"
-      person_id: "31383"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Singer"
       performer: "Gail Johnston"
       person_id: "37523"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Gordon Cook"
-      person_id: "41260"
       billing: null
       start: null
       end: null
@@ -138,13 +89,6 @@ people:
     - character: "Dancer"
       performer: "Jack Leigh"
       person_id: "50413"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Callahan"
-      performer: "Jack McCann"
-      person_id: "50476"
       billing: null
       start: null
       end: null
@@ -170,13 +114,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Joe Hill"
-      person_id: "56346"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Singer"
       performer: "John Ford"
       person_id: "57468"
@@ -191,30 +128,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Rooney"
-      performer: "Jordon Howard"
-      person_id: "59273"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Lanier Davis"
-      person_id: "64599"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Gertie"
       performer: "Lee Theodore"
       person_id: "65748"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Margie"
-      performer: "Margery Gray"
-      person_id: "72777"
       billing: null
       start: null
       end: null
@@ -255,13 +171,6 @@ people:
       end: null
       note: null
     - character: "Ensemble/Other Roles"
-      performer: "Michael Roberts"
-      person_id: "79117"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
       performer: "Mickey Gunnersen"
       person_id: "79484"
       billing: null
@@ -271,34 +180,6 @@ people:
     - character: "Prostitute"
       performer: "Nancy Emes"
       person_id: "83474"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dancer"
-      performer: "Pat Turner"
-      person_id: "86877"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Singer"
-      performer: "Patsy Peterson"
-      person_id: "87316"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Ralph Dunn"
-      person_id: "91048"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Raymond Bramley"
-      person_id: "91677"
       billing: null
       start: null
       end: null
@@ -1054,7 +935,6 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Becker; Singer | Michael Roberts |
-| Callahan | Jack McCann |
 | Callahan; Singer | Jack McCann |
 | Chairman; Singer | Joe Hill |
 | Dancer | Wakefield Poole |
@@ -1064,7 +944,6 @@ No pre-Broadway engagement recorded.
 | Dancer | Jere Admire |
 | Dancer | Marjorie Pragon |
 | Dancer | Mickey Gunnersen |
-| Dancer | Pat Turner |
 | Dancer | Ron Stratton |
 | Dancer | Sandy Leeds |
 | Dancer; Dorothy | Dorothy Frank |
@@ -1073,25 +952,14 @@ No pre-Broadway engagement recorded.
 | Dancer; Margie; Prostitute | Margery Gray |
 | Dancer; Prostitute | Erin Martin |
 | Deacon | Roy Fant |
-| Dorothy | Dorothy Frank |
 | Drunk | Bob Fitch |
 | Ellington | Gordon Cook |
 | Ensemble/Other Roles | Stokeley Gray |
-| Ensemble/Other Roles | Carvel Carter |
 | Ensemble/Other Roles | Charles Aschmann |
-| Ensemble/Other Roles | Christine Norden |
 | Ensemble/Other Roles | Claire Richard |
-| Ensemble/Other Roles | Dargan Montgomery |
 | Ensemble/Other Roles | "ii" David Evans |
-| Ensemble/Other Roles | Elaine Rogers |
-| Ensemble/Other Roles | Gordon Cook |
-| Ensemble/Other Roles | Joe Hill |
 | Ensemble/Other Roles | Jordan Howard |
-| Ensemble/Other Roles | Lanier Davis |
-| Ensemble/Other Roles | Michael Roberts |
 | Ensemble/Other Roles | Mickey Gunnersen |
-| Ensemble/Other Roles | Ralph Dunn |
-| Ensemble/Other Roles | Raymond Bramley |
 | Ensemble/Other Roles | Ron Stratton |
 | Ensemble/Other Roles | Sandy Leeds |
 | Frye | Eddie Phillips |
@@ -1103,17 +971,14 @@ No pre-Broadway engagement recorded.
 | Laura | Wynne Miller |
 | Liz | Christine Norden |
 | Lt. Schmidt | Ralph Dunn |
-| Margie | Margery Gray |
 | Martin | Lanier Davis |
 | Mrs. Barker; Singer | Elaine Rogers |
 | Nellie | Marguerite Shaw |
 | Nita | Eileen Rodgers |
 | Prostitute | Carvel Carter |
-| Prostitute | Erin Martin |
 | Prostitute | Nancy Emes |
 | Purdy | Raymond Bramley |
 | Reverend Brock | Maurice Evans |
-| Rooney | Jordon Howard |
 | Rooney; Singer | Jordon Howard |
 | Singer | Stokey Gray |
 | Singer | Charles Aschmann |
@@ -1123,7 +988,6 @@ No pre-Broadway engagement recorded.
 | Singer | John Ford |
 | Singer | Maria Graziano |
 | Singer | Michael Roberts |
-| Singer | Patsy Peterson |
 | Singer | Stokely Gray |
 | Singer; Young Man | Dargan Montgomery |
 | Tommy | Ron Husmann |

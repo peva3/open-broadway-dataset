@@ -79,23 +79,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Deacon Bains"
-      performer: "Ernest Pollock"
-      person_id: "31559"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Josiah Jessup"
       performer: "Eugene Blake"
       person_id: "32315"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Cecil Ayleston"
-      performer: "Eustace Wyatt"
-      person_id: "32560"
       billing: null
       start: null
       end: null
@@ -372,9 +358,7 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Adelbert Shoop | Frank Johnson |
-| Cecil Ayleston | Eustace Wyatt |
 | Cecil Ayleston; Irving Tillish | Eustace Wyatt |
-| Deacon Bains | Ernest Pollock |
 | Deacon Bains; Dr. Hickenlooper | Ernest Pollock |
 | Eighth Choir Singer | Louise Ross |
 | Elmer Gantry | Edward Pawley |

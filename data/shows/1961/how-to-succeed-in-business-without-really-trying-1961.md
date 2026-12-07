@@ -31,13 +31,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Singer"
-      performer: "Bob Murdock"
-      person_id: "12101"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Rosemary Pilkington"
       performer: "Bonnie Scott"
       person_id: "12447"
@@ -48,13 +41,6 @@ people:
     - character: "Dancer"
       performer: "Carol Jane Abney"
       person_id: "14743"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Singer"
-      performer: "Casper Roos"
-      person_id: "15258"
       billing: null
       start: null
       end: null
@@ -94,13 +80,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Tackaberry"
-      performer: "David Collyer"
-      person_id: "21630"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Dancer"
       performer: "Donna McKechnie"
       person_id: "24465"
@@ -129,23 +108,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Singer"
-      performer: "Lanier Davis"
-      person_id: "64599"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Dancer"
       performer: "Madilyn Clark"
       person_id: "71475"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Scrubwoman"
-      performer: "Mara Landi"
-      person_id: "71956"
       billing: null
       start: null
       end: null
@@ -185,23 +150,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Milt Gatch"
-      performer: "Ray Mason"
-      person_id: "91576"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Dancer"
       performer: "Richard Korthaze"
       person_id: "92889"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Singer"
-      performer: "Robert Kaliban"
-      person_id: "94325"
       billing: null
       start: null
       end: null
@@ -230,20 +181,6 @@ people:
     - character: "Miss Jones"
       performer: "Ruth Kobart"
       person_id: "97255"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Twimble"
-      performer: "Sammy Smith"
-      person_id: "98286"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Singer"
-      performer: "Silver Saundors"
-      person_id: "100242"
       billing: null
       start: null
       end: null
@@ -293,13 +230,6 @@ people:
     - character: "Unnamed role"
       performer: "Darryl Hickman"
       person_id: "pbp-darrylhickman"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "J.B. Biggley"
-      performer: "Rudy Vallee"
-      person_id: "96831"
       billing: null
       start: null
       end: null
@@ -1269,9 +1199,7 @@ No pre-Broadway engagement recorded.
 | J. B. Biggley | Rudy Vallee |
 | J. Pierrepont Finch | Michael Valenti |
 | J. Pierrepont Finch | Robert Morse |
-| J.B. Biggley | Rudy Vallee |
 | Jenkins; Singer | Robert Kaliban |
-| Milt Gatch | Ray Mason |
 | Milt Gatch; Toynbee | Ray Mason |
 | Miss Jones | Ruth Kobart |
 | Miss Krumholtz; Scrubwoman; Singer | Mara Landi |
@@ -1279,20 +1207,12 @@ No pre-Broadway engagement recorded.
 | Peterson; Singer | Casper Roos |
 | Policeman; Singer | Bob Murdock |
 | Rosemary Pilkington | Bonnie Scott |
-| Scrubwoman | Mara Landi |
 | Scrubwoman; Singer | Silver Saundors |
-| Singer | Silver Saundors |
-| Singer | Bob Murdock |
-| Singer | Casper Roos |
 | Singer | Charlotte Frazier |
 | Singer | Fairfax Mason |
-| Singer | Lanier Davis |
 | Singer | Maudeen Sullivan |
-| Singer | Robert Kaliban |
 | Singer; Tackaberry | David Collyer |
 | Smitty | Claudette Sutherland |
-| Tackaberry | David Collyer |
-| Twimble | Sammy Smith |
 | Twimble; Wally Womper | Sammy Smith |
 | Unnamed role | Joy Claussen |
 | Unnamed role | Michele Lee |

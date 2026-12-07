@@ -206,13 +206,6 @@ people:
       end: null
       note: null
     - character: "Unnamed role"
-      performer: "Liz McCartney"
-      person_id: "68135"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
       performer: "Brooke Elliott"
       person_id: "13067"
       billing: null
@@ -1256,7 +1249,6 @@ No pre-Broadway engagement recorded.
 | Performer | Lori Holmes |
 | Philip Sallon | Raul Esparza |
 | Unnamed role | Brooke Elliott |
-| Unnamed role | Liz McCartney |
 
 Roles are alphabetical; the source does not preserve billing order.
 

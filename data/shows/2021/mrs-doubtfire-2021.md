@@ -31,13 +31,6 @@ venues:
 people:
   cast:
     - character: "Ensemble"
-      performer: "Alena Watters"
-      person_id: "2434"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
       performer: "Brian Martin"
       person_id: "12907"
       billing: null
@@ -61,13 +54,6 @@ people:
     - character: "Ensemble"
       performer: "Lily Tamburo"
       person_id: "67670"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Maria Dalanno"
-      person_id: "73074"
       billing: null
       start: null
       end: null
@@ -1188,11 +1174,9 @@ No pre-Broadway engagement recorded.
 | Christopher Hillard | Jake Ryan Flynn |
 | Daniel Hillard | Rob McClure |
 | Ensemble | Brian Martin |
-| Ensemble | Alena Watters |
 | Ensemble | Jaquez Andre Sims |
 | Ensemble | Laquet Sharnell Pringle |
 | Ensemble | Lily Tamburo |
-| Ensemble | Maria Dalanno |
 | Ensemble | Sam Middleton |
 | Ensemble | Addison Takefman |
 | Ensemble | Akilah Ayanna |

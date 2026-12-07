@@ -65,13 +65,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "John Worthing, J.P."
-      performer: "David Furr"
-      person_id: "21748"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Lane"
       performer: "Paul O'Brien"
       person_id: "87881"
@@ -965,7 +958,6 @@ No pre-Broadway engagement recorded.
 | Gwendolen Fairfax | Sara Topham |
 | Honorable Gwendolyn Fairfax | Sara Topham |
 | John Worthing | David Furr |
-| John Worthing, J.P. | David Furr |
 | Lady Bracknell | Brian Bedford |
 | Lady Bracknell | Sandra Shipley |
 | Lane | Paul O'Brien |

@@ -31,13 +31,6 @@ venues:
 people:
   cast:
     - character: "Performer"
-      performer: "Arthur French"
-      person_id: "7004"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
       performer: "Bill Kux"
       person_id: "11180"
       billing: null
@@ -58,30 +51,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Performer"
-      performer: "Condola Rashad"
-      person_id: "19425"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ludie"
       performer: "Cuba Gooding Jr."
       person_id: "20086"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Curtis Billings"
-      person_id: "20125"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Devon Abner"
-      person_id: "23205"
       billing: null
       start: null
       end: null
@@ -110,13 +82,6 @@ people:
     - character: "Performer"
       performer: "Susan Heyward"
       person_id: "102107"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Tom Wopat"
-      person_id: "105682"
       billing: null
       start: null
       end: null
@@ -1056,16 +1021,11 @@ No pre-Broadway engagement recorded.
 | Ludie Watts | Cuba Gooding Jr. |
 | Mrs. Carrie Watts | Cicely Tyson |
 | Performer | Susan Heyward |
-| Performer | Tom Wopat |
 | Performer | Vanessa Williams |
 | Performer | Bill Kux |
 | Performer | Charles Turner |
-| Performer | Condola Rashad |
-| Performer | Curtis Billings |
-| Performer | Devon Abner |
 | Performer | Leon Addison Brown |
 | Performer | Linda Powell |
-| Performer | Arthur French |
 | Performer | Pat Bowie |
 | Roy | Arthur French |
 | Second Houston Ticket Agent; Ensemble | Curtis Billings |

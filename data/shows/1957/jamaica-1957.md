@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Islander"
-      performer: "Adelaide Boatner"
-      person_id: "886"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Grandma Obeah"
       performer: "Adelaide Hall"
       person_id: "899"
@@ -44,30 +37,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Alan Shayne"
-      person_id: "1930"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Islander"
       performer: "Albert Johnson"
       person_id: "2129"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Islander"
-      performer: "Allen Richards"
-      person_id: "3807"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Alvin Ailey"
-      person_id: "4081"
       billing: null
       start: null
       end: null
@@ -93,30 +65,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Ben Vargas"
-      person_id: "9325"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Islander"
       performer: "Billy Wilson"
       person_id: "11637"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Carolyn Stanford"
-      person_id: "15065"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Chailendra Jones"
-      person_id: "15784"
       billing: null
       start: null
       end: null
@@ -131,20 +82,6 @@ people:
     - character: "Islander"
       performer: "Charles Moore"
       person_id: "16759"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Christine Spencer"
-      person_id: "17975"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Claude Thompson"
-      person_id: "18808"
       billing: null
       start: null
       end: null
@@ -166,20 +103,6 @@ people:
     - character: "The Governor"
       performer: "Erik Rhodes"
       person_id: "31349"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Island Woman"
-      performer: "Ethel Ayler"
-      person_id: "31933"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Frank Glass"
-      person_id: "35492"
       billing: null
       start: null
       end: null
@@ -212,27 +135,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Hugh Dilworth"
-      person_id: "47655"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Jacqueline Walcott"
-      person_id: "50991"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "James E Wall"
-      person_id: "51458"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Islander"
       performer: "Jayne Craddock"
       person_id: "53385"
@@ -261,13 +163,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Lavinia Hamilton"
-      person_id: "65228"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Savannah"
       performer: "Lena Horne"
       person_id: "65943"
@@ -275,37 +170,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Islander"
-      performer: "Michael Wright"
-      person_id: "79302"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Nat Horne"
-      person_id: "83725"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Norma Donaldson"
-      person_id: "85285"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Cicero"
       performer: "Ossie Davis"
       person_id: "86291"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Patricia Dunn"
-      person_id: "86971"
       billing: null
       start: null
       end: null
@@ -320,13 +187,6 @@ people:
     - character: "Koli"
       performer: "Ricardo Montalban"
       person_id: "92420"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Snodgrass"
-      performer: "Roy Thompson"
-      person_id: "96639"
       billing: null
       start: null
       end: null
@@ -348,13 +208,6 @@ people:
     - character: "Hucklebuck"
       performer: "Sherman Sneed"
       person_id: "99799"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "1st Ship's Officer"
-      performer: "Tony Martinez"
-      person_id: "105929"
       billing: null
       start: null
       end: null
@@ -1042,32 +895,15 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| 1st Ship's Officer | Tony Martinez |
 | 1st Ship's Officer; Islander | Tony Martinez |
 | 2nd Ship's Officer; Islander | Michael Wright |
 | Cicero | Ossie Davis |
 | Dock Worker; Islander | Allen Richards |
-| Ensemble/Other Roles | Carolyn Stanford |
-| Ensemble/Other Roles | Chailendra Jones |
-| Ensemble/Other Roles | Christine Spencer |
-| Ensemble/Other Roles | Claude Thompson |
-| Ensemble/Other Roles | Alan Shayne |
-| Ensemble/Other Roles | Frank Glass |
-| Ensemble/Other Roles | Alvin Ailey |
-| Ensemble/Other Roles | Hugh Dilworth |
-| Ensemble/Other Roles | Jacqueline Walcott |
-| Ensemble/Other Roles | James E Wall |
-| Ensemble/Other Roles | Lavinia Hamilton |
-| Ensemble/Other Roles | Nat Horne |
-| Ensemble/Other Roles | Norma Donaldson |
-| Ensemble/Other Roles | Patricia Dunn |
-| Ensemble/Other Roles | Ben Vargas |
 | Ginger | Josephine Premice |
 | Grandma Obeah | Virginia Capers |
 | Grandma Obeah | Adelaide Hall |
 | Hucklebuck | Sherman Sneed |
 | Hucklebuck; Islander | Hugh Dilworth |
-| Island Woman | Ethel Ayler |
 | Island Woman; Islander | Ethel Ayler |
 | Island Woman; Islander | Adelaide Boatner |
 | Islander | Billy Wilson |
@@ -1079,7 +915,6 @@ No pre-Broadway engagement recorded.
 | Islander | Albert Johnson |
 | Islander | Doris Galiber |
 | Islander | Frank Glass |
-| Islander | Allen Richards |
 | Islander | George Boreland |
 | Islander | Harold Gordon |
 | Islander | Herb Coleman |
@@ -1090,13 +925,11 @@ No pre-Broadway engagement recorded.
 | Islander | Jim McMillan |
 | Islander | Lavinia Hamilton |
 | Islander | Audrey Mason |
-| Islander | Michael Wright |
 | Islander | Nat Horne |
 | Islander | Barbara Wright |
 | Islander | Norma Donaldson |
 | Islander | Patricia Dunn |
 | Islander | Pearl Reynolds |
-| Islander | Adelaide Boatner |
 | Islander | Ben Vargas |
 | Islander | Sally Neal |
 | Islander | Sandra Hinton |
@@ -1110,7 +943,6 @@ No pre-Broadway engagement recorded.
 | Quico | Augustine Rios |
 | Radio Announcer | Alan Shayne |
 | Savannah | Lena Horne |
-| Snodgrass | Roy Thompson |
 | The Governor | Erik Rhodes |
 
 Roles are alphabetical; the source does not preserve billing order.

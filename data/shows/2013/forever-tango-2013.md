@@ -86,13 +86,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Performer"
-      performer: "Gilberto Santa Rosa"
-      person_id: "40522"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Dancer"
       performer: "Hernan Lazart"
       person_id: "46883"
@@ -103,13 +96,6 @@ people:
     - character: "Dancer"
       performer: "Juan Paulo Horvath"
       person_id: "60594"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Karina Smirnoff"
-      person_id: "61871"
       billing: null
       start: null
       end: null
@@ -716,8 +702,6 @@ No pre-Broadway engagement recorded.
 | Guest Star | Karina Smirnoff |
 | Guest Star | Maksim Chmerkovskiy |
 | Guest Star Vocalist | Gilberto Santa Rosa |
-| Performer | Gilberto Santa Rosa |
-| Performer | Karina Smirnoff |
 | Performer | Luis Enrique |
 | Unnamed role | Luis Enrique |
 | Unnamed role | Luis Fonsi |

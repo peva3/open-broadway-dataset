@@ -30,20 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "School principal"
-      performer: "Abbie Todd"
-      person_id: "525"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Lilly"
-      performer: "Anne C Russell"
-      person_id: "5785"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "FDR's Voice"
       performer: "Art Carney"
       person_id: "6780"
@@ -93,20 +79,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Pencil seller"
-      performer: "Clark Morgan"
-      person_id: "18724"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Singer"
-      performer: "Daniel P Hannafin"
-      person_id: "21033"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Joe"
       performer: "Danny Carroll"
       person_id: "21153"
@@ -114,23 +86,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Artist"
-      performer: "Diane McAfee"
-      person_id: "23396"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "The Lady"
       performer: "Dortha Duckworth"
       person_id: "25521"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Maggie"
-      performer: "Elaine Cancilla"
-      person_id: "28854"
       billing: null
       start: null
       end: null
@@ -156,20 +114,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Singer"
-      performer: "Henry Le Clair"
-      person_id: "46232"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Apple seller"
-      performer: "J Vernon Oaks"
-      person_id: "49797"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Bronco Smallwood"
       performer: "James Cresson"
       person_id: "51372"
@@ -184,13 +128,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Lulu"
-      performer: "Jamie Donnelly"
-      person_id: "52341"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Mr. Weiss"
       performer: "Joe E Marks"
       person_id: "56309"
@@ -198,23 +135,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Fourth man"
-      performer: "John Taliaferro"
-      person_id: "58663"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Dancer"
       performer: "Judith Doren"
       person_id: "60684"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Artist"
-      performer: "Les Freed"
-      person_id: "66601"
       billing: null
       start: null
       end: null
@@ -236,13 +159,6 @@ people:
     - character: "Dancer"
       performer: "Marcel Gamboa"
       person_id: "72080"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Katie"
-      performer: "Marie Santell"
-      person_id: "73687"
       billing: null
       start: null
       end: null
@@ -271,13 +187,6 @@ people:
     - character: "Dancer"
       performer: "Phyllis Wallach"
       person_id: "90117"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dancer"
-      performer: "Robert Fitch"
-      person_id: "94102"
       billing: null
       start: null
       end: null
@@ -692,10 +601,7 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| Apple seller | J Vernon Oaks |
 | Apple seller; Artist; Singer | J Vernon Oaks |
-| Artist | Diane McAfee |
-| Artist | Les Freed |
 | Artist; Fifth man; Singer | Anthony Falco |
 | Artist; Fourth man; Singer | John Taliaferro |
 | Artist; Katie | Marie Santell |
@@ -718,31 +624,21 @@ No pre-Broadway engagement recorded.
 | Dancer | Barbara Doherty |
 | Dancer | Neil J Schwartz |
 | Dancer | Phyllis Wallach |
-| Dancer | Robert Fitch |
 | Dancer | Marcello Gamboa |
 | Dancer; Maggie | Elaine Cancilla |
 | Dancer; Seventh man | Robert Fitch |
 | Elsa | Stephanie Hill |
 | FDR's Voice | Art Carney |
 | Flora | Liza Minnelli |
-| Fourth man | John Taliaferro |
 | Harry Toukarian | Bob Dishy |
 | Joe | Danny Carroll |
-| Katie | Marie Santell |
-| Lilly | Anne C Russell |
 | Lilly; Woman | Anne C Russell |
-| Lulu | Jamie Donnelly |
 | Lulu; Singer | Jamie Donnelly |
-| Maggie | Elaine Cancilla |
 | Mr. Rearson | Gordon Dilworth |
 | Mr. Stanley | Robert Kaye |
 | Mr. Weiss | Joe E Marks |
-| Pencil seller | Clark Morgan |
 | Policeman; Singer | Daniel P Hannafin |
-| School principal | Abbie Todd |
 | School principal; Singer | Abbie Todd |
-| Singer | Daniel P Hannafin |
-| Singer | Henry Le Clair |
 | Singer | Barbara Christopher |
 | The Lady | Dortha Duckworth |
 

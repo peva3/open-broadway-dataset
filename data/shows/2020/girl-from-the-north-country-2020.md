@@ -59,13 +59,6 @@ people:
       end: null
       note: null
     - character: "Ensemble"
-      performer: "Chelsea Lee Williams"
-      person_id: "17460"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
       performer: "Chiara Trentalange"
       person_id: "17587"
       billing: null
@@ -96,13 +89,6 @@ people:
     - character: "Ensemble"
       performer: "Jennifer Blood"
       person_id: "54504"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "John Schiappa"
-      person_id: "58513"
       billing: null
       start: null
       end: null
@@ -145,20 +131,6 @@ people:
     - character: "Reverend Marlowe"
       performer: "Matt McGrath"
       person_id: "76607"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Matthew Frederick Harris"
-      person_id: "76693"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Rachel Stern"
-      person_id: "90879"
       billing: null
       start: null
       end: null
@@ -1074,13 +1046,9 @@ No pre-Broadway engagement recorded.
 | Elias Burke | Todd Almond |
 | Elizabeth Laine | Mare Winningham |
 | Ensemble | Bob Walton |
-| Ensemble | Chelsea Lee Williams |
 | Ensemble | Chiara Trentalange |
 | Ensemble | Jennifer Blood |
-| Ensemble | John Schiappa |
 | Ensemble | Terrell Dunford |
-| Ensemble | Matthew Frederick Harris |
-| Ensemble | Rachel Stern |
 | Ensemble | Ben Mayne |
 | Gene Laine | Colton Ryan |
 | Joe Scott | Austin Scott |

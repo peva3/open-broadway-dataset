@@ -44,23 +44,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Performer"
-      performer: "Clarence Derwent"
-      person_id: "18605"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Valerie"
       performer: "Doreen Wilson"
       person_id: "24588"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Edmund Dorsay"
-      person_id: "27290"
       billing: null
       start: null
       end: null
@@ -96,13 +82,6 @@ people:
     - character: "Performer"
       performer: "John Tyers"
       person_id: "58707"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Joseph Macauley"
-      person_id: "59802"
       billing: null
       start: null
       end: null
@@ -736,10 +715,7 @@ No pre-Broadway engagement recorded.
 | Major-domo | Harvey Shahan |
 | Musetta | Helena Bliss |
 | Performer | Val Valentinoff |
-| Performer | Clarence Derwent |
-| Performer | Edmund Dorsay |
 | Performer | John Tyers |
-| Performer | Joseph Macauley |
 | Performer | Beatrice Eden |
 | Roszika | Patricia Sims |
 | Rudolfo | William Bauer |

@@ -58,23 +58,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Joshua Dingle (A Son-in-Law)"
-      performer: "Carlos Sherman"
-      person_id: "14532"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Delia"
       performer: "Claire Minter"
       person_id: "18393"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Phoebe (Applegate Daughter)"
-      performer: "Claire Stevens"
-      person_id: "18414"
       billing: null
       start: null
       end: null
@@ -114,13 +100,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Lydia (Applegate Daughter)"
-      performer: "Ellen Leslie"
-      person_id: "29958"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Octavia"
       performer: "Holly Harris"
       person_id: "47148"
@@ -138,13 +117,6 @@ people:
     - character: "Sheriff Quimby"
       performer: "Joe E Marks"
       person_id: "56309"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "State Official"
-      performer: "John Byrd"
-      person_id: "57009"
       billing: null
       start: null
       end: null
@@ -215,13 +187,6 @@ people:
     - character: "2nd Deputy"
       performer: "Ralph Sassano"
       person_id: "91173"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Herman Brasher (A Son-in-Law)"
-      performer: "Victor Bender"
-      person_id: "107132"
       billing: null
       start: null
       end: null
@@ -531,26 +496,21 @@ No pre-Broadway engagement recorded.
 | Gus | John Call |
 | Hamilton Calhoun; State Official | John Byrd |
 | Herman Brasher | Victor Bender |
-| Herman Brasher (A Son-in-Law) | Victor Bender |
 | Hetty | Alice Ward |
 | Hiram Crump | Walter Russell |
 | Hirum Crump (A Son-in-Law) | Byron Milligan |
 | Horatio | Matt Briggs |
 | Jeff Calhoun | Dick Smart |
 | Joshua Dingle | Carlos Sherman |
-| Joshua Dingle (A Son-in-Law) | Carlos Sherman |
 | Julia | Dorothy Cothran |
 | Lydia | Ellen Leslie |
-| Lydia (Applegate Daughter) | Ellen Leslie |
 | Octavia | Holly Harris |
 | Paula | Lily Paget |
 | Phoebe | Claire Stevens |
-| Phoebe (Applegate Daughter) | Claire Stevens |
 | Pompey | Hubert Dilworth |
 | Prudence | Noella Pelloquin |
 | Serena | Mabel Taliaferro |
 | Sheriff Quimby | Joe E Marks |
-| State Official | John Byrd |
 | Wilfred Thrush | Byron Milligan |
 
 Roles are alphabetical; the source does not preserve billing order.

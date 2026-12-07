@@ -37,13 +37,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Grace"
-      performer: "Autumn Simms"
-      person_id: "7817"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Performer"
       performer: "Barbara Blair"
       person_id: "8142"
@@ -51,37 +44,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Escamillo"
-      performer: "Barre Hill"
-      person_id: "8485"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Wanda"
-      performer: "Betty Hanna"
-      person_id: "10627"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Claque"
-      performer: "Carl Carmen"
-      person_id: "14240"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "\"Il Travatore\" Performer"
       performer: "Cecile Sherman"
       person_id: "15655"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Charles Hedley"
-      person_id: "16464"
       billing: null
       start: null
       end: null
@@ -121,13 +86,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Dancer"
-      performer: "Edwin MacKenna"
-      person_id: "28533"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Martin Wentworth Rutledge"
       performer: "Edwin Wilson"
       person_id: "28607"
@@ -135,72 +93,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ashley"
-      performer: "Ernest Whitman"
-      person_id: "31601"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Drina"
-      performer: "Ethel Norris"
-      person_id: "32147"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Constance"
-      performer: "Florence Auer"
-      person_id: "33919"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Phil"
-      performer: "Francis Lyman"
-      person_id: "35047"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Claque"
-      performer: "Frank Huyler"
-      person_id: "35589"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "\"My Hideaway\" Performer"
-      performer: "Frazer Coleman"
-      person_id: "36273"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "The Man"
-      performer: "Harold Kennedy"
-      person_id: "43337"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Herself in \"The Mode 'Costume Room'\""
       performer: "Helen Bertam"
       person_id: "45009"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "John De Wolfe"
-      performer: "Herbert Warren"
-      person_id: "46752"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "\"My Silent Love\" Performer"
-      performer: "Ina Hayward"
-      person_id: "48208"
       billing: null
       start: null
       end: null
@@ -215,13 +110,6 @@ people:
     - character: "Claque"
       performer: "John Patrick"
       person_id: "58308"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Station Announcer"
-      performer: "Jonathan Hole"
-      person_id: "59149"
       billing: null
       start: null
       end: null
@@ -247,23 +135,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Office Boy"
-      performer: "Leslie Urbach"
-      person_id: "66786"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Freddi"
       performer: "Lillian Ridley"
       person_id: "67517"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "The Director"
-      performer: "Louis Tanno"
-      person_id: "69281"
       billing: null
       start: null
       end: null
@@ -310,20 +184,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "The Noises"
-      performer: "Peter Smallwood"
-      person_id: "89434"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Father"
-      performer: "Pierre Watkin"
-      person_id: "90193"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Sir Francis Leveson"
       performer: "Pierre Watkins"
       person_id: "90194"
@@ -338,20 +198,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "\"Myrt and Marge\" Performer"
-      performer: "Ray Hedge"
-      person_id: "91534"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "The Gang"
-      performer: "Ritz Quartette"
-      person_id: "93564"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Archibald Carlyle"
       performer: "\"i\" Robert Gordon"
       person_id: "94162"
@@ -362,13 +208,6 @@ people:
     - character: "Bartender"
       performer: "Robert Williamson"
       person_id: "95004"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Barbara Hare"
-      performer: "Ruth Conley"
-      person_id: "97104"
       billing: null
       start: null
       end: null
@@ -397,13 +236,6 @@ people:
     - character: "Kitty De Wolfe"
       performer: "Valerie Bergere"
       person_id: "106578"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Cynthia Cameron"
-      performer: "Valerie Valaire"
-      person_id: "106631"
       billing: null
       start: null
       end: null
@@ -758,11 +590,8 @@ No pre-Broadway engagement recorded.
 | "I Pagliacci" Performer; Escamillo | Barre Hill |
 | "Il Travatore" Performer | Cecile Sherman |
 | "Lullaby of the Leaves" Performer; "My Silent Love" Performer; Ina; Mistress of Ceremonies | Ina Hayward |
-| "My Hideaway" Performer | Frazer Coleman |
 | "My Hideaway" Performer; Toni Cummings; Tony Wons | Frazer Coleman |
 | "My Mom" Performer; Ashley | Ernest Whitman |
-| "My Silent Love" Performer | Ina Hayward |
-| "Myrt and Marge" Performer | Ray Hedge |
 | "Myrt and Marge" Performer; Ray | Ray Hedge |
 | "Myrt and Marge" Performer; The Pilot | Vinton Hayworth |
 | "Oceans of Love" Performer; Cynthia Cameron; Edna Wallace Hopper; Joyce | Valerie Valaire |
@@ -772,38 +601,26 @@ No pre-Broadway engagement recorded.
 | A Patron; The Man | Harold Kennedy |
 | Archibald Carlyle | "i" Robert Gordon |
 | Archibald Carlyle | Robert Gordon |
-| Ashley | Ernest Whitman |
-| Barbara Hare | Ruth Conley |
 | Barbara Hare; Older Son's Wife | Ruth Conley |
 | Bartender | Robert Williamson |
 | Cab; Office Boy; The Lieutenant | Leslie Urbach |
 | Carmen | Stella De Mette |
-| Claque | Carl Carmen |
 | Claque | Dwight Butcher |
-| Claque | Frank Huyler |
 | Claque | John Armstrong |
 | Claque | John Patrick |
 | Claque | Salvatore Lo Curto |
 | Claque; The Man in the Box | Frank Huyler |
 | Claque; The Usher | Carl Carmen |
-| Constance | Florence Auer |
 | Constance; Mother | Florence Auer |
-| Cynthia Cameron | Valerie Valaire |
-| Dancer | Edwin MacKenna |
 | Dancer; Pierre Roy | Edwin MacKenna |
-| Drina | Ethel Norris |
 | Enid | Laurette Adams |
-| Escamillo | Barre Hill |
-| Father | Pierre Watkin |
 | Father; Sir Francis Levenson; The Cardinal | Pierre Watkin |
 | Francis Cameron; Station Announcer | Jonathan Hole |
 | Freddi | Lillian Ridley |
-| Grace | Autumn Simms |
 | Grace; Isadore | Autumn Simms |
 | Helene Gillette; Wanda | Betty Hanna |
 | Herself in "Moving Pictures" | Terry Carroll |
 | Herself in "The Mode 'Costume Room'" | Helen Bertam |
-| John De Wolfe | Herbert Warren |
 | John De Wolfe; The Casting Director | Herbert Warren |
 | Kenneth | Paul Jacchia |
 | Kitty De Wolfe | Valerie Bergere |
@@ -813,25 +630,16 @@ No pre-Broadway engagement recorded.
 | Monte | William Andrews |
 | Mr. Knickerbocker | Charles Schofield |
 | Mrs. Knickerbocker | Almira Sessions |
-| Office Boy | Leslie Urbach |
 | Older Son's Brother | David Morris |
 | Performer | Barbara Blair |
-| Phil | Francis Lyman |
 | Pianist | Paul Taubman |
 | Sir Francis Leveson | Pierre Watkins |
 | Specialty Dancers | 3 Flashes of Lightning |
 | Spirit of Dramatic Stock; The Noises | Peter Smallwood |
-| Station Announcer | Jonathan Hole |
-| The Director | Louis Tanno |
-| The Gang | Ritz Quartette |
-| The Man | Harold Kennedy |
 | The Mills Brothers; The Gang | Ritz Quartette |
-| The Noises | Peter Smallwood |
 | The Pilot | Vinton Haworth |
 | The Woman | Mae Dix |
 | Therese | Marjorie Hoffman |
-| Unnamed role | Charles Hedley |
-| Wanda | Betty Hanna |
 | Williams | Percy Verwayne |
 
 Roles are alphabetical; the source does not preserve billing order.

@@ -72,13 +72,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Unnamed role"
-      performer: "Diana Rigg"
-      person_id: "23311"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Oronte"
       performer: "Gawn Grainger"
       person_id: "37821"
@@ -138,13 +131,6 @@ people:
     - character: "Philinte"
       performer: "Robert Eddison"
       person_id: "94042"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Stephen Williams"
-      person_id: "101435"
       billing: null
       start: null
       end: null
@@ -529,9 +515,7 @@ No pre-Broadway engagement recorded.
 | Oronte | Gawn Grainger |
 | Philinte | John Straub |
 | Philinte | Robert Eddison |
-| Unnamed role | Stephen Williams |
 | Unnamed role | Carole Monferdini |
-| Unnamed role | Diana Rigg |
 
 Roles are alphabetical; the source does not preserve billing order.
 

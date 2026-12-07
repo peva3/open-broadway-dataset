@@ -51,55 +51,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "1st Man on Ladder"
-      performer: "Burke Byrnes"
-      person_id: "13493"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Civic Marcher"
-      performer: "Christine Thomas"
-      person_id: "17980"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "A Distinguished Negro"
-      performer: "Clark Morgan"
-      person_id: "18724"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "2nd Man on Ladder"
-      performer: "Dan Priest"
-      person_id: "20726"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Contributor"
-      performer: "Danette Small"
-      person_id: "20842"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Member of The Congregation"
-      performer: "Dave Brown"
-      person_id: "21391"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Mourner"
-      performer: "David Connell"
-      person_id: "21633"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Mr. Treacher"
       performer: "\"ii\" David Thomas"
       person_id: "22339"
@@ -114,58 +65,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Contributor"
-      performer: "Don Blakely"
-      person_id: "23914"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Paco"
       performer: "Donald Girard"
       person_id: "24252"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Crap Player"
-      performer: "Ed Lauter"
-      person_id: "26589"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Civic Marcher"
-      performer: "Edd K Gasper"
-      person_id: "26676"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Roller"
-      performer: "Edward McNally"
-      person_id: "28129"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Pop Weaver"
-      performer: "Eugene R Wood"
-      person_id: "32423"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Jack's Friend"
-      performer: "Garwood Perkins"
-      person_id: "37667"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Weigher-in"
-      performer: "George Curley"
-      person_id: "38561"
       billing: null
       start: null
       end: null
@@ -177,37 +79,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Reporter"
-      performer: "George Harris II"
-      person_id: "38868"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Cap'n Dan"
       performer: "George Mathews"
       person_id: "39098"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "German Officer"
-      performer: "Gil Rogers"
-      person_id: "40448"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Mourner"
-      performer: "Glory Van Scott"
-      person_id: "41172"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Deputy"
-      performer: "Hector Elizondo"
-      person_id: "44903"
       billing: null
       start: null
       end: null
@@ -240,37 +114,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Jack's Friend"
-      performer: "Jerry Laws"
-      person_id: "54963"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Tick"
       performer: "Jimmy Pelham"
       person_id: "55691"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Member of The Congregation"
-      performer: "Joanna Featherstone"
-      person_id: "56081"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Man at Fight"
-      performer: "Jon Cypher"
-      person_id: "59020"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Bettor"
-      performer: "Joseph Hamer"
-      person_id: "59649"
       billing: null
       start: null
       end: null
@@ -289,20 +135,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Porter"
-      performer: "Lance Cunard"
-      person_id: "64553"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Civic Leader"
-      performer: "Larry Swanson"
-      person_id: "64814"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble"
       performer: "Lawrence Cook"
       person_id: "65273"
@@ -317,51 +149,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Fight Fan"
-      performer: "Lou Meyer"
-      person_id: "68914"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Jack's Friend"
-      performer: "Luis Espinosa"
-      person_id: "70128"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Clara"
       performer: "Marlene Warfield"
       person_id: "74880"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Fight Fan"
-      performer: "Marshall Efron"
-      person_id: "74980"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Mr. Coates"
-      performer: "Max Wright"
-      person_id: "77444"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Contributor"
-      performer: "Mel Winkler"
-      person_id: "78030"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Mr. Donnelly"
-      performer: "Michael Prince"
-      person_id: "79080"
       billing: null
       start: null
       end: null
@@ -373,20 +163,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Mourner"
-      performer: "Philip Lindsay"
-      person_id: "89774"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Member of The Congregation"
-      performer: "Richard Pittman"
-      person_id: "93044"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Mrs. Bachman"
       performer: "Ruth Gregory"
       person_id: "97190"
@@ -394,72 +170,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ranger"
-      performer: "Sean J Walsh"
-      person_id: "99140"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Civic Leader"
-      performer: "Sheila Coonan"
-      person_id: "99620"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Boy"
-      performer: "Terrance Phillips"
-      person_id: "103485"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Civic Marcher"
-      performer: "Terrence O'Connor"
-      person_id: "103494"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Contributor"
-      performer: "Thomas Anderson"
-      person_id: "104339"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Sir William Griswold"
-      performer: "Thomas Barbour"
-      person_id: "104350"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Government Agent"
       performer: "Tom Ellis"
       person_id: "105375"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Jack's Friend"
-      performer: "Verona Barnes"
-      person_id: "107026"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Drummer"
-      performer: "Woodie King"
-      person_id: "112102"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Signature Recorder"
-      performer: "Yvonne Southerland"
-      person_id: "112442"
       billing: null
       start: null
       end: null
@@ -542,13 +255,6 @@ people:
       end: null
       note: null
     - character: "Unnamed role"
-      performer: "Edd K Gasper"
-      person_id: "26676"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
       performer: "Robert Hodge"
       person_id: "pbp-roberthodge"
       billing: null
@@ -558,13 +264,6 @@ people:
     - character: "Tout; Fight Fan; Mexican; Policeman; Reporter; Waiter"
       performer: "George Harris II"
       person_id: "38868"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Clark Morgan"
-      person_id: "18724"
       billing: null
       start: null
       end: null
@@ -1428,40 +1127,26 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| 1st Man on Ladder | Burke Byrnes |
 | 1st Man on Ladder; Crap Player; Deputy; German Officer; Policeman; Reporter | Burke Byrnes |
-| 2nd Man on Ladder | Dan Priest |
-| A Distinguished Negro | Clark Morgan |
 | A Distinguished Negro; Ensemble | Clark Morgan |
 | An African Student; Contributor; Jack's Friend; Mourner | Don Blakely |
 | Barker; Mourner; Pailman | David Connell |
-| Bettor | Joseph Hamer |
 | Bettor; Mr. M. Bratby; Ensemble | Joseph Hamer |
 | Blackface; El Jefe; Deputy; French Handler; Trainer | Hector Elizondo |
-| Boy | Terrance Phillips |
 | Boy; Ensemble | Terrance Phillips |
 | Brady; Inspector Wainwright; Fight Fan; German Officer | Gil Rogers |
 | Cap'n Dan | George Mathews |
 | Civic Leader | Bob Horen |
-| Civic Leader | Larry Swanson |
-| Civic Leader | Sheila Coonan |
 | Civic Leader; Civic Marcher | Terrence O'Connor |
 | Civic Leader; Civic Marcher | Christine Thomas |
 | Civic Leader; Civic Marcher; Fight Fan; Handler; Porter; Trainer | Lance Cunard |
 | Civic Leader; Civic Marcher; Mexican; Official; Pinkerton Man; Promoter; Reporter | Robert Horen |
-| Civic Marcher | Terrence O'Connor |
-| Civic Marcher | Christine Thomas |
-| Civic Marcher | Edd K Gasper |
 | Civic Marcher; Contributor; Member of The Congregation; Mourner | Danette Small |
 | Civic Marcher; Deputy; German Officer; Government Agent; Ranger | Edd K Gasper |
 | Civic Marcher; Deputy; Photographer; Ranger; The Kid | Sean J Walsh |
 | Civic Marcher; Fight Fan; Juggler; Man at Fight | Lou Meyer |
 | Clara | Marlene Warfield |
 | Colonel Cox; 2nd Man on Ladder; Civic Marcher; Deputy | Dan Priest |
-| Contributor | Thomas Anderson |
-| Contributor | Danette Small |
-| Contributor | Don Blakely |
-| Contributor | Mel Winkler |
 | Contributor; Jack's Friend; Member of The Congregation; Mourner | Verona Barnes |
 | Contributor; Jack's Friend; Member of The Congregation; Mourner | Dave Brown |
 | Contributor; Jack's Friend; Member of The Congregation; Mourner | Jerry Laws |
@@ -1470,43 +1155,24 @@ No pre-Broadway engagement recorded.
 | Contributor; Jack's Friend; Member of The Congregation; Mourner; Negro Man | Thomas Anderson |
 | Contributor; Jack's Friend; Member of The Congregation; Mourner; Negro Man | Philip Lindsay |
 | Contributor; Jack's Friend; Mourner | Glory Van Scott |
-| Crap Player | Ed Lauter |
 | Crap Player; Photographer; Pinkerton Man; Policeman; Stage Hand | Ed Lauter |
 | Cuban Boy; Jack's Friend; Mourner | Luis Espinosa |
 | Deacon; Contributor; Jack's Friend; Mourner | Garwood Perkins |
-| Deputy | Hector Elizondo |
 | Detective; Ensemble; Roller | Edward McNally |
-| Drummer | Woodie King |
 | Drummer; Young Negro | Woodie King |
 | Eleanor Bachman | Jane Alexander |
 | Ensemble | Dolores St Amand |
 | Ensemble | Judy Thames |
 | Ensemble | Lawrence Cook |
-| Fight Fan | Lou Meyer |
-| Fight Fan | Marshall Efron |
 | Fred | George Ebeling |
-| German Officer | Gil Rogers |
 | Goldie | Lou Gilbert |
 | Government Agent | Tom Ellis |
 | Jack Jefferson | J A Preston |
 | Jack Jefferson | James Earl Jones |
-| Jack's Friend | Verona Barnes |
-| Jack's Friend | Garwood Perkins |
-| Jack's Friend | Jerry Laws |
-| Jack's Friend | Luis Espinosa |
 | Jack's Friend; Member of The Congregation; Mourner; Signature Recorder | Yvonne Southerland |
 | Klossowski; Mr. Cameron (D.A.); Fight Fan; Man at Fight | Jon Cypher |
-| Man at Fight | Jon Cypher |
-| Member of The Congregation | Dave Brown |
-| Member of The Congregation | Joanna Featherstone |
-| Member of The Congregation | Richard Pittman |
-| Mourner | David Connell |
-| Mourner | Glory Van Scott |
-| Mourner | Philip Lindsay |
-| Mr. Coates | Max Wright |
 | Mr. Coates; German Officer; Reporter | Max Wright |
 | Mr. Dixon | Brooks Rogers |
-| Mr. Donnelly | Michael Prince |
 | Mr. Donnelly; Crap Player; Reporter | Michael Prince |
 | Mr. Eubanks; Civic Leader; Civic Marcher; Handler; Photographer; Reporter | Larry Swanson |
 | Mr. Farlow; Civic Marcher; Fight Fan; Photographer; Stage Hand; Weigher-in | George Curley |
@@ -1517,30 +1183,20 @@ No pre-Broadway engagement recorded.
 | Mrs. Kimball; Civic Leader; Civic Marcher | Sheila Coonan |
 | Paco | Donald Girard |
 | Pastor | L Errol Jaye |
-| Pop Weaver | Eugene R Wood |
 | Pop Weaver; Man at Fight | Eugene R Wood |
-| Porter | Lance Cunard |
 | Ragosy; Civic Marcher; Fight Fan; Man at Fight | Marshall Efron |
-| Ranger | Sean J Walsh |
-| Reporter | George Harris II |
-| Roller | Edward McNally |
 | Rudy; Contributor; Jack's Friend | Mel Winkler |
 | Scipio | Antonio Fargas |
-| Signature Recorder | Yvonne Southerland |
-| Sir William Griswold | Thomas Barbour |
 | Sir William Griswold; Civic Marcher; Fight Fan; Man at Fight | Thomas Barbour |
 | Smitty | Peter Masterson |
 | Tick | Jimmy Pelham |
 | Tout; Fight Fan; Mexican; Policeman; Reporter; Waiter | George Harris II |
 | Unnamed role | Ted Tiller |
 | Unnamed role | Yaphet Kotto |
-| Unnamed role | Clark Morgan |
-| Unnamed role | Edd K Gasper |
 | Unnamed role | Maria Tucci |
 | Unnamed role | Martin Wolfson |
 | Unnamed role | Norma Donaldson |
 | Unnamed role | Robert Hodge |
-| Weigher-in | George Curley |
 
 Roles are alphabetical; the source does not preserve billing order.
 

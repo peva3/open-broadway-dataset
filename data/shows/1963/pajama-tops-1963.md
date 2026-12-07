@@ -30,41 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Performer"
-      performer: "Cliff Halle"
-      person_id: "19037"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Don McArt"
-      person_id: "24036"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Frances Fong"
-      person_id: "34627"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "June Wilkinson"
-      person_id: "61524"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Richard Vath"
-      person_id: "93217"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Claudine"
       performer: "Frances Fong"
       person_id: "34627"
@@ -301,11 +266,6 @@ No pre-Broadway engagement recorded.
 | Inspector Legrand | Don McArt |
 | Jacques | James Winslow |
 | Leonard Jolijoli | Cliff Halle |
-| Performer | Cliff Halle |
-| Performer | Don McArt |
-| Performer | Frances Fong |
-| Performer | June Wilkinson |
-| Performer | Richard Vath |
 | Yvonne Chauvinet | Leslie Vallen |
 
 Roles are alphabetical; the source does not preserve billing order.

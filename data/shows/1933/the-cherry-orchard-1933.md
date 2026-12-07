@@ -107,13 +107,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Postal Official"
-      performer: "Robert F Ross"
-      person_id: "94079"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Yasha"
       performer: "Robert H Gordon"
       person_id: "94187"
@@ -283,7 +276,6 @@ No pre-Broadway engagement recorded.
 | Gayev, Leonid Andreyevich | Paul Leyssac |
 | Lopakhin, Ermolai Alekseevich | Donald Cameron |
 | Nurse | Agnes McCarthy |
-| Postal Official | Robert F Ross |
 | Ranevskaya, Lyubov Andreevna | Alla Nazimova |
 | Sharlotta Ivanovna | Leona Roberts |
 | Simeonov-Pishchik, Boris Borisovich | Walter Beck |

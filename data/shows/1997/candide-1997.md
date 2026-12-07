@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Governor's Aide"
-      performer: "Allen Hidalgo"
-      person_id: "3774"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble"
       performer: "Alvin Crawford"
       person_id: "4091"
@@ -58,13 +51,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Radu"
-      performer: "Arte Johnson"
-      person_id: "6804"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Maximilian"
       performer: "Brent Barrett"
       person_id: "12752"
@@ -82,20 +68,6 @@ people:
     - character: "Ensemble"
       performer: "Christopher F Davis"
       person_id: "18066"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Sheep"
-      performer: "D'Vorah Bailey"
-      person_id: "20301"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Heresy Agent"
-      performer: "David Girolmo"
-      person_id: "21771"
       billing: null
       start: null
       end: null
@@ -149,13 +121,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Governor"
-      performer: "Jim Dale"
-      person_id: "55467"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Performer"
       performer: "Joseph P McDonnell"
       person_id: "59901"
@@ -170,23 +135,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Baroness Von Thunder"
-      performer: "Julie Johnson"
-      person_id: "61199"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble"
       performer: "Ken Krugman"
       person_id: "63179"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Columbo"
-      performer: "Mal Z Lawrence"
-      person_id: "71735"
       billing: null
       start: null
       end: null
@@ -206,22 +157,8 @@ people:
       end: null
       note: null
     - character: "Ensemble"
-      performer: "Nanne Puritz"
-      person_id: "83643"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
       performer: "Owen Taylor"
       person_id: "86432"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Paul Harman"
-      person_id: "87672"
       billing: null
       start: null
       end: null
@@ -229,13 +166,6 @@ people:
     - character: "Performer"
       performer: "Rachel Coloff"
       person_id: "90834"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Lion"
-      performer: "Seth Malkin"
-      person_id: "99342"
       billing: null
       start: null
       end: null
@@ -278,13 +208,6 @@ people:
     - character: "Businessman; Dr. Pangloss; Governor; Police Chief; Sage; Voltaire"
       performer: "Jim Dale"
       person_id: "55467"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Cunegonde [at certain performances]"
-      performer: "Glenda Balkan"
-      person_id: "40940"
       billing: null
       start: null
       end: null
@@ -1293,14 +1216,11 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | 2nd Bulgarian Soldier; Ensemble | Paul Harman |
 | Aristocrat; Baron Von Thunder; Columbo; Grand Inquisitor; Pasha-Prefect of Constantinople | Mal Z Lawrence |
-| Baroness Von Thunder | Julie Johnson |
 | Baroness Von Thunder; Ensemble | Julie Johnson |
 | Businessman; Dr. Pangloss; Governor; Police Chief; Sage; Voltaire | Jim Dale |
 | Candide | Jason Danieley |
-| Columbo | Mal Z Lawrence |
 | Cunegonde | Glenda Balkan |
 | Cunegonde | Harolyn Blackwell |
-| Cunegonde [at certain performances] | Glenda Balkan |
 | Don Issachar; Father Bernard; Hugo; Judge Gomez; Radu; Turhan Bey | Arte Johnson |
 | Ensemble | Wendy Hilliard |
 | Ensemble | Chad Larget |
@@ -1314,9 +1234,7 @@ No pre-Broadway engagement recorded.
 | Ensemble | Joy Hermalyn |
 | Ensemble | Ken Krugman |
 | Ensemble | Mary Kate Boulware |
-| Ensemble | Nanne Puritz |
 | Ensemble | Owen Taylor |
-| Ensemble | Paul Harman |
 | Ensemble | Shannon Lewis |
 | Ensemble | Sherrita Duran |
 | Ensemble; Governor's Aide | Allen Hidalgo |
@@ -1324,10 +1242,6 @@ No pre-Broadway engagement recorded.
 | Ensemble; Huntsman; Lion | Seth Malkin |
 | Ensemble; Sheep | D'Vorah Bailey |
 | Ensemble; Sheep | Nanne Puritz |
-| Governor | Jim Dale |
-| Governor's Aide | Allen Hidalgo |
-| Heresy Agent | David Girolmo |
-| Lion | Seth Malkin |
 | Maximilian | Brent Barrett |
 | Old Lady | Andrea Martin |
 | Paquette | Stacey Logan |
@@ -1335,8 +1249,6 @@ No pre-Broadway engagement recorded.
 | Performer | Joseph P McDonnell |
 | Performer | Matthew Aibel |
 | Performer | Rachel Coloff |
-| Radu | Arte Johnson |
-| Sheep | D'Vorah Bailey |
 | Unnamed role | Avery Saltzman |
 
 Roles are alphabetical; the source does not preserve billing order.

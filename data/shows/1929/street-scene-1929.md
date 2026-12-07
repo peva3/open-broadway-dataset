@@ -45,20 +45,6 @@ people:
       end: null
       note: null
     - character: "Passer-By"
-      performer: "Anthony Pawley"
-      person_id: "6234"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "College Girl"
-      performer: "Astrid Alwynn"
-      person_id: "7516"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Passer-By"
       performer: "Benn Trivers"
       person_id: "9462"
       billing: null
@@ -72,23 +58,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Policeman"
-      performer: "Carl C Milter"
-      person_id: "14237"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Daniel Buchanan"
       performer: "Conway Washburne"
       person_id: "19658"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Furniture Mover"
-      performer: "Ed A McHugh"
-      person_id: "26518"
       billing: null
       start: null
       end: null
@@ -135,13 +107,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Alice Simpson"
-      performer: "Emily Hamill"
-      person_id: "30717"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Rose Moran"
       performer: "Erin O'Brien Moore"
       person_id: "31387"
@@ -173,13 +138,6 @@ people:
     - character: "Harry Easter"
       performer: "Glenn Coulter"
       person_id: "40959"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Letter Carrier"
-      performer: "Herbert Lindholm"
-      person_id: "46656"
       billing: null
       start: null
       end: null
@@ -317,20 +275,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Passer-By"
-      performer: "Otto Frederick"
-      person_id: "86346"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Passer-By"
-      performer: "Ralph Willard"
-      person_id: "91228"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Frank Moran"
       performer: "Robert Kelly"
       person_id: "94343"
@@ -362,13 +306,6 @@ people:
     - character: "Passer-By"
       performer: "Ruth Randolph"
       person_id: "97368"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Interne"
-      performer: "Samuel S Bonnell"
-      person_id: "98412"
       billing: null
       start: null
       end: null
@@ -636,7 +573,6 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Abraham Kaplan | Leo Bulgakov |
 | Agnes Cushing | Jane Corcoran |
-| Alice Simpson | Emily Hamill |
 | Alice Simpson; Passer-By | Emily Hamill |
 | Ambulance Driver; Passer-By; Policeman | Anthony Pawley |
 | Anna Moran | Mary Servoss |
@@ -644,7 +580,6 @@ No pre-Broadway engagement recorded.
 | Apartment Hunter; Passer-By | Otto Frederick |
 | Carl Olsen | John M Qualen |
 | Charlie Hildebrand | Alexander Lewis |
-| College Girl | Astrid Alwynn |
 | College Girl | Rose Lerner |
 | College Girl; Nursemaid | Astrid Alwynn |
 | Daniel Buchanan | Conway Washburne |
@@ -654,15 +589,12 @@ No pre-Broadway engagement recorded.
 | Filippo Fiorentino | George Humbert |
 | Frank Moran | Robert Kelly |
 | Fred Cullen | Jean Sidney |
-| Furniture Mover | Ed A McHugh |
 | Furniture Mover; Passer-By | Ed A McHugh |
 | George Jones | T H Manning |
 | Greta Fiorentino | Eleanor Wesselhoeft |
 | Harry Easter | Glenn Coulter |
 | Ice Man; Interne; Passer-By | Samuel S Bonnell |
-| Interne | Samuel S Bonnell |
 | Laura Hildebrand | Frederica Going |
-| Letter Carrier | Herbert Lindholm |
 | Letter Carrier; Passer-By | Herbert Lindholm |
 | Mae Jones | Millicent Green |
 | Marshall James Henry | Ellsworth Jones |
@@ -677,15 +609,11 @@ No pre-Broadway engagement recorded.
 | Passer-By | Jean Sydney |
 | Passer-By | John Cambridge |
 | Passer-By | Josephine Coghlan |
-| Passer-By | Anthony Pawley |
-| Passer-By | Otto Frederick |
-| Passer-By | Ralph Willard |
 | Passer-By | Robert Mack |
 | Passer-By | Benn Trivers |
 | Passer-By | Ruth Randolph |
 | Passer-By; Policeman | Carl C Milter |
 | Performer | Edward Pawley |
-| Policeman | Carl C Milter |
 | Policeman | John Kelly |
 | Rose Moran | Erin O'Brien Moore |
 | Samuel Kaplan | Horace Braham |

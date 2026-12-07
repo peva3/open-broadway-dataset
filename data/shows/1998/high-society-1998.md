@@ -191,13 +191,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "C. K. Dexter Haven"
-      performer: "Daniel McDonald"
-      person_id: "21004"
-      billing: null
-      start: null
-      end: null
-      note: null
   understudies:
     - character: "Tracy Samantha Lord"
       performer: "Stacey Logan"
@@ -1251,7 +1244,6 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Arthur | Glenn Turner |
-| C. K. Dexter Haven | Daniel McDonald |
 | C.K. Dexter Haven | Daniel McDonald |
 | Chester | Barry Finkel |
 | Dinah Lord | Holiday Segal |

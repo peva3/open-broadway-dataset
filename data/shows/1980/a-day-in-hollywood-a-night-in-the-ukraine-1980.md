@@ -31,30 +31,9 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Sascha"
-      performer: "Albert Stephenson"
-      person_id: "2251"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "A Day in Hollywood Ensemble"
       performer: "Celia Tackaberry"
       person_id: "15736"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Serge B. Samovar"
-      performer: "David Garrison"
-      person_id: "21761"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Frank Lazarus"
-      person_id: "35670"
       billing: null
       start: null
       end: null
@@ -73,37 +52,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "\"A Day in Hollywood\" Ensemble"
-      performer: "Kate Draper"
-      person_id: "62024"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "A Day in Hollywood Ensemble"
       performer: "Mitchell Greenberg"
       person_id: "81192"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "\"A Day in Hollywood\" Ensemble"
-      performer: "Niki Harris"
-      person_id: "84835"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "\"A Day in Hollywood\" Ensemble"
-      performer: "Peggy Hewett"
-      person_id: "88582"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Priscilla Lopez"
-      person_id: "90430"
       billing: null
       start: null
       end: null
@@ -1182,9 +1133,6 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| "A Day in Hollywood" Ensemble | Kate Draper |
-| "A Day in Hollywood" Ensemble | Niki Harris |
-| "A Day in Hollywood" Ensemble | Peggy Hewett |
 | "A Day in Hollywood" Ensemble; Carlo | Frank Lazarus |
 | "A Day in Hollywood" Ensemble; Constantine | Stephen James |
 | "A Day in Hollywood" Ensemble; Gino | Priscilla Lopez |
@@ -1199,10 +1147,6 @@ No pre-Broadway engagement recorded.
 | Masha | Karen Harvey |
 | Nina | Tudi Roach |
 | Performer | "i" Stephen James |
-| Performer | Frank Lazarus |
-| Performer | Priscilla Lopez |
-| Sascha | Albert Stephenson |
-| Serge B. Samovar | David Garrison |
 
 Roles are alphabetical; the source does not preserve billing order.
 

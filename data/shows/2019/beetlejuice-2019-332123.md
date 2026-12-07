@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Performer"
-      performer: "Abe Goldfarb"
-      person_id: "560"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Charles"
       performer: "Adam Dannheisser"
       person_id: "767"
@@ -65,13 +58,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Maxie Dean"
-      performer: "Danny Rutigliano"
-      person_id: "21201"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble"
       performer: "Elliott Mattox"
       person_id: "30080"
@@ -93,23 +79,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Juno"
-      performer: "Jill Abramovitz"
-      person_id: "55361"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble"
       performer: "Johnny Brantley III"
       person_id: "58910"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Otho"
-      performer: "Kelvin Moon Loh"
-      person_id: "63125"
       billing: null
       start: null
       end: null
@@ -208,13 +180,6 @@ people:
     - character: "Unnamed role"
       performer: "Presley Ryan"
       person_id: "90381"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Dana Steingold"
-      person_id: "20817"
       billing: null
       start: null
       end: null
@@ -1873,20 +1838,15 @@ No pre-Broadway engagement recorded.
 | Ensemble | Ryan Breslin |
 | Ensemble; Mover; Neighbor | Abe Goldfarb |
 | Girl Scout | Dana Steingold |
-| Juno | Jill Abramovitz |
 | Lydia | Sophia Anne Caruso |
-| Maxie Dean | Danny Rutigliano |
 | Maxie Dean; Priest; Neighbor | Danny Rutigliano |
 | Maxine Dean; Juno; Neighbor | Jill Abramovitz |
-| Otho | Kelvin Moon Loh |
 | Otho; Mover; Neighbor | Kelvin Moon Loh |
 | Performer | Will Blum |
 | Performer | Brooke Engen |
 | Performer | Eric Anthony Johnson |
-| Performer | Abe Goldfarb |
 | Performer | Natalie Charle Ellis |
 | Performer | Sean Montgomery |
-| Unnamed role | Dana Steingold |
 | Unnamed role | David Josefsberg |
 | Unnamed role | Presley Ryan |
 

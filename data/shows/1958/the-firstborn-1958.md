@@ -44,13 +44,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Overseer"
-      performer: "Jack Betts"
-      person_id: "50080"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Anath Bithiah"
       performer: "Katharine Cornell"
       person_id: "62156"
@@ -292,7 +285,6 @@ No pre-Broadway engagement recorded.
 | Kef | Chris Gampel |
 | Miriam | Mildred Natwick |
 | Moses | Anthony Quayle |
-| Overseer | Jack Betts |
 | Overseer | Philip Robinson |
 | Rameses | Robert Drivas |
 | Seti the Second | Torin Thatcher |

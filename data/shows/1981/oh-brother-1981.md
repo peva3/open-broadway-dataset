@@ -37,13 +37,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Fatatatatatima"
-      performer: "Alyson Reed"
-      person_id: "4154"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Balthazar"
       performer: "Bruce Adler"
       person_id: "13115"
@@ -61,20 +54,6 @@ people:
     - character: "Eastern Mousada"
       performer: "David James Carroll"
       person_id: "22454"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Camel"
-      performer: "Eric Scheps"
-      person_id: "31246"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Revolutionary Woman"
-      performer: "Geraldine Hanning"
-      person_id: "39986"
       billing: null
       start: null
       end: null
@@ -184,13 +163,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Camel"
-      performer: "Steve Sterner"
-      person_id: "101600"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Revolutionary Woman"
       performer: "Suzanne Walker"
       person_id: "102397"
@@ -201,13 +173,6 @@ people:
     - character: "Revolutionary"
       performer: "Thomas Lo Monaco"
       person_id: "104610"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ayatollah"
-      performer: "Thomas LoMonaco"
-      person_id: "104611"
       billing: null
       start: null
       end: null
@@ -729,16 +694,12 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | A Camel; Revolutionary | Steve Sterner |
 | A Camel; Revolutionary | Eric Scheps |
-| Ayatollah | Thomas LoMonaco |
 | Ayatollah; Revolutionary | Thomas LoMonaco |
 | Balthazar | Bruce Adler |
 | Bugler | Sal Provenza |
-| Camel | Steve Sterner |
-| Camel | Eric Scheps |
 | Eastern Habim | Joe Morton |
 | Eastern Mousada | David Carroll |
 | Eastern Mousada | David James Carroll |
-| Fatatatatatima | Alyson Reed |
 | Fatatatatatima; Revolutionary Woman | Alyson Reed |
 | Female Swing | Nancy Meadows |
 | Lew | Richard B Shull |
@@ -756,7 +717,6 @@ No pre-Broadway engagement recorded.
 | Revolutionary Man | Mark Martino |
 | Revolutionary Man | Michael Pierre Dean |
 | Revolutionary Woman | Suzanne Walker |
-| Revolutionary Woman | Geraldine Hanning |
 | Revolutionary Woman | Karen Teti |
 | Revolutionary Woman | Kathleen Mahony Bennett |
 | Revolutionary Woman | Pamela Khoury |

@@ -86,48 +86,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Other Roles"
-      performer: "Don Goodspeed"
-      person_id: "23975"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Rose's Friend"
-      performer: "Elinore O'Connell"
-      person_id: "29370"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "1st Barker"
-      performer: "Eric Johnson"
-      person_id: "31176"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Waiter"
-      performer: "Gregory Mitchell"
-      person_id: "41993"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Other Roles"
-      performer: "Jane Todd Baird"
-      person_id: "52779"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Assistant Registrar"
-      performer: "John Dewar"
-      person_id: "57268"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Giulietta Trapani"
       performer: "Kathleen Rowe McAllen"
       person_id: "62552"
@@ -142,44 +100,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Knife Thrower"
-      performer: "Kurt Johns"
-      person_id: "64219"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Girlfriend"
-      performer: "Lisa Vroman"
-      person_id: "68064"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Rose's Friend"
-      performer: "Marcus Lovett"
-      person_id: "72228"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Alex Dillingham"
       performer: "Michael Ball"
       person_id: "78440"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Clown"
-      performer: "Philip Clayton"
-      person_id: "89689"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Rose's Friend"
-      performer: "Suzanne Briar"
-      person_id: "102307"
       billing: null
       start: null
       end: null
@@ -194,27 +117,6 @@ people:
     - character: "Performer"
       performer: "Wiley Kidd"
       person_id: "109859"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Rose's Friend"
-      performer: "Wysandria Woolsey"
-      person_id: "112178"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Marcus Lovett"
-      person_id: "72228"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Walter Charles"
-      person_id: "108975"
       billing: null
       start: null
       end: null
@@ -236,13 +138,6 @@ people:
     - character: "Unnamed role"
       performer: "Sarah Brightman"
       person_id: "98693"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Elinore O'Connell"
-      person_id: "29370"
       billing: null
       start: null
       end: null
@@ -1408,7 +1303,6 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| 1st Barker | Eric Johnson |
 | 1st Barker; Hotelier; Man on Date; Registrar; Rose's Friend | Eric Johnson |
 | 2nd Barker; Actor; Gondolier; Knife Thrower; Rose's Friend | Kurt Johns |
 | Actor; Alex's Friend; Clown; Jerome; Rose's Friend | Philip Clayton |
@@ -1420,38 +1314,24 @@ No pre-Broadway engagement recorded.
 | Alex Dillingham | Michael Ball |
 | Alex's Date; Assistant Stage Manager; Rose's Friend | Jane Todd Baird |
 | Alex's Friend; Hugo Le Muenier; Stage Manager | Don Goodspeed |
-| Assistant Registrar | John Dewar |
-| Clown | Philip Clayton |
 | Clown; Local Man; Rose's Friend; The Young Peasant; Waiter | Gregory Mitchell |
 | Elizabeth; Rose's Friend; War Veteran's Wife; Woman on Date | Suzanne Briar |
 | George Dillingham | Kevin Colson |
-| Girlfriend | Lisa Vroman |
 | Giulietta Trapani | Kathleen Rowe McAllen |
 | Jenny Dillingham | Brooke Sunny Moriber |
 | Jenny Dillingham [age 12] | Deanna Du Clos |
 | Jenny Dillingham [age 14] | Danielle Du+Clos |
 | Jenny Dillingham, age 12 | Deanna DuClos |
 | Jenny Dillingham, age 14 | Danielle DuClos |
-| Knife Thrower | Kurt Johns |
 | Marcel Richard | Walter Charles |
-| Other Roles | Don Goodspeed |
-| Other Roles | Jane Todd Baird |
 | Performer | Wiley Kidd |
 | Performer | Brad Oscar |
 | Performer | Anne Marie Runolfsson |
 | Rose Vibert | Ann Crumb |
-| Rose's Friend | Suzanne Briar |
-| Rose's Friend | Wysandria Woolsey |
-| Rose's Friend | Elinore O'Connell |
-| Rose's Friend | Marcus Lovett |
-| Unnamed role | Walter Charles |
-| Unnamed role | Elinore O'Connell |
 | Unnamed role | John Cullum |
-| Unnamed role | Marcus Lovett |
 | Unnamed role | Barrie Ingham |
 | Unnamed role | R F Daley |
 | Unnamed role | Sarah Brightman |
-| Waiter | Gregory Mitchell |
 
 Roles are alphabetical; the source does not preserve billing order.
 

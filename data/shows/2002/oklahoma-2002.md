@@ -312,36 +312,8 @@ people:
       end: null
       note: null
     - character: "Unnamed role"
-      performer: "Stephen R Buntrock"
-      person_id: "101377"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Amy Bodnar"
-      person_id: "4340"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Audrie Neenan"
-      person_id: "7659"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
       performer: "Patty Duke"
       person_id: "87387"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Merwin Foard"
-      person_id: "78322"
       billing: null
       start: null
       end: null
@@ -1934,11 +1906,7 @@ No pre-Broadway engagement recorded.
 | Sylvie | Kathy Voytko |
 | Tom | Jermaine R Rembert |
 | Travis | Stephen Scott Scarpulla |
-| Unnamed role | Stephen R Buntrock |
-| Unnamed role | Amy Bodnar |
 | Unnamed role | John Jellison |
-| Unnamed role | Audrie Neenan |
-| Unnamed role | Merwin Foard |
 | Unnamed role | Patty Duke |
 | Vivian | Laura Shoop |
 | Will Parker | Justin Bohon |

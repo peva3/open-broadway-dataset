@@ -86,13 +86,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Charles Conaway Jr."
-      person_id: "16108"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Singer"
       performer: "Charles Martin"
       person_id: "16700"
@@ -110,13 +103,6 @@ people:
     - character: "Dancing Boy"
       performer: "David Pullman"
       person_id: "22164"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Flirtatious Miss"
-      performer: "Dell Parker"
-      person_id: "22849"
       billing: null
       start: null
       end: null
@@ -163,13 +149,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Ernest Goodheart"
-      person_id: "31501"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Dancing Boy"
       performer: "Francois Brouillard"
       person_id: "35140"
@@ -180,13 +159,6 @@ people:
     - character: "Ensemble/Other Roles"
       performer: "Frank Greco"
       person_id: "35503"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Archie Smith"
-      performer: "Frank Kreig"
-      person_id: "35645"
       billing: null
       start: null
       end: null
@@ -215,13 +187,6 @@ people:
     - character: "Dancing Boy"
       performer: "George Sabo"
       person_id: "39361"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "George Spaulding"
-      person_id: "39420"
       billing: null
       start: null
       end: null
@@ -292,13 +257,6 @@ people:
     - character: "Showgirl"
       performer: "June Sitarr"
       person_id: "61505"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Kathryn Lazell"
-      person_id: "62650"
       billing: null
       start: null
       end: null
@@ -394,13 +352,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Dancing Girl"
-      performer: "Rae MacGregor"
-      person_id: "90922"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Dancing Boy"
       performer: "Ray Hamilton"
       person_id: "91528"
@@ -467,13 +418,6 @@ people:
     - character: "Dancing Girl"
       performer: "Sherri Phillips"
       person_id: "99807"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "1st Girl Fan"
-      performer: "Terry Kelly"
-      person_id: "103556"
       billing: null
       start: null
       end: null
@@ -663,13 +607,6 @@ people:
     - character: "Yokel Sailor; Singer"
       performer: "William Tabbert"
       person_id: "111581"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Henry Tatler"
-      person_id: "46411"
       billing: null
       start: null
       end: null
@@ -1291,11 +1228,9 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| 1st Girl Fan | Terry Kelly |
 | 1st Girl Fan; Dancing Girl | Terry Kelly |
 | 2nd Girl Fan; Dancing Girl | Rae MacGregor |
 | Anna Viskinova | Irina Baranova |
-| Archie Smith | Frank Kreig |
 | Archie Smith; Seaman Pennywhistle | Frank Kreig |
 | Bob Monroe | Frank Parker |
 | Bubbles LaMarr | Gertrude Niesen |
@@ -1331,7 +1266,6 @@ No pre-Broadway engagement recorded.
 | Dancing Girl | Myra Weldon |
 | Dancing Girl | Nancy Newton |
 | Dancing Girl | Patricia Martin |
-| Dancing Girl | Rae MacGregor |
 | Dancing Girl | Renee Russell |
 | Dancing Girl | Ruth Rathbun |
 | Dancing Girl | Ruthe Reid |
@@ -1340,13 +1274,8 @@ No pre-Broadway engagement recorded.
 | Doorman; Shore Patrol | Ernest Goodheart |
 | Ensemble/Other Roles | "i" Terry Kelly |
 | Ensemble/Other Roles | Val Valentinoff |
-| Ensemble/Other Roles | Charles Conaway Jr. |
-| Ensemble/Other Roles | Ernest Goodheart |
 | Ensemble/Other Roles | Frank Greco |
-| Ensemble/Other Roles | George Spaulding |
 | Ensemble/Other Roles | June Mann |
-| Ensemble/Other Roles | Kathryn Lazell |
-| Flirtatious Miss | Dell Parker |
 | Flirtatious Miss; Showgirl | Dell Parker |
 | Goofy Gale | Jackie Gleason |
 | Marine | Charles Conaway Jr. |
@@ -1375,7 +1304,6 @@ No pre-Broadway engagement recorded.
 | Singer | Bernard Kovler |
 | Spud Doolittle | Tim Herbert |
 | Unnamed role | Bill Herne |
-| Unnamed role | Henry Tatler |
 | Unnamed role | June Mann |
 | Unnamed role | Karen Stevens |
 | Unnamed role | Milton Douglas |

@@ -122,13 +122,6 @@ people:
       end: null
       note: null
     - character: "Unnamed role"
-      performer: "Aaron Tveit"
-      person_id: "506"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
       performer: "Kyle Dean Massey"
       person_id: "64261"
       billing: null
@@ -1517,7 +1510,6 @@ No pre-Broadway engagement recorded.
 | Natalie | Jennifer Damiano |
 | Natalie | Meghann Fahy |
 | Unnamed role | Brian d'Arcy James |
-| Unnamed role | Aaron Tveit |
 | Unnamed role | Jason Danieley |
 | Unnamed role | Kyle Dean Massey |
 | Unnamed role | Marin Mazzie |

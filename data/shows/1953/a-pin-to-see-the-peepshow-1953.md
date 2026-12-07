@@ -65,13 +65,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Dr.Oglivie"
-      performer: "Frederic Warriner"
-      person_id: "36842"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Police Constable"
       performer: "James Morley"
       person_id: "51940"
@@ -135,13 +128,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Another Constable"
-      performer: "Pat Malone"
-      person_id: "86821"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble"
       performer: "Richard Lederer"
       person_id: "92911"
@@ -187,13 +173,6 @@ people:
     - character: "George Almond"
       performer: "William Griffis"
       person_id: "110713"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Winifred Cushing"
-      person_id: "111945"
       billing: null
       start: null
       end: null
@@ -381,14 +360,11 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | A Wardress | Shirley Gale |
 | Anne Ackroyd | Martha Farrar |
-| Another Constable | Pat Malone |
 | Another Constable; Ensemble | Pat Malone |
 | Bertha Starling | Margaretta Warwick |
 | Captain Embury; Dr. Oglivie | Frederic Warriner |
 | Dr. Ackroyd | Basil Howes |
-| Dr.Oglivie | Frederic Warriner |
 | Elsa | Joy Saunders |
-| Ensemble | Winifred Cushing |
 | Ensemble | Charles Shelvey |
 | Ensemble | Crandall Diehl |
 | Ensemble | Len Bedsow |

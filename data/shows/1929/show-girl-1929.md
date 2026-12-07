@@ -51,30 +51,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Aunt Jennie"
-      performer: "Althea Heinly"
-      person_id: "4050"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Frank"
-      performer: "Andy Jochim"
-      person_id: "4875"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "John Milton"
       performer: "Austin Fairman"
       person_id: "7782"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Virginia Witherby"
-      performer: "Barbara Newberry"
-      person_id: "8340"
       billing: null
       start: null
       end: null
@@ -128,23 +107,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Colonel Witherby"
-      performer: "Calvin Thomas"
-      person_id: "14026"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble"
       performer: "Camille Lanier"
       person_id: "14086"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Sylvia"
-      performer: "Caryl Bergman"
-      person_id: "15213"
       billing: null
       start: null
       end: null
@@ -261,13 +226,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Deacon"
-      performer: "Eddie Jackson"
-      person_id: "26758"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble"
       performer: "Edna Bunte"
       person_id: "27392"
@@ -362,13 +320,6 @@ people:
     - character: "Ensemble"
       performer: "Jean Wayne"
       person_id: "53799"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Sombre Eyes"
-      performer: "Jimmy Durante"
-      person_id: "55655"
       billing: null
       start: null
       end: null
@@ -660,13 +611,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Bessie"
-      performer: "Wanda Stevenson"
-      person_id: "109412"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Anna; Sylvia"
       performer: "Caryl Bergman"
       person_id: "15213"
@@ -942,15 +886,11 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Alvarez Romano | Joseph Macauley |
 | Anna; Sylvia | Caryl Bergman |
-| Aunt Jennie | Althea Heinly |
 | Aunt Jennie; Ensemble; Estelle | Althea Heinly |
-| Bessie | Wanda Stevenson |
 | Bessie; Ensemble | Wanda Stevenson |
 | Bobby | Kathryn Hereford |
 | Captain Robert Adams | Matthew Smith |
-| Colonel Witherby | Calvin Thomas |
 | Colonel Witherby; Roy Collins | Calvin Thomas |
-| Deacon | Eddie Jackson |
 | Deacon; Tony Morato | Eddie Jackson |
 | Denny Kerrigan | Eddie Foy Jr. |
 | Dixie Dugan | Ruby Keeler |
@@ -1025,7 +965,6 @@ No pre-Broadway engagement recorded.
 | Ensemble | Ruth Hayden |
 | Ensemble | Ruth Love |
 | Ensemble | Selma Althan |
-| Frank | Andy Jochim |
 | Frank; Mr. Wright | Andy Jochim |
 | Gypsy | Lew Clayton |
 | Jimmy Doyle | Frank McHugh |
@@ -1036,11 +975,8 @@ No pre-Broadway engagement recorded.
 | Raquel | Doris Carson |
 | Rudy | Nick Lucas |
 | Snozzle; Sombre Eyes | Jimmy Durante |
-| Sombre Eyes | Jimmy Durante |
 | Steve | Blaine Cordner |
 | Sunshine; Virginia Witherby | Barbara Newberry |
-| Sylvia | Caryl Bergman |
-| Virginia Witherby | Barbara Newberry |
 
 Roles are alphabetical; the source does not preserve billing order.
 

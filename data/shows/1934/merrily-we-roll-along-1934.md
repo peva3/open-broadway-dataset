@@ -254,13 +254,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Woman Leaving the Trial"
-      performer: "Geraldine Wall"
-      person_id: "40018"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "David Haskell"
       performer: "Gilbert Squarey"
       person_id: "40507"
@@ -537,13 +530,6 @@ people:
     - character: "Ivy Carroll"
       performer: "Murial Williams"
       person_id: "82886"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "A Woman Lunching"
-      performer: "Otis Schaefer"
-      person_id: "86321"
       billing: null
       start: null
       end: null
@@ -846,7 +832,6 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | A Captain of Waiters | James Seeley |
 | A Man Lunching | John Cosby |
-| A Woman Lunching | Otis Schaefer |
 | A Woman Lunching; Guest | Otis Schaefer |
 | Albert Ogden | Grant Mills |
 | Althea Royce | Jessie Royce Landis |
@@ -935,7 +920,6 @@ No pre-Broadway engagement recorded.
 | Woman Leaving the Trial | Doris Eaton |
 | Woman Leaving the Trial | Elizabeth Kennedy |
 | Woman Leaving the Trial | Elsa Ryan |
-| Woman Leaving the Trial | Geraldine Wall |
 | Woman Leaving the Trial | Jenny Mac |
 | Woman Leaving the Trial | Patricia Allen |
 

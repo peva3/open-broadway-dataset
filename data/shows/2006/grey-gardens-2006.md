@@ -51,13 +51,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "\"Little\" Edie Beale"
-      performer: "Christine Ebersole"
-      person_id: "17916"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Edith Bouvier Beale"
       performer: "Dale Soules"
       person_id: "20543"
@@ -79,13 +72,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "J.V. \"Major\" Bouvier"
-      performer: "John McMartin"
-      person_id: "58130"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Lee Bouvier"
       performer: "Kelsey Fowler"
       person_id: "63119"
@@ -96,13 +82,6 @@ people:
     - character: "Edith Bouvier Beale"
       performer: "Mary Louise Wilson"
       person_id: "76021"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Joseph Patrick Kennedy, Jr."
-      performer: "Matt Cavenaugh"
-      person_id: "76560"
       billing: null
       start: null
       end: null
@@ -1206,7 +1185,6 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| "Little" Edie Beale | Christine Ebersole |
 | "Little" Edie Beale / Edith Bouvier Beale | Christine Ebersole |
 | Brooks Jr. | Michael Potts |
 | Brooks, Jr.; Brooks, Sr. | Michael Potts |
@@ -1216,12 +1194,10 @@ No pre-Broadway engagement recorded.
 | George Gould Strong | Bob Stillman |
 | George Gould Strong | Asa Somers |
 | J.V. "Major" Bouvier | Donald Grody |
-| J.V. "Major" Bouvier | John McMartin |
 | J.V. "Major" Bouvier; Norman Vincent Peale | John McMartin |
 | Jacqueline "Jackie" Bouvier | Abigail Ferenczy |
 | Jacqueline "Jackie" Bouvier | Sarah Hyland |
 | Jerry; Joseph Patrick Kennedy, Jr. | Matt Cavenaugh |
-| Joseph Patrick Kennedy, Jr. | Matt Cavenaugh |
 | Lee Bouvier | Kelsey Fowler |
 | Little Edie | Megan Lewis |
 | Little'' Edie Beale / Edith Bouvier Beale | Maureen Moore |

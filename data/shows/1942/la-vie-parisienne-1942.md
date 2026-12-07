@@ -100,13 +100,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Chorus"
-      performer: "Cynthia Rose"
-      person_id: "20233"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Comte Raoul de Gardefu"
       performer: "Donald Burr"
       person_id: "24188"
@@ -192,13 +185,6 @@ people:
       end: null
       note: null
     - character: "Chorus"
-      performer: "Josephine Griffin"
-      person_id: "60189"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Chorus"
       performer: "Julia Beoletto"
       person_id: "60909"
       billing: null
@@ -254,13 +240,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Tradesperson"
-      performer: "Mary Davis"
-      person_id: "75698"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ballet"
       performer: "Mary Jane Shea"
       person_id: "75907"
@@ -310,13 +289,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Gontran"
-      performer: "Paul Kwartin"
-      person_id: "87765"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Jackson"
       performer: "Paul Reed"
       person_id: "87933"
@@ -362,13 +334,6 @@ people:
     - character: "Chorus"
       performer: "Sebastian Engelberg"
       person_id: "99188"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Revolutionary"
-      performer: "Stanley Carlson"
-      person_id: "100851"
       billing: null
       start: null
       end: null
@@ -632,7 +597,6 @@ No pre-Broadway engagement recorded.
 | Chorus | Boris Brown |
 | Chorus | Carol York |
 | Chorus | Carter Farriss |
-| Chorus | Cynthia Rose |
 | Chorus | Elsa Fiore |
 | Chorus | Elton Plowman |
 | Chorus | Eric Rautens |
@@ -640,7 +604,6 @@ No pre-Broadway engagement recorded.
 | Chorus | Franz George |
 | Chorus | Freda Starr |
 | Chorus | Hans Kuhn |
-| Chorus | Josephine Griffin |
 | Chorus | Julia Beoletto |
 | Chorus | Louise Fearney |
 | Chorus | Ludlow White |
@@ -661,14 +624,11 @@ No pre-Broadway engagement recorded.
 | Comte Raoul de Gardefu | Donald Burr |
 | Evelyn | Virginia Card |
 | Gabrielle | Andzia Kuzak |
-| Gontran | Paul Kwartin |
 | Jackson | Paul Reed |
 | Metella | Carolina Segrera |
 | Mr. Hutchinson | Hugh Thompson |
 | Premiere Dansueuse | Gisella Caccialanza |
-| Revolutionary | Stanley Carlson |
 | Revolutionary; Station Master | Stanley Carlson |
-| Tradesperson | Mary Davis |
 | Tradesperson; Chorus | Cynthia Rose |
 
 Roles are alphabetical; the source does not preserve billing order.

@@ -51,13 +51,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Servant Girl"
-      performer: "Beatrice Pearson"
-      person_id: "8861"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Liliom"
       performer: "Meredith"
       person_id: "13490"
@@ -128,13 +121,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Second Policeman of the Beyond"
-      performer: "Francis De Sales"
-      person_id: "34986"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Suburban Policeman"
       performer: "Frank Vincent"
       person_id: "36046"
@@ -173,13 +159,6 @@ people:
     - character: "Marie"
       performer: "Helen Shields"
       person_id: "45594"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Policeman"
-      performer: "Howard Freeman"
-      person_id: "47408"
       billing: null
       start: null
       end: null
@@ -229,13 +208,6 @@ people:
     - character: "Linzman"
       performer: "Joseph Kramm"
       person_id: "59738"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "First Policeman of the Beyond"
-      performer: "Joseph Macauley"
-      person_id: "59802"
       billing: null
       start: null
       end: null
@@ -587,7 +559,6 @@ No pre-Broadway engagement recorded.
 | Child | Peggy Romano |
 | Ficzur | Elia Kazan |
 | First Mounted Policeman; Second Policeman of the Beyond | Francis De Sales |
-| First Policeman of the Beyond | Joseph Macauley |
 | First Policeman of the Beyond; Policeman | Joseph Macauley |
 | Julie | Ingrid Bergman |
 | Liliom | Meredith |
@@ -609,15 +580,12 @@ No pre-Broadway engagement recorded.
 | Peasant, Townsperson, etc. | Mary Gildea |
 | Peasant, Townsperson, etc. | Patricia Harris |
 | Peasant, Townsperson, etc.; Servant Girl | Beatrice Pearson |
-| Policeman | Howard Freeman |
 | Policeman; The Richly Dressed Man | Howard Freeman |
 | Second Mounted Policeman | Lee Berkman |
-| Second Policeman of the Beyond | Francis De Sales |
 | Servant Girl | Elaine Perry |
 | Servant Girl | Evelyn Moser |
 | Servant Girl | Jane Amar |
 | Servant Girl | Ann Holahan |
-| Servant Girl | Beatrice Pearson |
 | Suburban Policeman | Frank Vincent |
 | The Carpenter | Gibbs Penrose |
 | The Doctor | Chet Bree |

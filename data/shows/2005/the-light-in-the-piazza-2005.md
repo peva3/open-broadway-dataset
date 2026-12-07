@@ -58,13 +58,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Tour Guide"
-      performer: "Felicity LaFortune"
-      person_id: "33592"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Performer"
       performer: "Glenn Seven Allen"
       person_id: "40997"
@@ -75,13 +68,6 @@ people:
     - character: "Ensemble"
       performer: "Jennifer Hughes"
       person_id: "54546"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Priest"
-      performer: "Joseph Siravo"
-      person_id: "60022"
       billing: null
       start: null
       end: null
@@ -152,13 +138,6 @@ people:
     - character: "Margaret Johnson"
       performer: "Victoria Clark"
       person_id: "107276"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Patti Cohenour"
-      person_id: "87339"
       billing: null
       start: null
       end: null
@@ -1783,17 +1762,14 @@ No pre-Broadway engagement recorded.
 | Margaret Johnson | Victoria Clark |
 | Performer | Catherine LaValle |
 | Performer | Glenn Seven Allen |
-| Priest | Joseph Siravo |
 | Roy Johnson | Beau Gravitte |
 | Signor Naccarelli | Mark Harelik |
 | Signora Naccarelli | Patti Cohenour |
-| Tour Guide | Felicity LaFortune |
 | Unnamed role | Chris Sarandon |
 | Unnamed role | Diane Fratantoni |
 | Unnamed role | Aaron Lazar |
 | Unnamed role | Jennifer Hughes |
 | Unnamed role | Katie Rose Clarke |
-| Unnamed role | Patti Cohenour |
 
 Roles are alphabetical; the source does not preserve billing order.
 

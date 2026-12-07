@@ -37,13 +37,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Chairman of Selection Committee"
-      performer: "Andrew McGinn"
-      person_id: "4763"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble"
       performer: "Brian Hutchison"
       person_id: "12876"
@@ -51,23 +44,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Benjamin Jowett"
-      performer: "Byron Jennings"
-      person_id: "13638"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Katharine Houseman"
       performer: "Caitlin Muelder"
       person_id: "13979"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Oscar Wilde"
-      performer: "Daniel Davis"
-      person_id: "20897"
       billing: null
       start: null
       end: null
@@ -82,13 +61,6 @@ people:
     - character: "Ensemble"
       performer: "David Turner"
       person_id: "22366"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "John Percival Postgate"
-      performer: "Guy Paul"
-      person_id: "42363"
       billing: null
       start: null
       end: null
@@ -110,13 +82,6 @@ people:
     - character: "Chamberlain"
       performer: "Mark Nelson"
       person_id: "74748"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Walter Pater"
-      performer: "Martin Rayner"
-      person_id: "75340"
       billing: null
       start: null
       end: null
@@ -149,23 +114,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "John Ruskin"
-      performer: "Paul Hecht"
-      person_id: "87682"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble"
       performer: "Peter A Smith"
       person_id: "88991"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Mark Pattison"
-      performer: "Peter McRobbie"
-      person_id: "89334"
       billing: null
       start: null
       end: null
@@ -995,10 +946,8 @@ No pre-Broadway engagement recorded.
 | A.E. Houseman, aged 18 to 26 | Robert Sean Leonard |
 | A.E. Houseman, aged 77 | Richard Easton |
 | Alfred William Pollard | Michael Stuhlbarg |
-| Benjamin Jowett | Byron Jennings |
 | Benjamin Jowett; Henry Labouchére | Byron Jennings |
 | Bunthorne; Oscar Wilde | Daniel Davis |
-| Chairman of Selection Committee | Andrew McGinn |
 | Chairman of Selection Committee; Ensemble | Andrew McGinn |
 | Chamberlain | Mark Nelson |
 | Charon | Jeff Weiss |
@@ -1011,16 +960,11 @@ No pre-Broadway engagement recorded.
 | Frank Harris; Walter Pater | Martin Rayner |
 | Jerome K. Jerome | Julian Gamble |
 | Jerome K. Jerome; John Ruskin | Paul Hecht |
-| John Percival Postgate | Guy Paul |
 | John Percival Postgate; Robinson Ellis | Guy Paul |
-| John Ruskin | Paul Hecht |
 | Katharine Houseman | Caitlin Muelder |
 | Katharine Houseman | Mireille Enos |
-| Mark Pattison | Peter McRobbie |
 | Mark Pattison; W.T. Stead | Peter McRobbie |
 | Moses John Jackson | David Harbour |
-| Oscar Wilde | Daniel Davis |
-| Walter Pater | Martin Rayner |
 
 Roles are alphabetical; the source does not preserve billing order.
 

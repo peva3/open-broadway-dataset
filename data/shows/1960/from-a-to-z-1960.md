@@ -30,111 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Boy"
-      performer: "Alvin Epstein"
-      person_id: "4095"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Alice"
-      performer: "Beryl Towbin"
-      person_id: "10129"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Child"
-      performer: "Bob Dishy"
-      person_id: "11974"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Private"
-      performer: "Doug Spingler"
-      person_id: "25611"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Baron von Klaptrap"
-      performer: "Elliott Reid"
-      person_id: "30083"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Mrs. Twiceover"
-      performer: "Hermione Gingold"
-      person_id: "46876"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Isabelle Farrell"
-      person_id: "48978"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Gentleman"
-      performer: "Kelly Brown"
-      person_id: "63074"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "\"Red Shoes\" Dancer"
-      performer: "Larry Hovis"
-      person_id: "64723"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Woman"
-      performer: "Louise Hoff"
-      person_id: "69483"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "\"Red Shoes\" Dancer"
-      performer: "Michael Fesco"
-      person_id: "78659"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Sexaphine"
-      performer: "Nora Kovach"
-      person_id: "85199"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Paula Stewart"
-      person_id: "88183"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Son"
-      performer: "Stuart Damon"
-      person_id: "101819"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Virginia Vestoff"
-      person_id: "108056"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Alicia Cadwallader-Smith; Girl; Governess; Grandmother; Mrs. Twiceover; She"
       performer: "Hermione Gingold"
       person_id: "46876"
@@ -521,8 +416,6 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| "Red Shoes" Dancer | Larry Hovis |
-| "Red Shoes" Dancer | Michael Fesco |
 | "Red Shoes" Dancer; Alice; Balloon; Benzabang; Lady; Linda; Nanny | Beryl Towbin |
 | "Red Shoes" Dancer; Average Man; Balloon; Child; Gentleman; Harry | Kelly Brown |
 | "Red Shoes" Dancer; Balloon; Child; Gentleman; Medic; Vitamin | Michael Fesco |
@@ -532,25 +425,12 @@ No pre-Broadway engagement recorded.
 | "Red Shoes" Dancer; Private | Larry Hovis |
 | A Man; Child; Medic; Son; The Writer | Stuart Damon |
 | A Stranger; Balloon; Nanny; Ruthie; Sexaphine | Nora Kovach |
-| Alice | Beryl Towbin |
 | Alicia Cadwallader-Smith; Girl; Governess; Grandmother; Mrs. Twiceover; She | Hermione Gingold |
-| Baron von Klaptrap | Elliott Reid |
 | Baron von Klaptrap; Father; He; The Director | Elliott Reid |
 | Blonde; Child; Daughter | Paula Stewart |
-| Boy | Alvin Epstein |
 | Boy; Child; Colonel Spicer; Narrator; Sergeant | Alvin Epstein |
-| Child | Bob Dishy |
 | Child; Enemy; Fred; Patsy | Bob Dishy |
-| Gentleman | Kelly Brown |
 | Head Nanny; Mother; Myrna; The Star; Woman | Louise Hoff |
-| Mrs. Twiceover | Hermione Gingold |
-| Performer | Virginia Vestoff |
-| Performer | Isabelle Farrell |
-| Performer | Paula Stewart |
-| Private | Doug Spingler |
-| Sexaphine | Nora Kovach |
-| Son | Stuart Damon |
-| Woman | Louise Hoff |
 
 Roles are alphabetical; the source does not preserve billing order.
 

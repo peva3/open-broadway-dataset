@@ -51,23 +51,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Maid"
-      performer: "Beverly Jane Welch"
-      person_id: "10938"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Lieutenant Denny"
       performer: "Bill Carter"
       person_id: "11075"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Singing Ensemble"
-      performer: "Casper Roos"
-      person_id: "15258"
       billing: null
       start: null
       end: null
@@ -108,13 +94,6 @@ people:
       end: null
       note: null
     - character: "Dancing Ensemble"
-      performer: "Garrett Lewis"
-      person_id: "37632"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dancing Ensemble"
       performer: "Harriet Leigh"
       person_id: "43567"
       billing: null
@@ -143,13 +122,6 @@ people:
       end: null
       note: null
     - character: "Singing Ensemble"
-      performer: "Jay Stern"
-      person_id: "53353"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Singing Ensemble"
       performer: "Jeannine Masterson"
       person_id: "54113"
       billing: null
@@ -159,13 +131,6 @@ people:
     - character: "Dancing Ensemble"
       performer: "Jim Corbett"
       person_id: "55463"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Butler at Rosings"
-      performer: "John Starkweather"
-      person_id: "58599"
       billing: null
       start: null
       end: null
@@ -212,13 +177,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Dancing Ensemble"
-      performer: "Martha Mathes"
-      person_id: "75127"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Caroline Bingley"
       performer: "Marti Stevens"
       person_id: "75197"
@@ -229,13 +187,6 @@ people:
     - character: "Lady Catherine de Bourgh"
       performer: "Mary Finney"
       person_id: "75765"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Singing Ensemble"
-      performer: "Norman Fredericks"
-      person_id: "85404"
       billing: null
       start: null
       end: null
@@ -296,13 +247,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Dancing Ensemble"
-      performer: "Stuart Hodes"
-      person_id: "101836"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Singing Ensemble"
       performer: "Suzie Baker"
       person_id: "102409"
@@ -327,13 +271,6 @@ people:
     - character: "Dancing Ensemble"
       performer: "Wendy Nickerson"
       person_id: "109702"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Ellen Hanley"
-      person_id: "29940"
       billing: null
       start: null
       end: null
@@ -773,7 +710,6 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| Butler at Rosings | John Starkweather |
 | Butler at Rosings; Coachman; Dancing Ensemble | John Starkweather |
 | Butler; Singing Ensemble | Norman Fredericks |
 | Captain Wickham | James Mitchell |
@@ -783,16 +719,13 @@ No pre-Broadway engagement recorded.
 | Coachman; Dancing Ensemble | Garrett Lewis |
 | Collins | Christopher Hewett |
 | Dancing Ensemble | Stuart Fleming |
-| Dancing Ensemble | Stuart Hodes |
 | Dancing Ensemble | Wendy Nickerson |
 | Dancing Ensemble | Dorothy Jeanne Mattis |
-| Dancing Ensemble | Garrett Lewis |
 | Dancing Ensemble | Alvin Beam |
 | Dancing Ensemble | Harriet Leigh |
 | Dancing Ensemble | Janise Gardner |
 | Dancing Ensemble | Jim Corbett |
 | Dancing Ensemble | Arlene Avril |
-| Dancing Ensemble | Martha Mathes |
 | Dancing Ensemble | Richard Gain |
 | Dancing Ensemble | Sally Gura |
 | Dancing Ensemble; Lady Anne | Martha Mathes |
@@ -805,7 +738,6 @@ No pre-Broadway engagement recorded.
 | Lady Lucas | Sibyl Bowan |
 | Lieutenant Denny | Bill Carter |
 | Lydia Bennett | Lynn Ross |
-| Maid | Beverly Jane Welch |
 | Maid; Singing Ensemble | Beverly Jane Welch |
 | Mary Bennett | Lois Bewley |
 | Mr. Bennett | Laurie Main |
@@ -816,15 +748,11 @@ No pre-Broadway engagement recorded.
 | Singing Ensemble | Tony Rossi |
 | Singing Ensemble | Warren Hays |
 | Singing Ensemble | Adrienne Angel |
-| Singing Ensemble | Casper Roos |
-| Singing Ensemble | Jay Stern |
 | Singing Ensemble | Jeannine Masterson |
 | Singing Ensemble | Louise Pearl |
 | Singing Ensemble | Marian Haraldson |
-| Singing Ensemble | Norman Fredericks |
 | Singing Ensemble; Williams | Jay Stern |
 | Sir William Lucas | Richard Bengal |
-| Unnamed role | Ellen Hanley |
 
 Roles are alphabetical; the source does not preserve billing order.
 

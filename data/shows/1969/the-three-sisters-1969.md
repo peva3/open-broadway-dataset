@@ -135,20 +135,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ferapont [Alternate]"
-      performer: "George Ede"
-      person_id: "38666"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ferapont [Alternate]"
-      performer: "Michael O'Sullivan"
-      person_id: "79029"
-      billing: null
-      start: null
-      end: null
-      note: null
   understudies: []
   swings: []
   standbys: []
@@ -331,8 +317,6 @@ No pre-Broadway engagement recorded.
 | Fedotik | Philip Kerr |
 | Ferapont | George Ede |
 | Ferapont | Michael O'Sullivan |
-| Ferapont [Alternate] | George Ede |
-| Ferapont [Alternate] | Michael O'Sullivan |
 | Irina | Kitty Winn |
 | Kulygin | Harry Frazier |
 | Masha | Michael Learned |

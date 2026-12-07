@@ -156,13 +156,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Creon"
-      performer: "Ron Faber"
-      person_id: "95620"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Nurse"
       performer: "Tally Brown"
       person_id: "102966"
@@ -433,7 +426,6 @@ No pre-Broadway engagement recorded.
 | Chorus | Julienne Marshall |
 | Chorus | Marsha Meyers |
 | Chorus | Nancy Zala |
-| Creon | Ron Faber |
 | Creon; Old Man | Ron Faber |
 | Jason | John P Ryan |
 | Medea | Irene Papas |

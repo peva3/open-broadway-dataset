@@ -65,13 +65,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Geoffrey Dennis"
-      performer: "Donn Bonhoff"
-      person_id: "24420"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "General Coulsden"
       performer: "Edward Emery"
       person_id: "27848"
@@ -421,7 +414,6 @@ No pre-Broadway engagement recorded.
 | Donald | Richard Carey |
 | Fritz | Hans Hansen |
 | General Coulsden | Edward Emery |
-| Geoffrey Dennis | Donn Bonhoff |
 | Geoffrey Dennis; Hotel Attendant | Donn Bonhoff |
 | George Dorsett | Hugh Buckler |
 | Hospital Attendant | H Craig Neslo |

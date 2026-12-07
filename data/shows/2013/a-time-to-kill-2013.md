@@ -44,13 +44,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Pete Willard"
-      performer: "Dashiell Eaves"
-      person_id: "21374"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Judge Noose"
       performer: "Fred Dalton"
       person_id: "36367"
@@ -68,13 +61,6 @@ people:
     - character: "Carl Lee Hailey"
       performer: "John Douglas Thompson"
       person_id: "57299"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Drew Tyndale"
-      performer: "John Procaccino"
-      person_id: "58365"
       billing: null
       start: null
       end: null
@@ -694,7 +680,6 @@ No pre-Broadway engagement recorded.
 | Court Reporter; Deputy Nesbitt | Tijuana T. Ricks |
 | Deputy Looney | Jeffrey M. Bender |
 | DeWayne Looney (a deputy) | Jeffery M Bender |
-| Drew Tyndale | John Procaccino |
 | Drew Tyndale/W.T. Bass | John Procaccino |
 | Ellen Roark | Ashley Williams |
 | Gwen Hailey | Tonya Pinkins |
@@ -705,7 +690,6 @@ No pre-Broadway engagement recorded.
 | Lucien Wilbanks | Tom Skerritt |
 | Mr. Pate | JR Horne |
 | Ozzie Walls | Chike Johnson |
-| Pete Willard | Dashiell Eaves |
 | Pete Willard/D.R. Musgrove | Dashiell Eaves |
 | Rhodeheaver | Lee Sellars |
 | Rufus Buckley | Patrick Page |

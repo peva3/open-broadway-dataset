@@ -30,83 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Titus"
-      performer: "Brandon Peters"
-      person_id: "12669"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Miss Wilhelmina"
-      performer: "Flora Campbell"
-      person_id: "33859"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Mrs. Paddy"
-      performer: "Gladys Henson"
-      person_id: "40803"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Samuel"
-      performer: "Howard Wendell"
-      person_id: "47563"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Jeffrey"
-      performer: "Hugh Reilly"
-      person_id: "47726"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Florence"
-      performer: "Isobel Elsom"
-      person_id: "49043"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ethel"
-      performer: "Lillian Gish"
-      person_id: "67383"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Fairy May"
-      performer: "Lois Hall"
-      person_id: "68330"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Lily Belle"
-      performer: "Marta Linden"
-      person_id: "75028"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Hannibal"
-      performer: "Robert Emhardt"
-      person_id: "94055"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dr. Emmett"
-      performer: "Sydney Smith"
-      person_id: "102578"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ethel (Family)"
       performer: "Lillian Gish"
       person_id: "67383"
@@ -376,27 +299,16 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| Dr. Emmett | Sydney Smith |
 | Dr. Emmett (Staff) | Sydney Smith |
-| Ethel | Lillian Gish |
 | Ethel (Family) | Lillian Gish |
-| Fairy May | Lois Hall |
 | Fairy May (Guest) | Lois Hall |
-| Florence | Isobel Elsom |
 | Florence (Guest) | Isobel Elsom |
-| Hannibal | Robert Emhardt |
 | Hannibal (Guest) | Robert Emhardt |
-| Jeffrey | Hugh Reilly |
 | Jeffrey (Guest) | Hugh Reilly |
-| Lily Belle | Marta Linden |
 | Lily Belle (Family) | Marta Linden |
-| Miss Wilhelmina | Flora Campbell |
 | Miss Wilhelmina (Staff) | Flora Campbell |
-| Mrs. Paddy | Gladys Henson |
 | Mrs. Paddy (Guest) | Gladys Henson |
-| Samuel | Howard Wendell |
 | Samuel (Family) | Howard Wendell |
-| Titus | Brandon Peters |
 | Titus (Family) | Brandon Peters |
 
 Roles are alphabetical; the source does not preserve billing order.

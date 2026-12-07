@@ -86,55 +86,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "The Young Girl"
-      performer: "Noelle de Mosa"
-      person_id: "85126"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "The Standard-Bearer"
-      performer: "Jack Gansert"
-      person_id: "50257"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "The Old Mother"
-      performer: "Eva Leckstroem"
-      person_id: "32625"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "The Young Soldier"
-      performer: "Henry Shwarz"
-      person_id: "46382"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "The Old Soldier"
-      performer: "Jack Skinner"
-      person_id: "50656"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "The Woman"
-      performer: "Bunty Slack"
-      person_id: "13485"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "The Profiteer"
-      performer: "Hans Zullig"
-      person_id: "43136"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "The Right Honorable Sir Joseph Porter, K.C.B. (First Lord of the Admiralty)"
       performer: "Florenz Ames"
       person_id: "34329"
@@ -620,14 +571,7 @@ No pre-Broadway engagement recorded.
 | Profiteer | Hans Zullig |
 | Ralph Rackstraw | Morton Bowe |
 | Standard-Bearer | Jack Gansert |
-| The Old Mother | Eva Leckstroem |
-| The Old Soldier | Jack Skinner |
-| The Profiteer | Hans Zullig |
 | The Right Honorable Sir Joseph Porter, K.C.B. (First Lord of the Admiralty) | Florenz Ames |
-| The Standard-Bearer | Jack Gansert |
-| The Woman | Bunty Slack |
-| The Young Girl | Noelle de Mosa |
-| The Young Soldier | Henry Shwarz |
 | Tommy Tucker | Master Arthur Henderson |
 | Woman | Bunty Slack |
 | Young Girl | Noelle de Mosa |

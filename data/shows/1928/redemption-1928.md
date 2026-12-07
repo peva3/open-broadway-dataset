@@ -37,13 +37,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Servant to Karenin"
-      performer: "Anton Daneborg"
-      person_id: "6317"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Lisa"
       performer: "\"i\" Charlotte Schultz"
       person_id: "17373"
@@ -54,27 +47,6 @@ people:
     - character: "Vosnessenskiy"
       performer: "Dietrich Jenke"
       person_id: "23571"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Natasya Ivanova"
-      performer: "Emilie Unda"
-      person_id: "30646"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Physician"
-      performer: "Friedrich Kuhne"
-      person_id: "37180"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Prince Abreskoff"
-      performer: "G H Schnell"
-      person_id: "37317"
       billing: null
       start: null
       end: null
@@ -114,20 +86,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "A Lady"
-      performer: "Margaret Schmied"
-      person_id: "72646"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Officer"
-      performer: "Othmar Biegler"
-      person_id: "86309"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Afremoff"
       performer: "Rudolf Amendt"
       person_id: "96770"
@@ -138,13 +96,6 @@ people:
     - character: "Alexandroff"
       performer: "Wilhelm Diegelmann"
       person_id: "109897"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ivan Makarovitsch"
-      performer: "Willy Schmieder"
-      person_id: "111830"
       billing: null
       start: null
       end: null
@@ -345,7 +296,6 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| A Lady | Margaret Schmied |
 | A Lady; Nurse | Margaret Schmied |
 | Afremoff | Rudolf Amendt |
 | Alexandroff | Wilhelm Diegelmann |
@@ -354,7 +304,6 @@ No pre-Broadway engagement recorded.
 | Artyomyeff; Examining Magistrate; Physician | Friedrich Kuhne |
 | Bailiff; Officer; Servant to Afremoff | Othmar Biegler |
 | Fedya (Fyodor Protasoff) | Alexander Moissi |
-| Ivan Makarovitsch | Willy Schmieder |
 | Ivan Makarovitsch; Petruschin | Willy Schmieder |
 | Karenin | Karl Ludwig Diehl |
 | Lisa | "i" Charlotte Schultz |
@@ -362,13 +311,8 @@ No pre-Broadway engagement recorded.
 | Magistrate's Secretary; Servant to Karenin | Anton Daneborg |
 | Masha | Lydia Li |
 | Musician; Prince Abreskoff | G H Schnell |
-| Natasya Ivanova | Emilie Unda |
-| Officer | Othmar Biegler |
-| Physician | Friedrich Kuhne |
-| Prince Abreskoff | G H Schnell |
 | Pyotushkoff; Afremoff | Rudolph Anders |
 | Sasha | Irmgard Richter |
-| Servant to Karenin | Anton Daneborg |
 | Vosnessenskiy | Dietrich Jenke |
 | Waiter | Josef Zeislmeier |
 

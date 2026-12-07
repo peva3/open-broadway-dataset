@@ -100,13 +100,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Singer"
-      performer: "Gedda Petry"
-      person_id: "37866"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Alberta Rasch Group Dancer"
       performer: "George Bockman"
       person_id: "38395"
@@ -198,23 +191,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Marcia"
-      performer: "Margaret Westberg"
-      person_id: "72715"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Alison Du Bois"
       performer: "Natalie Schafer"
       person_id: "83850"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Alberta Rasch Group Dancer"
-      performer: "Patricia Deering"
-      person_id: "86964"
       billing: null
       start: null
       end: null
@@ -282,13 +261,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Unnamed role"
-      performer: "Patricia Deering"
-      person_id: "86964"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Russell Paxton"
       performer: "Danny Kaye"
       person_id: "21182"
@@ -345,13 +317,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Unnamed role"
-      performer: "George Bockman"
-      person_id: "38395"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Alberta Rasch Group Dancer"
       performer: "Dorothy Bird"
       person_id: "24881"
@@ -369,13 +334,6 @@ people:
     - character: "Alberta Rasch Group Dancer; Carol"
       performer: "Patricia Deering"
       person_id: "86964"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Beth Nichols"
-      person_id: "10329"
       billing: null
       start: null
       end: null
@@ -876,7 +834,6 @@ No pre-Broadway engagement recorded.
 | Alberta Rasch Group Dancer | June MacLaren |
 | Alberta Rasch Group Dancer | Audrey Costello |
 | Alberta Rasch Group Dancer | Parker Wilson |
-| Alberta Rasch Group Dancer | Patricia Deering |
 | Alberta Rasch Group Dancer; Carol | Patricia Deering |
 | Alberta Rasch Group Dancer; Marcia | Margaret Westberg |
 | Alberta Rasch Group Dancer; Tom | Nelson Barclift |
@@ -904,7 +861,6 @@ No pre-Broadway engagement recorded.
 | Liza Elliott | Gertrude Lawrence |
 | Liza's Father | H Robert Edwards |
 | Maggie Grant | Margaret Dale |
-| Marcia | Margaret Westberg |
 | Miss Bowers | Jeanne Shelby |
 | Miss Foster | Evelyn Wyckoff |
 | Miss Stevens | Ann Lee |
@@ -915,7 +871,6 @@ No pre-Broadway engagement recorded.
 | Singer | Carol Deis |
 | Singer | Catherine Conrad |
 | Singer | Florence Wyman |
-| Singer | Gedda Petry |
 | Singer | Gordon Gifford |
 | Singer | Harold Simmons |
 | Singer | Hazel Edwards |
@@ -925,11 +880,8 @@ No pre-Broadway engagement recorded.
 | Singer | Len Frank |
 | Singer | Manfred Hecht |
 | Singer | Max Edwards |
-| Unnamed role | Beth Nichols |
 | Unnamed role | Walter Coy |
 | Unnamed role | Willard Parker |
-| Unnamed role | George Bockman |
-| Unnamed role | Patricia Deering |
 | Unnamed role | Paul McGrath |
 
 Roles are alphabetical; the source does not preserve billing order.

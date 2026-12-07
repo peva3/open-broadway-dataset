@@ -156,23 +156,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "2nd Man"
-      performer: "Stephen Mendillo"
-      person_id: "101346"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Vee Talbott"
       performer: "Tammy Grimes"
       person_id: "103021"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "1st Man"
-      performer: "Thomas Kopache"
-      person_id: "104592"
       billing: null
       start: null
       end: null
@@ -646,9 +632,7 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| 1st Man | Thomas Kopache |
 | 1st Man; Mr. Dubinsky | Thomas Kopache |
-| 2nd Man | Stephen Mendillo |
 | 2nd Man; Clown | Stephen Mendillo |
 | Beulah Binnings | Sloane Shelton |
 | Carol Cutrere | Joan MacIntosh |

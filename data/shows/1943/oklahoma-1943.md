@@ -45,13 +45,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Dream Child"
-      performer: "Bambi Linn"
-      person_id: "8095"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ike Skidmore"
       performer: "Barry Kelley"
       person_id: "8551"
@@ -66,20 +59,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Dancer"
-      performer: "Billie Zay"
-      person_id: "11444"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dancing Ensemble"
-      performer: "Bobby Barrentine"
-      person_id: "12242"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Singing Ensemble"
       performer: "Carl Nelson"
       person_id: "14347"
@@ -90,13 +69,6 @@ people:
     - character: "Ado Annie Carnes"
       performer: "Celeste Holm"
       person_id: "15706"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dancer"
-      performer: "Diana Adams"
-      person_id: "23240"
       billing: null
       start: null
       end: null
@@ -122,37 +94,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Dancing Ensemble"
-      performer: "Edmund Howland"
-      person_id: "27315"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Singing Ensemble"
-      performer: "Edwin Clay"
-      person_id: "28457"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Kate"
-      performer: "Ellen Love"
-      person_id: "29961"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Singer"
       performer: "Elsie Arnold"
       person_id: "30291"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dancing Ensemble"
-      performer: "Eric Kristen"
-      person_id: "31184"
       billing: null
       start: null
       end: null
@@ -171,13 +115,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Dancing Ensemble"
-      performer: "Gary Fleming"
-      person_id: "37696"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Singing Ensemble"
       performer: "Gary Smith Jr."
       person_id: "37770"
@@ -185,23 +122,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Dream Jud"
-      performer: "George Church"
-      person_id: "38515"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Joe"
       performer: "George Irving"
       person_id: "38924"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Joe"
-      performer: "George S Irving"
-      person_id: "39347"
       billing: null
       start: null
       end: null
@@ -220,23 +143,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Singing Ensemble"
-      performer: "Herbert Rissman"
-      person_id: "46701"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Jud Fry"
       performer: "Howard Da Silva"
       person_id: "47388"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dancer"
-      performer: "Jack Dunphy"
-      person_id: "50210"
       billing: null
       start: null
       end: null
@@ -251,13 +160,6 @@ people:
     - character: "Gertie Cummings"
       performer: "Jane Lawrence"
       person_id: "52654"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dancing Ensemble"
-      performer: "Joan McCracken"
-      person_id: "55980"
       billing: null
       start: null
       end: null
@@ -297,27 +199,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Dancing Ensemble"
-      performer: "Kate Friedlich"
-      person_id: "62036"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ellen"
-      performer: "Katharine Sergava"
-      person_id: "62177"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dancer"
-      performer: "Kenneth Buffett"
-      person_id: "63299"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Dancer"
       performer: "Kenneth LeRoy"
       person_id: "63387"
@@ -346,30 +227,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Dancer"
-      performer: "Margit DeKova"
-      person_id: "72844"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dancer"
-      performer: "Maria Harriton"
-      person_id: "73094"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Singing Ensemble"
       performer: "May Muth"
       person_id: "77741"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dancing Ensemble"
-      performer: "Nona Feid"
-      person_id: "85147"
       billing: null
       start: null
       end: null
@@ -388,13 +248,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Singer"
-      performer: "Paul Shiers"
-      person_id: "87982"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Andrew Carnes"
       performer: "Ralph Riggs"
       person_id: "91162"
@@ -402,23 +255,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Dancing Ensemble"
-      performer: "Ray Harrison"
-      person_id: "91530"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Singing Ensemble"
       performer: "Remo Arlotta"
       person_id: "92105"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Laurey's Friend"
-      performer: "Rhoda Hoffman"
-      person_id: "92380"
       billing: null
       start: null
       end: null
@@ -447,13 +286,6 @@ people:
     - character: "Singer"
       performer: "Virginia Oswald"
       person_id: "107986"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Other Post Card"
-      performer: "Vivian Smith"
-      person_id: "108208"
       billing: null
       start: null
       end: null
@@ -692,13 +524,6 @@ people:
     - character: "Chalmers; Dream Curly"
       performer: "Marc Platt"
       person_id: "72040"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Eric Kristen"
-      person_id: "31184"
       billing: null
       start: null
       end: null
@@ -1683,28 +1508,11 @@ No pre-Broadway engagement recorded.
 | Cord Elam | Owen Martin |
 | Cowboy | Ken Leroy |
 | Curly | Alfred Drake |
-| Dancer | Billie Zay |
-| Dancer | Diana Adams |
 | Dancer | Eddie Howland |
 | Dancer | Erik Kristen |
-| Dancer | Jack Dunphy |
-| Dancer | Kenneth Buffett |
 | Dancer | Kenneth LeRoy |
-| Dancer | Margit DeKova |
-| Dancer | Maria Harriton |
-| Dancing Ensemble | Bobby Barrentine |
-| Dancing Ensemble | Edmund Howland |
-| Dancing Ensemble | Eric Kristen |
-| Dancing Ensemble | Gary Fleming |
-| Dancing Ensemble | Joan McCracken |
-| Dancing Ensemble | Kate Friedlich |
 | Dancing Ensemble | Margit De Kova |
-| Dancing Ensemble | Nona Feid |
 | Dancing Ensemble | Pat Meany |
-| Dancing Ensemble | Ray Harrison |
-| Dream Child | Bambi Linn |
-| Dream Jud | George Church |
-| Ellen | Katharine Sergava |
 | Ellen; Dream Laurey | Katharine Sergava |
 | Ensemble Dancer; Cowboy | Edmund Howland |
 | Ensemble Dancer; Cowboy | Eric Kristen |
@@ -1741,14 +1549,10 @@ No pre-Broadway engagement recorded.
 | Ike Skidmore | Barry Kelley |
 | Jess; Dream Jud | George Church |
 | Joe | George Irving |
-| Joe | George S Irving |
 | Jud Fry | Howard Da Silva |
-| Kate | Ellen Love |
 | Laurey | Joan Roberts |
 | Laurey's Friend | June Graham |
-| Laurey's Friend | Rhoda Hoffman |
 | Laurey's Friend | Rosemary Schaefer |
-| Other Post Card | Vivian Smith |
 | Sam | Hayes Gordon |
 | Singer | Suzanne Lloyd |
 | Singer | Virginia Oswald |
@@ -1756,15 +1560,12 @@ No pre-Broadway engagement recorded.
 | Singer | Elsie Arnold |
 | Singer | Harvey Brown |
 | Singer | Arthur Ulisse |
-| Singer | Paul Shiers |
 | Singer | Robert Penn |
 | Singing Ensemble | Vivienne Simon |
 | Singing Ensemble | Carl Nelson |
 | Singing Ensemble | Dorothea McFarland |
-| Singing Ensemble | Edwin Clay |
 | Singing Ensemble | Faye Smith |
 | Singing Ensemble | Gary Smith Jr. |
-| Singing Ensemble | Herbert Rissman |
 | Singing Ensemble | John Baum |
 | Singing Ensemble | Joseph Cunneff |
 | Singing Ensemble | May Muth |
@@ -1777,7 +1578,6 @@ No pre-Broadway engagement recorded.
 | Unnamed role | Boris Runanin |
 | Unnamed role | Dania Krupska |
 | Unnamed role | Edith Gresham |
-| Unnamed role | Eric Kristen |
 | Unnamed role | Evelyn Wyckoff |
 | Unnamed role | Florenz Ames |
 | Unnamed role | Alicia Krug |

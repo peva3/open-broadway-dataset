@@ -37,13 +37,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Mary Bonner"
-      performer: "Allace Carroll"
-      person_id: "3647"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "John Andrews"
       performer: "Alvin Dexter"
       person_id: "4093"
@@ -61,13 +54,6 @@ people:
     - character: "Lena"
       performer: "Caroline Newcombe"
       person_id: "14940"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dean Walker"
-      performer: "Charles Esdale"
-      person_id: "16258"
       billing: null
       start: null
       end: null
@@ -100,27 +86,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "The Cop"
-      performer: "David Lesan"
-      person_id: "21985"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Biff Morris"
-      performer: "Donald Black"
-      person_id: "24176"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ryan"
-      performer: "Earl Ford"
-      person_id: "26378"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Speed"
       performer: "Elliot Fisher"
       person_id: "30052"
@@ -138,13 +103,6 @@ people:
     - character: "Krauss"
       performer: "Frank Tweddell"
       person_id: "36030"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Bob Peters"
-      performer: "Fred Herrick"
-      person_id: "36447"
       billing: null
       start: null
       end: null
@@ -198,20 +156,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Stephen Hamill"
-      performer: "John Boruff"
-      person_id: "56933"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "The District Attorney"
-      performer: "John Brown"
-      person_id: "56976"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble"
       performer: "John Caraway"
       person_id: "57073"
@@ -229,13 +173,6 @@ people:
     - character: "Laurie Owens"
       performer: "Julia Colin"
       person_id: "60930"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ann"
-      performer: "Mara Tartar"
-      person_id: "71961"
       billing: null
       start: null
       end: null
@@ -578,16 +515,12 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| Ann | Mara Tartar |
 | Ann; Radio Announcer | Mara Tartar |
-| Biff Morris | Donald Black |
 | Biff Morris; Flynn | Donald Black |
 | Bishop Parkes | Thomas Coffin Cooke |
-| Bob Peters | Fred Herrick |
 | Bob Peters; The Guard | Fred Herrick |
 | Charlie Wilcox; Ryan | Earl Ford |
 | Company Guard | Paul Stein |
-| Dean Walker | Charles Esdale |
 | Dean Walker; The Judge | Charles Esdale |
 | Ensemble | Sigmund Salomon |
 | Ensemble | W Washington |
@@ -616,7 +549,6 @@ No pre-Broadway engagement recorded.
 | Lena | Caroline Newcombe |
 | Lena; Miss Ellen Bancroft | Caroline Newcomb |
 | Marjorie Howard; Mary Bonner | Allace Carroll |
-| Mary Bonner | Allace Carroll |
 | Max; Radio Announcer; Stephen Hamill | John Boruff |
 | Mike; The Cop | David Lesan |
 | Peter Owens | Maurice Wells |
@@ -625,11 +557,7 @@ No pre-Broadway engagement recorded.
 | President Howard | Halliam Bosworth |
 | Prof. Frank Anderson | Walter Vonnegut |
 | Rose | Millicent Green |
-| Ryan | Earl Ford |
 | Speed | Elliot Fisher |
-| Stephen Hamill | John Boruff |
-| The Cop | David Lesan |
-| The District Attorney | John Brown |
 | The Messenger | John Garfield |
 | The Messenger | Jules Garfield |
 | Walter McCracken | Clyde Franklin |

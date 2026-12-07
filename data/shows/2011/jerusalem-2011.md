@@ -170,34 +170,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Johnny \"Rooster\" Byron"
-      performer: "Mark Rylance"
-      person_id: "74783"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Jay Sullivan"
-      person_id: "53356"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Marky [Alternate]"
-      performer: "Aiden Eyrick"
-      person_id: "1441"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Marky [Alternate]"
-      performer: "Mark Page"
-      person_id: "74755"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Unnamed role"
       performer: "James Riordan"
       person_id: "52091"
@@ -948,13 +920,10 @@ No pre-Broadway engagement recorded.
 | Dawn | Geraldine Hughes |
 | Frank Whitworth | Jay Sullivan |
 | Ginger | Mackenzie Crook |
-| Johnny "Rooster" Byron | Mark Rylance |
 | Johnny 'Rooster' Byron | Mark Rylance |
 | Lee | John Gallagher Jr. |
 | Marky | Aiden Eyrick |
 | Marky | Mark Page |
-| Marky [Alternate] | Aiden Eyrick |
-| Marky [Alternate] | Mark Page |
 | Mr. Parsons | Harvey Robinson |
 | Ms. Fawcett | Frances Mercanti Anthony |
 | Ms. Fawcett | Sarah Moyle |
@@ -966,7 +935,6 @@ No pre-Broadway engagement recorded.
 | The Professor | James Riordan |
 | Troy Whitworth | Barry Sloane |
 | Unnamed role | James Riordan |
-| Unnamed role | Jay Sullivan |
 | Wesley | Max Baker |
 
 Roles are alphabetical; the source does not preserve billing order.

@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Theseus"
-      performer: "Alex Jennings"
-      person_id: "2501"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Egeus"
       performer: "Alfred Burke"
       person_id: "2888"
@@ -94,22 +87,8 @@ people:
       end: null
       note: null
     - character: "Fairy"
-      performer: "Howard Crossley"
-      person_id: "47385"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Fairy"
       performer: "Jane Colenutt"
       person_id: "52513"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Fairy"
-      performer: "John Kane"
-      person_id: "57858"
       billing: null
       start: null
       end: null
@@ -128,30 +107,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Titania"
-      performer: "Lindsay Duncan"
-      person_id: "67851"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Fairy"
-      performer: "Mark Letheren"
-      person_id: "74706"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Hermia"
       performer: "Monica Dolan"
       person_id: "81648"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Robin Starveling"
-      performer: "Robert Gillespie"
-      person_id: "94151"
       billing: null
       start: null
       end: null
@@ -730,10 +688,7 @@ No pre-Broadway engagement recorded.
 | Fairy | Tim Griggs |
 | Fairy | Darren Roberts |
 | Fairy | Emily Button |
-| Fairy | Howard Crossley |
 | Fairy | Jane Colenutt |
-| Fairy | John Kane |
-| Fairy | Mark Letheren |
 | Fairy; Francis Flute | Mark Letheren |
 | Fairy; Peter Quince | John Kane |
 | Fairy; Robin Starveling | Robert Gillespie |
@@ -748,10 +703,7 @@ No pre-Broadway engagement recorded.
 | Oberon; Theseus | Alex Jennings |
 | Philostrate; Puck | Finbar Lynch |
 | Puck | Barry Lynch |
-| Robin Starveling | Robert Gillespie |
 | Snug | Kenn Sabberton |
-| Theseus | Alex Jennings |
-| Titania | Lindsay Duncan |
 
 Roles are alphabetical; the source does not preserve billing order.
 

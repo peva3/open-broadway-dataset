@@ -37,23 +37,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Chrystal Shalimar"
-      performer: "Audrey Christie"
-      person_id: "7604"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ass't Tailor"
       performer: "Bernie Williams"
       person_id: "9802"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Messenger"
-      performer: "Buddy Ferraro"
-      person_id: "13421"
       billing: null
       start: null
       end: null
@@ -86,44 +72,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Woman"
-      performer: "Grace Hayle"
-      person_id: "41551"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Fitzgerald"
-      performer: "James MacColl"
-      person_id: "51846"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Model"
-      performer: "Joanne Jaap"
-      person_id: "56128"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Joey Faye"
-      person_id: "56655"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Tailor"
       performer: "Ken Martin"
       person_id: "63195"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Pablo"
-      performer: "Larry Douglas"
-      person_id: "64682"
       billing: null
       start: null
       end: null
@@ -138,20 +89,6 @@ people:
     - character: "Barber"
       performer: "Paul Marten"
       person_id: "87815"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Paula Laurence"
-      person_id: "88147"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Mariposa"
-      performer: "Penny Edwards"
-      person_id: "88776"
       billing: null
       start: null
       end: null
@@ -425,26 +362,17 @@ No pre-Broadway engagement recorded.
 | Ass't Tailor | Bernie Williams |
 | Barber | Paul Marten |
 | Butterfly; Mariposa | Penny Edwards |
-| Chrystal Shalimar | Audrey Christie |
 | Chrystal Shalimar; Duchess of Alba | Audrey Christie |
-| Fitzgerald | James MacColl |
 | Fitzgerald; Roberto | James MacColl |
 | Franchot; Messenger | Buddy Ferraro |
 | Goya; Woonsocket | Joey Faye |
 | Manicurist; Model | Joanne Jaap |
-| Mariposa | Penny Edwards |
-| Messenger | Buddy Ferraro |
 | Miss Kiester | Paula Laurence |
-| Model | Joanne Jaap |
 | Neville Goldglitter | Philip Tonge |
-| Pablo | Larry Douglas |
 | Pablo; Paul | Larry Douglas |
-| Performer | Joey Faye |
-| Performer | Paula Laurence |
 | Reporter | Al Downing |
 | Reporter | Al H Downing |
 | Tailor | Ken Martin |
-| Woman | Grace Hayle |
 
 Roles are alphabetical; the source does not preserve billing order.
 

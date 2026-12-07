@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Sol's Voice"
-      performer: "Brandon Maggart"
-      person_id: "12662"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Amanda Klein"
       performer: "Catherine Cox"
       person_id: "15349"
@@ -93,13 +86,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Leo"
-      performer: "John Mineo"
-      person_id: "58173"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Margie"
       performer: "Kate Mostel"
       person_id: "62094"
@@ -149,13 +135,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Suzie"
-      performer: "Terri Treas"
-      person_id: "103507"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Stage Manager"
       performer: "Thomas Barbour"
       person_id: "104350"
@@ -170,13 +149,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Young Charlie [Alternate]"
-      performer: "Christopher Balcom"
-      person_id: "18009"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Nat; Sol's Voice"
       performer: "Brandon Maggart"
       person_id: "12662"
@@ -187,13 +159,6 @@ people:
     - character: "Leo; Barclay"
       performer: "John Mineo"
       person_id: "58173"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Young Charlie [Alternate]"
-      performer: "William Morrison"
-      person_id: "111206"
       billing: null
       start: null
       end: null
@@ -426,24 +391,19 @@ No pre-Broadway engagement recorded.
 | Charlie | Jeff Keller |
 | Eddie | Jack Weston |
 | Gerry | Paul Binotto |
-| Leo | John Mineo |
 | Leo; Barclay | John Mineo |
 | Margie | Kate Mostel |
 | Molly; Suzie | Terri Treas |
 | Nat; Sol's Voice | Brandon Maggart |
 | Sid | Charles Levin |
-| Sol's Voice | Brandon Maggart |
 | Stage Manager | Thomas Barbour |
 | Suzie | Sonja Stuart |
-| Suzie | Terri Treas |
 | Suzie | Cheryl Clark |
 | Suzie | Ida Gilliams |
 | Suzie | Kathrynann Wright |
 | Suzie | Kerry Casserly |
 | Young Charlie | William Morrison |
 | Young Charlie | Christopher Balcom |
-| Young Charlie [Alternate] | William Morrison |
-| Young Charlie [Alternate] | Christopher Balcom |
 | Young Eddie | Steven Boockvor |
 
 Roles are alphabetical; the source does not preserve billing order.

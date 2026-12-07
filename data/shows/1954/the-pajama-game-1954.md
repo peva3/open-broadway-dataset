@@ -114,13 +114,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Singer"
-      performer: "Jack Drummond"
-      person_id: "50208"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Salesman"
       performer: "Jack Waldron"
       person_id: "50723"
@@ -131,13 +124,6 @@ people:
     - character: "Babe Williams"
       performer: "Janis Paige"
       person_id: "53032"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Eddie"
-      performer: "Jim Hutchison"
-      person_id: "55494"
       billing: null
       start: null
       end: null
@@ -212,13 +198,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Poopsie"
-      performer: "Rae Allen"
-      person_id: "90908"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Charlie"
       performer: "Ralph Chambers"
       person_id: "91029"
@@ -229,13 +208,6 @@ people:
     - character: "Hasler"
       performer: "Ralph Dunn"
       person_id: "91048"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Singer"
-      performer: "Ralph Farnworth"
-      person_id: "91056"
       billing: null
       start: null
       end: null
@@ -955,14 +927,12 @@ No pre-Broadway engagement recorded.
 | Dancer | Robert Evans |
 | Dancer | Shirley MacLaine |
 | Dancer; Eddie | Jim Hutchison |
-| Eddie | Jim Hutchison |
 | Gladys | Carol Haney |
 | Hasler | Ralph Dunn |
 | Hines | Eddie Foy Jr. |
 | Joe; Singer | Ralph Farnworth |
 | Mabel | Reta Shaw |
 | Mae | Thelma Pelish |
-| Poopsie | Rae Allen |
 | Poopsie; Singer | Rae Allen |
 | Pop | William David |
 | Prez | Stanley Prager |
@@ -971,12 +941,10 @@ No pre-Broadway engagement recorded.
 | Singer | Virginia Martin |
 | Singer | Bob Dixon |
 | Singer | Gordon Woodburn |
-| Singer | Jack Drummond |
 | Singer | John Ford |
 | Singer | Mara Landi |
 | Singer | Mary Roche |
 | Singer | Mary Stanton |
-| Singer | Ralph Farnworth |
 | Singer | Rudy Adamo |
 | Singer | Sara Dillon |
 | Unnamed role | Stephen Douglass |

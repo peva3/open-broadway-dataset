@@ -30,41 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Dancer"
-      performer: "Albert Popwell"
-      person_id: "2198"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Alfred Homan"
-      person_id: "2975"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Miss Twitchell"
-      performer: "Beatrice Lillie"
-      person_id: "8829"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Betty Nichols"
-      person_id: "10751"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble in Wyoming"
-      performer: "Beverlee Bozeman"
-      person_id: "10911"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Performer"
       performer: "Billy Williams"
       person_id: "11636"
@@ -79,72 +44,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Student Waiter"
-      performer: "Boris Runanin"
-      person_id: "12502"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Performer"
       performer: "Buddy Clark"
       person_id: "13412"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Frederic Chopin"
-      performer: "Carl Reiner"
-      person_id: "14364"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Court Fleming"
-      person_id: "19885"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Dorothy MacNeill"
-      person_id: "25255"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble in Wyoming"
-      performer: "Dorothy Scott"
-      person_id: "25385"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Eric Victor"
-      person_id: "31279"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Estelle Loring"
-      person_id: "31785"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble at Mardi Gras"
-      performer: "George Reich"
-      person_id: "39303"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble at Churchill Downs"
-      performer: "Gloria Stevens"
-      person_id: "41139"
       billing: null
       start: null
       end: null
@@ -157,78 +59,8 @@ people:
       end: null
       note: null
     - character: "Performer"
-      performer: "Hilde Palmer"
-      person_id: "47045"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble at Churchill Downs"
-      performer: "Holly Harris"
-      person_id: "47148"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
       performer: "J C McCord"
       person_id: "49303"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Jury Member"
-      performer: "JC McCord"
-      person_id: "49876"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble in Chicago"
-      performer: "Jack Cassidy"
-      person_id: "50132"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Jack Haley"
-      person_id: "50298"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble at Churchill Downs"
-      performer: "Jacqueline Fisher"
-      person_id: "50951"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Girl Diner"
-      performer: "Jane Lawrence"
-      person_id: "52654"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble in Wyoming"
-      performer: "Jim Hawthorne"
-      person_id: "55487"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble at Churchill Downs"
-      performer: "Joan Mann"
-      person_id: "55969"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble at Churchill Downs"
-      performer: "John Mooney"
-      person_id: "58189"
       billing: null
       start: null
       end: null
@@ -243,55 +75,6 @@ people:
     - character: "Peter Ilyitch Tschaikowsky"
       performer: "Lewis Nye"
       person_id: "67048"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble in Chicago"
-      performer: "Mara Lynn"
-      person_id: "71958"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Mary Lou Boyd"
-      person_id: "76002"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Michael Charnley"
-      person_id: "78533"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Michael Risk"
-      person_id: "79111"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble at Mardi Gras"
-      performer: "Nanon Millis"
-      person_id: "83651"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble in Chicago"
-      performer: "Norma Larkin"
-      person_id: "85309"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble at Churchill Downs"
-      performer: "Pat Horn"
-      person_id: "86809"
       billing: null
       start: null
       end: null
@@ -324,93 +107,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "A Swain"
-      performer: "Raymond Stephens"
-      person_id: "91805"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Richard Reed"
-      person_id: "93077"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble in Chicago"
-      performer: "Ricky Riccardi"
-      person_id: "93383"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble at Mardi Gras"
-      performer: "Robert Hamilton"
-      person_id: "94204"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Rod Alexander"
-      person_id: "95248"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble at Churchill Downs"
-      performer: "Ronald Chetwood"
-      person_id: "95734"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Royce Wallace"
-      person_id: "96679"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble in Chicago"
-      performer: "Sherry Shadburne"
-      person_id: "99831"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble at Mardi Gras"
-      performer: "Talley Beatty"
-      person_id: "102963"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Singer"
       performer: "Thelma Carpenter"
       person_id: "104015"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble in Wyoming"
-      performer: "Thomas Reider"
-      person_id: "104725"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Tiger Lily"
-      performer: "Valerie Bettis"
-      person_id: "106579"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ticket Seller"
-      performer: "William LeMassena"
-      person_id: "111054"
       billing: null
       start: null
       end: null
@@ -1081,7 +780,6 @@ No pre-Broadway engagement recorded.
 | 3rd Couple; Mr. Bemis; Mr. Jones; Professor; Singer | Jack Haley |
 | 3rd Pollster; A Butler; Ensemble in Chicago; Ensemble in New Mexico; Hotel Manager; The Girl Diner's Escort; Ticket Seller | William LeMassena |
 | A Feller from Indiana | Herb Shriner |
-| A Swain | Raymond Stephens |
 | A Swain; Ensemble at Churchill Downs; Ensemble in Chicago; Ensemble in Wyoming | Thomas Reider |
 | A Swain; Ensemble in Chicago; Ensemble in New Mexico | Alfred Homan |
 | A Swain; Ensemble in Chicago; Ensemble in Wyoming | Jack Cassidy |
@@ -1089,7 +787,6 @@ No pre-Broadway engagement recorded.
 | Caller; Doctor Zilmore | Eric Victor |
 | Captain of Waiters; Defense Attorney; Ensemble at Churchill Downs; Ensemble at Mardi Gras | Ronald Chetwood |
 | Cowboy with Rope; Dancer; Detective; Ensemble at Mardi Gras; Ensemble in Wyoming; Jury Member; The Dancer's Friend | JC McCord |
-| Dancer | Albert Popwell |
 | Dancer; Detective; Ensemble at Churchill Downs; Ensemble at Mardi Gras; Prosecuting Attorney; Student Waiter | Rod Alexander |
 | Dancer; Ensemble at Churchill Downs; Ensemble at Mardi Gras; Ensemble in Chicago; Student Waiter | George Reich |
 | Dancer; Ensemble at Mardi Gras | Albert Popwell |
@@ -1099,13 +796,6 @@ No pre-Broadway engagement recorded.
 | Diner's Companion; Ensemble at Churchill Downs; Ensemble in Chicago | Holly Harris |
 | Diner's Companion; Ensemble in New Mexico | Hilde Palmer |
 | Ensemble at Churchill Downs | Bob Hamilton |
-| Ensemble at Churchill Downs | Gloria Stevens |
-| Ensemble at Churchill Downs | Holly Harris |
-| Ensemble at Churchill Downs | Jacqueline Fisher |
-| Ensemble at Churchill Downs | Joan Mann |
-| Ensemble at Churchill Downs | John Mooney |
-| Ensemble at Churchill Downs | Pat Horn |
-| Ensemble at Churchill Downs | Ronald Chetwood |
 | Ensemble at Churchill Downs; Ensemble at Mardi Gras; Ensemble in Chicago | Betty Nichols |
 | Ensemble at Churchill Downs; Ensemble at Mardi Gras; Ensemble in Chicago | Nanon Millis |
 | Ensemble at Churchill Downs; Ensemble at Mardi Gras; Ensemble in Chicago | Pat Horn |
@@ -1124,53 +814,19 @@ No pre-Broadway engagement recorded.
 | Ensemble at Churchill Downs; Ensemble in Chicago; Ensemble in Wyoming | Norma Larkin |
 | Ensemble at Churchill Downs; Ensemble in Chicago; Ensemble in Wyoming | Sherry Shadburne |
 | Ensemble at Churchill Downs; Ensemble in Wyoming | Dorothy MacNeill |
-| Ensemble at Mardi Gras | Talley Beatty |
-| Ensemble at Mardi Gras | George Reich |
-| Ensemble at Mardi Gras | Nanon Millis |
-| Ensemble at Mardi Gras | Robert Hamilton |
-| Ensemble in Chicago | Jack Cassidy |
-| Ensemble in Chicago | Mara Lynn |
-| Ensemble in Chicago | Norma Larkin |
-| Ensemble in Chicago | Ricky Riccardi |
-| Ensemble in Chicago | Sherry Shadburne |
 | Ensemble in Chicago; Student Waiter | Court Fleming |
-| Ensemble in Wyoming | Thomas Reider |
-| Ensemble in Wyoming | Beverlee Bozeman |
-| Ensemble in Wyoming | Dorothy Scott |
-| Ensemble in Wyoming | Jim Hawthorne |
 | Ensemble In Wyoming | Mary Lou Boyd |
 | Franz Liszt; Groom; Singer | John Tyers |
-| Frederic Chopin | Carl Reiner |
-| Girl Diner | Jane Lawrence |
-| Jury Member | JC McCord |
-| Miss Twitchell | Beatrice Lillie |
-| Performer | Betty Nichols |
 | Performer | Billy Williams |
 | Performer | Buddy Clark |
-| Performer | Court Fleming |
-| Performer | Dorothy MacNeill |
-| Performer | Alfred Homan |
-| Performer | Eric Victor |
-| Performer | Estelle Loring |
-| Performer | Hilde Palmer |
 | Performer | J C McCord |
-| Performer | Jack Haley |
-| Performer | Mary Lou Boyd |
-| Performer | Michael Charnley |
-| Performer | Michael Risk |
 | Performer | Pearl Bailey |
 | Performer | Perry Como |
-| Performer | Richard Reed |
-| Performer | Rod Alexander |
-| Performer | Royce Wallace |
 | Peter Ilyitch Tschaikowsky | Lewis Nye |
 | Pittsburgh Choral Society Choral Director | Paula Laurence |
 | Singer | Thelma Carpenter |
 | Singer | John Tyers |
-| Student Waiter | Boris Runanin |
 | The Stage Manager | Randell Henderson |
-| Ticket Seller | William LeMassena |
-| Tiger Lily | Valerie Bettis |
 
 Roles are alphabetical; the source does not preserve billing order.
 

@@ -79,13 +79,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Abner Small"
-      performer: "Erskine Sanford"
-      person_id: "31685"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Joe Silva"
       performer: "Grant Gordon"
       person_id: "41811"
@@ -131,13 +124,6 @@ people:
     - character: "Hazel Niles"
       performer: "Mary Arbenz"
       person_id: "75562"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Everett Hills"
-      performer: "Oliver Putnam"
-      person_id: "85988"
       billing: null
       start: null
       end: null
@@ -326,7 +312,6 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| Abner Small | Erskine Sanford |
 | Abner Small; Dr. Joseph Blake | Erskine Sanford |
 | Amos Ames | Jack Byrne |
 | Brigadier Gen. Ezra Mannon | Lee Baker |
@@ -335,7 +320,6 @@ No pre-Broadway engagement recorded.
 | Chantyman | John Hendricks |
 | Christine Mannon | Alla Nazimova |
 | Emma Borden | Augusta Durgeon |
-| Everett Hills | Oliver Putnam |
 | Hazel Niles | Mary Arbenz |
 | Ira Mackel; Everett Hills | Oliver Putnam |
 | Joe Silva | Grant Gordon |

@@ -30,20 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "The Chanteuse"
-      performer: "Ann Duquesnay"
-      person_id: "5255"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Baakari Wilder"
-      person_id: "8017"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Drummer"
       performer: "David Peter Chapman"
       person_id: "22135"
@@ -58,23 +44,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Performer"
-      performer: "Dulé Hill"
-      person_id: "25919"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Drummers"
       performer: "Jared Crawford"
       person_id: "53062"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "'da Voice"
-      performer: "Jeffrey Wright"
-      person_id: "54370"
       billing: null
       start: null
       end: null
@@ -121,30 +93,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "'da Beat"
-      performer: "Savion Glover"
-      person_id: "98884"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Vincent Bingham"
-      person_id: "107394"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "'da Beat; Lil' Dahlin'"
       performer: "Savion Glover"
       person_id: "98884"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Baakari Wilder"
-      person_id: "8017"
       billing: null
       start: null
       end: null
@@ -180,13 +131,6 @@ people:
     - character: "Unnamed role"
       performer: "Curtis McClarin"
       person_id: "20140"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Jeffrey Wright"
-      person_id: "54370"
       billing: null
       start: null
       end: null
@@ -1840,10 +1784,8 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| 'da Beat | Savion Glover |
 | 'da Beat; Lil' Dahlin' | Savion Glover |
 | 'da Singer; The Chanteuse | Ann Duquesnay |
-| 'da Voice | Jeffrey Wright |
 | 'da Voice; The Voice | Jeffrey Wright |
 | da Singer | Lynette G DuPré |
 | da Voice | Mark Gerald Douglas |
@@ -1851,25 +1793,19 @@ No pre-Broadway engagement recorded.
 | Drummer | Jared Crawford |
 | Drummer | Raymond King |
 | Drummers | Jared Crawford |
-| Ensemble | Vincent Bingham |
 | Flash; Performer | Vincent Bingham |
 | Grin & Flash | Jimmy Tate |
 | Grin; Performer | Jimmy Tate |
 | Performer | Derick K Grant |
-| Performer | Dulé Hill |
 | Performer | Joseph Monroe Webb |
-| Performer | Baakari Wilder |
 | Performer | Omar A Edwards |
 | Performer; The Kid | Dulé Hill |
 | Performer; Uncle Huck-A-Buck | Baakari Wilder |
-| The Chanteuse | Ann Duquesnay |
 | Unnamed role | Tina Fabrique |
 | Unnamed role | Curtis McClarin |
 | Unnamed role | Jason Samuels |
-| Unnamed role | Jeffrey Wright |
 | Unnamed role | Joseph Monroe Webb |
 | Unnamed role | Lynette G DuPré |
-| Unnamed role | Baakari Wilder |
 | Unnamed role | Omar A Edwards |
 | Unnamed role | Marshall L. Davis Jr. |
 

@@ -359,13 +359,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble; Ensemble"
-      performer: "David L Green"
-      person_id: "21943"
-      billing: null
-      start: null
-      end: null
-      note: null
   understudies: []
   swings: []
   standbys: []
@@ -535,7 +528,6 @@ No pre-Broadway engagement recorded.
 | Ensemble | Peter Barbier |
 | Ensemble | Renee Renay |
 | Ensemble | Roland Green |
-| Ensemble; Ensemble | David L Green |
 | Franz | Richard Bolton |
 | Fyodor Semionitch | John Paul |
 | General Gensler | Stephen Roberts |

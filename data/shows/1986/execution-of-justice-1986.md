@@ -51,20 +51,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Dr. Blinder"
-      performer: "Donal Donnelly"
-      person_id: "24155"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Rudy Nothenberg"
-      performer: "Earle Hyman"
-      person_id: "26475"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Barbara Taylor"
       performer: "Elise Warner"
       person_id: "29447"
@@ -79,30 +65,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Dr. Levy"
-      performer: "Gary Reineke"
-      person_id: "37758"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Thomas F. Norman"
       performer: "Gerry Bamman"
       person_id: "40097"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Officer Byrne"
-      performer: "Isabell Monk"
-      person_id: "48956"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Bailiff"
-      performer: "Jeremy O Caplin"
-      person_id: "54743"
       billing: null
       start: null
       end: null
@@ -114,44 +79,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Frank Falzon"
-      performer: "Jon DeVries"
-      person_id: "59024"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Prospective Juror"
-      performer: "Josh Clark"
-      person_id: "60295"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Court Clerk"
-      performer: "Lisabeth Bartlett"
-      person_id: "68068"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dr. Solomon"
-      performer: "Marcia Jean Kurtz"
-      person_id: "72160"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Mary Ann White"
       performer: "Mary McDonnell"
       person_id: "76085"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Carl Henry Carlson"
-      performer: "Nicholas Hormann"
-      person_id: "84577"
       billing: null
       start: null
       end: null
@@ -180,34 +110,6 @@ people:
     - character: "Sherratt"
       performer: "Richard Poe"
       person_id: "93046"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "William Melia"
-      performer: "Richard Riehle"
-      person_id: "93087"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Riot Policeman"
-      performer: "Stanley Tucci"
-      person_id: "100968"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Cyr Copertini"
-      performer: "Suzy Hunt"
-      person_id: "102416"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Richard Pabich"
-      performer: "Wesley Snipes"
-      person_id: "109758"
       billing: null
       start: null
       end: null
@@ -698,44 +600,30 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Action Cameraman | Richard Howard |
-| Bailiff | Jeremy O Caplin |
 | Bailiff; Frediani; Riot Policeman | Jeremy O Caplin |
 | Barbara Taylor | Elise Warner |
 | Barbara Taylor; Carol Ruth Silver; Dr. Solomon | Marcia Jean Kurtz |
-| Carl Henry Carlson | Nicholas Hormann |
 | Carl Henry Carlson; Joseph Freitas; Mourner | Nicholas Hormann |
 | Cop; Edward Erdelatz; Riot Policeman; Sullivan | Stanley Tucci |
 | Coroner Stephens; Dr. Blinder; Harry Britt | Donal Donnelly |
-| Court Clerk | Lisabeth Bartlett |
 | Court Clerk; Denise Apcar; Young Mother | Lisabeth Bartlett |
-| Cyr Copertini | Suzy Hunt |
 | Cyr Copertini; Prospective Juror | Suzy Hunt |
 | Dan White | John Spencer |
 | Douglas Schmidt | Peter Friedman |
-| Dr. Blinder | Donal Donnelly |
 | Dr. Delman; Frank Falzon; Riot Policeman | Jon DeVries |
 | Dr. Jones; Rudy Nothenberg | Earle Hyman |
-| Dr. Levy | Gary Reineke |
 | Dr. Levy; Dr. Lunde; Juror #3/Foreman; Sherratt | Gary Reineke |
-| Dr. Solomon | Marcia Jean Kurtz |
-| Frank Falzon | Jon DeVries |
 | Gwenn Craig; Officer Byrne | Isabell Monk |
 | Jim Denman | Christopher McHale |
 | Joanna Lu | Freda Foh Shen |
 | Lee Dolson; Riot Policeman; William Melia | Richard Riehle |
 | Mary Ann White | Mary McDonnell |
 | Milk's Friend | Adam Redfield |
-| Officer Byrne | Isabell Monk |
-| Prospective Juror | Josh Clark |
 | Prospective Juror; Riot Policeman | Josh Clark |
-| Richard Pabich | Wesley Snipes |
 | Richard Pabich; Sister Boom Boom | Wesley Snipes |
-| Riot Policeman | Stanley Tucci |
-| Rudy Nothenberg | Earle Hyman |
 | Sherratt | Richard Poe |
 | The Court | Nicholas Kepros |
 | Thomas F. Norman | Gerry Bamman |
-| William Melia | Richard Riehle |
 | Young Mother | Carlotta Schoch |
 
 Roles are alphabetical; the source does not preserve billing order.

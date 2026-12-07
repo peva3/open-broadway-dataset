@@ -30,20 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Performer"
-      performer: "Jack Rowe"
-      person_id: "50621"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Lance Larsen"
-      person_id: "64559"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Dean Potter"
       performer: "Gar Campbell"
       person_id: "pbp-garcampbell"
@@ -252,8 +238,6 @@ No pre-Broadway engagement recorded.
 | Doc Trane | Dennis Redfield |
 | Jack Cutter | Jack Rowe |
 | Maston Kantaylis | Michael Stefani |
-| Performer | Jack Rowe |
-| Performer | Lance Larsen |
 | Tom Eren | Lance Larsen |
 
 Roles are alphabetical; the source does not preserve billing order.

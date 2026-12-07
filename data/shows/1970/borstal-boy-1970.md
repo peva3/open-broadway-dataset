@@ -37,20 +37,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Welsh Warder"
-      performer: "Arthur Roberts"
-      person_id: "7263"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Voice of the Judge"
-      performer: "Brendan Fay"
-      person_id: "12737"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Charlie Millwall"
       performer: "Bruce Heighley"
       person_id: "13184"
@@ -58,30 +44,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Cragg"
-      performer: "Dean Santoro"
-      person_id: "22592"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Jock"
-      performer: "Don Billett"
-      person_id: "23911"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Italian Priest"
       performer: "Don Perkins"
       person_id: "24065"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "James"
-      performer: "Drout Miller"
-      person_id: "25847"
       billing: null
       start: null
       end: null
@@ -107,41 +72,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Dale"
-      performer: "James Woods"
-      person_id: "52310"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Prison Governor"
-      performer: "John MacKay"
-      person_id: "58036"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Warder O'Shea"
-      performer: "Joseph Warren"
-      person_id: "60087"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Cook"
-      performer: "Kenneth McMillan"
-      person_id: "63403"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "I.R.A. Man"
-      performer: "Liam Gannon"
-      person_id: "67107"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Mrs. Gildea"
       performer: "Mairin D O'Sullivan"
       person_id: "71708"
@@ -156,23 +86,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Chewlips"
-      performer: "Michael Cahill"
-      person_id: "78516"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Brendan Behan"
       performer: "Niall Toibin"
       person_id: "84520"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Harty"
-      performer: "Norman Allen"
-      person_id: "85353"
       billing: null
       start: null
       end: null
@@ -226,13 +142,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Shaggy"
-      performer: "Terry Lomax"
-      person_id: "103569"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble"
       performer: "Tom Signorelli"
       person_id: "105616"
@@ -241,29 +150,8 @@ people:
       end: null
       note: null
     - character: "Unnamed role"
-      performer: "George Connolly"
-      person_id: "38537"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Dean Santoro"
-      person_id: "22592"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
       performer: "Helena Carroll"
       person_id: "45722"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Amy Burk"
-      person_id: "4343"
       billing: null
       start: null
       end: null
@@ -872,13 +760,9 @@ No pre-Broadway engagement recorded.
 | Brownie; Shaggy | Terry Lomax |
 | Callan; I.R.A. Man; Rivers | Liam Gannon |
 | Charlie Millwall | Bruce Heighley |
-| Chewlips | Michael Cahill |
 | Chewlips; I.R.A. Man | Michael Cahill |
-| Cook | Kenneth McMillan |
 | Cook; Minister; Tubby | Kenneth McMillan |
-| Cragg | Dean Santoro |
 | Cragg; Detective Vereker | Dean Santoro |
-| Dale | James Woods |
 | Dale; Tom Meadows | James Woods |
 | Emigration Official; I.R.A. Man; Library Warder; Voice of the Judge | Brendan Fay |
 | Ensemble | Tom Signorelli |
@@ -889,32 +773,20 @@ No pre-Broadway engagement recorded.
 | Ensemble | Roslyn Dickens |
 | Governor of Borstal; Prison Chaplain | Stephen Scott |
 | Hartigan; Harty | Norman Allen |
-| Harty | Norman Allen |
-| I.R.A. Man | Liam Gannon |
 | I.R.A. Man; Jock; Smith | Don Billett |
 | Italian Priest | Don Perkins |
-| James | Drout Miller |
 | James; Joe | Drout Miller |
-| Jock | Don Billett |
 | Ken Jones | George Connolly |
 | Liverpool landlady | Phyllis Craig |
 | Mr. Holmes; Welsh Warder | Arthur Roberts |
 | Mr. Whitbread | Francis Bethencourt |
 | Mrs. Gildea | Mairin D O'Sullivan |
 | Prison Chaplain | "i" Stephen Scott |
-| Prison Governor | John MacKay |
 | Prison Governor; The Inspector | John MacKay |
-| Shaggy | Terry Lomax |
 | Sheila | Patricia McAneny |
 | The Sergeant; Warder O'Shea | Joseph Warren |
-| Unnamed role | Dean Santoro |
-| Unnamed role | George Connolly |
-| Unnamed role | Amy Burk |
 | Unnamed role | Helena Carroll |
-| Voice of the Judge | Brendan Fay |
-| Warder O'Shea | Joseph Warren |
 | Warder's Wife | Amy Burk |
-| Welsh Warder | Arthur Roberts |
 | Young Behan | Frank Grimes |
 
 Roles are alphabetical; the source does not preserve billing order.

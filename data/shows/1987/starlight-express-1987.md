@@ -52,13 +52,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Greaseball Gang"
-      performer: "Angel Vargas"
-      person_id: "4933"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Flat-Top"
       performer: "Anthony Galde"
       person_id: "6170"
@@ -129,13 +122,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Purse"
-      performer: "Gordon Owens"
-      person_id: "41334"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Rusty"
       performer: "Greg Mowry"
       person_id: "41898"
@@ -167,13 +153,6 @@ people:
     - character: "Buffy"
       performer: "Janice Lorraine Holt"
       person_id: "52992"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Krupp"
-      performer: "Joey McKneely"
-      person_id: "56662"
       billing: null
       start: null
       end: null
@@ -216,13 +195,6 @@ people:
     - character: "Starlight Chorus"
       performer: "Mary Windholtz"
       person_id: "76344"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Starlight Chorus"
-      performer: "Melanie Vaughan"
-      person_id: "78051"
       billing: null
       start: null
       end: null
@@ -290,20 +262,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Greaseball Gang"
-      performer: "Ronald Garza"
-      person_id: "95758"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Rocky II"
-      performer: "Sean Grant"
-      person_id: "99136"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Prince of Wales"
       performer: "Sean McDermott"
       person_id: "99154"
@@ -318,13 +276,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Flat-Top"
-      performer: "Todd Lester"
-      person_id: "105241"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Turnov"
       performer: "William Frey"
       person_id: "110642"
@@ -335,13 +286,6 @@ people:
     - character: "Red Caboose"
       performer: "Barry Bernal"
       person_id: "8510"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Todd Lester"
-      person_id: "105241"
       billing: null
       start: null
       end: null
@@ -1834,12 +1778,9 @@ No pre-Broadway engagement recorded.
 | Electra | Broderick Wilson |
 | Electra | Ken Ard |
 | Espresso | Philip Clayton |
-| Flat-Top | Todd Lester |
 | Flat-Top | Anthony Galde |
 | Flat-Top; Greaseball Gang | Todd Lester |
 | Greaseball | Robert Torti |
-| Greaseball Gang | Angel Vargas |
-| Greaseball Gang | Ronald Garza |
 | Greaseball Gang; Krupp | Joey McKneely |
 | Greaseball Gang; Purse | Gordon Owens |
 | Greaseball Gang; Rocky II | Sean Grant |
@@ -1848,26 +1789,21 @@ No pre-Broadway engagement recorded.
 | Hashamoto | D Michael Heath |
 | Hashamoto | Dwight Toppin |
 | Joule | Nicole Picard |
-| Krupp | Joey McKneely |
 | Pearl | Lola Knox |
 | Pearl | Reva Rice |
 | Poppa | Steve Fowler |
 | Poppa | Danny Strayhorn |
 | Prince of Wales | Ron Morgan |
 | Prince of Wales | Sean McDermott |
-| Purse | Gordon Owens |
 | Red Caboose | Barry Bernal |
 | Red Caboose | Barry K Bernal |
 | Rocky I | Frank Mastrocola |
-| Rocky II | Sean Grant |
 | Rocky III | Michael Demby Cain |
 | Rusty | Greg Mowry |
 | Starlight Chorus | Lon Hoyt |
 | Starlight Chorus | Mary Windholtz |
-| Starlight Chorus | Melanie Vaughan |
 | Starlight Chorus | Paul Binotto |
 | Turnov | William Frey |
-| Unnamed role | Todd Lester |
 | Unnamed role | Bryan Batt |
 | Unnamed role | John Schiappa |
 | Unnamed role | Lola Knox |

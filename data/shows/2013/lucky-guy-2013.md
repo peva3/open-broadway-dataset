@@ -44,20 +44,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Bob Drury"
-      performer: "Danny Mastrogiorgio"
-      person_id: "21191"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Louise Imerman"
-      performer: "Deirdre Lovejoy"
-      person_id: "22801"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Dino Tortoricci"
       performer: "Dustyn Gulledge"
       person_id: "25959"
@@ -110,13 +96,6 @@ people:
     - character: "Michael Daly"
       performer: "Peter Scolari"
       person_id: "89426"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Jerry Nachman"
-      performer: "Richard Masur"
-      person_id: "92964"
       billing: null
       start: null
       end: null
@@ -928,7 +907,6 @@ No pre-Broadway engagement recorded.
 | Alice McAlary | Maura Tierney |
 | Alice McAlary | Paula Jon DeRose |
 | Bob Drury | Thomas Michael Hammond |
-| Bob Drury | Danny Mastrogiorgio |
 | Bob Drury | Joe Forbrich |
 | Bob Drury; John Miller | Danny Mastrogiorgio |
 | Brian O’Regan | Brian Dykstra |
@@ -936,11 +914,9 @@ No pre-Broadway engagement recorded.
 | Dino Tortorici | Dustyn Gulledge |
 | Eddie Hayes | Christopher McDonald |
 | Hap Hairston | Courtney B Vance |
-| Jerry Nachman | Richard Masur |
 | Jerry Nachman/Stanley Joyce | Richard Masur |
 | Jim Dwyer | Michael Gaston |
 | John Cotter | Peter Gerety |
-| Louise Imerman | Deirdre Lovejoy |
 | Louise Imerman/Debby Krenek | Deirdre Lovejoy |
 | Michael Daly | Peter Scolari |
 | Mike McAlary | Tom Hanks |

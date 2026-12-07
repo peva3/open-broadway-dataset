@@ -45,27 +45,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Footman"
-      performer: "Ben George"
-      person_id: "9188"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Another Bystander"
-      performer: "Bill Ullman"
-      person_id: "11309"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Bruce Moore"
-      person_id: "13222"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble"
       performer: "Corinne MelanÃ§on"
       person_id: "19777"
@@ -80,37 +59,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble"
-      performer: "Edwardyne Cowan"
-      person_id: "28413"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Mrs. Pearce"
       performer: "Glynis Bell"
       person_id: "41177"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Zoltan Karpathy"
-      performer: "James Young"
-      person_id: "52320"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Jamie MacKenzie"
-      person_id: "52355"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Lord Boxington"
-      performer: "Jeffrey Wilkins"
-      person_id: "54369"
       billing: null
       start: null
       end: null
@@ -143,34 +94,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble"
-      performer: "Lisa Merrill McCord"
-      person_id: "68031"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Servant"
-      performer: "Marilyn Kay Huelsman"
-      person_id: "73850"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Marnee Hollis"
-      person_id: "74907"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Servant"
-      performer: "Meg Tolin"
-      person_id: "77949"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Eliza Doolittle"
       performer: "Melissa Errico"
       person_id: "78097"
@@ -178,30 +101,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble"
-      performer: "Michael Gerhart"
-      person_id: "78692"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Jamie"
-      performer: "Michael J Farina"
-      person_id: "78789"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Performer"
       performer: "Newton Cole"
       person_id: "84499"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Patti Karr"
-      person_id: "87352"
       billing: null
       start: null
       end: null
@@ -234,20 +136,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Policeman"
-      performer: "Ron Schwinn"
-      person_id: "95685"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Sue Delano"
-      person_id: "101916"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble/Other Roles"
       performer: "Tom Kosis"
       person_id: "105474"
@@ -265,13 +153,6 @@ people:
     - character: "Unnamed role"
       performer: "Michael Moriarty"
       person_id: "79002"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Paxton Whitehead"
-      person_id: "88339"
       billing: null
       start: null
       end: null
@@ -1018,30 +899,21 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Alfred P. Doolittle | Julian Holloway |
-| Another Bystander | Bill Ullman |
 | Another Bystander; Ensemble; George | Bill Ullman |
 | Butler; Ensemble; Lord Boxington; The "Loverly" Quartet | Jeffrey Wilkins |
 | Bystander; Ensemble; Harry; Zoltan Karpathy | James Young |
 | Charles; Ensemble; Servant; The "Loverly" Quartet | Michael Gerhart |
 | Colonel Pickering | Paxton Whitehead |
 | Eliza Doolittle | Melissa Errico |
-| Ensemble | Sue Delano |
 | Ensemble | Tom Kosis |
-| Ensemble | Bruce Moore |
 | Ensemble | Corinne MelanÃ§on |
 | Ensemble | Alexander deJong |
-| Ensemble | Edwardyne Cowan |
 | Ensemble | John Vincent Leggio |
 | Ensemble | Laurie Crochet |
-| Ensemble | Lisa Merrill McCord |
-| Ensemble | Michael Gerhart |
-| Ensemble | Patti Karr |
 | Ensemble | Rebecca Downing |
 | Ensemble/Other Roles | Tom Kosis |
 | Ensemble/Other Roles | Alexander de+Jong |
-| Ensemble/Other Roles | Jamie MacKenzie |
 | Ensemble/Other Roles | Laurie Crochet |
-| Ensemble/Other Roles | Marnee Hollis |
 | Ensemble/Other Roles | Rebecca Downing |
 | Ensemble; Flower Girl; Servant | Corinne Melançon |
 | Ensemble; Footman | Ben George |
@@ -1056,23 +928,15 @@ No pre-Broadway engagement recorded.
 | Ensemble; Servant | Marilyn Kay Huelsman |
 | Ensemble; Servant | Meg Tolin |
 | Ensemble; The "Loverly" Quartet | Jamie MacKenzie |
-| Footman | Ben George |
 | Freddy Eynsford-Hill | Robert Sella |
 | Henry Higgins | Richard Chamberlain |
-| Jamie | Michael J Farina |
-| Lord Boxington | Jeffrey Wilkins |
 | Mrs. Higgins | Dolores Sutton |
 | Mrs. Pearce | Glynis Bell |
 | Performer | Wendy Oliver |
 | Performer | John Scott |
 | Performer | Newton Cole |
-| Policeman | Ron Schwinn |
-| Servant | Marilyn Kay Huelsman |
-| Servant | Meg Tolin |
 | Unnamed role | Michael Moriarty |
-| Unnamed role | Paxton Whitehead |
 | Unnamed role | Peter Schmitz |
-| Zoltan Karpathy | James Young |
 
 Roles are alphabetical; the source does not preserve billing order.
 

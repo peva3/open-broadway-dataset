@@ -31,50 +31,8 @@ venues:
 people:
   cast:
     - character: "Performer"
-      performer: "Annie Parisse"
-      person_id: "6075"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Brendan Griffin"
-      person_id: "12740"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Christina Kirk"
-      person_id: "17865"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
       performer: "Crystal A Dickinson"
       person_id: "20069"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Damon Gupton"
-      person_id: "20589"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Frank Wood"
-      person_id: "36102"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Jeremy Shamos"
-      person_id: "54754"
       billing: null
       start: null
       end: null
@@ -732,13 +690,7 @@ No pre-Broadway engagement recorded.
 | Francine/Lena | Crystal Dickinson |
 | Jim/Tom/Kenneth | Brendan Griffin |
 | Karl/Steve | Jeremy Shamos |
-| Performer | Brendan Griffin |
-| Performer | Christina Kirk |
 | Performer | Crystal A Dickinson |
-| Performer | Damon Gupton |
-| Performer | Frank Wood |
-| Performer | Jeremy Shamos |
-| Performer | Annie Parisse |
 | Russ/Dan | Frank Wood |
 | Unnamed role | Sarah Goldberg |
 

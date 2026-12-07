@@ -44,13 +44,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Chaplain"
-      performer: "Bjorn Koefoed"
-      person_id: "11676"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "General Von Hoeffer"
       performer: "Carlos Zizold"
       person_id: "14543"
@@ -378,7 +371,6 @@ No pre-Broadway engagement recorded.
 | A Girl | Lee Burgess |
 | Another Corporal | Harry Selby |
 | Attendant | George Bollmer |
-| Chaplain | Bjorn Koefoed |
 | Doctor Levy | Maurice Cass |
 | Felder | Richard Freeman |
 | General Von Hoeffer | Carlos Zizold |

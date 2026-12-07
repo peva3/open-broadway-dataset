@@ -30,27 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Performer"
-      performer: "Al Freeman Jr."
-      person_id: "1579"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Morgan Freeman"
-      person_id: "81792"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Paula Kelly"
-      person_id: "88143"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Stanley Pollack"
       performer: "Al Freeman Jr."
       person_id: "1579"
@@ -237,9 +216,6 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Kgaravu | Morgan Freeman |
-| Performer | Al Freeman Jr. |
-| Performer | Morgan Freeman |
-| Performer | Paula Kelly |
 | Stanley Pollack | Al Freeman Jr. |
 | Via Hillman | Paula Kelly |
 

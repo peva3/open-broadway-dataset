@@ -37,20 +37,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Arles Struvie"
-      performer: "Jaston Williams"
-      person_id: "53219"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Bertha Bumiller"
-      performer: "Joe Sears"
-      person_id: "56505"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Joe Bob Lipsey"
       performer: "Tim Mateer"
       person_id: "104968"
@@ -376,9 +362,7 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| Arles Struvie | Jaston Williams |
 | Arles Struvie; Charlene Bumiller; Didi Snavely; Dixie Deberry; Farley Burkhalter; Garland Poteet; Helen Bedd; Jody Bumiller; Petey Fisk; Stanley Bumiller; Vera Carp | Jaston Williams |
-| Bertha Bumiller | Joe Sears |
 | Bertha Bumiller; Elmer Watkins; Ike Thompson; Inita Goodwin; Joe Bob Lipsey; Leonard Childers; Pearl Burras; Phoebe Burkhalter; R. R. Snavely; Sheriff Givens; Thurston Wheelis | Joe Sears |
 | Dixie Deberry | Greg Currie |
 | Joe Bob Lipsey | Tim Mateer |

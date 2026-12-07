@@ -72,13 +72,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Prologue"
-      performer: "James La Curto"
-      person_id: "51775"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Clerk of Court"
       performer: "Jerome Wise"
       person_id: "54863"
@@ -107,13 +100,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Judge Robinson"
-      performer: "Robert W Smiley"
-      person_id: "94949"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Jack Wilson"
       performer: "Rupert La Belle"
       person_id: "96886"
@@ -131,13 +117,6 @@ people:
     - character: "Gerald Saunders"
       performer: "Stanley Ruhland"
       person_id: "100947"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Prologue"
-      performer: "Thaddeus Gray"
-      person_id: "103636"
       billing: null
       start: null
       end: null
@@ -303,14 +282,11 @@ No pre-Broadway engagement recorded.
 | Gerald Saunders | Stanley Ruhland |
 | Hiram Mathews | Harry Davis |
 | Jack Wilson | Rupert La Belle |
-| Judge Robinson | Robert W Smiley |
 | Judge Robinson; Prologue | Robert W Smiley |
 | Judge Thornton; Prologue | Thaddeus Gray |
 | Louise Thornton | Martina Martin |
 | Mrs. Thompson | Donna Pasedeloup |
 | Police Officer | Delmar Nightingale |
-| Prologue | Thaddeus Gray |
-| Prologue | James La Curto |
 | Rufus Jones | Doe Doe Green |
 
 Roles are alphabetical; the source does not preserve billing order.

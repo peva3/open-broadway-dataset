@@ -38,93 +38,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble"
-      performer: "Adriana Braganza"
-      person_id: "1182"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Ali Ewoldt"
-      person_id: "3105"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Amaya Braganza"
-      person_id: "4217"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Andrew Cheng"
-      person_id: "4675"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Ann Sanders"
-      person_id: "5409"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Tuptim"
       performer: "Ashley Park"
       person_id: "7486"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Atsuhisa Shinomiya"
-      person_id: "7547"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Autumn Ogawa"
-      person_id: "7816"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Bennyroyce Royon"
-      person_id: "9504"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Brian Rivera"
-      person_id: "12937"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Christie Kim"
-      person_id: "17850"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Christopher Vo"
-      person_id: "18168"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Cole Horibe"
-      person_id: "19270"
       billing: null
       start: null
       end: null
@@ -136,37 +52,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble"
-      performer: "Diane Phelan"
-      person_id: "23405"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Sir Edward Ramsey"
       performer: "Edward Baker Duly"
       person_id: "27680"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Ethan Halford Holder"
-      person_id: "31913"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Hsin Ping Chang"
-      person_id: "47587"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Ian Saraceni"
-      person_id: "47957"
       billing: null
       start: null
       end: null
@@ -178,13 +66,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble"
-      performer: "James Ignacio"
-      person_id: "51681"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Prince Chulalongkorn"
       performer: "Jon Viktor Corpuz"
       person_id: "59071"
@@ -192,23 +73,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble"
-      performer: "Kei Tsuruharatani"
-      person_id: "62947"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Anna Leonowens"
       performer: "Kelli O'Hara"
       person_id: "63060"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Kelvin Moon Loh"
-      person_id: "63125"
       billing: null
       start: null
       end: null
@@ -221,71 +88,8 @@ people:
       end: null
       note: null
     - character: "Ensemble"
-      performer: "Kristen Faith Oei"
-      person_id: "64133"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "LaMae Caparas"
-      person_id: "64470"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Lainie Sakakura"
-      person_id: "64516"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Lynn Masako Cheng"
-      person_id: "70455"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Phra Alack"
-      performer: "Marc Oka"
-      person_id: "72035"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "MaryAnn Hu"
-      person_id: "76367"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Michiko Takemasa"
-      person_id: "79463"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
       performer: "Misa Iwama"
       person_id: "80461"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Olivia Chun"
-      person_id: "86012"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Paul HeeSang Miller"
-      person_id: "87683"
       billing: null
       start: null
       end: null
@@ -293,20 +97,6 @@ people:
     - character: "Kralahome"
       performer: "Paul Nakauchi"
       person_id: "87867"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Rocco Wu"
-      person_id: "95229"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Rommel Pierre O'Choa"
-      person_id: "95587"
       billing: null
       start: null
       end: null
@@ -333,34 +123,6 @@ people:
       end: null
       note: null
     - character: "Ensemble"
-      performer: "Sumie Maeda"
-      person_id: "101981"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Timothy Yang"
-      person_id: "105116"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "William Poon"
-      person_id: "111326"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "XiaoChuan Xie"
-      person_id: "112192"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
       performer: "Yuki Ozeki"
       person_id: "112338"
       billing: null
@@ -377,13 +139,6 @@ people:
     - character: "Unnamed role"
       performer: "Analisa Leaming"
       person_id: "4477"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "King of Siam"
-      performer: "Ken Watanabe"
-      person_id: "63246"
       billing: null
       start: null
       end: null
@@ -431,13 +186,6 @@ people:
       end: null
       note: null
     - character: "Phra Alack; Propman (\"The Small House of Uncle Thomas\" Ballet)"
-      performer: "Marc Oka"
-      person_id: "72035"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
       performer: "Marc Oka"
       person_id: "72035"
       billing: null
@@ -2427,56 +2175,21 @@ No pre-Broadway engagement recorded.
 | Dog ("The Small House of Uncle Thomas" Ballet); Ensemble | Bennyroyce Royon |
 | Eliza ("The Small House of Uncle Thomas" Ballet); Ensemble | XiaoChuan Xie |
 | Ensemble | Stephanie Jae Park |
-| Ensemble | Sumie Maeda |
-| Ensemble | Timothy Yang |
-| Ensemble | William Poon |
-| Ensemble | XiaoChuan Xie |
 | Ensemble | Yuki Ozeki |
-| Ensemble | Adriana Braganza |
-| Ensemble | Brian Rivera |
-| Ensemble | Christie Kim |
-| Ensemble | Christopher Vo |
-| Ensemble | Cole Horibe |
-| Ensemble | Diane Phelan |
-| Ensemble | Ali Ewoldt |
-| Ensemble | Ethan Halford Holder |
-| Ensemble | Amaya Braganza |
-| Ensemble | Andrew Cheng |
-| Ensemble | Hsin Ping Chang |
-| Ensemble | Ian Saraceni |
 | Ensemble | Aaron J Albano |
-| Ensemble | James Ignacio |
-| Ensemble | Ann Sanders |
-| Ensemble | Kei Tsuruharatani |
-| Ensemble | Kelvin Moon Loh |
-| Ensemble | Kristen Faith Oei |
-| Ensemble | LaMae Caparas |
-| Ensemble | Lainie Sakakura |
-| Ensemble | Lynn Masako Cheng |
-| Ensemble | Atsuhisa Shinomiya |
-| Ensemble | MaryAnn Hu |
-| Ensemble | Autumn Ogawa |
-| Ensemble | Michiko Takemasa |
 | Ensemble | Misa Iwama |
-| Ensemble | Olivia Chun |
-| Ensemble | Paul HeeSang Miller |
-| Ensemble | Bennyroyce Royon |
-| Ensemble | Rocco Wu |
-| Ensemble | Rommel Pierre O'Choa |
 | Ensemble | Sam Poon |
 | Fan Dancer; Dog ("The Small House of Uncle Thomas" Ballet); Ensemble | Autumn Ogawa |
 | Fan Dancer; Royal Child | Ethan Halford Holder |
 | Guard ("The Small House of Uncle Thomas" Ballet); Ensemble | Andrew Cheng |
 | Guard ("The Small House of Uncle Thomas" Ballet); Ensemble | Atsuhisa Shinomiya |
 | Guard ("The Small House of Uncle Thomas" Ballet); Ensemble | Rommel Pierre O'Choa |
-| King of Siam | Ken Watanabe |
 | Kralahome | Paul Nakauchi |
 | Lady Thiang | Ruthie Ann Miles |
 | Little Eva ("The Small House of Uncle Thomas" Ballet); Ensemble | Michiko Takemasa |
 | Louis | Jake Lucas |
 | Louis Leonowens | Jake Lucas |
 | Lun Tha | Conrad Ricamora |
-| Phra Alack | Marc Oka |
 | Phra Alack; Propman ("The Small House of Uncle Thomas" Ballet) | Marc Oka |
 | Prince Chulalongkorn | Jon Viktor Corpuz |
 | Princess Ying Yaowalak; Royal Child | Christie Kim |
@@ -2509,7 +2222,6 @@ No pre-Broadway engagement recorded.
 | Unnamed role | Analisa Leaming |
 | Unnamed role | Hoon Lee |
 | Unnamed role | Jose Llana |
-| Unnamed role | Marc Oka |
 | Unnamed role | Marin Mazzie |
 | Unnamed role | Rocco Sisto |
 | Unnamed role | Daniel Dae Kim |

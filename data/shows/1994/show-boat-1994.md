@@ -45,13 +45,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Dealer"
-      performer: "Bob Walton"
-      person_id: "12175"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "\"Band on The Cotton Blossom\" - Flute"
       performer: "Brian Miller"
       person_id: "12914"
@@ -109,13 +102,6 @@ people:
       end: null
       note: null
     - character: "The Show Boat Ensemble"
-      performer: "David Earl Hart"
-      person_id: "21691"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "The Show Boat Ensemble"
       performer: "Debbie de Coudreaux"
       person_id: "22646"
       billing: null
@@ -125,13 +111,6 @@ people:
     - character: "Performer"
       performer: "Dennis Daniels"
       person_id: "23023"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "\"Band on The Cotton Blossom\" - Cymbals"
-      performer: "Derin Altay"
-      person_id: "23143"
       billing: null
       start: null
       end: null
@@ -181,13 +160,6 @@ people:
     - character: "Children"
       performer: "Imani Parks"
       person_id: "48174"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Vallon"
-      performer: "Jack Dabdoub"
-      person_id: "50175"
       billing: null
       start: null
       end: null
@@ -263,13 +235,6 @@ people:
       end: null
       note: null
     - character: "The Show Boat Ensemble"
-      performer: "Karen Curlee"
-      person_id: "61770"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "The Show Boat Ensemble"
       performer: "Karen Lifshey"
       person_id: "61805"
       billing: null
@@ -311,13 +276,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Children"
-      performer: "Larissa Auble"
-      person_id: "64622"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "The Show Boat Ensemble"
       performer: "Laurie Walton"
       person_id: "65206"
@@ -353,13 +311,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "The Show Boat Ensemble"
-      performer: "Lorraine Foreman"
-      person_id: "68726"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Performer"
       performer: "Louise St Cyr"
       person_id: "69627"
@@ -367,23 +318,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Lottie"
-      performer: "Louise Marie Mennier"
-      person_id: "69670"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Gaylord Ravenal"
       performer: "Mark Jacoby"
       person_id: "74675"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "\"Band on The Cotton Blossom\" - Bass Drum"
-      performer: "Michael Scott"
-      person_id: "79152"
       billing: null
       start: null
       end: null
@@ -398,13 +335,6 @@ people:
     - character: "The Show Boat Ensemble"
       performer: "Michel La Flèche"
       person_id: "79351"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Jim"
-      performer: "Mike O'Carroll"
-      person_id: "79627"
       billing: null
       start: null
       end: null
@@ -486,13 +416,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Mother Superior"
-      performer: "Sheila Smith"
-      person_id: "99652"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "The Show Boat Ensemble"
       performer: "Steve Girardi"
       person_id: "101518"
@@ -552,13 +475,6 @@ people:
     - character: "Unnamed role"
       performer: "Marilyn McCoo"
       person_id: "pbp-marilynmccoo"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "John McMartin"
-      person_id: "58130"
       billing: null
       start: null
       end: null
@@ -2856,11 +2772,9 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| "Band on The Cotton Blossom" - Bass Drum | Michael Scott |
 | "Band on The Cotton Blossom" - Bass Drum; Charlie; Radio Announcer; The Show Boat Ensemble | Michael Scott |
 | "Band on The Cotton Blossom" - Clarinet | Paul Gallo |
 | "Band on The Cotton Blossom" - Clarinet | "ii" Paul Gallo |
-| "Band on The Cotton Blossom" - Cymbals | Derin Altay |
 | "Band on The Cotton Blossom" - Cymbals; The Show Boat Ensemble | Derin Altay |
 | "Band on The Cotton Blossom" - Flute | Brian Miller |
 | "Band on The Cotton Blossom" - Glockenspiel; Dealer; Jake; The Show Boat Ensemble | Bob Walton |
@@ -2872,9 +2786,7 @@ No pre-Broadway engagement recorded.
 | Children | Imani Parks |
 | Children | Joran Corneal |
 | Children | Kimberly Jean Brown |
-| Children | Larissa Auble |
 | Children; Young Kim | Larissa Auble |
-| Dealer | Bob Walton |
 | Dottie; The Show Boat Ensemble | Karen Curlee |
 | Drunk; Pete; The Show Boat Ensemble | David Bryant |
 | Ellie | Dorothy Stanley |
@@ -2883,16 +2795,13 @@ No pre-Broadway engagement recorded.
 | Frank | Joel Blum |
 | Gaylord Ravenal | Mark Jacoby |
 | Jeb; The Show Boat Ensemble | David Earl Hart |
-| Jim | Mike O'Carroll |
 | Joe | André Solomon Glover |
 | Joe | Michel Bell |
 | Julie | Lonette McKee |
 | Kim | Tammy Amerson |
 | Landlady; The Show Boat Ensemble | Lorraine Foreman |
-| Lottie | Louise Marie Mennier |
 | Lottie; The Show Boat Ensemble | Louise Marie Mennier |
 | Magnolia | Rebecca Luker |
-| Mother Superior | Sheila Smith |
 | Mother Superior; Old Lady on the Levee | Sheila Smith |
 | Parthy Ann Hawks | Elaine Stritch |
 | Performer | Tari Kelly |
@@ -2913,7 +2822,6 @@ No pre-Broadway engagement recorded.
 | The Show Boat Ensemble | Cheryl Warfield |
 | The Show Boat Ensemble | Darlene B Young |
 | The Show Boat Ensemble | Dathan B Williams |
-| The Show Boat Ensemble | David Earl Hart |
 | The Show Boat Ensemble | Debbie de Coudreaux |
 | The Show Boat Ensemble | Gay Willis |
 | The Show Boat Ensemble | Hal Beasley |
@@ -2924,7 +2832,6 @@ No pre-Broadway engagement recorded.
 | The Show Boat Ensemble | Jimmy Rivers |
 | The Show Boat Ensemble | Jose Garcia |
 | The Show Boat Ensemble | Joseph Cassidy |
-| The Show Boat Ensemble | Karen Curlee |
 | The Show Boat Ensemble | Karen Lifshey |
 | The Show Boat Ensemble | Kevin Bagby |
 | The Show Boat Ensemble | Kim Lindsay |
@@ -2933,7 +2840,6 @@ No pre-Broadway engagement recorded.
 | The Show Boat Ensemble | Linda Hardwick |
 | The Show Boat Ensemble | Lonel Woods |
 | The Show Boat Ensemble | Lorna Hampson |
-| The Show Boat Ensemble | Lorraine Foreman |
 | The Show Boat Ensemble | Michel La Flèche |
 | The Show Boat Ensemble | Pamela Harley |
 | The Show Boat Ensemble | Panchali Null |
@@ -2947,13 +2853,11 @@ No pre-Broadway engagement recorded.
 | Unnamed role | Hugh Panaro |
 | Unnamed role | André Solomon Glover |
 | Unnamed role | John Cullum |
-| Unnamed role | John McMartin |
 | Unnamed role | Meg Tolin |
 | Unnamed role | Sarah Pfisterer |
 | Unnamed role | Clare Leach |
 | Unnamed role | Fred Love |
 | Unnamed role | Marilyn McCoo |
-| Vallon | Jack Dabdoub |
 | Windy | Ralph Williams |
 
 Roles are alphabetical; the source does not preserve billing order.

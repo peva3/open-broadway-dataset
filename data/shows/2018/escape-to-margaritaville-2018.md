@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Ensemble"
-      performer: "Albert Guerzon"
-      person_id: "2094"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Rachel"
       performer: "Alison Luff"
       person_id: "3599"
@@ -44,23 +37,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ted"
-      performer: "Andre Ward"
-      person_id: "4559"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble"
       performer: "Angela Grovey"
       person_id: "4956"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Brett Thiele"
-      person_id: "12785"
       billing: null
       start: null
       end: null
@@ -93,23 +72,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble"
-      performer: "Julius Anthony Rubio"
-      person_id: "61325"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Assistant Dance Captain"
       performer: "Justin Keats"
       person_id: "61574"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Justin Mortelliti"
-      person_id: "61587"
       billing: null
       start: null
       end: null
@@ -138,13 +103,6 @@ people:
     - character: "Ensemble"
       performer: "Matt Allen"
       person_id: "76544"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Goon #1"
-      performer: "Mike Millan"
-      person_id: "79618"
       billing: null
       start: null
       end: null
@@ -180,13 +138,6 @@ people:
     - character: "Ensemble"
       performer: "Samantha Farrow"
       person_id: "98248"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Sara Andreas"
-      person_id: "98600"
       billing: null
       start: null
       end: null
@@ -1095,19 +1046,13 @@ No pre-Broadway engagement recorded.
 | Dance Captain | Marjorie Failoni |
 | Ensemble | Steven Good |
 | Ensemble | Tessa Alves |
-| Ensemble | Brett Thiele |
-| Ensemble | Albert Guerzon |
 | Ensemble | Angela Grovey |
 | Ensemble | Jennifer Rias |
-| Ensemble | Julius Anthony Rubio |
-| Ensemble | Justin Mortelliti |
 | Ensemble | Keely Hutton |
 | Ensemble | Matt Allen |
 | Ensemble | Ryann Redmond |
 | Ensemble | Samantha Farrow |
-| Ensemble | Sara Andreas |
 | Female Tourist; Ensemble | Sara Andreas |
-| Goon #1 | Mike Millan |
 | Goon #1; Jesús; Ensemble | Mike Millan |
 | Goon #2; Cloud; Ensemble | Justin Mortelliti |
 | J.D. | Don Sparks |
@@ -1117,7 +1062,6 @@ No pre-Broadway engagement recorded.
 | Performer | Nick Sanchez |
 | Rachel | Alison Luff |
 | Tammy | Lisa Howard |
-| Ted | Andre Ward |
 | Tully | Paul Alexander Nolan |
 
 Roles are alphabetical; the source does not preserve billing order.

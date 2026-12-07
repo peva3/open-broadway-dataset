@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Brenda"
-      performer: "Anne Torsiglieri"
-      person_id: "5934"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Mrs. Lyons"
       performer: "Barbara Walsh"
       person_id: "8411"
@@ -54,20 +47,6 @@ people:
     - character: "Ensemble"
       performer: "Douglas Weston"
       person_id: "25764"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Ivar Brogger"
-      person_id: "49145"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Sammy"
-      performer: "James Clow"
-      person_id: "51338"
       billing: null
       start: null
       end: null
@@ -107,27 +86,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble"
-      performer: "Regina O'Malley"
-      person_id: "92001"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Teacher"
-      performer: "Robin Haynes"
-      person_id: "95135"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Perkins"
-      performer: "Sam Samuelson"
-      person_id: "98190"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Mrs. Johnstone"
       performer: "Stephanie Lawrence"
       person_id: "101153"
@@ -152,13 +110,6 @@ people:
     - character: "Unnamed role"
       performer: "Helen Reddy"
       person_id: "pbp-helenreddy"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Regina O'Malley"
-      person_id: "92001"
       billing: null
       start: null
       end: null
@@ -1526,16 +1477,13 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| Brenda | Anne Torsiglieri |
 | Brenda; Ensemble | Anne Torsiglieri |
 | Donna Marie; Ensemble; Miss Jones | Regina O'Malley |
 | Eddie | Mark Michael Hutchinson |
 | Ensemble | Douglas Weston |
-| Ensemble | Ivar Brogger |
 | Ensemble | John Schiappa |
 | Ensemble | Kerry Butler |
 | Ensemble | Philip Lehl |
-| Ensemble | Regina O'Malley |
 | Ensemble; Mr. Lyons | Ivar Brogger |
 | Ensemble; Perkins | Sam Samuelson |
 | Ensemble; Policeman; Teacher | Robin Haynes |
@@ -1545,12 +1493,8 @@ No pre-Broadway engagement recorded.
 | Mrs. Johnstone | Stephanie Lawrence |
 | Mrs. Lyons | Barbara Walsh |
 | Narrator | Warwick Evans |
-| Perkins | Sam Samuelson |
-| Sammy | James Clow |
-| Teacher | Robin Haynes |
 | Unnamed role | David Cassidy |
 | Unnamed role | Philip Lehl |
-| Unnamed role | Regina O'Malley |
 | Unnamed role | Ric Ryder |
 | Unnamed role | Richard Cox |
 | Unnamed role | Shauna Hicks |

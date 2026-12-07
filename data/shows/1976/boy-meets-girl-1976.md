@@ -100,13 +100,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Green"
-      performer: "Joe Grifasi"
-      person_id: "56336"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Robert Law"
       performer: "Lenny Baker"
       person_id: "65976"
@@ -462,7 +455,6 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Cutter | Arthur Miller |
 | Cutter | "ii" Arthur Miller |
-| Green | Joe Grifasi |
 | Green; Premiere Announcer | Joe Grifasi |
 | Hospital Nurse | Louise Stubbs |
 | J. Carlyle Benson | Charles Kimbrough |

@@ -31,13 +31,6 @@ venues:
 people:
   cast:
     - character: "Performer"
-      performer: "Anna Madeley"
-      person_id: "5617"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
       performer: "Caroline Olsson"
       person_id: "14945"
       billing: null
@@ -54,13 +47,6 @@ people:
     - character: "Elyot"
       performer: "Paul Gross"
       person_id: "87654"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Simon Paisley Day"
-      person_id: "100300"
       billing: null
       start: null
       end: null
@@ -478,9 +464,7 @@ No pre-Broadway engagement recorded.
 | Amanda | Kim Cattrall |
 | Elyot | Paul Gross |
 | Louise | Caroline Lena Olsson |
-| Performer | Simon Paisley Day |
 | Performer | Caroline Olsson |
-| Performer | Anna Madeley |
 | Sybil | Anna Madeley |
 | Victor | Simon Paisley Day |
 

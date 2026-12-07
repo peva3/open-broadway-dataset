@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Performer"
-      performer: "Yves Montand"
-      person_id: "112367"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Himself"
       performer: "Yves Montand"
       person_id: "112367"
@@ -219,7 +212,6 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Himself | Yves Montand |
-| Performer | Yves Montand |
 
 Roles are alphabetical; the source does not preserve billing order.
 

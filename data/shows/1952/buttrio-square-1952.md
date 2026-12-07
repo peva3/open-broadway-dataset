@@ -59,13 +59,6 @@ people:
       end: null
       note: null
     - character: "Dancer"
-      performer: "Ann Needham"
-      person_id: "5373"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dancer"
       performer: "Ann Olchoff"
       person_id: "5379"
       billing: null
@@ -128,13 +121,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Private Webster"
-      performer: "Donald Driver"
-      person_id: "24226"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Baron D'Alessandro"
       performer: "Ernest Sarracino"
       person_id: "31575"
@@ -170,23 +156,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Private Whitfield"
-      performer: "George Reeder"
-      person_id: "39301"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Dancer"
       performer: "Greg O'Brien"
       person_id: "41900"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Singer"
-      performer: "Henry Hamilton"
-      person_id: "46168"
       billing: null
       start: null
       end: null
@@ -212,13 +184,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Singer"
-      performer: "James MacCracken"
-      person_id: "51847"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Private Poole"
       performer: "James Tarbutton"
       person_id: "52212"
@@ -236,13 +201,6 @@ people:
     - character: "Emelia"
       performer: "Jane Harven"
       person_id: "52605"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dancer"
-      performer: "Joan Morton"
-      person_id: "55989"
       billing: null
       start: null
       end: null
@@ -296,13 +254,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Singer"
-      performer: "Lionel Ames"
-      person_id: "67894"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Marisa D'Alessandro"
       performer: "Lois Hunt"
       person_id: "68337"
@@ -320,13 +271,6 @@ people:
     - character: "Dancer"
       performer: "Marcella Dodge"
       person_id: "72109"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Francesca"
-      performer: "Marie Gibson"
-      person_id: "73478"
       billing: null
       start: null
       end: null
@@ -355,13 +299,6 @@ people:
     - character: "Cassio"
       performer: "Orville Sherman"
       person_id: "86188"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Singer"
-      performer: "Rina Falcone"
-      person_id: "93418"
       billing: null
       start: null
       end: null
@@ -401,23 +338,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Singer"
-      performer: "Ted Thurston"
-      person_id: "103295"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Dancer"
       performer: "Vera Lee"
       person_id: "106882"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Padre"
-      performer: "Vincent Barbi"
-      person_id: "107391"
       billing: null
       start: null
       end: null
@@ -779,9 +702,7 @@ No pre-Broadway engagement recorded.
 | Dancer | Alvin Bean |
 | Dancer | Greg O'Brien |
 | Dancer | James Capp |
-| Dancer | Ann Needham |
 | Dancer | Ann Olchoff |
-| Dancer | Joan Morton |
 | Dancer | Lewis Schaw |
 | Dancer | Loren Hightower |
 | Dancer | Marcella Dodge |
@@ -793,40 +714,31 @@ No pre-Broadway engagement recorded.
 | Dancer; Private Whitfield | George Reeder |
 | Dominic; Singer | Lionel Ames |
 | Emelia | Jane Harven |
-| Francesca | Marie Gibson |
 | Francesca; Singer | Marie Gibson |
 | Joan Wellington | Marti Stevens |
 | Marisa D'Alessandro | Lois Hunt |
 | Michelino | David Kurlan |
 | Norina | Charlotte Jones |
-| Padre | Vincent Barbi |
 | Padre; Singer | Vincent Barbi |
 | Pappa Mario | Billy Gilbert |
 | Pietro; Singer | Ted Thurston |
 | Private Burns | "i" Joe Mantell |
 | Private Burns | Joe Mantell |
 | Private Poole | James Tarbutton |
-| Private Webster | Donald Driver |
-| Private Whitfield | George Reeder |
 | Rocco | Ferdinand Hilt |
 | Sergeant McKenzie | Walter Black |
-| Singer | Ted Thurston |
 | Singer | Gene Holman |
-| Singer | Henry Hamilton |
 | Singer | Henry Lawrence |
 | Singer | Iona Noble |
-| Singer | James MacCracken |
 | Singer | Ann DeBella |
 | Singer | Jan Scott |
 | Singer | Joanne Spiller |
 | Singer | John Michael King |
 | Singer | Joseph Tocci |
 | Singer | Joyce Carol |
-| Singer | Lionel Ames |
 | Singer | Michael King |
 | Singer | Noella Pelloquin |
 | Singer | Beatrice Ruth |
-| Singer | Rina Falcone |
 | Singer | Robert Gilson |
 | Singer | Sara Bettis |
 | Singer; Vittorio | James MacCracken |

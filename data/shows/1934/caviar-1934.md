@@ -72,23 +72,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Lenotcha"
-      performer: "Drina Hill"
-      person_id: "25843"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Pavel"
       performer: "Dudley Clements"
       person_id: "25877"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Ed Loud"
-      person_id: "26594"
       billing: null
       start: null
       end: null
@@ -114,30 +100,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "An American Sailor"
-      performer: "Gene Ashley"
-      person_id: "37894"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Messenger"
-      performer: "George Gordon"
-      person_id: "38795"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Dimitri"
       performer: "George Houston"
       person_id: "38906"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "George Hunter"
-      person_id: "38918"
       billing: null
       start: null
       end: null
@@ -170,27 +135,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Carabinieri"
-      performer: "Joseph Olney"
-      person_id: "59894"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Kai Hansen"
-      person_id: "61691"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Facialist"
-      performer: "Mary Mascher"
-      person_id: "76068"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble"
       performer: "Maxine Carter"
       person_id: "77473"
@@ -198,23 +142,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "A Manicurist"
-      performer: "Mitzi Garner"
-      person_id: "81228"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Elena"
       performer: "Nanette Guilford"
       person_id: "83639"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Nonie Dale"
-      person_id: "85160"
       billing: null
       start: null
       end: null
@@ -254,23 +184,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "An English Sailor"
-      performer: "Tully Millet"
-      person_id: "106312"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Jeannine"
       performer: "Violet Carlson"
       person_id: "107632"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Count Chipolita"
-      performer: "Walter Armin"
-      person_id: "108917"
       billing: null
       start: null
       end: null
@@ -561,45 +477,33 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | A French Sailor; Another Facialist; Ensemble | George Hunter |
 | A Hairdresser; Ensemble | Nonie Dale |
-| A Manicurist | Mitzi Garner |
 | A Manicurist; Ensemble | Mitzi Garner |
 | A Masseuse; An American Sailor; Ensemble | Gene Ashley |
 | A Pedicure; Ensemble | Kai Hansen |
 | A Reporter | Frank Coletti |
 | A Turkish Detective; Ensemble | Ed Loud |
-| An American Sailor | Gene Ashley |
-| An English Sailor | Tully Millet |
 | An English Sailor; Another Masseuse; Ensemble | Tully Millet |
 | Another Manicurist | Amalie Ideal |
-| Carabinieri | Joseph Olney |
 | Carabinieri; Ensemble | Joseph Olney |
 | Carol | Franklyn Fox |
-| Count Chipolita | Walter Armin |
 | Count Chipolita; Organ Grinder | Walter Armin |
 | Dimitri | George Houston |
 | Elena | Nanette Guilford |
 | Ensemble | Betty Lyon |
-| Ensemble | Ed Loud |
 | Ensemble | Edward Murray |
-| Ensemble | George Hunter |
 | Ensemble | Amelie Ideal |
-| Ensemble | Kai Hansen |
 | Ensemble | Maxine Carter |
-| Ensemble | Nonie Dale |
 | Ensemble | Paula Denning |
 | Ensemble | Richard Langdon |
 | Ensemble | Rita Horgan |
 | Ensemble; Facialist | Mary Mascher |
 | Ensemble; Messenger | George Gordon |
-| Facialist | Mary Mascher |
 | Helen | Billie Leonard |
 | Herself | Tesore Mio |
 | Jack | Don Connolly |
 | Jeannine | Violet Carlson |
-| Lenotcha | Drina Hill |
 | Lenotcha; Midinette | Drina Hill |
 | Maid | Alice Dudley |
-| Messenger | George Gordon |
 | Moofty | Joseph Long |
 | Pavel | Dudley Clements |
 | Ray | Ray Miller |

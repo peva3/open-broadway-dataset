@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Fortinbras"
-      performer: "Alan Turkington"
-      person_id: "1948"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Member of the Court"
       performer: "Colin Haigh"
       person_id: "19316"
@@ -131,27 +124,6 @@ people:
     - character: "Horatio"
       performer: "Matt Ryan"
       person_id: "76624"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Barnardo"
-      performer: "Michael Hadley"
-      person_id: "78742"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Player King"
-      performer: "Peter Eyre"
-      person_id: "89132"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Polonius"
-      performer: "Ron Cook"
-      person_id: "95608"
       billing: null
       start: null
       end: null
@@ -825,11 +797,9 @@ No pre-Broadway engagement recorded.
 | 1st Gravedigger; Polonius | Ron Cook |
 | 2nd Gravedigger; 3rd Player; English Ambassador; Marcellus | Henry Pettigrew |
 | 4th Player; Fortinbras; Francisco | Alan Turkington |
-| Barnardo | Michael Hadley |
 | Barnardo; Captain; Priest | Michael Hadley |
 | Claudius | Kevin R McNally |
 | Cornelius | Ross Armstrong |
-| Fortinbras | Alan Turkington |
 | Gertrude | Geraldine James |
 | Ghost of Hamlet's Father; Player King | Peter Eyre |
 | Gravedigger | Henry Pettigrew |
@@ -842,9 +812,7 @@ No pre-Broadway engagement recorded.
 | Member of the Court | James Le+Feuvre |
 | Ophelia | Gugu Mbatha Raw |
 | Osric | Ian Drysdale |
-| Player King | Peter Eyre |
 | Player Queen | Jenny Funnell |
-| Polonius | Ron Cook |
 | Reynaldo | Sean Jackson |
 | Rosencrantz | John MacMillan |
 

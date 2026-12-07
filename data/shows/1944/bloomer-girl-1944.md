@@ -100,13 +100,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Phoebe (Applegate Daughter)"
-      performer: "Carol MacFarlane"
-      person_id: "14778"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Dancer"
       performer: "Cecile Bergman"
       person_id: "15634"
@@ -131,13 +124,6 @@ people:
     - character: "Vocal Ensemble"
       performer: "Claire Stevens"
       person_id: "18414"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Lydia (Applegate Daughter)"
-      performer: "Claudia Jordan"
-      person_id: "18847"
       billing: null
       start: null
       end: null
@@ -275,20 +261,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ebenezer Mimms (A Son-in-Law)"
-      performer: "Joe E Marks"
-      person_id: "56309"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "State Official"
-      performer: "John Byrd"
-      person_id: "57009"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Gus"
       performer: "John Call"
       person_id: "57060"
@@ -306,13 +278,6 @@ people:
     - character: "Dancer"
       performer: "John Ward"
       person_id: "58785"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "2nd Deputy"
-      performer: "Joseph Florestano"
-      person_id: "59593"
       billing: null
       start: null
       end: null
@@ -394,23 +359,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "3rd Deputy"
-      performer: "Ralph Sassano"
-      person_id: "91173"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Alexander"
       performer: "Richard Huey"
       person_id: "92834"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Joshua Dingle (A Son-in-Law)"
-      performer: "Robert Lyon"
-      person_id: "94463"
       billing: null
       start: null
       end: null
@@ -444,29 +395,8 @@ people:
       end: null
       note: null
     - character: "Unnamed role"
-      performer: "Claire Stevens"
-      person_id: "18414"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Gloria Tromara"
-      person_id: "41147"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
       performer: "Matilda Strazza"
       person_id: "76542"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Harriet Hall"
-      person_id: "43540"
       billing: null
       start: null
       end: null
@@ -530,13 +460,6 @@ people:
     - character: "Phoebe"
       performer: "Carol MacFarlane"
       person_id: "14778"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Arlene Anderson"
-      person_id: "6561"
       billing: null
       start: null
       end: null
@@ -922,9 +845,7 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | 1st Deputy; State Official | John Byrd |
-| 2nd Deputy | Joseph Florestano |
 | 2nd Deputy; Vocal Ensemble | Joseph Florestano |
-| 3rd Deputy | Ralph Sassano |
 | 3rd Deputy; Vocal Ensemble | Ralph Sassano |
 | Alexander | Richard Huey |
 | Augustus | Hubert Dilworth |
@@ -953,7 +874,6 @@ No pre-Broadway engagement recorded.
 | Delia | Nancy Douglass |
 | Dolly | Margaret Douglass |
 | Ebenezer Mimms | Joe E Marks |
-| Ebenezer Mimms (A Son-in-Law) | Joe E Marks |
 | Evalina | Celeste Holm |
 | Evelina | Celeste Holm |
 | Governor Newton | Butler Hixon |
@@ -966,29 +886,21 @@ No pre-Broadway engagement recorded.
 | Horatio | Matt Briggs |
 | Jeff Calhoun | David Brooks |
 | Joshua Dingle | Robert Lyon |
-| Joshua Dingle (A Son-in-Law) | Robert Lyon |
 | Julia | Toni Hart |
 | Lydia | Claudia Jordan |
-| Lydia (Applegate Daughter) | Claudia Jordan |
 | Octavia | Pamela Randell |
 | Paula | Lee Barrie |
 | Phoebe | Carol MacFarlane |
-| Phoebe (Applegate Daughter) | Carol MacFarlane |
 | Pompey | Dooley Wilson |
 | Prudence | Eleanor Jones |
 | Serena | Mabel Taliaferro |
 | Sheriff Quimby | Charles Howard |
-| State Official | John Byrd |
 | Unnamed role | Terry Saunders |
-| Unnamed role | Claire Stevens |
 | Unnamed role | Dick Smart |
 | Unnamed role | Dorothy Jarnac |
 | Unnamed role | Feodore Tedick |
-| Unnamed role | Gloria Tromara |
-| Unnamed role | Harriet Hall |
 | Unnamed role | Holly Harris |
 | Unnamed role | Janie Janvier |
-| Unnamed role | Arlene Anderson |
 | Unnamed role | Marcella Howard |
 | Unnamed role | Matilda Strazza |
 | Unnamed role | Olive Reeves Smith |

@@ -58,13 +58,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Mr. Brodie"
-      performer: "John Marley"
-      person_id: "58062"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Sam"
       performer: "John Marriott"
       person_id: "58068"
@@ -110,13 +103,6 @@ people:
     - character: "Boy"
       performer: "Salvatore Mineo"
       person_id: "98019"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "John"
-      performer: "Stuart McIntosh"
-      person_id: "101853"
       billing: null
       start: null
       end: null
@@ -305,9 +291,7 @@ No pre-Broadway engagement recorded.
 | Charlie | James Gregory |
 | Chris | Richard Venture |
 | Clancy | Barnard Hughes |
-| John | Stuart McIntosh |
 | Mike | Thomas Russino |
-| Mr. Brodie | John Marley |
 | Mr. Brodie; Second Thug | John Marley |
 | Mr. Sherman | Gregory Robbins |
 | Paula | Lois Wheeler |

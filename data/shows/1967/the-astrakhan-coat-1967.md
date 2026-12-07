@@ -30,41 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Performer"
-      performer: "Brian Bedford"
-      person_id: "12802"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Carole Shelley"
-      person_id: "14880"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "James Coco"
-      person_id: "51342"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Patrick Tull"
-      person_id: "87265"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Roddy McDowall"
-      person_id: "95277"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "James"
       performer: "Brian Bedford"
       person_id: "12802"
@@ -319,11 +284,6 @@ No pre-Broadway engagement recorded.
 | Claud | Roddy McDowall |
 | Inspector Rogers | James Coco |
 | James | Brian Bedford |
-| Performer | Brian Bedford |
-| Performer | Carole Shelley |
-| Performer | James Coco |
-| Performer | Patrick Tull |
-| Performer | Roddy McDowall |
 | Sergeant Harris | Patrick Tull |
 
 Roles are alphabetical; the source does not preserve billing order.

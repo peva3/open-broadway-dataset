@@ -65,13 +65,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Sister Cecelia"
-      performer: "Joan Pape"
-      person_id: "56001"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Roy Wild"
       performer: "Lee Wallace"
       person_id: "65760"
@@ -389,7 +382,6 @@ No pre-Broadway engagement recorded.
 | Miss Manley | Doris Roberts |
 | Rex Bulby | Bill McIntyre |
 | Roy Wild | Lee Wallace |
-| Sister Cecelia | Joan Pape |
 | Warren, TV Host | Paul De Witt |
 
 Roles are alphabetical; the source does not preserve billing order.

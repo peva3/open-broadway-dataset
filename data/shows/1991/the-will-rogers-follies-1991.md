@@ -59,27 +59,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Christina Youngman"
-      person_id: "17884"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "New Ziegfeld Girl"
-      performer: "Colleen Dunn"
-      person_id: "19354"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Dana Moore"
-      person_id: "20806"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Betty Blake"
       performer: "Dee Hoty"
       person_id: "22768"
@@ -143,34 +122,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Drugstore Cowboy"
-      performer: "Jason Opsahl"
-      person_id: "53167"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Will Rogers Wrangler"
-      performer: "Jerry Mitchell"
-      person_id: "54992"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Indian Sun Goddess"
-      performer: "Jillana Urbina"
-      person_id: "55420"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Drugstore Cowboy"
-      performer: "John Ganun"
-      person_id: "57522"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Will Rogers"
       performer: "Keith Carradine"
       person_id: "62967"
@@ -185,23 +136,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Will's Sister"
-      performer: "Leigh Zimmerman"
-      person_id: "65815"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble/Other Roles"
       performer: "Luba Gregus"
       person_id: "69717"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Will's Sister"
-      performer: "Maria Calabrese"
-      person_id: "73060"
       billing: null
       start: null
       end: null
@@ -234,13 +171,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Will's Sister"
-      performer: "Roxane Barlow"
-      person_id: "96457"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "New Ziegfeld Girl"
       performer: "Sally Mae Dunn"
       person_id: "97955"
@@ -255,51 +185,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Tom Brackney"
-      person_id: "105305"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Clem Rogers"
       performer: "Tom Flagg"
       person_id: "105388"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Toni Georgiana"
-      person_id: "105795"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Tonia Lynn"
-      person_id: "105826"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Drugstore Cowboy"
-      performer: "Troy Britton Johnson"
-      person_id: "106226"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Vince Bruce"
-      person_id: "107376"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Betty's Sister"
-      performer: "Wendy Waring"
-      person_id: "109716"
       billing: null
       start: null
       end: null
@@ -363,13 +251,6 @@ people:
     - character: "Unnamed role"
       performer: "Mickey Rooney"
       person_id: "79498"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "The Voice of Mr. Ziegfeld [Recorded voice only]"
-      performer: "Gregory Peck"
-      person_id: "41998"
       billing: null
       start: null
       end: null
@@ -2499,7 +2380,6 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Betty Blake | Dee Hoty |
-| Betty's Sister | Wendy Waring |
 | Betty's Sister; New Ziegfeld Girl; Will's Sister | Wendy Waring |
 | Betty's Sister; New Ziegfeld Girl; Will's Sister | Colleen Dunn |
 | Betty's Sister; New Ziegfeld Girl; Will's Sister | Dana Moore |
@@ -2508,30 +2388,19 @@ No pre-Broadway engagement recorded.
 | Betty's Sister; New Ziegfeld Girl; Will's Sister | Roxane Barlow |
 | Clem Rogers | Tom Flagg |
 | Clem Rogers | Dick Latessa |
-| Drugstore Cowboy | Troy Britton Johnson |
-| Drugstore Cowboy | Jason Opsahl |
-| Drugstore Cowboy | John Ganun |
 | Drugstore Cowboy; Indian of The Dawn; Will Rogers Wrangler | Jerry Mitchell |
 | Drugstore Cowboy; Will Rogers Wrangler | Troy Britton Johnson |
 | Drugstore Cowboy; Will Rogers Wrangler | Jason Opsahl |
 | Drugstore Cowboy; Will Rogers Wrangler | John Ganun |
-| Ensemble/Other Roles | Tom Brackney |
-| Ensemble/Other Roles | Toni Georgiana |
-| Ensemble/Other Roles | Tonia Lynn |
-| Ensemble/Other Roles | Vince Bruce |
-| Ensemble/Other Roles | Christina Youngman |
-| Ensemble/Other Roles | Dana Moore |
 | Ensemble/Other Roles | Luba Gregus |
 | Freddy Rogers | Erica Dutko |
 | Freddy Rogers | Gregory Scott Carter |
-| Indian Sun Goddess | Jillana Urbina |
 | Indian Sun Goddess; New Ziegfeld Girl | Jillana Urbina |
 | James Rogers | Lance Robinson |
 | Mary Rogers | Tammy Minoff |
 | New Ziegfeld Girl | Toni Georgiana |
 | New Ziegfeld Girl | Tonia Lynn |
 | New Ziegfeld Girl | Christina Youngman |
-| New Ziegfeld Girl | Colleen Dunn |
 | New Ziegfeld Girl | Dottie Earle DeLuca |
 | New Ziegfeld Girl | Eileen Grace |
 | New Ziegfeld Girl | Ganine Derleth |
@@ -2544,7 +2413,6 @@ No pre-Broadway engagement recorded.
 | Performer | Mary Lee DeWitt |
 | The Roper; Unicyclist | Vince Bruce |
 | The Voice of Mr. Ziegfeld | Gregory Peck |
-| The Voice of Mr. Ziegfeld [Recorded voice only] | Gregory Peck |
 | The Wild West Show | Tom Brackney |
 | The Wild West Show | Bonnie Brackney |
 | Unnamed role | Tom Flagg |
@@ -2574,11 +2442,7 @@ No pre-Broadway engagement recorded.
 | Wild West Show Dog | Zee |
 | Wiley Post | Paul Ukena Jr. |
 | Will Rogers | Keith Carradine |
-| Will Rogers Wrangler | Jerry Mitchell |
 | Will Rogers, Jr. | Rick Faugno |
-| Will's Sister | Leigh Zimmerman |
-| Will's Sister | Maria Calabrese |
-| Will's Sister | Roxane Barlow |
 | Ziegfeld's Favorite | Cady Huffman |
 
 Roles are alphabetical; the source does not preserve billing order.

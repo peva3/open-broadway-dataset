@@ -30,72 +30,9 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Lucy Webb Hayes"
-      performer: "Bette Henritze"
-      person_id: "10418"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "George Bernard Shaw"
-      performer: "Eric Berry"
-      person_id: "31111"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Zachary Taylor"
-      performer: "Eugene Roche"
-      person_id: "32428"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Thomas Jefferson"
-      performer: "Fritz Weaver"
-      person_id: "37218"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "John Tyler"
-      performer: "Gene Wilder"
-      person_id: "38055"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Abigail Adams"
       performer: "\"i\" Helen Hayes"
       person_id: "45267"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Martin Van Buren"
-      performer: "James Daly"
-      person_id: "51389"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Prosecuting Attorney"
-      performer: "Michael O'Sullivan"
-      person_id: "79029"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Martha Jefferson"
-      performer: "Nancy Franklin"
-      person_id: "83484"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Reverend Fuller"
-      performer: "Sorrell Booke"
-      person_id: "100643"
       billing: null
       start: null
       end: null
@@ -396,17 +333,8 @@ No pre-Broadway engagement recorded.
 | Andrew Johnson; George Washington; Grover Cleveland; James Buchanan; James Monroe; Martin Van Buren; Theodore Roosevelt; William Henry Harrison | James Daly |
 | Dr. Grayson; French John; White House Butler; Zachary Taylor | Eugene Roche |
 | First Fitter; Lucy Webb Hayes; Mary Ames; Mrs. McBurke; Priscilla Tyler | Bette Henritze |
-| George Bernard Shaw | Eric Berry |
 | John Quincy Adams; John Tyler; John Van Buren; Robert Lincoln; Rutherford B. Hayes; Vernon | Gene Wilder |
-| John Tyler | Gene Wilder |
-| Lucy Webb Hayes | Bette Henritze |
-| Martha Jefferson | Nancy Franklin |
 | Martha Jefferson; Miss Thorndyke; Second Fitter; White House Maid | Nancy Franklin |
-| Martin Van Buren | James Daly |
-| Prosecuting Attorney | Michael O'Sullivan |
-| Reverend Fuller | Sorrell Booke |
-| Thomas Jefferson | Fritz Weaver |
-| Zachary Taylor | Eugene Roche |
 
 Roles are alphabetical; the source does not preserve billing order.
 

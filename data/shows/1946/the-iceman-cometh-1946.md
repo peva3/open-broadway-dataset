@@ -164,13 +164,6 @@ people:
       end: null
       note: null
     - character: "Unnamed role"
-      performer: "EG Marshall"
-      person_id: "26277"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
       performer: "Anna Minot Warren"
       person_id: "5649"
       billing: null
@@ -388,7 +381,6 @@ No pre-Broadway engagement recorded.
 | Piet Wetjoen | Frank Tweddell |
 | Rocky Pioggi | Tom Pedi |
 | Theodore Hickman | James Barton |
-| Unnamed role | EG Marshall |
 | Unnamed role | Earle Larimore |
 | Unnamed role | Anna Minot Warren |
 | Willie Oban | E G Marshall |

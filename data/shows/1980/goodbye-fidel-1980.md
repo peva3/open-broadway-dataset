@@ -72,13 +72,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Mrs. Berman"
-      performer: "Florence Anglin"
-      person_id: "33907"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Prudencia"
       performer: "Gale Sondergaard"
       person_id: "37550"
@@ -128,37 +121,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Prison Commandante"
-      performer: "Ralph Byers"
-      person_id: "91024"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Jose"
-      performer: "Raymundo Hidalgo Gato"
-      person_id: "91831"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Prudencia"
       performer: "Ruth Nelson"
       person_id: "97338"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "1st Woman"
-      performer: "Stephanie Cotsirilos"
-      person_id: "101126"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Joanne"
-      performer: "Suzanne Toren"
-      person_id: "102395"
       billing: null
       start: null
       end: null
@@ -567,7 +532,6 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| 1st Woman | Stephanie Cotsirilos |
 | 1st Woman; Carmen | Stephanie Cotsirilos |
 | 2nd Woman; Joanne | Suzanne Toren |
 | Alvaro | Lee Richardson |
@@ -581,15 +545,11 @@ No pre-Broadway engagement recorded.
 | Eufemia; Mrs. Berman | Florence Anglin |
 | Isabel | Kathy Bates |
 | James Sinclair | Christopher Cazenove |
-| Joanne | Suzanne Toren |
-| Jose | Raymundo Hidalgo Gato |
 | Leon | Guy Sorel |
 | Miguelito | David Schramm |
 | Mr. Scharf | Bernie Passeltiner |
-| Mrs. Berman | Florence Anglin |
 | Natalia | Jane Alexander |
 | Peggy Sinclair | Pamela Brook |
-| Prison Commandante | Ralph Byers |
 | Prudencia | Gale Sondergaard |
 | Prudencia | Ruth Nelson |
 | Rosita | Vera Lockwood |

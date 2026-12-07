@@ -114,13 +114,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Tough"
-      performer: "Kelly Walters"
-      person_id: "63112"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Harry"
       performer: "Lee Wallace"
       person_id: "65760"
@@ -240,30 +233,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Knockabout; Tough"
-      performer: "Steve Owsley"
-      person_id: "101565"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Mechanical Man"
       performer: "Jackie Patterson"
       person_id: "50827"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Knockabout; Tough"
-      performer: "Malcolm Perry"
-      person_id: "71784"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Knockabout; Tough"
-      performer: "Ray Roderick"
-      person_id: "91607"
       billing: null
       start: null
       end: null
@@ -1040,10 +1012,7 @@ No pre-Broadway engagement recorded.
 | Knockabout/Tough | Malcolm Perry |
 | Knockabout/Tough | Ray Roderick |
 | Knockabout; Stooge; Tough | Leonard Crofoot |
-| Knockabout; Tough | Steve Owsley |
 | Knockabout; Tough | Kelly Walters |
-| Knockabout; Tough | Malcolm Perry |
-| Knockabout; Tough | Ray Roderick |
 | Leroy | Ben Vereen |
 | Linette | Wynonna Smith |
 | Louis | Brian McKay |
@@ -1059,7 +1028,6 @@ No pre-Broadway engagement recorded.
 | Ruby | Hope Clarke |
 | Satin | Leilani Jones |
 | Solly | Joey Faye |
-| Tough | Kelly Walters |
 | Unnamed role | Obba Babatundé |
 | Vernelle | Marion Ramsey |
 

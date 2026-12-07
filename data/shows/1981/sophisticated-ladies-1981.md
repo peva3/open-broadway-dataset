@@ -87,13 +87,6 @@ people:
       end: null
       note: null
     - character: "Featured Performer"
-      performer: "Mercedes Ellington"
-      person_id: "78205"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Featured Performer"
       performer: "Mercer Ellington"
       person_id: "78220"
       billing: null
@@ -1576,7 +1569,6 @@ No pre-Broadway engagement recorded.
 | Featured Performer | Gregg Burge |
 | Featured Performer | Gregory Hines |
 | Featured Performer | Hinton Battle |
-| Featured Performer | Mercedes Ellington |
 | Featured Performer | Mercer Ellington |
 | Featured Performer | P J Benjamin |
 | Performer | Terri Klausner |

@@ -66,13 +66,6 @@ people:
       end: null
       note: null
     - character: "Stenographer, Security Guard"
-      performer: "Joseph Schroer"
-      person_id: "60003"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Stenographer, Security Guard"
       performer: "Martin Herzer"
       person_id: "75273"
       billing: null
@@ -594,7 +587,6 @@ No pre-Broadway engagement recorded.
 | Security Guard | Joseph Schroer |
 | Security Guard | Paul Rudd |
 | Stenographer, Security Guard | Frank Bayer |
-| Stenographer, Security Guard | Joseph Schroer |
 | Stenographer, Security Guard | Martin Herzer |
 | Stenographer, Security Guard | Patrick Horrigan |
 | Thomas A. Morgan | Whitfield Connor |

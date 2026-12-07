@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Performer"
-      performer: "F Murray Abraham"
-      person_id: "33241"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Peter Austin"
       performer: "Matthew Broderick"
       person_id: "76668"
@@ -47,13 +40,6 @@ people:
     - character: "Julia Budder"
       performer: "Megan Mullally"
       person_id: "77967"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Micah Stock"
-      person_id: "78395"
       billing: null
       start: null
       end: null
@@ -110,13 +96,6 @@ people:
     - character: "Unnamed role"
       performer: "Maulik Pancholy"
       person_id: "77049"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Nathan Lane"
-      person_id: "83930"
       billing: null
       start: null
       end: null
@@ -857,15 +836,12 @@ No pre-Broadway engagement recorded.
 | Ira Drew | F Murray Abraham |
 | James Wicker | Nathan Lane |
 | Julia Budder | Megan Mullally |
-| Performer | F Murray Abraham |
-| Performer | Micah Stock |
 | Peter Austin | Matthew Broderick |
 | The Leading Lady | Stockard Channing |
 | Unnamed role | TR Knight |
 | Unnamed role | Katie Finneran |
 | Unnamed role | Martin Short |
 | Unnamed role | Maulik Pancholy |
-| Unnamed role | Nathan Lane |
 | Unnamed role | Ben Hollandsworth |
 | Virginia Noyes | Stockard Channing |
 

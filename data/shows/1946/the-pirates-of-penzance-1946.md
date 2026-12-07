@@ -108,13 +108,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Major General Stanley"
-      performer: "John Dudley"
-      person_id: "57322"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Samuel"
       performer: "Earle MacVeigh"
       person_id: "26478"
@@ -275,7 +268,6 @@ No pre-Broadway engagement recorded.
 | Isabel | Mary Polynack |
 | Kate | Lenore Parker |
 | Mabel | Virginia MacWatters |
-| Major General Stanley | John Dudley |
 | Major-General Stanley | John Dudley |
 | Ruth | Catherine Judah |
 | Samuel | Earle MacVeigh |

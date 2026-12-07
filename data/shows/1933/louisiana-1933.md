@@ -184,13 +184,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Brother Zumee"
-      performer: "James Davis"
-      person_id: "51398"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Member of the Flat Rock Baptist Church"
       performer: "Jennie Day"
       person_id: "54448"
@@ -236,13 +229,6 @@ people:
     - character: "Member of the Flat Rock Baptist Church"
       performer: "Madeline Smith"
       person_id: "71364"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Member of the Flat Rock Baptist Church"
-      performer: "Marie Remsen"
-      person_id: "73671"
       billing: null
       start: null
       end: null
@@ -469,7 +455,6 @@ No pre-Broadway engagement recorded.
 | Bou Bouce | Bennie Small |
 | Brother Dunson | AB Comatheire |
 | Brother Zero | Fred Bonny |
-| Brother Zumee | James Davis |
 | Brother Zumee; Voodoo Dancer | James Davis |
 | Deacon August | Paul Johnson |
 | Ebenezer | Lionel Monagas |
@@ -488,7 +473,6 @@ No pre-Broadway engagement recorded.
 | Member of the Flat Rock Baptist Church | Lillian Exum |
 | Member of the Flat Rock Baptist Church | Mabel Gant |
 | Member of the Flat Rock Baptist Church | Madeline Smith |
-| Member of the Flat Rock Baptist Church | Marie Remsen |
 | Member of the Flat Rock Baptist Church | Marion Hughes |
 | Member of the Flat Rock Baptist Church | Pauline Freeman |
 | Member of the Flat Rock Baptist Church; Voodoo Dancer | Marie Remsen |

@@ -37,41 +37,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble"
-      performer: "Anastacia McCleskey"
-      person_id: "4481"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Annie Golden"
-      person_id: "6040"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Austin Lesch"
-      person_id: "7787"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Preacher"
-      performer: "Ben Davis"
-      person_id: "9164"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Charlie Pollock"
-      person_id: "17229"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Monty"
       performer: "Colin Donnell"
       person_id: "19310"
@@ -96,13 +61,6 @@ people:
     - character: "Flick"
       performer: "Joshua Henry"
       person_id: "60359"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Rema Webb"
-      person_id: "92100"
       billing: null
       start: null
       end: null
@@ -1038,11 +996,6 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| Ensemble | Charlie Pollock |
-| Ensemble | Anastacia McCleskey |
-| Ensemble | Annie Golden |
-| Ensemble | Austin Lesch |
-| Ensemble | Rema Webb |
 | Father | Alexander Gemignani |
 | Flick | Joshua Henry |
 | Leroy Evans/Radio Soloist/Bus Driver 3/Bus Passenger | Charlie Pollock |
@@ -1052,7 +1005,6 @@ No pre-Broadway engagement recorded.
 | Old Lady/Hotel Hooker | Annie Golden |
 | Performer | Virginia Ann Woodruff |
 | Performer | Jacob Keith Watson |
-| Preacher | Ben Davis |
 | Preacher/Radio Singer/Bus Driver 1/Bus Driver 4 | Ben Davis |
 | Unnamed role | Levi Kreis |
 | Violet | Sutton Foster |

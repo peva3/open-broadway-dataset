@@ -142,13 +142,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Performer"
-      performer: "Daniel Barnes"
-      person_id: "20861"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble"
       performer: "David DeGrave"
       person_id: "21666"
@@ -268,13 +261,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Performer"
-      performer: "Evelyn Herbert"
-      person_id: "32903"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble"
       performer: "Frances Mildern"
       person_id: "34757"
@@ -331,23 +317,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Performer"
-      performer: "Gus Shy"
-      person_id: "42216"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble"
       performer: "Helen Casey"
       person_id: "45061"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "A Spaniard"
-      performer: "Herman Belmonte"
-      person_id: "46775"
       billing: null
       start: null
       end: null
@@ -457,20 +429,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Performer"
-      performer: "Lyle Evans"
-      person_id: "70339"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Marie Callahan"
-      person_id: "73375"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble"
       performer: "Marion Frances"
       person_id: "74052"
@@ -513,23 +471,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Performer"
-      performer: "Olga Albani"
-      person_id: "85716"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble"
       performer: "Olga Grannis"
       person_id: "85747"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Pacie Ripple"
-      person_id: "86536"
       billing: null
       start: null
       end: null
@@ -649,13 +593,6 @@ people:
     - character: "Ensemble"
       performer: "Thomas Coppe"
       person_id: "104407"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Thomas Dale"
-      person_id: "104413"
       billing: null
       start: null
       end: null
@@ -1003,7 +940,6 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | A Dancer | Edith Sheldon |
-| A Spaniard | Herman Belmonte |
 | A Spaniard; Ensemble | Herman Belmonte |
 | Alexander | Gus Shy |
 | Besac | Lyle Evans |
@@ -1096,15 +1032,7 @@ No pre-Broadway engagement recorded.
 | Monsieur Beaunoir | Pacie Ripple |
 | One of the Dancers | Ramon |
 | One of the Dancers | Rosita |
-| Performer | Thomas Dale |
-| Performer | Daniel Barnes |
-| Performer | Evelyn Herbert |
-| Performer | Gus Shy |
 | Performer | Lester Dale |
-| Performer | Lyle Evans |
-| Performer | Marie Callahan |
-| Performer | Olga Albani |
-| Performer | Pacie Ripple |
 | Phillippe | William O'Neal |
 | Phillippe | William Oneal |
 | Proprietor of the Tavern | Daniel Barnes |

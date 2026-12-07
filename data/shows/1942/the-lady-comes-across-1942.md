@@ -72,13 +72,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Model"
-      performer: "Betty Douglas"
-      person_id: "10570"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Dancing Ensemble"
       performer: "Bob Norris"
       person_id: "12107"
@@ -610,7 +603,6 @@ No pre-Broadway engagement recorded.
 | Jill Charters | Evelyn Wyckoff |
 | Kay | Jeanne Tyler |
 | Mary; Model | Betty Douglas |
-| Model | Betty Douglas |
 | Model | Dorothy Partington |
 | Model | Drucilla Strain |
 | Model | Evelyn Carmel |

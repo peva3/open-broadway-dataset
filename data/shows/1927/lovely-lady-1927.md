@@ -73,13 +73,6 @@ people:
       end: null
       note: null
     - character: "Chorus"
-      performer: "Anthony Sterling"
-      person_id: "6270"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Chorus"
       performer: "Barton Smith"
       person_id: "8644"
       billing: null
@@ -110,13 +103,6 @@ people:
     - character: "Chorus"
       performer: "Cleo Brown"
       person_id: "18985"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Chorus"
-      performer: "Dick Kennedy"
-      person_id: "23485"
       billing: null
       start: null
       end: null
@@ -215,13 +201,6 @@ people:
     - character: "Lord Islington"
       performer: "Frank Greene"
       person_id: "35505"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "A Decoy"
-      performer: "Franklin J Dix"
-      person_id: "36176"
       billing: null
       start: null
       end: null
@@ -359,13 +338,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Page"
-      performer: "Mae Russel"
-      person_id: "71574"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Chorus"
       performer: "Margaret Bragaw"
       person_id: "72309"
@@ -387,13 +359,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Toe Dancer"
-      performer: "Mary Dunckley"
-      person_id: "75714"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Chorus"
       performer: "Mary Elizabeth Ryder"
       person_id: "75728"
@@ -404,13 +369,6 @@ people:
     - character: "Chorus"
       performer: "Mary Hiscox"
       person_id: "75869"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Chorus"
-      performer: "Maryan Lynn"
-      person_id: "76374"
       billing: null
       start: null
       end: null
@@ -785,7 +743,6 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| A Decoy | Franklin J Dix |
 | A Decoy; Chorus | Franklin J Dix |
 | A Decoy; Chorus | Maryan Lynn |
 | Aline Beaumont | Doris Patston |
@@ -798,7 +755,6 @@ No pre-Broadway engagement recorded.
 | Chorus | Catherine Ryder |
 | Chorus | Clara Fay |
 | Chorus | Cleo Brown |
-| Chorus | Dick Kennedy |
 | Chorus | Dorothy Keith |
 | Chorus | Dorothy Maurice |
 | Chorus | Dottie Jolson |
@@ -824,14 +780,12 @@ No pre-Broadway engagement recorded.
 | Chorus | Jeane Kroll |
 | Chorus | Joanna Parker |
 | Chorus | John Wolf |
-| Chorus | Anthony Sterling |
 | Chorus | Lenore Allen |
 | Chorus | Louise Hunt |
 | Chorus | Margaret Bragaw |
 | Chorus | Marion Phillips |
 | Chorus | Mary Elizabeth Ryder |
 | Chorus | Mary Hiscox |
-| Chorus | Maryan Lynn |
 | Chorus | Mattie Kay |
 | Chorus | Mildred Kelly |
 | Chorus | Mildred Tolle |
@@ -855,11 +809,9 @@ No pre-Broadway engagement recorded.
 | Marcelle; Toe Dancer | Mary Dunckley |
 | Max | Wesley Pierce |
 | Monsieur Watteau | William Holden |
-| Page | Mae Russel |
 | Page; Chorus | Mae Russel |
 | Parthenia | Eloise Bennett |
 | Paul De Morlaix | Guy Robertson |
-| Toe Dancer | Mary Dunckley |
 | Waiter; Chorus | Dick Kennedy |
 | Yvette | Margaret Liste |
 | Yvonne | Dorothy Jarrett |

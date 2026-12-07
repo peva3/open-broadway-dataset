@@ -51,13 +51,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Performer"
-      performer: "Lowell Thomas"
-      person_id: "69699"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Katherine Rogers"
       performer: "Martha Scott"
       person_id: "75159"
@@ -68,13 +61,6 @@ people:
     - character: "John Rogers"
       performer: "Myron McCormick"
       person_id: "83160"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Raymond Gram Swing"
-      person_id: "91708"
       billing: null
       start: null
       end: null
@@ -266,8 +252,6 @@ No pre-Broadway engagement recorded.
 | Florence Lane | Frieda Inescort |
 | John Rogers | Myron McCormick |
 | Katherine Rogers | Martha Scott |
-| Performer | Lowell Thomas |
-| Performer | Raymond Gram Swing |
 | Peter Gray | Lili Darvas |
 | Recorded Voice | Lowell Thomas |
 | Recorded Voice | Raymond Gram Swing |

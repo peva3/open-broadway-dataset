@@ -65,13 +65,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "First Milkman"
-      performer: "Ernest Theiss"
-      person_id: "31592"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Fletcher Pingpank"
       performer: "Franklyn Fox"
       person_id: "36218"
@@ -128,13 +121,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "People of Smeed"
-      performer: "Kenneth Hayden"
-      person_id: "63357"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Myrtle Staines"
       performer: "Leona Powers"
       person_id: "66323"
@@ -145,20 +131,6 @@ people:
     - character: "Jane Gwilt"
       performer: "Lillian Gish"
       person_id: "67383"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "People of Smeed"
-      performer: "Louise McBride"
-      person_id: "69547"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Emily"
-      performer: "Mary Heckart"
-      person_id: "75858"
       billing: null
       start: null
       end: null
@@ -187,13 +159,6 @@ people:
     - character: "Mr. Hoop"
       performer: "Ray J Largay"
       person_id: "91546"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "People of Smeed"
-      performer: "Rupert Pole"
-      person_id: "96891"
       billing: null
       start: null
       end: null
@@ -445,10 +410,8 @@ No pre-Broadway engagement recorded.
 | Abner Coote | John Philliber |
 | Albert Fernfield | Buddy Swan |
 | Daisy Staines | Pearl Herzog |
-| Emily | Mary Heckart |
 | Emily; People of Smeed | Mary Heckart |
 | Estelle Benlow | Enid Markey |
-| First Milkman | Ernest Theiss |
 | First Milkman; People of Smeed | Ernest Theiss |
 | Fletcher Pingpank | Franklyn Fox |
 | Fred Staines | Otto Hulett |
@@ -465,11 +428,8 @@ No pre-Broadway engagement recorded.
 | People of Smeed | Albert Vees |
 | People of Smeed | Helen Brown |
 | People of Smeed | Helen Dodson |
-| People of Smeed | Kenneth Hayden |
-| People of Smeed | Louise McBride |
 | People of Smeed | Barbara Dale |
 | People of Smeed | Peggy Opdycke |
-| People of Smeed | Rupert Pole |
 | People of Smeed; Second Milkman | Kenneth Hayden |
 | People of Smeed; Third Milkman | Rupert Pole |
 | Reverand Doctor Doody | Russell Collins |

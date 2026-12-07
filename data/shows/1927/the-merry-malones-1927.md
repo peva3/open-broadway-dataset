@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Joe Westcott"
-      performer: "Alan Edwards"
-      person_id: "1807"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Mrs. Rosinsky"
       performer: "Angela Jacobs"
       person_id: "4959"
@@ -406,7 +399,6 @@ No pre-Broadway engagement recorded.
 | Helen Malone | Sarah Edwards |
 | Jenkins | Harry Rose |
 | Joe Thompson; Joe Westcott | Alan Edwards |
-| Joe Westcott | Alan Edwards |
 | John Malone | George M Cohan |
 | Kennedy | Frank Masters |
 | Martin | Leo Henning |

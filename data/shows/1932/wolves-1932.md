@@ -198,13 +198,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Soldier"
-      performer: "Antonio Passy"
-      person_id: "6376"
-      billing: null
-      start: null
-      end: null
-      note: null
   understudies: []
   swings: []
   standbys: []
@@ -341,7 +334,6 @@ No pre-Broadway engagement recorded.
 | Soldier | Henry Schafer |
 | Soldier | Jack Morgan |
 | Soldier | Joe Bodell |
-| Soldier | Antonio Passy |
 | Soldier | Lionel Rose |
 | Soldier | Louis Pannewell |
 | Soldier | Morton Ulman |

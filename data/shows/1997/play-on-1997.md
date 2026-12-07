@@ -65,20 +65,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Performer"
-      performer: "Cheryl Freeman"
-      person_id: "17500"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Crystal Allen"
-      person_id: "20070"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Denizen of Harlem"
       performer: "Erika Vaughn"
       person_id: "31363"
@@ -128,20 +114,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Performer"
-      performer: "Larry Marshall"
-      person_id: "64748"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Lawrence Hamilton"
-      person_id: "65307"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Denizen of Harlem"
       performer: "Lisa Scialabba"
       person_id: "68053"
@@ -180,13 +152,6 @@ people:
     - character: "Performer"
       performer: "William Wesley"
       person_id: "111697"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Yvette Cason"
-      person_id: "112369"
       billing: null
       start: null
       end: null
@@ -944,13 +909,8 @@ No pre-Broadway engagement recorded.
 | Miss Mary | Yvette Cason |
 | Performer | Stacie Precia |
 | Performer | William Wesley |
-| Performer | Yvette Cason |
 | Performer | Bryan S Haynes |
-| Performer | Cheryl Freeman |
-| Performer | Crystal Allen |
 | Performer | Germaine Goodson |
-| Performer | Larry Marshall |
-| Performer | Lawrence Hamilton |
 | Rev | Lawrence Hamilton |
 | Sweets | Larry Marshall |
 | Vy | Cheryl Freeman |

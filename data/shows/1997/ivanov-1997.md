@@ -142,13 +142,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Pyotr"
-      performer: "Stuart Zamsky"
-      person_id: "101885"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Guest"
       performer: "Susan Wilder"
       person_id: "102222"
@@ -795,7 +788,6 @@ No pre-Broadway engagement recorded.
 | Mikhail Borkin | Tom McGowan |
 | Nikolai Ivanov | Kevin Kline |
 | Pavel Lebedev | Max Wright |
-| Pyotr | Stuart Zamsky |
 | Pyotr; Guest | Stuart Zamsky |
 | Sasha | Hope Davis |
 | Yevgeni Lvov | Rob Campbell |

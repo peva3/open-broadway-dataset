@@ -114,13 +114,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "A Gypsy"
-      performer: "Edis Phillips"
-      person_id: "26981"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble"
       performer: "Edward O'Brien"
       person_id: "28179"
@@ -142,23 +135,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble"
-      performer: "Elsa Paul"
-      person_id: "30257"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Specialty Dancer"
       performer: "Etna Ross"
       person_id: "32272"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Third Lieutenant"
-      performer: "Eugene Racine"
-      person_id: "32424"
       billing: null
       start: null
       end: null
@@ -241,13 +220,6 @@ people:
       end: null
       note: null
     - character: "Ensemble"
-      performer: "James Libby"
-      person_id: "51808"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
       performer: "Jeanne LaVal"
       person_id: "53996"
       billing: null
@@ -296,13 +268,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Butterfly"
-      performer: "Lo Iven"
-      person_id: "68271"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble"
       performer: "Loila Porter"
       person_id: "68288"
@@ -317,23 +282,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble"
-      performer: "Louis Rupp"
-      person_id: "69246"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "His Excellency"
       performer: "Louis Sorin"
       person_id: "69274"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Louise Joyce"
-      person_id: "69502"
       billing: null
       start: null
       end: null
@@ -362,13 +313,6 @@ people:
     - character: "General Otto"
       performer: "Max Figman"
       person_id: "77325"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Mildred"
-      performer: "Mildred Newman"
-      person_id: "79840"
       billing: null
       start: null
       end: null
@@ -402,13 +346,6 @@ people:
       end: null
       note: null
     - character: "Ensemble"
-      performer: "Pat Walters"
-      person_id: "86881"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
       performer: "Paul Warde"
       person_id: "88075"
       billing: null
@@ -423,29 +360,8 @@ people:
       end: null
       note: null
     - character: "Ensemble"
-      performer: "Rowan Tudor"
-      person_id: "96440"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Ruth Flynn"
-      person_id: "97153"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
       performer: "Ruth Haidt"
       person_id: "97196"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Syuleen Krasnoff"
-      person_id: "102749"
       billing: null
       start: null
       end: null
@@ -764,14 +680,11 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| A Gypsy | Edis Phillips |
 | A Gypsy; Ensemble | Edis Phillips |
 | A Waiter; Ensemble | Pat Walters |
 | Ann Schlitzl | Laine Blaire |
-| Butterfly | Lo Iven |
 | Butterfly; Ensemble | Lo Iven |
 | Butterfly; Ensemble | Ruth Flynn |
-| Ensemble | Syuleen Krasnoff |
 | Ensemble | Valerie Galanine |
 | Ensemble | Vanda Talma |
 | Ensemble | Velma Lois Sutton |
@@ -784,7 +697,6 @@ No pre-Broadway engagement recorded.
 | Ensemble | Edward O'Brien |
 | Ensemble | Efim Vitis |
 | Ensemble | Eleanor Pierce |
-| Ensemble | Elsa Paul |
 | Ensemble | Evangeline Edwards |
 | Ensemble | Alice Harper |
 | Ensemble | Alice Morse |
@@ -797,7 +709,6 @@ No pre-Broadway engagement recorded.
 | Ensemble | Henry Dean |
 | Ensemble | Hilda Eclar |
 | Ensemble | Irene McBride |
-| Ensemble | James Libby |
 | Ensemble | Jeanne LaVal |
 | Ensemble | Anne Bryan |
 | Ensemble | Katherine Nolan |
@@ -805,18 +716,13 @@ No pre-Broadway engagement recorded.
 | Ensemble | Lauretta Brislin |
 | Ensemble | Loila Porter |
 | Ensemble | Lorraine Allen |
-| Ensemble | Louis Rupp |
-| Ensemble | Louise Joyce |
 | Ensemble | Martin Daniel |
 | Ensemble | Mary Martin |
 | Ensemble | Mary Stager |
 | Ensemble | Morris White |
 | Ensemble | Nina Allen |
-| Ensemble | Pat Walters |
 | Ensemble | Paul Warde |
 | Ensemble | Richard Lynn |
-| Ensemble | Rowan Tudor |
-| Ensemble | Ruth Flynn |
 | Ensemble | Ruth Haidt |
 | Ensemble; First Guardsman | Rowan Tudor |
 | Ensemble; Second Guardsman | James Libby |
@@ -830,7 +736,6 @@ No pre-Broadway engagement recorded.
 | Joseph | Joseph Roeder |
 | Lieutenant Schpitzelberger; Ensemble | Louis Rupp |
 | Louise; Ensemble | Louise Joyce |
-| Mildred | Mildred Newman |
 | Mildred; Ensemble | Mildred Newman |
 | Poet | Howard Marsh |
 | Specialty Dancer | Betty Nylander |
@@ -838,7 +743,6 @@ No pre-Broadway engagement recorded.
 | Specialty Dancer | Etna Ross |
 | Specialty Dancer | Grayce Heath |
 | Specialty Dancer | Nicholas Daks |
-| Third Lieutenant | Eugene Racine |
 | Wenzel | Tommy Monroe |
 
 Roles are alphabetical; the source does not preserve billing order.

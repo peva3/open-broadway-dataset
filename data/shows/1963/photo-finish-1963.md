@@ -58,20 +58,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Clarice"
-      performer: "Jessica Walter"
-      person_id: "55211"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Tommy"
-      performer: "John Horton"
-      person_id: "57750"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Alice"
       performer: "Paddy Edwards"
       person_id: "86547"
@@ -371,7 +357,6 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Ada Cooney; Clarice | Jessica Walter |
 | Alice | Paddy Edwards |
-| Clarice | Jessica Walter |
 | Mrs. Kinsale | Cynthia Latham |
 | Reginald Kinsale, Esq. | Paul Rogers |
 | Sam Elderly | Stephen Elliott |
@@ -382,7 +367,6 @@ No pre-Broadway engagement recorded.
 | Sam Young; Tommy | John Horton |
 | Stella | Eileen Herlie |
 | Stella | Patricia Cutts |
-| Tommy | John Horton |
 
 Roles are alphabetical; the source does not preserve billing order.
 

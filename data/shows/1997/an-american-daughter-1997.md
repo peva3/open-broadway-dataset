@@ -212,48 +212,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Television/Radio Personality [Recorded Voice]"
-      performer: "Michael Kinsley"
-      person_id: "78853"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Television/Radio Personality [Recorded Voice]"
-      performer: "Peter Schweitzer"
-      person_id: "89425"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Television/Radio Personality [Recorded Voice]"
-      performer: "Charlie Rose"
-      person_id: "17232"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Television/Radio Personality [Recorded Voice]"
-      performer: "Susan Stamberg"
-      person_id: "102194"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Television/Radio Personality [Recorded Voice]"
-      performer: "Russ Titelman"
-      person_id: "96909"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Television/Radio Personality [Recorded Voice]"
-      performer: "Sarah Wallace"
-      person_id: "98822"
-      billing: null
-      start: null
-      end: null
-      note: null
   understudies:
     - character: "Billy Robbins; Jimmy; Morrow McCarthy"
       performer: "Drew Barr"
@@ -749,12 +707,6 @@ No pre-Broadway engagement recorded.
 | Television/Radio Personality | Peter Schweitzer |
 | Television/Radio Personality | Russ Titelman |
 | Television/Radio Personality | Sarah Wallace |
-| Television/Radio Personality [Recorded Voice] | Susan Stamberg |
-| Television/Radio Personality [Recorded Voice] | Charlie Rose |
-| Television/Radio Personality [Recorded Voice] | Michael Kinsley |
-| Television/Radio Personality [Recorded Voice] | Peter Schweitzer |
-| Television/Radio Personality [Recorded Voice] | Russ Titelman |
-| Television/Radio Personality [Recorded Voice] | Sarah Wallace |
 | Timber Tucker | Cotter Smith |
 | Unnamed role | John Procaccino |
 | Unnamed role | Kate Burton |

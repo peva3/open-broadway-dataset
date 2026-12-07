@@ -107,13 +107,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Curley’s Wife"
-      performer: "Leighton Meester"
-      person_id: "65825"
-      billing: null
-      start: null
-      end: null
-      note: null
   understudies:
     - character: "George; Slim; Whit; Curley"
       performer: "Michael Dempsey"
@@ -768,7 +761,6 @@ No pre-Broadway engagement recorded.
 | Curley | Alex Morf |
 | Curley's Wife | Erica Lutz |
 | Curley's Wife | Leighton Meester |
-| Curley’s Wife | Leighton Meester |
 | George | James Franco |
 | Lennie | Chris O'Dowd |
 | Slim | Jim Parrack |

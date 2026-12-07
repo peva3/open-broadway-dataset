@@ -44,13 +44,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Mrs. Allen"
-      performer: "Ann Draper"
-      person_id: "5249"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Miss Wills"
       performer: "Carol Joplin"
       person_id: "14749"
@@ -86,13 +79,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Mr. Allen"
-      performer: "Guy Danfort"
-      person_id: "42326"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Dr. Cartier"
       performer: "Guy Sorel"
       person_id: "42377"
@@ -103,13 +89,6 @@ people:
     - character: "Charles Christian Wertenbaker"
       performer: "Henry Fonda"
       person_id: "46122"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dr. Barcet"
-      performer: "John MacKay"
-      person_id: "58036"
       billing: null
       start: null
       end: null
@@ -191,13 +170,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Dr. Ross"
-      performer: "Philip Huston"
-      person_id: "89749"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Dr. James Danielson"
       performer: "Rufus Smith"
       person_id: "96853"
@@ -208,20 +180,6 @@ people:
     - character: "Ginette Hirribarren"
       performer: "Sindee Ann Richards"
       person_id: "100330"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "A Very Old Man"
-      performer: "Sol Frieder"
-      person_id: "100466"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "The Ship's Nurse"
-      performer: "Virginia Downing"
-      person_id: "107854"
       billing: null
       start: null
       end: null
@@ -596,19 +554,16 @@ No pre-Broadway engagement recorded.
 | A News Vendor | Kris Davis |
 | A Nursing Mother; Miss Pieroni; Mrs. Allen | Ann Draper |
 | A Patient; A Visitor; The Man's Wife; The Ship's Nurse | Virginia Downing |
-| A Very Old Man | Sol Frieder |
 | A Waiter; An Orderly; Dr. Gershkorn; Mr. Allen | Guy Danfort |
 | An Orderly | Jon Paul |
 | Carlos | Leo Bloom |
 | Charles Christian Wertenbaker | Henry Fonda |
 | Christian Wertenbaker | Gary Morgan |
 | Daniel Stein | Joseph Campanella |
-| Dr. Barcet | John MacKay |
 | Dr. Barcet; Thomas Loring | John MacKay |
 | Dr. Cartier | Guy Sorel |
 | Dr. James Danielson | Rufus Smith |
 | Dr. Martinez | Peter Levin |
-| Dr. Ross | Philip Huston |
 | Dr. Sala | Cliff Miller |
 | Ginette Hirribarren | Sindee Ann Richards |
 | Lael Tucker Wertenbaker | Olivia de Havilland |
@@ -616,11 +571,8 @@ No pre-Broadway engagement recorded.
 | Michel Etchegarry | Alan Howard |
 | Mirentchu Etchegarry | Nicola Lubitsch |
 | Miss Wills | Carol Joplin |
-| Mr. Allen | Guy Danfort |
-| Mrs. Allen | Ann Draper |
 | Susan Loring | Marian Seldes |
 | The Purser | Daniel Evan |
-| The Ship's Nurse | Virginia Downing |
 | Timberlake Wertenbaker | Leslye Hunter |
 
 Roles are alphabetical; the source does not preserve billing order.

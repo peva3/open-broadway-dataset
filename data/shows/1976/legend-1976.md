@@ -86,13 +86,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "McNally"
-      performer: "J J Quinn"
-      person_id: "49546"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Tumbleweed"
       performer: "James Carrington"
       person_id: "51316"
@@ -138,13 +131,6 @@ people:
     - character: "Virgil Biggers"
       performer: "Stephen Clarke"
       person_id: "101225"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "A Stranger"
-      performer: "Tom Flagg"
-      person_id: "105388"
       billing: null
       start: null
       end: null
@@ -509,7 +495,6 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| A Stranger | Tom Flagg |
 | A Stranger; Clarence | Tom Flagg |
 | Alkali | Ben Slack |
 | Barney-One-Ball | Ron Max |
@@ -525,7 +510,6 @@ No pre-Broadway engagement recorded.
 | Lacy Underwood; McNally | J J Quinn |
 | Mahogany Brown | Chev Rodgers |
 | Mahogany Brown | Shev Rodgers |
-| McNally | J J Quinn |
 | Muley | Munson Hicks |
 | Quince | Robert Anthony |
 | Tumbleweed | Valentine Mayer |

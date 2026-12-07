@@ -30,37 +30,9 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Assistant Manager"
-      performer: "Bert Sheldon"
-      person_id: "9915"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "\"The Best Time of Day\" Singer"
       performer: "Bob Neukum"
       person_id: "12105"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Singer"
-      performer: "Candace Montgomery"
-      person_id: "14121"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "\"Fifth Avenue\" Ensemble"
-      performer: "Carol Bruce"
-      person_id: "14679"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dancer"
-      performer: "Carol Nelson"
-      person_id: "14789"
       billing: null
       start: null
       end: null
@@ -72,93 +44,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Boy in \"I Love Love in New York\""
-      performer: "Dante Di Paolo"
-      person_id: "21221"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "\"Fifth Avenue\" Ensemble"
-      performer: "Dick Bernie"
-      person_id: "23441"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Philip Ashton"
-      performer: "Donald Richards"
-      person_id: "24359"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Singer"
       performer: "Dorothy Pyren"
       person_id: "25339"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Young Girl"
-      performer: "Franca Baldwin"
-      person_id: "34510"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Legionnaire"
-      performer: "George S Irving"
-      person_id: "39347"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Singer"
-      performer: "Gloria Hayden"
-      person_id: "41077"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Street Walker"
-      performer: "Gretchen Houser"
-      person_id: "42073"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Gentleman"
-      performer: "Hank Ladd"
-      person_id: "43051"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Boy in \"A Window on the Avenue\""
-      performer: "Harry Asmus"
-      person_id: "43729"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dancer"
-      performer: "Howard Malone"
-      person_id: "47477"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "\"Vacation in the Store\" Performer"
-      performer: "Jackie Gleason"
-      person_id: "50797"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Girl in \"I Love Love in New York\""
-      performer: "Janet Sayers"
-      person_id: "52941"
       billing: null
       start: null
       end: null
@@ -170,51 +58,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "\"Vacation in the Store\" Performer"
-      performer: "John Coy"
-      person_id: "57177"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "\"Fifth Avenue\" Ensemble"
       performer: "Joyce Mathews"
       person_id: "60534"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Assistant Counter Girl"
-      performer: "Joyce Matthews"
-      person_id: "60536"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Pam"
-      performer: "Judyth Burroughs"
-      person_id: "60825"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "\"The Best Time of Day\" Singer"
-      performer: "Ken Renner"
-      person_id: "63221"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "\"Vacation in the Store\" Performer"
-      performer: "Lee Krieger"
-      person_id: "65646"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Singer"
-      performer: "Leonard Claret"
-      person_id: "66359"
       billing: null
       start: null
       end: null
@@ -233,20 +79,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Girl in \"I Love Love in New York\""
-      performer: "Marian Horosko"
-      person_id: "73211"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "\"If This Is Glamour!\" Singer"
-      performer: "Nancy Walker"
-      person_id: "83611"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Dancer"
       performer: "Robert De Voye"
       person_id: "93970"
@@ -254,72 +86,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Girl in \"A Window on the Avenue\""
-      performer: "Shellie Farrell"
-      person_id: "99726"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Butler"
-      performer: "Ted Allison"
-      person_id: "103166"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Dancer"
       performer: "Ted Cappy"
       person_id: "103185"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dancer"
-      performer: "Tessie Carrano"
-      person_id: "103606"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Trio"
-      performer: "Tina Prescott"
-      person_id: "105143"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ballerina"
-      performer: "Viola Essen"
-      person_id: "107550"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "\"Fifth Avenue\" Ensemble"
-      performer: "Virginia Gorski"
-      person_id: "107884"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dancer"
-      performer: "Wallace Seibert"
-      person_id: "108849"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dancer"
-      performer: "Walter Stane"
-      person_id: "109318"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "\"Fifth Avenue\" Ensemble"
-      performer: "Zachary Solov"
-      person_id: "112484"
       billing: null
       start: null
       end: null
@@ -873,10 +642,6 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | "Chant D'Amour" Singer; "Fifth Avenue" Ensemble; "Santo Dinero" Performer; "Vacation in the Store" Performer; Counter Girl; Daisy; Miss Herkimer; "If This Is Glamour!" Singer | Nancy Walker |
-| "Fifth Avenue" Ensemble | Virginia Gorski |
-| "Fifth Avenue" Ensemble | Zachary Solov |
-| "Fifth Avenue" Ensemble | Carol Bruce |
-| "Fifth Avenue" Ensemble | Dick Bernie |
 | "Fifth Avenue" Ensemble | Joyce Mathews |
 | "Fifth Avenue" Ensemble | Louise Kirtland |
 | "Fifth Avenue" Ensemble; "Fifth Avenue" Singer; "Vacation in the Store" Performer; Second Couple | Virginia Gorski |
@@ -892,34 +657,18 @@ No pre-Broadway engagement recorded.
 | "Fifth Avenue" Ensemble; Detective; Doctor; Legionnaire; Mr. Higgins; Other Customer | Dick Bernie |
 | "Fifth Avenue" Ensemble; Dr. Brown; Insurance Adjuster; Legionnaire; Manager; Mr. Farquarhar | George S Irving |
 | "Fifth Avenue" Ensemble; Pam | Judyth Burroughs |
-| "If This Is Glamour!" Singer | Nancy Walker |
 | "The Best Time of Day" Singer | Bob Neukum |
-| "The Best Time of Day" Singer | Ken Renner |
 | "The Best Time of Day" Singer; Assistant Manager; Singer | Bert Sheldon |
 | "The Best Time of Day" Singer; Boy in "I Love Love in New York"; Dancer; Man | Dante Di Paolo |
 | "The Best Time of Day" Singer; Model; Singer | Ken Renner |
-| "Vacation in the Store" Performer | Jackie Gleason |
-| "Vacation in the Store" Performer | John Coy |
-| "Vacation in the Store" Performer | Lee Krieger |
 | "Vacation in the Store" Performer; Dancer | Robert DeVoye |
-| Assistant Counter Girl | Joyce Matthews |
 | Assistant Counter Girl; Mrs. Schuyler; Nurse | Joyce Matthews |
-| Assistant Manager | Bert Sheldon |
-| Ballerina | Viola Essen |
-| Boy in "A Window on the Avenue" | Harry Asmus |
 | Boy in "A Window on the Avenue"; Boy in "I Love Love in New York"; Dancer | Howard Malone |
 | Boy in "A Window on the Avenue"; Boy in "I Love Love in New York"; Dancer; Man | Harry Asmus |
-| Boy in "I Love Love in New York" | Dante Di Paolo |
 | Boy in "I Love Love in New York"; Dancer; Man; Model | Walter Stane |
-| Butler | Ted Allison |
 | Butler; Legionnaire; Model | Ted Allison |
 | Dancer | Ted Cappy |
-| Dancer | Tessie Carrano |
-| Dancer | Wallace Seibert |
-| Dancer | Walter Stane |
-| Dancer | Carol Nelson |
 | Dancer | Cece Eames |
-| Dancer | Howard Malone |
 | Dancer | Robert De Voye |
 | Dancer; Girl in "A Window on the Avenue"; Girl in "I Love Love in New York"; Lover | Marian Horosko |
 | Dancer; Girl in "A Window on the Avenue"; Girl in "I Love Love in New York"; Street Walker | Gretchen Houser |
@@ -928,26 +677,13 @@ No pre-Broadway engagement recorded.
 | Dancer; Girl in "I Love Love in New York"; Street Walker | Janet Sayers |
 | Dancer; Girl in "I Love Love in New York"; Young Girl | Franca Baldwin |
 | Dancer; Street Walker; Trio | Tessie Carrano |
-| Gentleman | Hank Ladd |
-| Girl in "A Window on the Avenue" | Shellie Farrell |
-| Girl in "I Love Love in New York" | Janet Sayers |
-| Girl in "I Love Love in New York" | Marian Horosko |
-| Legionnaire | George S Irving |
 | Other Customer; Singer | Leonard Claret |
-| Pam | Judyth Burroughs |
-| Philip Ashton | Donald Richards |
-| Singer | Candace Montgomery |
 | Singer | Dorothy Pyren |
-| Singer | Gloria Hayden |
 | Singer | Joan Coburn |
-| Singer | Leonard Claret |
 | Singer | Lucille Udovick |
 | Singer; Trio | Tina Prescott |
 | Singer; Trio | Candace Montgomery |
 | Singer; Trio | Gloria Hayden |
-| Street Walker | Gretchen Houser |
-| Trio | Tina Prescott |
-| Young Girl | Franca Baldwin |
 
 Roles are alphabetical; the source does not preserve billing order.
 

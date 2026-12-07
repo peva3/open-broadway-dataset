@@ -72,23 +72,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Anma"
-      performer: "Koryo Yamada"
-      person_id: "64107"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Nagoya"
       performer: "Minoru Yamanaka"
       person_id: "80346"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Konohana Tayu"
-      performer: "Momoyo Chigusa"
-      person_id: "81580"
       billing: null
       start: null
       end: null
@@ -258,14 +244,12 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| Anma | Koryo Yamada |
 | Anma; Haha | Koryo Yamada |
 | Hiyakashi | Yaisuke Kikuchi |
 | Hiyakashi | Hidichi Iwata |
 | Jingoro | Hajime Mori |
 | Kanebo | Issaku Izumi |
 | Kanjotori | Tokuji Tsuji |
-| Konohana Tayu | Momoyo Chigusa |
 | Konohana Tayu; Ningyo | Momoyo Chigusa |
 | Murasame Tayu | Kazue Ueno |
 | Nagoya | Minoru Yamanaka |

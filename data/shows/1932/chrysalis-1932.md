@@ -170,13 +170,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Mrs. Haron"
-      performer: "Kathleen Comegys"
-      person_id: "62455"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Becky"
       performer: "Kathryn McClure"
       person_id: "62660"
@@ -444,7 +437,6 @@ No pre-Broadway engagement recorded.
 | Michael Haverill | Osgood Perkins |
 | Miss Haskel | Lalive Brownell |
 | Molly | Georgie Lee Hall |
-| Mrs. Haron | Kathleen Comegys |
 | Mrs. Reilly | Hazel Hanna |
 | Mrs. Thomas | Jessie Graham |
 | Nat Davis | Frank Layton |

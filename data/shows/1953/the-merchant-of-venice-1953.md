@@ -107,13 +107,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Court Clerk"
-      performer: "Kevin Riley"
-      person_id: "63706"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Shylock"
       performer: "Luther Adler"
       person_id: "70244"
@@ -170,30 +163,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Court Clerk"
-      performer: "Raymond Johnson"
-      person_id: "91737"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "The Neopolitan Prince"
-      performer: "Richard Astor"
-      person_id: "92480"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Tubal"
       performer: "Richard Venture"
       person_id: "93218"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Prince of Aragon"
-      performer: "Robert Fletcher"
-      person_id: "94108"
       billing: null
       start: null
       end: null
@@ -420,8 +392,6 @@ No pre-Broadway engagement recorded.
 | Antonio | Philip Bourneuf |
 | Balthazar | Albert Duclos |
 | Bassanio | Paul Stevens |
-| Court Clerk | Kevin Riley |
-| Court Clerk | Raymond Johnson |
 | Court Clerk; The English Lord | Kevin Riley |
 | Court Clerk; The German Baron | Raymond Johnson |
 | Court Clerk; The Neopolitan Prince | Richard Astor |
@@ -438,14 +408,12 @@ No pre-Broadway engagement recorded.
 | Lorenzo | Michael Wager |
 | Nerissa | Nancy Marchand |
 | Portia | Margaret Phillips |
-| Prince of Aragon | Robert Fletcher |
 | Prince of Morocco | Earle Hyman |
 | Salarino | Earl Montgomery |
 | Servant to Portia | Steven Thomas |
 | Servant to Portia | Chris Mahan |
 | Shylock | Luther Adler |
 | Solanio | Paul Sparer |
-| The Neopolitan Prince | Richard Astor |
 | Tubal | Richard Venture |
 
 Roles are alphabetical; the source does not preserve billing order.

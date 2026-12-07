@@ -128,13 +128,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Patricia"
-      performer: "Irene Weston"
-      person_id: "48583"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Dancer"
       performer: "Jack Konzal"
       person_id: "50392"
@@ -229,13 +222,6 @@ people:
     - character: "Singer"
       performer: "Paul Wolff"
       person_id: "88099"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Reggie"
-      performer: "Ralph Lowe"
-      person_id: "91113"
       billing: null
       start: null
       end: null
@@ -701,10 +687,8 @@ No pre-Broadway engagement recorded.
 | Jack Chesney | Robert Shackleton |
 | Kitty Verdun | Betty Oakes |
 | Mr. Spettigue | Horace Cooper |
-| Patricia | Irene Weston |
 | Patricia; Singer | Irene Weston |
 | Photographer; Wilkinson | James C Lane |
-| Reggie | Ralph Lowe |
 | Reggie; Singer | Ralph Lowe |
 | Singer | Dorothy Juden |
 | Singer | Ernest Taylor |

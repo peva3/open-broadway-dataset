@@ -30,48 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Ferdy"
-      performer: "Alan Brasington"
-      person_id: "1770"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Whore"
-      performer: "Billi Vitali"
-      person_id: "11335"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Officer"
-      performer: "Brian Sturdivant"
-      person_id: "12958"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Waiter at Anna's"
-      performer: "Bryan Young"
-      person_id: "13320"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Marie Antoinette"
-      performer: "Carl Jessop"
-      person_id: "14309"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Little girl"
-      performer: "Christopher Pennock"
-      person_id: "18133"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Baron von Epp"
       performer: "Dennis King"
       person_id: "23046"
@@ -82,27 +40,6 @@ people:
     - character: "Judge Advocate Jaroslav Kunz"
       performer: "Ed Zimmerman"
       person_id: "26652"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Hofburg Guest"
-      performer: "Eugene Stuckmann"
-      person_id: "32454"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Whore"
-      performer: "Hedy Sontag"
-      person_id: "44922"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Hofburg Guest"
-      performer: "Inge von Reith"
-      person_id: "48284"
       billing: null
       start: null
       end: null
@@ -135,30 +72,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Adjutant"
-      performer: "John Kramer"
-      person_id: "57905"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Col. Mischa Oblensky"
       performer: "Keene Curtis"
       person_id: "62943"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Hofburg Guest"
-      performer: "Luis Lopez Cepero"
-      person_id: "70130"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Hofburg Guest"
-      performer: "Madlyn Cates"
-      person_id: "71490"
       billing: null
       start: null
       end: null
@@ -170,44 +86,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Hofburg Guest"
-      performer: "Marilyn Joseph"
-      person_id: "73849"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Alfred Redl"
       performer: "Maximilian Schell"
       person_id: "77458"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Flunkey"
-      performer: "Michael Goodwin"
-      person_id: "78711"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "2d Lt. Victor Jerzabek"
-      performer: "Noel Craig"
-      person_id: "85088"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Hofburg Guest"
-      performer: "Peter Bartlett"
-      person_id: "89015"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Salome"
-      performer: "Peter Colly"
-      person_id: "89074"
       billing: null
       start: null
       end: null
@@ -257,13 +138,6 @@ people:
     - character: "Steinbauer"
       performer: "Tom VV Tammi"
       person_id: "105657"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Young Man in Cafe"
-      performer: "Warren Burton"
-      person_id: "109479"
       billing: null
       start: null
       end: null
@@ -858,9 +732,7 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| 2d Lt. Victor Jerzabek | Noel Craig |
 | 2d Lt. Victor Jerzabek; Hofburg Guest; Officer; Shepherdess | Noel Craig |
-| Adjutant | John Kramer |
 | Adjutant; Hofburg Guest; Little Boy; Private | John Kramer |
 | Albrecht | John Horn |
 | Alfred Redl | Maximilian Schell |
@@ -873,19 +745,11 @@ No pre-Broadway engagement recorded.
 | Col. Mischa Oblensky | Keene Curtis |
 | Countess Sophia Delyanoff | Salome Jens |
 | Equestrienne; Hofburg Guest; Hotel Head Waiter; Passerby | Eugene Stuckmann |
-| Ferdy | Alan Brasington |
 | Ferdy; Hofburg Guest | Alan Brasington |
-| Flunkey | Michael Goodwin |
 | Flunkey; Little girl; Paul | Christopher Pennock |
 | Flunkey; Lt. Stefan Kovacs | Michael Goodwin |
 | Gen. Conrad von Hotzendorf | Stefan Schnabel |
 | Hilde | Mariclare Costello |
-| Hofburg Guest | Eugene Stuckmann |
-| Hofburg Guest | Inge von Reith |
-| Hofburg Guest | Luis Lopez Cepero |
-| Hofburg Guest | Madlyn Cates |
-| Hofburg Guest | Marilyn Joseph |
-| Hofburg Guest | Peter Bartlett |
 | Hofburg Guest; Hotel Waiter; Shepherdess | Luis Lopez Cepero |
 | Hofburg Guest; Lady of Fashion; Officer; Young Man in Cafe | Warren Burton |
 | Hofburg Guest; Marie Antoinette; Officer | Carl Jessop |
@@ -898,21 +762,13 @@ No pre-Broadway engagement recorded.
 | Hofburg Guest; Whore | Inge von Reith |
 | Judge Advocate Jaroslav Kunz | Ed Zimmerman |
 | Judge Advocate Jaroslav Kunz | Ed Zimmermann |
-| Little girl | Christopher Pennock |
 | Lt. Col. Ludwig von Mohl | Staats Cotsworth |
 | Ludwig Max von Kupfer | Jered Barclay |
-| Marie Antoinette | Carl Jessop |
 | Maximilian von Taussig | Robert Stattel |
-| Officer | Brian Sturdivant |
-| Salome | Peter Colly |
 | Shepherdess | John Handy |
 | Stanitsin | James Dukas |
 | Steinbauer | Tom Tammi |
 | Steinbauer | Tom VV Tammi |
-| Waiter at Anna's | Bryan Young |
-| Whore | Billi Vitali |
-| Whore | Hedy Sontag |
-| Young Man in Cafe | Warren Burton |
 
 Roles are alphabetical; the source does not preserve billing order.
 

@@ -121,13 +121,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Undertaker"
-      performer: "Leigh Whipper"
-      person_id: "65813"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Robbins"
       performer: "Morris McKenny"
       person_id: "81873"
@@ -367,7 +360,6 @@ No pre-Broadway engagement recorded.
 | Sporting Life | Percy Verwayne |
 | The Coroner | Garrett Minturn |
 | The Crab Man; Undertaker | Leigh Whipper |
-| Undertaker | Leigh Whipper |
 
 Roles are alphabetical; the source does not preserve billing order.
 

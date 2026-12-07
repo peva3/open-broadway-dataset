@@ -93,13 +93,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble"
-      performer: "Claire Hooper"
-      person_id: "18360"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Mircourt"
       performer: "Donald Black"
       person_id: "24176"
@@ -557,7 +550,6 @@ No pre-Broadway engagement recorded.
 | Ensemble | William Tasek |
 | Ensemble | Aida Conkey |
 | Ensemble | Charlotte Joyce |
-| Ensemble | Claire Hooper |
 | Ensemble | Doris deLanti |
 | Ensemble | Edna Starck |
 | Ensemble | Esther Lloyd |

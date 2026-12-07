@@ -93,13 +93,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Sergeant Burke"
-      performer: "Lawrence O'Brien"
-      person_id: "65363"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Doc Sanger"
       performer: "Leo Donnelly"
       person_id: "66061"
@@ -339,7 +332,6 @@ No pre-Broadway engagement recorded.
 | Peter Schultz | Victor Kilian |
 | Peter Schultz | Victor Killian |
 | Renee Brennan | Dennie Moore |
-| Sergeant Burke | Lawrence O'Brien |
 | Snake Barlum | Owen Martin |
 | Trendle | Charles Walton |
 | Vic Kane | Donald Beddoe |

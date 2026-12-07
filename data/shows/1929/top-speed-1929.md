@@ -136,13 +136,6 @@ people:
       end: null
       note: null
     - character: "Ensemble"
-      performer: "George Del Drigo"
-      person_id: "38591"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
       performer: "George King"
       person_id: "38966"
       billing: null
@@ -236,13 +229,6 @@ people:
     - character: "Ensemble"
       performer: "Kay Reilly"
       person_id: "62878"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Chauffeur"
-      performer: "Ken Williams"
-      person_id: "63249"
       billing: null
       start: null
       end: null
@@ -639,7 +625,6 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Babs Green | Ginger Rogers |
 | Bellows | Lloyd Pedrick |
-| Chauffeur | Ken Williams |
 | Chauffeur; Ensemble | Ken Williams |
 | Daisy Parker | Sunny Dale |
 | Elmer Peters | Lester Allen |
@@ -660,7 +645,6 @@ No pre-Broadway engagement recorded.
 | Ensemble | Frances Thress |
 | Ensemble | Fred Furman |
 | Ensemble | Gene Johnson |
-| Ensemble | George Del Drigo |
 | Ensemble | George King |
 | Ensemble | Hal Morton |
 | Ensemble | Helen Rauth |

@@ -30,97 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Performer"
-      performer: "Anne Shropshire"
-      person_id: "5913"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Barton Stone"
-      person_id: "8645"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Charles Randall"
-      person_id: "16876"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Clifton James"
-      person_id: "19130"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Dan Priest"
-      person_id: "20726"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Douglas Stark"
-      person_id: "25748"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Garrett Saunders"
-      person_id: "37638"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Glenn Kezer"
-      person_id: "40975"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "John Gerstad"
-      person_id: "57545"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Louise Stubbs"
-      person_id: "69633"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Peter Masterson"
-      person_id: "89323"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Ralph Waite"
-      person_id: "91216"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "William Leach"
-      person_id: "111055"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Lee Harvey Oswald"
       performer: "Peter Masterson"
       person_id: "89323"
@@ -439,19 +348,6 @@ No pre-Broadway engagement recorded.
 | Henry Rogers | Ralph Waite |
 | Lawrence Phelps | Clifton James |
 | Lee Harvey Oswald | Peter Masterson |
-| Performer | William Leach |
-| Performer | Charles Randall |
-| Performer | Clifton James |
-| Performer | Dan Priest |
-| Performer | Douglas Stark |
-| Performer | Garrett Saunders |
-| Performer | Glenn Kezer |
-| Performer | John Gerstad |
-| Performer | Anne Shropshire |
-| Performer | Louise Stubbs |
-| Performer | Barton Stone |
-| Performer | Peter Masterson |
-| Performer | Ralph Waite |
 
 Roles are alphabetical; the source does not preserve billing order.
 

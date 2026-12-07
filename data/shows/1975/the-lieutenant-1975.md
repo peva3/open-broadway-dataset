@@ -37,13 +37,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "\"C\" Company"
-      performer: "Burt Rodriguez"
-      person_id: "13561"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "First General"
       performer: "Chet D'Elia"
       person_id: "17570"
@@ -86,23 +79,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "OCS Sergeant"
-      performer: "Gene Curty"
-      person_id: "37921"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Defense Attorney"
       performer: "Gordon Grody"
       person_id: "41285"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "\"C\" Company"
-      performer: "Jim Litten"
-      person_id: "55506"
       billing: null
       start: null
       end: null
@@ -142,23 +121,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "G.I."
-      performer: "Tom Tofel"
-      person_id: "105642"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Captain"
       performer: "Walt Hunter"
       person_id: "108895"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "C Company"
-      performer: "Steven Boockvor"
-      person_id: "101628"
       billing: null
       start: null
       end: null
@@ -170,13 +135,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "C Company"
-      performer: "Clark James"
-      person_id: "18716"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "C Company; Clergyman"
       performer: "Jim Litten"
       person_id: "55506"
@@ -184,23 +142,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "C Company"
-      performer: "Jim Patrick McMahon"
-      person_id: "55599"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Second General"
       performer: "G Eugene Moose"
       person_id: "37298"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "C Company"
-      performer: "Joseph Pugliese"
-      person_id: "59930"
       billing: null
       start: null
       end: null
@@ -759,15 +703,9 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | "C" Company | Steven Boockvor |
-| "C" Company | Burt Rodriguez |
 | "C" Company | Clark James |
-| "C" Company | Jim Litten |
 | "C" Company | Jim Patrick McMahon |
 | "C" Company | Joseph Pugliese |
-| C Company | Steven Boockvor |
-| C Company | Clark James |
-| C Company | Jim Patrick McMahon |
-| C Company | Joseph Pugliese |
 | C Company; Clergyman | Jim Litten |
 | C Company; G.I. | Tom Tofel |
 | C Company; Prosecutor | Burt Rodriguez |
@@ -775,11 +713,9 @@ No pre-Broadway engagement recorded.
 | Chaplain | Don McGrath |
 | Defense Attorney | Gordon Grody |
 | First General | Chet D'Elia |
-| G.I. | Tom Tofel |
 | Judge; OCS Sergeant | Gene Curty |
 | Lieutenant | Eddie Mekka |
 | New Recruit | Alan K Siegel |
-| OCS Sergeant | Gene Curty |
 | Recruiting Sergeant | Joel Powers |
 | Second General | Eugene Moose |
 | Second General | G Eugene Moose |

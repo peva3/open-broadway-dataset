@@ -37,13 +37,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Priest"
-      performer: "Baylen Thomas"
-      person_id: "8704"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble"
       performer: "Bethany Heinrich"
       person_id: "10358"
@@ -86,13 +79,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble"
-      performer: "Curt Hostetter"
-      person_id: "20109"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Bassanio"
       performer: "David Harbour"
       person_id: "21816"
@@ -114,13 +100,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Antonio's Man"
-      performer: "Glenn Fleshler"
-      person_id: "40965"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble"
       performer: "Happy Anderson"
       person_id: "43145"
@@ -131,13 +110,6 @@ people:
     - character: "Jessica"
       performer: "Heather Lind"
       person_id: "44873"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Balthasar"
-      performer: "Herb Foster"
-      person_id: "46490"
       billing: null
       start: null
       end: null
@@ -257,13 +229,6 @@ people:
     - character: "Prince of Arragon"
       performer: "Charles Kimbrough"
       person_id: "16566"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Herb Foster"
-      person_id: "46490"
       billing: null
       start: null
       end: null
@@ -1224,9 +1189,7 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Antonio | Byron Jennings |
 | Antonio's Man | Bryce Gill |
-| Antonio's Man | Glenn Fleshler |
 | Antonio's Man; Ensemble | Glenn Fleshler |
-| Balthasar | Herb Foster |
 | Balthasar; Ensemble | Herb Foster |
 | Bassanio | Thomas M Hammond |
 | Bassanio | David Harbour |
@@ -1234,7 +1197,6 @@ No pre-Broadway engagement recorded.
 | Ensemble | Bethany Heinrich |
 | Ensemble | Tia James |
 | Ensemble | Brian Keith MacDonald |
-| Ensemble | Curt Hostetter |
 | Ensemble | Dorien Makhloghi |
 | Ensemble | Happy Anderson |
 | Ensemble | Jade Hawk |
@@ -1250,7 +1212,6 @@ No pre-Broadway engagement recorded.
 | Nerissa | Marsha Stephanie Blake |
 | Portia | Kim Martin Cotten |
 | Portia | Lily Rabe |
-| Priest | Baylen Thomas |
 | Prince of Aragon | Charles Kimbrough |
 | Prince of Arragon | Charles Kimbrough |
 | Prince of Morocco | Isaiah Johnson |
@@ -1260,7 +1221,6 @@ No pre-Broadway engagement recorded.
 | Tubal | Richard Topol |
 | Unnamed role | Thomas Michael Hammond |
 | Unnamed role | David Aaron Baker |
-| Unnamed role | Herb Foster |
 
 Roles are alphabetical; the source does not preserve billing order.
 

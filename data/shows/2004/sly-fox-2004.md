@@ -65,13 +65,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "2nd Policeman"
-      performer: "Gordon Joseph Weiss"
-      person_id: "41302"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Crouch's Servant"
       performer: "\"i\" Jason Ma"
       person_id: "53156"
@@ -135,13 +128,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Foxwell J. Sly"
-      performer: "Richard Dreyfuss"
-      person_id: "92675"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "1st Policeman"
       performer: "Robert LaVelle"
       person_id: "94377"
@@ -164,13 +150,6 @@ people:
       end: null
       note: null
     - character: "Unnamed role"
-      performer: "Bronson Pinchot"
-      person_id: "13059"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
       performer: "Richard Libertini"
       person_id: "92921"
       billing: null
@@ -187,13 +166,6 @@ people:
     - character: "Unnamed role"
       performer: "Carol Kane"
       person_id: "14751"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Rachel York"
-      person_id: "90887"
       billing: null
       start: null
       end: null
@@ -866,7 +838,6 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | 1st Policeman | Robert LaVelle |
-| 2nd Policeman | Gordon Joseph Weiss |
 | 2nd Policeman; Bailiff | Gordon Joseph Weiss |
 | 3rd Policeman | Jeff Talbott |
 | Abner Truckle | Bob Dishy |
@@ -877,7 +848,6 @@ No pre-Broadway engagement recorded.
 | Crouch's Servant | "i" Jason Ma |
 | Crouch's Servant | Jason Ma |
 | First Servant | Jeremy Hollingworth |
-| Foxwell J. Sly | Richard Dreyfuss |
 | Foxwell J. Sly; The Judge | Richard Dreyfuss |
 | Jethro Crouch | René Auberjonois |
 | Lawyer Craven | Bronson Pinchot |
@@ -890,11 +860,9 @@ No pre-Broadway engagement recorded.
 | Sly's Servant | Linda Halaska |
 | The Chief of Police | Peter Scolari |
 | Third Servant | Linda Halaska |
-| Unnamed role | Bronson Pinchot |
 | Unnamed role | Carol Kane |
 | Unnamed role | Jason Kravits |
 | Unnamed role | Larry Storch |
-| Unnamed role | Rachel York |
 | Unnamed role | Richard Kind |
 | Unnamed role | Richard Libertini |
 

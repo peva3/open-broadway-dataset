@@ -163,20 +163,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Little Girl [Alternate]"
-      performer: "Meredith Lipson"
-      person_id: "78236"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Little Girl [Alternate]"
-      performer: "Ryan Simpkins"
-      person_id: "97563"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Kim"
       performer: "CJ Wilson"
       person_id: "13922"
@@ -601,8 +587,6 @@ No pre-Broadway engagement recorded.
 | Lars | Stephen Kunken |
 | Little Girl | Meredith Lipson |
 | Little Girl | Ryan Simpkins |
-| Little Girl [Alternate] | Meredith Lipson |
-| Little Girl [Alternate] | Ryan Simpkins |
 | Mette | Carrie Preston |
 | Mette | Natalie Gold |
 | Michael | Jeremy Sisto |

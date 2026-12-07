@@ -31,58 +31,9 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Melina"
-      performer: "Donna Liggitt Forbes"
-      person_id: "24457"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Chorus Boy"
-      performer: "Jack Landron"
-      person_id: "50403"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Writer"
-      performer: "Liz Sheridan"
-      person_id: "68144"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Nick"
-      performer: "Lou Criscuolo"
-      person_id: "68876"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Muffy Weathersford"
       performer: "Mary Bracken Phillips"
       person_id: "75617"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Uncle Larry"
-      performer: "Phil Leeds"
-      person_id: "89594"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Not-So-Grand Lama"
-      performer: "Randee Heller"
-      person_id: "91310"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Native No. 1"
-      performer: "Robert Darnell"
-      person_id: "93960"
       billing: null
       start: null
       end: null
@@ -416,22 +367,15 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Chief; Chorus Boy; Dr. Krauss; Harrison Fairchild III; Not-So-Grand Lama; Town Drunk; Uncle Larry | Phil Leeds |
-| Chorus Boy | Jack Landron |
 | Chorus Boy; Deuteronomy; Nick; Not-So-Grand Lama; Witch Doctor; Writer | Lou Criscuolo |
 | Chorus Boy; Exodus; Grand Lama; Native No. 1; Stavos; Winston; Writer | Robert Darnell |
 | Chorus Boy; Genesis; Marco; Native No. 5; Not-So-Grand Lama; Writer | Jack Landron |
 | Gypsy; Helena; Native No. 4; Not-So-Grand Lama; Writer | Randee Heller |
 | Harrison Fairchild IV | Samuel D. Ratcliffe |
 | Mama; Native No. 3; Not-So-Grand Lama; Patience Fairchild; Star; Writer | Liz Sheridan |
-| Melina | Donna Liggitt Forbes |
 | Melina; Native No. 2; Starlet | Donna Liggitt Forbes |
 | Muffy Weathersford | Mary Bracken Phillips |
-| Native No. 1 | Robert Darnell |
-| Nick | Lou Criscuolo |
 | Nick | Louis Criscuolo |
-| Not-So-Grand Lama | Randee Heller |
-| Uncle Larry | Phil Leeds |
-| Writer | Liz Sheridan |
 
 Roles are alphabetical; the source does not preserve billing order.
 

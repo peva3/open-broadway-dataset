@@ -44,23 +44,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "The Painter"
-      performer: "Ellen Lancaster"
-      person_id: "29954"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Max"
       performer: "Garry D Williams"
       person_id: "37650"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Second Blind Man"
-      performer: "Gordon Joseph Weiss"
-      person_id: "41302"
       billing: null
       start: null
       end: null
@@ -79,51 +65,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Reporter"
-      performer: "Jarlath Conroy"
-      person_id: "53078"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Mike"
       performer: "John Jason"
       person_id: "57834"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Karl Schill"
-      performer: "Kelly Walters"
-      person_id: "63112"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Egg Man"
-      performer: "Paul Kandel"
-      person_id: "87741"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Hofbauer"
-      performer: "Richard Levine"
-      person_id: "92918"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Wechsler"
-      performer: "Timothy Britten Parker"
-      person_id: "105037"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Professor Muller"
-      performer: "Tom Tammi"
-      person_id: "105632"
       billing: null
       start: null
       end: null
@@ -590,22 +534,14 @@ No pre-Broadway engagement recorded.
 | Burgomaster | Doug Stender |
 | Claire Zachanassian | Jane Alexander |
 | Doctor Nusslin; Egg Man; Pastor | Paul Kandel |
-| Egg Man | Paul Kandel |
 | Fifth Man; Professor Muller | Tom Tammi |
 | First Blind Man; Karl Schill; Station Master; Townsman | Kelly Walters |
 | First Woman; Frau Schill; Sacristan; The Painter | Ellen Lancaster |
 | Frau Burgomaster; Police Chief Schultz; Reporter; Vogel | Jarlath Conroy |
 | Helmesberger | Daniel P Donnelly |
-| Hofbauer | Richard Levine |
-| Karl Schill | Kelly Walters |
 | Max | Garry D Williams |
 | Mike | John Jason |
 | Ottilie Schill; Pedro Cabral; Wechsler | Timothy Britten Parker |
-| Professor Muller | Tom Tammi |
-| Reporter | Jarlath Conroy |
-| Second Blind Man | Gordon Joseph Weiss |
-| The Painter | Ellen Lancaster |
-| Wechsler | Timothy Britten Parker |
 
 Roles are alphabetical; the source does not preserve billing order.
 

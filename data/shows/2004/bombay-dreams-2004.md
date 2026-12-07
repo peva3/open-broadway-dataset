@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Salim"
-      performer: "Aalok Mehta"
-      person_id: "455"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble"
       performer: "Aaron J Albano"
       person_id: "481"
@@ -51,23 +44,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble"
-      performer: "Anjali Bhimani"
-      person_id: "5174"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Rani"
       performer: "Ayesha Dharker"
       person_id: "7872"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Eunuch"
-      performer: "Bobby Pestka"
-      person_id: "12320"
       billing: null
       start: null
       end: null
@@ -100,13 +79,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Eunuch"
-      performer: "Darryl Semira"
-      person_id: "21349"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Vikram"
       performer: "Deep Katdare"
       person_id: "22790"
@@ -117,20 +89,6 @@ people:
     - character: "Ensemble"
       performer: "Dell Howlett"
       person_id: "22847"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Gabriel Burrafato"
-      person_id: "37428"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Ian Jutsun"
-      person_id: "47925"
       billing: null
       start: null
       end: null
@@ -150,22 +108,8 @@ people:
       end: null
       note: null
     - character: "Ensemble"
-      performer: "Jolly Abraham"
-      person_id: "59004"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
       performer: "Kafi Pierre"
       person_id: "61687"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Eunuch"
-      performer: "Kirk Torigoe"
-      person_id: "63933"
       billing: null
       start: null
       end: null
@@ -220,13 +164,6 @@ people:
       end: null
       note: null
     - character: "Ensemble"
-      performer: "Mueen Jahan Ahmad"
-      person_id: "82867"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
       performer: "Mueen Jahan Ahman"
       person_id: "82868"
       billing: null
@@ -250,20 +187,6 @@ people:
     - character: "Performer"
       performer: "Rommy Sandhu"
       person_id: "95588"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Eunuch"
-      performer: "Ron Nahass"
-      person_id: "95658"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Sarah Ripard"
-      person_id: "98791"
       billing: null
       start: null
       end: null
@@ -292,13 +215,6 @@ people:
     - character: "Sweetie"
       performer: "Sriram Ganesan"
       person_id: "100721"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Hard Hat"
-      performer: "Suresh John"
-      person_id: "102017"
       billing: null
       start: null
       end: null
@@ -345,13 +261,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Movie Akaash"
-      performer: "Zahf Paroo"
-      person_id: "112494"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Unnamed role"
       performer: "Tamyra Gray"
       person_id: "pbp-tamyragray"
@@ -362,27 +271,6 @@ people:
     - character: "Unnamed role"
       performer: "Yolande Bavan"
       person_id: "112298"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Anjali Bhimani"
-      person_id: "5174"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Munna [Alternate]"
-      performer: "Tanvir Gopal"
-      person_id: "103054"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Munna [Alternate]"
-      performer: "Neil Jay Shastri"
-      person_id: "84134"
       billing: null
       start: null
       end: null
@@ -1803,21 +1691,15 @@ No pre-Broadway engagement recorded.
 | Ensemble | Dani Jazzar |
 | Ensemble | Danny Pathan |
 | Ensemble | Dell Howlett |
-| Ensemble | Gabriel Burrafato |
-| Ensemble | Ian Jutsun |
 | Ensemble | Aaron J Albano |
-| Ensemble | Anjali Bhimani |
 | Ensemble | James R Whittington |
-| Ensemble | Jolly Abraham |
 | Ensemble | Kafi Pierre |
 | Ensemble | Krystal Kiran Garib |
 | Ensemble | Lisa Stevens |
 | Ensemble | Michelle Nigalan |
 | Ensemble | Miriam Laube |
-| Ensemble | Mueen Jahan Ahmad |
 | Ensemble | Mueen Jahan Ahman |
 | Ensemble | Nicole Winhoffer |
-| Ensemble | Sarah Ripard |
 | Ensemble | Shane Bland |
 | Ensemble | Sheetal Gandhi |
 | Ensemble | Sheetal Ghandi |
@@ -1834,26 +1716,16 @@ No pre-Broadway engagement recorded.
 | Ensemble; Salim | Aalok Mehta |
 | Ensemble; Shaheen | Jolly Abraham |
 | Ensemble; Wedding Qawali Singer | Ian Jutsun |
-| Eunuch | Bobby Pestka |
-| Eunuch | Darryl Semira |
-| Eunuch | Kirk Torigoe |
-| Eunuch | Ron Nahass |
-| Hard Hat | Suresh John |
 | Madan | Marvin L Ishmael |
-| Movie Akaash | Zahf Paroo |
 | Munna | Tanvir Gopal |
 | Munna | Neil Jay Shastri |
-| Munna [Alternate] | Tanvir Gopal |
-| Munna [Alternate] | Neil Jay Shastri |
 | Performer | JR Whittington |
 | Performer | Rommy Sandhu |
 | Priya | Anisha Nagarajan |
 | Rani | Ayesha Dharker |
-| Salim | Aalok Mehta |
 | Shanti | Madhur Jaffrey |
 | Sweetie | Sriram Ganesan |
 | Unnamed role | Yolande Bavan |
-| Unnamed role | Anjali Bhimani |
 | Unnamed role | Tamyra Gray |
 | Vikram | Deep Katdare |
 

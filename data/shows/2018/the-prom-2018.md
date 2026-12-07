@@ -44,13 +44,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble"
-      performer: "Becca Lee"
-      person_id: "8963"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Dee Dee Allen"
       performer: "Beth Leavel"
       person_id: "10312"
@@ -93,23 +86,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble"
-      performer: "Courtney Balan"
-      person_id: "19899"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Performer"
       performer: "David Josefsberg"
       person_id: "21896"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Drew Redington"
-      person_id: "25832"
       billing: null
       start: null
       end: null
@@ -156,23 +135,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble"
-      performer: "Josh Franklin"
-      person_id: "60301"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Sheldon Saperstein"
       performer: "Josh Lamon"
       person_id: "60311"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Kalyn West"
-      person_id: "61722"
       billing: null
       start: null
       end: null
@@ -208,13 +173,6 @@ people:
     - character: "Ensemble"
       performer: "Sheldon Henry"
       person_id: "99681"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Teddy Toye"
-      person_id: "103360"
       billing: null
       start: null
       end: null
@@ -1608,21 +1566,15 @@ No pre-Broadway engagement recorded.
 | Barry Glickman | Brooks Ashmanskas |
 | Dee Dee Allen | Beth Leavel |
 | Emma | Caitlin Kinnunen |
-| Ensemble | Teddy Toye |
 | Ensemble | Vasthy Mompoint |
 | Ensemble | Wayne Mackins |
 | Ensemble | Brittany Zeinstra |
-| Ensemble | Courtney Balan |
-| Ensemble | Drew Redington |
 | Ensemble | Fernell Hogan II |
 | Ensemble | Jack Sippel |
 | Ensemble | Jerusha Cavazos |
 | Ensemble | Joomin Hwang |
-| Ensemble | Josh Franklin |
-| Ensemble | Kalyn West |
 | Ensemble | Anthony Norman |
 | Ensemble | Mary Antonini |
-| Ensemble | Becca Lee |
 | Ensemble | Shelby Finnie |
 | Ensemble | Sheldon Henry |
 | Ensemble | Fernell Hogan |

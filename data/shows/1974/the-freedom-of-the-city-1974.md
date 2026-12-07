@@ -30,55 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Performer"
-      performer: "Gordon Gould"
-      person_id: "41282"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Henderson Forsythe"
-      person_id: "45874"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Joe Ponazecki"
-      person_id: "56470"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Kate Reid"
-      person_id: "62113"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Lenny Baker"
-      person_id: "65976"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Reno Roop"
-      person_id: "92251"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "William Bogert"
-      person_id: "110270"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Skinner"
       performer: "Lenny Baker"
       person_id: "65976"
@@ -409,13 +360,6 @@ No pre-Broadway engagement recorded.
 | Liam O'Kelly | Gordon Gould |
 | Lily | Kate Reid |
 | Michael | Allan Carlsen |
-| Performer | William Bogert |
-| Performer | Gordon Gould |
-| Performer | Henderson Forsythe |
-| Performer | Joe Ponazecki |
-| Performer | Kate Reid |
-| Performer | Lenny Baker |
-| Performer | Reno Roop |
 | Police Constable; Professor Cuppley | Edward Holmes |
 | Pressman; Soldier | Reno Roop |
 | Priest | Henderson Forsythe |

@@ -114,13 +114,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Suzanne"
-      performer: "Georgina Dieter"
-      person_id: "39821"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble"
       performer: "Gertrude Rittenhouse"
       person_id: "40349"
@@ -236,13 +229,6 @@ people:
     - character: "Ensemble"
       performer: "Siegfried Langer"
       person_id: "100202"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Theo Van Tassell"
-      person_id: "104090"
       billing: null
       start: null
       end: null
@@ -446,7 +432,6 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Ensemble | Siegfried Langer |
-| Ensemble | Theo Van Tassell |
 | Ensemble | Vera Mueller |
 | Ensemble | Winifred McClary |
 | Ensemble | Buck Williams |
@@ -480,7 +465,6 @@ No pre-Broadway engagement recorded.
 | Notary | Robert Capron |
 | Serpolette | Vivian Hart |
 | Suzanne | Detmar Poppen |
-| Suzanne | Georgina Dieter |
 | Suzanne; Ensemble | Georgina Dieter |
 
 Roles are alphabetical; the source does not preserve billing order.

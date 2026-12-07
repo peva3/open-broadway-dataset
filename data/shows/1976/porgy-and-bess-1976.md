@@ -86,13 +86,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Mingo"
-      performer: "Bernard Thacker"
-      person_id: "9699"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Clara"
       performer: "Betty D Lane"
       person_id: "10551"
@@ -115,13 +108,6 @@ people:
       end: null
       note: null
     - character: "Performer"
-      performer: "Carol Brice"
-      person_id: "14677"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
       performer: "Clamma Cale"
       person_id: "18440"
       billing: null
@@ -138,13 +124,6 @@ people:
     - character: "Ensemble"
       performer: "Cora Johnson"
       person_id: "19683"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Undertaker"
-      performer: "Cornel Richie"
-      person_id: "19796"
       billing: null
       start: null
       end: null
@@ -226,23 +205,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Robbins"
-      performer: "Glover Parham"
-      person_id: "41174"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Detective"
       performer: "Hansford Rowe"
       person_id: "43138"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Jim"
-      performer: "Hartwell Mace"
-      person_id: "44542"
       billing: null
       start: null
       end: null
@@ -304,20 +269,6 @@ people:
       end: null
       note: null
     - character: "Ensemble"
-      performer: "Mervin Wallace"
-      person_id: "78313"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Myra Merritt"
-      person_id: "83136"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
       performer: "Naomi Moody"
       person_id: "83677"
       billing: null
@@ -327,20 +278,6 @@ people:
     - character: "Ensemble"
       performer: "Patricia McDermott"
       person_id: "87049"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Strawberry Woman"
-      performer: "Phyllis Bash"
-      person_id: "90006"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Raymond Bazemore"
-      person_id: "91670"
       billing: null
       start: null
       end: null
@@ -369,20 +306,6 @@ people:
     - character: "Jasbo Brown"
       performer: "Ross Reimueller"
       person_id: "96415"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Shirley Baines"
-      person_id: "99881"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Crab Man"
-      performer: "Steven Alex Cole"
-      person_id: "101616"
       billing: null
       start: null
       end: null
@@ -1204,7 +1127,6 @@ No pre-Broadway engagement recorded.
 | Bess | Irene Oliver |
 | Clara | Betty D Lane |
 | Coroner | John B Ross |
-| Crab Man | Steven Alex Cole |
 | Crab Man; Ensemble | Steven Alex Cole |
 | Crown | George Robert Merritt |
 | Crown | Andrew Hyde Smith |
@@ -1227,17 +1149,13 @@ No pre-Broadway engagement recorded.
 | Ensemble | Kenneth Bates |
 | Ensemble | Kenneth Hamilton |
 | Ensemble | Loretta Holkmann |
-| Ensemble | Mervin Wallace |
 | Ensemble | Barbara Ann Webb |
 | Ensemble | Barbara Buck |
 | Ensemble | Barbara L Young |
-| Ensemble | Myra Merritt |
 | Ensemble | Naomi Moody |
 | Ensemble | Patricia McDermott |
-| Ensemble | Raymond Bazemore |
 | Ensemble | Roberta Long |
 | Ensemble | Rodrick Ross |
-| Ensemble | Shirley Baines |
 | Ensemble; Frazier | Raymond Bazemore |
 | Ensemble; Jim | Hartwell Mace |
 | Ensemble; Mingo | Bernard Thacker |
@@ -1247,26 +1165,20 @@ No pre-Broadway engagement recorded.
 | Ensemble; Undertaker | Cornel Richie |
 | Jake | Curtis Dickson |
 | Jasbo Brown | Ross Reimueller |
-| Jim | Hartwell Mace |
 | Lily; Ensemble | Myra Merritt |
 | Maria | Carol Brice |
-| Mingo | Bernard Thacker |
 | Mr. Archdale | Kenneth Barry |
 | Performer | Betty Lane |
 | Performer | Wilma Shakesnider |
-| Performer | Carol Brice |
 | Performer | Clamma Cale |
 | Policeman | William Gammon |
 | Porgy | Donnie Ray Albert |
 | Porgy | Abraham Lind Oquendo |
 | Porgy | Robert Mosley |
-| Robbins | Glover Parham |
 | Scipio | Alex Carrington |
 | Serena | Wilma A Shakesnider |
 | Serena | Delores Ivory Davis |
 | Sportin' Life | Larry Marshall |
-| Strawberry Woman | Phyllis Bash |
-| Undertaker | Cornel Richie |
 
 Roles are alphabetical; the source does not preserve billing order.
 

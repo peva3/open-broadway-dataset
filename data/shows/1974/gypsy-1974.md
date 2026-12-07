@@ -65,13 +65,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Newsboy"
-      performer: "Craig Brown"
-      person_id: "19955"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "L.A."
       performer: "David Lawson"
       person_id: "21968"
@@ -93,13 +86,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "George"
-      performer: "Don Potter"
-      person_id: "24074"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Balloon Girl"
       performer: "Donna Elio"
       person_id: "24442"
@@ -107,23 +93,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Phil"
-      performer: "Ed Riley"
-      person_id: "26624"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Gigolo"
       performer: "Edith Ann"
       person_id: "26992"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Miss Cratchitt"
-      performer: "Gloria Rossi"
-      person_id: "41130"
       billing: null
       start: null
       end: null
@@ -145,13 +117,6 @@ people:
     - character: "Hollywood Blonde"
       performer: "Jinny Kordek"
       person_id: "55729"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Cigar"
-      performer: "John C Becher"
-      person_id: "57013"
       billing: null
       start: null
       end: null
@@ -205,13 +170,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Hollywood Blonde"
-      performer: "Patricia Richardson"
-      person_id: "87099"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Herbie"
       performer: "Rex Robbins"
       person_id: "92332"
@@ -236,13 +194,6 @@ people:
     - character: "Newsboy"
       performer: "Sean Rule"
       person_id: "99171"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Bougeron-Cochon"
-      performer: "Serhij Bohdan"
-      person_id: "99322"
       billing: null
       start: null
       end: null
@@ -871,13 +822,10 @@ No pre-Broadway engagement recorded.
 | Balloon Girl | Donna Elio |
 | Balloon Girl | Donna Marie Asbury |
 | Boston; Bougeron-Cochon | Serhij Bohdan |
-| Bougeron-Cochon | Serhij Bohdan |
 | Chowsie | Peewee |
-| Cigar | John C Becher |
 | Cigar; Kringelein; Uncle Jocko | John C Becher |
 | Clarence (and his classic clarinet); Newsboy | Craig Brown |
 | Electra | Sally Cooke |
-| George | Don Potter |
 | George; Mr. Goldstone | Don Potter |
 | Gigolo | Edith Ann |
 | Herbie | Rex Robbins |
@@ -885,7 +833,6 @@ No pre-Broadway engagement recorded.
 | Hollywood Blonde | Jinny Kordek |
 | Hollywood Blonde | Marilyn Olson |
 | Hollywood Blonde | Pat Cody |
-| Hollywood Blonde | Patricia Richardson |
 | Hollywood Blonde; Waitress | Patricia Richardson |
 | June | Maureen Moore |
 | L.A. | David Lawson |
@@ -893,13 +840,10 @@ No pre-Broadway engagement recorded.
 | Louise | Zan Charisse |
 | Maid | Bonnie Walker |
 | Mazeppa; Miss Cratchitt | Gloria Rossi |
-| Miss Cratchitt | Gloria Rossi |
-| Newsboy | Craig Brown |
 | Newsboy | Anthony Marciona |
 | Newsboy | Mark Santoro |
 | Newsboy | Sean Rule |
 | Pastey | Richard J Sabellico |
-| Phil | Ed Riley |
 | Phil; Pop | Ed Riley |
 | Rose | Angela Lansbury |
 | San Diego | Dennis Karr |

@@ -646,13 +646,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "English Dancer"
-      performer: "Paula Lind"
-      person_id: "88152"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Chorus"
       performer: "Pauline Hall"
       person_id: "88262"
@@ -705,13 +698,6 @@ people:
     - character: "Chorus"
       performer: "Richard Rowley"
       person_id: "93099"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Chorus"
-      performer: "Roberta Curry"
-      person_id: "95047"
       billing: null
       start: null
       end: null
@@ -1191,7 +1177,6 @@ No pre-Broadway engagement recorded.
 | Chorus | Raymond Toben |
 | Chorus | Rene Berteau |
 | Chorus | Richard Rowley |
-| Chorus | Roberta Curry |
 | Chorus | Ross Ericksen |
 | Chorus | Rowena Baker |
 | Chorus | Ruth Bieber |
@@ -1201,7 +1186,6 @@ No pre-Broadway engagement recorded.
 | Countess of Kerhill | Hazel Glen |
 | Earl of Kerhill | Fred Tiden |
 | English Dancer | Helen Grenelle |
-| English Dancer | Paula Lind |
 | English Dancer; Lily | Paula Lind |
 | Gloomy | Earl Mayne |
 | Happy | Jay Fassett |

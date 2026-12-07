@@ -37,62 +37,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Performer"
-      performer: "Christopher Man"
-      person_id: "18112"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Collin Wilcox"
-      person_id: "19378"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Ed Crowley"
-      person_id: "26546"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Ed Preble"
-      person_id: "26616"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Fritzi Burr"
-      person_id: "37224"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Jack Kelly"
-      person_id: "50376"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Martha Greenhouse"
-      person_id: "75093"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Ned Wertimer"
-      person_id: "84071"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Sylvia Goldman"
       performer: "Fritzi Burr"
       person_id: "37224"
@@ -402,15 +346,7 @@ No pre-Broadway engagement recorded.
 | Canvasser | Ed Preble |
 | Fred Smith | Arlen Snyder |
 | Julie Crane | Collin Wilcox |
-| Performer | Christopher Man |
-| Performer | Collin Wilcox |
-| Performer | Ed Crowley |
-| Performer | Ed Preble |
-| Performer | Fritzi Burr |
-| Performer | Jack Kelly |
 | Performer | Arlen Dean Snyder |
-| Performer | Martha Greenhouse |
-| Performer | Ned Wertimer |
 | Phil Brennan | Jack Kelly |
 | Richie Goldman | Christopher Man |
 | Stan Smith | Ed Crowley |

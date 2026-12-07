@@ -79,13 +79,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Performer"
-      performer: "Carmen Balthrop"
-      person_id: "14603"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Treemonisha Chorus"
       performer: "Christine Spencer"
       person_id: "17975"
@@ -100,23 +93,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Performer"
-      performer: "Cora Johnson"
-      person_id: "19683"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Treemonisha Chorus"
       performer: "Cornel Richie"
       person_id: "19796"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Curtis Rayam"
-      person_id: "20143"
       billing: null
       start: null
       end: null
@@ -142,23 +121,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Cephus"
-      performer: "Dwight Ransom"
-      person_id: "25984"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Treemonisha Chorus"
       performer: "Earl L Baker"
       person_id: "26402"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Edward Pierson"
-      person_id: "28209"
       billing: null
       start: null
       end: null
@@ -254,13 +219,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Monisha"
-      performer: "Lorna Myers"
-      person_id: "68695"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Treemonisha Dancer"
       performer: "Mabel Robinson"
       person_id: "71090"
@@ -320,13 +278,6 @@ people:
     - character: "Treemonisha Chorus"
       performer: "Peter Whitehead"
       person_id: "89477"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Raymond Bazemore"
-      person_id: "91670"
       billing: null
       start: null
       end: null
@@ -792,20 +743,13 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Andy | Kenneth Hicks |
-| Cephus | Dwight Ransom |
 | Cephus; Treemonisha Chorus | Dwight Ransom |
 | Lucy | Cora Johnson |
 | Luddud | Dorceal Duckens |
 | Monisha | Betty Allen |
-| Monisha | Lorna Myers |
 | Monisha; Treemonisha Chorus | Lorna Myers |
 | Ned | Willard White |
 | Parson Alltalk | Edward Pierson |
-| Performer | Carmen Balthrop |
-| Performer | Cora Johnson |
-| Performer | Curtis Rayam |
-| Performer | Edward Pierson |
-| Performer | Raymond Bazemore |
 | Remus | Curtis Rayam |
 | Simon | Raymond Bazemore |
 | Treemonisha | Carmen Balthrop |

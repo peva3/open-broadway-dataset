@@ -37,37 +37,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Assistant Director"
-      performer: "Brooks Ashmanskas"
-      person_id: "13086"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Secretary"
-      performer: "Christine Pedi"
-      person_id: "17963"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Performer"
       performer: "Courtney Young"
       person_id: "19917"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Cerine/Kitty"
-      performer: "Cynthia Onrubia"
-      person_id: "20226"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Chain Gang"
-      performer: "Denis Jones"
-      person_id: "22941"
       billing: null
       start: null
       end: null
@@ -79,23 +51,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Newsboy"
-      performer: "Jeffrey Hankinson"
-      person_id: "54298"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Belle"
       performer: "Jennifer Allen"
       person_id: "54496"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Suzie"
-      performer: "Joanne McHugh"
-      person_id: "56137"
       billing: null
       start: null
       end: null
@@ -114,37 +72,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Nurse"
-      performer: "Kimberly Lyon"
-      person_id: "63856"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "The Drunk"
-      performer: "Martin Short"
-      person_id: "75363"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Belle's Boys/Chain Gang"
       performer: "Michael Arnold"
       person_id: "78423"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Greensleeves"
-      performer: "Michael McEachran"
-      person_id: "78962"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "German Soldier"
-      performer: "Michael McGrath"
-      person_id: "78970"
       billing: null
       start: null
       end: null
@@ -163,13 +93,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Kleeg"
-      performer: "Peter Benson"
-      person_id: "89024"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Colette/Roxane"
       performer: "Roxane Barlow"
       person_id: "96457"
@@ -177,23 +100,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Momma"
-      performer: "Ruth Williamson"
-      person_id: "97487"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Amos Pinchley; Benny Buchsbaum; Fred Poitrine; Noble Eggleston; Otto Schnitzler; Prince Cherney; The Drunk; Val du Val"
       performer: "Martin Short"
       person_id: "75363"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Colette; Roxane"
-      performer: "Roxane Barlow"
-      person_id: "96457"
       billing: null
       start: null
       end: null
@@ -1068,7 +977,6 @@ No pre-Broadway engagement recorded.
 | 2nd Sailor; Belle's Boy; Chain Gang; Justice; Newsboy | Jeffrey Hankinson |
 | Amos Pinchley; Benny Buchsbaum; Fred Poitrine; Noble Eggleston; Otto Schnitzler; Prince Cherney; The Drunk; Val du Val | Martin Short |
 | Army Nurse; Casino Woman; Christine; Maid; Ms. Kepplewhite; Secretary | Christine Pedi |
-| Assistant Director | Brooks Ashmanskas |
 | Assistant Director; Doctor; Pinchley Junior; Steward | Brooks Ashmanskas |
 | Attorney; Captain; General; Kleeg; Maitre D'; Preacher; Victor | Peter Benson |
 | Belle | Faith Prince |
@@ -1081,26 +989,14 @@ No pre-Broadway engagement recorded.
 | Boom Boom Girl; Cerine; Kitty | Cynthia Onrubia |
 | Boom Boom Girl; Nurse | Kimberly Lyon |
 | Boom Boom Girl; Suzie | Joanne McHugh |
-| Cerine/Kitty | Cynthia Onrubia |
-| Chain Gang | Denis Jones |
 | Colette/Roxane | Roxane Barlow |
-| Colette; Roxane | Roxane Barlow |
-| German Soldier | Michael McGrath |
-| Greensleeves | Michael McEachran |
 | Greensleeves; Movie "King"; Sergeant | Michael McEachran |
-| Kleeg | Peter Benson |
 | Lucky | Michael Park |
-| Momma | Ruth Williamson |
 | Momma; Mrs. Eggleston | Ruth Williamson |
-| Newsboy | Jeffrey Hankinson |
-| Nurse | Kimberly Lyon |
 | Performer | Courtney Young |
 | Performer | Joey Pizzi |
 | Performer | Josh Prince |
 | Ramona | Andrea Chamberlain |
-| Secretary | Christine Pedi |
-| Suzie | Joanne McHugh |
-| The Drunk | Martin Short |
 
 Roles are alphabetical; the source does not preserve billing order.
 

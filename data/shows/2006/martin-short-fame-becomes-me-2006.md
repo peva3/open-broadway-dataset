@@ -114,13 +114,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Unnamed role"
-      performer: "Nicole Parker"
-      person_id: "84792"
-      billing: null
-      start: null
-      end: null
-      note: null
   understudies:
     - character: "Comedy All Star (Standby for Mr. Shaiman)"
       performer: "Charlie Alterman"
@@ -970,7 +963,6 @@ No pre-Broadway engagement recorded.
 | Martin Short | Martin Short |
 | Performer | Martin Short |
 | Unnamed role | Donna Vivino |
-| Unnamed role | Nicole Parker |
 
 Roles are alphabetical; the source does not preserve billing order.
 

@@ -100,13 +100,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Flora Grantley"
-      performer: "Jane Archer"
-      person_id: "52462"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Bella Manchester"
       performer: "Joan Wetmore"
       person_id: "56059"
@@ -413,7 +406,6 @@ No pre-Broadway engagement recorded.
 | Ensemble | Ronnie Raymond |
 | Ensemble | Sanders Draper |
 | Ensemble; Flora Grantley | Jane Archer |
-| Flora Grantley | Jane Archer |
 | George | Robert Chisholm |
 | Julian Bromley | Winston O'Keefe |
 | Kate Gill | Marcy Wescott |

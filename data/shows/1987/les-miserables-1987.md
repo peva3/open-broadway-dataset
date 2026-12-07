@@ -43,20 +43,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Factory Girl"
-      performer: "Ann Crumb"
-      person_id: "5231"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Chain Gang"
-      performer: "Anthony Crivello"
-      person_id: "6152"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Gavroche"
       performer: "Braden Danner"
       person_id: "12592"
@@ -74,13 +60,6 @@ people:
     - character: "Young Eponine"
       performer: "Chrissie McDonald"
       person_id: "17792"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Old Woman"
-      performer: "Cindy Benson"
-      person_id: "18262"
       billing: null
       start: null
       end: null
@@ -107,22 +86,8 @@ people:
       end: null
       note: null
     - character: "Whore"
-      performer: "Frances Ruffelle"
-      person_id: "34809"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Whore"
       performer: "Gretchen Kingsley Weihe"
       person_id: "42077"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Young Girl"
-      performer: "Jane Bodle"
-      person_id: "52485"
       billing: null
       start: null
       end: null
@@ -134,20 +99,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Drinker"
-      performer: "Jesse Corti"
-      person_id: "55099"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Whore"
-      performer: "Joanna Glushak"
-      person_id: "56083"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Old Couple (Man)"
       performer: "John Dewar"
       person_id: "57268"
@@ -155,72 +106,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Innkeeper"
-      performer: "John Norman"
-      person_id: "58243"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Performer"
       performer: "Jordan Leeds"
       person_id: "59259"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Chain Gang"
-      performer: "Joseph Kolinski"
-      person_id: "59737"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Cosette"
-      performer: "Judy Kuhn"
-      person_id: "60797"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Whore"
-      performer: "Kelli James"
-      person_id: "63058"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Brujon"
-      performer: "Kevin Marcum"
-      person_id: "63670"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Thénardier"
-      performer: "Leo Burmester"
-      person_id: "66045"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Woman Worker"
-      performer: "Marcie Shaw"
-      person_id: "72200"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Babet"
-      performer: "Marcus Lovett"
-      person_id: "72228"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Chain Gang"
-      performer: "Michael Maguire"
-      person_id: "78928"
       billing: null
       start: null
       end: null
@@ -239,13 +127,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Foreman"
-      performer: "Paul Harman"
-      person_id: "87672"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Gavroche"
       performer: "R D Robb"
       person_id: "90644"
@@ -256,20 +137,6 @@ people:
     - character: "Fantine"
       performer: "Randy Graff"
       person_id: "91366"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Constable"
-      performer: "Steve Shocket"
-      person_id: "101592"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Other Drinker"
-      performer: "Susan Goodman"
-      person_id: "102096"
       billing: null
       start: null
       end: null
@@ -380,13 +247,6 @@ people:
       end: null
       note: null
     - character: "Unnamed role"
-      performer: "Norman A Large"
-      person_id: "85351"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
       performer: "Robert Westenberg"
       person_id: "94987"
       billing: null
@@ -464,22 +324,8 @@ people:
       end: null
       note: null
     - character: "Unnamed role"
-      performer: "Terrence Mann"
-      person_id: "103492"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
       performer: "Gregg Edelman"
       person_id: "41933"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Anthony Crivello"
-      person_id: "6152"
       billing: null
       start: null
       end: null
@@ -592,13 +438,6 @@ people:
     - character: "Unnamed role"
       performer: "Jayne Paterson"
       person_id: "53393"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Jane Bodle"
-      person_id: "52485"
       billing: null
       start: null
       end: null
@@ -788,13 +627,6 @@ people:
     - character: "Unnamed role"
       performer: "Kelli Rabke"
       person_id: "63061"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Kelli James"
-      person_id: "63058"
       billing: null
       start: null
       end: null
@@ -1045,13 +877,6 @@ people:
       end: null
       note: null
     - character: "Unnamed role"
-      performer: "Gretchen Kingsley"
-      person_id: "42076"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
       performer: "Stephanie Waters"
       person_id: "pbp-stephaniewaters"
       billing: null
@@ -1180,13 +1005,6 @@ people:
     - character: "Unnamed role"
       performer: "Joe Locarro"
       person_id: "56385"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Joseph Kolinski"
-      person_id: "59737"
       billing: null
       start: null
       end: null
@@ -9343,15 +9161,10 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| Babet | Marcus Lovett |
 | Babet; Constable; Traveler | Marcus Lovett |
 | Bamatabois; Chain Gang; Grantaire; Other Drinker | Anthony Crivello |
 | Bishop of Digne; Diner; Lesgles | Norman A Large |
-| Brujon | Kevin Marcum |
 | Brujon; Chain Gang; Other Drinker; Sailor | Kevin Marcum |
-| Chain Gang | Joseph Kolinski |
-| Chain Gang | Anthony Crivello |
-| Chain Gang | Michael Maguire |
 | Chain Gang; Combeferre; Foreman; Traveler | Paul Harman |
 | Chain Gang; Enjolras | Michael Maguire |
 | Chain Gang; Feuilly; Sailor; Young Man | Joseph Kolinski |
@@ -9360,39 +9173,29 @@ No pre-Broadway engagement recorded.
 | Chain Gang; Marius | David Bryant |
 | Chain Gang; Thénardier | Leo Burmester |
 | Claquesous; Constable; Fauchelevent; Other Drinker; Pimp | Steve Shocket |
-| Constable | Steve Shocket |
-| Cosette | Judy Kuhn |
 | Cosette; Whore | Judy Kuhn |
 | Courfeyrac; Drinker; Farmer; Worker | Jesse Corti |
 | Crone; Old Couple; Woman Worker | Marcie Shaw |
 | Diner | Norman Large |
 | Diner; Whore; Woman Worker | Joanna Glushak |
-| Drinker | Jesse Corti |
 | Drunk; Innkeeper; Jean Prouvaire; Pimp | John Norman |
 | Eponine; Whore | Frances Ruffelle |
-| Factory Girl | Ann Crumb |
 | Factory Girl; Other Drinker; Whore; Young Prostitute | Ann Crumb |
 | Fantine | Randy Graff |
-| Foreman | Paul Harman |
 | Gavroche | Braden Danner |
 | Gavroche | R D Robb |
-| Innkeeper | John Norman |
 | Innkeeper's Wife; Old Beggar Woman; Other Drinker; Whore | Susan Goodman |
 | Javert | Terrence Mann |
 | Jean Valjean | Colm Wilkinson |
 | Madame Thénardier | Jennifer Butt |
 | Old Couple (Man) | John Dewar |
-| Old Woman | Cindy Benson |
 | Old Woman; Woman Worker | Cindy Benson |
-| Other Drinker | Susan Goodman |
 | Performer | Diane Della Piazza |
 | Performer | Jordan Leeds |
 | Performer | Patrick A'Hearn |
-| Thénardier | Leo Burmester |
 | Unnamed role | Shuler Hensley |
 | Unnamed role | Stephen R Buntrock |
 | Unnamed role | Susan Dawn Carson |
-| Unnamed role | Terrence Mann |
 | Unnamed role | Betsy Joslyn |
 | Unnamed role | Tia Riebling |
 | Unnamed role | Timothy Shew |
@@ -9415,24 +9218,19 @@ No pre-Broadway engagement recorded.
 | Unnamed role | Allen Fitzpatrick |
 | Unnamed role | Gina Ferrall |
 | Unnamed role | Gregg Edelman |
-| Unnamed role | Gretchen Kingsley |
 | Unnamed role | Andrea McArdle |
 | Unnamed role | Herndon Lackey |
 | Unnamed role | Hugh Panaro |
 | Unnamed role | J Mark McVey |
 | Unnamed role | JP Dougherty |
-| Unnamed role | Jane Bodle |
 | Unnamed role | Jayne Paterson |
 | Unnamed role | Jennifer Lee Andrews |
 | Unnamed role | Jennifer Naimo |
 | Unnamed role | Jessica Snow Wilson |
 | Unnamed role | Joe Locarro |
 | Unnamed role | John Leone |
-| Unnamed role | Joseph Kolinski |
 | Unnamed role | Joseph Mahowald |
 | Unnamed role | Juliet Lambert |
-| Unnamed role | Anthony Crivello |
-| Unnamed role | Kelli James |
 | Unnamed role | Kelli Rabke |
 | Unnamed role | Kerry Butler |
 | Unnamed role | Kevin Kern |
@@ -9448,7 +9246,6 @@ No pre-Broadway engagement recorded.
 | Unnamed role | Aymee Garcia |
 | Unnamed role | Natalie Toro |
 | Unnamed role | Nick Wyman |
-| Unnamed role | Norman A Large |
 | Unnamed role | Paige O'Hara |
 | Unnamed role | Peter Lockyer |
 | Unnamed role | Peter Samuel |
@@ -9515,19 +9312,14 @@ No pre-Broadway engagement recorded.
 | Unnamed role | Tom Donoghue |
 | Unnamed role | Tregoney Shepherd |
 | Unnamed role | William Solo |
-| Whore | Frances Ruffelle |
 | Whore | Gretchen Kingsley Weihe |
-| Whore | Joanna Glushak |
-| Whore | Kelli James |
 | Whore; Woman Worker; Young Girl | Jane Bodle |
 | Whore; Young Couple | Gretchen Kingsley |
 | Whore; Young Girl | Kelli James |
-| Woman Worker | Marcie Shaw |
 | Young Cosette | Brandy Brown |
 | Young Cosette | Donna Vivino |
 | Young Couple (Man) | Alex Santoriello |
 | Young Eponine | Chrissie McDonald |
-| Young Girl | Jane Bodle |
 
 Roles are alphabetical; the source does not preserve billing order.
 

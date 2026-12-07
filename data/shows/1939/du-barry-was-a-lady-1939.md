@@ -30,27 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Ensemble/Other Roles"
-      performer: "Adele Jergens"
-      person_id: "1004"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Anne Graham"
-      person_id: "5828"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Arlyne Varden"
-      person_id: "6627"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Cosette"
       performer: "Audrey Palmer"
       person_id: "7637"
@@ -58,37 +37,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Barbara Pond"
-      person_id: "8356"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Charley/His Royal Highness, The Dauphin of France"
       performer: "Benny Baker"
       person_id: "9492"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "His Most Royal Majesty, The King of France"
-      performer: "Bert Lahr"
-      person_id: "9880"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Mme. La Marquise du Pont L'Eveque"
-      performer: "Betty Allen"
-      person_id: "10454"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Alice Barton"
-      performer: "Betty Grable"
-      person_id: "10615"
       billing: null
       start: null
       end: null
@@ -108,36 +59,8 @@ people:
       end: null
       note: null
     - character: "Ensemble/Other Roles"
-      performer: "Carl Nicholas"
-      person_id: "14348"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
       performer: "Charles Walter"
       person_id: "17118"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Harry Norton"
-      performer: "Charles Walters"
-      person_id: "17119"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "David Shelly"
-      person_id: "22277"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Don Liberto"
-      person_id: "24022"
       billing: null
       start: null
       end: null
@@ -149,23 +72,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Douglas Hawkins"
-      person_id: "25684"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Dancing Girl"
       performer: "Edith Turgell"
       person_id: "27220"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "May Daly"
-      performer: "Ethel Merman"
-      person_id: "32134"
       billing: null
       start: null
       end: null
@@ -177,72 +86,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Frances Krell"
-      person_id: "34708"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Gene Ashley"
-      person_id: "37894"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ann Todd"
-      performer: "Geraldine Spreckels"
-      person_id: "40012"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Gloria Arden"
-      person_id: "41020"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Dancing Girl"
       performer: "Gloria Martin"
       person_id: "41105"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Harold Cromer"
-      person_id: "43243"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Helen Bennett"
-      person_id: "45003"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Hugh Cameron"
-      person_id: "47644"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "An International"
-      performer: "Jack Stanton"
-      person_id: "50678"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "La Baronne de Brie"
-      performer: "Jacqueline Franc"
-      person_id: "50952"
       billing: null
       start: null
       end: null
@@ -268,51 +114,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Mme. La Duchesse de Villardel"
-      performer: "Jean Moorehead"
-      person_id: "53675"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Joel Friend"
-      person_id: "56578"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Henri"
       performer: "Johnny Barnes"
       person_id: "58905"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Kay Sutton"
-      person_id: "62888"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Lewis Turner"
-      person_id: "67068"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Mary Gray"
-      performer: "Marguerite Benton"
-      person_id: "72917"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Marie Vannemen"
-      person_id: "73738"
       billing: null
       start: null
       end: null
@@ -345,13 +149,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Nina Wayler"
-      person_id: "84992"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Dancing Girl"
       performer: "Patricia Knight"
       person_id: "87029"
@@ -373,34 +170,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Ronald Graham"
-      person_id: "95760"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Ronda Gale"
-      person_id: "95834"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Roy Ross"
-      person_id: "96621"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Russell Georgiev"
-      person_id: "96945"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Dancing Girl"
       performer: "Ruth Bond"
       person_id: "97063"
@@ -415,37 +184,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Stella Clauson"
-      person_id: "101049"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Dancing Girl"
       performer: "Tilda Getze"
       person_id: "104901"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dancing Boy"
-      performer: "Tito Renaldo"
-      person_id: "105170"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Virginia Cheneval"
-      person_id: "107830"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Bill Kelly"
-      performer: "Walter Armin"
-      person_id: "108917"
       billing: null
       start: null
       end: null
@@ -472,22 +213,8 @@ people:
       end: null
       note: null
     - character: "Unnamed role"
-      performer: "Betty Allen"
-      person_id: "10454"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
       performer: "Gypsy Rose Lee"
       person_id: "42489"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Anne Graham"
-      person_id: "5828"
       billing: null
       start: null
       end: null
@@ -502,13 +229,6 @@ people:
     - character: "Bill Kelly; Docteur Michel"
       performer: "Walter Armin"
       person_id: "108917"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Charley; His Royal Highness, The Dauphin of France"
-      performer: "Benny Baker"
-      person_id: "9492"
       billing: null
       start: null
       end: null
@@ -555,13 +275,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Unnamed role"
-      performer: "Ruth Bond"
-      person_id: "97063"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Alex Barton"
       performer: "Ronald Graham"
       person_id: "95760"
@@ -583,13 +296,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Unnamed role"
-      performer: "Jane Sproule"
-      person_id: "52761"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ann Todd; Mme. La Duchesse de Grammont; Mme. La Duchesse du Coeur Flottant"
       performer: "Geraldine Spreckels"
       person_id: "40012"
@@ -600,13 +306,6 @@ people:
     - character: "Ann Barton; Mme. La Duchesse de Grammont"
       performer: "Kay Sutton"
       person_id: "62888"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Geraldine Spreckels"
-      person_id: "40012"
       billing: null
       start: null
       end: null
@@ -737,13 +436,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Unnamed role"
-      performer: "Don Liberto"
-      person_id: "24022"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Dancing Boy"
       performer: "Lewis Turner"
       person_id: "67068"
@@ -768,13 +460,6 @@ people:
     - character: "Captain of King's Guard; Harry Norton"
       performer: "Charles Walters"
       person_id: "17119"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Jack Stanton"
-      person_id: "50678"
       billing: null
       start: null
       end: null
@@ -1067,25 +752,19 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Alex Barton | Ronald Graham |
-| Alice Barton | Betty Grable |
 | Alice Barton; Mme. La Marquisse Alisande de Vernay | Betty Grable |
 | An International | Douglas Hawkins |
-| An International | Jack Stanton |
 | An International | Peter Holliday |
 | An International; Gateman | Carl Nicholas |
 | An International; Pierre | Roy Ross |
 | An International; Rene | Jack Stanton |
 | Ann Barton; Mme. La Duchesse de Grammont | Kay Sutton |
-| Ann Todd | Geraldine Spreckels |
 | Ann Todd; Mme. La Duchesse de Grammont; Mme. La Duchesse du Coeur Flottant | Geraldine Spreckels |
-| Bill Kelly | Walter Armin |
 | Bill Kelly; Docteur Michel | Walter Armin |
 | Captain of King's Guard; Harry Norton | Charles Walters |
 | Charley/His Royal Highness, The Dauphin of France | Benny Baker |
-| Charley; His Royal Highness, The Dauphin of France | Benny Baker |
 | Cosette | Audrey Palmer |
 | Dancing Boy | Stanley Grill |
-| Dancing Boy | Tito Renaldo |
 | Dancing Boy | William Vaux |
 | Dancing Boy | Boris Butleroff |
 | Dancing Boy | Don Liberto |
@@ -1120,60 +799,21 @@ No pre-Broadway engagement recorded.
 | Dancing Girl | Patricia Knight |
 | Dancing Girl | Ronda Gale |
 | Dancing Girl | Ruth Bond |
-| Ensemble/Other Roles | Adele Jergens |
-| Ensemble/Other Roles | Stella Clauson |
-| Ensemble/Other Roles | Virginia Cheneval |
-| Ensemble/Other Roles | Carl Nicholas |
 | Ensemble/Other Roles | Charles Walter |
-| Ensemble/Other Roles | David Shelly |
-| Ensemble/Other Roles | Don Liberto |
-| Ensemble/Other Roles | Douglas Hawkins |
-| Ensemble/Other Roles | Frances Krell |
-| Ensemble/Other Roles | Gene Ashley |
-| Ensemble/Other Roles | Gloria Arden |
-| Ensemble/Other Roles | Harold Cromer |
-| Ensemble/Other Roles | Helen Bennett |
-| Ensemble/Other Roles | Hugh Cameron |
-| Ensemble/Other Roles | Joel Friend |
-| Ensemble/Other Roles | Anne Graham |
-| Ensemble/Other Roles | Kay Sutton |
-| Ensemble/Other Roles | Arlyne Varden |
-| Ensemble/Other Roles | Lewis Turner |
-| Ensemble/Other Roles | Marie Vannemen |
-| Ensemble/Other Roles | Barbara Pond |
-| Ensemble/Other Roles | Nina Wayler |
-| Ensemble/Other Roles | Ronald Graham |
-| Ensemble/Other Roles | Ronda Gale |
-| Ensemble/Other Roles | Roy Ross |
-| Ensemble/Other Roles | Russell Georgiev |
 | Florian; Zamore | Harold Cromer |
-| Harry Norton | Charles Walters |
 | Henri | Johnny Barnes |
-| His Most Royal Majesty, The King of France | Bert Lahr |
 | His Most Royal Majesty, The King of France; Louis Blore | Bert Lahr |
 | Jones; Le Duc de Choiseul | Hugh Cameron |
-| La Baronne de Brie | Jacqueline Franc |
 | La Baronne de Brie; Peggy Brown | Jacqueline Franc |
-| Mary Gray | Marguerite Benton |
 | Mary Gray; Mme. La Vicomtesse de Roquefort | Marguerite Benton |
-| May Daly | Ethel Merman |
 | May Daly; Mme. La Comtesse du Barry | Ethel Merman |
 | Mme. La Comtesse de Camembert; Sigana Sigan | Anne Graham |
-| Mme. La Duchesse de Villardel | Jean Moorehead |
 | Mme. La Duchesse de Villardel; Vi Hennessey | Jean Moorehead |
-| Mme. La Marquise du Pont L'Eveque | Betty Allen |
 | Mme. La Marquise du Pont L'Eveque; Molly Wincor | Betty Allen |
 | Mme. Le Princesse Gruyere | Janice Carter |
 | Mme. Le Princesse Gruyere; Ruth Frederick | Janis Carter |
 | Radio Announcer | David Shelly |
-| Unnamed role | Betty Allen |
-| Unnamed role | Don Liberto |
-| Unnamed role | Geraldine Spreckels |
 | Unnamed role | Gypsy Rose Lee |
-| Unnamed role | Jack Stanton |
-| Unnamed role | Jane Sproule |
-| Unnamed role | Anne Graham |
-| Unnamed role | Ruth Bond |
 
 Roles are alphabetical; the source does not preserve billing order.
 

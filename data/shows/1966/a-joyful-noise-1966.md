@@ -31,13 +31,6 @@ venues:
 people:
   cast:
     - character: "Ensemble Dancer"
-      performer: "Alan Peterson"
-      person_id: "1907"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble Dancer"
       performer: "April Nevins"
       person_id: "6419"
       billing: null
@@ -54,13 +47,6 @@ people:
     - character: "Ensemble Dancer"
       performer: "Baayork Lee"
       person_id: "8018"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble Dancer"
-      performer: "Barry Preston"
-      person_id: "8584"
       billing: null
       start: null
       end: null
@@ -142,20 +128,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Stage Manager"
-      performer: "Jack Fletcher"
-      person_id: "50243"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble Singer"
-      performer: "Jack Metté"
-      person_id: "50503"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble Singer"
       performer: "Jamie Thomas"
       person_id: "52364"
@@ -166,13 +138,6 @@ people:
     - character: "Ensemble Singer"
       performer: "Jessica Quinn"
       person_id: "55197"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble Dancer"
-      performer: "Jo Jo Smith"
-      person_id: "55763"
       billing: null
       start: null
       end: null
@@ -194,13 +159,6 @@ people:
     - character: "Mary Texas"
       performer: "Karen Morrow"
       person_id: "61817"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble Singer"
-      performer: "Ken Ayers"
-      person_id: "63134"
       billing: null
       start: null
       end: null
@@ -236,20 +194,6 @@ people:
     - character: "Oscar"
       performer: "Oatis Stephens"
       person_id: "85639"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble Dancer"
-      performer: "Paul Charles"
-      person_id: "87510"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Boy"
-      performer: "Scott Pearson"
-      person_id: "99037"
       billing: null
       start: null
       end: null
@@ -292,13 +236,6 @@ people:
     - character: "Bliss Stanley"
       performer: "Swen Swenson"
       person_id: "102440"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble Dancer"
-      performer: "Tommy Tune"
-      person_id: "105772"
       billing: null
       start: null
       end: null
@@ -765,7 +702,6 @@ No pre-Broadway engagement recorded.
 | Announcer; Ensemble Singer | Jack Metté |
 | Bailey; Ensemble Dancer | Jo Jo Smith |
 | Bliss Stanley | Swen Swenson |
-| Boy | Scott Pearson |
 | Boy; Ensemble Dancer | Alan Peterson |
 | Boy; Ensemble Dancer | Barry Preston |
 | Boy; Ensemble Dancer | Paul Charles |
@@ -776,29 +712,22 @@ No pre-Broadway engagement recorded.
 | Director; Ensemble Singer | Ken Ayers |
 | Ensemble Dancer | Steven Ross |
 | Ensemble Dancer | Susan Donovan |
-| Ensemble Dancer | Tommy Tune |
 | Ensemble Dancer | Winston DeWitt Hemsley |
 | Ensemble Dancer | Bonnie Ano |
 | Ensemble Dancer | Carol Flynn Vasquez |
 | Ensemble Dancer | Chris Bocchino |
-| Ensemble Dancer | Alan Peterson |
 | Ensemble Dancer | Diane Phillips |
-| Ensemble Dancer | Jo Jo Smith |
 | Ensemble Dancer | Joy Serio |
 | Ensemble Dancer | April Nevins |
 | Ensemble Dancer | Melissa Stoneburn |
 | Ensemble Dancer | Baayork Lee |
-| Ensemble Dancer | Barry Preston |
-| Ensemble Dancer | Paul Charles |
 | Ensemble Singer | Stuart Mann |
 | Ensemble Singer | Veronica McCormick |
 | Ensemble Singer | Darrell Sandeen |
 | Ensemble Singer | Diane Tarleton |
 | Ensemble Singer | Eric Mason |
-| Ensemble Singer | Jack Metté |
 | Ensemble Singer | Jamie Thomas |
 | Ensemble Singer | Jessica Quinn |
-| Ensemble Singer | Ken Ayers |
 | Ensemble Singer | Linda Theil |
 | Ensemble Singer; Stage Manager | Jack Fletcher |
 | Freddy | Martin Ambrose |
@@ -814,7 +743,6 @@ No pre-Broadway engagement recorded.
 | Oscar (Saw Mill Boys and The Motley Crew) | Oatis Stephens |
 | Sam Fredrickson | Art Wallace |
 | Shade Motley | John Raitt |
-| Stage Manager | Jack Fletcher |
 | Tommy (Saw Mill Boys and The Motley Crew); Ensemble Dancer | Tommy Tune |
 | Walter Wishenant | George Mathews |
 

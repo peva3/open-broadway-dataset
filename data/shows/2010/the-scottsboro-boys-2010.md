@@ -30,23 +30,9 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Victoria Price"
-      performer: "Christian Dante White"
-      person_id: "17813"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Performer"
       performer: "Clinton Roane"
       person_id: "19173"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Guard Bones"
-      performer: "Colman Domingo"
-      person_id: "19386"
       billing: null
       start: null
       end: null
@@ -65,37 +51,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Deputy Tambo"
-      performer: "Forrest McClendon"
-      person_id: "34443"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Performer"
       performer: "J C Montgomery"
       person_id: "49305"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ruby Bates"
-      performer: "James T Lane"
-      person_id: "52200"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Eugene Williams"
-      performer: "Jeremy Gumbs"
-      person_id: "54729"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Judge"
-      performer: "John Cullum"
-      person_id: "57195"
       billing: null
       start: null
       end: null
@@ -114,30 +72,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Roy Wright"
-      performer: "Julius Thomas III"
-      person_id: "61364"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Willie Roberson"
-      performer: "Kendrick Jones"
-      person_id: "63265"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "The Lady"
       performer: "Robin S Walker"
       person_id: "95176"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Preacher"
-      performer: "Rodney Hicks"
-      person_id: "95312"
       billing: null
       start: null
       end: null
@@ -1198,27 +1135,18 @@ No pre-Broadway engagement recorded.
 | Billy; Electrified Isaac; Roy Wright | Julius Thomas III |
 | Charles Weems; Victoria Price | Christian Dante White |
 | Clarence Norris; Preacher | Rodney Hicks |
-| Deputy Tambo | Forrest McClendon |
 | Deputy Tambo; Guard Tambo; Lawyer Tambo; Mr. Tambo; Samuel Leibowitz | Forrest McClendon |
 | Electrified Charlie; Willie Roberson | Kendrick Jones |
-| Eugene Williams | Jeremy Gumbs |
 | Eugene Williams; Little George | Jeremy Gumbs |
 | Governor of Alabama; Interlocutor; Judge | John Cullum |
-| Guard Bones | Colman Domingo |
 | Haywood Patterson | Joshua Henry |
-| Judge | John Cullum |
 | Olen Montgomery | Josh Breckenridge |
 | Ozie Powell; Ruby Bates | James T Lane |
 | Performer | Clinton Roane |
 | Performer | E Clayton Cornelious |
 | Performer | J C Montgomery |
-| Preacher | Rodney Hicks |
-| Roy Wright | Julius Thomas III |
-| Ruby Bates | James T Lane |
 | The Lady | Robin S Walker |
 | The Lady | Sharon Washington |
-| Victoria Price | Christian Dante White |
-| Willie Roberson | Kendrick Jones |
 
 Roles are alphabetical; the source does not preserve billing order.
 

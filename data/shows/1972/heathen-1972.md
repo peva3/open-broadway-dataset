@@ -30,41 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Hepsibah Burnham"
-      performer: "Ann Hodges"
-      person_id: "5299"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Hawaiian Boy"
-      performer: "Charles Goeddertz"
-      person_id: "16357"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Policeman"
-      performer: "Christopher Barrett"
-      person_id: "18013"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Tourist"
-      performer: "Dan Merriman"
-      person_id: "20704"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "The Chanter"
-      performer: "Dennis Dennehy"
-      person_id: "23027"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Mano'ula"
       performer: "Edward Rambeau"
       person_id: "28237"
@@ -87,29 +52,8 @@ people:
       end: null
       note: null
     - character: "One of the Girls and Boys of Past and Present"
-      performer: "Justis Skae"
-      person_id: "61627"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "One of the Girls and Boys of Past and Present"
       performer: "Karen Kristin"
       person_id: "61799"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "One of the Girls and Boys of Past and Present"
-      performer: "Mary Walling"
-      person_id: "76323"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Church Elder"
-      performer: "Michael Serrecchia"
-      person_id: "79162"
       billing: null
       start: null
       end: null
@@ -121,13 +65,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Boy in Jail"
-      performer: "Quitman Fludd III"
-      person_id: "90610"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "One of the Girls and Boys of Past and Present"
       performer: "Randy Di Grazio"
       person_id: "91359"
@@ -135,30 +72,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Rev. Jonathan Beacon"
-      performer: "Russ Thacker"
-      person_id: "96908"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Mugger"
-      performer: "Sal Pernice"
-      person_id: "97835"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Momona-Nui"
       performer: "Tina Santiago"
       person_id: "105146"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Kalialani"
-      performer: "Yolande Bavan"
-      person_id: "112298"
       billing: null
       start: null
       end: null
@@ -594,37 +510,25 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Alika | Mokihana |
-| Boy in Jail | Quitman Fludd III |
 | Boy in Jail; Church Elder; One of the Girls and Boys of Past and Present | Michael Serrecchia |
 | Boy in Jail; Church Elder; One of the Girls and Boys of Past and Present | Quitman Fludd III |
-| Church Elder | Michael Serrecchia |
 | Church Elder; One of the Girls and Boys of Past and Present | Mary Walling |
 | Church Elder; Policeman | Christopher Barrett |
-| Hawaiian Boy | Charles Goeddertz |
-| Hepsibah Burnham | Ann Hodges |
 | Hepsibah Burnham; Tourist | Ann Hodges |
 | Kaha Kai; Mugger; One of the Girls and Boys of Past and Present; The Chanter | Dennis Dennehy |
 | Kalia; Kalialani | Yolande Bavan |
-| Kalialani | Yolande Bavan |
 | Mano'ula | Edward Rambeau |
 | Momona-Nui | Tina Santiago |
-| Mugger | Sal Pernice |
 | Mugger; One of the Girls and Boys of Past and Present | Justis Skae |
 | Mugger; One of the Girls and Boys of Past and Present | Sal Pernice |
 | One of the Girls and Boys of Past and Present | Jaclynn Villamil |
-| One of the Girls and Boys of Past and Present | Justis Skae |
 | One of the Girls and Boys of Past and Present | Karen Kristin |
-| One of the Girls and Boys of Past and Present | Mary Walling |
 | One of the Girls and Boys of Past and Present | Nancy Dafgek |
 | One of the Girls and Boys of Past and Present | Randy Di Grazio |
 | Performer; Boy in Jail; Hawaiian Boy; One of the Girls and Boys of Past and Present | Charles Goeddertz |
-| Policeman | Christopher Barrett |
 | Pueo | Honey Sanders |
 | Rev. Hiram Burnham; Tourist | Dan Merriman |
-| Rev. Jonathan Beacon | Russ Thacker |
 | Rev. Jonathan Beacon; Jonathan | Russ Thacker |
-| The Chanter | Dennis Dennehy |
-| Tourist | Dan Merriman |
 
 Roles are alphabetical; the source does not preserve billing order.
 

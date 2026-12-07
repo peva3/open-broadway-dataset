@@ -86,20 +86,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Scribe"
-      performer: "Gerald McGonagill"
-      person_id: "39911"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Officer of the Pope's Guard"
-      performer: "Guy Repp"
-      person_id: "42370"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Father General"
       performer: "Ian Wolfe"
       person_id: "47971"
@@ -110,13 +96,6 @@ people:
     - character: "Vittorio"
       performer: "Idwal Bowen"
       person_id: "48090"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Italian Militiaman"
-      performer: "Ion Berger"
-      person_id: "48323"
       billing: null
       start: null
       end: null
@@ -201,13 +180,6 @@ people:
     - character: "Jacobson"
       performer: "Stefan Gierasch"
       person_id: "101015"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Italian Militiaman"
-      performer: "Victor Arnold"
-      person_id: "107127"
       billing: null
       start: null
       end: null
@@ -629,14 +601,11 @@ No pre-Broadway engagement recorded.
 | Guard | Roger Hamilton |
 | Guard; Italian Militiaman | Victor Arnold |
 | Guard; Italian Militiaman | Ion Berger |
-| Italian Militiaman | Victor Arnold |
-| Italian Militiaman | Ion Berger |
 | Jacobson | Stefan Gierasch |
 | Little Girl | Denise Joyce |
 | Monk | "ii" David Thomas |
 | Monk | David Thomas |
 | Officer of the Pope's Guard | Fred McGonagill |
-| Officer of the Pope's Guard | Guy Repp |
 | Officer of the Pope's Guard | Gerald E. McGonagill |
 | Officer of the Pope's Guard; Photographer | Guy Repp |
 | Officer of the Pope's Guard; Scribe | Gerald McGonagill |
@@ -646,7 +615,6 @@ No pre-Broadway engagement recorded.
 | Prisoner | Ben Hammer |
 | S.S. Lt. Kurt Gerstein | Philip Bruns |
 | S.S. Lt. Kurt Gerstein | Phil Bruns |
-| Scribe | Gerald McGonagill |
 | Sergeant Witzel | Jock Livingston |
 | Unnamed role | David Carradine |
 | Unnamed role | Robert Harris |

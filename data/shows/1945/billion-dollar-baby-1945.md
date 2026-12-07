@@ -59,13 +59,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Photographer"
-      performer: "Anthony Reed"
-      person_id: "6250"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Dancer"
       performer: "Arthur Partington"
       person_id: "7227"
@@ -83,13 +76,6 @@ people:
     - character: "Singer"
       performer: "Betty Saunders"
       person_id: "10800"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Singer"
-      performer: "Beverly Hosier"
-      person_id: "10936"
       billing: null
       start: null
       end: null
@@ -143,23 +129,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Neighbor"
-      performer: "Douglas Deane"
-      person_id: "25657"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Newsboy"
       performer: "Douglas Jones"
       person_id: "25699"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Neighbor"
-      performer: "Eddie Hodge"
-      person_id: "26752"
       billing: null
       start: null
       end: null
@@ -192,23 +164,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Dancer"
-      performer: "Helen Gallagher"
-      person_id: "45199"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "J.C. Creasy"
       performer: "Horace Cooper"
       person_id: "47270"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Neighbor"
-      performer: "Howard Lenters"
-      person_id: "47467"
       billing: null
       start: null
       end: null
@@ -223,20 +181,6 @@ people:
     - character: "Rocky (who dances)"
       performer: "James Mitchell"
       person_id: "51925"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Cigarette Girl"
-      performer: "Jeri Archer"
-      person_id: "54766"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dancer"
-      performer: "Joan Mann"
-      person_id: "55969"
       billing: null
       start: null
       end: null
@@ -256,13 +200,6 @@ people:
       end: null
       note: null
     - character: "Dancer"
-      performer: "Lorraine Todd"
-      person_id: "68763"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dancer"
       performer: "Lucas Aco"
       person_id: "69734"
       billing: null
@@ -272,13 +209,6 @@ people:
     - character: "Singer"
       performer: "Lynne Gammon"
       person_id: "70497"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Neighbor"
-      performer: "Maria Harriton"
-      person_id: "73094"
       billing: null
       start: null
       end: null
@@ -307,13 +237,6 @@ people:
     - character: "Singer"
       performer: "Ray Morrissey"
       person_id: "91589"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Rodney Gender"
-      performer: "Richard Sanford"
-      person_id: "93117"
       billing: null
       start: null
       end: null
@@ -367,27 +290,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Danny"
-      performer: "Tony Gardell"
-      person_id: "105890"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Chorine"
-      performer: "Virginia Gorski"
-      person_id: "107884"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dancer"
-      performer: "Virginia Poe"
-      person_id: "107996"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Pa Jones"
       performer: "William David"
       person_id: "110474"
@@ -405,13 +307,6 @@ people:
     - character: "Jerry Bonanza"
       performer: "Don Deleo"
       person_id: "23945"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Tony Gardell"
-      person_id: "105890"
       billing: null
       start: null
       end: null
@@ -891,31 +786,24 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Art Leffenbush; Neighbor | Eddie Hodge |
 | Champ Watson | Danny Daniels |
-| Chorine | Virginia Gorski |
 | Chorine; Dancer | Virginia Gorski |
 | Chorine; Dancer | Virginia Poe |
 | Chorine; Dancer | Joan Mann |
 | Chorine; Dancer | Lorraine Todd |
 | Chorine; Dancer; Neighbor | Helen Gallagher |
 | Chorine; Dancer; Neighbor | Maria Harriton |
-| Cigarette Girl | Jeri Archer |
 | Cigarette Girl; Singer | Jeri Archer |
 | Comic; Dancer; Neighbor | Douglas Deane |
-| Dancer | Virginia Poe |
 | Dancer | Bill Summer |
 | Dancer | Cecille Mann |
 | Dancer | Fred Hearn |
 | Dancer | Fred Hearne |
 | Dancer | Allen Waine |
-| Dancer | Helen Gallagher |
 | Dancer | Jacqueline Dodge |
 | Dancer | Ann Hutchinson |
-| Dancer | Joan Mann |
 | Dancer | Joe Landis |
-| Dancer | Lorraine Todd |
 | Dancer | Lucas Aco |
 | Dancer | Arthur Partington |
-| Danny | Tony Gardell |
 | Danny; Singer; Violin Player | Tony Gardell |
 | Dapper Welch | David Burns |
 | Dream Hero | Jim Mitchell |
@@ -933,28 +821,21 @@ No pre-Broadway engagement recorded.
 | Maribelle Jones | Joan McCracken |
 | Master of Ceremonies; Rodney Gender | Richard Sanford |
 | Miss Texas | Althea Elder |
-| Neighbor | Douglas Deane |
-| Neighbor | Eddie Hodge |
-| Neighbor | Howard Lenters |
-| Neighbor | Maria Harriton |
 | Neighbor; Policeman | Howard Lenters |
 | Neighbor; Singer | Beverly Hosier |
 | Newsboy | Douglas Jones |
 | Newsboy | Richard Thomas |
 | One of the Younger Generation | Bill Sumner |
 | Pa Jones | William David |
-| Photographer | Anthony Reed |
 | Photographer; Singer | Anthony Reed |
 | Reporter | Alan Gilbert |
 | Rocky (who dances) | James Mitchell |
 | Rocky Barton | William Tabbert |
-| Rodney Gender | Richard Sanford |
 | Singer | Sydney Wylie |
 | Singer | Beth Shea |
 | Singer | Thelma Stevens |
 | Singer | Tony Caffaro |
 | Singer | Betty Saunders |
-| Singer | Beverly Hosier |
 | Singer | Doris Hollingsworth |
 | Singer | Franklin Powell |
 | Singer | Future Fulton |
@@ -963,7 +844,6 @@ No pre-Broadway engagement recorded.
 | Singer | Philip La Torre |
 | Singer | Ray Morrissey |
 | Singer; Waiter | David Thomas |
-| Unnamed role | Tony Gardell |
 | Waiter | "ii" David Thomas |
 | Watchman | Robert Edwin |
 

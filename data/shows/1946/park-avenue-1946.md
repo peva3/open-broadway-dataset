@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Performer"
-      performer: "Arthur Margetson"
-      person_id: "7170"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Carlton"
       performer: "Byron Russell"
       person_id: "13654"
@@ -72,13 +65,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Performer"
-      performer: "Joan Mann"
-      person_id: "55969"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Mrs. Sybil Bennett"
       performer: "Leonora Corbett"
       person_id: "66519"
@@ -100,37 +86,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Performer"
-      performer: "Mary Wickes"
-      person_id: "76337"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ned Scott"
       performer: "Ray McDonald"
       person_id: "91578"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Raymond Walburn"
-      person_id: "91818"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Robert Chisholm"
-      person_id: "93877"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Ruth Matteson"
-      person_id: "97306"
       billing: null
       start: null
       end: null
@@ -534,12 +492,6 @@ No pre-Broadway engagement recorded.
 | Mrs. Sybil Bennett | Leonora Corbett |
 | Ned Scott | Ray McDonald |
 | Ogden Bennett | Arthur Margetson |
-| Performer | Joan Mann |
-| Performer | Arthur Margetson |
-| Performer | Mary Wickes |
-| Performer | Raymond Walburn |
-| Performer | Robert Chisholm |
-| Performer | Ruth Matteson |
 | Reggie Fox | Charles Purcell |
 | Richard Nelson | Raymond Walburn |
 | Ted Woods | Harold Mattox |

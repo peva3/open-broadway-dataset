@@ -30,41 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Alexander Lomov"
-      performer: "Alvin Epstein"
-      person_id: "4095"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Anthony Palmer"
-      person_id: "6229"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Olga Evgeyevna"
-      performer: "Betty Walker"
-      person_id: "10847"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Bruce Kimes"
-      person_id: "13196"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Soloist"
-      performer: "Carol Wilder"
-      person_id: "14841"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble"
       performer: "Carole Crook"
       person_id: "14862"
@@ -94,22 +59,8 @@ people:
       end: null
       note: null
     - character: "Ensemble"
-      performer: "Frank Bouley"
-      person_id: "35236"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
       performer: "Gedda Petry"
       person_id: "37866"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Muranov"
-      performer: "Gene Gross"
-      person_id: "37956"
       billing: null
       start: null
       end: null
@@ -121,65 +72,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Rykov"
-      performer: "John A Coe"
-      person_id: "56716"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "First Sailor"
-      performer: "John Carver"
-      person_id: "57096"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "General Kornilov"
-      performer: "Jon Silo"
-      person_id: "59065"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Lenin"
       performer: "Luther Adler"
       person_id: "70244"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Mervyn Williams"
-      person_id: "78321"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Michael Enserro"
-      person_id: "78637"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Kapinsky"
-      performer: "Michael McGuire"
-      person_id: "78972"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Kamenev"
-      performer: "Milt Kamen"
-      person_id: "80044"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Orjonikidze"
-      performer: "Nicholas Saunders"
-      person_id: "84612"
       billing: null
       start: null
       end: null
@@ -226,13 +121,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Brustein"
-      performer: "Rico Froehlich"
-      person_id: "93389"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble"
       performer: "Robert Berdeen"
       person_id: "93764"
@@ -250,13 +138,6 @@ people:
     - character: "Ensemble"
       performer: "\"i\" Sean Allan"
       person_id: "99111"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Molotov"
-      performer: "Simm Landres"
-      person_id: "100268"
       billing: null
       start: null
       end: null
@@ -709,25 +590,18 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| Alexander Lomov | Alvin Epstein |
 | Alexander Lomov; Constable Kentinov; Trotsky | Alvin Epstein |
 | Alliluyev | Ramon Bieri |
 | Bronsky; Ensemble | Bruce Kimes |
-| Brustein | Rico Froehlich |
 | Brustein; Cheidze | Rico Froehlich |
 | Chugurin | Don Wesley |
 | Chugurin | Donald Wesley |
 | Ensemble | Stafford Wing |
 | Ensemble | Sylvia O'Brien |
-| Ensemble | Bruce Kimes |
 | Ensemble | Carole Crook |
 | Ensemble | Elaine Sulka |
-| Ensemble | Frank Bouley |
 | Ensemble | Gedda Petry |
 | Ensemble | Janet Frank |
-| Ensemble | Anthony Palmer |
-| Ensemble | Mervyn Williams |
-| Ensemble | Michael Enserro |
 | Ensemble | Peggy Steffans |
 | Ensemble | Penelope Laughton |
 | Ensemble | Richard Frisch |
@@ -747,22 +621,12 @@ No pre-Broadway engagement recorded.
 | Ensemble; Second Sailor | Frank Bouley |
 | Ensemble; Soloist | Carol Wilder |
 | Ensemble; Zinoviev | Michael Enserro |
-| First Sailor | John Carver |
-| General Kornilov | Jon Silo |
 | General Kornilov; Klurman | Jon Silo |
 | Grigori Nikitin; Kamenev | Milt Kamen |
-| Kamenev | Milt Kamen |
-| Kapinsky | Michael McGuire |
 | Krupskaya; Olga Evgeyevna | Betty Walker |
 | Lenin | Luther Adler |
-| Molotov | Simm Landres |
-| Muranov | Gene Gross |
 | Muranov; Sverdlov | Gene Gross |
 | Nadezhda | Elizabeth Hubbard |
-| Olga Evgeyevna | Betty Walker |
-| Orjonikidze | Nicholas Saunders |
-| Rykov | John A Coe |
-| Soloist | Carol Wilder |
 | Stalin | Peter Falk |
 
 Roles are alphabetical; the source does not preserve billing order.

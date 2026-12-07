@@ -30,48 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Performer"
-      performer: "Enid Markey"
-      person_id: "31035"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Gregory Rozakis"
-      person_id: "42005"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Hugh Franklin"
-      person_id: "47666"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Paul Ford"
-      person_id: "87607"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Philippa Bevans"
-      person_id: "89881"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Russell Horton"
-      person_id: "96964"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Norma Davis"
       performer: "Philippa Bevans"
       person_id: "89881"
@@ -332,12 +290,6 @@ No pre-Broadway engagement recorded.
 | Cindy | Heidi Vaughn |
 | Clarence Cahill | Hugh Franklin |
 | Norma Davis | Philippa Bevans |
-| Performer | Enid Markey |
-| Performer | Gregory Rozakis |
-| Performer | Hugh Franklin |
-| Performer | Paul Ford |
-| Performer | Philippa Bevans |
-| Performer | Russell Horton |
 | Scott | Gregory Rozakis |
 | Walter Davis | Paul Ford |
 | Walter Davis Jr. | Russell Horton |

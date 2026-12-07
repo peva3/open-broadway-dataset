@@ -107,23 +107,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "3rd Deputy"
-      performer: "Emory Knight"
-      person_id: "30989"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Dancer"
       performer: "Erona Harris"
       person_id: "31676"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Singer"
-      performer: "Evans Thornton"
-      person_id: "32750"
       billing: null
       start: null
       end: null
@@ -156,13 +142,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Singer"
-      performer: "Howard Lear"
-      person_id: "47465"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Sheriff"
       performer: "Jack Bryan"
       person_id: "50106"
@@ -187,20 +166,6 @@ people:
     - character: "Dancer"
       performer: "Jay J Riley"
       person_id: "53292"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Singer"
-      performer: "Jay Riley"
-      person_id: "53344"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "1st Passion Pilgrim Gospeleer"
-      performer: "John Bouie"
-      person_id: "56937"
       billing: null
       start: null
       end: null
@@ -734,7 +699,6 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | 1st Deputy; Singer | Howard Lear |
 | 1st Geologist; Singer | Walter P Brown |
-| 1st Passion Pilgrim Gospeleer | John Bouie |
 | 1st Passion Pilgrim Gospeleer; Singer | John Bouie |
 | 1st Sharecropper; Singer | Evans Thornton |
 | 2nd Deputy | Richard Blofson |
@@ -742,7 +706,6 @@ No pre-Broadway engagement recorded.
 | 2nd Passion Pilgrim Gospeleer; Singer | Elwood Smith |
 | 2nd Sharecropper | Rosetta LeNoire |
 | 2nd Sharecropper; Singer | Seth Riggs |
-| 3rd Deputy | Emory Knight |
 | 3rd Passion Pilgrim Gospeleer; Dancer; Singer | Jay Riley |
 | Buzz Collins | Eddie Bruce |
 | Dancer | Tom Panko |
@@ -783,11 +746,8 @@ No pre-Broadway engagement recorded.
 | Singer | Christine Spencer |
 | Singer | Clifford Fearl |
 | Singer | Eileen Moran |
-| Singer | Evans Thornton |
 | Singer | Helen Baisley |
-| Singer | Howard Lear |
 | Singer | Janice Samarie |
-| Singer | Jay Riley |
 | Singer | Louise Pearl |
 | Singer | Michelle Reiner |
 | Singer | Murray Vines |

@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Ensemble"
-      performer: "Ann Sanders"
-      person_id: "5409"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Lucas"
       performer: "Anthony Rapp"
       person_id: "6248"
@@ -47,13 +40,6 @@ people:
     - character: "Performer"
       performer: "Charles Hagerty"
       person_id: "16425"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Curtis Holbrook"
-      person_id: "20133"
       billing: null
       start: null
       end: null
@@ -108,13 +94,6 @@ people:
       end: null
       note: null
     - character: "Ensemble"
-      performer: "Joe Aaron Reid"
-      person_id: "56212"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
       performer: "Joe Cassidy"
       person_id: "56270"
       billing: null
@@ -135,13 +114,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble"
-      performer: "Miguel Cervantes"
-      person_id: "79548"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Kate"
       performer: "Pearl Sun"
       person_id: "88415"
@@ -149,37 +121,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble"
-      performer: "Ryann Redmond"
-      person_id: "97575"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Stephanie Klemons"
-      person_id: "101147"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Elena"
       performer: "Tamika Sonja Lawrence"
       person_id: "103011"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Tyler McGee"
-      person_id: "106349"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Curtis Holbrook"
-      person_id: "20133"
       billing: null
       start: null
       end: null
@@ -1319,14 +1263,7 @@ No pre-Broadway engagement recorded.
 | Elena | Tamika Sonja Lawrence |
 | Elizabeth | Idina Menzel |
 | Elizabeth | Jackie Burns |
-| Ensemble | Stephanie Klemons |
-| Ensemble | Tyler McGee |
-| Ensemble | Curtis Holbrook |
-| Ensemble | Ann Sanders |
-| Ensemble | Joe Aaron Reid |
 | Ensemble | Joe Cassidy |
-| Ensemble | Miguel Cervantes |
-| Ensemble | Ryann Redmond |
 | Josh | James Snyder |
 | Kate | LaChanze |
 | Kate | Pearl Sun |
@@ -1336,7 +1273,6 @@ No pre-Broadway engagement recorded.
 | Performer | Janet Krupin |
 | Performer | Marc delaCruz |
 | Stephen | Jerry Dixon |
-| Unnamed role | Curtis Holbrook |
 
 Roles are alphabetical; the source does not preserve billing order.
 

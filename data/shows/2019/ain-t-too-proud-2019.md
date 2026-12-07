@@ -31,20 +31,6 @@ venues:
 people:
   cast:
     - character: "Ensemble"
-      performer: "Candice Marie Woods"
-      person_id: "14131"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Christian Thompson"
-      person_id: "17838"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
       performer: "Curtis Wiley"
       person_id: "20149"
       billing: null
@@ -58,13 +44,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble"
-      performer: "E Clayton Cornelious"
-      person_id: "26059"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "David Ruffin"
       performer: "Ephraim Sykes"
       person_id: "31084"
@@ -72,23 +51,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble"
-      performer: "Jahi Kearse"
-      person_id: "51067"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Paul Williams"
       performer: "James Harkness"
       person_id: "51620"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Jarvis B. Manning Jr."
-      person_id: "53091"
       billing: null
       start: null
       end: null
@@ -114,13 +79,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble"
-      performer: "Joshua Morgan"
-      person_id: "60365"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "David Ruffin"
       performer: "Marcus Paul James"
       person_id: "72233"
@@ -129,36 +87,8 @@ people:
       end: null
       note: null
     - character: "Ensemble"
-      performer: "Nasia Thomas"
-      person_id: "83702"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Rashidra Scott"
-      person_id: "91437"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
       performer: "Aubyn"
       person_id: "97824"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Shawn Bowers"
-      person_id: "99584"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Taylor Symone Jackson"
-      person_id: "103144"
       billing: null
       start: null
       end: null
@@ -1824,18 +1754,8 @@ No pre-Broadway engagement recorded.
 | Diana Ross; Ensemble | Candice Marie Woods |
 | Eddie Kendricks | Jelani Remy |
 | Eddie Kendricks | Jeremy Pope |
-| Ensemble | Taylor Symone Jackson |
-| Ensemble | Candice Marie Woods |
-| Ensemble | Christian Thompson |
 | Ensemble | Curtis Wiley |
-| Ensemble | E Clayton Cornelious |
-| Ensemble | Jahi Kearse |
-| Ensemble | Jarvis B. Manning Jr. |
-| Ensemble | Joshua Morgan |
-| Ensemble | Nasia Thomas |
-| Ensemble | Rashidra Scott |
 | Ensemble | Aubyn |
-| Ensemble | Shawn Bowers |
 | Johnnie Mae; Mary Wilson; Ensemble | Taylor Symone Jackson |
 | Josephine; Ensemble | Rashidra Scott |
 | Lamont; Ensemble | Shawn Bowers |

@@ -79,23 +79,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Violet"
-      performer: "Eleanor Manning"
-      person_id: "29108"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Dorothea Berke Ballet"
       performer: "Esther Whetton"
       person_id: "31903"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Maid to Madame DuBarry"
-      performer: "Ethel Britton"
-      person_id: "31952"
       billing: null
       start: null
       end: null
@@ -135,13 +121,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Didine"
-      performer: "Helen Withers"
-      person_id: "45706"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Gentleman of the Ensemble"
       performer: "Henry Devitt"
       person_id: "46087"
@@ -159,13 +138,6 @@ people:
     - character: "Rene Lavallery"
       performer: "Howard Marsh"
       person_id: "47480"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Gwen May"
-      performer: "Iris Newton"
-      person_id: "48628"
       billing: null
       start: null
       end: null
@@ -289,13 +261,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Lady of the Ensemble"
-      performer: "Marion Santre"
-      person_id: "74194"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Dorothea Berke Ballet"
       performer: "Marjory Marlow"
       person_id: "74542"
@@ -325,13 +290,6 @@ people:
       end: null
       note: null
     - character: "Lady of the Ensemble"
-      performer: "Melba Forsythe"
-      person_id: "78056"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Lady of the Ensemble"
       performer: "Mildred Gethers"
       person_id: "79760"
       billing: null
@@ -348,13 +306,6 @@ people:
     - character: "Marechale de Luxenbourg"
       performer: "Nana Bryant"
       person_id: "83388"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ninon"
-      performer: "Patricia Clarke"
-      person_id: "86948"
       billing: null
       start: null
       end: null
@@ -383,13 +334,6 @@ people:
     - character: "Margot"
       performer: "Pert Kelton"
       person_id: "88957"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Lady of the Ensemble"
-      performer: "Roberta Pierre"
-      person_id: "95078"
       billing: null
       start: null
       end: null
@@ -439,13 +383,6 @@ people:
     - character: "Dorothea Berke Ballet"
       performer: "Verta Kunkel"
       person_id: "107051"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Sophie"
-      performer: "Vivian Vernon"
-      person_id: "108215"
       billing: null
       start: null
       end: null
@@ -520,23 +457,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Unnamed role"
-      performer: "Marion Santre"
-      person_id: "74194"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Josephine; Lady of the Ensemble"
       performer: "Marion Santre"
       person_id: "74194"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Marjory Miller"
-      person_id: "74543"
       billing: null
       start: null
       end: null
@@ -815,7 +738,6 @@ No pre-Broadway engagement recorded.
 | Comte DuBarry | Percy Waram |
 | Comte Fragonard | James Philips |
 | Comte Lammond | John Clarke |
-| Didine | Helen Withers |
 | Didine; Lady of the Ensemble | Helen Withers |
 | Dorothea Berke Ballet | Verta Kunkel |
 | Dorothea Berke Ballet | Clare Gould |
@@ -844,7 +766,6 @@ No pre-Broadway engagement recorded.
 | Gentleman of the Ensemble | Arthur Roland |
 | Gentleman of the Ensemble | Paul Owen |
 | Gentleman of the Ensemble | L. Davis |
-| Gwen May | Iris Newton |
 | Gwen May; Lady of the Ensemble | Iris Newton |
 | Hubert Oronais | Alexis Sandersen |
 | Jeanne | Grace Moore |
@@ -852,30 +773,24 @@ No pre-Broadway engagement recorded.
 | La Camargo | Joyce Coles |
 | La Jeune Moreau | Len Saxon |
 | Lady of the Ensemble | Madaline De Sauter |
-| Lady of the Ensemble | Marion Santre |
 | Lady of the Ensemble | Marjory Miller |
-| Lady of the Ensemble | Melba Forsythe |
 | Lady of the Ensemble | Mildred Gethers |
 | Lady of the Ensemble | Paula Maysak |
-| Lady of the Ensemble | Roberta Pierre |
 | Lady of the Ensemble | Ruth Hale |
 | Landlady | Mildred Gethins |
 | Louis XV | Marion Green |
 | Madame Libille | Lolita Robertson |
 | Madame Sauterelle | Helen Raymond |
-| Maid to Madame DuBarry | Ethel Britton |
 | Maid to Madame DuBarry; Lady of the Ensemble | Ethel Britton |
 | Maitre Cascal | "ii" Craig Williams |
 | Maitre Cascal | Craig Williams |
 | Marechale de Luxenbourg | Nana Bryant |
 | Margot | Pert Kelton |
 | Marquis de la Marche | Robinson Newbold |
-| Ninon | Patricia Clarke |
 | Ninon; Lady of the Ensemble | Patricia Clarke |
 | Prince de Soubise | Fenton Barrett |
 | Prince Lavery | Jack Rees |
 | Rene Lavallery | Howard Marsh |
-| Sophie | Vivian Vernon |
 | Sophie; Lady of the Ensemble | Vivian Vernon |
 | Suzanne | Jean Audree |
 | Suzanne; Lady of the Ensemble | Jeanne Audree |
@@ -883,9 +798,6 @@ No pre-Broadway engagement recorded.
 | Unnamed role | William Hain |
 | Unnamed role | Henry Devitt |
 | Unnamed role | Andrew Tombes |
-| Unnamed role | Marion Santre |
-| Unnamed role | Marjory Miller |
-| Violet | Eleanor Manning |
 | Violet; Lady of the Ensemble | Eleanor Manning |
 
 Roles are alphabetical; the source does not preserve billing order.

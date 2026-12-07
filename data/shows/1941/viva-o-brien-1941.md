@@ -107,13 +107,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Jeeves"
-      performer: "Cyril Smith"
-      person_id: "20277"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Senorita"
       performer: "Deena Clark"
       person_id: "22786"
@@ -156,13 +149,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Pedro Gonzales"
-      performer: "Gil Galvan"
-      person_id: "40437"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Tom"
       performer: "Harold Diamond"
       person_id: "43253"
@@ -180,13 +166,6 @@ people:
     - character: "Senorita"
       performer: "Helena Goudvis"
       person_id: "45734"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Gateman"
-      performer: "Hugh Diamond"
-      person_id: "47652"
       billing: null
       start: null
       end: null
@@ -222,13 +201,6 @@ people:
     - character: "Ballet"
       performer: "Jill De Sio"
       person_id: "55377"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Boatman"
-      performer: "Joe Frederic"
-      person_id: "56320"
       billing: null
       start: null
       end: null
@@ -304,13 +276,6 @@ people:
       end: null
       note: null
     - character: "Diver"
-      performer: "Pete Desjardins"
-      person_id: "88969"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Diver"
       performer: "Ray Twardy"
       person_id: "91640"
       billing: null
@@ -355,13 +320,6 @@ people:
     - character: "Dolores"
       performer: "Tanya Knight"
       person_id: "103063"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Secretary of Mexican Consulate"
-      performer: "Terry La Franconi"
-      person_id: "103562"
       billing: null
       start: null
       end: null
@@ -662,12 +620,10 @@ No pre-Broadway engagement recorded.
 | Ballet | Patty Barker |
 | Ballet | Roberta Ogg |
 | Betty Dayton | Ruth Clayton |
-| Boatman | Joe Frederic |
 | Boatman; Juan; Four Grand Quartette | Joe Frederic |
 | Carol Sherwood | Marie Nash |
 | Dick; Gateman | Hugh Diamond |
 | Diver | Betty O'Rourke |
-| Diver | Pete Desjardins |
 | Diver | Ray Twardy |
 | Diver; Native Carrier | Pete Desjardins |
 | Dolores | Tanya Knight |
@@ -675,10 +631,8 @@ No pre-Broadway engagement recorded.
 | Emilio Morales | Milton Watson |
 | Four Grand Quartette | Carter Ferris |
 | Four Grand Quartette | Jack Leslie |
-| Gateman | Hugh Diamond |
 | Harry | Tom Diamond |
 | J. Foster Adams | Edgar Mason |
-| Jeeves | Cyril Smith |
 | Lupita Estrada | Victoria Cordova |
 | Male Singer | Frank E Stafford |
 | Male Singer | Fred Kuhnly |
@@ -686,14 +640,12 @@ No pre-Broadway engagement recorded.
 | Manuel Estrada | Roberto Bernardi |
 | Maria | Mara Lopez |
 | Mrs. Sherwood | Ann Dere |
-| Pedro Gonzales | Gil Galvan |
 | Pedro Gonzales; Vicente | Gil Galvan |
 | Professor Sherwood | John Cherry |
 | Ramon | Rudy Williams |
 | Rani | "Oswald" Tony Labriola |
 | Rani | Tony (Oswald) Labriola |
 | Rani | Tony Labriola |
-| Secretary of Mexican Consulate | Terry La Franconi |
 | Secretary of Mexican Consulate; Male Singer | Terry La Franconi |
 | Senora Estrada | Adelina Roatina |
 | Senorita | Deena Clark |

@@ -149,13 +149,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble"
-      performer: "Claire Wilkins"
-      person_id: "18431"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Performer"
       performer: "Don Rogers"
       person_id: "24091"
@@ -890,7 +883,6 @@ No pre-Broadway engagement recorded.
 | Ensemble | Billy Kling |
 | Ensemble | Bing Stott |
 | Ensemble | Charlie Storey |
-| Ensemble | Claire Wilkins |
 | Ensemble | Dorothy Caley |
 | Ensemble | Alex Lindgren |
 | Ensemble | Dorothy Thomas |

@@ -79,13 +79,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Gustave"
-      performer: "Ian Van Wolfe"
-      person_id: "47966"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Nichette"
       performer: "Leona Boytel"
       person_id: "66295"
@@ -117,13 +110,6 @@ people:
     - character: "Nanine"
       performer: "Mary Morris"
       person_id: "76129"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "M. Duval"
-      performer: "Moffat Johnston"
-      person_id: "81463"
       billing: null
       start: null
       end: null
@@ -339,8 +325,6 @@ No pre-Broadway engagement recorded.
 | Ensemble | Bartlett Robinson |
 | Ensemble | Richard Kendrick |
 | Gaston Rieux | Lewis Martin |
-| Gustave | Ian Van Wolfe |
-| M. Duval | Moffat Johnston |
 | M. Duval; The Doctor | Moffat Johnston |
 | Marguerite Gautier | Lillian Gish |
 | Nanine | Mary Morris |

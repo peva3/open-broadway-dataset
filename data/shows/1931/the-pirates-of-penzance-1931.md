@@ -45,13 +45,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Performer"
-      performer: "Anne Yago"
-      person_id: "5949"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Chorus of Pirates, Police and General Stanley's Da"
       performer: "Bernard Lane"
       person_id: "9634"
@@ -101,13 +94,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Performer"
-      performer: "Frances Baviello"
-      person_id: "34543"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Edith"
       performer: "Frances Moore"
       person_id: "34760"
@@ -129,23 +115,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Performer"
-      performer: "Frank Moulan"
-      person_id: "35793"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Chorus of Pirates, Police and General Stanley's Da"
       performer: "Frank Murray"
       person_id: "35797"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Georgina Dieter"
-      person_id: "39821"
       billing: null
       start: null
       end: null
@@ -293,20 +265,6 @@ people:
     - character: "Samuel"
       performer: "Sano Marco"
       person_id: "98584"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Vivian Hart"
-      person_id: "108158"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "William Danforth"
-      person_id: "110467"
       billing: null
       start: null
       end: null
@@ -565,12 +523,6 @@ No pre-Broadway engagement recorded.
 | Kate | Georgina Dieter |
 | Mabel | Vivian Hart |
 | Major General Stanley | Frank Moulan |
-| Performer | Vivian Hart |
-| Performer | William Danforth |
-| Performer | Frances Baviello |
-| Performer | Frank Moulan |
-| Performer | Georgina Dieter |
-| Performer | Anne Yago |
 | Richard | Herbert Waterous |
 | Ruth | Anne Yago |
 | Samuel | Sano Marco |

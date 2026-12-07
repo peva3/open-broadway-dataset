@@ -44,13 +44,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Unnamed role"
-      performer: "Daniel Massey"
-      person_id: "21000"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Major Steve Arnold"
       performer: "Ed Harris"
       person_id: "26573"
@@ -499,7 +492,6 @@ No pre-Broadway engagement recorded.
 | Major Steve Arnold | Mark La Mura |
 | Tamara Sachs | Cuello Alejandro |
 | Tamara Sachs | Ann Dowd |
-| Unnamed role | Daniel Massey |
 | Unnamed role | Richard Clarke |
 | Wilhelm Furtwängler | Daniel Massey |
 

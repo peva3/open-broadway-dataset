@@ -44,37 +44,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Unnamed role"
-      performer: "Edith Barrett"
-      person_id: "27003"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Frances Starr"
-      person_id: "34830"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Glenn Anders"
-      person_id: "40949"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Martha"
       performer: "Grace Francis"
       person_id: "41505"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Helen Gahagan"
-      person_id: "45198"
       billing: null
       start: null
       end: null
@@ -265,10 +237,6 @@ No pre-Broadway engagement recorded.
 | Rev. Patrick Bronte | Thomas B Findlay |
 | Tabby | Beverly Sitgreaves |
 | Unnamed role | Thomas Findlay |
-| Unnamed role | Edith Barrett |
-| Unnamed role | Frances Starr |
-| Unnamed role | Glenn Anders |
-| Unnamed role | Helen Gahagan |
 
 Roles are alphabetical; the source does not preserve billing order.
 

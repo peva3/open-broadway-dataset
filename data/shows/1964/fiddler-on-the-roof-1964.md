@@ -87,13 +87,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Duvidel"
-      performer: "Duane Bodin"
-      person_id: "25856"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "The Fiddler"
       performer: "Gino Conforti"
       person_id: "40640"
@@ -410,13 +403,6 @@ people:
       end: null
       note: null
     - character: "Unnamed role"
-      performer: "Maria Karnilova"
-      person_id: "73099"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
       performer: "Laura Stuart"
       person_id: "65023"
       billing: null
@@ -480,13 +466,6 @@ people:
       end: null
       note: null
     - character: "Unnamed role"
-      performer: "Leonard Frey"
-      person_id: "66374"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
       performer: "Joe Masiell"
       person_id: "56411"
       billing: null
@@ -503,13 +482,6 @@ people:
     - character: "Unnamed role"
       performer: "Kelly Wood"
       person_id: "63114"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Tanya Everett"
-      person_id: "103060"
       billing: null
       start: null
       end: null
@@ -566,20 +538,6 @@ people:
     - character: "Unnamed role"
       performer: "Bette Midler"
       person_id: "10420"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Joanna Merlin"
-      person_id: "56093"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Hodel; Hodel"
-      performer: "Julia Migenes"
-      person_id: "60999"
       billing: null
       start: null
       end: null
@@ -664,13 +622,6 @@ people:
     - character: "Unnamed role"
       performer: "Clarence Hoffman"
       person_id: "18622"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Joseph Sullivan"
-      person_id: "60047"
       billing: null
       start: null
       end: null
@@ -795,13 +746,6 @@ people:
       end: null
       note: null
     - character: "Unnamed role"
-      performer: "Robert Aberdeen"
-      person_id: "pbp-robertaberdeen"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
       performer: "Fred Weiss"
       person_id: "pbp-fredweiss"
       billing: null
@@ -916,13 +860,6 @@ people:
     - character: "Yankel"
       performer: "Ross Gifford"
       person_id: "96394"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Dan Jasin"
-      person_id: "20673"
       billing: null
       start: null
       end: null
@@ -1075,13 +1012,6 @@ people:
       end: null
       note: null
     - character: "Unnamed role"
-      performer: "Charles Rule"
-      person_id: "16922"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
       performer: "Roger Brown"
       person_id: "pbp-rogerbrown"
       billing: null
@@ -1112,13 +1042,6 @@ people:
     - character: "Unnamed role"
       performer: "Harriet Slaughter"
       person_id: "43594"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Zvee Scooler"
-      person_id: "112651"
       billing: null
       start: null
       end: null
@@ -2311,7 +2234,6 @@ No pre-Broadway engagement recorded.
 | Chaim | Lorenzo Bianco |
 | Chava | Tanya Everett |
 | Constable | Joseph Sullivan |
-| Duvidel | Duane Bodin |
 | Duvidel; Grandma Tzeitel | Duane Bodin |
 | Fruma-Sarah | Carol Sawyer |
 | Fyedka | Joe Ponazecki |
@@ -2319,7 +2241,6 @@ No pre-Broadway engagement recorded.
 | Grandma Tzeitel | Sue Babel |
 | Hershel | Louis Genevrino |
 | Hodel | Julia Migenes |
-| Hodel; Hodel | Julia Migenes |
 | Label | Tony Gardell |
 | Lazar Wolf | Michael Granger |
 | Mendel | Danny Kasin |
@@ -2345,18 +2266,14 @@ No pre-Broadway engagement recorded.
 | Unnamed role | Sol Frieder |
 | Unnamed role | Stanley Soble |
 | Unnamed role | Susan Hufford |
-| Unnamed role | Tanya Everett |
 | Unnamed role | Bette Midler |
 | Unnamed role | Tony Gardell |
 | Unnamed role | Wallace Munro |
-| Unnamed role | Zvee Scooler |
 | Unnamed role | Adrienne Barbeau |
 | Unnamed role | Boris Aplon |
 | Unnamed role | Carlos Gorbea |
 | Unnamed role | Carolyn Mignini |
-| Unnamed role | Charles Rule |
 | Unnamed role | Clarence Hoffman |
-| Unnamed role | Dan Jasin |
 | Unnamed role | Dan Tylor |
 | Unnamed role | David Garfield |
 | Unnamed role | David Lober |
@@ -2382,10 +2299,8 @@ No pre-Broadway engagement recorded.
 | Unnamed role | Ann Marisse |
 | Unnamed role | Ann Tell |
 | Unnamed role | Jerry Jarrett |
-| Unnamed role | Joanna Merlin |
 | Unnamed role | Joe Masiell |
 | Unnamed role | John C Attle |
-| Unnamed role | Joseph Sullivan |
 | Unnamed role | Judith Doren |
 | Unnamed role | Kelly Wood |
 | Unnamed role | Ken Henley |
@@ -2393,11 +2308,9 @@ No pre-Broadway engagement recorded.
 | Unnamed role | Kip Andrews |
 | Unnamed role | Larry Ross |
 | Unnamed role | Laura Stuart |
-| Unnamed role | Leonard Frey |
 | Unnamed role | Louis W Waldon |
 | Unnamed role | Luther Adler |
 | Unnamed role | Marc Scott |
-| Unnamed role | Maria Karnilova |
 | Unnamed role | Marta Heflin |
 | Unnamed role | Martha Schlamme |
 | Unnamed role | Maurice Brenner |
@@ -2443,7 +2356,6 @@ No pre-Broadway engagement recorded.
 | Unnamed role | Peggy Longo |
 | Unnamed role | Peter Marklin |
 | Unnamed role | Renee Tetro |
-| Unnamed role | Robert Aberdeen |
 | Unnamed role | Roger Brown |
 | Unnamed role | Rosalind Harris |
 | Unnamed role | Samuel D. Ratcliffe |

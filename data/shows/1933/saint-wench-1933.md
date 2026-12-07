@@ -93,13 +93,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Guardsman"
-      performer: "John Burke"
-      person_id: "56995"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "A Boy With Devils"
       performer: "John Drew Colt"
       person_id: "57309"
@@ -383,7 +376,6 @@ No pre-Broadway engagement recorded.
 | Acolyte | Master Rene Poucil |
 | Archbishop | John Krikoff |
 | Councilman Nikola | Philip Lord |
-| Guardsman | John Burke |
 | Ilika | Thomas Hamilton |
 | Jena Tzigardis | Jennings Hine |
 | Jena Tzigardis | Mrs. Jennings Hine |

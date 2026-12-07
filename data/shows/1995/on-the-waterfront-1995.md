@@ -107,13 +107,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "J. P. Morgan"
-      performer: "Jarlath Conroy"
-      person_id: "53078"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Barney"
       performer: "Jerry Grayson"
       person_id: "54934"
@@ -138,13 +131,6 @@ people:
     - character: "Runty Nolan"
       performer: "Lance Davis"
       person_id: "64554"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Bailiff"
-      performer: "Leon Addison Brown"
-      person_id: "66163"
       billing: null
       start: null
       end: null
@@ -177,37 +163,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Longshoreman, Townsperson, Mobster"
-      performer: "Richard Pruitt"
-      person_id: "93058"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Longshoreman, Townsperson, Mobster"
-      performer: "Robertson Carricart"
-      person_id: "95109"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Terry Malloy"
       performer: "Ron Eldard"
       person_id: "95618"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Interrogator"
-      performer: "Skipp Sudduth"
-      person_id: "100392"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Glover"
-      performer: "Steve Ryan"
-      person_id: "101584"
       billing: null
       start: null
       end: null
@@ -682,7 +640,6 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| Bailiff | Leon Addison Brown |
 | Bailiff; Longshoreman, Townsperson, Mobster; Ron | Leon Addison Brown |
 | Barney | Jerry Grayson |
 | Bartender | David Hyslop |
@@ -691,11 +648,8 @@ No pre-Broadway engagement recorded.
 | Edie Doyle | Penelope Ann Miller |
 | Father Barry | David Morse |
 | Father Vincent | George N Martin |
-| Glover | Steve Ryan |
 | Glover; Skins | Steve Ryan |
-| Interrogator | Skipp Sudduth |
 | Interrogator; Moose | Skipp Sudduth |
-| J. P. Morgan | Jarlath Conroy |
 | J. P. Morgan; Mutt | Jarlath Conroy |
 | Jimmy Conroy | Charlie Hofheimer |
 | Joey Doyle | Barry McEvoy |
@@ -704,8 +658,6 @@ No pre-Broadway engagement recorded.
 | Longshoreman, Townsperson, Mobster | Kevin Hagan |
 | Longshoreman, Townsperson, Mobster | Lynn Eldredge |
 | Longshoreman, Townsperson, Mobster | Peter Linari |
-| Longshoreman, Townsperson, Mobster | Richard Pruitt |
-| Longshoreman, Townsperson, Mobster | Robertson Carricart |
 | Longshoreman, Townsperson, Mobster; Policeman | Richard Pruitt |
 | Luke | Afemo Omilami |
 | Mac | Wayne Grace |

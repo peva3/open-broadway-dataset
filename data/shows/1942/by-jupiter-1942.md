@@ -95,13 +95,6 @@ people:
       end: null
       note: null
     - character: "Ensemble"
-      performer: "Don Liberto"
-      person_id: "24022"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
       performer: "Dorothy Poplar"
       person_id: "25335"
       billing: null
@@ -118,13 +111,6 @@ people:
     - character: "Ensemble"
       performer: "George Schwalbe"
       person_id: "39383"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "A Huntress"
-      performer: "Helen Bennett"
-      person_id: "45003"
       billing: null
       start: null
       end: null
@@ -146,13 +132,6 @@ people:
     - character: "Ensemble"
       performer: "Janet Lavis"
       person_id: "52893"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Fourth Camp Follower"
-      performer: "Joyce Ring"
-      person_id: "60553"
       billing: null
       start: null
       end: null
@@ -269,13 +248,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Slave"
-      performer: "Robert Hightower"
-      person_id: "94248"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble"
       performer: "Robert Wilson"
       person_id: "95005"
@@ -297,30 +269,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Fifth Camp Follower"
-      performer: "Rosemary Sankey"
-      person_id: "96305"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Ruth Brady"
-      person_id: "97069"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble"
       performer: "Toni Stuart"
       person_id: "105814"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Second Boy"
-      performer: "Tony Matthews"
-      person_id: "105932"
       billing: null
       start: null
       end: null
@@ -342,13 +293,6 @@ people:
     - character: "Ensemble"
       performer: "William Silvers"
       person_id: "111499"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Third Boy"
-      performer: "William Vaux"
-      person_id: "111638"
       billing: null
       start: null
       end: null
@@ -663,7 +607,6 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | A Herald | Mark Dawson |
-| A Huntress | Helen Bennett |
 | A Huntress; Ensemble; Third Camp Follower | Helen Bennett |
 | Achilles | Bob Douglas |
 | Agamemnon; Slave | Robert Hightower |
@@ -679,7 +622,6 @@ No pre-Broadway engagement recorded.
 | Ensemble | Wana Wenerholm |
 | Ensemble | William Silvers |
 | Ensemble | Bobby Priest |
-| Ensemble | Don Liberto |
 | Ensemble | Dorothy Poplar |
 | Ensemble | George Schwalbe |
 | Ensemble | Janet Lavis |
@@ -693,17 +635,14 @@ No pre-Broadway engagement recorded.
 | Ensemble | Olga Suarez |
 | Ensemble | Ray Koby |
 | Ensemble | Robert Wilson |
-| Ensemble | Ruth Brady |
 | Ensemble; Fifth Camp Follower | Rosemary Sankey |
 | Ensemble; First Boy | Don Liberto |
 | Ensemble; Fourth Camp Follower | Joyce Ring |
 | Ensemble; Second Boy | Tony Matthews |
 | Ensemble; Second Camp Follower | Ruth Brady |
 | Ensemble; Third Boy | William Vaux |
-| Fifth Camp Follower | Rosemary Sankey |
 | First Camp Follower; Minerva | Vera Ellen |
 | First Sentry | Martha Burnett |
-| Fourth Camp Follower | Joyce Ring |
 | Hercules | Ralph Dumke |
 | Heroica | Margaret Bannerman |
 | Hippolyta | Benay Venuta |
@@ -711,13 +650,10 @@ No pre-Broadway engagement recorded.
 | Penelope | Irene Corlett |
 | Pomposia | Bertha Belmore |
 | Sapiens | Ray Bolger |
-| Second Boy | Tony Matthews |
 | Second Sentry | Rose Inghram |
 | Sergeant | Monica Moore |
 | Slave | Lewis Hightower |
-| Slave | Robert Hightower |
 | Theseus | Ronald Graham |
-| Third Boy | William Vaux |
 | Third Sentry | Kay Kimber |
 | Unnamed role | Nanette Fabray |
 

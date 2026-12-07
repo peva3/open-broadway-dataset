@@ -304,13 +304,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Major General Stanley"
-      performer: "John Cherry"
-      person_id: "57115"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble"
       performer: "Frank Clarke"
       person_id: "35304"
@@ -694,7 +687,6 @@ No pre-Broadway engagement recorded.
 | Mabel | Vivian Hart |
 | Mabel (General Stanley's Daughter) | Ruth Altman |
 | Major General Stanley | Frank Moulan |
-| Major General Stanley | John Cherry |
 | Major-General Stanley | John Cherry |
 | Richard | Herbert Waterous |
 | Ruth | Vera Ross |

@@ -37,13 +37,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Bernardo"
-      performer: "David Dodimead"
-      person_id: "21673"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Hamlet"
       performer: "Donald Wolfit"
       person_id: "24408"
@@ -61,20 +54,6 @@ people:
     - character: "Polonius"
       performer: "Eric Maxon"
       person_id: "31205"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Fortinbras"
-      performer: "Frederick Horrey"
-      person_id: "36943"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Player King"
-      performer: "Geoffrey Wilkinson"
-      person_id: "38231"
       billing: null
       start: null
       end: null
@@ -117,20 +96,6 @@ people:
     - character: "Player Queen"
       performer: "Marion Marshall"
       person_id: "74138"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Osric"
-      performer: "Richard Blythe"
-      person_id: "92534"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Rosencrantz"
-      performer: "Robert Algar"
-      person_id: "93682"
       billing: null
       start: null
       end: null
@@ -341,10 +306,8 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| Bernardo | David Dodimead |
 | Bernardo; Guildenstern | David Dodimead |
 | Claudius | Alexander Gauge |
-| Fortinbras | Frederick Horrey |
 | Fortinbras; Player | Frederick Horrey |
 | Francisco; Osric | Richard Blythe |
 | Gertrude | Violet Farebrother |
@@ -354,14 +317,11 @@ No pre-Broadway engagement recorded.
 | Laertes | Kempster Barnes |
 | Marcellus | George Bradford |
 | Ophelia | Rosalind Iden |
-| Osric | Richard Blythe |
 | Player | Josef Shear |
-| Player King | Geoffrey Wilkinson |
 | Player King; Reynaldo | Geoffrey Wilkinson |
 | Player Queen | Marion Marshall |
 | Polonius | Eric Maxon |
 | Priest; Rosencrantz | Robert Algar |
-| Rosencrantz | Robert Algar |
 | Sailor | Hugh Cross |
 
 Roles are alphabetical; the source does not preserve billing order.

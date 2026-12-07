@@ -31,43 +31,8 @@ venues:
 people:
   cast:
     - character: "Exquisite American Beauties"
-      performer: "Betty Gillette"
-      person_id: "10609"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Exquisite American Beauties"
       performer: "Betty Lee"
       person_id: "10690"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Exquisite American Beauties"
-      performer: "Claire Carroll"
-      person_id: "18332"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Exquisite American Beauties"
-      performer: "Connie Crowell"
-      person_id: "19440"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Clerk in \"Post Haste\""
-      performer: "Dan Harden"
-      person_id: "20657"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Mrs. Ohashi"
-      performer: "Davenie Watson"
-      person_id: "21462"
       billing: null
       start: null
       end: null
@@ -86,65 +51,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "\"A Waltz Was Born in Vienna\" Performer"
-      performer: "Earl Oxford"
-      person_id: "26421"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Old Champ"
-      performer: "Edward Mowen"
-      person_id: "28157"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Cigarette Girl"
-      performer: "Elizabeth Houston"
-      person_id: "29610"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "A Striker"
-      performer: "Frances Nevins"
-      person_id: "34771"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "The Major Domo"
-      performer: "Fred Cooper"
-      person_id: "36356"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "\"A Waltz Was Born in Vienna\" Dancer"
       performer: "Gomez  Winona"
       person_id: "41216"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "A Striker"
-      performer: "Harriette Howell"
-      person_id: "43630"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Second Slave Girl"
-      performer: "Helen Hudson"
-      person_id: "45298"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "\"Wherefore Art Thou Juliet\" Performer"
-      performer: "Helen Lynd"
-      person_id: "45389"
       billing: null
       start: null
       end: null
@@ -163,20 +72,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Girl at Bar"
-      performer: "Niela Goodelle"
-      person_id: "84806"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Referee"
-      performer: "Norman Lind"
-      person_id: "85438"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Performer"
       performer: "OZ Whitehead"
       person_id: "85633"
@@ -184,44 +79,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Mr. Ohashi"
-      performer: "Otto Soglow"
-      person_id: "86380"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Exquisite American Beauties"
-      performer: "Patricia Martin"
-      person_id: "87044"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Phyllis Cameron"
-      person_id: "90018"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Radio Announcer"
-      performer: "Robert Berry"
-      person_id: "93768"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Exquisite American Beauties"
       performer: "Sandra Roy"
       person_id: "98510"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Second Coin Machine Player"
-      performer: "William Houston"
-      person_id: "110876"
       billing: null
       start: null
       end: null
@@ -614,52 +474,32 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | "A Waltz Was Born in Vienna" Dancer | Gomez  Winona |
 | "A Waltz Was Born in Vienna" Dancer | Gomez &amp; Winona |
-| "A Waltz Was Born in Vienna" Performer | Earl Oxford |
 | "A Waltz Was Born in Vienna" Performer; "Give Me Wild Trumpets" Performer; "If You Didn't Love Me" Performer; "Just For Tonight" Performer; Customer in "High and Wide"; Girl at Bar | Niela Goodelle |
 | "I Love a Polka So" Performer; "I Want to Play With the Girls" Performer; "I'm You" Performer; "Let's Talk About The Weather" Performer; Applicant; Bellboy; Clerk in "Post Haste"; Old Champ's Second | Dan Harden |
 | "I Love a Polka So" Performer; "I'm You" Performer; "Let's Talk About The Weather" Performer; Announcer; Cigarette Girl | Elizabeth Houston |
 | "In Front of the Theatre" Dancer | Joe Donatello |
-| "Wherefore Art Thou Juliet" Performer | Helen Lynd |
-| A Striker | Frances Nevins |
-| A Striker | Harriette Howell |
 | A Striker; Exquisite American Beauties | Claire Carroll |
 | A Striker; Exquisite American Beauties | Frances Nevins |
 | A Striker; Exquisite American Beauties | Harriette Howell |
 | A Striker; Exquisite American Beauties | Patricia Martin |
 | A Striker; Exquisite American Beauties; Hat Check Girl | Betty Gillette |
-| Cigarette Girl | Elizabeth Houston |
-| Clerk in "Post Haste" | Dan Harden |
 | Dr. Stedman; The Major Domo; First Big Business Man; First Scotchman; Professor | Fred Cooper |
-| Exquisite American Beauties | Betty Gillette |
 | Exquisite American Beauties | Betty Lee |
-| Exquisite American Beauties | Claire Carroll |
-| Exquisite American Beauties | Connie Crowell |
 | Exquisite American Beauties | Dorothy Chilton |
 | Exquisite American Beauties | Dorothy Walker |
 | Exquisite American Beauties | Lorraine Teatom |
-| Exquisite American Beauties | Patricia Martin |
 | Exquisite American Beauties | Sandra Roy |
 | Exquisite American Beauties; First Slave Girl | Connie Crowell |
 | Exquisite American Beauties; Second Slave Girl | Helen Hudson |
 | Exquisite American Beauties; Third Slave Girl | Phyllis Cameron |
-| Girl at Bar | Niela Goodelle |
 | Hildegard; Mary Lou Carter; Mrs. Trevor; "I Like to Go to Strange Places" Performer; "Wherefore Art Thou Juliet" Performer; Clerk in "High and Wide"; Customer in "Post Haste"; Operator | Helen Lynd |
-| Mr. Ohashi | Otto Soglow |
 | Mr. Ohashi; The Little King; Customer in "Matter of Form" | Otto Soglow |
 | Mr. Oxford; New Champ; Prince; "A Waltz Was Born in Vienna" Performer; "If You Didn't Love Me" Performer; Man at Bar; Stranger | Earl Oxford |
-| Mrs. Ohashi | Davenie Watson |
 | Mrs. Ohashi; A Striker; Exquisite American Beauties | Davenie Watson |
-| Old Champ | Edward Mowen |
 | Old Champ; Barman; Bartender; The Bell Ringer | Edward Mowen |
 | Performer | OZ Whitehead |
-| Performer | Phyllis Cameron |
-| Radio Announcer | Robert Berry |
-| Referee | Norman Lind |
-| Second Coin Machine Player | William Houston |
 | Second Coin Machine Player; Third Big Business Man | William Houston |
-| Second Slave Girl | Helen Hudson |
 | Simon Legree; First Coin Machine Player; Referee; Second Big Business Man; Second Scotchman | Norman Lind |
-| The Major Domo | Fred Cooper |
 | Voice of Mr. Trevor; Radio Announcer; Third Coin Machine Player; Third Scotchman | Robert Berry |
 
 Roles are alphabetical; the source does not preserve billing order.

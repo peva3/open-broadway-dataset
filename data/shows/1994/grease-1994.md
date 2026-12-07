@@ -65,20 +65,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Clay Adkins"
-      person_id: "18889"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Straight A"
-      performer: "Denis Jones"
-      person_id: "22941"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Jan"
       performer: "Heather Stokes"
       person_id: "44886"
@@ -93,13 +79,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Janice Lorraine Holt"
-      person_id: "52992"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Kenickie"
       performer: "Jason Opsahl"
       person_id: "53167"
@@ -110,13 +89,6 @@ people:
     - character: "Frenchy"
       performer: "Jessica Stone"
       person_id: "55205"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Katy Grenfell"
-      person_id: "62794"
       billing: null
       start: null
       end: null
@@ -159,13 +131,6 @@ people:
     - character: "Ensemble/Other Roles"
       performer: "Ned Hannah"
       person_id: "84043"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Patrick Boyd"
-      person_id: "87150"
       billing: null
       start: null
       end: null
@@ -2714,12 +2679,8 @@ No pre-Broadway engagement recorded.
 | Ensemble | Allison Metcalf |
 | Ensemble | Melissa Bell Chait |
 | Ensemble | Ned Hannah |
-| Ensemble | Patrick Boyd |
 | Ensemble | H. Hylan Scott, II |
-| Ensemble/Other Roles | Clay Adkins |
 | Ensemble/Other Roles | Allison Metcalf |
-| Ensemble/Other Roles | Janice Lorraine Holt |
-| Ensemble/Other Roles | Katy Grenfell |
 | Ensemble/Other Roles | Lorna Shane |
 | Ensemble/Other Roles | Melissa Bell |
 | Ensemble/Other Roles | Ned Hannah |
@@ -2738,7 +2699,6 @@ No pre-Broadway engagement recorded.
 | Roger | Hunter Foster |
 | Sandy Dumbrowski | Susan Wood |
 | Sonny Latierri | Carlos Lopez |
-| Straight A | Denis Jones |
 | Teen Angel | Billy Porter |
 | Unnamed role | Sutton Foster |
 | Unnamed role | Tia Riebling |

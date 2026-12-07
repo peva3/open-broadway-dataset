@@ -30,23 +30,9 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Waitress at Tito's"
-      performer: "Adda Pourmel"
-      person_id: "845"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Chorus"
       performer: "Alexandra Danilova"
       person_id: "2743"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Marghareta"
-      performer: "Ann Andre"
-      person_id: "5183"
       billing: null
       start: null
       end: null
@@ -72,30 +58,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Mother Grieg"
-      performer: "Audrey Guard"
-      person_id: "7615"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Chorus"
-      performer: "Barbara Boudwin"
-      person_id: "8146"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble"
       performer: "Betty Burge"
       person_id: "10517"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Butler"
-      performer: "Cameron Grant"
-      person_id: "14042"
       billing: null
       start: null
       end: null
@@ -107,30 +72,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Louisa Giovanni"
-      performer: "Doreen Wilson"
-      person_id: "24588"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Adelina"
-      performer: "Dorothie Littlefield"
-      person_id: "24829"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Henrik Ibsen"
       performer: "Dudley Clements"
       person_id: "25877"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Chorus"
-      performer: "Elizabeth Bockoven"
-      person_id: "29502"
       billing: null
       start: null
       end: null
@@ -184,13 +128,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Nina Hagerup"
-      performer: "Gwen Jones"
-      person_id: "42408"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Chorus"
       performer: "Hal Horton"
       person_id: "42903"
@@ -219,13 +156,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Performer"
-      performer: "Irra Petina"
-      person_id: "48700"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Mother Grieg"
       performer: "Ivy Scott"
       person_id: "49190"
@@ -236,13 +166,6 @@ people:
     - character: "Helga"
       performer: "Jackie Lee"
       person_id: "50815"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "James Starbuck"
-      person_id: "52174"
       billing: null
       start: null
       end: null
@@ -275,13 +198,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Hedwig"
-      performer: "Karen Lund"
-      person_id: "61809"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Chorus"
       performer: "Kaye Connor"
       person_id: "62906"
@@ -303,23 +219,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Performer"
-      performer: "Lawrence Brooks"
-      person_id: "65259"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Chorus"
       performer: "Leone Hall"
       person_id: "66481"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Chorus"
-      performer: "Lewis Bolyard"
-      person_id: "66997"
       billing: null
       start: null
       end: null
@@ -380,13 +282,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "The Maiden Norway"
-      performer: "Olga Suarez"
-      person_id: "85802"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Child"
       performer: "Pat O'Rourke"
       person_id: "86848"
@@ -409,13 +304,6 @@ people:
       end: null
       note: null
     - character: "Chorus"
-      performer: "Paul DePoyster"
-      person_id: "87550"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Chorus"
       performer: "Pauline Goddard"
       person_id: "88257"
       billing: null
@@ -425,13 +313,6 @@ people:
     - character: "Father Nordraak"
       performer: "Philip White"
       person_id: "89872"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Rikard Nordraak"
-      performer: "Raymond Keast"
-      person_id: "91740"
       billing: null
       start: null
       end: null
@@ -464,20 +345,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble"
-      performer: "Roland Guerard"
-      person_id: "95499"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Waitress at Tito's"
-      performer: "Rosine Sedova"
-      person_id: "96349"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Child"
       performer: "Shannon Randolph"
       person_id: "99497"
@@ -485,23 +352,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Elvera"
-      performer: "Sharon Randall"
-      person_id: "99544"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Chorus"
       performer: "Shirley Conklin"
       person_id: "99899"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Sig Arno"
-      person_id: "100209"
       billing: null
       start: null
       end: null
@@ -572,13 +425,6 @@ people:
     - character: "Count Peppi Le Loup"
       performer: "Sig Arno"
       person_id: "100209"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Grace Carroll"
-      person_id: "41437"
       billing: null
       start: null
       end: null
@@ -1086,9 +932,7 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| Adelina | Dorothie Littlefield |
 | Adelina; Ensemble | Dorothie Littlefield |
-| Butler | Cameron Grant |
 | Butler; Chorus | Cameron Grant |
 | Child | Sylvia Allen |
 | Child | Grace Carroll |
@@ -1097,7 +941,6 @@ No pre-Broadway engagement recorded.
 | Chorus | Stanley Wolfe |
 | Chorus | Walter Young |
 | Chorus | Alexandra Danilova |
-| Chorus | Elizabeth Bockoven |
 | Chorus | Frank Brenneman |
 | Chorus | Hal Horton |
 | Chorus | Hal McMurrin |
@@ -1105,15 +948,12 @@ No pre-Broadway engagement recorded.
 | Chorus | Kaye Connor |
 | Chorus | Larry Haynes |
 | Chorus | Leone Hall |
-| Chorus | Lewis Bolyard |
 | Chorus | Margaret Ritter |
 | Chorus | Arthur Waters |
 | Chorus | Mary Bradley |
 | Chorus | Audrey Dearden |
 | Chorus | Mary Walker |
 | Chorus | Maurice Winthrop |
-| Chorus | Barbara Boudwin |
-| Chorus | Paul DePoyster |
 | Chorus | Pauline Goddard |
 | Chorus | Robert Bailes |
 | Chorus | Shirley Conklin |
@@ -1131,7 +971,6 @@ No pre-Broadway engagement recorded.
 | Count Peppi Le Loup | Sig Arno |
 | Edvard Grieg | Lawrence Brooks |
 | Einar | Kent Edwards |
-| Elvera | Sharon Randall |
 | Ensemble | Sviatoslav Toumine |
 | Ensemble | Betty Burge |
 | Ensemble | Toni Stuart |
@@ -1141,7 +980,6 @@ No pre-Broadway engagement recorded.
 | Ensemble | Francis Kiernan |
 | Ensemble | Gloria Stone |
 | Ensemble | Harold Haskin |
-| Ensemble | James Starbuck |
 | Ensemble | Jean Faust |
 | Ensemble | Jeanne Jones |
 | Ensemble | Anna Wiman |
@@ -1149,7 +987,6 @@ No pre-Broadway engagement recorded.
 | Ensemble | Milton Feher |
 | Ensemble | Nat Stoudenmire |
 | Ensemble | Robert Bernoff |
-| Ensemble | Roland Guerard |
 | Ensemble; Freddy; Tito | James Starbuck |
 | Ensemble; Miss Anders | Sonia Orlova |
 | Ensemble; The Maiden Norway | Olga Suarez |
@@ -1161,35 +998,22 @@ No pre-Broadway engagement recorded.
 | Father Nordraak | Philip White |
 | Grima | Patti Brady |
 | Gunnar | Gerald Matthews |
-| Hedwig | Karen Lund |
 | Helga | Jackie Lee |
 | Henrik Ibsen | Dudley Clements |
-| Louisa Giovanni | Doreen Wilson |
 | Louisa Giovanni | Irra Petina |
 | Maestro Pisoni | Robert Bernard |
 | Maid | Nora White |
-| Marghareta | Ann Andre |
 | Member of the Faculty | Ewing Mitchell |
 | Member of the Faculty | Paul De Poyster |
 | Miss Anders | Sonya Orlova |
 | Mother Grieg | Ivy Scott |
-| Mother Grieg | Audrey Guard |
-| Nina Hagerup | Gwen Jones |
 | Nina Hagerup | Helena Bliss |
-| Performer | Sig Arno |
-| Performer | Irra Petina |
-| Performer | Lawrence Brooks |
-| Rikard Nordraak | Raymond Keast |
 | Rikard Nordraak | Robert Shafer |
 | Sigrid | Janet Hamer |
-| The Maiden Norway | Olga Suarez |
 | Unnamed role | Diane Woods |
-| Unnamed role | Grace Carroll |
 | Unnamed role | John Henson |
 | Unnamed role | Kaye Connor |
 | Unnamed role | Margaret Ritter |
-| Waitress at Tito's | Adda Pourmel |
-| Waitress at Tito's | Rosine Sedova |
 
 Roles are alphabetical; the source does not preserve billing order.
 

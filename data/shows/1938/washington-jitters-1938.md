@@ -51,41 +51,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "McGinty"
-      performer: "David Clarke"
-      person_id: "21619"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Tourist"
-      performer: "Dorothy Brackett"
-      person_id: "24894"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Waiter"
-      performer: "Douglas Parkhurst"
-      person_id: "25725"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "A Sign-Painter"
-      performer: "Edwin Cooper"
-      person_id: "28460"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Radio Announcer"
-      performer: "Erik Walz"
-      person_id: "31352"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Hamilton Dill"
       performer: "Forrest Orr"
       person_id: "34444"
@@ -135,13 +100,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Senator Ransom"
-      performer: "John O'Shaughnessy"
-      person_id: "58264"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Mrs. Nelson"
       performer: "Kathryn Grill"
       person_id: "62624"
@@ -149,23 +107,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Jerry"
-      performer: "Kendall Clark"
-      person_id: "63257"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Mrs. Dwight"
       performer: "Lesley Stafford"
       person_id: "66627"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Hostess"
-      performer: "Norma Chambers"
-      person_id: "85275"
       billing: null
       start: null
       end: null
@@ -403,7 +347,6 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | 1st Senator; A Sign-Painter | Edwin Cooper |
 | 2nd Senator; Guide; Jed; McGinty | David Clarke |
-| A Sign-Painter | Edwin Cooper |
 | Clerk; Senator Ransom | John O'Shaughnessy |
 | Congressman Fusser | Bertram Thorn |
 | Coward | George Taylor |
@@ -413,25 +356,18 @@ No pre-Broadway engagement recorded.
 | Hamilton Dill | Forrest Orr |
 | Harvey Upp | Anthony Ross |
 | Henry Hogg | Fred Stewart |
-| Hostess | Norma Chambers |
 | Hostess; Secretary | Norma Chambers |
 | Jenny Bronson; Tourist | Dorothy Brackett |
-| Jerry | Kendall Clark |
 | Jerry; Photographer | Kendall Clark |
 | Manager; Radio Announcer | Erik Walz |
-| McGinty | David Clarke |
 | Mehafferty | Harry Shannon |
 | Miss Preston | Rose Keane |
 | Mrs. Dwight | Lesley Stafford |
 | Mrs. Nelson | Kathryn Grill |
 | Perigord | Robert Thomsen |
-| Radio Announcer | Erik Walz |
 | Sam Dawson | Robert Porterfield |
 | Senator Briggs | Will Geer |
 | Senator Marple | Francis Pierlot |
-| Senator Ransom | John O'Shaughnessy |
-| Tourist | Dorothy Brackett |
-| Waiter | Douglas Parkhurst |
 | Waiter; Waiter at Carleton | Douglas Parkhurst |
 
 Roles are alphabetical; the source does not preserve billing order.

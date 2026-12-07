@@ -51,13 +51,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Lieutenant of the Tower"
-      performer: "Milton Parsons"
-      person_id: "80117"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Robert Cecil"
       performer: "Murray Kinnell"
       person_id: "83042"
@@ -232,7 +225,6 @@ No pre-Broadway engagement recorded.
 | A Gentlewoman | Nancy DeSilva |
 | Elizabeth | Thais Lawton |
 | Henry | Wilfrid Seagram |
-| Lieutenant of the Tower | Milton Parsons |
 | Robert Cecil | Murray Kinnell |
 | Robert Devereux | Hugh Buckler |
 | Sir Walter Raleigh | Charles Francis |

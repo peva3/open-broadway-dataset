@@ -135,13 +135,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Mrs. Thorne"
-      performer: "Edith King"
-      person_id: "27110"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Dancer"
       performer: "Edward Murray"
       person_id: "28162"
@@ -170,23 +163,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Guide"
-      performer: "Fred Sherman"
-      person_id: "36635"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Boy"
       performer: "Gene Greenlaw"
       person_id: "37954"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Jung-Stilling"
-      performer: "George Dobbs"
-      person_id: "38616"
       billing: null
       start: null
       end: null
@@ -282,13 +261,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Mr. Linker"
-      performer: "Mary Jane Barrett"
-      person_id: "75900"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Girl"
       performer: "Mary Rhodes"
       person_id: "76208"
@@ -376,27 +348,6 @@ people:
     - character: "Boy"
       performer: "Walter Lewis"
       person_id: "109175"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Boy"
-      performer: "Wesley Bender"
-      person_id: "109741"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dr. Bauer"
-      performer: "Wheeler Dryden"
-      person_id: "109782"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Arthur Benson"
-      performer: "William Newgord"
-      person_id: "111234"
       billing: null
       start: null
       end: null
@@ -699,11 +650,9 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| Arthur Benson | William Newgord |
 | Arthur Benson; Engelbach | William Newgord |
 | Boy | Ted Daniels |
 | Boy | Walter Lewis |
-| Boy | Wesley Bender |
 | Boy | William Parker |
 | Boy | Fred Ratliffe |
 | Boy | Gene Greenlaw |
@@ -730,7 +679,6 @@ No pre-Broadway engagement recorded.
 | Dancer | Joan Engel |
 | Dancer | Mae Sigler |
 | Dancer | Nancy Knott |
-| Dr. Bauer | Wheeler Dryden |
 | Frederika | Helen Gleason |
 | Girl | Betti Davis |
 | Girl | Clara Waring |
@@ -743,12 +691,10 @@ No pre-Broadway engagement recorded.
 | Girl | Patricia Caron |
 | Girl | Katherine von den Knesebeck |
 | Goethe | Dennis King |
-| Guide | Fred Sherman |
 | Guide; Postillion | Fred Sherman |
 | Herr Gruenwald | Earl McDonald |
 | Hortense; Mr. Linker | Mary Jane Barrett |
 | Jessica Thorne | Mildred Schroeder |
-| Jung-Stilling | George Dobbs |
 | Jung-Stilling; Mr. Linker | George Dobbs |
 | Karl August | Ralph Magelssen |
 | Lackey; Boy | Wesley Bender |
@@ -757,8 +703,6 @@ No pre-Broadway engagement recorded.
 | Magda Brion | Rose Winter |
 | Meyer | Charles Columbus |
 | Miss Hotchkiss | Edith Gresham |
-| Mr. Linker | Mary Jane Barrett |
-| Mrs. Thorne | Edith King |
 | Parson Brion | J Arthur Young |
 | Salomea | Doris Patston |
 | Weyland | George Trabert |

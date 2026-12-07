@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Bird Lover"
-      performer: "Aileen Stone"
-      person_id: "1472"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Dancing Young Lady"
       performer: "Ann Lass"
       person_id: "5324"
@@ -51,13 +44,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "\"I'll Applaud You With My Feet\" Singer/Dancer"
-      performer: "Betty Bruce"
-      person_id: "10510"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Dancing Young Lady"
       performer: "Billie Bernice"
       person_id: "11343"
@@ -65,51 +51,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Park Stroller"
-      performer: "Bob Sidney"
-      person_id: "12150"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "\"This is Winter\" Dancer"
-      performer: "Daphne Vane"
-      person_id: "21247"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "\"Raffles\" Dancer"
       performer: "Don Weissmuller"
       person_id: "24138"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "\"The Cabby's Serenade\" Singer"
-      performer: "Emmett Kelly"
-      person_id: "30961"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Park Stroller"
-      performer: "Esta Elman"
-      person_id: "31723"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "The Morelli Singers"
-      performer: "Frances Tannehill"
-      person_id: "34842"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "\"Raffles\" Dancer"
-      performer: "Fred Deming"
-      person_id: "36378"
       billing: null
       start: null
       end: null
@@ -124,13 +68,6 @@ people:
     - character: "Dancing Young Lady"
       performer: "Gloria Gaffey"
       person_id: "41063"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Commissioner"
-      performer: "Hal Neiman"
-      person_id: "42920"
       billing: null
       start: null
       end: null
@@ -152,41 +89,6 @@ people:
     - character: "\"Raffles\" Dancer"
       performer: "Henry Dick"
       person_id: "46088"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "\"Clear Out of This World\" Dancer"
-      performer: "Hugh Ellsworth"
-      person_id: "47658"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Juliet"
-      performer: "Ilka Chase"
-      person_id: "48140"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Park Stroller"
-      performer: "Imogen Carpenter"
-      person_id: "48179"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "The Valet"
-      performer: "Jackie Gleason"
-      person_id: "50797"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "\"This Is Spring\" Singer"
-      performer: "Jane Froman"
-      person_id: "52575"
       billing: null
       start: null
       end: null
@@ -219,13 +121,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "\"Toscanini, Stokowski and Me\" Conductor"
-      performer: "Jimmy Durante"
-      person_id: "55655"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "\"Look Out For My Heart\" Fencer"
       performer: "Joanna de Tuscan"
       person_id: "56106"
@@ -236,13 +131,6 @@ people:
     - character: "Dancing Young Man"
       performer: "John Coy"
       person_id: "57177"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Billings"
-      performer: "John McAuley"
-      person_id: "58090"
       billing: null
       start: null
       end: null
@@ -268,20 +156,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Announcer"
-      performer: "La Motte Dodson"
-      person_id: "64446"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "\"The Old Park Bench\" Singer"
-      performer: "Larry Adler"
-      person_id: "64634"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Dancing Young Man"
       performer: "Lee Tannen"
       person_id: "65747"
@@ -296,20 +170,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Park Stroller"
-      performer: "Lynn Lawrence"
-      person_id: "70448"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "\"Raffles\" Dancer"
-      performer: "Margery Moore"
-      person_id: "72786"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Dancing Young Lady"
       performer: "Margie Dale"
       person_id: "72813"
@@ -317,23 +177,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "The Morelli Singers"
-      performer: "Martha Burnett"
-      person_id: "75051"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Dancing Young Lady"
       performer: "Mary Joan Martin"
       person_id: "75927"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Playgoer"
-      performer: "Maude Davis"
-      person_id: "76951"
       billing: null
       start: null
       end: null
@@ -359,13 +205,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "\"The Cabby's Serenade\" Singer"
-      performer: "Peanuts Bohn"
-      person_id: "88345"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Dancing Young Lady"
       performer: "Peggy Gallimore"
       person_id: "88562"
@@ -387,37 +226,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "\"A Latin Tune, A Manhattan Moon, and You Singer"
-      performer: "Ray Bolger"
-      person_id: "91473"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "The Boy"
-      performer: "Robert Shackleton"
-      person_id: "94796"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Art Lover"
       performer: "Subber"
       person_id: "97825"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dr. Cyclops"
-      performer: "Sid Walker"
-      person_id: "100047"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "\"Old Jitterbug\" Dancer"
-      performer: "Sunnie O'Dea"
-      person_id: "101991"
       billing: null
       start: null
       end: null
@@ -1027,44 +838,29 @@ No pre-Broadway engagement recorded.
 | "A Latin Tune, A Manhattan Moon, and You Dancer; "Clear Out of This World" Dancer; "Look Out For My Heart" Dancer; "This Is Spring" Dancer; "This is Winter" Dancer | Hugh Ellsworth |
 | "A Latin Tune, A Manhattan Moon, and You Dancer; "Clear Out of This World" Dancer; "Old Jitterbug" Dancer; "Raffles" Dancer; "This Is Spring" Dancer; "This is Winter" Dancer | Margery Moore |
 | "A Latin Tune, A Manhattan Moon, and You Dancer; "Clear Out of This World" Dancer; "Raffles" Dancer; "This Is Spring" Dancer; "This is Winter" Dancer | Daphne Vane |
-| "A Latin Tune, A Manhattan Moon, and You Singer | Ray Bolger |
-| "Clear Out of This World" Dancer | Hugh Ellsworth |
 | "Clear Out of This World" Singer; "Look Out For My Heart" Singer; "This Is Spring" Singer; "This is Winter" Singer; The Girl | Jane Froman |
 | "Clear Out of This World" Singer; "Look Out For My Heart" Singer; Art Lover; Dr. Watson; Park Stroller; The Boy | Robert Shackleton |
 | "Crazy as a Loon" Singer/Dancer; "Old Jitterbug" Dancer; "Old Jitterbug" Singer | Sunnie O'Dea |
-| "I'll Applaud You With My Feet" Singer/Dancer | Betty Bruce |
 | "Look Out For My Heart" Fencer | Joanna de Tuscan |
 | "Look Out For My Heart" Fencer | Bela de Tuscan |
-| "Old Jitterbug" Dancer | Sunnie O'Dea |
 | "Raffles" Dancer | Don Weissmuller |
-| "Raffles" Dancer | Fred Deming |
 | "Raffles" Dancer | Henry Dick |
-| "Raffles" Dancer | Margery Moore |
 | "Raffles" Dancer; "The Cabby's Serenade" Singer; Dancing Young Man; Park Stroller | Bob Sidney |
 | "Raffles" Dancer; Dancing Young Man | Donald Weissmuller |
 | "Raffles" Dancer; Dancing Young Man | Fred Deming |
 | "Rhett, Scarlett & Ashley" Singer; "Toscanini, Stokowski and Me" Conductor; Clifton Fadiman; Dr. Kildare; Guide; McSwindle; Mulligan; The Fugitive | Jimmy Durante |
 | "Rhett, Scarlett & Ashley" Singer; Art Lover; Juliet; She; Thirsty Woman | Ilka Chase |
-| "The Cabby's Serenade" Singer | Emmett Kelly |
-| "The Cabby's Serenade" Singer | Peanuts Bohn |
 | "The Cabby's Serenade" Singer; "The Old Park Bench" Singer; "Toscanini, Stokowski and Me" Assistant; A Salesman; Art Lover; Dr. Christian; The Cop; The Valet; Tybalt | Jackie Gleason |
 | "The Cabby's Serenade" Singer; "The Old Park Bench" Singer; "Toscanini, Stokowski and Me" Assistant; Art Lover; Commissioner; Park Attendant; The Valet; White | Hal Neiman |
 | "The Cabby's Serenade" Singer; "The Old Park Bench" Singer; "Toscanini, Stokowski and Me" Assistant; Art Lover; Dr. Cyclops; The Valet | Sid Walker |
 | "The Cabby's Serenade" Singer; "The Old Park Bench" Singer; "Toscanini, Stokowski and Me" Assistant; Art Lover; Dr. Gillespie; First Gravedigger; Park Stroller; The Valet | Peanuts Bohn |
 | "The Cabby's Serenade" Singer; "The Old Park Bench" Singer; Art Lover | Emmett Kelly |
-| "The Old Park Bench" Singer | Larry Adler |
 | "The Old Park Bench" Singer; "Toscanini, Stokowski and Me" Assistant | Larry Adler |
-| "This Is Spring" Singer | Jane Froman |
-| "This is Winter" Dancer | Daphne Vane |
-| "Toscanini, Stokowski and Me" Conductor | Jimmy Durante |
 | Ann Sheridan | Patsy |
-| Announcer | La Motte Dodson |
 | Announcer; Performer | La Motte Dodson |
 | Art Lover | Subber |
 | Art Lover; Bootblack | Arnold Saint Subber |
-| Billings | John McAuley |
 | Billings; Dr. Bush; He | John McAuley |
-| Bird Lover | Aileen Stone |
 | Bird Lover; Park Stroller; The Morelli Singers | Aileen Stone |
 | Bird Lover; Park Stroller; The Morelli Singers | Esta Elman |
 | Bird Lover; Park Stroller; The Morelli Singers | Frances Tannehill |
@@ -1072,7 +868,6 @@ No pre-Broadway engagement recorded.
 | Bird Lover; Park Stroller; The Morelli Singers | Lynn Lawrence |
 | Bird Lover; The Morelli Singers | Martha Burnett |
 | Bootblack (The Fountain) | Saint Subber |
-| Commissioner | Hal Neiman |
 | Dancing Young Lady | Billie Bernice |
 | Dancing Young Lady | Gloria Clare |
 | Dancing Young Lady | Gloria Gaffey |
@@ -1097,31 +892,20 @@ No pre-Broadway engagement recorded.
 | Dancing Young Man | Lee Tannen |
 | Dancing Young Man | Ray Arnett |
 | Dorothy Thompson | Blondie |
-| Dr. Cyclops | Sid Walker |
 | F.P.A | Jiggs |
 | Gypsy Rose Lee | Percy |
 | Joe DiMaggio (Misinformation, Please) | Tony |
 | John Kieran | Slats |
-| Juliet | Ilka Chase |
 | Oscar Levant | Louie |
-| Park Stroller | Bob Sidney |
-| Park Stroller | Esta Elman |
-| Park Stroller | Imogen Carpenter |
-| Park Stroller | Lynn Lawrence |
 | Performer | The Toreadors |
 | Performer | Virginia O'Brien |
 | Performer | Jose Limon |
 | Performer | La Motte Dodson's Monkeys |
-| Playgoer | Maude Davis |
 | Playgoer; The Interloper | Maude Davis |
-| The Boy | Robert Shackleton |
 | The Lecturer | Nan Rae |
 | The Morelli Singers | Sylvia Stone |
 | The Morelli Singers | Virginia Burke |
-| The Morelli Singers | Frances Tannehill |
 | The Morelli Singers | Jane Starner |
-| The Morelli Singers | Martha Burnett |
-| The Valet | Jackie Gleason |
 
 Roles are alphabetical; the source does not preserve billing order.
 

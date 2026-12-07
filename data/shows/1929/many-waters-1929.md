@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "A Man"
-      performer: "Aubrey Dexter"
-      person_id: "7563"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "James Barcaldine"
       performer: "Ernest Truex"
       person_id: "31597"
@@ -51,34 +44,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Typist"
-      performer: "Gwendoline Hill"
-      person_id: "42425"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "A Waiter"
-      performer: "Harold B Meade"
-      person_id: "43206"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "A Junior Clerk"
-      performer: "Horace Sequiera"
-      person_id: "47302"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "A Youth"
-      performer: "Lawrence Ireland"
-      person_id: "65321"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Freda Barcaldine"
       performer: "Maisie Darrell"
       person_id: "71713"
@@ -86,58 +51,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Mabel Barcaldine"
-      performer: "Marda Vanne"
-      person_id: "72245"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Doris Rosel"
-      performer: "Margaret Yarde"
-      person_id: "72731"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "A Woman"
-      performer: "Marie Bruce"
-      person_id: "73365"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Secretary"
-      performer: "Marjorie St Aubyn"
-      person_id: "74501"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ticket Collector"
-      performer: "Paul Gill"
-      person_id: "87639"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Clerk"
       performer: "Pete Warren"
       person_id: "88989"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Godfrey Marvin"
-      performer: "Robert Douglas"
-      person_id: "93994"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Compton Schloss"
-      performer: "Ronald Simpson"
-      person_id: "95811"
       billing: null
       start: null
       end: null
@@ -375,35 +291,23 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | A Chairwoman; Doris Rosel | Margaret Yarde |
-| A Junior Clerk | Horace Sequiera |
 | A Junior Clerk; Mr. Everitt | Horace Sequiera |
-| A Man | Aubrey Dexter |
 | A Man; Captain Bovill; Henry Delauney | Aubrey Dexter |
 | A Nurse; A Woman | Marie Bruce |
 | A Registrar; A Waiter; Associate | Harold B Meade |
 | A Registrar; Another Old Gentleman; Dr. Hinchcliffe | F. B. J. Sharp |
-| A Waiter | Harold B Meade |
-| A Woman | Marie Bruce |
-| A Youth | Lawrence Ireland |
 | A Youth; Philip Sales | Lawrence Ireland |
 | An Old Gentleman; Dr. Sangster; Mr. Clinchpole; Ticket Collector | Paul Gill |
 | An Usher; Godfrey Marvin | Robert Douglas |
 | Another Nurse; Typist | Gwendoline Hill |
 | Clerk | Pete Warren |
-| Compton Schloss | Ronald Simpson |
 | Compton Schloss; Official Receiver | Ronald Simpson |
 | Dolly Sales; Secretary | Marjorie St Aubyn |
-| Doris Rosel | Margaret Yarde |
 | Edith | Violet Penule |
 | Freda Barcaldine | Maisie Darrell |
-| Godfrey Marvin | Robert Douglas |
 | James Barcaldine | Ernest Truex |
-| Mabel Barcaldine | Marda Vanne |
 | Mabel Barcaldine; Mabel Wingrove | Marda Vanne |
-| Secretary | Marjorie St Aubyn |
 | Stanley Rosel | Francis L Sullivan |
-| Ticket Collector | Paul Gill |
-| Typist | Gwendoline Hill |
 
 Roles are alphabetical; the source does not preserve billing order.
 

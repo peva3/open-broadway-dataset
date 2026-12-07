@@ -58,13 +58,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Mariners, Shapes and Spirits"
-      performer: "Diane Sinclair"
-      person_id: "23410"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Sebastian"
       performer: "Eugene Stuckmann"
       person_id: "32454"
@@ -101,20 +94,6 @@ people:
       end: null
       note: null
     - character: "Mariners, Shapes and Spirits"
-      performer: "Joseph Hardy"
-      person_id: "59653"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Master of Ceremonies"
-      performer: "Larry Evers"
-      person_id: "64688"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Mariners, Shapes and Spirits"
       performer: "Norman Peck"
       person_id: "85471"
       billing: null
@@ -142,13 +121,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Mariners, Shapes and Spirits"
-      performer: "Stephen Elliott"
-      person_id: "101254"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ariel"
       performer: "Vera Zorina"
       person_id: "106944"
@@ -159,34 +131,6 @@ people:
     - character: "Ferdinand"
       performer: "Vito Christi"
       person_id: "108099"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Caliban; Caliban"
-      performer: "Canada Lee"
-      person_id: "14113"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ariel; Ariel"
-      performer: "Vera Zorina"
-      person_id: "106944"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Prospero; Prospero"
-      performer: "Arnold Moss"
-      person_id: "6727"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Adrian; Adrian"
-      performer: "Jack Bostick"
-      person_id: "50095"
       billing: null
       start: null
       end: null
@@ -208,13 +152,6 @@ people:
     - character: "Unnamed role"
       performer: "Robert Harrison"
       person_id: "94219"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Sebastian; Sebastian"
-      performer: "Eugene Stuckmann"
-      person_id: "32454"
       billing: null
       start: null
       end: null
@@ -504,32 +441,23 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Adrian | Jack Bostick |
-| Adrian; Adrian | Jack Bostick |
 | Alonso | Philip Huston |
 | Antonio | Berry Kroeger |
 | Ariel | Vera Zorina |
-| Ariel; Ariel | Vera Zorina |
 | Boatswain; Mariners, Shapes and Spirits | Stephen Elliott |
 | Caliban | Canada Lee |
-| Caliban; Caliban | Canada Lee |
 | Dancer | Diana Sinclair |
 | Dancer; Mariners, Shapes and Spirits | Diane Sinclair |
 | Ferdinand | Vito Christi |
 | Gonzalo | Paul Leyssac |
-| Mariners, Shapes and Spirits | Stephen Elliott |
 | Mariners, Shapes and Spirits | Charlotte Keane |
-| Mariners, Shapes and Spirits | Diane Sinclair |
-| Mariners, Shapes and Spirits | Joseph Hardy |
 | Mariners, Shapes and Spirits | Norman Peck |
 | Mariners, Shapes and Spirits | Patricia Wheel |
 | Mariners, Shapes and Spirits; Master of Ceremonies | Larry Evers |
 | Mariners, Shapes and Spirits; Shipmaster | Joseph Hardy |
-| Master of Ceremonies | Larry Evers |
 | Miranda | Frances Heflin |
 | Prospero | Arnold Moss |
-| Prospero; Prospero | Arnold Moss |
 | Sebastian | Eugene Stuckmann |
-| Sebastian; Sebastian | Eugene Stuckmann |
 | Stephano | Jan Werich |
 | Trinculo | George Voskovec |
 | Unnamed role | Wallace Action |

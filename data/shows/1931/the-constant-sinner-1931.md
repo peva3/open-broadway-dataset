@@ -31,13 +31,6 @@ venues:
 people:
   cast:
     - character: "Ensemble"
-      performer: "Adele Gilbert"
-      person_id: "990"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
       performer: "Allen Cohen"
       person_id: "3749"
       billing: null
@@ -208,13 +201,6 @@ people:
     - character: "Clara"
       performer: "Ollie Burgoyne"
       person_id: "86034"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Defense Attorney"
-      performer: "Paul Huber"
-      person_id: "87705"
       billing: null
       start: null
       end: null
@@ -429,7 +415,6 @@ No pre-Broadway engagement recorded.
 | Buck | Ralph Sanford |
 | Clara | Ollie Burgoyne |
 | Cokey Jenny; Ensemble | Adele Gilbert |
-| Defense Attorney | Paul Huber |
 | Detective-Sergeant | Joseph Holicky |
 | Detective-Sergeant | Joseph M Holicky |
 | Ensemble | Billy Kohut |
@@ -447,7 +432,6 @@ No pre-Broadway engagement recorded.
 | Ensemble | Henry Matthews |
 | Ensemble | Marie Remsen |
 | Ensemble | Moe Howard |
-| Ensemble | Adele Gilbert |
 | Entertainer | Paul Meers |
 | Harry | Donald Kirke |
 | Headwaiter | Lorenzo Tucker |

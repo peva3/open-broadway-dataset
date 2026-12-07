@@ -184,13 +184,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Postman"
-      performer: "Edwin Preble"
-      person_id: "28565"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble"
       performer: "Elsie Neal"
       person_id: "30407"
@@ -418,13 +411,6 @@ people:
     - character: "Ensemble"
       performer: "Nitza Andre"
       person_id: "85041"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Bunce"
-      performer: "Norman Curtis"
-      person_id: "85389"
       billing: null
       start: null
       end: null
@@ -829,7 +815,6 @@ No pre-Broadway engagement recorded.
 | Ann Wainwright | Gertrude Lawrence |
 | Arthur | Victor Garland |
 | Betty | Dorothy Jordan |
-| Bunce | Norman Curtis |
 | Bunce; Ensemble | Norman Curtis |
 | Ensemble | Sidney Ayres |
 | Ensemble | Sims Walker |
@@ -906,7 +891,6 @@ No pre-Broadway engagement recorded.
 | Mortimer Grimes | Ferris Hartman |
 | Neil Forrester | Paul Frawley |
 | Polly Tees | Mary Hay |
-| Postman | Edwin Preble |
 | Postman; Ensemble | Edwin Preble |
 
 Roles are alphabetical; the source does not preserve billing order.

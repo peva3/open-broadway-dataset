@@ -122,20 +122,6 @@ people:
       end: null
       note: null
     - character: "Ensemble"
-      performer: "Dan Douglas"
-      person_id: "20635"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Yo-San"
-      performer: "Desiree Ellinger"
-      person_id: "23167"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
       performer: "Diane D'Arle"
       person_id: "23359"
       billing: null
@@ -275,13 +261,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "O-Yuki-San"
-      performer: "Helen Norde"
-      person_id: "45490"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble"
       performer: "Helene Cunihan"
       person_id: "45774"
@@ -401,13 +380,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble"
-      performer: "Marie Laval"
-      person_id: "73562"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Kiku San"
       performer: "Mario Keeler"
       person_id: "73924"
@@ -493,13 +465,6 @@ people:
       end: null
       note: null
     - character: "Ensemble"
-      performer: "Ronnie Madison"
-      person_id: "95869"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
       performer: "Rosalind Rensing"
       person_id: "95987"
       billing: null
@@ -509,13 +474,6 @@ people:
     - character: "Ensemble"
       performer: "Sally King"
       person_id: "97945"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Sylvia Peterson"
-      person_id: "102706"
       billing: null
       start: null
       end: null
@@ -835,7 +793,6 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | A Geisha Dancer | Verona |
-| Ensemble | Sylvia Peterson |
 | Ensemble | Violet Code |
 | Ensemble | Willard Fry |
 | Ensemble | Yvette Reals |
@@ -845,7 +802,6 @@ No pre-Broadway engagement recorded.
 | Ensemble | Charles V Maynard |
 | Ensemble | Coleman Ashe |
 | Ensemble | Dale Grigsby |
-| Ensemble | Dan Douglas |
 | Ensemble | Albert Fontaine |
 | Ensemble | Diane D'Arle |
 | Ensemble | Dorothy White |
@@ -878,7 +834,6 @@ No pre-Broadway engagement recorded.
 | Ensemble | Louis Sears |
 | Ensemble | Margaret Speaks |
 | Ensemble | Arthur Schnitzer |
-| Ensemble | Marie Laval |
 | Ensemble | Marion Macy |
 | Ensemble | Marjorie Sutter |
 | Ensemble | Marjory Tell |
@@ -891,7 +846,6 @@ No pre-Broadway engagement recorded.
 | Ensemble | Ray Mace |
 | Ensemble | Adele Arleon |
 | Ensemble | Rolland Carpenter |
-| Ensemble | Ronnie Madison |
 | Ensemble | Rosalind Rensing |
 | Ensemble | Sally King |
 | Ensemble | Helen Murray |
@@ -909,7 +863,6 @@ No pre-Broadway engagement recorded.
 | Ned Hamilton | Howard Marsh |
 | Nogo | Frank Davenport |
 | O-San Dam | Goodie Galloway |
-| O-Yuki-San | Helen Norde |
 | O-Yuki-San; Yo-San | Desiree Ellinger |
 | Second Officer; Ensemble | Dan Douglas |
 | Second Shop Girl; Ensemble | Ronnie Madison |
@@ -918,7 +871,6 @@ No pre-Broadway engagement recorded.
 | The Bonze | Harold Kravitt |
 | Tomotado | William H Pringle |
 | Tomotado | William Pringle |
-| Yo-San | Desiree Ellinger |
 | Yo-San; O-Yuki-San | Helen Norde |
 
 Roles are alphabetical; the source does not preserve billing order.

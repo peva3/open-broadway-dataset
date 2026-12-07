@@ -30,37 +30,9 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Tap Dancer"
-      performer: "Adrian Bailey"
-      person_id: "1153"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Feather"
-      performer: "Alice Yearsley"
-      person_id: "3515"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Twitchy"
-      performer: "Anne Marie Gerard"
-      person_id: "5955"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Elmo"
       performer: "Anthony Galde"
       person_id: "6170"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Tango Dancer"
-      performer: "Bonnie Perlman"
-      person_id: "12442"
       billing: null
       start: null
       end: null
@@ -107,30 +79,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Mannequin"
-      performer: "John Hoshko"
-      person_id: "57751"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Floor Walker"
-      performer: "Marilyn Hudgins"
-      person_id: "73845"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Jay-Jay"
       performer: "Richard H Blake"
       person_id: "92782"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Young Margie"
-      performer: "Ruth Gottschall"
-      person_id: "97182"
       billing: null
       start: null
       end: null
@@ -142,30 +93,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Park Ranger Rupp"
-      performer: "Sel Vitella"
-      person_id: "99215"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Aerobics Instructor"
-      performer: "Stephen Bourneuf"
-      person_id: "101208"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Carpenter"
       performer: "T J Meyers"
       person_id: "102806"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Maitre d'"
-      performer: "Terry Eno"
-      person_id: "103534"
       billing: null
       start: null
       end: null
@@ -723,7 +653,6 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| Aerobics Instructor | Stephen Bourneuf |
 | Aerobics Instructor; Mannequin; Tango Dancer; Tap Dancer | Stephen Bourneuf |
 | Aerobics Student; Carpenter; Maitre d' | Terry Eno |
 | Aerobics Student; Mannequin; Officer Simpson; Street Person; Tango Dancer; Tap Dancer | Adrian Bailey |
@@ -738,26 +667,17 @@ No pre-Broadway engagement recorded.
 | Bird Brain; Mannequin; Tango Dancer | Jason Ma |
 | Carpenter | T J Meyers |
 | Elmo | Anthony Galde |
-| Feather | Alice Yearsley |
 | Fist | Sean Grant |
-| Floor Walker | Marilyn Hudgins |
 | Jay-Jay | David Burdick |
 | Jay-Jay | Richard H Blake |
-| Maitre d' | Terry Eno |
-| Mannequin | John Hoshko |
 | Margie Miller | Jan McArt |
 | Margie Miller | Jo Anne Worley |
 | Margie Miller | Joanne Worley |
-| Park Ranger Rupp | Sel Vitella |
 | Performer | Terry Iten |
 | Performer | Jody Keith Barrie |
 | Sally | Christopher Callen |
 | Sally | Chris Callen |
-| Tango Dancer | Bonnie Perlman |
-| Tap Dancer | Adrian Bailey |
-| Twitchy | Anne Marie Gerard |
 | Unnamed role | T J Meyers |
-| Young Margie | Ruth Gottschall |
 
 Roles are alphabetical; the source does not preserve billing order.
 

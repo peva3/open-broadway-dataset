@@ -30,44 +30,9 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Sheriff"
-      performer: "Alan North"
-      person_id: "1900"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Bicycle Thief"
-      performer: "Bill Smitrovich"
-      person_id: "11281"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Joe"
-      performer: "David Chandler"
-      person_id: "21611"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Piano Mover"
       performer: "Donny Burks"
       person_id: "24502"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Tony"
-      performer: "Edward Seamon"
-      person_id: "28280"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Fanny Margolies"
-      performer: "Francine Beers"
-      person_id: "34939"
       billing: null
       start: null
       end: null
@@ -93,23 +58,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Grace"
-      performer: "Marilyn Caskey"
-      person_id: "73815"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Frank"
       performer: "Peter Francis James"
       person_id: "89156"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Livermore"
-      performer: "Ralph Drischell"
-      person_id: "91046"
       billing: null
       start: null
       end: null
@@ -124,20 +75,6 @@ people:
     - character: "Irene"
       performer: "Rosanna Carter"
       person_id: "96019"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Kapush"
-      performer: "Salem Ludwig"
-      person_id: "97843"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Attendant"
-      performer: "Susan Sharkey"
-      person_id: "102187"
       billing: null
       start: null
       end: null
@@ -539,9 +476,7 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| Attendant | Susan Sharkey |
 | Attendant; Edie; Jeanette Ramsey; Lucille | Susan Sharkey |
-| Bicycle Thief | Bill Smitrovich |
 | Bicycle Thief; Piano Mover; Rudy; Ryan; Waiter | Bill Smitrovich |
 | Bush; Joe | David Chandler |
 | Clarence; Isaac; Jerome; Piano Mover; Waiter | Donnie Burks |
@@ -550,25 +485,18 @@ No pre-Broadway engagement recorded.
 | Doris; Grace; Isabel | Marilyn Caskey |
 | Dugan; Taylor; Tony | Edward Seamon |
 | Durant; Piano Mover; Sheriff; Toland | Alan North |
-| Fanny Margolies | Francine Beers |
 | Fanny Margolies; Myrna | Francine Beers |
 | Frank | Peter Francis James |
 | Frank; Livermore; Man in Welfare Office; Stanislaus | Ralph Drischell |
-| Grace | Marilyn Caskey |
 | Grandpa; Kapush | Salem Ludwig |
 | Irene | Lil Henderson |
 | Irene | Rosanna Carter |
-| Joe | David Chandler |
-| Kapush | Salem Ludwig |
 | Lee Baum | William Atherton |
-| Livermore | Ralph Drischell |
 | Lucille | Suzanne Reichard |
 | Moe Baum | John Randolph |
 | Piano Mover | Donny Burks |
 | Rose Baum | Tresa Hughes |
 | Rose Baum | Joan Copeland |
-| Sheriff | Alan North |
-| Tony | Edward Seamon |
 
 Roles are alphabetical; the source does not preserve billing order.
 

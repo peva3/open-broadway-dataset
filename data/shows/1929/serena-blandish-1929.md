@@ -156,13 +156,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "A Bus Conductor; A Bus Conductor"
-      performer: "John Gray"
-      person_id: "57584"
-      billing: null
-      start: null
-      end: null
-      note: null
   understudies: []
   swings: []
   standbys: []
@@ -269,7 +262,6 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | A Bus Conductor | John Gray |
-| A Bus Conductor; A Bus Conductor | John Gray |
 | A Chauffeur | Derex Hume |
 | A Gushing Mama | Marion Grey |
 | A Lady of Refined Appearance | Julia Hoyt |

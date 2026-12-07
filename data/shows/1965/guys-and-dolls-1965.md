@@ -51,13 +51,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Mission Band"
-      performer: "Arthur Santry"
-      person_id: "7284"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Miss Adelaide"
       performer: "Betty Hyatt Linton"
       person_id: "10650"
@@ -79,20 +72,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "General Matilda B. Cartwright"
-      performer: "Claire Waring"
-      person_id: "18423"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Mission Band"
-      performer: "Clarence Nordstrom"
-      person_id: "18641"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Dancer"
       performer: "Daniel Joel"
       person_id: "20960"
@@ -110,13 +89,6 @@ people:
     - character: "Dancer"
       performer: "Dorothy D'Honau"
       person_id: "24976"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Joey Biltmore"
-      performer: "Ed Becker"
-      person_id: "26530"
       billing: null
       start: null
       end: null
@@ -184,13 +156,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Singer"
-      performer: "Jeanne Schlegel"
-      person_id: "54028"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Sky Masterson"
       performer: "Jerry Orbach"
       person_id: "55001"
@@ -227,13 +192,6 @@ people:
       end: null
       note: null
     - character: "Singer"
-      performer: "Joy Franz"
-      person_id: "60441"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Singer"
       performer: "Ken Ayres"
       person_id: "63135"
       billing: null
@@ -257,13 +215,6 @@ people:
     - character: "Dancer"
       performer: "Marc Scott"
       person_id: "72056"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Mission Band"
-      performer: "Maria Hero"
-      person_id: "73095"
       billing: null
       start: null
       end: null
@@ -324,13 +275,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Singer"
-      performer: "Phillip Lucas"
-      person_id: "89919"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Dancer"
       performer: "Rita Agnese"
       person_id: "93440"
@@ -362,13 +306,6 @@ people:
     - character: "Dancer"
       performer: "Shelley Frankel"
       person_id: "99714"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Singer"
-      performer: "Stuart Mann"
-      person_id: "101851"
       billing: null
       start: null
       end: null
@@ -797,19 +734,14 @@ No pre-Broadway engagement recorded.
 | Dancer | Shelley Frankel |
 | Dancer | Suzanne Channel |
 | Drunk; Singer | Stuart Mann |
-| General Matilda B. Cartwright | Claire Waring |
 | General Matilda B. Cartwright; Mission Band | Claire Waring |
 | Harry the Horse | Tom Pedi |
-| Joey Biltmore | Ed Becker |
 | Joey Biltmore; Rusty Charlie; Singer | Ed Becker |
 | Lieut. Brannigan | Frank Campanella |
 | Lt. Brannigan | Frank Campanella |
 | Mimi | Ginna Carr |
 | Miss Adelaide | Betty Hyatt Linton |
 | Miss Adelaide | Sheila MacRae |
-| Mission Band | Clarence Nordstrom |
-| Mission Band | Arthur Santry |
-| Mission Band | Maria Hero |
 | Mission Band; Singer | Jeanne Schlegel |
 | Mission Band; Singer | Joy Franz |
 | Mission Band; Singer | Arthur Santry |
@@ -818,20 +750,16 @@ No pre-Broadway engagement recorded.
 | Nicely-Nicely Johnson | Jack De Lon |
 | Nicely-Nicely Johnson | Jack DeLon |
 | Sarah Brown | Anita Gillette |
-| Singer | Stuart Mann |
 | Singer | Victor R Helou |
 | Singer | Walter P Brown |
 | Singer | Darrell Sandeen |
 | Singer | Edward Becker |
 | Singer | Henry Lawrence |
-| Singer | Jeanne Schlegel |
 | Singer | Jim Lynn |
 | Singer | John Peck |
-| Singer | Joy Franz |
 | Singer | Ken Ayres |
 | Singer | "ii" Michael Quinn |
 | Singer | Philip Lucas |
-| Singer | Phillip Lucas |
 | Singer | Michael Quinn |
 | Singer; Waiter | Phillip Lucas |
 | Sky Masterson | Jerry Orbach |

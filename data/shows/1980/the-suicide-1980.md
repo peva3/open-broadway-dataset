@@ -72,13 +72,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "A Young Boy"
-      performer: "David Patrick Kelly"
-      person_id: "22122"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Waldemar Arsenyevich Pugachov"
       performer: "David Sabin"
       person_id: "22242"
@@ -138,13 +131,6 @@ people:
     - character: "Cleopatra Maximovna"
       performer: "Laura Esterman"
       person_id: "64902"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Pervaya"
-      performer: "Leda Siskind"
-      person_id: "65540"
       billing: null
       start: null
       end: null
@@ -649,7 +635,6 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| A Young Boy | David Patrick Kelly |
 | A Young Boy; Pervy | David Patrick Kelly |
 | Alexander Petrovich Kalabushkin | Clarence Felder |
 | Aristarkh Dominikovich Grand-Skubik | "i" John Heffernan |
@@ -658,7 +643,6 @@ No pre-Broadway engagement recorded.
 | Father Yelpidy | William Myers |
 | Margarita Ivanovna | Carol Mayo Jenkins |
 | Maria Lukyanovna | Angela Pietropinto |
-| Pervaya | Leda Siskind |
 | Pervaya | Polly Pen |
 | Pervaya; Woman with young boy | Leda Siskind |
 | Raisa Filippovna | Mary Lou Rosato |

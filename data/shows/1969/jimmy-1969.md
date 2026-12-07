@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Miss Bronx"
-      performer: "Andrea Duda"
-      person_id: "4576"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Betty Compton"
       performer: "Anita Gillette"
       person_id: "5116"
@@ -44,51 +37,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Secretary"
-      performer: "Barbara Andres"
-      person_id: "8110"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Politician"
-      performer: "Ben Laney"
-      person_id: "9239"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Tailor"
-      performer: "Carl Nicholas"
-      person_id: "14348"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Miss Brooklyn"
-      performer: "Carol Conte"
-      person_id: "14696"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Miss Queens"
-      performer: "Cindi Bulak"
-      person_id: "18259"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Warrington Brock"
       performer: "Clifford Fearl"
       person_id: "19076"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Moe"
-      performer: "Del Horstmann"
-      person_id: "22820"
       billing: null
       start: null
       end: null
@@ -107,13 +58,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Francis Xavier Aloysius O'Toole"
-      performer: "Edward Becker"
-      person_id: "27690"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Charley Hand"
       performer: "Evan Thompson"
       person_id: "32733"
@@ -124,20 +68,6 @@ people:
     - character: "Jimmy Walker"
       performer: "Frank Gorshin"
       person_id: "35497"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Reporter"
-      performer: "Frank Newell"
-      person_id: "35808"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Stage Manager"
-      performer: "Gary Gendell"
-      person_id: "37700"
       billing: null
       start: null
       end: null
@@ -159,13 +89,6 @@ people:
     - character: "Jim Hines"
       performer: "Jack Collins"
       person_id: "50153"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Process Server"
-      performer: "John D Anthony"
-      person_id: "57203"
       billing: null
       start: null
       end: null
@@ -198,34 +121,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Miss Richmond"
-      performer: "Nancy Dalton"
-      person_id: "83452"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Mrs. Al Smith"
-      performer: "Peggy Hewett"
-      person_id: "88582"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Miss Manhattan"
-      performer: "Sally Neal"
-      person_id: "97962"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Passerby"
-      performer: "Sandi McCreadie"
-      person_id: "98453"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Mrs. Compton"
       performer: "Sibyl Bowan"
       person_id: "100017"
@@ -241,22 +136,8 @@ people:
       end: null
       note: null
     - character: "Doorman"
-      performer: "Steven Boockvor"
-      person_id: "101628"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Doorman"
       performer: "Steven Broockvor"
       person_id: "101632"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Photographer"
-      performer: "Tony Stevens"
-      person_id: "105971"
       billing: null
       start: null
       end: null
@@ -909,39 +790,24 @@ No pre-Broadway engagement recorded.
 | Dancer; Photographer | Andy Bew |
 | Dancer; Reporter | Frank Newell |
 | Dancer; Stage Manager | Gary Gendell |
-| Doorman | Steven Boockvor |
 | Doorman | Steven Broockvor |
 | Edward Duryea Dowling | Larry Douglas |
-| Francis Xavier Aloysius O'Toole | Edward Becker |
 | Francis Xavier Aloysius O'Toole; Singer | Edward Becker |
 | Izzy; Singer; Tailor | Carl Nicholas |
 | Jim Hines | Jack Collins |
 | Jimmy Walker | Frank Gorshin |
 | Lawrence Horatio Fink | Stanley Simmonds |
-| Miss Bronx | Andrea Duda |
-| Miss Brooklyn | Carol Conte |
-| Miss Manhattan | Sally Neal |
-| Miss Queens | Cindi Bulak |
-| Miss Richmond | Nancy Dalton |
-| Moe | Del Horstmann |
 | Moe; Politician; Singer | Del Horstmann |
-| Mrs. Al Smith | Peggy Hewett |
 | Mrs. Al Smith; Singer | Peggy Hewett |
 | Mrs. Compton | Sibyl Bowan |
-| Passerby | Sandi McCreadie |
 | Passerby; Singer | Sandi McCreadie |
-| Photographer | Tony Stevens |
 | Policeman | Herb Fields |
 | Policeman; Politician; Singer | Ben Laney |
 | Policeman; Singer | Herbert Fields |
 | Politician | Joseph McGrath |
-| Politician | Ben Laney |
-| Process Server | John D Anthony |
 | Process Server; Singer | John D Anthony |
 | Recorded Impersonations | Dwight Weist |
 | Recorded Impersonations | John J Weis |
-| Reporter | Frank Newell |
-| Secretary | Barbara Andres |
 | Secretary; Singer | Barbara Andres |
 | Singer | Gini Eastwood |
 | Singer | Mary Louise |
@@ -950,9 +816,7 @@ No pre-Broadway engagement recorded.
 | Singer | Claire Theiss |
 | Singer | Roberta Vatske |
 | Singer; Stanislaus Kazimir Wojeciezkowski | Henry F Lawrence |
-| Stage Manager | Gary Gendell |
 | Stanislaus Kazimir Wojeciezkowski | Henry Lawrence |
-| Tailor | Carl Nicholas |
 | Texas Guinan | Dorothy Claire |
 | Warrington Brock | Clifford Fearl |
 

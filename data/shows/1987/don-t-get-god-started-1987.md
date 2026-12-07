@@ -65,20 +65,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Barbara Ann"
-      performer: "Chip Fields"
-      person_id: "17631"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Claudette"
-      performer: "Conni Marie Brazelton"
-      person_id: "19430"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Choir Member"
       performer: "Dawn+Monique Williams"
       person_id: "22489"
@@ -114,13 +100,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Silk"
-      performer: "Giancarlo Esposito"
-      person_id: "40413"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Choir"
       performer: "Keith Laws"
       person_id: "62995"
@@ -138,13 +117,6 @@ people:
     - character: "Wise Old Woman"
       performer: "Marilyn Coleman"
       person_id: "73821"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Robert"
-      performer: "Marvin Wright Bey"
-      person_id: "75497"
       billing: null
       start: null
       end: null
@@ -236,13 +208,6 @@ people:
     - character: "Barbara Ann; Sylvia"
       performer: "Chip Fields"
       person_id: "17631"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "The Reverend; Wise Old Man"
-      performer: "Ernie Banks"
-      person_id: "31638"
       billing: null
       start: null
       end: null
@@ -700,7 +665,6 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| Barbara Ann | Chip Fields |
 | Barbara Ann; Sylvia | Chip Fields |
 | Buzz; Lawrence; Robert | Marvin Wright Bey |
 | Choir | Starletta DuPois |
@@ -729,15 +693,11 @@ No pre-Broadway engagement recorded.
 | Choir Member | Ronald Wyche |
 | Choir Member | Monique Williams |
 | Choir Member | Patricia Heaton |
-| Claudette | Conni Marie Brazelton |
 | Claudette; Sister Needlove | Conni Marie Brazelton |
 | Female Lead Vocalist | Vanessa Bell Armstrong |
 | Jack; Silk | Giancarlo Esposito |
 | Male Lead Vocalist | Be Be Winans |
 | Male Lead Vocalist | BeBe Winans |
-| Robert | Marvin Wright Bey |
-| Silk | Giancarlo Esposito |
-| The Reverend; Wise Old Man | Ernie Banks |
 | Wise Old Man/The Reverend | Ernie Banks |
 | Wise Old Woman | Marilyn Coleman |
 

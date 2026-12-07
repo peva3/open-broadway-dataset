@@ -65,27 +65,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Russia"
-      performer: "Frank Coda"
-      person_id: "35306"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Kaiser/Sir Douglas Haig"
-      performer: "George Sewell"
-      person_id: "39388"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Kaiser"
-      performer: "Ian Paterson"
-      person_id: "47951"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Performer"
       performer: "Jack Eddleman"
       person_id: "50218"
@@ -103,13 +82,6 @@ people:
     - character: "Performer"
       performer: "Linda Loftis"
       person_id: "67785"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "French Lieutenant"
-      performer: "Murray Melvin"
-      person_id: "83050"
       billing: null
       start: null
       end: null
@@ -135,23 +107,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "French Captain"
-      performer: "Richard Curnock"
-      person_id: "92635"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Performer"
       performer: "Valerie Walsh"
       person_id: "106633"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Master of Ceremonies"
-      performer: "Victor Spinetti"
-      person_id: "107244"
       billing: null
       start: null
       end: null
@@ -177,30 +135,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Irish Private; Luxembourg Signaller; Russia"
-      performer: "Larry Dann"
-      person_id: "64672"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Belgium; Moltke"
-      performer: "Colin Kemball"
-      person_id: "19325"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "France; French Lieutenant"
       performer: "Murray Melvin"
       person_id: "83050"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "England; Sir John French; The Padre"
-      performer: "Brian Murphy"
-      person_id: "12917"
       billing: null
       start: null
       end: null
@@ -215,13 +152,6 @@ people:
     - character: "Drill Sergeant; General Lanrezac; Master of Ceremonies"
       performer: "Victor Spinetti"
       person_id: "107244"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Irish Standard Bearer; Swimmer"
-      performer: "Bob Stevenson"
-      person_id: "12159"
       billing: null
       start: null
       end: null
@@ -537,21 +467,12 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Assassin; French Captain | Richard Curnock |
-| Belgium; Moltke | Colin Kemball |
 | Drill Sergeant; General Lanrezac; Master of Ceremonies | Victor Spinetti |
 | England/Sir John French/The Padre | Brian Murphy |
-| England; Sir John French; The Padre | Brian Murphy |
 | English Signaller; Russia | Frank Coda |
 | France; French Lieutenant | Murray Melvin |
-| French Captain | Richard Curnock |
-| French Lieutenant | Murray Melvin |
 | Gendarme | Peter Dalton |
 | German Officer; Kaiser; Sir Henry Wilson | Ian Paterson |
-| Irish Private; Luxembourg Signaller; Russia | Larry Dann |
-| Irish Standard Bearer; Swimmer | Bob Stevenson |
-| Kaiser | Ian Paterson |
-| Kaiser/Sir Douglas Haig | George Sewell |
-| Master of Ceremonies | Victor Spinetti |
 | Moltke/Belgium | Colin Kemball |
 | Performer | Valerie Walsh |
 | Performer | Fanny Carby |
@@ -560,7 +481,6 @@ No pre-Broadway engagement recorded.
 | Performer | Myvanwy Jenn |
 | Performer | Barbara Windsor |
 | Performer | Reid Shelton |
-| Russia | Frank Coda |
 | Russia/Luxembourg Signaller/Irish Private | Larry Dann |
 | Sir Douglas Haig | George Sewell |
 | Swimmer/Irish Standard Bearer | Bob Stevenson |

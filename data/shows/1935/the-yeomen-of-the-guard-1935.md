@@ -39,13 +39,6 @@ people:
       end: null
       note: null
     - character: "Ensemble"
-      performer: "Alfred Drake"
-      person_id: "2918"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
       performer: "Alma Tollefsen"
       person_id: "3980"
       billing: null
@@ -69,13 +62,6 @@ people:
     - character: "Ensemble"
       performer: "Edith Gibson"
       person_id: "27073"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Eleanor Gilmore"
-      person_id: "29053"
       billing: null
       start: null
       end: null
@@ -111,20 +97,6 @@ people:
     - character: "Ensemble"
       performer: "Frederick Rudin"
       person_id: "37035"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "George Ebert"
-      person_id: "38662"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Leonard Meryll"
-      performer: "George Rogers"
-      person_id: "39323"
       billing: null
       start: null
       end: null
@@ -209,13 +181,6 @@ people:
     - character: "Ensemble"
       performer: "John Albert"
       person_id: "56752"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "John Cosby"
-      person_id: "57172"
       billing: null
       start: null
       end: null
@@ -332,13 +297,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Second Yeoman"
-      performer: "Solon West"
-      person_id: "100503"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble"
       performer: "Vera Muller"
       person_id: "106909"
@@ -363,13 +321,6 @@ people:
     - character: "Wilfred Shadbolt"
       performer: "William Danforth"
       person_id: "110467"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Second Yeoman"
-      performer: "William Venturo"
-      person_id: "111640"
       billing: null
       start: null
       end: null
@@ -564,13 +515,10 @@ No pre-Broadway engagement recorded.
 | Ensemble | Vera Muller |
 | Ensemble | Don Becker |
 | Ensemble | Edith Gibson |
-| Ensemble | Eleanor Gilmore |
-| Ensemble | Alfred Drake |
 | Ensemble | Elfrida Andabel |
 | Ensemble | Emily Marsh |
 | Ensemble | Frances Baviello |
 | Ensemble | Frederick Rudin |
-| Ensemble | George Ebert |
 | Ensemble | Alma Tollefsen |
 | Ensemble | Gertrude Waldon |
 | Ensemble | Grace Garnett |
@@ -582,7 +530,6 @@ No pre-Broadway engagement recorded.
 | Ensemble | Jean Talcott |
 | Ensemble | Joan Boekholtz |
 | Ensemble | John Albert |
-| Ensemble | John Cosby |
 | Ensemble | John Muccio |
 | Ensemble | Madeline de Souter |
 | Ensemble | Margaret Walker |
@@ -602,11 +549,8 @@ No pre-Broadway engagement recorded.
 | Jack Point | Frank Moulan |
 | Kate | Nina Dean |
 | Kate; Ensemble | Eleanor Gilmore |
-| Leonard Meryll | George Rogers |
 | Leonard Meryll; Ensemble | George Rogers |
 | Phoebe Meryll | Vivian Hart |
-| Second Yeoman | Solon West |
-| Second Yeoman | William Venturo |
 | Second Yeoman; Ensemble | Solon West |
 | Second Yeoman; Ensemble | William Venturo |
 | Sergeant Meryll | Herbert Waterous |

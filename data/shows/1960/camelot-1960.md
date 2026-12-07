@@ -128,20 +128,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Singer"
-      performer: "Jack Dabdoub"
-      person_id: "50175"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "James Gannon"
-      person_id: "51547"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Dancer"
       performer: "James Kirby"
       person_id: "51755"
@@ -187,13 +173,6 @@ people:
     - character: "Sir Dinadan"
       performer: "John Cullum"
       person_id: "57195"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "John Starkweather"
-      person_id: "58599"
       billing: null
       start: null
       end: null
@@ -247,30 +226,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Singer"
-      performer: "Leesa Troy"
-      person_id: "65780"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Leland Mayforth"
-      person_id: "65888"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Morgan Le Fey"
       performer: "M'el Dowd"
       person_id: "70546"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Marjorie Smith"
-      person_id: "74495"
       billing: null
       start: null
       end: null
@@ -285,20 +243,6 @@ people:
     - character: "Singer"
       performer: "Mary Sue Berry"
       person_id: "76280"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Michael Clarke Laurence"
-      person_id: "78540"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Singer"
-      performer: "Michael Kermoyan"
-      person_id: "78847"
       billing: null
       start: null
       end: null
@@ -327,13 +271,6 @@ people:
     - character: "Singer"
       performer: "Paul David Richards"
       person_id: "88109"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Peter De Visé"
-      person_id: "89103"
       billing: null
       start: null
       end: null
@@ -380,13 +317,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble/Other Roles"
-      performer: "Richard Kuch"
-      person_id: "92892"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "King Pellinore"
       performer: "Robert Coote"
       person_id: "93910"
@@ -425,13 +355,6 @@ people:
     - character: "Singer"
       performer: "Shelia Swenson"
       person_id: "99703"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dancer"
-      performer: "Virginia Allen"
-      person_id: "107778"
       billing: null
       start: null
       end: null
@@ -502,13 +425,6 @@ people:
     - character: "Unnamed role"
       performer: "Tani Seitz"
       person_id: "103039"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "John Cullum"
-      person_id: "57195"
       billing: null
       start: null
       end: null
@@ -1587,7 +1503,6 @@ No pre-Broadway engagement recorded.
 | Arthur | "ii" Richard Burton |
 | Clarius; Dancer | Richard Kuch |
 | Dancer | Beti Seay |
-| Dancer | Virginia Allen |
 | Dancer | Adriana Keathley |
 | Dancer | Carlene Carroll |
 | Dancer | Claudia Schroeder |
@@ -1615,22 +1530,15 @@ No pre-Broadway engagement recorded.
 | Ensemble/Other Roles | Dawn Mitchell |
 | Ensemble/Other Roles | Dorothy White |
 | Ensemble/Other Roles | Gene GeBauer |
-| Ensemble/Other Roles | James Gannon |
 | Ensemble/Other Roles | Jerry Bowers |
-| Ensemble/Other Roles | John Starkweather |
 | Ensemble/Other Roles | Judi Allinson |
 | Ensemble/Other Roles | Judy Hastings |
 | Ensemble/Other Roles | Larry Mitchell |
-| Ensemble/Other Roles | Leland Mayforth |
-| Ensemble/Other Roles | Marjorie Smith |
-| Ensemble/Other Roles | Michael Clarke Laurence |
 | Ensemble/Other Roles | Murray Goldkind |
 | Ensemble/Other Roles | Paul Huddleston |
 | Ensemble/Other Roles | Paul Richards |
-| Ensemble/Other Roles | Peter De Visé |
 | Ensemble/Other Roles | Peter Deign |
 | Ensemble/Other Roles | Richard Englund |
-| Ensemble/Other Roles | Richard Kuch |
 | Ensemble/Other Roles | Benita James |
 | Ensemble/Other Roles | Sheila Swenson |
 | Guenevere | Inga Swenson |
@@ -1646,16 +1554,13 @@ No pre-Broadway engagement recorded.
 | Singer | Donald Maloof |
 | Singer | Dorothy White |
 | Singer | Frank Bouley |
-| Singer | Jack Dabdoub |
 | Singer | James Fox |
 | Singer | Joan August |
 | Singer | John Taliaferro |
 | Singer | Judy Hastings |
 | Singer | Larry Mitchell |
-| Singer | Leesa Troy |
 | Singer | Marnell Bruce |
 | Singer | Mary Sue Berry |
-| Singer | Michael Kermoyan |
 | Singer | Murray Goldkind |
 | Singer | Paul Huddleston |
 | Singer | Paul David Richards |
@@ -1672,7 +1577,6 @@ No pre-Broadway engagement recorded.
 | Unnamed role | Byron Webster |
 | Unnamed role | Don Stewart |
 | Unnamed role | Janet Pavek |
-| Unnamed role | John Cullum |
 | Unnamed role | Arthur Treacher |
 | Unnamed role | Christopher Cary |
 | Unnamed role | Kathryn Grayson |

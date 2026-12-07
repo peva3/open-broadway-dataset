@@ -65,13 +65,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Rudin"
-      performer: "F Murray Abraham"
-      person_id: "33241"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Mrs. Levi"
       performer: "Florence Tarlow"
       person_id: "34273"
@@ -86,13 +79,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Prosecutor"
-      performer: "Jack Hollander"
-      person_id: "50337"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Flower Man"
       performer: "John Coe"
       person_id: "57144"
@@ -103,13 +89,6 @@ people:
     - character: "Charlie Cohn"
       performer: "Lawrence Pressman"
       person_id: "65368"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Jack"
-      performer: "Madison Arnold"
-      person_id: "71478"
       billing: null
       start: null
       end: null
@@ -510,7 +489,6 @@ No pre-Broadway engagement recorded.
 | Flower Man | John Coe |
 | Guard | Walter Allen |
 | Guard | Robert Anthony |
-| Jack | Madison Arnold |
 | Jack; Marowski | Madison Arnold |
 | Judge | Martin Rudy |
 | Judge | Ben Kapen |
@@ -519,8 +497,6 @@ No pre-Broadway engagement recorded.
 | Mrs. Levi | Florence Tarlow |
 | Mrs. Rosen | Ronnie L Gilbert |
 | Presiding Judge | Boris Tumarin |
-| Prosecutor | Jack Hollander |
-| Rudin | F Murray Abraham |
 | Rudin; Tzelniker | F Murray Abraham |
 | Sam | "I" Graham Brown |
 | Sam | Graham Brown |

@@ -73,13 +73,6 @@ people:
       end: null
       note: null
     - character: "Laundry Worker"
-      performer: "Dagmar Hampf"
-      person_id: "20419"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Laundry Worker"
       performer: "Eloise Bouldin"
       person_id: "30191"
       billing: null
@@ -180,13 +173,6 @@ people:
     - character: "Renting Agent"
       performer: "Lee Harrett"
       person_id: "65625"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Head Nurse"
-      performer: "Louise Huntington"
-      person_id: "69495"
       billing: null
       start: null
       end: null
@@ -428,12 +414,10 @@ No pre-Broadway engagement recorded.
 | Danny | Buddy Swan |
 | Dr. Schiller | Rudolph Forster |
 | First Laundry Truckman | Frank Richards |
-| Head Nurse | Louise Huntington |
 | Head Nurse; Neighbor | Louise Huntington |
 | Janch | Eric Roberts |
 | Jim Kohler | Joseph Pevney |
 | John Kohler | Herbert Rudley |
-| Laundry Worker | Dagmar Hampf |
 | Laundry Worker | Eloise Bouldin |
 | Laundry Worker | Florence Redd |
 | Laundry Worker | May King |
