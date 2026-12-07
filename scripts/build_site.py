@@ -746,6 +746,16 @@ def shell(
 <meta name="twitter:image" content="{SOCIAL_IMAGE}">
 <meta name="twitter:image:alt" content="Open Broadway Dataset — every Broadway production since 1927">
 <meta name="theme-color" content="#ffffff">
+<script>
+  (() => {{
+    try {{
+      const saved = localStorage.getItem("obd-theme");
+      if (saved === "light" || saved === "dark") document.documentElement.dataset.theme = saved;
+    }} catch (error) {{
+      // Storage can be unavailable in private browsing; the system preference still applies.
+    }}
+  }})();
+</script>
 {site_ld}
 <link rel="icon" href="{root}favicon.ico" sizes="any">
 <link rel="icon" href="{root}assets/favicon.svg" type="image/svg+xml">
@@ -760,9 +770,6 @@ def shell(
 <header class="masthead">
   <div class="wrap masthead-inner">
     <a class="brand" href="{root}index.html" aria-label="Open Broadway Dataset home">
-      <span class="brand-mark" aria-hidden="true">
-        <svg viewBox="0 0 32 32" fill="none"><rect width="32" height="32" rx="8" fill="currentColor"/><path d="M9.5 22.5v-7a6.5 6.5 0 0 1 13 0v7M7 22.5h18" stroke="#fff" stroke-width="2.4" stroke-linecap="round"/></svg>
-      </span>
       <span class="brand-text"><strong>Open Broadway</strong><span>Dataset</span></span>
     </a>
     {nav_html(root, current)}
@@ -770,6 +777,10 @@ def shell(
       <svg class="search-toggle-icon" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><path d="m16.5 16.5 4.5 4.5"></path></svg>
       <span class="search-toggle-text">Search</span>
       <span class="key" aria-hidden="true">/</span>
+    </button>
+    <button class="theme-toggle" type="button" data-theme-toggle aria-label="Switch to dark mode" title="Switch to dark mode" aria-pressed="false">
+      <svg class="theme-icon theme-sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"></path></svg>
+      <svg class="theme-icon theme-moon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M20.5 14.5A8.5 8.5 0 0 1 9.5 3.5 8.5 8.5 0 1 0 20.5 14.5Z"></path></svg>
     </button>
   </div>
 </header>

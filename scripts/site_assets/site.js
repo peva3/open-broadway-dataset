@@ -564,6 +564,40 @@
     });
   }
 
+  function initTheme() {
+    const root = document.documentElement;
+    const toggle = document.querySelector("[data-theme-toggle]");
+    const meta = document.querySelector('meta[name="theme-color"]');
+    const media = window.matchMedia("(prefers-color-scheme: dark)");
+    if (!toggle) return;
+    const effective = () => root.dataset.theme || (media.matches ? "dark" : "light");
+    const sync = () => {
+      const dark = effective() === "dark";
+      const label = dark ? "Switch to light mode" : "Switch to dark mode";
+      toggle.setAttribute("aria-pressed", String(dark));
+      toggle.setAttribute("aria-label", label);
+      toggle.setAttribute("title", label);
+      if (meta) meta.setAttribute("content", dark ? "#0f1115" : "#ffffff");
+    };
+    toggle.addEventListener("click", () => {
+      const next = effective() === "dark" ? "light" : "dark";
+      root.dataset.theme = next;
+      try {
+        localStorage.setItem("obd-theme", next);
+      } catch (error) {
+        // The visual choice still applies for this page view.
+      }
+      sync();
+    });
+    const followSystem = () => {
+      if (!root.dataset.theme) sync();
+    };
+    if (media.addEventListener) media.addEventListener("change", followSystem);
+    else media.addListener(followSystem);
+    sync();
+  }
+
+  initTheme();
   initGlobalSearch();
   initYears();
   initShows();
