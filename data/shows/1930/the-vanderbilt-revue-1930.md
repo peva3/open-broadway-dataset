@@ -314,6 +314,10 @@ people:
       role: "Director"
       name: "Theodore J Hammerstein"
       person_id: "104151"
+    - department: "writing"
+      role: "Book Writer"
+      name: "S M Herzig"
+      person_id: "97647"
   producers:
     - role: "producer"
       name: "Lew M Fields"

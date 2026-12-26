@@ -273,22 +273,28 @@ people:
     - role: "Marketing"
       name: "Screenland Creative"
       person_id: "pbp-screenlandcreative"
+    - role: "Special Effects"
+      name: "Paul Rubin"
+      person_id: "87955"
+    - role: "Public Relations"
+      name: "DKC/O&amp;M"
+      person_id: "pbp-dkcoampm"
   orchestra: []
   replacements: []
   guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2026-10-25"
-  last_week: "2026-11-22"
-  weeks: 5
-  total_gross: 1502115
-  total_attendance: 27000
-  total_performances: 9
-  average_ticket: 55.63
-  average_capacity_pct: 94.3
+  last_week: "2026-12-20"
+  weeks: 8
+  total_gross: 2590310
+  total_attendance: 43079
+  total_performances: 33
+  average_ticket: 60.13
+  average_capacity_pct: 92.2
   best_week: "2026-11-22"
   best_week_gross: 377378
-  coverage_end: "2026-11-22"
+  coverage_end: "2026-12-20"
   weekly:
     - week: "2026-10-25"
       gross: 264437
@@ -314,6 +320,21 @@ box_office:
       gross: 377378
       attendance: 5658
       capacity_pct: 93.8
+      performances: 8
+    - week: "2026-12-06"
+      gross: 348504
+      attendance: 4551
+      capacity_pct: 75.45
+      performances: 8
+    - week: "2026-12-13"
+      gross: 362656
+      attendance: 5670
+      capacity_pct: 94.0
+      performances: 8
+    - week: "2026-12-20"
+      gross: 377035
+      attendance: 5858
+      capacity_pct: 97.12
       performances: 8
 wikipedia:
   title: null
@@ -351,6 +372,7 @@ sources:
       - "discovery"
       - "venues"
       - "performances"
+      - "box_office"
   - id: "playbill"
     fields:
       - "credits"
@@ -491,14 +513,14 @@ No orchestra credits recorded.
 
 | Field | Value |
 | --- | --- |
-| Reported weeks | 5 |
+| Reported weeks | 8 |
 | First report | 2026-10-25 |
-| Last report | 2026-11-22 |
-| Total gross | $1,502,115 |
-| Paid attendance | 27,000 |
-| Reported performances | 9 |
-| Average ticket | $55.63 |
-| Average capacity | 94.3% |
+| Last report | 2026-12-20 |
+| Total gross | $2,590,310 |
+| Paid attendance | 43,079 |
+| Reported performances | 33 |
+| Average ticket | $60.13 |
+| Average capacity | 92.2% |
 | Best week | 2026-11-22 · $377,378 |
 
 The full weekly series is embedded in `box_office.weekly` in the front matter.
@@ -533,3 +555,4 @@ Flags: `no-wikipedia-match`, `discovered-from-box-office`
 - `playbill-weekly` — weekly Broadway box-office reports; the run was discovered from these reports because it is missing from the seed dataset.
 - `official-site` — [Official website](https://downstateonbroadway.com/).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `playbill-weekly` — weekly Broadway box-office reports.

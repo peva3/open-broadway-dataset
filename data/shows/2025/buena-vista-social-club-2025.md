@@ -386,6 +386,14 @@ people:
       role: "Associate Hair, Wig & Makeup Designer"
       name: "Tony Lauro"
       person_id: "pbp-tonylauro"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Marco Ramirez"
+      person_id: "pbp-marcoramirez"
+    - department: "music"
+      role: "Composer"
+      name: "Buena Vista Social Club"
+      person_id: "pbp-buenavistasocialclub"
   producers:
     - role: "Producer"
       name: "Marco Ramirez"
@@ -661,6 +669,57 @@ people:
     - role: "Assistant Company Manager"
       name: "Gabriel Terry"
       person_id: "pbp-gabrielterry"
+    - role: "Tres"
+      name: "Renesito Avich"
+      person_id: "pbp-renesitoavich"
+    - role: "Music Copying"
+      name: "Emily Grishman Music Preparation"
+      person_id: "30709"
+    - role: "Music Copying"
+      name: "Adriana Grace"
+      person_id: "pbp-adrianagrace"
+    - role: "Music Copying"
+      name: "Timothy Hanson"
+      person_id: "pbp-timothyhanson"
+    - role: "Music Copying"
+      name: "Alden Terry"
+      person_id: "pbp-aldenterry"
+    - role: "Tresero/Cuatro Alternate"
+      name: "Yuniel Jimenez"
+      person_id: "pbp-yunieljimenez"
+    - role: "Tresero/Cuatro Alternate"
+      name: "Yasser Tejeda"
+      person_id: "pbp-yassertejeda"
+    - role: "Developer"
+      name: "Saheem Ali"
+      person_id: "97814"
+    - role: "Music Supervision"
+      name: "Dean Sharenow"
+      person_id: "22593"
+    - role: "Music Direction"
+      name: "Marco Paguia"
+      person_id: "72206"
+    - role: "Music Consultant"
+      name: "Juan de Marcos"
+      person_id: "pbp-juandemarcos"
+    - role: "Additional Arrangements"
+      name: "Javier Diaz"
+      person_id: "53220"
+    - role: "Additional Arrangements"
+      name: "David Oquendo"
+      person_id: "pbp-davidoquendo"
+    - role: "Production Management"
+      name: "Juniper Street Productions"
+      person_id: "61541"
+    - role: "General Management"
+      name: "Foresight Theatrical"
+      person_id: "34423"
+    - role: "General Management"
+      name: "Jalaina Ross"
+      person_id: "pbp-jalainaross"
+    - role: "General Management"
+      name: "Allan Williams"
+      person_id: "3730"
   orchestra:
     - instrument: "Piano"
       performer: "Marco Paguia"
@@ -759,16 +818,16 @@ people:
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2025-02-23"
-  last_week: "2026-11-22"
-  weeks: 92
-  total_gross: 87394566
-  total_attendance: 730322
-  total_performances: 703
-  average_ticket: 119.67
-  average_capacity_pct: 95.4
+  last_week: "2026-12-20"
+  weeks: 95
+  total_gross: 90369218
+  total_attendance: 754814
+  total_performances: 727
+  average_ticket: 119.72
+  average_capacity_pct: 95.5
   best_week: "2025-12-28"
   best_week_gross: 1403358
-  coverage_end: "2026-11-22"
+  coverage_end: "2026-12-20"
   weekly:
     - week: "2025-02-23"
       gross: 447171
@@ -1230,6 +1289,21 @@ box_office:
       attendance: 8033
       capacity_pct: 95.72
       performances: 8
+    - week: "2026-12-06"
+      gross: 962302
+      attendance: 8185
+      capacity_pct: 97.53
+      performances: 8
+    - week: "2026-12-13"
+      gross: 992686
+      attendance: 8250
+      capacity_pct: 98.31
+      performances: 8
+    - week: "2026-12-20"
+      gross: 1019664
+      attendance: 8057
+      capacity_pct: 96.01
+      performances: 8
 wikipedia:
   title: null
   url: null
@@ -1548,6 +1622,7 @@ sources:
       - "discovery"
       - "venues"
       - "performances"
+      - "box_office"
   - id: "playbill"
     fields:
       - "credits"
@@ -1760,14 +1835,14 @@ No guest appearances recorded.
 
 | Field | Value |
 | --- | --- |
-| Reported weeks | 92 |
+| Reported weeks | 95 |
 | First report | 2025-02-23 |
-| Last report | 2026-11-22 |
-| Total gross | $87,394,566 |
-| Paid attendance | 730,322 |
-| Reported performances | 703 |
-| Average ticket | $119.67 |
-| Average capacity | 95.4% |
+| Last report | 2026-12-20 |
+| Total gross | $90,369,218 |
+| Paid attendance | 754,814 |
+| Reported performances | 727 |
+| Average ticket | $119.72 |
+| Average capacity | 95.5% |
 | Best week | 2025-12-28 · $1,403,358 |
 
 The full weekly series is embedded in `box_office.weekly` in the front matter.
@@ -1828,3 +1903,4 @@ Flags: `no-wikipedia-match`, `discovered-from-box-office`
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.
+- `playbill-weekly` — weekly Broadway box-office reports.

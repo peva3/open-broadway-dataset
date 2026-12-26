@@ -1921,6 +1921,30 @@ people:
     - role: "Press Associate"
       name: "Christine Olver"
       person_id: "17961"
+    - role: "Rehearsal Pianist"
+      name: "Brian Usifer"
+      person_id: "12968"
+    - role: "Music Direction"
+      name: "Cian McCarthy"
+      person_id: "pbp-cianmccarthy"
+    - role: "Photographer"
+      name: "Julieta Cervantes"
+      person_id: "pbp-julietacervantes"
+    - role: "Music Supervision"
+      name: "Stephen Oremus"
+      person_id: "101358"
+    - role: "Music Direction"
+      name: "Justin Mendoza"
+      person_id: "61586"
+    - role: "General Management"
+      name: "TT Partners"
+      person_id: "pbp-ttpartners"
+    - role: "Digital Outreach"
+      name: "BLT Communications"
+      person_id: "pbp-bltcommunications"
+    - role: "General Management"
+      name: "Thompson Turner Productions"
+      person_id: "104838"
   orchestra:
     - instrument: "keyboard"
       performer: "Adam Ben David"
@@ -2583,16 +2607,16 @@ people:
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly+ibdb-grosses"
   first_week: "2011-02-27"
-  last_week: "2026-11-29"
-  weeks: 734
-  total_gross: 909614931
-  total_attendance: 6211659
-  total_performances: 5833
-  average_ticket: 146.44
-  average_capacity_pct: 99.7
+  last_week: "2026-12-20"
+  weeks: 737
+  total_gross: 912811996
+  total_attendance: 6235083
+  total_performances: 5856
+  average_ticket: 146.4
+  average_capacity_pct: 99.6
   best_week: "2026-06-14"
   best_week_gross: 2238369
-  coverage_end: "2026-11-22"
+  coverage_end: "2026-12-20"
   weekly:
     - week: "2011-02-27"
       gross: 460268
@@ -6264,6 +6288,21 @@ box_office:
       attendance: 8056
       capacity_pct: 94.0
       performances: 8
+    - week: "2026-12-06"
+      gross: 1019840
+      attendance: 8102
+      capacity_pct: 95.0
+      performances: 8
+    - week: "2026-12-13"
+      gross: 929949
+      attendance: 7044
+      capacity_pct: 94.4
+      performances: 7
+    - week: "2026-12-20"
+      gross: 1247276
+      attendance: 8278
+      capacity_pct: 97.07
+      performances: 8
 wikipedia:
   title: "The Book of Mormon (musical)"
   url: "https://en.wikipedia.org/wiki/The_Book_of_Mormon_%28musical%29"
@@ -7026,13 +7065,16 @@ sources:
   - id: "tonyawards"
     fields:
       - "awards"
+  - id: "playbill-weekly"
+    fields:
+      - "box_office"
 ---
 
 # The Book of Mormon
 
 *Original musical · opened 24 March 2011 at the Eugene O'Neill Theatre, New York*
 
-**Official website:** [bookofmormonbroadway.com](https://bookofmormonbroadway.com/) · [archived](https://web.archive.org/web/20110526103329/http://www.bookofmormonbroadway.com/)
+**Official website:** [bookofmormonbroadway.com](https://bookofmormonbroadway.com/)
 
 ## Summary
 
@@ -7587,14 +7629,14 @@ No guest appearances recorded.
 
 | Field | Value |
 | --- | --- |
-| Reported weeks | 734 |
+| Reported weeks | 737 |
 | First report | 2011-02-27 |
-| Last report | 2026-11-29 |
-| Total gross | $909,614,931 |
-| Paid attendance | 6,211,659 |
-| Reported performances | 5,833 |
-| Average ticket | $146.44 |
-| Average capacity | 99.7% |
+| Last report | 2026-12-20 |
+| Total gross | $912,811,996 |
+| Paid attendance | 6,235,083 |
+| Reported performances | 5,856 |
+| Average ticket | $146.40 |
+| Average capacity | 99.6% |
 | Best week | 2026-06-14 · $2,238,369 |
 
 The full weekly series is embedded in `box_office.weekly` in the front matter.
@@ -7686,3 +7728,4 @@ Cunningham attempts to teach the Book of Mormon to the villagers, but when they 
 - `playbill-weekly+corgis-broadway-weekly+ibdb-grosses` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.
+- `playbill-weekly` — weekly Broadway box-office reports.

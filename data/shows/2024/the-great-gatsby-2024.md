@@ -557,6 +557,14 @@ people:
       role: "Assistant Costume Designer"
       name: "Amanda Jenks"
       person_id: "pbp-amandajenks"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Kait Kerrigan"
+      person_id: "pbp-kaitkerrigan"
+    - department: "music"
+      role: "Lyricist"
+      name: "Nathan Tysen"
+      person_id: "83952"
   producers:
     - role: "Music Producer"
       name: "Billy Jay Stein"
@@ -724,6 +732,57 @@ people:
     - role: "Press Representative"
       name: "Elizabeth Erb"
       person_id: "pbp-elizabetherb"
+    - role: "Music Coordinator"
+      name: "John Miller"
+      person_id: "58164"
+    - role: "MainBrain/Ableton Programming"
+      name: "Chris Petti"
+      person_id: "pbp-chrispetti"
+    - role: "Electronic Music Design"
+      name: "Billy Jay Stein"
+      person_id: "11545"
+    - role: "Electronic Music Design"
+      name: "Hiro Iida"
+      person_id: "pbp-hiroiida"
+    - role: "Electronic Music Design"
+      name: "Strange Cranium"
+      person_id: "pbp-strangecranium"
+    - role: "Arrangements"
+      name: "Jason Howland"
+      person_id: "53134"
+    - role: "Based on the novel by"
+      name: "F Scott Fitzgerald"
+      person_id: "33276"
+    - role: "Additional Arrangements"
+      name: "Daniel Edmonds"
+      person_id: "pbp-danieledmonds"
+    - role: "Drum Arrangements"
+      name: "Chris Jago"
+      person_id: "17720"
+    - role: "Production Management"
+      name: "Juniper Street Productions"
+      person_id: "61541"
+    - role: "Fight & Intimacy Coordinator"
+      name: "Rocio Mendez"
+      person_id: "pbp-rociomendez"
+    - role: "General Management"
+      name: "Foresight Theatrical"
+      person_id: "34423"
+    - role: "General Management"
+      name: "Mark Shacket"
+      person_id: "pbp-markshacket"
+    - role: "General Management"
+      name: "Andrew Joy"
+      person_id: "pbp-andrewjoy"
+    - role: "Social Media"
+      name: "Katharine Quinn"
+      person_id: "pbp-katharinequinn"
+    - role: "Produced in association with"
+      name: "Paper Mill Playhouse"
+      person_id: "86719"
+    - role: "Social Media"
+      name: "And That's Strategy"
+      person_id: "pbp-andthatsstrategy"
   orchestra:
     - instrument: "Keyboard"
       performer: "Nick Cheng"
@@ -918,16 +977,16 @@ people:
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2024-03-31"
-  last_week: "2026-11-22"
-  weeks: 139
-  total_gross: 150138999
-  total_attendance: 1447022
-  total_performances: 1076
-  average_ticket: 103.76
-  average_capacity_pct: 88.4
+  last_week: "2026-12-20"
+  weeks: 142
+  total_gross: 154558936
+  total_attendance: 1481576
+  total_performances: 1100
+  average_ticket: 104.32
+  average_capacity_pct: 88.6
   best_week: "2024-12-29"
   best_week_gross: 2618358
-  coverage_end: "2026-11-22"
+  coverage_end: "2026-12-20"
   weekly:
     - week: "2024-03-31"
       gross: 433640
@@ -1624,6 +1683,21 @@ box_office:
       attendance: 10158
       capacity_pct: 85.51
       performances: 8
+    - week: "2026-12-06"
+      gross: 1312684
+      attendance: 11309
+      capacity_pct: 95.19
+      performances: 8
+    - week: "2026-12-13"
+      gross: 1427097
+      attendance: 11566
+      capacity_pct: 97.36
+      performances: 8
+    - week: "2026-12-20"
+      gross: 1680156
+      attendance: 11679
+      capacity_pct: 98.31
+      performances: 8
 wikipedia:
   title: null
   url: null
@@ -1762,6 +1836,7 @@ sources:
       - "discovery"
       - "venues"
       - "performances"
+      - "box_office"
   - id: "playbill"
     fields:
       - "credits"
@@ -1785,7 +1860,7 @@ sources:
 
 *Revival musical · opened 25 April 2024 at the Broadway Theatre, New York*
 
-**Official website:** [broadwaygatsby.com](https://broadwaygatsby.com/) · [archived](https://web.archive.org/web/20240531193116/https://broadwaygatsby.com/)
+**Official website:** [broadwaygatsby.com](https://broadwaygatsby.com/)
 
 ## Run
 
@@ -2028,14 +2103,14 @@ No guest appearances recorded.
 
 | Field | Value |
 | --- | --- |
-| Reported weeks | 139 |
+| Reported weeks | 142 |
 | First report | 2024-03-31 |
-| Last report | 2026-11-22 |
-| Total gross | $150,138,999 |
-| Paid attendance | 1,447,022 |
-| Reported performances | 1,076 |
-| Average ticket | $103.76 |
-| Average capacity | 88.4% |
+| Last report | 2026-12-20 |
+| Total gross | $154,558,936 |
+| Paid attendance | 1,481,576 |
+| Reported performances | 1,100 |
+| Average ticket | $104.32 |
+| Average capacity | 88.6% |
 | Best week | 2024-12-29 · $2,618,358 |
 
 The full weekly series is embedded in `box_office.weekly` in the front matter.
@@ -2084,3 +2159,4 @@ Flags: `no-wikipedia-match`, `discovered-from-box-office`
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.
+- `playbill-weekly` — weekly Broadway box-office reports.

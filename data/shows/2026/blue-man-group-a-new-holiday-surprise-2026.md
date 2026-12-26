@@ -159,22 +159,61 @@ people:
     - role: "Marketing Manager, Blue Man Group"
       name: "Brett Fanning"
       person_id: "pbp-brettfanning"
+    - role: "Blue Man Group Original Creator"
+      name: "Chris Wink"
+      person_id: "pbp-chriswink"
+    - role: "Blue Man Group Original Creator"
+      name: "Matt Goldman"
+      person_id: "pbp-mattgoldman"
+    - role: "Blue Man Group Original Creator"
+      name: "Phil Stanton"
+      person_id: "pbp-philstanton"
+    - role: "Video Design"
+      name: "Mark Comiskey"
+      person_id: "pbp-markcomiskey"
+    - role: "New York Technical Production"
+      name: "Juniper Street Productions"
+      person_id: "61541"
+    - role: "New York Engagement Manager"
+      name: "Alchemy Production Group LLC"
+      person_id: "pbp-alchemyproductiongroupllc"
+    - role: "New York Engagement Manager"
+      name: "Foundation Theatrical"
+      person_id: "pbp-foundationtheatrical"
+    - role: "New York Engagement Manager"
+      name: "Erich Jungwirth"
+      person_id: "31321"
+    - role: "Public Relations"
+      name: "DKC/O&amp;M"
+      person_id: "pbp-dkcoampm"
+    - role: "Senior Manager of Public Relations, Blue Man Group"
+      name: "Claire Anter"
+      person_id: "pbp-claireanter"
+    - role: "Digital Media Manager, Blue Man Group"
+      name: "Bryce Fanning"
+      person_id: "pbp-brycefanning"
+    - role: "Social Media Manager, Blue Man Group"
+      name: "Chelsea Ramjit"
+      person_id: "pbp-chelsearamjit"
+    - role: "President & CEO, Blue Man Group"
+      name: "Marie-Josée Adam"
+      person_id: "pbp-mariejoseeadam"
   orchestra: []
   replacements: []
   guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2026-11-15"
-  last_week: "2026-11-22"
-  weeks: 2
-  total_gross: 506648
-  total_attendance: 11286
-  total_performances: 8
-  average_ticket: 44.89
-  average_capacity_pct: 58.0
-  best_week: "2026-11-22"
-  best_week_gross: 317375
-  coverage_end: "2026-11-22"
+  last_week: "2026-12-20"
+  weeks: 5
+  total_gross: 2180749
+  total_attendance: 31402
+  total_performances: 32
+  average_ticket: 69.45
+  average_capacity_pct: 57.1
+  best_week: "2026-12-20"
+  best_week_gross: 650040
+  coverage_end: "2026-12-20"
   weekly:
     - week: "2026-11-15"
       gross: 189273
@@ -185,6 +224,21 @@ box_office:
       gross: 317375
       attendance: 7155
       capacity_pct: 60.31
+      performances: 8
+    - week: "2026-12-06"
+      gross: 469035
+      attendance: 5934
+      capacity_pct: 50.02
+      performances: 8
+    - week: "2026-12-13"
+      gross: 555026
+      attendance: 6605
+      capacity_pct: 55.67
+      performances: 8
+    - week: "2026-12-20"
+      gross: 650040
+      attendance: 7577
+      capacity_pct: 63.87
       performances: 8
 wikipedia:
   title: null
@@ -223,6 +277,7 @@ sources:
       - "discovery"
       - "venues"
       - "performances"
+      - "box_office"
   - id: "playbill"
     fields:
       - "credits"
@@ -243,7 +298,7 @@ sources:
 
 *Original production · opened 17 November 2026 at the Lunt-Fontanne Theatre, New York*
 
-**Official website:** [blueman.com](https://blueman.com/holiday-tour) · [archived](https://web.archive.org/web/20261008015138/https://www.blueman.com/holiday-tour)
+**Official website:** [blueman.com](https://blueman.com/holiday-tour)
 
 ## Run
 
@@ -355,15 +410,15 @@ No orchestra credits recorded.
 
 | Field | Value |
 | --- | --- |
-| Reported weeks | 2 |
+| Reported weeks | 5 |
 | First report | 2026-11-15 |
-| Last report | 2026-11-22 |
-| Total gross | $506,648 |
-| Paid attendance | 11,286 |
-| Reported performances | 8 |
-| Average ticket | $44.89 |
-| Average capacity | 58.0% |
-| Best week | 2026-11-22 · $317,375 |
+| Last report | 2026-12-20 |
+| Total gross | $2,180,749 |
+| Paid attendance | 31,402 |
+| Reported performances | 32 |
+| Average ticket | $69.45 |
+| Average capacity | 57.1% |
+| Best week | 2026-12-20 · $650,040 |
 
 The full weekly series is embedded in `box_office.weekly` in the front matter.
 
@@ -400,3 +455,4 @@ Flags: `no-understudies`, `no-wikipedia-match`, `discovered-from-box-office`
 - `playbill` — [Playbill production page](https://playbill.com/production/blue-man-group-a-new-holiday-surprise-broadway-lunt-fontanne-theatre-2026): production synopsis.
 - `official-site` — [Official website](https://blueman.com/holiday-tour) ([archived](https://web.archive.org/web/20261008015138/https://www.blueman.com/holiday-tour)).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `playbill-weekly` — weekly Broadway box-office reports.

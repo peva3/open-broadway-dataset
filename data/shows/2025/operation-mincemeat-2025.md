@@ -238,6 +238,22 @@ people:
       role: "Associate Hair Designer"
       name: "Matthew Wilson"
       person_id: "pbp-matthewwilson"
+    - department: "writing"
+      role: "Book Writer"
+      name: "David Cumming"
+      person_id: "pbp-davidcumming"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Felix Hagan"
+      person_id: "pbp-felixhagan"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Natasha Hodgson"
+      person_id: "pbp-natashahodgson"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Zoë Roberts"
+      person_id: "pbp-zoeroberts"
   producers:
     - role: "Producer"
       name: "Avalon"
@@ -468,6 +484,51 @@ people:
     - role: "Press Representative"
       name: "Shea McGovern"
       person_id: "pbp-sheamcgovern"
+    - role: "Keys"
+      name: "Joe Bunker"
+      person_id: "pbp-joebunker"
+    - role: "Keys"
+      name: "Joshua Zecher-Ross"
+      person_id: "pbp-joshuazecherross"
+    - role: "Music Coordinator"
+      name: "Kristy Norter"
+      person_id: "64192"
+    - role: "Synthesizer Technician"
+      name: "Randy Cohen"
+      person_id: "91355"
+    - role: "Synthesizer Technician"
+      name: "Randy Cohen Keyboards"
+      person_id: "pbp-randycohenkeyboards"
+    - role: "Keys"
+      name: "Charity Wicks"
+      person_id: "pbp-charitywicks"
+    - role: "Keys"
+      name: "Amanda Morton"
+      person_id: "pbp-amandamorton"
+    - role: "Keys"
+      name: "Chris Gurr"
+      person_id: "pbp-chrisgurr"
+    - role: "Flying"
+      name: "Flying by Foy"
+      person_id: "pbp-flyingbyfoy"
+    - role: "Production Management"
+      name: "Aurora Productions"
+      person_id: "7773"
+    - role: "U.K. Production Management"
+      name: "Patrick Molony"
+      person_id: "87236"
+    - role: "General Management"
+      name: "TT Partners"
+      person_id: "pbp-ttpartners"
+    - role: "General Management"
+      name: "Adam J Miller"
+      person_id: "788"
+    - role: "General Management"
+      name: "David Turner"
+      person_id: "22366"
+    - role: "Produced in Association with"
+      name: "SpitLip"
+      person_id: "pbp-spitlip"
   orchestra:
     - instrument: "Drums"
       performer: "Daniel Berkery"
@@ -510,16 +571,16 @@ people:
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2025-02-16"
-  last_week: "2026-11-22"
-  weeks: 93
-  total_gross: 65706718
-  total_attendance: 542416
-  total_performances: 701
-  average_ticket: 121.14
+  last_week: "2026-12-20"
+  weeks: 96
+  total_gross: 68153001
+  total_attendance: 560082
+  total_performances: 725
+  average_ticket: 121.68
   average_capacity_pct: 93.6
   best_week: "2026-02-22"
   best_week_gross: 1107825
-  coverage_end: "2026-11-22"
+  coverage_end: "2026-12-20"
   weekly:
     - week: "2025-02-16"
       gross: 111459
@@ -985,6 +1046,21 @@ box_office:
       gross: 680415
       attendance: 5609
       capacity_pct: 88.75
+      performances: 8
+    - week: "2026-12-06"
+      gross: 764218
+      attendance: 5477
+      capacity_pct: 86.66
+      performances: 8
+    - week: "2026-12-13"
+      gross: 855356
+      attendance: 6096
+      capacity_pct: 96.46
+      performances: 8
+    - week: "2026-12-20"
+      gross: 826709
+      attendance: 6093
+      capacity_pct: 96.41
       performances: 8
 wikipedia:
   title: null
@@ -1499,6 +1575,7 @@ sources:
       - "discovery"
       - "venues"
       - "performances"
+      - "box_office"
   - id: "playbill"
     fields:
       - "credits"
@@ -1522,7 +1599,7 @@ sources:
 
 *Original musical · opened 20 March 2025 at the John Golden Theatre, New York*
 
-**Official website:** [operationbroadway.com](https://operationbroadway.com/) · [archived](https://web.archive.org/web/20250111022239/https://operationbroadway.com/)
+**Official website:** [operationbroadway.com](https://operationbroadway.com/)
 
 ## Run
 
@@ -1681,13 +1758,13 @@ No guest appearances recorded.
 
 | Field | Value |
 | --- | --- |
-| Reported weeks | 93 |
+| Reported weeks | 96 |
 | First report | 2025-02-16 |
-| Last report | 2026-11-22 |
-| Total gross | $65,706,718 |
-| Paid attendance | 542,416 |
-| Reported performances | 701 |
-| Average ticket | $121.14 |
+| Last report | 2026-12-20 |
+| Total gross | $68,153,001 |
+| Paid attendance | 560,082 |
+| Reported performances | 725 |
+| Average ticket | $121.68 |
 | Average capacity | 93.6% |
 | Best week | 2026-02-22 · $1,107,825 |
 
@@ -1762,3 +1839,4 @@ Flags: `no-wikipedia-match`, `discovered-from-box-office`
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.
+- `playbill-weekly` — weekly Broadway box-office reports.

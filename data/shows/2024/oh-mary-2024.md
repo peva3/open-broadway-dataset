@@ -414,6 +414,21 @@ people:
     - role: "Interim Associate Company Manager"
       name: "Eric Armstrong"
       person_id: "pbp-ericarmstrong"
+    - role: "Original Gowns for Cole Escola"
+      name: "Astor Yang"
+      person_id: "pbp-astoryang"
+    - role: "Arrangements"
+      name: "David Dabbon"
+      person_id: "21654"
+    - role: "Technical Supervision"
+      name: "Hudson Theatrical Associates"
+      person_id: "47629"
+    - role: "Social Media"
+      name: "Austin Spero"
+      person_id: "pbp-austinspero"
+    - role: "Vocal Consultant"
+      name: "Liz Caplan"
+      person_id: "68129"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -444,16 +459,16 @@ people:
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2024-06-30"
-  last_week: "2026-11-22"
-  weeks: 126
-  total_gross: 142054631
-  total_attendance: 877818
-  total_performances: 987
-  average_ticket: 161.83
+  last_week: "2026-12-20"
+  weeks: 129
+  total_gross: 146231092
+  total_attendance: 898958
+  total_performances: 1011
+  average_ticket: 162.67
   average_capacity_pct: 98.0
   best_week: "2026-10-11"
   best_week_gross: 1592306
-  coverage_end: "2026-11-22"
+  coverage_end: "2026-12-20"
   weekly:
     - week: "2024-06-30"
       gross: 420648
@@ -1085,6 +1100,21 @@ box_office:
       attendance: 6726
       capacity_pct: 93.94
       performances: 8
+    - week: "2026-12-06"
+      gross: 1475024
+      attendance: 7047
+      capacity_pct: 98.42
+      performances: 8
+    - week: "2026-12-13"
+      gross: 1353618
+      attendance: 7045
+      capacity_pct: 98.39
+      performances: 8
+    - week: "2026-12-20"
+      gross: 1347819
+      attendance: 7048
+      capacity_pct: 98.44
+      performances: 8
 wikipedia:
   title: null
   url: null
@@ -1254,6 +1284,7 @@ sources:
       - "discovery"
       - "venues"
       - "performances"
+      - "box_office"
   - id: "playbill"
     fields:
       - "credits"
@@ -1426,13 +1457,13 @@ No orchestra credits recorded.
 
 | Field | Value |
 | --- | --- |
-| Reported weeks | 126 |
+| Reported weeks | 129 |
 | First report | 2024-06-30 |
-| Last report | 2026-11-22 |
-| Total gross | $142,054,631 |
-| Paid attendance | 877,818 |
-| Reported performances | 987 |
-| Average ticket | $161.83 |
+| Last report | 2026-12-20 |
+| Total gross | $146,231,092 |
+| Paid attendance | 898,958 |
+| Reported performances | 1,011 |
+| Average ticket | $162.67 |
 | Average capacity | 98.0% |
 | Best week | 2026-10-11 · $1,592,306 |
 
@@ -1485,3 +1516,4 @@ Flags: `no-wikipedia-match`, `discovered-from-box-office`
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.
+- `playbill-weekly` — weekly Broadway box-office reports.

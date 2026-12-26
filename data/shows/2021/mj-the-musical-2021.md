@@ -746,6 +746,90 @@ people:
     - role: "Assistant Company Manager"
       name: "Hector Guillen"
       person_id: "pbp-hectorguillen"
+    - role: "MJ"
+      name: "Myles Frost"
+      person_id: "pbp-mylesfrost"
+    - role: "Rob"
+      name: "Quentin Earl Darrington"
+      person_id: "90588"
+    - role: "Rachel"
+      name: "Whitney Bashor"
+      person_id: "109800"
+    - role: "Alejandro"
+      name: "Gabriel Ruiz"
+      person_id: "37447"
+    - role: "Little Michael"
+      name: "Walter Russell III"
+      person_id: "pbp-walterrusselliii"
+    - role: "Little Michael"
+      name: "Christian Wilson"
+      person_id: "pbp-christianwilson"
+    - role: "Tour Singer"
+      name: "Tavon Olds-Sample"
+      person_id: "pbp-tavonoldssample"
+    - role: "Little Marlon"
+      name: "Devin Trey Campbell"
+      person_id: "pbp-devintreycampbell"
+    - role: "Nick"
+      name: "Antoine L Smith"
+      person_id: "6292"
+    - role: "Dave"
+      name: "Joey Sorge"
+      person_id: "56672"
+    - role: "Tour Singer"
+      name: "John Edwards"
+      person_id: "57369"
+    - role: "Kate"
+      name: "Ayana Jackson"
+      person_id: "pbp-ayanajackson"
+    - role: "Tour Singer"
+      name: "Apollo Levine"
+      person_id: "6411"
+    - role: "Tour Dancer"
+      name: "Carina-Kay Louchiey"
+      person_id: "pbp-carinakaylouchiey"
+    - role: "Tour Dancer"
+      name: "Michelle Mercedes"
+      person_id: "79434"
+    - role: "Tour Dancer"
+      name: "Kyle R. Robinson"
+      person_id: "pbp-kylerrobinson"
+    - role: "Keith"
+      name: "Lamont Walker II"
+      person_id: "64540"
+    - role: "Tour Dancer"
+      name: "Zelig Williams"
+      person_id: "112549"
+    - role: "Music Coordinator"
+      name: "John Miller"
+      person_id: "58164"
+    - role: "Electronic Music Design"
+      name: "Hiro Iida"
+      person_id: "pbp-hiroiida"
+    - role: "Electronic Music Design"
+      name: "Billy Jay Stein"
+      person_id: "11545"
+    - role: "Electronic Music Design"
+      name: "Strange Cranium"
+      person_id: "pbp-strangecranium"
+    - role: "Music Copying"
+      name: "Matt Meckes"
+      person_id: "pbp-mattmeckes"
+    - role: "Music Supervision"
+      name: "David Holcenberg"
+      person_id: "21853"
+    - role: "Music Direction"
+      name: "Jason Michael Webb"
+      person_id: "53163"
+    - role: "Michael Jackson Movement"
+      name: "Rich &amp; Tone Talauega"
+      person_id: "pbp-richamptonetalauega"
+    - role: "Production Management"
+      name: "Juniper Street Productions"
+      person_id: "61541"
+    - role: "Intimacy Coordinator"
+      name: "Teniece Divya Johnson"
+      person_id: "pbp-teniecedivyajohnson"
   orchestra:
     - instrument: "Musician"
       performer: "Ilario Grant"
@@ -1236,16 +1320,16 @@ people:
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2021-12-12"
-  last_week: "2026-11-22"
-  weeks: 258
-  total_gross: 378839742
-  total_attendance: 2646821
-  total_performances: 2005
-  average_ticket: 143.13
+  last_week: "2026-12-20"
+  weeks: 261
+  total_gross: 384659319
+  total_attendance: 2678837
+  total_performances: 2029
+  average_ticket: 143.59
   average_capacity_pct: 93.3
   best_week: "2023-12-31"
   best_week_gross: 2613841
-  coverage_end: "2026-11-22"
+  coverage_end: "2026-12-20"
   weekly:
     - week: "2021-12-12"
       gross: 929770
@@ -2537,6 +2621,21 @@ box_office:
       attendance: 10371
       capacity_pct: 93.47
       performances: 8
+    - week: "2026-12-06"
+      gross: 1845352
+      attendance: 10603
+      capacity_pct: 95.56
+      performances: 8
+    - week: "2026-12-13"
+      gross: 1903451
+      attendance: 10524
+      capacity_pct: 94.84
+      performances: 8
+    - week: "2026-12-20"
+      gross: 2070774
+      attendance: 10889
+      capacity_pct: 98.13
+      performances: 8
 wikipedia:
   title: "MJ the Musical"
   url: "https://en.wikipedia.org/wiki/MJ_the_Musical"
@@ -2947,6 +3046,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "playbill-weekly"
+    fields:
+      - "box_office"
 ---
 
 # MJ the Musical
@@ -3273,13 +3375,13 @@ No guest appearances recorded.
 
 | Field | Value |
 | --- | --- |
-| Reported weeks | 258 |
+| Reported weeks | 261 |
 | First report | 2021-12-12 |
-| Last report | 2026-11-22 |
-| Total gross | $378,839,742 |
-| Paid attendance | 2,646,821 |
-| Reported performances | 2,005 |
-| Average ticket | $143.13 |
+| Last report | 2026-12-20 |
+| Total gross | $384,659,319 |
+| Paid attendance | 2,678,837 |
+| Reported performances | 2,029 |
+| Average ticket | $143.59 |
 | Average capacity | 93.3% |
 | Best week | 2023-12-31 · $2,613,841 |
 
@@ -3347,3 +3449,4 @@ As Rob comes to check up on him, Jackson recalls when he played at the Apollo Th
 - `official-site` — [Official website](https://mjthemusical.com/).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.
+- `playbill-weekly` — weekly Broadway box-office reports.

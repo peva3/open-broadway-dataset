@@ -140,6 +140,14 @@ people:
       role: "Associate Sound Designer"
       name: "Cody Spencer"
       person_id: "19254"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Jim Barne"
+      person_id: "pbp-jimbarne"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Kit Buchan"
+      person_id: "pbp-kitbuchan"
   producers:
     - role: "Producer"
       name: "Kevin McCollum"
@@ -307,6 +315,33 @@ people:
     - role: "Assistant Company Manager"
       name: "Bella Cordova"
       person_id: "pbp-bellacordova"
+    - role: "Music Coordinator"
+      name: "John Miller"
+      person_id: "58164"
+    - role: "Music Supervision"
+      name: "Nick Finlow"
+      person_id: "pbp-nickfinlow"
+    - role: "Music Direction"
+      name: "Ted Arthur"
+      person_id: "pbp-tedarthur"
+    - role: "Music Production"
+      name: "Lux Pyramid"
+      person_id: "pbp-luxpyramid"
+    - role: "Production Management"
+      name: "Hudson Theatrical Associates"
+      person_id: "47629"
+    - role: "General Management"
+      name: "Theater Matters"
+      person_id: "pbp-theatermatters"
+    - role: "General Management"
+      name: "John E Gendron"
+      person_id: "57344"
+    - role: "General Management"
+      name: "Ashley Berman"
+      person_id: "7467"
+    - role: "Originating Theatre"
+      name: "The Kiln Theatre"
+      person_id: "pbp-thekilntheatre"
   orchestra:
     - instrument: "Keyboard"
       performer: "Ted Arthur"
@@ -1026,7 +1061,7 @@ sources:
 
 *Original musical · opened 20 November 2025 at the Longacre Theatre, New York*
 
-**Official website:** [twostrangersmusical.com](https://twostrangersmusical.com/) · [archived](https://web.archive.org/web/20250813065302/https://twostrangersmusical.com/)
+**Official website:** [twostrangersmusical.com](https://twostrangersmusical.com/)
 
 ## Run
 

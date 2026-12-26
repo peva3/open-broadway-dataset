@@ -7,11 +7,11 @@ aliases: []
 show_type: "revue"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1930-09-02"
-  closing: null
+  closing: "1930-10-25"
 counts:
   previews: null
   performances: 63
@@ -22,14 +22,126 @@ venues:
     - name: "Royale Theatre"
       city: "New York"
       start: "1930-09-02"
-      end: null
+      end: "1930-10-25"
       note: null
   pre_broadway:
     flagged: false
     engagements: []
   tours: []
 people:
-  cast: []
+  cast:
+    - character: "Performer"
+      performer: "Tashamira"
+      person_id: "pbp-tashamira"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Yukona Cameron"
+      person_id: "112342"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Jay C Flippen"
+      person_id: "53255"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Gloria Grafton"
+      person_id: "41072"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Helen Gray"
+      person_id: "45232"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Kay Hamill"
+      person_id: "62834"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Gus Hyland"
+      person_id: "42189"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Davey Jones"
+      person_id: "21465"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Kay Lazell"
+      person_id: "62848"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Jack Mason"
+      person_id: "50467"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Eleanor Moffett"
+      person_id: "29123"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Joey Ray"
+      person_id: "56668"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Ruth Tester"
+      person_id: "97442"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Al Trahan"
+      person_id: "1694"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Dorothy Waller"
+      person_id: "25467"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Ned Wever"
+      person_id: "84072"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -42,10 +154,28 @@ people:
       role: "bookwriter"
       name: "Howard Dietz"
       person_id: "47391"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Dwight Deere Wiman"
+      person_id: "25974"
+    - department: "direction"
+      role: "Director"
+      name: "Dave Gould"
+      person_id: "21406"
+    - department: "direction"
+      role: "Director"
+      name: "Monty Woolley"
+      person_id: "81761"
   producers:
     - role: "Producer"
       name: "William A Brady"
       person_id: "110147"
+    - role: "Producer"
+      name: "Dwight Deere Wiman"
+      person_id: "25974"
+    - role: "Associated Producer"
+      name: "Tom Weatherly"
+      person_id: "105669"
   crew: []
   orchestra: []
   replacements: []
@@ -83,13 +213,11 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-cast"
   - "no-understudies"
   - "no-box-office"
 gaps:
   - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
-  - "No cast credits recorded."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No stage crew recorded."
@@ -114,6 +242,9 @@ sources:
   - id: "bestplays"
     fields:
       - "credits"
+  - id: "playbill"
+    fields:
+      - "credits"
 ---
 
 # The Second Little Show
@@ -135,12 +266,12 @@ In staging this production, producers of the first Little Show chose a cast of u
 | Opened | 1930-09-02 |
 | Previewed from | — |
 | Previews | unknown |
-| Closed | open-ended |
+| Closed | 1930-10-25 |
 | Performances | 63 |
 | Intermissions | 1 |
 | Runtime | unknown |
 | Broadway theatre | Royale Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -148,7 +279,26 @@ No pre-Broadway engagement recorded.
 
 ## Cast
 
-No cast credits recorded.
+| Character | Performer |
+| --- | --- |
+| Performer | Yukona Cameron |
+| Performer | Al Trahan |
+| Performer | Davey Jones |
+| Performer | Dorothy Waller |
+| Performer | Eleanor Moffett |
+| Performer | Gloria Grafton |
+| Performer | Gus Hyland |
+| Performer | Helen Gray |
+| Performer | Jack Mason |
+| Performer | Jay C Flippen |
+| Performer | Joey Ray |
+| Performer | Kay Hamill |
+| Performer | Kay Lazell |
+| Performer | Ned Wever |
+| Performer | Ruth Tester |
+| Performer | Tashamira |
+
+Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
@@ -214,7 +364,6 @@ No plot summary recorded.
 
 - No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
-- No cast credits recorded.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
@@ -224,10 +373,11 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-cast`, `no-understudies`, `no-box-office`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Second Little Show](https://en.wikipedia.org/wiki/The_Second_Little_Show) (CC BY-SA).
 - `bestplays` — [The Best Plays yearbook](https://archive.org/details/bestplaysof1930100mant): cast, production credit or director from the season's play list.
+- `playbill` — [Playbill production records](https://playbill.com/): cast, understudies and production credits.

@@ -403,6 +403,14 @@ people:
       role: "Associate Make Up Designer"
       name: "Tayler Winer"
       person_id: "pbp-taylerwiner"
+    - department: "writing"
+      role: "Book Writer"
+      name: "David Hornsby"
+      person_id: "pbp-davidhornsby"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Chris Hoch"
+      person_id: "17717"
   producers:
     - role: "Producer"
       name: "James Carpinello"
@@ -660,6 +668,75 @@ people:
     - role: "Fight Captain"
       name: "Dominic Dorset"
       person_id: "pbp-dominicdorset"
+    - role: "Music Coordinator"
+      name: "Kristy Norter"
+      person_id: "64192"
+    - role: "Electronic Music Design"
+      name: "Billy Jay Stein"
+      person_id: "11545"
+    - role: "Electronic Music Design"
+      name: "Hiro Iida"
+      person_id: "pbp-hiroiida"
+    - role: "Electronic Music Design"
+      name: "Strange Cranium"
+      person_id: "pbp-strangecranium"
+    - role: "MainBrain/Ableton Programming"
+      name: "Steven Tran"
+      person_id: "pbp-steventran"
+    - role: "MainBrain/Ableton Programming"
+      name: "Harrison Roth"
+      person_id: "pbp-harrisonroth"
+    - role: "Electronic Drum Programming"
+      name: "Sammy Merendino"
+      person_id: "98283"
+    - role: "Music Copying"
+      name: "J&amp;J Music Preparation"
+      person_id: "pbp-jampjmusicpreparation"
+    - role: "Music Copying"
+      name: "Josephine Bearden"
+      person_id: "pbp-josephinebearden"
+    - role: "Music Copying"
+      name: "Jacob Fjeldheim"
+      person_id: "pbp-jacobfjeldheim"
+    - role: "Music Copying"
+      name: "Charlie Savage"
+      person_id: "pbp-charliesavage"
+    - role: "Music & Lyrics"
+      name: "The Rescues"
+      person_id: "pbp-therescues"
+    - role: "Based on the Warner Bros. film \"The Lost Boys\", story by"
+      name: "James Jeremias"
+      person_id: "pbp-jamesjeremias"
+    - role: "Based on the Warner Bros. film \"The Lost Boys\", story by"
+      name: "Janice Roberta Fischer"
+      person_id: "pbp-janicerobertafischer"
+    - role: "Music Supervision"
+      name: "Ethan Popp"
+      person_id: "31920"
+    - role: "Music Direction"
+      name: "Julie McBride"
+      person_id: "61218"
+    - role: "Aerial Design"
+      name: "Gwyneth Larsen"
+      person_id: "pbp-gwynethlarsen"
+    - role: "Aerial Design"
+      name: "Billy Mulholland"
+      person_id: "pbp-billymulholland"
+    - role: "Special Effects Design"
+      name: "Markus Maurette"
+      person_id: "pbp-markusmaurette"
+    - role: "Flying"
+      name: "Flying by Foy"
+      person_id: "pbp-flyingbyfoy"
+    - role: "Production Management"
+      name: "Juniper Street Productions"
+      person_id: "61541"
+    - role: "Fight Direction"
+      name: "Sordelet, Inc."
+      person_id: "pbp-sordeletinc"
+    - role: "General Management"
+      name: "Bespoke Theatricals"
+      person_id: "10137"
   orchestra:
     - instrument: "Keyboard"
       performer: "Julie McBride"
@@ -730,16 +807,16 @@ people:
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2026-03-29"
-  last_week: "2026-11-22"
-  weeks: 35
-  total_gross: 41642986
-  total_attendance: 395460
-  total_performances: 241
-  average_ticket: 105.3
-  average_capacity_pct: 90.6
+  last_week: "2026-12-20"
+  weeks: 38
+  total_gross: 45582989
+  total_attendance: 429942
+  total_performances: 265
+  average_ticket: 106.02
+  average_capacity_pct: 90.5
   best_week: "2026-08-02"
   best_week_gross: 1516002
-  coverage_end: "2026-11-22"
+  coverage_end: "2026-12-20"
   weekly:
     - week: "2026-03-29"
       gross: 489214
@@ -915,6 +992,21 @@ box_office:
       gross: 1345960
       attendance: 11136
       capacity_pct: 89.09
+      performances: 8
+    - week: "2026-12-06"
+      gross: 1250324
+      attendance: 11113
+      capacity_pct: 88.9
+      performances: 8
+    - week: "2026-12-13"
+      gross: 1307788
+      attendance: 11501
+      capacity_pct: 89.56
+      performances: 8
+    - week: "2026-12-20"
+      gross: 1381891
+      attendance: 11868
+      capacity_pct: 90.02
       performances: 8
 wikipedia:
   title: null
@@ -1550,6 +1642,7 @@ sources:
       - "discovery"
       - "venues"
       - "performances"
+      - "box_office"
   - id: "playbill"
     fields:
       - "credits"
@@ -1572,7 +1665,7 @@ sources:
 
 *Original musical · opened 26 April 2026 at the Palace Theatre, New York*
 
-**Official website:** [lostboysmusical.com](https://lostboysmusical.com/) · [archived](https://web.archive.org/web/20260610044036/https://www.lostboysmusical.com/)
+**Official website:** [lostboysmusical.com](https://lostboysmusical.com/)
 
 ## Run
 
@@ -1763,14 +1856,14 @@ No guest appearances recorded.
 
 | Field | Value |
 | --- | --- |
-| Reported weeks | 35 |
+| Reported weeks | 38 |
 | First report | 2026-03-29 |
-| Last report | 2026-11-22 |
-| Total gross | $41,642,986 |
-| Paid attendance | 395,460 |
-| Reported performances | 241 |
-| Average ticket | $105.30 |
-| Average capacity | 90.6% |
+| Last report | 2026-12-20 |
+| Total gross | $45,582,989 |
+| Paid attendance | 429,942 |
+| Reported performances | 265 |
+| Average ticket | $106.02 |
+| Average capacity | 90.5% |
 | Best week | 2026-08-02 · $1,516,002 |
 
 The full weekly series is embedded in `box_office.weekly` in the front matter.
@@ -1850,3 +1943,4 @@ Flags: `no-wikipedia-match`, `discovered-from-box-office`
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.
+- `playbill-weekly` — weekly Broadway box-office reports.

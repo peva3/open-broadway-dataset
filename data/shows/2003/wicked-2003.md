@@ -3725,6 +3725,36 @@ people:
     - role: "Advertising"
       name: "Serino Coyne, Inc."
       person_id: "ibdbp-serinocoyneinc"
+    - role: "Rehearsal Drummer"
+      name: "Gary Seligson"
+      person_id: "37764"
+    - role: "Synthesizer Programming"
+      name: "Andrew Barrett"
+      person_id: "4643"
+    - role: "Author of Original Novel"
+      name: "Gregory Maguire"
+      person_id: "41988"
+    - role: "Draftsman"
+      name: "Ted LeFevre"
+      person_id: "pbp-tedlefevre"
+    - role: "Dance Arrangements"
+      name: "Jim Abbott"
+      person_id: "55429"
+    - role: "Special Effects"
+      name: "Chic Silber"
+      person_id: "17592"
+    - role: "Flying Sequences"
+      name: "ZFX, Inc."
+      person_id: "pbp-zfxinc"
+    - role: "Flying Sequences"
+      name: "Paul Rubin"
+      person_id: "87955"
+    - role: "Special Effects Associate"
+      name: "Aaron Waitz"
+      person_id: "508"
+    - role: "General Management"
+      name: "321 Theatrical Management"
+      person_id: "88"
   orchestra:
     - instrument: "piano/keyboard"
       performer: "Adam Ben David"
@@ -5099,16 +5129,16 @@ people:
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly+ibdb-grosses"
   first_week: "2003-10-12"
-  last_week: "2026-11-29"
-  weeks: 1129
-  total_gross: 1891395265
-  total_attendance: 16086224
-  total_performances: 9008
-  average_ticket: 117.58
+  last_week: "2026-12-20"
+  weeks: 1132
+  total_gross: 1896837435
+  total_attendance: 16129132
+  total_performances: 9032
+  average_ticket: 117.6
   average_capacity_pct: 97.0
   best_week: "2024-12-29"
   best_week_gross: 5037392
-  coverage_end: "2026-11-22"
+  coverage_end: "2026-12-20"
   weekly:
     - week: "2003-10-12"
       gross: 662666
@@ -10755,6 +10785,21 @@ box_office:
       attendance: 14810
       capacity_pct: 99.0
       performances: 8
+    - week: "2026-12-06"
+      gross: 1689788
+      attendance: 13880
+      capacity_pct: 96.02
+      performances: 8
+    - week: "2026-12-13"
+      gross: 1709328
+      attendance: 14126
+      capacity_pct: 97.72
+      performances: 8
+    - week: "2026-12-20"
+      gross: 2043054
+      attendance: 14902
+      capacity_pct: 99.8
+      performances: 8
 wikipedia:
   title: "Wicked (musical)"
   url: "https://en.wikipedia.org/wiki/Wicked_%28musical%29"
@@ -11307,13 +11352,16 @@ sources:
   - id: "tonyawards"
     fields:
       - "awards"
+  - id: "playbill-weekly"
+    fields:
+      - "box_office"
 ---
 
 # Wicked
 
 *Original musical · opened 30 October 2003 at the Gershwin Theatre, New York*
 
-**Official website:** [wickedthemusical.com](https://wickedthemusical.com/) · [archived](https://web.archive.org/web/20030923141016/http://wickedthemusical.com:80/)
+**Official website:** [wickedthemusical.com](https://wickedthemusical.com/)
 
 ## Summary
 
@@ -12277,13 +12325,13 @@ No guest appearances recorded.
 
 | Field | Value |
 | --- | --- |
-| Reported weeks | 1129 |
+| Reported weeks | 1132 |
 | First report | 2003-10-12 |
-| Last report | 2026-11-29 |
-| Total gross | $1,891,395,265 |
-| Paid attendance | 16,086,224 |
-| Reported performances | 9,008 |
-| Average ticket | $117.58 |
+| Last report | 2026-12-20 |
+| Total gross | $1,896,837,435 |
+| Paid attendance | 16,129,132 |
+| Reported performances | 9,032 |
+| Average ticket | $117.60 |
 | Average capacity | 97.0% |
 | Best week | 2024-12-29 · $5,037,392 |
 
@@ -12363,3 +12411,4 @@ Elphaba returns to the Emerald City to free the Wizard's monkey servants, but th
 - `playbill-weekly+corgis-broadway-weekly+ibdb-grosses` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.
+- `playbill-weekly` — weekly Broadway box-office reports.

@@ -3858,6 +3858,105 @@ people:
     - role: "Press Representative"
       name: "Boneau  Bryan Brown"
       person_id: "12374"
+    - role: "Concertmistress"
+      name: "Claudia Hafer Tondi"
+      person_id: "18840"
+    - role: "Synthesizer"
+      name: "Colin Welford"
+      person_id: "19342"
+    - role: "Synthesizer"
+      name: "Paul J. Ascenzo"
+      person_id: "pbp-pauljascenzo"
+    - role: "Synthesizer"
+      name: "Allen Farnham"
+      person_id: "pbp-allenfarnham"
+    - role: "Marimba"
+      name: "Dave Mancuso"
+      person_id: "21422"
+    - role: "Adapted from the Screenplay by"
+      name: "Irene Mecchi"
+      person_id: "pbp-irenemecchi"
+    - role: "Additional Music & Lyrics"
+      name: "Lebo M"
+      person_id: "pbp-lebom"
+    - role: "Additional Music & Lyrics"
+      name: "Mark Mancina"
+      person_id: "74718"
+    - role: "Additional Music & Lyrics"
+      name: "Jay Rifkin"
+      person_id: "pbp-jayrifkin"
+    - role: "Additional Music & Lyrics"
+      name: "Julie Taymor"
+      person_id: "61244"
+    - role: "Additional Music & Lyrics"
+      name: "Hans Zimmer"
+      person_id: "43135"
+    - role: "Adapted from the Screenplay by"
+      name: "Jonathan Roberts"
+      person_id: "pbp-jonathanroberts"
+    - role: "Adapted from the Screenplay by"
+      name: "Linda Woolverton"
+      person_id: "67840"
+    - role: "Rafiki's Chants"
+      name: "Tsidii Le Loka"
+      person_id: "106282"
+    - role: "Mask & Puppet Design"
+      name: "Michael Curry"
+      person_id: "78569"
+    - role: "Flying"
+      name: "Flying by Foy"
+      person_id: "pbp-flyingbyfoy"
+    - role: "Project Manager"
+      name: "Nina Essman"
+      person_id: "84921"
+    - role: "Production Photography"
+      name: "Marc Bryan Brown"
+      person_id: "71987"
+    - role: "Produced for Disney Theatrical Productions"
+      name: "Peter Schneider"
+      person_id: "pbp-peterschneider"
+    - role: "Produced for Disney Theatrical Productions"
+      name: "Thomas Schumacher"
+      person_id: "104746"
+    - role: "Dance Supervisor"
+      name: "Celise Hicks"
+      person_id: "pbp-celisehicks"
+    - role: "Resident Dance Supervisor"
+      name: "Ruthlyn Salomons"
+      person_id: "97517"
+    - role: "Lighting Supervisor"
+      name: "Jeanne Koenig"
+      person_id: "53990"
+    - role: "Stunt Consultant"
+      name: "Peter Moore"
+      person_id: "89342"
+    - role: "Equity, Diversity and Inclusion Advisor"
+      name: "Philip Dorian McAdoo"
+      person_id: "89705"
+    - role: "Project Manager"
+      name: "Todd Lacy"
+      person_id: "105238"
+    - role: "Senior Publicist"
+      name: "Dennis Crowley"
+      person_id: "23021"
+    - role: "Publicist"
+      name: "Michael Strassheim"
+      person_id: "pbp-michaelstrassheim"
+    - role: "Associate Publicist"
+      name: "Ryan Hallett"
+      person_id: "pbp-ryanhallett"
+    - role: "Associate Publicist"
+      name: "Juliana Hannett"
+      person_id: "61120"
+    - role: "Associate Publicist"
+      name: "Emily McGill"
+      person_id: "pbp-emilymcgill"
+    - role: "Production Photography"
+      name: "Dean Van Meer"
+      person_id: "pbp-deanvanmeer"
+    - role: "Production Photography"
+      name: "Matthew Murphy"
+      person_id: "pbp-matthewmurphy"
   orchestra:
     - instrument: "flute/clarinet/bass clarinet"
       performer: "Bob Keller"
@@ -5160,16 +5259,16 @@ people:
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly+ibdb-grosses"
   first_week: "1997-10-19"
-  last_week: "2026-11-29"
-  weeks: 1439
-  total_gross: 2230324669
-  total_attendance: 19253685
-  total_performances: 11474
-  average_ticket: 115.84
+  last_week: "2026-12-20"
+  weeks: 1442
+  total_gross: 2237398885
+  total_attendance: 19291269
+  total_performances: 11498
+  average_ticket: 115.98
   average_capacity_pct: 97.5
   best_week: "2023-12-31"
   best_week_gross: 4316629
-  coverage_end: "2026-11-22"
+  coverage_end: "2026-12-20"
   weekly:
     - week: "1997-10-19"
       gross: 630828
@@ -12366,6 +12465,21 @@ box_office:
       attendance: 12540
       capacity_pct: 92.0
       performances: 8
+    - week: "2026-12-06"
+      gross: 2253772
+      attendance: 12425
+      capacity_pct: 91.58
+      performances: 8
+    - week: "2026-12-13"
+      gross: 2150950
+      attendance: 12275
+      capacity_pct: 90.47
+      performances: 8
+    - week: "2026-12-20"
+      gross: 2669494
+      attendance: 12884
+      capacity_pct: 94.96
+      performances: 8
 wikipedia:
   title: "The Lion King (musical)"
   url: "https://en.wikipedia.org/wiki/The_Lion_King_%28musical%29"
@@ -13008,13 +13122,16 @@ sources:
   - id: "tonyawards"
     fields:
       - "awards"
+  - id: "playbill-weekly"
+    fields:
+      - "box_office"
 ---
 
 # The Lion King
 
 *Original musical · opened 13 November 1997 at the Minskoff Theatre, New York*
 
-**Official website:** [lionking.com](https://lionking.com/) · [archived](https://web.archive.org/web/19970329000754/http://www.lionking.com:80/)
+**Official website:** [lionking.com](https://lionking.com/)
 
 ## Summary
 
@@ -13994,13 +14111,13 @@ No guest appearances recorded.
 
 | Field | Value |
 | --- | --- |
-| Reported weeks | 1439 |
+| Reported weeks | 1442 |
 | First report | 1997-10-19 |
-| Last report | 2026-11-29 |
-| Total gross | $2,230,324,669 |
-| Paid attendance | 19,253,685 |
-| Reported performances | 11,474 |
-| Average ticket | $115.84 |
+| Last report | 2026-12-20 |
+| Total gross | $2,237,398,885 |
+| Paid attendance | 19,291,269 |
+| Reported performances | 11,498 |
+| Average ticket | $115.98 |
 | Average capacity | 97.5% |
 | Best week | 2023-12-31 · $4,316,629 |
 
@@ -14087,3 +14204,4 @@ The chorus, dressed in colorful clothes with ornate bird puppets and kites, begi
 - `playbill-weekly+corgis-broadway-weekly+ibdb-grosses` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.
+- `playbill-weekly` — weekly Broadway box-office reports.

@@ -322,22 +322,25 @@ people:
     - role: "Production Photographer"
       name: "Emilio Madrid"
       person_id: "pbp-emiliomadrid"
+    - role: "Production Management"
+      name: "Juniper Street Productions"
+      person_id: "61541"
   orchestra: []
   replacements: []
   guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2026-10-04"
-  last_week: "2026-11-22"
-  weeks: 8
-  total_gross: 18054382
-  total_attendance: 61362
-  total_performances: 41
-  average_ticket: 294.23
+  last_week: "2026-12-20"
+  weeks: 11
+  total_gross: 25996633
+  total_attendance: 84738
+  total_performances: 65
+  average_ticket: 306.79
   average_capacity_pct: 100.0
-  best_week: "2026-11-15"
-  best_week_gross: 2570588
-  coverage_end: "2026-11-22"
+  best_week: "2026-12-13"
+  best_week_gross: 2744835
+  coverage_end: "2026-12-20"
   weekly:
     - week: "2026-10-04"
       gross: 1879441
@@ -379,6 +382,21 @@ box_office:
       attendance: 7792
       capacity_pct: 100.0
       performances: 8
+    - week: "2026-12-06"
+      gross: 2658082
+      attendance: 7792
+      capacity_pct: 100.0
+      performances: 8
+    - week: "2026-12-13"
+      gross: 2744835
+      attendance: 7792
+      capacity_pct: 100.0
+      performances: 8
+    - week: "2026-12-20"
+      gross: 2539334
+      attendance: 7792
+      capacity_pct: 100.0
+      performances: 8
 wikipedia:
   title: null
   url: null
@@ -414,6 +432,7 @@ sources:
       - "discovery"
       - "venues"
       - "performances"
+      - "box_office"
   - id: "playbill"
     fields:
       - "credits"
@@ -434,7 +453,7 @@ sources:
 
 *Revival play · opened 18 October 2026 at the Hudson Theatre, New York*
 
-**Official website:** [otherdesertcitiesbroadway.com](https://otherdesertcitiesbroadway.com/) · [archived](https://web.archive.org/web/20260526152244/http://www.otherdesertcitiesbroadway.com/)
+**Official website:** [otherdesertcitiesbroadway.com](https://otherdesertcitiesbroadway.com/)
 
 ## Run
 
@@ -550,15 +569,15 @@ No orchestra credits recorded.
 
 | Field | Value |
 | --- | --- |
-| Reported weeks | 8 |
+| Reported weeks | 11 |
 | First report | 2026-10-04 |
-| Last report | 2026-11-22 |
-| Total gross | $18,054,382 |
-| Paid attendance | 61,362 |
-| Reported performances | 41 |
-| Average ticket | $294.23 |
+| Last report | 2026-12-20 |
+| Total gross | $25,996,633 |
+| Paid attendance | 84,738 |
+| Reported performances | 65 |
+| Average ticket | $306.79 |
 | Average capacity | 100.0% |
-| Best week | 2026-11-15 · $2,570,588 |
+| Best week | 2026-12-13 · $2,744,835 |
 
 The full weekly series is embedded in `box_office.weekly` in the front matter.
 
@@ -594,3 +613,4 @@ Flags: `no-wikipedia-match`, `discovered-from-box-office`
 - `playbill` — [Playbill production page](https://playbill.com/production/other-desert-cities-broadway-hudson-theatre-2026): production synopsis.
 - `official-site` — [Official website](https://otherdesertcitiesbroadway.com/) ([archived](https://web.archive.org/web/20260526152244/http://www.otherdesertcitiesbroadway.com/)).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `playbill-weekly` — weekly Broadway box-office reports.

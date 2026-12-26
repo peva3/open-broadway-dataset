@@ -1903,6 +1903,72 @@ people:
     - role: "Assistant Dance Captain"
       name: "Voltaire Wade-Green"
       person_id: "ibdbp-voltairewadegreen"
+    - role: "Music Direction"
+      name: "Alex Lacamoire"
+      person_id: "2509"
+    - role: "Music Coordinator"
+      name: "Michael Keller"
+      person_id: "78841"
+    - role: "Music Coordinator"
+      name: "Michael Aarons"
+      person_id: "78404"
+    - role: "Synthesizer and Drum Programming"
+      name: "Randy Cohen"
+      person_id: "91355"
+    - role: "Music Copying"
+      name: "Emily Grishman Music Preparation"
+      person_id: "30709"
+    - role: "Music Copying"
+      name: "Emily Grishman"
+      person_id: "30708"
+    - role: "Music Copying"
+      name: "Katharine Edmonds"
+      person_id: "62160"
+    - role: "Music Direction"
+      name: "Roberto Sinha"
+      person_id: "pbp-robertosinha"
+    - role: "Music Direction"
+      name: "Ian Weinberger"
+      person_id: "pbp-ianweinberger"
+    - role: "Music Direction"
+      name: "Kurt Crowley"
+      person_id: "pbp-kurtcrowley"
+    - role: "Music Direction"
+      name: "Mike Moise"
+      person_id: "pbp-mikemoise"
+    - role: "Universal Music Associate"
+      name: "Matt Gallagher"
+      person_id: "76580"
+    - role: "Music Associate"
+      name: "Wendy Bobbitt Cavett"
+      person_id: "109685"
+    - role: "Arrangements"
+      name: "Lin Manuel Miranda"
+      person_id: "67693"
+    - role: "Inspired by the book <i>Alexander Hamilton</i> by"
+      name: "Ron Chernow"
+      person_id: "pbp-ronchernow"
+    - role: "Technical Supervision"
+      name: "Hudson Theatrical Associates"
+      person_id: "47629"
+    - role: "General Management"
+      name: "Baseline Theatrical"
+      person_id: "8650"
+    - role: "General Management"
+      name: "Andy Jones"
+      person_id: "pbp-andyjones"
+    - role: "Social Media"
+      name: "Marathon Digital"
+      person_id: "pbp-marathondigital"
+    - role: "Dance Supervisor"
+      name: "Michael Mindlin"
+      person_id: "78992"
+    - role: "Dance Supervisor"
+      name: "Jennifer Jancuska"
+      person_id: "pbp-jenniferjancuska"
+    - role: "Intimacy Coordinator"
+      name: "Ann James"
+      person_id: "pbp-annjames"
   orchestra:
     - instrument: "Keyboard"
       performer: "Alex Lacamoire"
@@ -2453,16 +2519,16 @@ people:
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly+ibdb-grosses"
   first_week: "2015-07-19"
-  last_week: "2026-11-29"
-  weeks: 514
-  total_gross: 1236160865
-  total_attendance: 5440120
-  total_performances: 4074
-  average_ticket: 227.23
+  last_week: "2026-12-20"
+  weeks: 517
+  total_gross: 1246548926
+  total_attendance: 5472180
+  total_performances: 4098
+  average_ticket: 227.8
   average_capacity_pct: 100.3
   best_week: "2025-11-30"
   best_week_gross: 4877800
-  coverage_end: "2026-11-22"
+  coverage_end: "2026-12-20"
   weekly:
     - week: "2015-07-19"
       gross: 1288436
@@ -5034,6 +5100,21 @@ box_office:
       attendance: 10660
       capacity_pct: 101.0
       performances: 8
+    - week: "2026-12-06"
+      gross: 3191215
+      attendance: 10676
+      capacity_pct: 100.79
+      performances: 8
+    - week: "2026-12-13"
+      gross: 3234330
+      attendance: 10655
+      capacity_pct: 100.59
+      performances: 8
+    - week: "2026-12-20"
+      gross: 3962516
+      attendance: 10729
+      capacity_pct: 101.29
+      performances: 8
 wikipedia:
   title: "Hamilton (musical)"
   url: "https://en.wikipedia.org/wiki/Hamilton_%28musical%29"
@@ -5930,6 +6011,9 @@ sources:
   - id: "tonyawards"
     fields:
       - "awards"
+  - id: "playbill-weekly"
+    fields:
+      - "box_office"
 ---
 
 # Hamilton
@@ -6452,13 +6536,13 @@ No guest appearances recorded.
 
 | Field | Value |
 | --- | --- |
-| Reported weeks | 514 |
+| Reported weeks | 517 |
 | First report | 2015-07-19 |
-| Last report | 2026-11-29 |
-| Total gross | $1,236,160,865 |
-| Paid attendance | 5,440,120 |
-| Reported performances | 4,074 |
-| Average ticket | $227.23 |
+| Last report | 2026-12-20 |
+| Total gross | $1,246,548,926 |
+| Paid attendance | 5,472,180 |
+| Reported performances | 4,098 |
+| Average ticket | $227.80 |
 | Average capacity | 100.3% |
 | Best week | 2025-11-30 · $4,877,800 |
 
@@ -6554,3 +6638,4 @@ Hamilton narrates Alexander Hamilton's life in two acts, and details among other
 - `playbill-weekly+corgis-broadway-weekly+ibdb-grosses` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.
+- `playbill-weekly` — weekly Broadway box-office reports.

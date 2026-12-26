@@ -1462,6 +1462,24 @@ people:
     - role: "Advertising/Marketing"
       name: "SPOTCo, Inc."
       person_id: "ibdbp-spotcoinc"
+    - role: "Music, Lyrics, & Book"
+      name: "Anais Mitchell"
+      person_id: "4475"
+    - role: "Co-conceived by"
+      name: "Ben t Matchstick"
+      person_id: "9351"
+    - role: "Developed with & Directed by"
+      name: "Rachel Chavkin"
+      person_id: "90832"
+    - role: "Social Media"
+      name: "Marathon Digital"
+      person_id: "pbp-marathondigital"
+    - role: "Diversity Consultant"
+      name: "Toni R. Isreal"
+      person_id: "pbp-tonirisreal"
+    - role: "Diversity Consultant"
+      name: "REALEMN Productions"
+      person_id: "pbp-realemnproductions"
   orchestra:
     - instrument: "Piano/Accordian"
       performer: "Liam Robinson"
@@ -1660,16 +1678,16 @@ people:
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly+ibdb-grosses"
   first_week: "2019-03-24"
-  last_week: "2026-11-29"
-  weeks: 324
-  total_gross: 293865499
-  total_attendance: 2322262
-  total_performances: 2545
-  average_ticket: 126.54
+  last_week: "2026-12-20"
+  weeks: 327
+  total_gross: 296946244
+  total_attendance: 2343905
+  total_performances: 2569
+  average_ticket: 126.69
   average_capacity_pct: 98.4
   best_week: "2019-12-29"
   best_week_gross: 1693118
-  coverage_end: "2026-11-22"
+  coverage_end: "2026-12-20"
   weekly:
     - week: "2019-03-24"
       gross: 235393
@@ -3291,6 +3309,21 @@ box_office:
       attendance: 7251
       capacity_pct: 99.0
       performances: 8
+    - week: "2026-12-06"
+      gross: 962017
+      attendance: 7097
+      capacity_pct: 96.64
+      performances: 8
+    - week: "2026-12-13"
+      gross: 1002526
+      attendance: 7247
+      capacity_pct: 98.68
+      performances: 8
+    - week: "2026-12-20"
+      gross: 1116202
+      attendance: 7299
+      capacity_pct: 99.39
+      performances: 8
 wikipedia:
   title: "Hadestown"
   url: "https://en.wikipedia.org/wiki/Hadestown"
@@ -3976,6 +4009,9 @@ sources:
   - id: "tonyawards"
     fields:
       - "awards"
+  - id: "playbill-weekly"
+    fields:
+      - "box_office"
 ---
 
 # Hadestown
@@ -4320,13 +4356,13 @@ No guest appearances recorded.
 
 | Field | Value |
 | --- | --- |
-| Reported weeks | 324 |
+| Reported weeks | 327 |
 | First report | 2019-03-24 |
-| Last report | 2026-11-29 |
-| Total gross | $293,865,499 |
-| Paid attendance | 2,322,262 |
-| Reported performances | 2,545 |
-| Average ticket | $126.54 |
+| Last report | 2026-12-20 |
+| Total gross | $296,946,244 |
+| Paid attendance | 2,343,905 |
+| Reported performances | 2,569 |
+| Average ticket | $126.69 |
 | Average capacity | 98.4% |
 | Best week | 2019-12-29 · $1,693,118 |
 
@@ -4413,3 +4449,4 @@ Persephone is inspired by Orpheus's determination and pleads with Hades to let E
 - `playbill-weekly+corgis-broadway-weekly+ibdb-grosses` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.
+- `playbill-weekly` — weekly Broadway box-office reports.

@@ -1435,6 +1435,57 @@ people:
     - role: "US Production Props Supervisor"
       name: "Buist Bickley"
       person_id: "13458"
+    - role: "Based on an Original New Story by"
+      name: "Jack Thorne"
+      person_id: "50705"
+    - role: "Based on an Original New Story by"
+      name: "JK Rowling"
+      person_id: "49943"
+    - role: "Based on an Original New Story by"
+      name: "John Tiffany"
+      person_id: "58679"
+    - role: "Arrangements"
+      name: "Martin Lowe"
+      person_id: "75307"
+    - role: "Illusions & Magic"
+      name: "Jamie Harrison"
+      person_id: "52345"
+    - role: "Music Production"
+      name: "Imogen Heap"
+      person_id: "48181"
+    - role: "Music Editor"
+      name: "Phij Adams"
+      person_id: "89544"
+    - role: "International Scenic Supervisor"
+      name: "Brett J Banakis"
+      person_id: "12777"
+    - role: "US Associate Video Coordinator"
+      name: "Caite Hevner"
+      person_id: "13967"
+    - role: "US Video Assistant"
+      name: "Yana Biryükova"
+      person_id: "pbp-yanabiryukova"
+    - role: "Illusions & Magic Associate"
+      name: "Chris Fisher"
+      person_id: "17704"
+    - role: "US Illusions & Magic Associate"
+      name: "Skylar Fox"
+      person_id: "pbp-skylarfox"
+    - role: "UK General Management"
+      name: "Sonia Friedman Productions"
+      person_id: "100523"
+    - role: "US General Management"
+      name: "Bespoke Theatricals"
+      person_id: "10137"
+    - role: "Social Media & Content"
+      name: "Ai"
+      person_id: "pbp-ai"
+    - role: "US Illusions & Magic Assistant"
+      name: "Jesse Freedman"
+      person_id: "pbp-jessefreedman"
+    - role: "Social Media & Content"
+      name: "Industria"
+      person_id: "pbp-industria"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -1857,16 +1908,16 @@ people:
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly+ibdb-grosses"
   first_week: "2018-03-25"
-  last_week: "2026-11-29"
-  weeks: 366
-  total_gross: 556322664
-  total_attendance: 4345002
-  total_performances: 2843
-  average_ticket: 128.04
+  last_week: "2026-12-20"
+  weeks: 369
+  total_gross: 563167387
+  total_attendance: 4382323
+  total_performances: 2867
+  average_ticket: 128.51
   average_capacity_pct: 92.7
   best_week: "2025-12-28"
   best_week_gross: 3709875
-  coverage_end: "2026-11-22"
+  coverage_end: "2026-12-20"
   weekly:
     - week: "2018-03-25"
       gross: 1541957
@@ -3698,6 +3749,21 @@ box_office:
       attendance: 12664
       capacity_pct: 98.0
       performances: 8
+    - week: "2026-12-06"
+      gross: 2078602
+      attendance: 11899
+      capacity_pct: 91.7
+      performances: 8
+    - week: "2026-12-13"
+      gross: 2209484
+      attendance: 12735
+      capacity_pct: 98.14
+      performances: 8
+    - week: "2026-12-20"
+      gross: 2556637
+      attendance: 12687
+      capacity_pct: 97.77
+      performances: 8
 wikipedia:
   title: "Harry Potter and the Cursed Child"
   url: "https://en.wikipedia.org/wiki/Harry_Potter_and_the_Cursed_Child"
@@ -4312,6 +4378,9 @@ sources:
   - id: "tonyawards"
     fields:
       - "awards"
+  - id: "playbill-weekly"
+    fields:
+      - "box_office"
 ---
 
 # Harry Potter and the Cursed Child
@@ -4737,13 +4806,13 @@ No orchestra credits recorded.
 
 | Field | Value |
 | --- | --- |
-| Reported weeks | 366 |
+| Reported weeks | 369 |
 | First report | 2018-03-25 |
-| Last report | 2026-11-29 |
-| Total gross | $556,322,664 |
-| Paid attendance | 4,345,002 |
-| Reported performances | 2,843 |
-| Average ticket | $128.04 |
+| Last report | 2026-12-20 |
+| Total gross | $563,167,387 |
+| Paid attendance | 4,382,323 |
+| Reported performances | 2,867 |
+| Average ticket | $128.51 |
 | Average capacity | 92.7% |
 | Best week | 2025-12-28 · $3,709,875 |
 
@@ -4824,3 +4893,4 @@ Flags: `no-understudies`
 - `playbill-weekly+corgis-broadway-weekly+ibdb-grosses` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.
+- `playbill-weekly` — weekly Broadway box-office reports.

@@ -379,6 +379,10 @@ people:
       role: "Associate Makeup Designer"
       name: "Veli “Vee” Sadiku"
       person_id: "pbp-veliveesadiku"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Richard O'Brien"
+      person_id: "93015"
   producers:
     - role: "Producer"
       name: "Roundabout Theatre Company"
@@ -516,6 +520,57 @@ people:
     - role: "Press Representative"
       name: "Niamh McCarthy"
       person_id: "pbp-niamhmccarthy"
+    - role: "Music Coordinator"
+      name: "Michael Aarons"
+      person_id: "78404"
+    - role: "Music Coordinator"
+      name: "M² Music"
+      person_id: "pbp-m2music"
+    - role: "Music Copying"
+      name: "Anixter Rice Music Services"
+      person_id: "pbp-anixterricemusicservices"
+    - role: "Music Copying"
+      name: "Russ Anixter"
+      person_id: "pbp-russanixter"
+    - role: "Music Copying"
+      name: "Richard Rockage"
+      person_id: "pbp-richardrockage"
+    - role: "Music Copying"
+      name: "Danielle Gimbal"
+      person_id: "pbp-daniellegimbal"
+    - role: "Music Direction"
+      name: "Kris Kukul"
+      person_id: "64116"
+    - role: "Set Design"
+      name: "dots"
+      person_id: "pbp-dots"
+    - role: "Associate Music Coordinator"
+      name: "Anja Wood"
+      person_id: "5173"
+    - role: "Intimacy Coordinator"
+      name: "Ann James"
+      person_id: "pbp-annjames"
+    - role: "Social Media & Web Manager"
+      name: "Jenna Craig"
+      person_id: "pbp-jennacraig"
+    - role: "Additional Social Media Strategy and Content"
+      name: "Austin Spero"
+      person_id: "pbp-austinspero"
+    - role: "Production Videographers"
+      name: "Super Awesome Friends"
+      person_id: "pbp-superawesomefriends"
+    - role: "President/CEO, Roundabout Theatre Company, in memoriam"
+      name: "Todd Haimes"
+      person_id: "105230"
+    - role: "Chief Advancement Officer, Roundabout Theatre Company"
+      name: "Christopher Nave"
+      person_id: "pbp-christophernave"
+    - role: "Produced in association with"
+      name: "Trafalgar Entertainment"
+      person_id: "pbp-trafalgarentertainment"
+    - role: "Produced in association with"
+      name: "The+Dodgers"
+      person_id: "103739"
   orchestra:
     - instrument: "Keyboard"
       performer: "Jane Cardona"
@@ -554,16 +609,16 @@ people:
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2026-03-29"
-  last_week: "2026-11-22"
-  weeks: 35
-  total_gross: 30454304
-  total_attendance: 249882
-  total_performances: 243
-  average_ticket: 121.87
-  average_capacity_pct: 93.7
+  last_week: "2026-12-20"
+  weeks: 38
+  total_gross: 31897954
+  total_attendance: 265081
+  total_performances: 267
+  average_ticket: 120.33
+  average_capacity_pct: 91.4
   best_week: "2026-06-28"
   best_week_gross: 1215225
-  coverage_end: "2026-11-22"
+  coverage_end: "2026-12-20"
   weekly:
     - week: "2026-03-29"
       gross: 460121
@@ -739,6 +794,21 @@ box_office:
       gross: 541725
       attendance: 5399
       capacity_pct: 68.17
+      performances: 8
+    - week: "2026-12-06"
+      gross: 447351
+      attendance: 5067
+      capacity_pct: 63.98
+      performances: 8
+    - week: "2026-12-13"
+      gross: 472190
+      attendance: 4739
+      capacity_pct: 59.84
+      performances: 8
+    - week: "2026-12-20"
+      gross: 524109
+      attendance: 5393
+      capacity_pct: 68.09
       performances: 8
 wikipedia:
   title: null
@@ -999,6 +1069,7 @@ sources:
       - "discovery"
       - "venues"
       - "performances"
+      - "box_office"
   - id: "playbill"
     fields:
       - "credits"
@@ -1018,7 +1089,7 @@ sources:
 
 *Revival musical · opened 23 April 2026 at the Studio 54, New York*
 
-**Official website:** [rockyhorrorshowbroadway.com](https://rockyhorrorshowbroadway.com/) · [archived](https://web.archive.org/web/20260605180740/https://rockyhorrorshowbroadway.com/)
+**Official website:** [rockyhorrorshowbroadway.com](https://rockyhorrorshowbroadway.com/)
 
 ## Run
 
@@ -1200,14 +1271,14 @@ No guest appearances recorded.
 
 | Field | Value |
 | --- | --- |
-| Reported weeks | 35 |
+| Reported weeks | 38 |
 | First report | 2026-03-29 |
-| Last report | 2026-11-22 |
-| Total gross | $30,454,304 |
-| Paid attendance | 249,882 |
-| Reported performances | 243 |
-| Average ticket | $121.87 |
-| Average capacity | 93.7% |
+| Last report | 2026-12-20 |
+| Total gross | $31,897,954 |
+| Paid attendance | 265,081 |
+| Reported performances | 267 |
+| Average ticket | $120.33 |
+| Average capacity | 91.4% |
 | Best week | 2026-06-28 · $1,215,225 |
 
 The full weekly series is embedded in `box_office.weekly` in the front matter.
@@ -1261,3 +1332,4 @@ Flags: `no-wikipedia-match`, `discovered-from-box-office`
 - `official-site` — [Official website](https://rockyhorrorshowbroadway.com/) ([archived](https://web.archive.org/web/20260605180740/https://rockyhorrorshowbroadway.com/)).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.
+- `playbill-weekly` — weekly Broadway box-office reports.

@@ -336,22 +336,52 @@ people:
     - role: "Production Photographer"
       name: "Andy Henderson"
       person_id: "pbp-andyhenderson"
+    - role: "Production Management"
+      name: "Hudson Theatrical Associates"
+      person_id: "47629"
+    - role: "U.K. Intimacy Coordinator"
+      name: "Ingrid Mackinnon"
+      person_id: "pbp-ingridmackinnon"
+    - role: "U.S. Intimacy Coordinator"
+      name: "Ann James"
+      person_id: "pbp-annjames"
+    - role: "General Management"
+      name: "101 Productions, Ltd."
+      person_id: "pbp-101productionsltd"
+    - role: "Public Relations"
+      name: "DKC/O&amp;M"
+      person_id: "pbp-dkcoampm"
+    - role: "Public Relations"
+      name: "Rick Miramontez"
+      person_id: "93343"
+    - role: "Public Relations"
+      name: "Aaron Meier"
+      person_id: "491"
+    - role: "Public Relations"
+      name: "Briana Sanchez"
+      person_id: "pbp-brianasanchez"
+    - role: "Public Relations"
+      name: "Elda Kahssay"
+      person_id: "pbp-eldakahssay"
+    - role: "Public Relations for The Jamie Lloyd Company"
+      name: "Freya Cowdry"
+      person_id: "pbp-freyacowdry"
   orchestra: []
   replacements: []
   guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2026-11-01"
-  last_week: "2026-11-22"
-  weeks: 4
-  total_gross: 7124656
-  total_attendance: 37652
-  total_performances: 5
-  average_ticket: 189.22
-  average_capacity_pct: 100.2
+  last_week: "2026-12-20"
+  weeks: 7
+  total_gross: 13913779
+  total_attendance: 74562
+  total_performances: 30
+  average_ticket: 186.61
+  average_capacity_pct: 99.4
   best_week: "2026-11-15"
   best_week_gross: 2352287
-  coverage_end: "2026-11-22"
+  coverage_end: "2026-12-20"
   weekly:
     - week: "2026-11-01"
       gross: 358262
@@ -373,6 +403,21 @@ box_office:
       attendance: 12059
       capacity_pct: 100.29
       performances: 5
+    - week: "2026-12-06"
+      gross: 2191719
+      attendance: 11947
+      capacity_pct: 99.36
+      performances: 8
+    - week: "2026-12-13"
+      gross: 2249575
+      attendance: 11992
+      capacity_pct: 99.73
+      performances: 8
+    - week: "2026-12-20"
+      gross: 2347829
+      attendance: 12971
+      capacity_pct: 95.89
+      performances: 9
 wikipedia:
   title: null
   url: null
@@ -408,6 +453,7 @@ sources:
       - "discovery"
       - "venues"
       - "performances"
+      - "box_office"
   - id: "playbill"
     fields:
       - "credits"
@@ -428,7 +474,7 @@ sources:
 
 *Revival play · opened 19 November 2026 at the Winter Garden Theatre, New York*
 
-**Official website:** [muchadobroadway.com](https://muchadobroadway.com/) · [archived](https://web.archive.org/web/20260512230257/https://muchadobroadway.com/)
+**Official website:** [muchadobroadway.com](https://muchadobroadway.com/)
 
 ## Run
 
@@ -564,14 +610,14 @@ No orchestra credits recorded.
 
 | Field | Value |
 | --- | --- |
-| Reported weeks | 4 |
+| Reported weeks | 7 |
 | First report | 2026-11-01 |
-| Last report | 2026-11-22 |
-| Total gross | $7,124,656 |
-| Paid attendance | 37,652 |
-| Reported performances | 5 |
-| Average ticket | $189.22 |
-| Average capacity | 100.2% |
+| Last report | 2026-12-20 |
+| Total gross | $13,913,779 |
+| Paid attendance | 74,562 |
+| Reported performances | 30 |
+| Average ticket | $186.61 |
+| Average capacity | 99.4% |
 | Best week | 2026-11-15 · $2,352,287 |
 
 The full weekly series is embedded in `box_office.weekly` in the front matter.
@@ -608,3 +654,4 @@ Flags: `no-wikipedia-match`, `discovered-from-box-office`
 - `playbill` — [Playbill production page](https://playbill.com/production/much-ado-about-nothing-broadway-winter-garden-theatre-2026): production synopsis.
 - `official-site` — [Official website](https://muchadobroadway.com/) ([archived](https://web.archive.org/web/20260512230257/https://muchadobroadway.com/)).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `playbill-weekly` — weekly Broadway box-office reports.

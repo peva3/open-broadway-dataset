@@ -208,6 +208,10 @@ people:
       role: "Associate Sound Designer"
       name: "Jaechelle Johnson"
       person_id: "pbp-jaechellejohnson"
+    - department: "music"
+      role: "Composer"
+      name: "Harvey Schmidt"
+      person_id: "44594"
   producers:
     - role: "Producer"
       name: "Second Stage Theater"
@@ -303,6 +307,27 @@ people:
     - role: "Chief Marketing Officer, Second Stage Theater"
       name: "Laura DiLorenzo"
       person_id: "pbp-lauradilorenzo"
+    - role: "Music Coordinator"
+      name: "Kimberlee Wertz"
+      person_id: "63836"
+    - role: "Book and Lyrics"
+      name: "Tom Jones"
+      person_id: "105459"
+    - role: "Suggested by a play called “Les Romanesques” by"
+      name: "Edmund Rostand"
+      person_id: "pbp-edmundrostand"
+    - role: "Music Direction"
+      name: "Rick Hip Flores"
+      person_id: "93329"
+    - role: "Fights & Intimacy Direction"
+      name: "Unkledave's Fight House"
+      person_id: "106441"
+    - role: "General Manger, Second Stage Theater"
+      name: "Chris McGinnis"
+      person_id: "pbp-chrismcginnis"
+    - role: "Chief Development Officer, Second Stage Theater"
+      name: "Lindsey Forden"
+      person_id: "pbp-lindseyforden"
   orchestra:
     - instrument: "Piano/Celeste"
       performer: "Rick Hip Flores"
@@ -341,16 +366,16 @@ people:
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2026-10-25"
-  last_week: "2026-11-22"
-  weeks: 5
-  total_gross: 1736113
-  total_attendance: 19586
-  total_performances: 8
-  average_ticket: 88.64
-  average_capacity_pct: 96.6
+  last_week: "2026-12-20"
+  weeks: 8
+  total_gross: 2739225
+  total_attendance: 32263
+  total_performances: 32
+  average_ticket: 84.9
+  average_capacity_pct: 94.5
   best_week: "2026-11-08"
   best_week_gross: 416458
-  coverage_end: "2026-11-22"
+  coverage_end: "2026-12-20"
   weekly:
     - week: "2026-10-25"
       gross: 254609
@@ -376,6 +401,21 @@ box_office:
       gross: 375151
       attendance: 4430
       capacity_pct: 95.31
+      performances: 8
+    - week: "2026-12-06"
+      gross: 348476
+      attendance: 4177
+      capacity_pct: 89.87
+      performances: 8
+    - week: "2026-12-13"
+      gross: 337771
+      attendance: 4166
+      capacity_pct: 89.63
+      performances: 8
+    - week: "2026-12-20"
+      gross: 316865
+      attendance: 4334
+      capacity_pct: 93.24
       performances: 8
 wikipedia:
   title: null
@@ -412,6 +452,7 @@ sources:
       - "discovery"
       - "venues"
       - "performances"
+      - "box_office"
   - id: "playbill"
     fields:
       - "credits"
@@ -431,7 +472,7 @@ sources:
 
 *Original musical · opened 16 November 2026 at the Helen Hayes Theatre, New York*
 
-**Official website:** [2st.com](https://2st.com/shows/the-fantasticks) · [archived](https://web.archive.org/web/20260709152928/https://2st.com/shows/the-fantasticks)
+**Official website:** [2st.com](https://2st.com/shows/the-fantasticks)
 
 ## Run
 
@@ -579,14 +620,14 @@ No guest appearances recorded.
 
 | Field | Value |
 | --- | --- |
-| Reported weeks | 5 |
+| Reported weeks | 8 |
 | First report | 2026-10-25 |
-| Last report | 2026-11-22 |
-| Total gross | $1,736,113 |
-| Paid attendance | 19,586 |
-| Reported performances | 8 |
-| Average ticket | $88.64 |
-| Average capacity | 96.6% |
+| Last report | 2026-12-20 |
+| Total gross | $2,739,225 |
+| Paid attendance | 32,263 |
+| Reported performances | 32 |
+| Average ticket | $84.90 |
+| Average capacity | 94.5% |
 | Best week | 2026-11-08 · $416,458 |
 
 The full weekly series is embedded in `box_office.weekly` in the front matter.
@@ -620,3 +661,4 @@ Flags: `no-wikipedia-match`, `discovered-from-box-office`
 - `playbill-weekly` — weekly Broadway box-office reports; the run was discovered from these reports because it is missing from the seed dataset.
 - `official-site` — [Official website](https://2st.com/shows/the-fantasticks) ([archived](https://web.archive.org/web/20260709152928/https://2st.com/shows/the-fantasticks)).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `playbill-weekly` — weekly Broadway box-office reports.

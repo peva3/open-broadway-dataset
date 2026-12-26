@@ -368,6 +368,14 @@ people:
       role: "Assistant Scenic Designer"
       name: "Antonio DiBernardo"
       person_id: "pbp-antoniodibernardo"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Warren Leight"
+      person_id: "109523"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Isaac Oliver"
+      person_id: "pbp-isaacoliver"
   producers:
     - role: "Co-Producer"
       name: "Ted Chapin"
@@ -616,6 +624,54 @@ people:
     - role: "Associate Company Manager"
       name: "Katherine Bolyn"
       person_id: "pbp-katherinebolyn"
+    - role: "Reed 1"
+      name: "Markus Howell"
+      person_id: "pbp-markushowell"
+    - role: "Reed 2"
+      name: "Andrew Gould"
+      person_id: "pbp-andrewgould"
+    - role: "Reed 3"
+      name: "Veronica Leahy"
+      person_id: "pbp-veronicaleahy"
+    - role: "Music Coordinator"
+      name: "David Lai"
+      person_id: "21949"
+    - role: "Electronic Music Design"
+      name: "Billy Jay Stein"
+      person_id: "11545"
+    - role: "Electronic Music Design"
+      name: "Hiro Iida"
+      person_id: "pbp-hiroiida"
+    - role: "Electronic Music Design"
+      name: "Strange Cranium"
+      person_id: "pbp-strangecranium"
+    - role: "MainBrain/Ableton Programming"
+      name: "Christopher D. Petti"
+      person_id: "pbp-christopherdpetti"
+    - role: "Original Concept"
+      name: "Ted Chapin"
+      person_id: "ibdbp-tedchapin"
+    - role: "Original Concept"
+      name: "Jonathan Groff"
+      person_id: "59143"
+    - role: "Developed and Directed by"
+      name: "Alex Timbers"
+      person_id: "2555"
+    - role: "Music Supervision"
+      name: "Andrew Resnick"
+      person_id: "4784"
+    - role: "Drum Arrangements"
+      name: "Jared Schonig"
+      person_id: "53073"
+    - role: "Literary Manager"
+      name: "Sam Myers"
+      person_id: "pbp-sammyers"
+    - role: "President of Circle in the Square Theatre and Theatre School"
+      name: "Paul Libin"
+      person_id: "87782"
+    - role: "Chief Executive Officer & Theatre Operator, Circle in the Square Theatre and Theatre School"
+      name: "Susan Frankel"
+      person_id: "pbp-susanfrankel"
   orchestra:
     - instrument: "Keyboard"
       performer: "Andrew Resnick"
@@ -702,16 +758,16 @@ people:
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2025-04-06"
-  last_week: "2026-11-22"
-  weeks: 86
-  total_gross: 93718785
-  total_attendance: 470707
-  total_performances: 656
-  average_ticket: 199.1
-  average_capacity_pct: 100.0
+  last_week: "2026-12-20"
+  weeks: 89
+  total_gross: 95914605
+  total_attendance: 485935
+  total_performances: 680
+  average_ticket: 197.38
+  average_capacity_pct: 99.7
   best_week: "2026-03-29"
   best_week_gross: 2066446
-  coverage_end: "2026-11-22"
+  coverage_end: "2026-12-20"
   weekly:
     - week: "2025-04-06"
       gross: 901972
@@ -1142,6 +1198,21 @@ box_office:
       gross: 602428
       attendance: 4958
       capacity_pct: 89.82
+      performances: 8
+    - week: "2026-12-06"
+      gross: 733615
+      attendance: 4930
+      capacity_pct: 89.31
+      performances: 8
+    - week: "2026-12-13"
+      gross: 741279
+      attendance: 5070
+      capacity_pct: 91.85
+      performances: 8
+    - week: "2026-12-20"
+      gross: 720926
+      attendance: 5228
+      capacity_pct: 94.71
       performances: 8
 wikipedia:
   title: null
@@ -1597,6 +1668,7 @@ sources:
       - "discovery"
       - "venues"
       - "performances"
+      - "box_office"
   - id: "playbill"
     fields:
       - "credits"
@@ -1619,7 +1691,7 @@ sources:
 
 *Original musical · opened 23 April 2025 at the Circle in the Square Theatre, New York*
 
-**Official website:** [justintimebroadway.com](https://justintimebroadway.com/) · [archived](https://web.archive.org/web/20250322115444/https://justintimebroadway.com)
+**Official website:** [justintimebroadway.com](https://justintimebroadway.com/)
 
 ## Run
 
@@ -1808,14 +1880,14 @@ No guest appearances recorded.
 
 | Field | Value |
 | --- | --- |
-| Reported weeks | 86 |
+| Reported weeks | 89 |
 | First report | 2025-04-06 |
-| Last report | 2026-11-22 |
-| Total gross | $93,718,785 |
-| Paid attendance | 470,707 |
-| Reported performances | 656 |
-| Average ticket | $199.10 |
-| Average capacity | 100.0% |
+| Last report | 2026-12-20 |
+| Total gross | $95,914,605 |
+| Paid attendance | 485,935 |
+| Reported performances | 680 |
+| Average ticket | $197.38 |
+| Average capacity | 99.7% |
 | Best week | 2026-03-29 · $2,066,446 |
 
 The full weekly series is embedded in `box_office.weekly` in the front matter.
@@ -1883,3 +1955,4 @@ Flags: `no-wikipedia-match`, `discovered-from-box-office`
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.
+- `playbill-weekly` — weekly Broadway box-office reports.

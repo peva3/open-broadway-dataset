@@ -3415,6 +3415,54 @@ people:
     - role: "Personal Assistant to Mr. Billington"
       name: "Jon Kusner"
       person_id: "59040"
+    - role: "Based on the Play <i>Chicago</i> by"
+      name: "Maurine Dallas Watkins"
+      person_id: "77264"
+    - role: "Company Management Associate"
+      name: "Hilary Kieserman"
+      person_id: "46957"
+    - role: "Company Management Assistant"
+      name: "Ken Sperr"
+      person_id: "63234"
+    - role: "Produced in Association with"
+      name: "Kardana Productions"
+      person_id: "61744"
+    - role: "Produced in Association with"
+      name: "Hart Sharp Entertainment"
+      person_id: "pbp-hartsharpentertainment"
+    - role: "Produced in Association with"
+      name: "PACE Theatrical Group, Inc."
+      person_id: "pbp-pacetheatricalgroupinc"
+    - role: "Presented by Special Arrangement with"
+      name: "American Play Company"
+      person_id: "4299"
+    - role: "Based on the Presentation by"
+      name: "New York City Center Encores!"
+      person_id: "pbp-newyorkcitycenterencores"
+    - role: "Dance Supervisor"
+      name: "Gary Chryst"
+      person_id: "37682"
+    - role: "Costume Assistant"
+      name: "Donald Sanders"
+      person_id: "24366"
+    - role: "General Management Associate"
+      name: "Stephen Spadaro"
+      person_id: "101405"
+    - role: "Management Associate"
+      name: "Robert Pullen"
+      person_id: "94685"
+    - role: "Produced in Association with"
+      name: "Evamere Entertainment"
+      person_id: "pbp-evamereentertainment"
+    - role: "Produced in Association with"
+      name: "Clear Channel Entertainment"
+      person_id: "18943"
+    - role: "Presented in Association with"
+      name: "Broadway+Across+America"
+      person_id: "13039"
+    - role: "Production Staff"
+      name: "Actors' Equity Association"
+      person_id: "pbp-actorsequityassociation"
   orchestra:
     - instrument: "trombone"
       performer: "Bruce Bonuissuto"
@@ -4261,16 +4309,16 @@ people:
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly+ibdb-grosses"
   first_week: "1996-10-27"
-  last_week: "2026-11-29"
-  weeks: 1492
-  total_gross: 876748011
-  total_attendance: 11357172
-  total_performances: 11846
-  average_ticket: 77.2
+  last_week: "2026-12-20"
+  weeks: 1495
+  total_gross: 879707990
+  total_attendance: 11382400
+  total_performances: 11870
+  average_ticket: 77.29
   average_capacity_pct: 82.3
   best_week: "2026-05-03"
   best_week_gross: 1688129
-  coverage_end: "2026-11-22"
+  coverage_end: "2026-12-20"
   weekly:
     - week: "1996-10-27"
       gross: 281962
@@ -11732,6 +11780,21 @@ box_office:
       attendance: 8748
       capacity_pct: 101.0
       performances: 8
+    - week: "2026-12-06"
+      gross: 962145
+      attendance: 8257
+      capacity_pct: 95.57
+      performances: 8
+    - week: "2026-12-13"
+      gross: 938389
+      attendance: 8276
+      capacity_pct: 95.79
+      performances: 8
+    - week: "2026-12-20"
+      gross: 1059445
+      attendance: 8695
+      capacity_pct: 100.64
+      performances: 8
 wikipedia:
   title: "Chicago (musical)"
   url: "https://en.wikipedia.org/wiki/Chicago_%28musical%29"
@@ -12178,6 +12241,9 @@ sources:
   - id: "tonyawards"
     fields:
       - "awards"
+  - id: "playbill-weekly"
+    fields:
+      - "box_office"
 ---
 
 # Chicago
@@ -12203,7 +12269,7 @@ The ongoing 1996 revival of Chicago is the longest-running show currently on Bro
 | Performances | 11,832 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Ambassador Theatre, New York |
+| Broadway theatre | Richard Rodgers Theatre, New York, Shubert Theatre, New York, Ambassador Theatre, New York |
 | Status | open-ended |
 
 ## Pre-Broadway
@@ -12973,13 +13039,13 @@ No guest appearances recorded.
 
 | Field | Value |
 | --- | --- |
-| Reported weeks | 1492 |
+| Reported weeks | 1495 |
 | First report | 1996-10-27 |
-| Last report | 2026-11-29 |
-| Total gross | $876,748,011 |
-| Paid attendance | 11,357,172 |
-| Reported performances | 11,846 |
-| Average ticket | $77.20 |
+| Last report | 2026-12-20 |
+| Total gross | $879,707,990 |
+| Paid attendance | 11,382,400 |
+| Reported performances | 11,870 |
+| Average ticket | $77.29 |
 | Average capacity | 82.3% |
 | Best week | 2026-05-03 · $1,688,129 |
 
@@ -13050,3 +13116,4 @@ Velma returns to introduce the opening act, resentful of Roxie's manipulation of
 - `playbill-weekly+corgis-broadway-weekly+ibdb-grosses` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.
+- `playbill-weekly` — weekly Broadway box-office reports.

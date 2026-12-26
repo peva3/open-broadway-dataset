@@ -404,6 +404,21 @@ people:
     - role: "Advertising & Marketing"
       name: "AKA"
       person_id: "pbp-aka"
+    - role: "Music Coordinator"
+      name: "Kimberlee Wertz"
+      person_id: "63836"
+    - role: "Special Effects/Pyro Consultant"
+      name: "Markus Maurette"
+      person_id: "pbp-markusmaurette"
+    - role: "U.K. Production Management"
+      name: "Patrick Malony"
+      person_id: "pbp-patrickmalony"
+    - role: "U.S. Voice & Dialect"
+      name: "Kate Wilson"
+      person_id: "62142"
+    - role: "Public Relations"
+      name: "DKC/O&amp;M"
+      person_id: "pbp-dkcoampm"
   orchestra:
     - instrument: "Guitar Programmer/Technician"
       performer: "Alex Mak"
@@ -414,16 +429,16 @@ people:
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2026-11-15"
-  last_week: "2026-11-22"
-  weeks: 2
-  total_gross: 1738676
-  total_attendance: 11924
-  total_performances: null
-  average_ticket: 145.81
-  average_capacity_pct: 100.0
-  best_week: "2026-11-22"
-  best_week_gross: 993103
-  coverage_end: "2026-11-22"
+  last_week: "2026-12-20"
+  weeks: 5
+  total_gross: 4456623
+  total_attendance: 33341
+  total_performances: 23
+  average_ticket: 133.67
+  average_capacity_pct: 93.9
+  best_week: "2026-12-13"
+  best_week_gross: 1009190
+  coverage_end: "2026-12-20"
   weekly:
     - week: "2026-11-15"
       gross: 745573
@@ -435,6 +450,21 @@ box_office:
       attendance: 6979
       capacity_pct: 100.0
       performances: 0
+    - week: "2026-12-06"
+      gross: 900335
+      attendance: 7575
+      capacity_pct: 95.35
+      performances: 7
+    - week: "2026-12-13"
+      gross: 1009190
+      attendance: 7136
+      capacity_pct: 89.83
+      performances: 8
+    - week: "2026-12-20"
+      gross: 808422
+      attendance: 6706
+      capacity_pct: 84.42
+      performances: 8
 wikipedia:
   title: null
   url: null
@@ -470,6 +500,7 @@ sources:
       - "discovery"
       - "venues"
       - "performances"
+      - "box_office"
   - id: "playbill"
     fields:
       - "credits"
@@ -490,7 +521,7 @@ sources:
 
 *Original play · opened 01 December 2026 at the Music Box Theatre, New York*
 
-**Official website:** [interaliabroadway.com](https://interaliabroadway.com/) · [archived](https://web.archive.org/web/20260602053718/https://interaliabroadway.com/)
+**Official website:** [interaliabroadway.com](https://interaliabroadway.com/)
 
 ## Run
 
@@ -622,15 +653,15 @@ No guest appearances recorded.
 
 | Field | Value |
 | --- | --- |
-| Reported weeks | 2 |
+| Reported weeks | 5 |
 | First report | 2026-11-15 |
-| Last report | 2026-11-22 |
-| Total gross | $1,738,676 |
-| Paid attendance | 11,924 |
-| Reported performances | unknown |
-| Average ticket | $145.81 |
-| Average capacity | 100.0% |
-| Best week | 2026-11-22 · $993,103 |
+| Last report | 2026-12-20 |
+| Total gross | $4,456,623 |
+| Paid attendance | 33,341 |
+| Reported performances | 23 |
+| Average ticket | $133.67 |
+| Average capacity | 93.9% |
+| Best week | 2026-12-13 · $1,009,190 |
 
 The full weekly series is embedded in `box_office.weekly` in the front matter.
 
@@ -666,3 +697,4 @@ Flags: `no-wikipedia-match`, `discovered-from-box-office`
 - `playbill` — [Playbill production page](https://playbill.com/production/inter-alia-broadway-music-box-theatre-2026): production synopsis.
 - `official-site` — [Official website](https://interaliabroadway.com/) ([archived](https://web.archive.org/web/20260602053718/https://interaliabroadway.com/)).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `playbill-weekly` — weekly Broadway box-office reports.

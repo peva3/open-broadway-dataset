@@ -360,22 +360,67 @@ people:
     - role: "Advertising & Marketing"
       name: "RPM"
       person_id: "pbp-rpm"
+    - role: "Concept"
+      name: "Moisés Kaufman"
+      person_id: "81481"
+    - role: "Co-Author"
+      name: "Amanda Gronich"
+      person_id: "pbp-amandagronich"
+    - role: "Deviser"
+      name: "Scott Barrow"
+      person_id: "98933"
+    - role: "Deviser"
+      name: "Amy Marie Seidel"
+      person_id: "pbp-amymarieseidel"
+    - role: "Deviser"
+      name: "Frances Uku"
+      person_id: "pbp-francesuku"
+    - role: "Deviser"
+      name: "Grant James Varjas"
+      person_id: "pbp-grantjamesvarjas"
+    - role: "Production Management"
+      name: "Sightline Productions"
+      person_id: "pbp-sightlineproductions"
+    - role: "Production Management"
+      name: "Ryan Murphy"
+      person_id: "97550"
+    - role: "General Management"
+      name: "Evan Bernardin Productions"
+      person_id: "pbp-evanbernardinproductions"
+    - role: "General Management"
+      name: "Hillel Friedman"
+      person_id: "pbp-hillelfriedman"
+    - role: "Social Media"
+      name: "Marathon Digital"
+      person_id: "pbp-marathondigital"
+    - role: "Production Photography"
+      name: "Matthew Murphy"
+      person_id: "pbp-matthewmurphy"
+    - role: "Originating Theatre"
+      name: "Miami New Drama"
+      person_id: "pbp-miaminewdrama"
+    - role: "Originating Theatre"
+      name: "LaJolla Playhouse"
+      person_id: "64469"
+    - role: "Originating Theatre"
+      name: "New York Theatre Workshop"
+      person_id: "pbp-newyorktheatreworkshop"
   orchestra: []
   replacements: []
   guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2026-11-08"
-  last_week: "2026-11-22"
-  weeks: 3
-  total_gross: 2538382
-  total_attendance: 23214
-  total_performances: 16
-  average_ticket: 109.35
-  average_capacity_pct: 99.0
-  best_week: "2026-11-22"
-  best_week_gross: 1035187
-  coverage_end: "2026-11-22"
+  last_week: "2026-12-20"
+  weeks: 6
+  total_gross: 5646959
+  total_attendance: 47395
+  total_performances: 40
+  average_ticket: 119.15
+  average_capacity_pct: 98.9
+  best_week: "2026-12-06"
+  best_week_gross: 1044769
+  coverage_end: "2026-12-20"
   weekly:
     - week: "2026-11-08"
       gross: 669083
@@ -391,6 +436,21 @@ box_office:
       gross: 1035187
       attendance: 8054
       capacity_pct: 98.7
+      performances: 8
+    - week: "2026-12-06"
+      gross: 1044769
+      attendance: 8059
+      capacity_pct: 98.76
+      performances: 8
+    - week: "2026-12-13"
+      gross: 1044316
+      attendance: 8071
+      capacity_pct: 98.91
+      performances: 8
+    - week: "2026-12-20"
+      gross: 1019492
+      attendance: 8051
+      capacity_pct: 98.66
       performances: 8
 wikipedia:
   title: null
@@ -427,6 +487,7 @@ sources:
       - "discovery"
       - "venues"
       - "performances"
+      - "box_office"
   - id: "playbill"
     fields:
       - "credits"
@@ -447,7 +508,7 @@ sources:
 
 *Original play · opened 09 November 2026 at the Ethel Barrymore Theatre, New York*
 
-**Official website:** [herethereareblueberries.com](https://herethereareblueberries.com/) · [archived](https://web.archive.org/web/20260917025250/https://www.herethereareblueberries.com/)
+**Official website:** [herethereareblueberries.com](https://herethereareblueberries.com/)
 
 ## Run
 
@@ -571,15 +632,15 @@ No orchestra credits recorded.
 
 | Field | Value |
 | --- | --- |
-| Reported weeks | 3 |
+| Reported weeks | 6 |
 | First report | 2026-11-08 |
-| Last report | 2026-11-22 |
-| Total gross | $2,538,382 |
-| Paid attendance | 23,214 |
-| Reported performances | 16 |
-| Average ticket | $109.35 |
-| Average capacity | 99.0% |
-| Best week | 2026-11-22 · $1,035,187 |
+| Last report | 2026-12-20 |
+| Total gross | $5,646,959 |
+| Paid attendance | 47,395 |
+| Reported performances | 40 |
+| Average ticket | $119.15 |
+| Average capacity | 98.9% |
+| Best week | 2026-12-06 · $1,044,769 |
 
 The full weekly series is embedded in `box_office.weekly` in the front matter.
 
@@ -615,3 +676,4 @@ Flags: `no-wikipedia-match`, `discovered-from-box-office`
 - `playbill` — [Playbill production page](https://playbill.com/production/here-there-are-blueberries-broadway-ethel-barrymore-theatre-2026): production synopsis.
 - `official-site` — [Official website](https://herethereareblueberries.com/) ([archived](https://web.archive.org/web/20260917025250/https://www.herethereareblueberries.com/)).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `playbill-weekly` — weekly Broadway box-office reports.

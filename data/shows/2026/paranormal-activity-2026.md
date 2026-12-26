@@ -350,22 +350,61 @@ people:
     - role: "Advertising & Marketing"
       name: "SpotCo"
       person_id: "pbp-spotco"
+    - role: "Based on the \"Paranormal Activity\" Films, First Written and Directed by"
+      name: "Oren Peli"
+      person_id: "pbp-orenpeli"
+    - role: "Based on the \"Paranormal Activity\" Films, Brought to the Screen by"
+      name: "Blumhouse"
+      person_id: "pbp-blumhouse"
+    - role: "Based on the \"Paranormal Activity\" Films, Brought to the Screen by"
+      name: "Solana Films"
+      person_id: "pbp-solanafilms"
+    - role: "Illusion Design"
+      name: "Chris Fisher"
+      person_id: "17704"
+    - role: "Stage Combat"
+      name: "Lorenzo Pisoni"
+      person_id: "68570"
+    - role: "Intimacy Staged by"
+      name: "Chels Morgan"
+      person_id: "pbp-chelsmorgan"
+    - role: "Production Photography"
+      name: "Matthew Murphy"
+      person_id: "pbp-matthewmurphy"
+    - role: "Produced In Association With"
+      name: "Chicago Shakespeare Theater"
+      person_id: "pbp-chicagoshakespearetheater"
+    - role: "Produced In Association With"
+      name: "Center Theatre Group"
+      person_id: "pbp-centertheatregroup"
+    - role: "Produced In Association With"
+      name: "Shakespeare Theatre Company"
+      person_id: "99460"
+    - role: "Produced In Association With"
+      name: "American Conservatory Theatre"
+      person_id: "pbp-americanconservatorytheatre"
+    - role: "Produced In Association With"
+      name: "Leeds Playhouse"
+      person_id: "pbp-leedsplayhouse"
+    - role: "Produced By Arrangement With"
+      name: "Paramount Pictures Corporation"
+      person_id: "86722"
   orchestra: []
   replacements: []
   guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2026-08-16"
-  last_week: "2026-11-22"
-  weeks: 15
-  total_gross: 13034582
-  total_attendance: 134590
-  total_performances: 104
-  average_ticket: 96.85
-  average_capacity_pct: 98.3
+  last_week: "2026-12-20"
+  weeks: 18
+  total_gross: 15462473
+  total_attendance: 162105
+  total_performances: 128
+  average_ticket: 95.39
+  average_capacity_pct: 98.1
   best_week: "2026-11-01"
   best_week_gross: 1094503
-  coverage_end: "2026-11-22"
+  coverage_end: "2026-12-20"
   weekly:
     - week: "2026-08-16"
       gross: 422256
@@ -442,6 +481,21 @@ box_office:
       attendance: 8994
       capacity_pct: 95.19
       performances: 8
+    - week: "2026-12-06"
+      gross: 768858
+      attendance: 9002
+      capacity_pct: 95.28
+      performances: 8
+    - week: "2026-12-13"
+      gross: 815431
+      attendance: 9217
+      capacity_pct: 97.56
+      performances: 8
+    - week: "2026-12-20"
+      gross: 843602
+      attendance: 9296
+      capacity_pct: 98.39
+      performances: 8
 wikipedia:
   title: null
   url: null
@@ -477,6 +531,7 @@ sources:
       - "discovery"
       - "venues"
       - "performances"
+      - "box_office"
   - id: "playbill"
     fields:
       - "credits"
@@ -497,7 +552,7 @@ sources:
 
 *Original play · opened 25 August 2026 at the August Wilson Theatre, New York*
 
-**Official website:** [paranormalbroadway.com](https://paranormalbroadway.com/) · [archived](https://web.archive.org/web/20260617195748/https://paranormalbroadway.com/)
+**Official website:** [paranormalbroadway.com](https://paranormalbroadway.com/)
 
 ## Run
 
@@ -623,14 +678,14 @@ No orchestra credits recorded.
 
 | Field | Value |
 | --- | --- |
-| Reported weeks | 15 |
+| Reported weeks | 18 |
 | First report | 2026-08-16 |
-| Last report | 2026-11-22 |
-| Total gross | $13,034,582 |
-| Paid attendance | 134,590 |
-| Reported performances | 104 |
-| Average ticket | $96.85 |
-| Average capacity | 98.3% |
+| Last report | 2026-12-20 |
+| Total gross | $15,462,473 |
+| Paid attendance | 162,105 |
+| Reported performances | 128 |
+| Average ticket | $95.39 |
+| Average capacity | 98.1% |
 | Best week | 2026-11-01 · $1,094,503 |
 
 The full weekly series is embedded in `box_office.weekly` in the front matter.
@@ -667,3 +722,4 @@ Flags: `no-wikipedia-match`, `discovered-from-box-office`
 - `playbill` — [Playbill production page](https://playbill.com/production/paranormal-activity-broadway-august-wilson-theatre-2026): production synopsis.
 - `official-site` — [Official website](https://paranormalbroadway.com/) ([archived](https://web.archive.org/web/20260617195748/https://paranormalbroadway.com/)).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `playbill-weekly` — weekly Broadway box-office reports.

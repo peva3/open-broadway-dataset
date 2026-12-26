@@ -396,6 +396,10 @@ people:
       role: "Associate Sound Designer"
       name: "John Daniel McKenna"
       person_id: "pbp-johndanielmckenna"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Cinco Paul"
+      person_id: "pbp-cincopaul"
   producers:
     - role: "Co-Producer"
       name: "Cinco Paul"
@@ -572,6 +576,57 @@ people:
     - role: "Influencer Marketing"
       name: "Our Time Influence"
       person_id: "pbp-ourtimeinfluence"
+    - role: "Music Coordinator"
+      name: "Michael Aarons"
+      person_id: "78404"
+    - role: "Music Coordinator"
+      name: "Anja Wood"
+      person_id: "5173"
+    - role: "Music Coordinator"
+      name: "M² Music"
+      person_id: "pbp-m2music"
+    - role: "Music Copying"
+      name: "Anixter Rice Music Services"
+      person_id: "pbp-anixterricemusicservices"
+    - role: "Music Copying"
+      name: "Russ Anixter"
+      person_id: "pbp-russanixter"
+    - role: "Music Copying"
+      name: "Richard Rockage"
+      person_id: "pbp-richardrockage"
+    - role: "Music Copying"
+      name: "Danielle Gimbal"
+      person_id: "pbp-daniellegimbal"
+    - role: "Based on the Apple TV+ series “Schmigadoon!” co-created by"
+      name: "Cinco Paul"
+      person_id: "pbp-cincopaul"
+    - role: "Based on the Apple TV+ series “Schmigadoon!” co-created by"
+      name: "Ken Daurio"
+      person_id: "pbp-kendaurio"
+    - role: "Music Supervision & Arrangements"
+      name: "David Chase"
+      person_id: "21615"
+    - role: "Music Direction"
+      name: "Steven Malone"
+      person_id: "101684"
+    - role: "Production Management"
+      name: "Juniper Street Productions"
+      person_id: "61541"
+    - role: "General Management"
+      name: "David Turner"
+      person_id: "22366"
+    - role: "General Management"
+      name: "Brittany Weber"
+      person_id: "pbp-brittanyweber"
+    - role: "Production Photography"
+      name: "MurphyMade"
+      person_id: "pbp-murphymade"
+    - role: "Production Photography"
+      name: "Matthew Murphy"
+      person_id: "pbp-matthewmurphy"
+    - role: "Production Photography"
+      name: "Evan Zimmerman"
+      person_id: "pbp-evanzimmerman"
   orchestra:
     - instrument: "Keyboard"
       performer: "Steven Malone"
@@ -650,16 +705,16 @@ people:
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2026-04-05"
-  last_week: "2026-11-22"
-  weeks: 34
-  total_gross: 31189168
-  total_attendance: 280327
-  total_performances: 248
-  average_ticket: 111.26
-  average_capacity_pct: 91.9
+  last_week: "2026-12-20"
+  weeks: 37
+  total_gross: 34143074
+  total_attendance: 305005
+  total_performances: 272
+  average_ticket: 111.94
+  average_capacity_pct: 91.7
   best_week: "2026-07-26"
   best_week_gross: 1205104
-  coverage_end: "2026-11-22"
+  coverage_end: "2026-12-20"
   weekly:
     - week: "2026-04-05"
       gross: 169190
@@ -830,6 +885,21 @@ box_office:
       gross: 846730
       attendance: 7883
       capacity_pct: 85.17
+      performances: 8
+    - week: "2026-12-06"
+      gross: 980900
+      attendance: 7827
+      capacity_pct: 84.56
+      performances: 8
+    - week: "2026-12-13"
+      gross: 1017481
+      attendance: 8516
+      capacity_pct: 92.01
+      performances: 8
+    - week: "2026-12-20"
+      gross: 955525
+      attendance: 8335
+      capacity_pct: 90.05
       performances: 8
 wikipedia:
   title: null
@@ -1360,6 +1430,7 @@ sources:
       - "discovery"
       - "venues"
       - "performances"
+      - "box_office"
   - id: "playbill"
     fields:
       - "credits"
@@ -1382,7 +1453,7 @@ sources:
 
 *Original musical · opened 20 April 2026 at the Nederlander Theatre, New York*
 
-**Official website:** [schmigadoonbroadway.com](https://schmigadoonbroadway.com/) · [archived](https://web.archive.org/web/20260608073559/https://schmigadoonbroadway.com/)
+**Official website:** [schmigadoonbroadway.com](https://schmigadoonbroadway.com/)
 
 ## Run
 
@@ -1570,14 +1641,14 @@ No guest appearances recorded.
 
 | Field | Value |
 | --- | --- |
-| Reported weeks | 34 |
+| Reported weeks | 37 |
 | First report | 2026-04-05 |
-| Last report | 2026-11-22 |
-| Total gross | $31,189,168 |
-| Paid attendance | 280,327 |
-| Reported performances | 248 |
-| Average ticket | $111.26 |
-| Average capacity | 91.9% |
+| Last report | 2026-12-20 |
+| Total gross | $34,143,074 |
+| Paid attendance | 305,005 |
+| Reported performances | 272 |
+| Average ticket | $111.94 |
+| Average capacity | 91.7% |
 | Best week | 2026-07-26 · $1,205,104 |
 
 The full weekly series is embedded in `box_office.weekly` in the front matter.
@@ -1650,3 +1721,4 @@ Flags: `no-wikipedia-match`, `discovered-from-box-office`
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.
+- `playbill-weekly` — weekly Broadway box-office reports.

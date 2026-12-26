@@ -464,22 +464,40 @@ people:
     - role: "Chief Marketing Officer"
       name: "Robert Jones"
       person_id: "94315"
+    - role: "Original Music"
+      name: "Gabriel Mann"
+      person_id: "pbp-gabrielmann"
+    - role: "Production Management"
+      name: "Paul Smithyman"
+      person_id: "87999"
+    - role: "Production Management"
+      name: "Kevin Orzechowski"
+      person_id: "pbp-kevinorzechowski"
+    - role: "General Management"
+      name: "ShowTown Theatricals"
+      person_id: "pbp-showtowntheatricals"
+    - role: "Public Relations"
+      name: "DKC/O&amp;M"
+      person_id: "pbp-dkcoampm"
+    - role: "Social Media Manager"
+      name: "Martín Acuña"
+      person_id: "pbp-martinacuna"
   orchestra: []
   replacements: []
   guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2026-10-11"
-  last_week: "2026-11-22"
-  weeks: 7
-  total_gross: 8821909
-  total_attendance: 55150
-  total_performances: 29
-  average_ticket: 159.96
+  last_week: "2026-12-20"
+  weeks: 10
+  total_gross: 13438087
+  total_attendance: 81622
+  total_performances: 53
+  average_ticket: 164.64
   average_capacity_pct: 100.0
-  best_week: "2026-11-22"
-  best_week_gross: 1466939
-  coverage_end: "2026-11-22"
+  best_week: "2026-12-20"
+  best_week_gross: 1572838
+  coverage_end: "2026-12-20"
   weekly:
     - week: "2026-10-11"
       gross: 555367
@@ -513,6 +531,21 @@ box_office:
       performances: 8
     - week: "2026-11-22"
       gross: 1466939
+      attendance: 8824
+      capacity_pct: 100.0
+      performances: 8
+    - week: "2026-12-06"
+      gross: 1514972
+      attendance: 8824
+      capacity_pct: 100.0
+      performances: 8
+    - week: "2026-12-13"
+      gross: 1528368
+      attendance: 8824
+      capacity_pct: 100.0
+      performances: 8
+    - week: "2026-12-20"
+      gross: 1572838
       attendance: 8824
       capacity_pct: 100.0
       performances: 8
@@ -551,6 +584,7 @@ sources:
       - "discovery"
       - "venues"
       - "performances"
+      - "box_office"
   - id: "playbill"
     fields:
       - "credits"
@@ -571,7 +605,7 @@ sources:
 
 *Revival play · opened 29 October 2026 at the Vivian Beaumont Theater, New York*
 
-**Official website:** [lct.org](https://lct.org/) · [archived](https://web.archive.org/web/20250123034648/https://www.lct.org/)
+**Official website:** [lct.org](https://lct.org/)
 
 ## Run
 
@@ -726,15 +760,15 @@ No orchestra credits recorded.
 
 | Field | Value |
 | --- | --- |
-| Reported weeks | 7 |
+| Reported weeks | 10 |
 | First report | 2026-10-11 |
-| Last report | 2026-11-22 |
-| Total gross | $8,821,909 |
-| Paid attendance | 55,150 |
-| Reported performances | 29 |
-| Average ticket | $159.96 |
+| Last report | 2026-12-20 |
+| Total gross | $13,438,087 |
+| Paid attendance | 81,622 |
+| Reported performances | 53 |
+| Average ticket | $164.64 |
 | Average capacity | 100.0% |
-| Best week | 2026-11-22 · $1,466,939 |
+| Best week | 2026-12-20 · $1,572,838 |
 
 The full weekly series is embedded in `box_office.weekly` in the front matter.
 
@@ -770,3 +804,4 @@ Flags: `no-wikipedia-match`, `discovered-from-box-office`
 - `playbill` — [Playbill production page](https://playbill.com/production/a-few-good-men-broadway-vivian-beaumont-theater-2026): production synopsis.
 - `official-site` — [Official website](https://lct.org/) ([archived](https://web.archive.org/web/20250123034648/https://www.lct.org/)).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `playbill-weekly` — weekly Broadway box-office reports.

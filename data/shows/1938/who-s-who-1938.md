@@ -399,6 +399,10 @@ people:
       role: "Costume Designer"
       name: "Billy Livingston"
       person_id: "11564"
+    - department: "music"
+      role: "Lyricist"
+      name: "June Carroll"
+      person_id: "61393"
   producers:
     - role: "producer"
       name: "Elsa Maxwell"

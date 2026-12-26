@@ -291,6 +291,10 @@ people:
       role: "Associate Hair & Makeup Designer"
       name: "Blythe Irish"
       person_id: "pbp-blytheirish"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Hue Park"
+      person_id: "pbp-huepark"
   producers:
     - role: "Executive Producer"
       name: "Allan Williams"
@@ -506,6 +510,57 @@ people:
     - role: "Press Representative"
       name: "Ashlyn Fitch"
       person_id: "pbp-ashlynfitch"
+    - role: "Music Coordinator"
+      name: "Kimberlee Wertz"
+      person_id: "63836"
+    - role: "Music Copying"
+      name: "Emily Grishman Music Preparation"
+      person_id: "30709"
+    - role: "Music Copying"
+      name: "Alden Terry"
+      person_id: "pbp-aldenterry"
+    - role: "Scenic and Additional Video Design"
+      name: "Dane Laffrey"
+      person_id: "20838"
+    - role: "Prop Supervisor"
+      name: "More Good Productions"
+      person_id: "pbp-moregoodproductions"
+    - role: "Prop Supervisor"
+      name: "Ray Wetmore"
+      person_id: "pbp-raywetmore"
+    - role: "Prop Supervisor"
+      name: "JR Goodman"
+      person_id: "pbp-jrgoodman"
+    - role: "Movement Consultant"
+      name: "Moni Yakim"
+      person_id: "81641"
+    - role: "General Management"
+      name: "Foresight Theatrical"
+      person_id: "34423"
+    - role: "General Management"
+      name: "Allan Williams"
+      person_id: "3730"
+    - role: "General Management"
+      name: "Andrew Joy"
+      person_id: "pbp-andrewjoy"
+    - role: "Digital Content & Community"
+      name: "Super Awesome Friends"
+      person_id: "pbp-superawesomefriends"
+    - role: "Production Photography"
+      name: "Matthew Murphy"
+      person_id: "pbp-matthewmurphy"
+    - role: "American Premiere"
+      name: "Alliance Theatre"
+      person_id: "pbp-alliancetheatre"
+    - role: "General Management"
+      name: "Nick Ginsberg"
+      person_id: "pbp-nickginsberg"
+    - role: "Social Media"
+      name: "And That's Strategy"
+      person_id: "pbp-andthatsstrategy"
+    - role: "Social Media"
+      name: "Katharine Quinn"
+      person_id: "pbp-katharinequinn"
   orchestra:
     - instrument: "Woodwinds"
       performer: "Rick Heckman"
@@ -572,16 +627,16 @@ people:
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2024-10-20"
-  last_week: "2026-11-22"
-  weeks: 110
-  total_gross: 104211204
-  total_attendance: 796424
-  total_performances: 847
-  average_ticket: 130.85
-  average_capacity_pct: 93.4
+  last_week: "2026-12-20"
+  weeks: 113
+  total_gross: 106409454
+  total_attendance: 815109
+  total_performances: 871
+  average_ticket: 130.55
+  average_capacity_pct: 93.0
   best_week: "2025-08-31"
   best_week_gross: 1567740
-  coverage_end: "2026-11-22"
+  coverage_end: "2026-12-20"
   weekly:
     - week: "2024-10-20"
       gross: 241825
@@ -1132,6 +1187,21 @@ box_office:
       gross: 664677
       attendance: 6234
       capacity_pct: 80.09
+      performances: 8
+    - week: "2026-12-06"
+      gross: 725878
+      attendance: 6156
+      capacity_pct: 79.09
+      performances: 8
+    - week: "2026-12-13"
+      gross: 726000
+      attendance: 6095
+      capacity_pct: 78.3
+      performances: 8
+    - week: "2026-12-20"
+      gross: 746372
+      attendance: 6434
+      capacity_pct: 82.66
       performances: 8
 wikipedia:
   title: null
@@ -1796,6 +1866,7 @@ sources:
       - "discovery"
       - "venues"
       - "performances"
+      - "box_office"
   - id: "playbill"
     fields:
       - "credits"
@@ -1986,14 +2057,14 @@ No guest appearances recorded.
 
 | Field | Value |
 | --- | --- |
-| Reported weeks | 110 |
+| Reported weeks | 113 |
 | First report | 2024-10-20 |
-| Last report | 2026-11-22 |
-| Total gross | $104,211,204 |
-| Paid attendance | 796,424 |
-| Reported performances | 847 |
-| Average ticket | $130.85 |
-| Average capacity | 93.4% |
+| Last report | 2026-12-20 |
+| Total gross | $106,409,454 |
+| Paid attendance | 815,109 |
+| Reported performances | 871 |
+| Average ticket | $130.55 |
+| Average capacity | 93.0% |
 | Best week | 2025-08-31 · $1,567,740 |
 
 The full weekly series is embedded in `box_office.weekly` in the front matter.
@@ -2077,3 +2148,4 @@ Flags: `no-wikipedia-match`, `discovered-from-box-office`
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.
+- `playbill-weekly` — weekly Broadway box-office reports.

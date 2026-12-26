@@ -635,6 +635,10 @@ people:
       role: "Assistant Sound Designer"
       name: "Matt Peploe"
       person_id: "pbp-mattpeploe"
+    - department: "writing"
+      role: "Book Writer"
+      name: "David West Read"
+      person_id: "22414"
   producers:
     - role: "Producer"
       name: "Max Martin"
@@ -829,6 +833,30 @@ people:
     - role: "Press Representative"
       name: "Amanda Marie Miller"
       person_id: "pbp-amandamariemiller"
+    - role: "Music Coordinator"
+      name: "Michael Aarons"
+      person_id: "78404"
+    - role: "Music Coordinator"
+      name: "M² Music"
+      person_id: "pbp-m2music"
+    - role: "Music Technology & Ableton System Design"
+      name: "Phij Adams"
+      person_id: "89544"
+    - role: "US Music Technology"
+      name: "Randy Cohen"
+      person_id: "91355"
+    - role: "US Music Technology"
+      name: "Randy Cohen Keyboards"
+      person_id: "pbp-randycohenkeyboards"
+    - role: "Music & Lyrics"
+      name: "Max Martin"
+      person_id: "pbp-maxmartin"
+    - role: "Musical Supervision"
+      name: "Bill Sherman"
+      person_id: "11274"
+    - role: "Production Management"
+      name: "Juniper Street Productions"
+      person_id: "61541"
   orchestra:
     - instrument: "Keyboard"
       performer: "Dominic Fallacaro"
@@ -1047,16 +1075,16 @@ people:
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2022-10-30"
-  last_week: "2026-11-22"
-  weeks: 213
-  total_gross: 202367561
-  total_attendance: 1618295
-  total_performances: 1675
-  average_ticket: 125.05
+  last_week: "2026-12-20"
+  weeks: 216
+  total_gross: 205869115
+  total_attendance: 1642427
+  total_performances: 1699
+  average_ticket: 125.34
   average_capacity_pct: 93.1
   best_week: "2023-12-31"
   best_week_gross: 1784051
-  coverage_end: "2026-11-22"
+  coverage_end: "2026-12-20"
   weekly:
     - week: "2022-10-30"
       gross: 316211
@@ -2123,6 +2151,21 @@ box_office:
       attendance: 7781
       capacity_pct: 94.8
       performances: 8
+    - week: "2026-12-06"
+      gross: 1079518
+      attendance: 7877
+      capacity_pct: 95.97
+      performances: 8
+    - week: "2026-12-13"
+      gross: 1124206
+      attendance: 8081
+      capacity_pct: 98.45
+      performances: 8
+    - week: "2026-12-20"
+      gross: 1297830
+      attendance: 8174
+      capacity_pct: 99.59
+      performances: 8
 wikipedia:
   title: null
   url: null
@@ -2500,6 +2543,7 @@ sources:
       - "discovery"
       - "venues"
       - "performances"
+      - "box_office"
   - id: "playbill"
     fields:
       - "credits"
@@ -2776,13 +2820,13 @@ No guest appearances recorded.
 
 | Field | Value |
 | --- | --- |
-| Reported weeks | 213 |
+| Reported weeks | 216 |
 | First report | 2022-10-30 |
-| Last report | 2026-11-22 |
-| Total gross | $202,367,561 |
-| Paid attendance | 1,618,295 |
-| Reported performances | 1,675 |
-| Average ticket | $125.05 |
+| Last report | 2026-12-20 |
+| Total gross | $205,869,115 |
+| Paid attendance | 1,642,427 |
+| Reported performances | 1,699 |
+| Average ticket | $125.34 |
 | Average capacity | 93.1% |
 | Best week | 2023-12-31 · $1,784,051 |
 
@@ -2847,3 +2891,4 @@ Flags: `no-wikipedia-match`, `discovered-from-box-office`
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.
+- `playbill-weekly` — weekly Broadway box-office reports.

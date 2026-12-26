@@ -391,6 +391,14 @@ people:
       role: "Associate Hair & Makeup Designer"
       name: "Lily Volle"
       person_id: "pbp-lilyvolle"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Angelica Chéri"
+      person_id: "pbp-angelicacheri"
+    - department: "music"
+      role: "Composer"
+      name: "Ross Baum"
+      person_id: "pbp-rossbaum"
   producers:
     - role: "Producer"
       name: "P3 Productions"
@@ -651,6 +659,48 @@ people:
     - role: "Influencer Marketing"
       name: "Relay Influence"
       person_id: "pbp-relayinfluence"
+    - role: "Music Coordinator"
+      name: "Michael Aarons"
+      person_id: "78404"
+    - role: "Music Coordinator"
+      name: "M² Music"
+      person_id: "pbp-m2music"
+    - role: "Electronic Music Design"
+      name: "Scott Wasserman"
+      person_id: "pbp-scottwasserman"
+    - role: "Music Copying"
+      name: "J&amp;J Music Preparation"
+      person_id: "pbp-jampjmusicpreparation"
+    - role: "Music Copying"
+      name: "Josephine Bearden"
+      person_id: "pbp-josephinebearden"
+    - role: "Music Copying"
+      name: "Jacob Fjeldheim"
+      person_id: "pbp-jacobfjeldheim"
+    - role: "Music Copying"
+      name: "Megan Sperger"
+      person_id: "pbp-megansperger"
+    - role: "Arrangements"
+      name: "Ross Baum"
+      person_id: "pbp-rossbaum"
+    - role: "Arrangements"
+      name: "Austin Cook"
+      person_id: "pbp-austincook"
+    - role: "Associate Music Coordinator"
+      name: "Anja Wood"
+      person_id: "5173"
+    - role: "Social Media"
+      name: "Marathon Digital"
+      person_id: "pbp-marathondigital"
+    - role: "Production Photography"
+      name: "Julieta Cervantes"
+      person_id: "pbp-julietacervantes"
+    - role: "Produced in association with"
+      name: "Signature Theatre"
+      person_id: "100221"
+    - role: "Produced in association with"
+      name: "Paper Mill Playhouse"
+      person_id: "86719"
   orchestra:
     - instrument: "Keyboard"
       performer: "Paul Byssainthe Jr."
@@ -713,16 +763,16 @@ people:
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2026-10-18"
-  last_week: "2026-11-22"
-  weeks: 6
-  total_gross: 3473328
-  total_attendance: 42431
-  total_performances: 17
-  average_ticket: 81.86
-  average_capacity_pct: 90.5
-  best_week: "2026-11-15"
-  best_week_gross: 711031
-  coverage_end: "2026-11-22"
+  last_week: "2026-12-20"
+  weeks: 9
+  total_gross: 5525550
+  total_attendance: 63665
+  total_performances: 41
+  average_ticket: 86.79
+  average_capacity_pct: 88.4
+  best_week: "2026-12-20"
+  best_week_gross: 748302
+  coverage_end: "2026-12-20"
   weekly:
     - week: "2026-10-18"
       gross: 451014
@@ -753,6 +803,21 @@ box_office:
       gross: 661143
       attendance: 7185
       capacity_pct: 85.62
+      performances: 8
+    - week: "2026-12-06"
+      gross: 617194
+      attendance: 6572
+      capacity_pct: 78.31
+      performances: 8
+    - week: "2026-12-13"
+      gross: 686726
+      attendance: 7054
+      capacity_pct: 84.06
+      performances: 8
+    - week: "2026-12-20"
+      gross: 748302
+      attendance: 7608
+      capacity_pct: 90.66
       performances: 8
 wikipedia:
   title: null
@@ -788,6 +853,7 @@ sources:
       - "discovery"
       - "venues"
       - "performances"
+      - "box_office"
   - id: "playbill"
     fields:
       - "credits"
@@ -808,7 +874,7 @@ sources:
 
 *Revival musical · opened 08 November 2026 at the James Earl Jones Theatre, New York*
 
-**Official website:** [wantedmusical.com](https://wantedmusical.com/) · [archived](https://web.archive.org/web/20260521082139/https://wantedmusical.com/)
+**Official website:** [wantedmusical.com](https://wantedmusical.com/)
 
 ## Run
 
@@ -991,15 +1057,15 @@ No guest appearances recorded.
 
 | Field | Value |
 | --- | --- |
-| Reported weeks | 6 |
+| Reported weeks | 9 |
 | First report | 2026-10-18 |
-| Last report | 2026-11-22 |
-| Total gross | $3,473,328 |
-| Paid attendance | 42,431 |
-| Reported performances | 17 |
-| Average ticket | $81.86 |
-| Average capacity | 90.5% |
-| Best week | 2026-11-15 · $711,031 |
+| Last report | 2026-12-20 |
+| Total gross | $5,525,550 |
+| Paid attendance | 63,665 |
+| Reported performances | 41 |
+| Average ticket | $86.79 |
+| Average capacity | 88.4% |
+| Best week | 2026-12-20 · $748,302 |
 
 The full weekly series is embedded in `box_office.weekly` in the front matter.
 
@@ -1034,3 +1100,4 @@ Flags: `no-wikipedia-match`, `discovered-from-box-office`
 - `playbill` — [Playbill production page](https://playbill.com/production/wanted-broadway-james-earl-jones-theatre-2026): production synopsis.
 - `official-site` — [Official website](https://wantedmusical.com/) ([archived](https://web.archive.org/web/20260521082139/https://wantedmusical.com/)).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `playbill-weekly` — weekly Broadway box-office reports.

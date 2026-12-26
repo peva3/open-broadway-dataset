@@ -1758,6 +1758,93 @@ people:
     - role: "Press Representative"
       name: "Disney on Broadway Publicity"
       person_id: "ibdbp-disneyonbroadwaypublicity"
+    - role: "Electronic Music Programming"
+      name: "Jeff Marder"
+      person_id: "54201"
+    - role: "Music Coordinator"
+      name: "Michael Aarons"
+      person_id: "78404"
+    - role: "Additional Lyrics"
+      name: "Chad Beguelin"
+      person_id: "15762"
+    - role: "Based on the Disney film written by"
+      name: "Ron Clements"
+      person_id: "pbp-ronclements"
+    - role: "Based on the Disney film written by"
+      name: "John Musker"
+      person_id: "pbp-johnmusker"
+    - role: "Based on the Disney film written by"
+      name: "Ted Elliott"
+      person_id: "pbp-tedelliott"
+    - role: "Based on the Disney film written by"
+      name: "Terry Rossio"
+      person_id: "pbp-terryrossio"
+    - role: "Illusion Design"
+      name: "Jim Steinmeyer"
+      person_id: "55566"
+    - role: "Special Effects Design"
+      name: "Jeremy Chernick"
+      person_id: "54717"
+    - role: "UK Scenic Assistant"
+      name: "Justin Nardella"
+      person_id: "pbp-justinnardella"
+    - role: "UK Scenic Assistant"
+      name: "Charles Quiggin"
+      person_id: "pbp-charlesquiggin"
+    - role: "UK Scenic Assistant"
+      name: "Jaimie Todd"
+      person_id: "pbp-jaimietodd"
+    - role: "UK Scenic Assistant"
+      name: "Adam Wiltshire"
+      person_id: "838"
+    - role: "U.S. Scenic Assistant"
+      name: "Gaetane Bertol"
+      person_id: "pbp-gaetanebertol"
+    - role: "U.S. Scenic Assistant"
+      name: "Dennis Moyes"
+      person_id: "23057"
+    - role: "U.S. Scenic Assistant"
+      name: "Joanie Schlafer"
+      person_id: "56071"
+    - role: "Special Effects Assistant"
+      name: "Ben Hagen"
+      person_id: "9199"
+    - role: "Music Supervision"
+      name: "Michael Kosarin"
+      person_id: "78859"
+    - role: "Fight Direction"
+      name: "J Allen Suddeth"
+      person_id: "49245"
+    - role: "Vocal Consultant"
+      name: "Liz Caplan"
+      person_id: "68129"
+    - role: "Senior Publicist"
+      name: "Dennis Crowley"
+      person_id: "23021"
+    - role: "Production Photography"
+      name: "Deen Van+Meer"
+      person_id: "22785"
+    - role: "Production Photography"
+      name: "Cylla von+Tiedemann"
+      person_id: "20170"
+    - role: "Associate Publicist"
+      name: "Michael Strassheim"
+      person_id: "pbp-michaelstrassheim"
+    - role: "The premiere of <i>Aladdin</i> was produced by"
+      name: "The 5th Avenue Theatre"
+      person_id: "pbp-the5thavenuetheatre"
+    - role: "Technical Supervision"
+      name: "David Churchill"
+      person_id: "pbp-davidchurchill"
+    - role: "Technical Supervision"
+      name: "Martijn Appelo"
+      person_id: "pbp-martijnappelo"
+    - role: "Education, Diversity & Inclusion Advisor"
+      name: "Philip Dorian McAdoo"
+      person_id: "89705"
+    - role: "Associate Publicist"
+      name: "Emily McGill"
+      person_id: "pbp-emilymcgill"
   orchestra:
     - instrument: "Keyboards"
       performer: "Aron Accurso"
@@ -2328,16 +2415,16 @@ people:
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly+ibdb-grosses"
   first_week: "2014-03-02"
-  last_week: "2026-11-29"
-  weeks: 583
-  total_gross: 805381997
-  total_attendance: 7715911
-  total_performances: 4634
-  average_ticket: 104.38
+  last_week: "2026-12-20"
+  weeks: 586
+  total_gross: 809678217
+  total_attendance: 7754176
+  total_performances: 4658
+  average_ticket: 104.42
   average_capacity_pct: 96.0
   best_week: "2023-12-31"
   best_week_gross: 2979728
-  coverage_end: "2026-11-22"
+  coverage_end: "2026-12-20"
   weekly:
     - week: "2014-03-02"
       gross: 691812
@@ -5254,6 +5341,21 @@ box_office:
       attendance: 13232
       capacity_pct: 96.0
       performances: 8
+    - week: "2026-12-06"
+      gross: 1405031
+      attendance: 12834
+      capacity_pct: 92.89
+      performances: 8
+    - week: "2026-12-13"
+      gross: 1276396
+      attendance: 12329
+      capacity_pct: 89.24
+      performances: 8
+    - week: "2026-12-20"
+      gross: 1614793
+      attendance: 13102
+      capacity_pct: 94.83
+      performances: 8
 wikipedia:
   title: null
   url: null
@@ -5726,6 +5828,9 @@ sources:
   - id: "tonyawards"
     fields:
       - "awards"
+  - id: "playbill-weekly"
+    fields:
+      - "box_office"
 ---
 
 # Aladdin
@@ -6242,13 +6347,13 @@ No guest appearances recorded.
 
 | Field | Value |
 | --- | --- |
-| Reported weeks | 583 |
+| Reported weeks | 586 |
 | First report | 2014-03-02 |
-| Last report | 2026-11-29 |
-| Total gross | $805,381,997 |
-| Paid attendance | 7,715,911 |
-| Reported performances | 4,634 |
-| Average ticket | $104.38 |
+| Last report | 2026-12-20 |
+| Total gross | $809,678,217 |
+| Paid attendance | 7,754,176 |
+| Reported performances | 4,658 |
+| Average ticket | $104.42 |
 | Average capacity | 96.0% |
 | Best week | 2023-12-31 · $2,979,728 |
 
@@ -6319,3 +6424,4 @@ Flags: `no-wikipedia-match`
 - `playbill-weekly+corgis-broadway-weekly+ibdb-grosses` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.
+- `playbill-weekly` — weekly Broadway box-office reports.

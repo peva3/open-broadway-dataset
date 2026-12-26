@@ -501,6 +501,14 @@ people:
       role: "Associate Special Effects Designer"
       name: "Katia Carmichael"
       person_id: "pbp-katiacarmichael"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Adam Rapp"
+      person_id: "817"
+    - department: "music"
+      role: "Composer"
+      name: "Jamestown Revival"
+      person_id: "pbp-jamestownrevival"
   producers:
     - role: "Producer"
       name: "The Araca Group"
@@ -806,6 +814,66 @@ people:
     - role: "Influencer Marketing"
       name: "Relay Influence"
       person_id: "pbp-relayinfluence"
+    - role: "Music Coordinator"
+      name: "Kristy Norter"
+      person_id: "64192"
+    - role: "Music Copying"
+      name: "Emily Grishman Music Preparation"
+      person_id: "30709"
+    - role: "Music Copying"
+      name: "Alden Terry"
+      person_id: "pbp-aldenterry"
+    - role: "Music Supervision"
+      name: "Justin Levine"
+      person_id: "61580"
+    - role: "Based on the novel by"
+      name: "S.E. Hinton"
+      person_id: "pbp-sehinton"
+    - role: "Based on the motion picture by"
+      name: "Francis Ford Coppola"
+      person_id: "pbp-francisfordcoppola"
+    - role: "Scenography"
+      name: "AMP Scenography"
+      person_id: "pbp-ampscenography"
+    - role: "Scenography"
+      name: "Tatiana Kahvegian"
+      person_id: "pbp-tatianakahvegian"
+    - role: "Sound Effects Specialist"
+      name: "Taylor Bense"
+      person_id: "pbp-taylorbense"
+    - role: "Additional Arrangements"
+      name: "Ed Benrock"
+      person_id: "pbp-edbenrock"
+    - role: "Additional Arrangements"
+      name: "Jamie Eblen"
+      person_id: "pbp-jamieeblen"
+    - role: "Additional Arrangements"
+      name: "Mark G. Meadows"
+      person_id: "pbp-markgmeadows"
+    - role: "Additional Arrangements"
+      name: "Justin Smith"
+      person_id: "61600"
+    - role: "Special Effects Design"
+      name: "Jeremy Chernick"
+      person_id: "54717"
+    - role: "Special Effects Design"
+      name: "Lillis Meeh"
+      person_id: "pbp-lillismeeh"
+    - role: "Production Management"
+      name: "Juniper Street Productions"
+      person_id: "61541"
+    - role: "Sensitivity Specialist"
+      name: "Ann James"
+      person_id: "pbp-annjames"
+    - role: "Anthropologist"
+      name: "Michael Ralph"
+      person_id: "pbp-michaelralph"
+    - role: "General Management"
+      name: "321 Theatrical Management"
+      person_id: "88"
+    - role: "Social Media"
+      name: "Marathon Digital"
+      person_id: "pbp-marathondigital"
   orchestra:
     - instrument: "Keyboard"
       performer: "Matt Hinkley"
@@ -992,16 +1060,16 @@ people:
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2024-03-17"
-  last_week: "2026-11-22"
-  weeks: 141
-  total_gross: 162723244
-  total_attendance: 1112636
-  total_performances: 1090
-  average_ticket: 146.25
-  average_capacity_pct: 97.5
+  last_week: "2026-12-20"
+  weeks: 144
+  total_gross: 166164871
+  total_attendance: 1135615
+  total_performances: 1114
+  average_ticket: 146.32
+  average_capacity_pct: 97.4
   best_week: "2024-12-29"
   best_week_gross: 2015452
-  coverage_end: "2026-11-22"
+  coverage_end: "2026-12-20"
   weekly:
     - week: "2024-03-17"
       gross: 149970
@@ -1708,6 +1776,21 @@ box_office:
       attendance: 7470
       capacity_pct: 91.19
       performances: 8
+    - week: "2026-12-06"
+      gross: 1009595
+      attendance: 7362
+      capacity_pct: 89.87
+      performances: 8
+    - week: "2026-12-13"
+      gross: 1079224
+      attendance: 7503
+      capacity_pct: 91.59
+      performances: 8
+    - week: "2026-12-20"
+      gross: 1352808
+      attendance: 8114
+      capacity_pct: 99.05
+      performances: 8
 wikipedia:
   title: null
   url: null
@@ -2341,6 +2424,7 @@ sources:
       - "discovery"
       - "venues"
       - "performances"
+      - "box_office"
   - id: "playbill"
     fields:
       - "credits"
@@ -2364,7 +2448,7 @@ sources:
 
 *Original musical · opened 11 April 2024 at the Bernard B. Jacobs Theatre, New York*
 
-**Official website:** [outsidersmusical.com](https://outsidersmusical.com/) · [archived](https://web.archive.org/web/20240223112026/https://outsidersmusical.com/)
+**Official website:** [outsidersmusical.com](https://outsidersmusical.com/)
 
 ## Run
 
@@ -2609,14 +2693,14 @@ No guest appearances recorded.
 
 | Field | Value |
 | --- | --- |
-| Reported weeks | 141 |
+| Reported weeks | 144 |
 | First report | 2024-03-17 |
-| Last report | 2026-11-22 |
-| Total gross | $162,723,244 |
-| Paid attendance | 1,112,636 |
-| Reported performances | 1,090 |
-| Average ticket | $146.25 |
-| Average capacity | 97.5% |
+| Last report | 2026-12-20 |
+| Total gross | $166,164,871 |
+| Paid attendance | 1,135,615 |
+| Reported performances | 1,114 |
+| Average ticket | $146.32 |
+| Average capacity | 97.4% |
 | Best week | 2024-12-29 · $2,015,452 |
 
 The full weekly series is embedded in `box_office.weekly` in the front matter.
@@ -2698,3 +2782,4 @@ Flags: `no-wikipedia-match`, `discovered-from-box-office`
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.
+- `playbill-weekly` — weekly Broadway box-office reports.

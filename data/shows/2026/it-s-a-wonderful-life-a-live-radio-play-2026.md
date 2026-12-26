@@ -266,22 +266,34 @@ people:
     - role: "Influencer Marketing"
       name: "Our Time Influence"
       person_id: "pbp-ourtimeinfluence"
+    - role: "Music Coordinator"
+      name: "Kimberlee Wertz"
+      person_id: "63836"
+    - role: "Based on the story \"The Greatest Gift\" by"
+      name: "Philip Van Doren Stern"
+      person_id: "pbp-philipvandorenstern"
+    - role: "Production Management"
+      name: "Juniper Street Productions"
+      person_id: "61541"
+    - role: "Production Photography"
+      name: "Matthew Murphy"
+      person_id: "pbp-matthewmurphy"
   orchestra: []
   replacements: []
   guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2026-11-08"
-  last_week: "2026-11-22"
-  weeks: 3
-  total_gross: 1229312
-  total_attendance: 20557
-  total_performances: null
-  average_ticket: 59.8
-  average_capacity_pct: 79.8
-  best_week: "2026-11-22"
-  best_week_gross: 457580
-  coverage_end: "2026-11-22"
+  last_week: "2026-12-20"
+  weeks: 6
+  total_gross: 4030057
+  total_attendance: 44348
+  total_performances: 24
+  average_ticket: 90.87
+  average_capacity_pct: 82.3
+  best_week: "2026-12-13"
+  best_week_gross: 1051701
+  coverage_end: "2026-12-20"
   weekly:
     - week: "2026-11-08"
       gross: 322788
@@ -298,6 +310,21 @@ box_office:
       attendance: 7115
       capacity_pct: 76.15
       performances: 0
+    - week: "2026-12-06"
+      gross: 793763
+      attendance: 6999
+      capacity_pct: 74.9
+      performances: 8
+    - week: "2026-12-13"
+      gross: 1051701
+      attendance: 8495
+      capacity_pct: 90.91
+      performances: 8
+    - week: "2026-12-20"
+      gross: 955281
+      attendance: 8297
+      capacity_pct: 88.79
+      performances: 8
 wikipedia:
   title: null
   url: null
@@ -335,6 +362,7 @@ sources:
       - "discovery"
       - "venues"
       - "performances"
+      - "box_office"
   - id: "playbill"
     fields:
       - "credits"
@@ -354,7 +382,7 @@ sources:
 
 *Original production · opened 18 November 2026 at the Broadhurst Theatre, New York*
 
-**Official website:** [wonderfulliferadioplay.com](https://wonderfulliferadioplay.com/) · [archived](https://web.archive.org/web/20261002205939/https://wonderfulliferadioplay.com/)
+**Official website:** [wonderfulliferadioplay.com](https://wonderfulliferadioplay.com/)
 
 ## Run
 
@@ -470,15 +498,15 @@ No orchestra credits recorded.
 
 | Field | Value |
 | --- | --- |
-| Reported weeks | 3 |
+| Reported weeks | 6 |
 | First report | 2026-11-08 |
-| Last report | 2026-11-22 |
-| Total gross | $1,229,312 |
-| Paid attendance | 20,557 |
-| Reported performances | unknown |
-| Average ticket | $59.80 |
-| Average capacity | 79.8% |
-| Best week | 2026-11-22 · $457,580 |
+| Last report | 2026-12-20 |
+| Total gross | $4,030,057 |
+| Paid attendance | 44,348 |
+| Reported performances | 24 |
+| Average ticket | $90.87 |
+| Average capacity | 82.3% |
+| Best week | 2026-12-13 · $1,051,701 |
 
 The full weekly series is embedded in `box_office.weekly` in the front matter.
 
@@ -513,3 +541,4 @@ Flags: `no-wikipedia-match`, `discovered-from-box-office`
 - `playbill-weekly` — weekly Broadway box-office reports; the run was discovered from these reports because it is missing from the seed dataset.
 - `official-site` — [Official website](https://wonderfulliferadioplay.com/) ([archived](https://web.archive.org/web/20261002205939/https://wonderfulliferadioplay.com/)).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `playbill-weekly` — weekly Broadway box-office reports.

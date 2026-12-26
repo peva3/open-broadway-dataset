@@ -861,6 +861,36 @@ people:
     - role: "Associate Company Manager"
       name: "Mikayla Bump"
       person_id: "pbp-mikaylabump"
+    - role: "Based on the Netflix Series \"Stranger Things\" Created by"
+      name: "The Duffer Brothers"
+      person_id: "pbp-thedufferbrothers"
+    - role: "Video Content Associate"
+      name: "Matt Taylor"
+      person_id: "76634"
+    - role: "Video Content Assistant"
+      name: "Rhia Mitsuhashi"
+      person_id: "pbp-rhiamitsuhashi"
+    - role: "Ship & Mindflayer—Special Effects Design Consultant"
+      name: "Carl Robertshaw"
+      person_id: "pbp-carlrobertshaw"
+    - role: "U.K. Technical Consultant"
+      name: "Dan Smith"
+      person_id: "20750"
+    - role: "Production Management"
+      name: "Sightline Productions"
+      person_id: "pbp-sightlineproductions"
+    - role: "General Management"
+      name: "Bespoke Theatricals"
+      person_id: "10137"
+    - role: "Production Photography"
+      name: "Matthew Murphy"
+      person_id: "pbp-matthewmurphy"
+    - role: "Production Photography"
+      name: "Evan Zimmerman"
+      person_id: "pbp-evanzimmerman"
+    - role: "VP Experiences for Netflix"
+      name: "Greg Lombardo"
+      person_id: "pbp-greglombardo"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -915,16 +945,16 @@ people:
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2025-03-30"
-  last_week: "2026-11-22"
-  weeks: 86
-  total_gross: 86277782
-  total_attendance: 849784
-  total_performances: 652
-  average_ticket: 101.53
-  average_capacity_pct: 80.5
+  last_week: "2026-12-20"
+  weeks: 89
+  total_gross: 89621683
+  total_attendance: 878283
+  total_performances: 676
+  average_ticket: 102.04
+  average_capacity_pct: 80.3
   best_week: "2025-12-28"
   best_week_gross: 2510948
-  coverage_end: "2026-11-22"
+  coverage_end: "2026-12-20"
   weekly:
     - week: "2025-03-30"
       gross: 433725
@@ -1356,6 +1386,21 @@ box_office:
       attendance: 8937
       capacity_pct: 77.34
       performances: 8
+    - week: "2026-12-06"
+      gross: 894336
+      attendance: 8243
+      capacity_pct: 64.64
+      performances: 8
+    - week: "2026-12-13"
+      gross: 1029310
+      attendance: 9480
+      capacity_pct: 74.34
+      performances: 8
+    - week: "2026-12-20"
+      gross: 1420255
+      attendance: 10776
+      capacity_pct: 84.5
+      performances: 8
 wikipedia:
   title: null
   url: null
@@ -1765,6 +1810,7 @@ sources:
       - "discovery"
       - "venues"
       - "performances"
+      - "box_office"
   - id: "playbill"
     fields:
       - "credits"
@@ -1788,7 +1834,7 @@ sources:
 
 *Original play · opened 22 April 2025 at the Marquis Theatre, New York*
 
-**Official website:** [broadway.strangerthingsonstage.com](https://broadway.strangerthingsonstage.com/) · [archived](https://web.archive.org/web/20240824214624/http://broadway.strangerthingsonstage.com/)
+**Official website:** [broadway.strangerthingsonstage.com](https://broadway.strangerthingsonstage.com/)
 
 ## Run
 
@@ -2021,14 +2067,14 @@ No orchestra credits recorded.
 
 | Field | Value |
 | --- | --- |
-| Reported weeks | 86 |
+| Reported weeks | 89 |
 | First report | 2025-03-30 |
-| Last report | 2026-11-22 |
-| Total gross | $86,277,782 |
-| Paid attendance | 849,784 |
-| Reported performances | 652 |
-| Average ticket | $101.53 |
-| Average capacity | 80.5% |
+| Last report | 2026-12-20 |
+| Total gross | $89,621,683 |
+| Paid attendance | 878,283 |
+| Reported performances | 676 |
+| Average ticket | $102.04 |
+| Average capacity | 80.3% |
 | Best week | 2025-12-28 · $2,510,948 |
 
 The full weekly series is embedded in `box_office.weekly` in the front matter.
@@ -2096,3 +2142,4 @@ Flags: `no-wikipedia-match`, `discovered-from-box-office`
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.
+- `playbill-weekly` — weekly Broadway box-office reports.

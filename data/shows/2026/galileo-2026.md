@@ -382,6 +382,18 @@ people:
       role: "Assistant Sound Designer"
       name: "Jamie Davis"
       person_id: "pbp-jamiedavis"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Danny Strong"
+      person_id: "pbp-dannystrong"
+    - department: "music"
+      role: "Composer"
+      name: "Zoe Sarnak"
+      person_id: "pbp-zoesarnak"
+    - department: "music"
+      role: "Composer"
+      name: "Michael Weiner"
+      person_id: "pbp-michaelweiner"
   producers:
     - role: "Co-Producer"
       name: "Danny Strong"
@@ -579,6 +591,48 @@ people:
     - role: "Influencer Marketing"
       name: "Our Time Influence"
       person_id: "pbp-ourtimeinfluence"
+    - role: "Music Coordinator"
+      name: "Michael Aarons"
+      person_id: "78404"
+    - role: "Music Coordinator"
+      name: "M² Music"
+      person_id: "pbp-m2music"
+    - role: "Synthesizer Programming"
+      name: "Randy Cohen"
+      person_id: "91355"
+    - role: "Synthesizer Programming"
+      name: "Randy Cohen Keyboards"
+      person_id: "pbp-randycohenkeyboards"
+    - role: "Arrangements"
+      name: "Zoe Sarnak"
+      person_id: "pbp-zoesarnak"
+    - role: "Arrangements"
+      name: "Michael Weiner"
+      person_id: "pbp-michaelweiner"
+    - role: "Music Supervision"
+      name: "Brian Usifer"
+      person_id: "12968"
+    - role: "Development Consultant"
+      name: "Adam Abraham"
+      person_id: "pbp-adamabraham"
+    - role: "Associate Music Coordinator"
+      name: "Anja Wood"
+      person_id: "5173"
+    - role: "Public Relations"
+      name: "DKC/O&amp;M"
+      person_id: "pbp-dkcoampm"
+    - role: "Social Media"
+      name: "Marathon Digital"
+      person_id: "pbp-marathondigital"
+    - role: "Production Photography"
+      name: "Matthew Murphy"
+      person_id: "pbp-matthewmurphy"
+    - role: "Production Photography"
+      name: "Evan Zimmerman"
+      person_id: "pbp-evanzimmerman"
+    - role: "Originating Theatre"
+      name: "Berkeley Repertory Theatre"
+      person_id: "pbp-berkeleyrepertorytheatre"
   orchestra:
     - instrument: "Keyboard"
       performer: "Will Van+Dyke"
@@ -633,16 +687,16 @@ people:
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2026-11-15"
-  last_week: "2026-11-22"
-  weeks: 2
-  total_gross: 1410226
-  total_attendance: 14346
-  total_performances: null
-  average_ticket: 98.3
-  average_capacity_pct: 95.7
-  best_week: "2026-11-15"
-  best_week_gross: 710252
-  coverage_end: "2026-11-22"
+  last_week: "2026-12-20"
+  weeks: 5
+  total_gross: 3923735
+  total_attendance: 41997
+  total_performances: 17
+  average_ticket: 93.43
+  average_capacity_pct: 88.8
+  best_week: "2026-12-20"
+  best_week_gross: 919178
+  coverage_end: "2026-12-20"
   weekly:
     - week: "2026-11-15"
       gross: 710252
@@ -654,6 +708,21 @@ box_office:
       attendance: 7550
       capacity_pct: 91.98
       performances: 0
+    - week: "2026-12-06"
+      gross: 700294
+      attendance: 9744
+      capacity_pct: 89.04
+      performances: 1
+    - week: "2026-12-13"
+      gross: 894037
+      attendance: 9069
+      capacity_pct: 82.87
+      performances: 8
+    - week: "2026-12-20"
+      gross: 919178
+      attendance: 8838
+      capacity_pct: 80.76
+      performances: 8
 wikipedia:
   title: null
   url: null
@@ -689,6 +758,7 @@ sources:
       - "discovery"
       - "venues"
       - "performances"
+      - "box_office"
   - id: "playbill"
     fields:
       - "credits"
@@ -886,15 +956,15 @@ No guest appearances recorded.
 
 | Field | Value |
 | --- | --- |
-| Reported weeks | 2 |
+| Reported weeks | 5 |
 | First report | 2026-11-15 |
-| Last report | 2026-11-22 |
-| Total gross | $1,410,226 |
-| Paid attendance | 14,346 |
-| Reported performances | unknown |
-| Average ticket | $98.30 |
-| Average capacity | 95.7% |
-| Best week | 2026-11-15 · $710,252 |
+| Last report | 2026-12-20 |
+| Total gross | $3,923,735 |
+| Paid attendance | 41,997 |
+| Reported performances | 17 |
+| Average ticket | $93.43 |
+| Average capacity | 88.8% |
+| Best week | 2026-12-20 · $919,178 |
 
 The full weekly series is embedded in `box_office.weekly` in the front matter.
 
@@ -930,3 +1000,4 @@ Flags: `no-wikipedia-match`, `discovered-from-box-office`
 - `playbill` — [Playbill production page](https://playbill.com/production/galileo-broadway-sam-s-shubert-theatre-2026): production synopsis.
 - `official-site` — [Official website](https://galileothemusical.com/).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `playbill-weekly` — weekly Broadway box-office reports.

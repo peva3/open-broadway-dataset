@@ -166,22 +166,61 @@ people:
     - role: "Production Photographer"
       name: "Jeremy Daniel"
       person_id: "pbp-jeremydaniel"
+    - role: "Co-Creator"
+      name: "Simon Painter"
+      person_id: "100299"
+    - role: "Co-Creator"
+      name: "Adam Trent"
+      person_id: "833"
+    - role: "Based on the Lionsgate Motion Picture and Characters Created By"
+      name: "Boaz Yakin"
+      person_id: "pbp-boazyakin"
+    - role: "Based on the Lionsgate Motion Picture and Characters Created By"
+      name: "Edward Ricourt"
+      person_id: "pbp-edwardricourt"
+    - role: "Additional Music"
+      name: "Evan Duffy"
+      person_id: "pbp-evanduffy"
+    - role: "New York Technical Production"
+      name: "Juniper Street Productions"
+      person_id: "61541"
+    - role: "Production Consultant"
+      name: "Travis Pigman"
+      person_id: "pbp-travispigman"
+    - role: "New York Engagement Manager"
+      name: "Alchemy Production Group LLC"
+      person_id: "pbp-alchemyproductiongroupllc"
+    - role: "General Management"
+      name: "Icon Live"
+      person_id: "pbp-iconlive"
+    - role: "General Management"
+      name: "Dave Stinson"
+      person_id: "pbp-davestinson"
+    - role: "General Management"
+      name: "Kristy Maple"
+      person_id: "pbp-kristymaple"
+    - role: "National Publicty"
+      name: "DKC"
+      person_id: "pbp-dkc"
+    - role: "Produced in collaboration with"
+      name: "Lionsgate"
+      person_id: "pbp-lionsgate"
   orchestra: []
   replacements: []
   guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2026-11-15"
-  last_week: "2026-11-22"
-  weeks: 2
-  total_gross: 1287450
-  total_attendance: 18061
-  total_performances: 14
-  average_ticket: 71.28
-  average_capacity_pct: 81.4
-  best_week: "2026-11-22"
-  best_week_gross: 648118
-  coverage_end: "2026-11-22"
+  last_week: "2026-12-20"
+  weeks: 5
+  total_gross: 3390343
+  total_attendance: 44760
+  total_performances: 39
+  average_ticket: 75.74
+  average_capacity_pct: 78.7
+  best_week: "2026-12-20"
+  best_week_gross: 837073
+  coverage_end: "2026-12-20"
   weekly:
     - week: "2026-11-15"
       gross: 639332
@@ -193,6 +232,21 @@ box_office:
       attendance: 8592
       capacity_pct: 77.49
       performances: 8
+    - week: "2026-12-06"
+      gross: 612731
+      attendance: 7995
+      capacity_pct: 72.1
+      performances: 8
+    - week: "2026-12-13"
+      gross: 653089
+      attendance: 8381
+      capacity_pct: 75.59
+      performances: 8
+    - week: "2026-12-20"
+      gross: 837073
+      attendance: 10323
+      capacity_pct: 82.76
+      performances: 9
 wikipedia:
   title: null
   url: null
@@ -228,6 +282,7 @@ sources:
       - "discovery"
       - "venues"
       - "performances"
+      - "box_office"
   - id: "playbill"
     fields:
       - "credits"
@@ -248,7 +303,7 @@ sources:
 
 *Original production · opened 11 November 2026 at the Al Hirschfeld Theatre, New York*
 
-**Official website:** [broadway.nowyouseemelive.com](https://broadway.nowyouseemelive.com/) · [archived](https://web.archive.org/web/20261120214321/https://broadway.nowyouseemelive.com/)
+**Official website:** [broadway.nowyouseemelive.com](https://broadway.nowyouseemelive.com/)
 
 ## Run
 
@@ -361,15 +416,15 @@ No orchestra credits recorded.
 
 | Field | Value |
 | --- | --- |
-| Reported weeks | 2 |
+| Reported weeks | 5 |
 | First report | 2026-11-15 |
-| Last report | 2026-11-22 |
-| Total gross | $1,287,450 |
-| Paid attendance | 18,061 |
-| Reported performances | 14 |
-| Average ticket | $71.28 |
-| Average capacity | 81.4% |
-| Best week | 2026-11-22 · $648,118 |
+| Last report | 2026-12-20 |
+| Total gross | $3,390,343 |
+| Paid attendance | 44,760 |
+| Reported performances | 39 |
+| Average ticket | $75.74 |
+| Average capacity | 78.7% |
+| Best week | 2026-12-20 · $837,073 |
 
 The full weekly series is embedded in `box_office.weekly` in the front matter.
 
@@ -405,3 +460,4 @@ Flags: `no-wikipedia-match`, `discovered-from-box-office`
 - `playbill` — [Playbill production page](https://playbill.com/production/now-you-see-me-live-broadway-al-hirschfeld-theatre-2026): production synopsis.
 - `official-site` — [Official website](https://broadway.nowyouseemelive.com/) ([archived](https://web.archive.org/web/20261120214321/https://broadway.nowyouseemelive.com/)).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `playbill-weekly` — weekly Broadway box-office reports.
