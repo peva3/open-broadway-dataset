@@ -17,6 +17,16 @@ The December 26 refresh matched 7,088 Playbill Vault productions and populated c
 
 The two 1930s revues and the two current long-runners were refreshed in the same run. *Chicago* and *The Lion King* were not historical gaps; they were open productions receiving current crew and weekly gross updates.
 
+## 2026-12-28
+
+The December 28 backfill reviewed 336 targets. One production changed (Dolly: A True Original Musical, opened 2027), and **0 changed productions opened before 2000**. No historical record required source attribution this run.
+
+One pre-2000 target was skipped rather than changed: *The Pirates of Penzance* (1936, Majestic Theatre) had an ambiguous Playbill match (6667, 6668), so no historical fields were updated.
+
+| Production | Opened | Changed fields | Source IDs in updated record |
+|---|---:|---|---|
+| None | — | — | — |
+
 ## Watch protocol
 
 Each weekly run should:
